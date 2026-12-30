@@ -1,3 +1,7 @@
+# Print Plan Solver Desktop 3.10.4
+
+Додано fail-closed перевірку Ed25519-підпису точних байтів update manifest і окрему перевірку SHA-256 ZIP. PPS public key `e9e1d33d2cee1726` зареєстровано в keyring; зашифрований приватний ключ не зберігається в репозиторії та не передається GitHub Actions. Додано офлайн-генератор, підписувач, перевірку release assets і процедуру підписання draft перед ручною публікацією. Розкладка та baseline не змінювалися.
+
 # Print Plan Solver Desktop 3.10.3
 
 Workflow релізу використовує публічний файл приміток у `docs/RELEASE_NOTES_3.10.3.md`; внутрішня база знань у snapshot не потрібна.

@@ -69,7 +69,7 @@ from engine import cpsat_solver, exact_solver  # noqa: E402
 from engine import pool as POOL  # noqa: E402  (v3.1.0: пул, кеш, межа, альтернативи)
 from engine import timing as TM  # noqa: E402  (v3.6.0: заміри часу етапів)
 
-VERSION = '3.10.3'
+VERSION = '3.10.4'
 # v3.7.0: фольга — дві колонки: «Колір фольги» (FoilColor, нормалізується за довідником) і «Елементи тиснення фольгою»
 # (FoilElement, візерунок / кліше). Стара колонка Foil («Срібний __/__» — колір і елемент разом) приймається як раніше.
 FIELDS = ['PartName', 'RequiredQty', 'Colors', 'Lacquer_VD', 'Lacquer_VD2', 'Lacquer_UF', 'FoilColor', 'FoilElement', 'Foil', 'Embossing',

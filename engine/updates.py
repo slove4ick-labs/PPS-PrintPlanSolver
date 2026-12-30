@@ -1,9 +1,12 @@
 """Update manifest and package download helpers."""
+import base64
 import hashlib
 import json
 import os
 import re
+import sys
 import tempfile
+from pathlib import Path
 from pathlib import PurePosixPath
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
@@ -13,9 +16,13 @@ from engine.i18n_keys import canonical_locale
 
 DEFAULT_MANIFEST_PATH = ""
 GITHUB_UPDATE_MANIFEST = "update-manifest.json"
+GITHUB_UPDATE_SIGNATURE = f"{GITHUB_UPDATE_MANIFEST}.sig"
 _GITHUB_REPOSITORY_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9][A-Za-z0-9_.-]{0,98}$")
 _VERSION_RE = re.compile(r"^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$")
 _SHA256_RE = re.compile(r"^[0-9a-fA-F]{64}$")
+_KEY_ID_RE = re.compile(r"^[0-9a-f]{16}$")
+_MAX_MANIFEST_BYTES = 2_000_000
+_MAX_SIGNATURE_BYTES = 4_096
 
 
 class UpdateError(Exception):
@@ -27,6 +34,81 @@ def version_key(version):
     if not match:
         raise UpdateError(f"Некоректний номер версії: {version!r}")
     return tuple(int(part) for part in match.groups())
+
+
+def key_id(public_key):
+    return hashlib.sha256(public_key).hexdigest()[:16]
+
+
+def _default_keyring_path():
+    bundle_root = getattr(sys, "_MEIPASS", None)
+    if bundle_root:
+        return Path(bundle_root) / "engine" / "update_keys.json"
+    return Path(__file__).resolve().with_name("update_keys.json")
+
+
+def load_trusted_keys(path=None):
+    """Return trusted Ed25519 public keys as ``{key_id: raw_key}``."""
+    keyring_path = Path(path) if path is not None else _default_keyring_path()
+    try:
+        with keyring_path.open("r", encoding="utf-8-sig") as stream:
+            data = json.load(stream)
+    except (OSError, ValueError) as exc:
+        raise UpdateError(f"Не вдалося прочитати сховище довірених ключів: {exc}") from exc
+    entries = data.get("keys") if isinstance(data, dict) else None
+    if not isinstance(entries, list):
+        raise UpdateError("Сховище довірених ключів має містити список keys")
+
+    keys = {}
+    for entry in entries:
+        if not isinstance(entry, dict):
+            raise UpdateError("Некоректний запис у сховищі довірених ключів")
+        key_name = entry.get("id")
+        encoded_key = entry.get("public_key")
+        if not isinstance(key_name, str) or not _KEY_ID_RE.fullmatch(key_name):
+            raise UpdateError("Некоректний ідентифікатор довіреного ключа")
+        try:
+            public_key = base64.b64decode(encoded_key, validate=True)
+        except (TypeError, ValueError) as exc:
+            raise UpdateError("Некоректне кодування довіреного відкритого ключа") from exc
+        if len(public_key) != 32 or key_id(public_key) != key_name:
+            raise UpdateError("Довірений ключ не відповідає своєму ідентифікатору")
+        if key_name in keys:
+            raise UpdateError(f"Дубльований довірений ключ: {key_name}")
+        keys[key_name] = public_key
+    return keys
+
+
+def verify_signature(manifest_bytes, signature_bytes, keys=None):
+    """Verify an Ed25519 signature over the exact manifest bytes."""
+    keys = load_trusted_keys() if keys is None else keys
+    if not keys:
+        raise UpdateError("Немає довірених відкритих ключів для перевірки оновлень")
+    try:
+        signature_data = json.loads(signature_bytes.decode("utf-8-sig"))
+        key_name = signature_data["key_id"]
+        signature = base64.b64decode(signature_data["signature"], validate=True)
+    except (AttributeError, KeyError, TypeError, ValueError, UnicodeDecodeError) as exc:
+        raise UpdateError("Файл підпису оновлення пошкоджений") from exc
+    if (not isinstance(signature_data, dict)
+            or type(signature_data.get("format")) is not int
+            or signature_data["format"] != 1
+            or not isinstance(key_name, str)
+            or not _KEY_ID_RE.fullmatch(key_name)
+            or len(signature) != 64):
+        raise UpdateError("Файл підпису оновлення має некоректний формат")
+    public_key = keys.get(key_name)
+    if public_key is None:
+        raise UpdateError(f"Оновлення підписане невідомим ключем: {key_name}")
+
+    from cryptography.exceptions import InvalidSignature
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+
+    try:
+        Ed25519PublicKey.from_public_bytes(public_key).verify(signature, manifest_bytes)
+    except (InvalidSignature, ValueError) as exc:
+        raise UpdateError("Підпис маніфесту оновлення недійсний; оновлення скасовано") from exc
+    return key_name
 
 
 def _package_path(manifest_path, relative_path):
@@ -48,10 +130,21 @@ def _package_path(manifest_path, relative_path):
 
 def _read_manifest(manifest_path):
     try:
-        with open(manifest_path, "r", encoding="utf-8-sig") as stream:
-            manifest = json.load(stream)
-    except (OSError, ValueError) as exc:
-        raise UpdateError(f"Не вдалося прочитати маніфест оновлень: {exc}") from exc
+        with open(manifest_path, "rb") as stream:
+            manifest_bytes = stream.read(_MAX_MANIFEST_BYTES + 1)
+        with open(f"{manifest_path}.sig", "rb") as stream:
+            signature_bytes = stream.read(_MAX_SIGNATURE_BYTES + 1)
+    except OSError as exc:
+        raise UpdateError(f"Не вдалося прочитати маніфест або його підпис: {exc}") from exc
+    if len(manifest_bytes) > _MAX_MANIFEST_BYTES:
+        raise UpdateError("Маніфест оновлень завеликий")
+    if len(signature_bytes) > _MAX_SIGNATURE_BYTES:
+        raise UpdateError("Файл підпису оновлення завеликий")
+    verify_signature(manifest_bytes, signature_bytes)
+    try:
+        manifest = json.loads(manifest_bytes.decode("utf-8-sig"))
+    except (UnicodeDecodeError, ValueError) as exc:
+        raise UpdateError(f"Не вдалося прочитати підписаний маніфест оновлень: {exc}") from exc
     update = _validate_manifest(manifest)
     update["package_path"] = _package_path(manifest_path, update.pop("package"))
     return update
@@ -170,6 +263,12 @@ def _github_release_update(current, repository):
         raise UpdateError(f"У релізі немає {GITHUB_UPDATE_MANIFEST}")
     manifest_url = _github_asset_url(manifest_asset, repository, tag)
     raw_manifest = _fetch_github_bytes(manifest_url, "github.com", "application/octet-stream")
+    signature_asset = asset_map.get(GITHUB_UPDATE_SIGNATURE)
+    if signature_asset is None:
+        raise UpdateError(f"У релізі немає підпису {GITHUB_UPDATE_SIGNATURE}")
+    signature_url = _github_asset_url(signature_asset, repository, tag)
+    raw_signature = _fetch_github_bytes(signature_url, "github.com", "application/octet-stream")
+    verify_signature(raw_manifest, raw_signature)
     try:
         manifest = json.loads(raw_manifest.decode("utf-8-sig"))
     except (UnicodeDecodeError, ValueError) as exc:

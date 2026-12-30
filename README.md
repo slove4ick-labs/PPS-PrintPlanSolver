@@ -1,6 +1,6 @@
 # Print Plan Solver Desktop
 
-Локальна offline-програма розкладки друкованих аркушів (PySide6 + OR-Tools CP-SAT). Поточна версія — 3.10.3.
+Локальна offline-програма розкладки друкованих аркушів (PySide6 + OR-Tools CP-SAT). Поточна версія — 3.10.4.
 
 Основний розрахунок використовує OR-Tools CP-SAT (Apache-2.0); резервні лінійні бекенди запускаються через PuLP (MIT) з HiGHS (MIT) або CBC (EPL-1.0, бінарник у пакеті PuLP). Код проєкту ліцензовано за Apache-2.0. Повні тексти ліцензій solver-компонентів і сторонні notices: [third_party_licenses/](third_party_licenses/); атрибуція та посилання на вихідний код: [NOTICE](NOTICE).
 

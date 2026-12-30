@@ -1,5 +1,6 @@
 """Focused tests for update manifests, package integrity, and safe installation."""
 from pathlib import Path
+import base64
 import hashlib
 import io
 import json
@@ -8,6 +9,8 @@ import sys
 import tempfile
 import zipfile
 from unittest.mock import patch
+from cryptography.hazmat.primitives import serialization
+from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 
 
 def run_all(root, tmp):
@@ -19,18 +22,39 @@ def run_all(root, tmp):
     from engine.processor import VERSION
     from engine.i18n_keys import available_locales
     from engine.updates import (
-        GITHUB_UPDATE_MANIFEST, UpdateError, download_update, get_available_update, version_key,
+        GITHUB_UPDATE_MANIFEST, GITHUB_UPDATE_SIGNATURE, UpdateError, download_update,
+        get_available_update, key_id, load_trusted_keys, verify_signature, version_key,
     )
     from tools.publish_update import (
         PACKAGE_DIRS, PACKAGE_FILES, build_github_release_assets, publish,
     )
+    from tools.gen_update_keys import generate as generate_update_key
+    from tools.sign_update import sign_bytes, sign_manifest
+    from tools.verify_update import verify_release_assets
     from updater import _install, _validated_members, apply_update
 
     results = []
+    test_key = Ed25519PrivateKey.generate()
+    test_public_key = test_key.public_key().public_bytes(
+        serialization.Encoding.Raw, serialization.PublicFormat.Raw
+    )
+    test_key_id = key_id(test_public_key)
+    private_key_path = tmp / f"test-update-{test_key_id}.pem"
+    private_key_path.write_bytes(test_key.private_bytes(
+        serialization.Encoding.PEM,
+        serialization.PrivateFormat.PKCS8,
+        serialization.NoEncryption(),
+    ))
+    keyring_path = tmp / "test-update-keys.json"
+    keyring_path.write_text(json.dumps({
+        "keys": [{"id": test_key_id, "public_key": base64.b64encode(test_public_key).decode("ascii")}],
+    }), encoding="utf-8")
+    trusted_keys = load_trusted_keys(keyring_path)
 
     def safe(name, fn):
         try:
-            ok, detail = fn()
+            with patch("engine.updates.load_trusted_keys", return_value=trusted_keys):
+                ok, detail = fn()
         except Exception as exc:
             ok, detail = False, f'{type(exc).__name__}: {exc}'
         results.append(('auto-update', name, bool(ok), str(detail)[:400]))
@@ -56,10 +80,85 @@ def run_all(root, tmp):
             path.mkdir(parents=True, exist_ok=True)
             (path / ('uk.json' if folder == 'locales' else 'runtime.bin')).write_bytes(b'new')
 
+    def publish_signed(package_dir, share):
+        return publish(package_dir, share, key_path=str(private_key_path))
+
+    def sign_existing_manifest(manifest_path):
+        manifest_bytes = manifest_path.read_bytes()
+        Path(f"{manifest_path}.sig").write_bytes(sign_bytes(manifest_bytes, test_key))
+
+    def ed25519_signature_validation():
+        manifest_bytes = b'{"version":"3.10.4","sha256":"signed"}'
+        signature_bytes = sign_bytes(manifest_bytes, test_key)
+        valid_key = verify_signature(manifest_bytes, signature_bytes, trusted_keys)
+        tampered_rejected = unknown_key_rejected = malformed_rejected = False
+        try:
+            verify_signature(manifest_bytes + b" ", signature_bytes, trusted_keys)
+        except UpdateError:
+            tampered_rejected = True
+        try:
+            verify_signature(manifest_bytes, signature_bytes, {})
+        except UpdateError:
+            unknown_key_rejected = True
+        try:
+            verify_signature(manifest_bytes, b"not-json", trusted_keys)
+        except UpdateError:
+            malformed_rejected = True
+        return (
+            valid_key == test_key_id and tampered_rejected and unknown_key_rejected and malformed_rejected
+        ), {
+            "trusted_key": valid_key,
+            "tampered_rejected": tampered_rejected,
+            "no_trusted_key_rejected": unknown_key_rejected,
+            "malformed_signature_rejected": malformed_rejected,
+        }
+
+    safe('Ed25519 manifest signatures reject tampering and untrusted keys',
+         ed25519_signature_validation)
+
+    def offline_key_generation_is_encrypted_and_outside_repository():
+        private_dir = tmp / "publisher-keys"
+        keyring = tmp / "generated-keyring.json"
+        key_name, generated_private, generated_public = generate_update_key(
+            private_dir, "test-only-passphrase", keyring, repo_root=root
+        )
+        header = generated_private.read_bytes().splitlines()[0]
+        keys = load_trusted_keys(keyring)
+        inside_repo_rejected = False
+        try:
+            generate_update_key(root / "private-keys", "test-only-passphrase", keyring, repo_root=root)
+        except ValueError:
+            inside_repo_rejected = True
+        return (
+            key_name in keys and header == b"-----BEGIN ENCRYPTED PRIVATE KEY-----"
+            and generated_public.is_file() and inside_repo_rejected
+        ), {
+            "encrypted_pem": header == b"-----BEGIN ENCRYPTED PRIVATE KEY-----",
+            "public_key_registered": key_name in keys,
+            "repo_path_rejected": inside_repo_rejected,
+        }
+
+    safe('offline key generation encrypts PEM and refuses repository paths',
+         offline_key_generation_is_encrypted_and_outside_repository)
+
+    def local_manifest_requires_signature():
+        package_dir, share = tmp / "build-no-signature", tmp / "share-no-signature"
+        build_package(package_dir)
+        publish_signed(package_dir, share)
+        (share / "latest.json.sig").unlink()
+        rejected = False
+        try:
+            get_available_update("3.7.0", share / "latest.json")
+        except UpdateError:
+            rejected = True
+        return rejected, {"unsigned_local_manifest_rejected": rejected}
+
+    safe("local update manifests without signatures are rejected", local_manifest_requires_signature)
+
     def versions_and_publish():
         package_dir, share = tmp / 'build', tmp / 'share'
         build_package(package_dir)
-        package_path = Path(publish(package_dir, share))
+        package_path = Path(publish_signed(package_dir, share))
         manifest_path = share / 'latest.json'
         manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
         update = get_available_update('3.7.0', manifest_path)
@@ -69,6 +168,7 @@ def run_all(root, tmp):
         legacy_manifest['summary'] = manifest['summaries']['uk']
         legacy_manifest['summary_en'] = manifest['summaries']['en']
         manifest_path.write_text(json.dumps(legacy_manifest), encoding='utf-8')
+        sign_existing_manifest(manifest_path)
         legacy_update = get_available_update('3.7.0', manifest_path)
         ok = (
             version_key('3.10.0') > version_key('3.8.0')
@@ -92,7 +192,7 @@ def run_all(root, tmp):
     def verified_download_and_user_data_exclusion():
         package_dir, share, staging = tmp / 'build-download', tmp / 'share-download', tmp / 'staging'
         build_package(package_dir)
-        package_path = Path(publish(package_dir, share))
+        package_path = Path(publish_signed(package_dir, share))
         update = get_available_update('3.7.0', share / 'latest.json')
         staged_path = Path(download_update(update, staging))
         with zipfile.ZipFile(staged_path) as archive:
@@ -119,9 +219,12 @@ def run_all(root, tmp):
         )
         manifest_bytes = manifest_path.read_bytes()
         package_bytes = package_path.read_bytes()
+        signature_path = Path(sign_manifest(manifest_path, private_key_path))
+        signature_bytes = signature_path.read_bytes()
         tag = f'v{VERSION}'
         api_url = 'https://api.github.com/repos/example/repo/releases/latest'
         manifest_url = f'https://github.com/example/repo/releases/download/{tag}/{GITHUB_UPDATE_MANIFEST}'
+        signature_url = f'https://github.com/example/repo/releases/download/{tag}/{GITHUB_UPDATE_SIGNATURE}'
         package_url = f'https://github.com/example/repo/releases/download/{tag}/{package_path.name}'
         release = {
             'tag_name': tag,
@@ -129,6 +232,7 @@ def run_all(root, tmp):
             'prerelease': False,
             'assets': [
                 {'name': GITHUB_UPDATE_MANIFEST, 'browser_download_url': manifest_url},
+                {'name': GITHUB_UPDATE_SIGNATURE, 'browser_download_url': signature_url},
                 {'name': package_path.name, 'browser_download_url': package_url},
             ],
         }
@@ -138,24 +242,62 @@ def run_all(root, tmp):
                 return io.BytesIO(json.dumps(release).encode('utf-8'))
             if request.full_url == manifest_url:
                 return io.BytesIO(manifest_bytes)
+            if request.full_url == signature_url:
+                return io.BytesIO(signature_bytes)
             if request.full_url == package_url:
                 return io.BytesIO(package_bytes)
             raise AssertionError(f'Unexpected GitHub URL: {request.full_url}')
 
+        unsigned_release = dict(release)
+        unsigned_release['assets'] = [
+            asset for asset in release['assets'] if asset['name'] != GITHUB_UPDATE_SIGNATURE
+        ]
+        release.update(unsigned_release)
+        unsigned_rejected = False
+        with patch('engine.updates.urlopen', side_effect=fake_urlopen):
+            try:
+                get_available_update('3.7.0', github_repository='example/repo')
+            except UpdateError:
+                unsigned_rejected = True
+        release['assets'] = [
+            {'name': GITHUB_UPDATE_MANIFEST, 'browser_download_url': manifest_url},
+            {'name': GITHUB_UPDATE_SIGNATURE, 'browser_download_url': signature_url},
+            {'name': package_path.name, 'browser_download_url': package_url},
+        ]
         with patch('engine.updates.urlopen', side_effect=fake_urlopen):
             update = get_available_update('3.7.0', github_repository='example/repo')
             staged_path = Path(download_update(update, tmp / 'github-staging'))
+        release_dir = tmp / 'github-release'
+        release_dir.mkdir(exist_ok=True)
+        manifest_path_copy = release_dir / GITHUB_UPDATE_MANIFEST
+        manifest_path_copy.write_bytes(manifest_bytes)
+        (release_dir / GITHUB_UPDATE_SIGNATURE).write_bytes(signature_bytes)
+        (release_dir / package_path.name).write_bytes(package_bytes)
+        verified_version, verified_key, verified_package = verify_release_assets(release_dir)
+        (release_dir / package_path.name).write_bytes(b"tampered")
+        package_tamper_rejected = False
+        try:
+            verify_release_assets(release_dir)
+        except UpdateError:
+            package_tamper_rejected = True
         return (
             update['version'] == VERSION
             and update['summaries']['uk']
             and update['summaries']['en']
             and hashlib.sha256(staged_path.read_bytes()).digest()
             == hashlib.sha256(package_bytes).digest()
+            and (verified_version, verified_key, verified_package)
+            == (VERSION, test_key_id, package_path.name)
+            and unsigned_rejected
+            and package_tamper_rejected
         ), {
             'version': update['version'],
             'hash_verified': hashlib.sha256(staged_path.read_bytes()).digest()
             == hashlib.sha256(package_bytes).digest(),
             'package': package_path.name,
+            'offline_verification': verified_key,
+            'unsigned_release_rejected': unsigned_rejected,
+            'offline_verifier_rejects_tampered_package': package_tamper_rejected,
         }
 
     safe('GitHub release manifest downloads and verifies update package',
@@ -164,11 +306,12 @@ def run_all(root, tmp):
     def rejects_bad_manifest_and_package_hash():
         package_dir, share = tmp / 'build-invalid', tmp / 'share-invalid'
         build_package(package_dir)
-        publish(package_dir, share)
+        publish_signed(package_dir, share)
         manifest_path = share / 'latest.json'
         manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
         manifest['package'] = '../outside.zip'
         manifest_path.write_text(json.dumps(manifest), encoding='utf-8')
+        sign_existing_manifest(manifest_path)
         traversal_rejected = False
         try:
             get_available_update('3.7.0', manifest_path)
@@ -176,7 +319,7 @@ def run_all(root, tmp):
             traversal_rejected = True
 
         manifest_path.unlink()
-        publish(package_dir, share)
+        publish_signed(package_dir, share)
         update = get_available_update('3.7.0', manifest_path)
         update['sha256'] = '0' * 64
         hash_rejected = False
@@ -223,7 +366,7 @@ def run_all(root, tmp):
         package_dir, share = tmp / 'build-apply', tmp / 'share-apply'
         install_dir = tmp / 'install'
         build_package(package_dir)
-        package_path = Path(publish(package_dir, share))
+        package_path = Path(publish_signed(package_dir, share))
         manifest = json.loads((share / 'latest.json').read_text(encoding='utf-8'))
         install_dir.mkdir()
         for name in PACKAGE_FILES:

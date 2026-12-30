@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 DEBUG = '--debug' in sys.argv
 NAME = 'PrintPlanSolver_DEBUG' if DEBUG else 'PrintPlanSolver'
-RUNTIME_META = ['ortools', 'highspy', 'pulp', 'numpy', 'babel']
+RUNTIME_META = ['ortools', 'highspy', 'pulp', 'numpy', 'babel', 'cryptography']
 RESOURCES = ['settings.json', 'templates', 'input', 'docs', 'locales', 'CHANGELOG.md', 'README_UA.md',
              'LICENSE', 'NOTICE', 'third_party_licenses', '04_run_exe_diagnostic.bat']
 
@@ -45,6 +45,7 @@ def main():
         datas += copy_metadata(pkg)
     datas += collect_data_files('pulp', excludes=['**/tests/**'])
     datas += collect_data_files('babel')
+    datas.append((str(ROOT / 'engine' / 'update_keys.json'), 'engine'))
     for src, dst in datas:
         args += ['--add-data', f'{src}{os.pathsep}{dst}']
     # v3.0.7: OR-Tools CP-SAT — точково: нативні DLL пакета і підмодулі, які імпортуються з .pyd (статичний аналіз
@@ -114,6 +115,8 @@ def main():
     ]
     if not (built / 'PrintPlanSolverUpdater.exe').is_file():
         missing.append('PrintPlanSolverUpdater.exe')
+    if not (built / '_internal' / 'engine' / 'update_keys.json').is_file():
+        missing.append('engine/update_keys.json (trusted update keys)')
     if missing:
         raise SystemExit(f'[ERROR] у збірці бракує: {", ".join(missing)}')
     # v3.0.7: зібраний EXE сам перевіряє розв’язувачі (main_gui --check-solvers); без CP-SAT збірка не приймається
