@@ -1,0 +1,193 @@
+{
+  "locale": "es-419",
+  "name": "Español (Latinoamérica)",
+  "catalog_role": "reference",
+  "fallback": "es",
+  "sheets": {
+    "check": "Verificación",
+    "selfcheck": "Autoverificación"
+  },
+  "common_text": {
+    "Перевірка": "Verificación",
+    "Файл налаштуваннь": "Archivo de configuración",
+    "Самоперевірка результату": "Autoverificación del resultado",
+    "ні": "no",
+    "введіть числа секунд": "ingresa los segundos como números",
+    "6 Ціна типів": "6 Costo de la distribución",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "«Costo de tipos»: «Pareto = sí» solo en filas no dominadas; la fila del resultado principal = el resultado",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Información; ingresa una cantidad si la pieza es necesaria",
+    "А": "A",
+    "Б": "B",
+    "Ціна типів (типи ↔ аркуші)": "Costo de la distribución (distribuciones ↔ hojas)"
+  },
+  "timing_stages": {
+    "selfcheck": "Autoverificación"
+  },
+  "rules": {
+    "rule.selfcheck": "Autoverificación",
+    "rule.tolerance": "Tolerancia de tiraje"
+  },
+  "ui_text": {
+    "Самоперевірка": "Autoverificación",
+    "Перевірити вхідний файл": "Verificar libro de entrada",
+    "Файл налаштувань": "Archivo de configuración",
+    "Зберігати мої налаштування": "Recordar mi configuración",
+    "Відновити налаштування за замовчуванням": "Restablecer configuración predeterminada",
+    "Введіть числа секунд": "Ingresa los valores de tiempo en segundos",
+    "с": "s",
+    "Введіть число": "Ingresa un número",
+    " — ": " — ",
+    " %)": " %)",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Restablecer al 100 % (Ctrl + 0). Usa Ctrl + rueda del mouse para ajustar el zoom.\nLa escala y el tema se guardan cuando «Recordar mis ajustes» está activado.",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "«Costo del tipo de distribución»: límite de tiempo por número de tipos, s",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Ingresa siempre porcentajes: 15 o 15 % significa 15 %; 0,5 significa 0,5 %. Hasta 999 999 999 % (prácticamente sin límite).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Ingresa siempre un porcentaje. 0 prohíbe el defecto; 100 o más permite imprimir hasta 1 ejemplar (una pieza no puede tener cantidad cero).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "La tolerancia se aplica como máximo a N piezas (el programa elige cuáles); todas las demás piezas se imprimen exactamente en la cantidad pedida.\nConsulta las hojas «Reserva de tipos», «Bloqueo de grupos» y «Costo de tipos» para ver sugerencias.",
+    "ні": "no",
+    "введіть числа секунд": "ingresa los segundos como números"
+  },
+  "excel_text": {
+    "Самоперевірка": "Autoverificación",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Esquemas de hoja: las posiciones de las piezas permanecen fijas durante toda la tiraje. #n.º = número de pieza (leyenda a la derecha).",
+    "позиції незмінні протягом тиражу": "las posiciones permanecen fijas durante toda la tiraje"
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Una hoja contiene {L} pistas × {S} posiciones por pista = {POS}. Una pista es una línea en el sentido de alimentación: {SPOS}. Sin foil, la cuadrícula es {PLAIN}; con foil, es {FOILG} (una pista baja por una columna a lo largo del lado más ancho de la hoja). La hoja se alimenta por el borde ancho y no se gira. Cada posición conserva la misma pieza durante toda la tiraje. El esquema y el PDF identifican cada posición y muestran el foil, el relieve, el barniz acuoso/UV, las tintas CMYK/Pantone y los procesos del reverso. Los bordes de las celdas indican qué cara lleva barniz UV; los rellenos de foil muestran el material real (blanco significa sin foil; violeta significa desconocido).",
+    "rule.vd_lacquer": "El barniz acuoso se ingresa en columnas separadas de 1.ª y 2.ª pasada; «+» separa el anverso y el reverso de forma independiente en cada columna. En cada cara, las piezas deben usar el mismo barniz en la 1.ª pasada (o todas omitirlo). Barnices con nombres distintos en la columna de 2.ª pasada nunca pueden compartir hoja. De forma predeterminada, las piezas que requieren 2.ª pasada no pueden mezclarse con las que no la requieren; activar el interruptor permite esa mezcla de presencia/ausencia cuando el barniz de 2.ª pasada con nombre es, por lo demás, el mismo. Los nombres se normalizan en cuanto a mayúsculas, espacios sobrantes y letras cirílicas/latinas de aspecto idéntico.",
+    "rule.max_sheet_types_per_part": "Una pieza puede aparecer como máximo en N tipos de hoja distintos. N = 1 mantiene toda su tiraje en una sola distribución; N = 0 significa sin límite y el valor predeterminado es 2. Este límite se aplica en toda la planificación, la resolución exacta, el análisis de costos, los consejos y las variantes de cálculo. El resumen de piezas muestra el número real y los nombres de los tipos; la autocomprobación independiente verifica el límite. Un límite menor puede aumentar el número de tipos, el sobrante o las infracciones de tolerancia.",
+    "rule.solver_time_limits": "Los límites de tiempo de los solucionadores se configuran en la aplicación o en settings.json. Hay límites distintos para la resolución principal por grupo de compatibilidad, para el asesor por sugerencia, para las variantes de cálculo por grupo, para el refinamiento de cantidades de hojas y para el análisis del costo de tipos por número de tipos candidato. Límites más altos pueden mejorar el resultado, pero tardan más; una búsqueda de cantidades de hojas limitada en el tiempo puede usar toda la asignación. Los valores no válidos o fuera de rango detienen el procesamiento con un error explicativo.",
+    "rule.type_cost": "El análisis del costo de tipos prueba los números totales de tipos desde la cota inferior garantizada hasta dos por encima del resultado. Para cada candidato informa de las hojas netas del mejor plan, con la puesta a punto incluida en el objetivo, y del sobrante. El indicador de Pareto identifica las filas no dominadas simultáneamente en número de tipos, hojas y sobrante. El estado distingue un mínimo demostrado del mejor resultado hallado dentro del límite de tiempo.",
+    "rule.stage_timing": "Cada ejecución registra el tiempo transcurrido y el tiempo de CPU de la lectura de la entrada, la heurística, la resolución exacta, el asesor, el análisis del costo de tipos, las alternativas, el análisis de bloqueos, las variantes, el Excel, el PDF y la autocomprobación. El informe incluye las llamadas al solucionador, los límites de tiempo alcanzados, los óptimos demostrados, el tiempo determinista y su costo aproximado específico de la máquina. Los tiempos no afectan a la planificación. Los escenarios reproducibles equivalentes se calculan una sola vez y se reutilizan."
+  },
+  "template_column_guide": {
+    "FoilColor": [
+      "no (blank means no foil)",
+      "Ingresa solo el material del foil, por ejemplo Silver o Gold. El material se normaliza con el diccionario de la sección 5.",
+      "Unknown colors or extra words are accepted as a separate material with a warning."
+    ],
+    "FoilElement": [
+      "no",
+      "Foil die pattern or element, for example \"__/__\" or \"Leaf\". The die is the material plus the pattern; a blank pattern means the material alone.",
+      "An element without a foil color is an ERROR. Notes or dates in the element trigger a warning."
+    ],
+    "FoilLegacy": [
+      "no",
+      "Legacy format used before version 3.7.0, with material and element in one value (for example, \"Silver __/__\"). Still accepted, but not used in this template.",
+      "Filling this together with the new foil color or element columns in one row is an ERROR."
+    ],
+    "Debossing": [
+      "no",
+      "Debossing process or die name. Blank means none.",
+      "—"
+    ],
+    "FoilMax": [
+      "no",
+      "Maximum positions for this part on one sheet. Integer, decimal rounded down, or a sum such as \"10+10\". Blank or zero means unlimited; applies only to foil parts.",
+      "Invalid text or a negative value is an ERROR. A value for a part without foil is ignored with an informational message."
+    ],
+    "Code": [
+      "no",
+      "Text; leading zeroes are preserved (for example, \"00123456\"). A numeric cell is read as its digits; see section 8 for number-format caveats.",
+      "—"
+    ],
+    "NewItem": [
+      "no",
+      "Text or number. Shown next to the part in the result.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "no",
+      "Part-specific overrun tolerance, in percent. Blank uses the application's global tolerance.",
+      "Negative values, non-numeric text, or values above 999,999,999 are an ERROR."
+    ],
+    "PartTolMinusPct": [
+      "no",
+      "Part-specific underrun tolerance, in percent. Blank uses the application's global tolerance.",
+      "Same as the overrun tolerance."
+    ],
+    "EmbossMax": [
+      "no",
+      "Maximum positions for this part on one sheet (how many embossing dies are available). Integer, decimal rounded down, or a sum such as \"10+10\". Blank or zero means unlimited; applies only to parts with embossing.",
+      "Invalid text or a negative value is an ERROR. A value for a part without embossing is ignored with an informational message."
+    ],
+    "Embossing": [
+      "yes (may be blank)",
+      "Embossing die name. Blank means no embossing.",
+      "—"
+    ]
+  },
+  "template_text": {
+    "ні": "no",
+    "Що писати": "Qué ingresar",
+    "Pantone числом у клітинці": "Pantone ingresado como número",
+    "УФ-лак українською": "Barniz UV ingresado en ucraniano"
+  },
+  "template_values": {
+    "ні": "no"
+  },
+  "gui_text_fragments": {
+    "ні": "no",
+    "». ": "”. ",
+    "» (": "” (",
+    "або ": "or ",
+    " до ": " to ",
+    " с.": " s."
+  },
+  "template_text_fragments": {
+    "допустимий варіант запису": "una forma admitida de ingresar los datos"
+  },
+  "common_patterns": [
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Listo: {0} distribuciones, {1} hojas netas, estado: {2}, autoverificación: {3}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Costo de la distribución: grupo {0}, {1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ]
+  ]
+}

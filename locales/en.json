@@ -1,0 +1,2449 @@
+{
+  "locale": "en",
+  "name": "English",
+  "catalog_role": "reference",
+  "sheets": {
+    "types": "Sheet types",
+    "schemes": "Schemes",
+    "matrix": "Distribution matrix",
+    "summary": "Part summary",
+    "check": "Check",
+    "selfcheck": "Self-check",
+    "variants": "Calculation variants",
+    "problems": "Problems",
+    "parts": "Parts",
+    "rules": "Rules",
+    "reserve": "Type reserve",
+    "blocking": "Group blocking",
+    "price": "Type cost",
+    "alts": "Alternative layouts",
+    "blockers": "Blockers",
+    "timing": "Stage timing",
+    "variant_chart": "Variant chart"
+  },
+  "columns": {
+    "PartName": "Part",
+    "RequiredQty": "Required qty",
+    "Colors": "Front colors",
+    "Lacquer_VD": "Aqueous coating, 1st pass",
+    "Lacquer_VD2": "Aqueous coating, 2nd pass",
+    "Lacquer_UF": "Front UV coating",
+    "Foil": "Foil",
+    "Embossing": "Embossing",
+    "Debossing": "Debossing",
+    "FoilMax": "Foil die positions",
+    "Code": "Code",
+    "NewItem": "New Item number",
+    "FoilColor": "Foil color",
+    "FoilElement": "Foil stamping elements",
+    "PartTolPlusPct": "Part overs tolerance, %",
+    "PartTolMinusPct": "Part unders tolerance, %",
+    "SummaryNo": "#",
+    "SummaryPart": "Part",
+    "SummaryRequiredQty": "Ordered, pcs",
+    "SummaryPrintedQty": "Printed, pcs",
+    "SummaryStatus": "Status",
+    "TypeParts": "Parts on sheet (# name:positions)",
+    "TypeNetSheets": "Net sheets",
+    "EmbossMax": "Embossing die positions"
+  },
+  "parameter_values": {
+    "yes": "Yes",
+    "no": "No",
+    "allow": "Allowed",
+    "forbid": "Forbidden",
+    "emb_same": "Homogeneous sheet only",
+    "emb_one": "One element plus no embossing",
+    "emb_any": "Any mix",
+    "deb_same": "Homogeneous sheet only",
+    "deb_mix": "Combined with parts without Debossing",
+    "fc_one": "Only one element in a flow",
+    "fc_plain": "One element and parts without foil",
+    "fc_mixed": "Different foil elements without plain parts",
+    "fc_any": "Different foil elements plus plain parts",
+    "calc_light": "Light",
+    "calc_medium": "Medium",
+    "calc_heavy": "Heavy",
+    "calc_manual": "Manual"
+  },
+  "rule_text": {
+    "header": "## {label}\nSheet: {sheet}\nInput columns: {columns}\n{description}",
+    "active_settings": "\nActive settings: {settings}",
+    "setting": "{label} = {value}",
+    "setting_separator": "; "
+  },
+  "variant_text": {
+    "не є параметром програми": "not an application parameter",
+    "немає значень для застосування": "no values to apply",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "part-specific tolerance is set in the PartTolPlusPct / PartTolMinusPct input columns",
+    "основний результат": "main plan",
+    "найкращий (Парето)": "best (Pareto)",
+    "без змін": "no changes",
+    "розкладка та сама": "same layout",
+    "краще за всіма показниками": "better on all measures",
+    "гірше за всіма показниками": "worse on all measures",
+    "є порушення допуску — без поступок не застосовувати": "tolerance violations — do not apply without concessions",
+    "допуск: ": "tolerance: ",
+    "точно в кількість: ": "exact quantity: ",
+    "нові пари на аркуші: ": "new pairs on sheet: ",
+    "розділено пар: ": "pairs split: ",
+    "гірший за №": "worse than #",
+    "тип. за +": "layouts for +",
+    " чистих аркушів (": " net sheets (",
+    " аркушів на тип)": " sheets per layout)",
+    "та сама кількість типів, −": "same number of layouts, −",
+    "та сама кількість типів, +": "same number of layouts, +",
+    " чистих аркушів — гірше": " net sheets — worse",
+    "тип. за −": "layouts for −",
+    "−1 типу": "one fewer layout",
+    "без порушень": "without violations",
+    "мінімальне N деталей з допуском без порушень": "the smallest N of parts allowed tolerance without violations",
+    "найменше достатнє N деталей з допуском": "the smallest sufficient N of parts allowed tolerance",
+    "мінімальний допуск угору": "minimum overrun tolerance",
+    "мінімальний допуск униз": "minimum underrun tolerance",
+    "Пошук:": "Search:",
+    "Закуповувати додаткові кліше конгреву": "Allow purchase of additional embossing dies"
+  },
+  "rules": {
+    "rule.sheet_geometry": "Sheet geometry",
+    "rule.sides": "Face and reverse",
+    "rule.colors": "Color count and color names",
+    "rule.cmyk_pantone": "CMYK and Pantone mix on one sheet",
+    "rule.vd_lacquer": "Aqueous coating",
+    "rule.uf_lacquer": "UV coating mixed with non-UV parts",
+    "rule.foil_none_mix": "Foil and plain parts on one sheet",
+    "rule.foil_material_mix": "Different foil materials on one sheet",
+    "rule.foil_cliche_mix": "Foil elements in one flow",
+    "rule.emboss": "Embossing on the sheet",
+    "rule.deboss": "Debossing on the sheet",
+    "rule.partial_sheet": "Partial residual sheet",
+    "rule.stock": "Stock parts",
+    "rule.tolerance": "Print quantity tolerance",
+    "rule.makeready": "Makeready norms",
+    "rule.selfcheck": "Self-check",
+    "rule.variants": "Calculation variants",
+    "rule.foil_positions": "Foil positions per part on a sheet",
+    "rule.foil_die_purchase": "Purchasing foil dies",
+    "rule.foil_flows": "Foil feeds (machine limit)",
+    "rule.sheet_quantity": "Sheet quantity (automatic)",
+    "rule.max_sheet_types_per_part": "Maximum layout types per part",
+    "rule.optimization_order": "Optimization order and solvers",
+    "rule.solver_time_limits": "Solver time limits",
+    "rule.type_reserve_advisor": "Layout reserve and advisor",
+    "rule.group_blocking": "Group blocking",
+    "rule.type_cost": "Layout cost",
+    "rule.layout_pool": "Layout pool",
+    "rule.lower_bound_sheet_types": "Lower bound on layout types",
+    "rule.reproducibility_cache": "Reproducibility and cache",
+    "rule.layout_refinement": "Refining two or three layouts",
+    "rule.calculation_modes": "Calculation modes",
+    "rule.conflicting_switches": "Conflicting switches",
+    "rule.alternative_layouts": "Alternative layouts",
+    "rule.blockers": "What prevents improvement",
+    "rule.part_tolerance": "Part-specific tolerance",
+    "rule.stage_timing": "Stage timing",
+    "rule.input_values": "Quantity, coatings, and empty values",
+    "rule.app_settings_only": "Parameters configured in the app only",
+    "rule.emboss_positions": "Embossing part positions on a sheet",
+    "rule.emboss_die_purchase": "Purchasing embossing dies"
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "A sheet holds {L} flows × {S} positions per flow = {POS}. A flow is a line along the feed direction: {SPOS}. Without foil, the grid is {PLAIN}; with foil, it is {FOILG} (a flow runs down a column along the sheet's wider side). The sheet is fed wide-edge first and is not rotated. Each position keeps the same part throughout the run. The scheme and PDF identify each position and show foil, embossing, aqueous/UV coating, CMYK/Pantone inks, and reverse-side processes. Cell borders indicate which side has UV coating; foil fills show the actual foil material (white means no foil; purple means unknown).",
+    "rule.sides": "In Colors, both aqueous-coating columns, and Lacquer_UF, text before “+” describes the front and text after it describes the reverse. The two aqueous-coating columns specify the first and second passes independently. Foil is not split by side. Ink limits, CMYK/Pantone compatibility, and coating rules are checked separately for each side; reverse-side rules apply only to parts with reverse printing. Makeready uses the larger side's ink count. Results and schemes show both aqueous passes, UV coating, and inks by side. The switch controlling whether reverse-printed parts may mix with front-only parts is on by default.",
+    "rule.colors": "Colors from the input column are combined across the sheet and checked separately for front and reverse. Semicolons are the standard separator; commas are accepted with a warning. CMYK means Cyan, Magenta, Yellow, and Black. Each side may use no more than the configured ink limit and never more than seven inks. A part that alone exceeds the limit cannot be placed. Ink names are normalized for case, spaces, and common Cyrillic/Latin lookalikes. A slash, ampersand, “and,” or its Ukrainian equivalent between names is not treated as a separator and triggers a warning.",
+    "rule.cmyk_pantone": "When allowed, a part using only CMYK inks may share a sheet with a part that uses Pantone inks. When forbidden, they must be printed on separate sheets. The ink-count limit always applies.",
+    "rule.vd_lacquer": "Aqueous coating is entered in separate first-pass and second-pass columns; “+” splits front and reverse independently in each column. On each side, parts must use the same first-pass coating (or all omit it). Different named coatings in the second-pass column can never share a sheet. By default, parts requiring a second pass cannot mix with parts that do not; enabling the switch allows that presence/absence mix when the named second-pass coating is otherwise the same. Names are normalized for case, extra spaces, and common Cyrillic/Latin lookalikes.",
+    "rule.uf_lacquer": "When allowed, UV-coated parts may share a sheet with parts without UV coating. When forbidden, a sheet must contain either one shared UV-coating type or only uncoated parts. Two different UV-coating types may never share a sheet.",
+    "rule.foil_none_mix": "A part is foil-stamped when its Foil color column (or legacy Foil column) is filled. When allowed, foil-stamped and non-foil parts may share a sheet. When forbidden, a sheet must contain either only foil-stamped parts or only parts without foil.",
+    "rule.foil_material_mix": "Foil material is read from Foil color and normalized using the foil-material dictionary; for example, “Silver” and “silver foil” resolve to silver. A value is recognized only when the whole cell names one dictionary material; extra words create a separate, unrecognized material and a warning. Legacy Foil values are normalized by color name, while unknown names remain distinct. Position words do not affect material identity. One foil material is allowed within a single flow. Different flows may use different materials only when this switch is enabled; otherwise the whole sheet is limited to one material. Partly empty foil flows are supported only by the applicable foil-element modes.",
+    "rule.foil_cliche_mix": "A flow is a column running down the sheet's wider side. A foil element is the normalized material plus the Foil stamping elements value; a blank pattern means the element is the material alone. In the legacy Foil format, different position descriptors can define different elements. A flow may never mix foil materials. The four modes control whether a flow may contain one or several foil elements and whether non-foil parts may share it. In the modes requiring a full foil flow, insufficient dies require purchasing more dies or enabling a partial residual sheet; otherwise the part cannot be placed. Legacy switch values are mapped to the corresponding current modes.",
+    "rule.emboss": "A filled Embossing cell identifies an embossing die. “Homogeneous sheet only” requires all parts on a sheet to have the same embossing element or all to have none. “One element plus no embossing” allows one element together with unembossed parts. “Any mix” allows different elements and unembossed parts. Older EmbossNoneMix settings are converted to the equivalent current mode with a notice.",
+    "rule.deboss": "The Debossing column identifies the debossing process. In the default homogeneous mode, a sheet contains either one shared Debossing value or only parts without Debossing. The mixed mode permits one Debossing value together with parts without it. Different Debossing values can never share a sheet.",
+    "rule.foil_positions": "Foil die positions is the maximum number of positions for this part on one sheet type. Values such as “10+10” are added; fractional values are rounded down. Blank or zero after rounding means unlimited, with a notice for a positive fraction that rounds to zero. The limit is ignored for parts without foil.",
+    "rule.foil_die_purchase": "When purchasing additional foil dies is disabled (the default), the Foil die positions input limits how many positions of a part may appear on one sheet type. When enabled, that limit is lifted; the part summary reports the maximum positions and additional dies to purchase. The input limit applies only to parts with a Foil color (or legacy Foil) value.",
+    "rule.partial_sheet": "By default, every sheet position must contain a part. If a foil-die limit leaves positions unfilled, compatible parts may fill them under the tolerance and stock rules. When partial residual sheets are allowed, the exact CP-SAT model may leave positions empty on at most one sheet type per compatibility group, and only when needed to reduce the number of types or avoid tolerance violations; empty positions are minimized. The heuristic uses partial sheets only when a part otherwise cannot be placed. Empty positions are marked in schemes and counted in the sheet-types report. Backup PuLP/HiGHS/CBC solvers do not build partial sheets.",
+    "rule.stock": "When stock mode is enabled, selected parts may be printed above their order quantity without an upper tolerance limit; the excess is stock and does not consume the shared allowance for parts printed within tolerance. Underproduction still counts against that allowance. Stock parts can help fill a sheet when another part cannot fill it alone. Selected names missing from the input are ignored with a notice.",
+    "rule.foil_flows": "The number of foil flows cannot exceed the layout's {L} flows or the machine's {MF} foil-station limit. The effective limit for this run is {FF}. Users cannot change this machine constant. Schemes, legends, and PDFs support any configured flow count.",
+    "rule.tolerance": "Over- and under-run tolerances are always percentages. A part may be outside tolerance only when it is among the at most N parts allowed to use tolerance; all other parts must match the ordered quantity exactly. The solver chooses which parts use the allowance. Tolerance is checked on net sheets, no part may have a zero output, and violations are reported with their cause. The part summary marks exact quantities as OK and parts using tolerance separately.",
+    "rule.sheet_quantity": "The program selects the print quantity for each sheet type automatically. A type's quantity cannot be lower than the configured minimum number of net sheets.",
+    "rule.max_sheet_types_per_part": "A part may appear on no more than N different sheet types. N = 1 keeps its entire run on one layout; N = 0 means unlimited, and the default is 2. This limit applies throughout planning, exact solving, cost analysis, advice, and calculation variants. The part summary shows the actual number and names of types; the independent self-check verifies the limit. A lower limit may increase the number of types, overrun, or tolerance violations.",
+    "rule.makeready": "Makeready is calculated as a percentage of a sheet type's net sheets using templates/makeready_norms.xlsx. The applicable range is selected by the sheet quantity; the machine group is the smallest supported ink count that is at least the sheet's ink count, and the highest active norm in that group is used. Missing machine norms produce a warning. The exact CP-SAT model minimizes net sheets together with makeready, but the delivered Excel, schemes, and PDF report net sheets only.",
+    "rule.optimization_order": "The same priority order is used by the exact model, layout pool, refinement, and final plan: never violate hard compatibility or machine rules; first minimize parts outside tolerance and the size of each deviation; then minimize parts exceeding the shared N allowance; then minimize sheet types; with partial sheets enabled, minimize empty positions; then minimize the number of parts using tolerance, total net sheets plus makeready, and finally the spread of print quantities. N is shared across the entire order, so the solver evaluates combinations across compatibility groups rather than spending the allowance in processing order. The heuristic runs first, then compatible parts are solved group by group. Solvers are tried in order: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, then the heuristic. CP-SAT supports arbitrary sheet quantities and can prove a global minimum; backup solvers use candidate quantities. If a time limit prevents proving the minimum, the exact solver also tests whether one fewer type is feasible. The result is accepted only when it improves on the heuristic, then duplicate layouts and quantities are refined and the output is independently checked.",
+    "rule.solver_time_limits": "Solver time limits are configured in the app or settings.json. Separate limits apply to the main solve per compatibility group, the advisor per suggestion, calculation variants per group, sheet-quantity refinement, and type-cost analysis per candidate type count. Higher limits may improve the result but take longer; a time-limited sheet-quantity search can use the full allowance. Invalid or out-of-range values stop processing with an explanatory error.",
+    "rule.type_reserve_advisor": "The Type reserve report shows each compatibility group's parts, quantities, heuristic and final type counts, guaranteed lower bound, proven minimum, reserve, and advisor suggestions. Suggestions test the smallest individual tolerance concessions or switch changes that could remove a type, then are checked in Calculation variants. CP-SAT uses a deterministic time limit when available; results distinguish found, proven impossible, and not established within the limit. Phase B target, lower-bound, and gap diagnostics are reported when available.",
+    "rule.group_blocking": "The Group blocking report explains which rule prevents each pair of compatibility groups from sharing a sheet—for example, ink limits, CMYK/Pantone, coating, foil, or embossing—and whether a switch could remove the conflict.",
+    "rule.type_cost": "Type cost analysis tests total type counts from the guaranteed lower bound through two above the result. For each candidate it reports net sheets for the best plan, including makeready in the objective, and overrun. The Pareto flag identifies rows not dominated simultaneously on type count, sheets, and overrun. Status distinguishes a proven minimum from the best result found within the time limit.",
+    "rule.layout_pool": "Feasible layouts found by the heuristic, exact solver, cache, or generation are collected in a pool. A separate CP-SAT model selects a combination of pooled layouts and print quantities using the same tolerance, shared-N, per-part type, and makeready rules. The pool result is accepted only if it improves the current plan; its size is shown in the Type reserve report.",
+    "rule.lower_bound_sheet_types": "The guaranteed lower bound for a compatibility group is the maximum of its largest pairwise-incompatible subset, the minimum types needed to fit all parts, and the minimum types required by foil-flow limits. The Type reserve report explains which constraint determines the bound. The exact model then attempts to prove that fewer types are impossible.",
+    "rule.reproducibility_cache": "With reproducible mode enabled, the same input, settings, and solver versions produce the same result across computers; a slower computer may take longer. An optional real-time safety cap can stop a run and is recorded in Stage timing. The solution cache can reuse valid layouts from earlier runs, so disable it on both computers when comparing results. Output files are published only after self-check; cancelling a run removes only that run's files.",
+    "rule.layout_refinement": "After exact solving and pool selection, local refinement fixes most layouts and re-solves parts on selected groups of two or three layouts. It accepts a change only when the full objective improves, and repeats until the refinement limit is reached. Refinement can improve a plan but does not prove the minimum number of types. Progress and gains are shown in the Type reserve report.",
+    "rule.calculation_modes": "Light, Medium, and Heavy modes set solver time limits, CP-SAT workers, refinement effort, alternatives, and switch-pair tests; Manual mode leaves these settings to the user. The selected mode is independent of the computer's core count. In reproducible mode, the same mode yields the same result, although a slower computer may take longer. A mode recommendation is available in Solver and time settings.",
+    "rule.conflicting_switches": "The app disables or warns about settings that conflict with other choices. For example, forbidding foil/plain mixing makes modes that require plain parts in a foil flow unavailable. A tolerance-part limit of zero disables tolerance fields; zero over- and under-tolerance disables the N limit; requesting no alternatives disables their sheet-count allowance. Legacy conflicting settings are corrected with a notice.",
+    "rule.alternative_layouts": "For the largest eligible groups, the solver can find additional plans with the same number of types, no violations, and total sheets (including makeready) within the configured percentage of the main plan. Each alternative differs by at least one pair of parts sharing a sheet. Alternatives undergo the same independent feasibility checks as the primary plan.",
+    "rule.blockers": "For groups above their lower bound, the advisor tests each part by removing its upper-tolerance limit and by removing the part, using short exact solves. It reports whether this proves a one-type reduction possible, proves it impossible, or cannot establish either within the time limit. CP-SAT may identify a core set of parts responsible for infeasibility and avoid redundant checks. A separate report lists rule changes that could remove a type; unproven results are never presented as impossible.",
+    "rule.part_tolerance": "Optional PartTolPlusPct and PartTolMinusPct columns set an individual part's over- and under-run tolerances as percentages (for example, 15 means 15%). Blank cells use the global tolerance. The shared limit on the number of parts using tolerance applies to these parts too.",
+    "rule.stage_timing": "Each run records elapsed and CPU time for input reading, heuristic, exact solving, advisor, type-cost analysis, alternatives, blocker analysis, variants, Excel, PDF, and self-check. The report includes solver calls, time-limit hits, proven optima, deterministic time, and its approximate machine-specific cost. Timings do not affect planning. Equivalent reproducible scenarios are computed once and reused.",
+    "rule.selfcheck": "After planning, the app independently validates the workbook, schemes, and PDF. Checks cover tolerances and shared N, quantities and makeready, inks and coatings by side, foil and embossing, sheet capacities, groups, reserves, duplicate layouts, input-file integrity, variants and advisor results, part type limits, and report consistency. Results appear on the Self-check sheet; any failed check marks the overall status as an error.",
+    "rule.variants": "Calculation variants compare the main plan with standard settings, a heuristic-only plan, individual parameter changes, switch combinations, tolerance settings, minimum sheet quantities, and selected combinations. Settings that cannot affect the order are reported without recalculation. Binary searches can find the smallest N or tolerance that removes violations or one type. The report shows changes, net-sheet differences, whether the minimum is proven, recommendations, and Pareto quality; the chart plots types against net sheets. Scenarios may run in parallel, and a selected variant can be applied in the app.",
+    "rule.input_values": "Part names must be unique; duplicate names are an input error and should be combined. Quantities must be whole numbers greater than or equal to zero; zero-quantity rows are skipped. Blank cells and a dash mean no value. Negative quantities, tolerances, and minimum sheet counts are not allowed. Spaces in numbers such as “10 000” are ignored. Formulas are not recalculated, codes retain leading zeroes, and the input workbook is never modified; results are written to a new file.",
+    "rule.app_settings_only": "All planning settings are configured in the app and saved in settings.json. A Parameters sheet in the input workbook is unnecessary and ignored with a notice. The input sheet name, header row, and column names are configured in settings.json. If the workbook has no Parts sheet and contains only one sheet, that sheet is used. Use the input-template command for a workbook with supported values and explanations.",
+    "rule.emboss_positions": "Embossing die positions is the maximum number of positions for this part on one sheet type (how many embossing dies are available). The format is the same as for Foil die positions: “10+10” = 20; fractional values are rounded down; blank or zero means unlimited. It applies only to parts with an Embossing value. For a part with both foil and embossing, the smaller of the two limits applies.",
+    "rule.emboss_die_purchase": "When purchasing additional embossing dies is disabled (the default), the Embossing die positions input limits how many positions of a part may appear on one sheet type. When enabled, that limit is lifted; the part summary reports the input embossing dies and the embossing dies to purchase (= max positions on one layout − input embossing dies). Purchasing embossing dies does not lift the foil-die limit, and vice versa."
+  },
+  "ui": {
+    "language": "Language",
+    "theme": "Theme",
+    "scale": "Interface scale"
+  },
+  "ui_text": {
+    "Результат не пройшов самоперевірку:": "The result failed the self-check:",
+    "Результат не пройшов самоперевірку": "The result failed the self-check",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Do not send it to print — see the “Self-check” sheet",
+    "Калькулятор розкладки\nверсія 3.8.0": "Print planning calculator\nVersion 3.8.0",
+    "Калькулятор розкладки • Print Plan Solver 3.8.0": "Print planning calculator • Print Plan Solver 3.8.0",
+    "Перевірити оновлення": "Check for updates",
+    "Перевірка оновлень": "Check for updates",
+    "Доступне оновлення": "Update available",
+    "Автооновлення": "Automatic updates",
+    "У вас установлена актуальна версія.": "You have the latest version.",
+    "Автооновлення доступне у portable EXE-збірці.": "Automatic updates are available in the portable EXE build.",
+    "Доступна нова версія програми.": "A new version is available.",
+    "Поточна версія:": "Current version:",
+    "Зміни:": "Changes:",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Download and install the update now? The app will restart; settings, templates, input/output data, and logs will be preserved.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Wait for the calculation to finish before installing the update.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Installation is available only in the Windows portable EXE build.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Could not determine the application EXE to restart.",
+    "Потрібно повторно розпакувати повний пакет програми.": "You need to extract the complete application package again.",
+    "Масштаб інтерфейсу": "Interface scale",
+    "Зменшити масштаб (Ctrl + −)": "Zoom out (Ctrl + −)",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Reset to 100% (Ctrl + 0). Use Ctrl + mouse wheel to zoom.\nScale and theme are saved when “Remember my settings” is enabled.",
+    "Збільшити масштаб (Ctrl + +)": "Zoom in (Ctrl + +)",
+    "Тема": "Theme",
+    "Мова": "Language",
+    "Як у системі": "System",
+    "Світла": "Light",
+    "Темна": "Dark",
+    "Розрахунок": "Calculation",
+    "Параметри": "Parameters",
+    "Що змінено": "What's new",
+    "Калькулятор розкладки": "Print planning calculator",
+    "версія": "Version",
+    "Вхідний Excel": "Input workbook",
+    "Файл норм приладки": "Makeready norms file",
+    "Папка результату": "Output folder",
+    "Вибрати": "Browse",
+    "Побудувати план друку": "Build print plan",
+    "Скасувати розрахунок": "Cancel calculation",
+    "Зупинка…": "Stopping…",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Stops the calculation at any stage. Partially written files from this run are removed.",
+    "Підсумок останнього розрахунку": "Latest calculation summary",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "The number of layouts, violations, and best alternatives will appear here after calculation.",
+    "Перевірити вхідний файл": "Check input workbook",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Quick check without running a calculation: duplicate names, empty quantities, suspicious coatings or foil, and too many colors.",
+    "Застосувати варіант…": "Apply alternative…",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Select a row from the “Calculation variants” sheet to copy its settings to the Parameters tab.",
+    "Порівняти результати…": "Compare results…",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Select two PrintPlan_*.xlsx files to compare layout types, quantities, and part placement.",
+    "Шаблон вхідного файлу…": "Input template…",
+    "Опис умов обробки": "Processing rules",
+    "Відкрити результат": "Open result",
+    "Відкрити PDF схем": "Open scheme PDF",
+    "Відкрити output": "Open output folder",
+    "Відкрити logs": "Open logs",
+    "Файл налаштувань": "Settings file",
+    "Журнал": "Log",
+    "Аркуш": "Sheet",
+    "Фарби і лаки": "Inks and coatings",
+    "Фольга і тиснення": "Foil and embossing",
+    "Тираж, допуск, приладка": "Quantity, tolerance, makeready",
+    "Розв’язувач і час": "Solver and time",
+    "Режим розрахунку": "Calculation mode",
+    "Орієнтовно": "Estimate",
+    "Легкий": "Light",
+    "Середній": "Medium",
+    "Важкий": "Heavy",
+    "Ручний": "Manual",
+    "Так": "Yes",
+    "Ні": "No",
+    "Скасувати": "Cancel",
+    "Дозволено": "Allowed",
+    "Заборонено": "Forbidden",
+    "Тільки однорідний аркуш": "Homogeneous sheet only",
+    "Один елемент + без конгреву": "One element plus no embossing",
+    "Будь-який мікс": "Any mix",
+    "Разом із деталями без Debossing": "May be mixed with parts without debossing",
+    "У стовпці лише один елемент": "One foil element per lane",
+    "Один елемент і деталі без фольги": "One foil element plus parts without foil",
+    "Різні елементи фольги, крім деталей без фольги": "Different foil elements; no parts without foil",
+    "Різні елементи фольги + елементи без фольги": "Different foil elements plus parts without foil",
+    "Зберігати мої налаштування": "Remember my settings",
+    "Відновити налаштування за замовчуванням": "Restore default settings",
+    "Очистити кеш розв’язків": "Clear solver cache",
+    "Стандартні ліміти": "Default limits",
+    "Оновити перелік з вхідного файла": "Refresh list from input workbook",
+    "Закрити": "Close",
+    "Застосувати вибраний": "Apply selected",
+    "№": "#",
+    "Сценарій": "Scenario",
+    "Типів": "Layouts",
+    "Чистих аркушів": "Net sheets",
+    "Порушень": "Violations",
+    "Оцінка": "Score",
+    "Що буде застосовано": "Changes to apply",
+    "Рівень": "Level",
+    "Рядок": "Row",
+    "Деталь": "Part",
+    "Повідомлення": "Message",
+    "Що зробити": "Action",
+    "Поточний результат": "Current result",
+    "Основний результат": "Main result",
+    "Потоків на аркуші (довга сторона)": "Lanes per sheet (long side)",
+    "Деталей у потоці (коротка сторона)": "Parts per lane (short side)",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Maximum inks per sheet (excluding aqueous coating; max 7)",
+    "Мінімум чистих аркушів одного типу": "Minimum net sheets per layout type",
+    "Мікс CMYK і Pantone на одному аркуші": "Mix CMYK and Pantone on one sheet",
+    "Мікс УФ-лаку з деталями без УФ": "Mix UV-coated parts with parts without UV",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Mix front-and-back parts with front-only parts",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Mix parts with and without a second-pass aqueous coating",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Second-pass aqueous coating. Forbidden (default): every part on a sheet must use the same second-pass coating or none. Allowed: only some parts may require the second pass, but two different second-pass coatings remain incompatible.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "In Colors, both aqueous-coating columns, and Lacquer_UF, text after “+” describes the reverse side. Allowed by default: reverse-printed parts may share a sheet with front-only parts.",
+    "Debossing на аркуші": "Debossing on a sheet",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Mix foil-stamped and non-foil parts on a sheet",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Different foil materials (silver + gold) on one sheet",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Foil elements (dies) in one lane (column)",
+    "Конгрев на аркуші": "Embossing on a sheet",
+    "Допуск угору, %": "Overs tolerance, %",
+    "Допуск униз, %": "Unders tolerance, %",
+    "Допуск діє не більше ніж для N деталей": "Apply tolerance to at most N parts",
+    "Враховувати норми приладки": "Use makeready norms",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Maximum layout types per part (0 = unlimited)",
+    "Закуповувати додаткові кліше тиснення фольгою": "Allow purchase of additional foil dies",
+    "Неповний залишковий аркуш (порожні позиції)": "Partial residual sheet (empty positions)",
+    "Деталі на склад: без ліміту допуску вгору": "Stock parts: no overs-tolerance limit",
+    "Деталі на склад (перелік)": "Stock parts (list)",
+    "Варіанти: паралельних процесів (0 = авто)": "Variants: parallel processes (0 = automatic)",
+    "Варіанти: пар перемикачів, не більше": "Variants: maximum switch pairs",
+    "Альтернативних розкладок (на групу)": "Alternative layouts per group",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatives: maximum additional sheets, %",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "CP-SAT workers (fixed in deterministic mode)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Main calculation: time limit per part group, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "“Remove a layout type” advisor: time limit per option, s",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Calculation variants: time limit per group, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Variants: refine sheet counts after minimizing layout types, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Layout type cost”: time limit per layout count, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Refine 2–3 layout types: time limit per group, s (0 = off)",
+    "«Що заважає»: ліміт на одну перевірку, с": "“What prevents this?”: time limit per check, s",
+    "Відтворюваний результат (детермінований режим)": "Reproducible result (deterministic mode)",
+    "Кеш розв’язків": "Solver cache",
+    "Пул розкладок і головна модель вибору": "Layout pool and master selection model",
+    "Аналіз «Що заважає»": "“What prevents this?” analysis",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Low-end PC (up to 4 cores, 8 GB RAM): shorter limits and 4 workers. Variants still run in parallel. The layout pool and refinement are enabled, so the number of layout types is usually the same as in Medium; the sheet count may be slightly higher.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Typical office PC (4–8 cores): balanced settings. Default.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "High-performance PC (8+ cores, 16+ GB): longer limits, 16 workers, more refinement, 3 alternatives, and more switch pairs for better results and more options; calculations take several times longer.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Set all limits and counts manually (the fields below become editable).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Light / Medium / Heavy presets set the time limits, CP-SAT workers, alternatives, and switch pairs (fields below are read-only). In Manual mode, edit the fields below.\nThe mode is independent of CPU core count, so the same mode gives the same result on any PC; slower PCs take longer. The core-based recommendation is shown on the right.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Time limits for exact solvers. A higher limit may improve the result (fewer sheets to issue),\nbut takes longer. The layout-type count is usually proven within seconds.",
+    "Ядер процесора: ": "CPU cores: ",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Stock parts (check the parts from the input workbook):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Select stock parts that may be printed above the ordered quantity without an overs-tolerance limit (the excess goes to stock). Applies when “Stock parts” is set to Yes.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Search for the minimum N and minimum overs/unders tolerance that remove violations or a layout type.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "In the input workbook, “+” in Colors / aqueous coating 1st pass / aqueous coating 2nd pass / Lacquer_UF separates front (before “+”) and back (after “+”).\nInk limits, CMYK/Pantone, each aqueous-coating pass, and UV coating are checked separately for each side.",
+    "Різні кольори в одному потоці — заборонено.": "Different foil colours in the same lane are not allowed.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Yes (default): the same input and settings produce the same result on any PC, using a fixed number of CP-SAT workers and deterministic time limits. No: faster on multi-core PCs, but results may vary slightly between runs.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Default: No (v3.6.3). Results depend only on the input workbook and settings. Yes: the best layouts are stored in the cache folder beside the app and used as a starting point for the next calculation of the same order (even after settings change, if the layout remains valid).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Yes: all layouts found by the heuristic, exact model, cache, single-part runs, and pairs are pooled; a separate model selects the best combination of layout types and quantities.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Yes: add a “Blockers” sheet showing which part or rule prevents removing a layout type.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "From 1 to 7. A sheet cannot contain more than 7 inks (aqueous coating has a separate section).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Always enter percentages: 15 or 15% means 15%; 0.5 means 0.5%. Up to 999,999,999% (effectively unlimited).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Always enter a percentage. 0 disallows unders; 100 or more allows printing down to 1 copy (a part cannot have a quantity of zero).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Tolerance applies to at most N parts (the program chooses which); all other parts are printed at the exact ordered quantity.\nSee “Type reserve”, “Group blocking”, and “Type cost” sheets for suggestions.",
+    "Від 1 до 7": "From 1 to 7",
+    "Введіть числа секунд": "Enter time values in seconds",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Arrange parts on sheets. The input workbook is not modified; results are saved to a separate file.",
+    "Наприклад": "For example",
+    "0 = без обмеження": "0 = unlimited",
+    "«Варіанти розрахунку»:": "“Calculation variants”:",
+    "Варіанти: пошук мінімального N / допуску": "Variants: search for minimum N / tolerance",
+    "с": "s",
+    "Print Plan Solver 3.8.0. Повний журнал змін — файл CHANGELOG.md.": "Print Plan Solver 3.8.0. See CHANGELOG.md for the full release history.",
+    "наприклад 15 або 0,5": "for example, 15 or 0.5",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Yes: selected stock parts may be printed above the ordered quantity without an overs-tolerance limit; the excess goes to stock and does not count toward N.\nNo (default): normal tolerance applies to all other parts.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "No (default): the “Foil die positions” column limits the number of positions a part may occupy on a sheet to the number of dies.\nYes disables this limit and allows additional dies to be purchased; the number to buy appears in the “Foil dies to purchase” column on the “Part summary” sheet.\nThis column applies only to parts with foil (the “Foil color” or legacy Foil column).",
+    "Неактивне: «Альтернативних розкладок» = 0": "Unavailable: “Alternative layouts” is set to 0",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "An alternative may use up to this percentage more sheets (including makeready) than the main result.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "In the input workbook, “+” in Colors, the first- and second-pass aqueous-coating columns, and Lacquer_UF separates the front (before “+”) from the back (after “+”).\nEach aqueous-coating pass, the ink limit, CMYK/Pantone, and UV coating are checked separately for each side.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Enabled: your settings, time limits, scale, and theme are saved in user_settings.json and take precedence over defaults (settings.json) next time.\nDisabled: the app starts with default settings each time.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Restores all fields to their default values (settings.json). Confirmation is required.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Deletes saved layouts from the cache folder. The next calculation starts from scratch.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Creates an input workbook template with examples of valid values in each column, plus a conditions guide (.md), in the selected folder. These files can be given to an AI to convert managers’ spreadsheets to the calculator format.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Opens the app folder and selects the settings file (user_settings.json or settings.json) so you can share it with another user to compare results.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "The “Foil color” column (or legacy Foil column). SHEET level: Allowed lets foil and non-foil parts share a sheet; Forbidden requires the sheet to contain either only foil parts or only non-foil parts.\nWhether non-foil parts may share a lane is controlled by “Foil elements in one lane”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Foil material comes from the “Foil color” column and is normalized using the material dictionary (for example, Silver). A lane always uses one material.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "A lane is a column along the sheet’s longer side. Different foil colors can never share a lane.\n“One foil element per lane” allows only the same element.\n“One foil element plus parts without foil” allows one element and non-foil parts.\n“Different foil elements; no parts without foil” allows different elements but no non-foil parts.\n“Different foil elements plus parts without foil” (default) allows all of them together.\nIf there are not enough dies to fill a lane (the first and third modes), purchase more dies or allow a partial sheet.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Allows parts using only CMYK inks to share a sheet with Pantone parts.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "The Lacquer_UF column. Two different UV coatings can never be used on the same sheet.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "The Embossing column. Homogeneous: all parts use the same die or none do. One element plus no embossing: one die may be combined with parts without embossing. Any mix (default): different dies and parts without embossing may share a sheet.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "The Debossing column. Homogeneous (default): all parts use the same Debossing value or none do. The mixed mode allows one Debossing value together with parts without Debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Makeready norms from the norms workbook: a percentage of the layout quantity, based on the quantity increment and number of colors.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Overs/unders tolerance applies to at most this many parts in the order. All other parts are printed at exactly the ordered quantity. The app chooses which parts receive the tolerance.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "The maximum number of different layout types (T1, T2, …) on which the same part may appear. 1 means each part appears on one layout type; 0 means unlimited; the default is 2. This constraint applies to the heuristic, exact model, variants, and self-check (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "For a RESIDUAL sheet only: use when a part cannot fill a sheet by itself (for example, because it has only two foil dies) and a full sheet would require an extra layout type or violate tolerance.\nYes allows one partial layout type per compatible part group; empty positions are minimized (shown as “○ empty position” in the scheme).\nNo (default): compatible parts fill the remaining positions under the tolerance rules (N parts with tolerance and “Stock parts”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "“Partial residual sheet” applies only to a leftover part that cannot fill a sheet by itself (see the field tooltip).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "“Maximum layout types per part” limits how many different layout types may contain the same part (0 means unlimited).",
+    "Тьмяне": "Unavailable",
+    "Потік = стовпець": "A lane is a column",
+    "Наприклад 15 або 0,5": "For example, 15 or 0.5",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Stop the calculation? This run's result will not be saved.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "This result has no variants (the calculation was run without variants).",
+    "Виберіть рядок.": "Select a row.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Select exactly two files (Ctrl+click).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Check the input data. See the logs and report for details.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "The PDF has not been created yet. Run a calculation first.",
+    "Не вдалося записати user_settings.json": "Could not save user_settings.json",
+    "Файл не знайдено: ": "File not found: ",
+    "Вибір файла": "Select a file",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Choose where to save the input template and conditions guide",
+    "Файл результату": "Result workbook",
+    "Виберіть ДВА файли результату": "Select TWO result workbooks",
+    "Шаблон вхідного файлу": "Input template",
+    "PDF схем": "Scheme PDF",
+    "Самоперевірка": "Self-check",
+    "Обробку зупинено": "Processing stopped",
+    "Мої налаштування": "My settings",
+    "Зберегти settings.json": "Save settings.json",
+    "Перевірка вхідного файла": "Input workbook check",
+    "Калькулятор прочитав": "The calculator parsed",
+    "Відновлено налаштування за замовчуванням.": "Default settings restored.",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Stock parts” is Yes, but no parts are selected (see the “Quantity, tolerance, makeready” tab).",
+    "Мої налаштування збережено (user_settings.json).": "My settings saved (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "Remember my settings is off; defaults will be used next time.",
+    "Зупинка розрахунку…": "Stopping calculation…",
+    "Скасовано користувачем.": "Cancelled by user.",
+    "Розрахунок скасовано": "Calculation cancelled",
+    "Результат: ": "Result: ",
+    "Метод: ": "Method: ",
+    "Порівняння: ": "Comparison: ",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Restore all parameters, time limits, and data structure to their default values?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Select an existing Excel workbook (not a temporary ~$… file).",
+    "Виберіть папку результату.": "Select an output folder.",
+    "Застосуйте параметри варіанта": "Apply the alternative settings",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "The settings have been applied on the Parameters tab.\nRun “Build print plan” to generate a complete result with these settings.",
+    "Файл: ": "File: ",
+    "Порівняти результати": "Compare results",
+    "Правила останнього запуску": "Rules for the latest run",
+    "Правила для вибраного файла і поточних параметрів": "Rules for the selected workbook and current settings",
+    "Розрахунок триває": "Calculation in progress",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "The calculation is still running. Cancel it and exit the application?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "The current settings differ from the defaults (settings.json).\n\nSave them to user_settings.json and show that file? “Remember my settings” will be enabled.\nNo — show the default settings.json (it does NOT match the current settings).",
+    "Створено два файли:\n": "Two files were created:\n",
+    "\nПапка: ": "\nFolder: ",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nGive both files to the AI: the template shows the format, and the guide explains the rules.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json was not found; default settings were applied. Save them with the “Save settings.json” button.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: empty column header for ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: two columns have the same header",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: the parts sheet name (sheets → parts) cannot be empty",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row must be an integer greater than or equal to 1",
+    "Не заповнено: ": "Required values are missing: ",
+    "Введіть число": "Enter a number",
+    "неможливе за поточних параметрів — ": "is not possible with the current settings — ",
+    "вибрано: ": "selected: ",
+    " (не діє: «Деталі на склад» = Ні)": " (inactive: “Stock parts” = No)",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministic time units (≈ seconds on an 8-core PC; longer on a slower PC)",
+    "до ~": "up to ~",
+    " на кожну групу деталей + доуточнення ": " per part group + refinement ",
+    "; варіанти — до ~": "; variants — up to ~",
+    " на групу у сценарії": " per group in each scenario",
+    "Типів аркушів: ": "Layout types: ",
+    " (нижня межа ": " (lower bound ",
+    "; мінімум доведено: ": "; minimum proven: ",
+    ") · чистих аркушів: ": ") · net sheets: ",
+    " · порушень: ": " · violations: ",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Best violation-free alternatives (see the “Calculation variants” sheet):",
+    " типів, ": " layouts, ",
+    " чистих аркушів": " net sheets",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "To apply an alternative’s settings, use “Apply alternative…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "No violation-free alternatives better than the main result were found.",
+    "Час: ": "Timing: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · CP-SAT calls: ",
+    ", ліміт вичерпано: ": ", time limit reached: ",
+    "Увага: ": "Warning: ",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " solver calls stopped at the wall-clock limit rather than the deterministic limit; this part of the result may differ on another PC (see the “Stage timing” sheet). For CP-SAT, set settings.json → solver → det_wall_cap_sec = 0; for the PuLP/HiGHS/CBC fallback (without CP-SAT), increase the advisor time limit.",
+    "Закуповувати додаткові кліше конгреву": "Allow purchase of additional embossing dies",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "No (default): the “Embossing die positions” column limits the number of positions a part may occupy on a sheet to the number of embossing dies.\nYes disables this limit and allows additional dies to be purchased; the number to buy appears in the “Embossing dies to purchase” column on the “Part summary” sheet.\nThis column applies only to parts with embossing (Embossing)."
+  },
+  "ui_text_fragments": {
+    "Вхідний файл не знайдено: ": "Input workbook not found: ",
+    "Перевірка вхідного файла: ": "Input workbook check: ",
+    "Результат: ": "Result: ",
+    "Метод: ": "Method: ",
+    "Помилка: ": "Error: ",
+    "Звіт: ": "Report: ",
+    "Самоперевірка: ПОМИЛКА (": "Self-check: ERROR (",
+    ") — див. лист «Самоперевірка»": ") — see the “Self-check” sheet",
+    "Самоперевірка OK (": "Self-check OK (",
+    "Статус: ": "Status: ",
+    " · самоперевірка OK (": " · self-check OK (",
+    "Готово: ": "Done: ",
+    " типів, чистих ": " layouts, net ",
+    " аркушів, статус: ": " sheets, status: ",
+    ", самоперевірка: ": ", self-check: ",
+    "Шаблон вхідного файлу: помилка — ": "Input template failed: ",
+    "Шаблон вхідного файлу: ": "Input template: ",
+    "Опис умов: ": "Conditions guide: ",
+    "Кеш розв’язків очищено (файлів: ": "Solver cache cleared (files: ",
+    "вибрано: ": "selected: ",
+    " (не діє: ": " (inactive: "
+  },
+  "gui_text_fragments": {
+    "Ядер процесора: ": "CPU cores: ",
+    " — рекомендовано: «": " — recommended: “",
+    "». ": "”. ",
+    "Легкий": "Light",
+    "Середній": "Medium",
+    "Важкий": "Heavy",
+    "Ручний": "Manual",
+    "Задає режим «": "Set by mode “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). To change it, select “Manual”.",
+    "стандартно ": "default ",
+    "наприклад ": "for example ",
+    "або ": "or ",
+    "до ~": "up to ~",
+    " с на кожну групу деталей + доуточнення ": " s per part group + refinement ",
+    "; варіанти — до ~": "; variants — up to ~",
+    " на групу у сценарії": " per group in each scenario",
+    "Від ": "From ",
+    " до ": " to ",
+    " секунд. Стандартно ": " seconds. Default ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (not in the input workbook)",
+    "«Деталі на склад» = Ні": "“Stock parts” = No",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Machine constant (settings.json → machine): maximum foil flows (inserts) = ",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Typical office PC (4–8 cores): balanced settings. Default.",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Low-end PC (up to 4 cores, 8 GB RAM): shorter limits and 4 workers. Variants still run in parallel. The layout pool and refinement are enabled, so the number of layout types is usually the same as in Medium; the sheet count may be slightly higher.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "High-performance PC (8+ cores, 16+ GB): longer limits, 16 workers, more refinement, 3 alternatives, and more switch pairs for better results and more options; calculations take several times longer.",
+    "Типів аркушів: ": "Layout types: ",
+    " (нижня межа ": " (lower bound ",
+    "мінімум доведено: ": "minimum proven: ",
+    "так": "yes",
+    "ні": "no",
+    "чистих аркушів: ": "net sheets: ",
+    "порушень: ": "violations: ",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Best violation-free alternatives (see the “Calculation variants” sheet):",
+    " типів, ": " layouts, ",
+    " чистих аркушів": " net sheets",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "To apply an alternative’s settings, use “Apply alternative…”.",
+    "Час: ": "Timing: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · CP-SAT calls: ",
+    ", ліміт вичерпано: ": ", time limit reached: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Could not check the update share:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Could not prepare the update:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Could not prepare the installer:\n\n",
+    "Не вдалося запустити установник:\n\n": "Could not launch the installer:\n\n",
+    "Не знайдено компонент установлення:\n": "The installer component was not found:\n"
+  },
+  "excel_text": {
+    "Так": "Yes",
+    "Ні": "No",
+    "Дозволено": "Allowed",
+    "Заборонено": "Forbidden",
+    "ПОМИЛКА": "ERROR",
+    "Помилка": "Error",
+    "Проблем не виявлено": "No problems found",
+    "Не знайдено": "Not found",
+    "Немає": "None",
+    "без фарб": "no inks",
+    "без фольги": "no foil",
+    "немає": "none",
+    "чистих аркушів": "net sheets",
+    "потоки = стовпці ↓": "lanes = columns ↓",
+    "потоки = ряди →": "lanes = rows →",
+    "порожніх позицій": "empty positions",
+    "НЕПОВНИЙ": "INCOMPLETE",
+    "зворот": "back",
+    "фарб": "inks",
+    "ВД 1-го прогону": "AQ pass 1",
+    "ВД 2-го прогону": "AQ pass 2",
+    "УФ-лак": "UV coating",
+    "порожня позиція": "empty position",
+    "неповний": "partial",
+    "Ф:": "HF:",
+    "К:": "EMB:",
+    "Деб:": "DEB:",
+    "ВД 1:": "AQ pass 1:",
+    "ВД 2:": "AQ pass 2:",
+    "УФ:": "UV:",
+    "Зв:": "Back:",
+    "Зв ВД 1:": "Back AQ pass 1:",
+    "Зв ВД 2:": "Back AQ pass 2:",
+    "Зв УФ:": "Back UV:",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Sheet layouts: part positions remain fixed throughout the print run. # = part number (see the legend on the right).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "HF: — hot foil stamping (fill — foil colour, key in each sheet header and in the legend; white — no foil, violet — colour not recognized). EMB: — embossing (die). AQ 1: / AQ 2: — aqueous coatings for the first / second face-side passes. UV: — face UV coating. Blue border: solid thick — face UV, dashed — back UV only, double — UV on both sides. CMYK: — process colours of the part (a missing letter — no such colour). P: — Pantone. Back: — back colours; Back AQ 1: / Back AQ 2: / Back UV: — back coatings. Both-side coatings are also shown in the sheet header.",
+    "Версія програми": "Application version",
+    "Статус": "Status",
+    "Самоперевірка": "Self-check",
+    "Кількість типів аркушів": "Number of layout types",
+    "Метод розрахунку": "Calculation method",
+    "Розв’язувачі (доступні)": "Available solvers",
+    "Розв’язувачі (недоступні)": "Unavailable solvers",
+    "Ядер процесора": "CPU cores",
+    "Відтворюваний результат (детермінований режим)": "Reproducible result (deterministic mode)",
+    "Потоків CP-SAT": "CP-SAT workers",
+    "Кеш розв’язків": "Solver cache",
+    "Груп зі стартом із кешу": "Groups started from cache",
+    "Версії розв’язувачів": "Solver versions",
+    "Звірка з іншим ПК": "Cross-PC comparison",
+    "Розкладок у пулі (усі групи)": "Layouts in pool (all groups)",
+    "Груп сумісних деталей": "Compatible part groups",
+    "Нижня межа кількості типів (гарантована)": "Guaranteed lower bound on layout types",
+    "Розрив до нижньої межі, типів": "Gap to lower bound, layouts",
+    "Мінімум типів доведено глобально": "Global minimum layout count proven",
+    "Типів у евристиці": "Heuristic layout count",
+    "Кількість порушень": "Number of violations",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Parts with printed quantity different from order (within tolerance)",
+    "Дозволено таких деталей (N)": "Maximum parts allowed to vary (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Maximum layouts for one part (actual)",
+    "Деталі на склад (перелік)": "Stock parts (list)",
+    "Деталей з надлишком на склад": "Parts with excess sent to stock",
+    "Надлишок на склад, шт": "Excess to stock, pcs",
+    "Неповних типів аркушів (порожні позиції)": "Partial layouts (empty positions)",
+    "Порожніх позицій усього": "Total empty positions",
+    "Докупити кліше фольги усього, шт": "Foil dies to purchase, total",
+    "Чистих аркушів": "Net sheets",
+    "Надтираж усього, шт": "Total overrun, pcs",
+    "Недодрук усього, шт": "Total underrun, pcs",
+    "Перепідбір тиражів після злиття": "Quantity repacking after merge",
+    "Оброблено деталей": "Parts processed",
+    "Контрольна сума вхідного файла (SHA-256)": "Input workbook checksum (SHA-256)",
+    "Час розрахунку, с": "Calculation time, s",
+    "Тип аркуша": "Layout",
+    "Типів аркушів": "Layouts",
+    "Деталі на аркуші (№ назва:позицій)": "Parts on sheet (# name:positions)",
+    "Орієнтація": "Orientation",
+    "Code:позицій": "Code:positions",
+    "New Item number:позицій": "New Item number:positions",
+    "К-сть фарб": "Ink count",
+    "Фарби": "Inks",
+    "Лаки": "Coatings",
+    "Лак ВД 1-ий прогін": "Aqueous coating, 1st pass",
+    "Лак ВД 1-ий прогін: деталі": "Aqueous coating, 1st pass: parts",
+    "Лак ВД 2-ий прогін": "Aqueous coating, 2nd pass",
+    "Лак ВД 2-ий прогін: деталі": "Aqueous coating, 2nd pass: parts",
+    "УФ-лак: позицій": "UV coating: positions",
+    "УФ-лак: типи": "UV coating: types",
+    "УФ-лак: деталі": "UV coating: parts",
+    "Фольга: позицій": "Foil: positions",
+    "Фольга: матеріали": "Foil: materials",
+    "Фольга: типи": "Foil: types",
+    "Фольга: деталі": "Foil: parts",
+    "Потоків з фольгою": "Foil lanes",
+    "Конгрев: позицій": "Embossing: positions",
+    "Конгрев: типи": "Embossing: types",
+    "Конгрев: деталі": "Embossing: parts",
+    "Зі зворотом: позицій": "Back-side: positions",
+    "Зворот: деталі": "Back-side: parts",
+    "Debossing: позицій": "Debossing: positions",
+    "Debossing: деталі": "Debossing: parts",
+    "Порожніх позицій": "Empty positions",
+    "Деталь": "Part",
+    "Замовлено, шт": "Ordered, pcs",
+    "Мінімум за допуском, шт": "Minimum within tolerance, pcs",
+    "Максимум за допуском, шт": "Maximum within tolerance, pcs",
+    "Надруковано, шт": "Printed, pcs",
+    "Відхилення, шт": "Difference, pcs",
+    "Відхилення, %": "Difference, %",
+    "Допуск деталі, %": "Part tolerance, %",
+    "Типів аркушів з деталлю": "Layouts containing part",
+    "На типах аркушів": "On layouts",
+    "Кліше фольги (вхід)": "Foil dies (input)",
+    "Макс. позицій на одному типі": "Max positions on one layout",
+    "Докупити кліше": "Dies to purchase",
+    "Група": "Group",
+    "Деталей": "Parts",
+    "Тираж, шт": "Quantity, pcs",
+    "Деталі (№)": "Parts (#)",
+    "Типів (евристика)": "Layouts (heuristic)",
+    "Типів (результат)": "Layouts (result)",
+    "Нижня межа (гарантована)": "Lower bound (guaranteed)",
+    "Мінімум групи (точна модель)": "Group minimum (exact model)",
+    "Мінімум доведено": "Minimum proven",
+    "Резерв до нижньої межі, типів": "Reserve above lower bound, layouts",
+    "Що визначає нижню межу": "Lower-bound explanation",
+    "Розкладок у пулі": "Layouts in pool",
+    "Стан розрахунку": "Calculation status",
+    "Що прибере тип (порадник)": "What could remove a layout (advisor)",
+    "Фаза B CP-SAT: ціль": "CP-SAT Phase B: objective",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT Phase B: lower bound",
+    "Фаза B CP-SAT: розрив": "CP-SAT Phase B: gap",
+    "Група A": "Group A",
+    "Група B": "Group B",
+    "Деталі A": "Parts A",
+    "Деталі B": "Parts B",
+    "Пар деталей": "Part pairs",
+    "Що блокує (пар: правило)": "Blocking factor (pair: rule)",
+    "Перемикачі, що можуть зняти блокування": "Settings that may remove the block",
+    "Висновок": "Conclusion",
+    "Надтираж, шт": "Overrun, pcs",
+    "Різниця від основного, аркушів": "Difference from main, sheets",
+    "Аркушів за кожен прибраний тип": "Sheets per removed layout",
+    "Розподіл типів по групах": "Layouts by group",
+    "Парето (серед знайдених)": "Pareto (among found)",
+    "Статус (v3.3.0)": "Status (v3.3.0)",
+    "Альтернатива": "Alternative",
+    "Тип": "Layout",
+    "Порівняно з основним": "Compared with main",
+    "Типів у групі": "Layouts in group",
+    "№": "#",
+    "Деталь / правило": "Part / rule",
+    "Без ліміту допуску вгору (на склад)": "No overs-tolerance limit (stock)",
+    "Без цієї деталі": "Without this part",
+    "Рядок": "Row",
+    "Повідомлення": "Message",
+    "Причина / що змінити": "Reason / suggested change",
+    "Показник": "Metric",
+    "Значення": "Value",
+    "Правило": "Rule",
+    "Колонки вхідного файла": "Input columns",
+    "Опис": "Description",
+    "Параметри запуску (внутрішні ключі)": "Run parameters (internal keys)",
+    "Етап": "Stage",
+    "Рівень": "Level",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Duration, s",
+    "Час процесора, с": "CPU time, s",
+    "Процесор / тривалість": "CPU / duration",
+    "Викликів CP-SAT": "CP-SAT calls",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP calls (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Time limit reached",
+    "Оптимум доведено": "Optimum proven",
+    "CP-SAT: детермінований час": "CP-SAT: deterministic time",
+    "CP-SAT: реальний час, с": "CP-SAT: wall time, s",
+    "Секунд на одиницю детермінованого часу": "Seconds per deterministic-time unit",
+    "Спрацював запобіжник реального часу": "Wall-clock safeguard triggered",
+    "Кількість": "Count",
+    "Примітка": "Note",
+    "Сценарій": "Scenario",
+    "Змінено": "Changed",
+    "Метод": "Method",
+    "Різниця від основного": "Difference from main",
+    "Що змінилось": "What changed",
+    "Оцінка": "Score",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Layout types ↔ net sheets (green = best, Pareto)",
+    "Найкращі (Парето)": "Best (Pareto)",
+    "Інші": "Other",
+    "Типи аркушів ↔ чисті аркуші": "Layout types ↔ net sheets",
+    "Лист «Що заважає»": "“Blockers” sheet",
+    "Є порушення": "Has violations",
+    "На склад": "Stock",
+    "У допуску": "Within tolerance",
+    "Недодрук понад допуск": "Underrun beyond tolerance",
+    "Надтираж понад допуск": "Overrun beyond tolerance",
+    "Не розміщено (див. «Проблеми»)": "Not placed (see “Problems”)",
+    "без обмеження": "unlimited",
+    "Немає норм приладки для ": "No makeready norms for ",
+    " фарб — взято групу ": " inks; using the ",
+    " фарб": " inks",
+    " (індивідуальний)": " (individual)",
+    " · на склад: угору без обмеження": " · stock: unlimited overs",
+    "зворот: ": "back: ",
+    "лице: ": "front: ",
+    " · НЕПОВНИЙ: порожніх позицій ": " · PARTIAL: empty positions ",
+    ", потоки = стовпці ↓": ", feeds along columns ↓",
+    ", потоки = ряди →": ", feeds along rows →",
+    "позиції незмінні протягом тиражу": "positions stay fixed for the entire print run",
+    "Правило:": "Rule:",
+    "Параметри:": "Parameters:",
+    "Закуповувати додаткові кліше конгреву": "Allow purchase of additional embossing dies",
+    "Кліше конгреву (вхід)": "Embossing dies (input)",
+    "Докупити кліше конгреву": "Embossing dies to purchase",
+    "Докупити кліше конгреву усього, шт": "Embossing dies to purchase, total"
+  },
+  "pdf": {
+    "title": "Sheet schemes",
+    "empty": "empty position",
+    "note": "HF: hot foil stamping; EMB: embossing; DEB: debossing; AQ pass 1 / AQ pass 2: aqueous coatings by pass; UV: UV coating; BACK: reverse side; PMS: Pantone colors. Positions remain unchanged throughout the print run.",
+    "legend": [
+      "#",
+      "Part",
+      "Code",
+      "New Item number",
+      "Positions",
+      "Foil (colour)",
+      "Embossing / Debossing",
+      "Aqueous coating, 1st pass (front)",
+      "Aqueous coating, 2nd pass (front)",
+      "UV coating (front)",
+      "CMYK",
+      "Pantone",
+      "Back: inks; AQ pass 1; AQ pass 2; UV"
+    ],
+    "unknown_colour": "unrecognized colour",
+    "no_foil": "no foil",
+    "back": "Back",
+    "front": "Front",
+    "no_inks": "no inks",
+    "flows_columns": "feeds along columns ↓",
+    "flows_rows": "feeds along rows →",
+    "net_sheets": "net sheets",
+    "partial": "PARTIAL",
+    "empty_positions": "empty positions",
+    "colors": "inks",
+    "aqueous": "Aqueous coating",
+    "uv": "UV coating"
+  },
+  "pdf_fonts": {
+    "regular": "DejaVuSans.ttf",
+    "bold": "DejaVuSans-Bold.ttf"
+  },
+  "template": {
+    "parts_sheet": "Parts",
+    "columns_sheet": "Column guide",
+    "rows_sheet": "Example guide",
+    "parsed_sheet": "Parsed examples",
+    "rules_sheet": "Conditions"
+  },
+  "template_column_guide": {
+    "PartName": [
+      "yes",
+      "Text (numeric cells are also read as text). Must be unique; case is significant and extra spaces are collapsed.",
+      "A blank name in a non-empty row or a duplicate name is an ERROR; combine rows for the same part."
+    ],
+    "RequiredQty": [
+      "yes",
+      "Whole number >= 0: a numeric cell, text such as \"10 000\", or \"5000,0\" with a zero fractional part. Zero skips the row.",
+      "Blank, non-numeric text, a fractional quantity, a negative value, or a formula without a cached value is an ERROR."
+    ],
+    "Colors": [
+      "yes (may be blank)",
+      "Separate inks with semicolons; commas are accepted with a warning. CMYK means Cyan, Magenta, Yellow, and Black. Use \"+\" to separate front and back. Each side is limited to the configured maximum (never above 7).",
+      "Exceeding the ink limit is an ERROR. Commas instead of semicolons and extra plus signs are accepted with a warning."
+    ],
+    "Lacquer_VD": [
+      "yes (may be blank)",
+      "First-pass aqueous coating. Use \"+\" to separate front and back.",
+      "A value without a coating keyword ({keywords}) triggers a warning because it may be a note."
+    ],
+    "Lacquer_VD2": [
+      "yes (may be blank)",
+      "Second-pass aqueous coating. Use \"+\" to separate front and back. The two passes are independent.",
+      "A value without a coating keyword ({keywords}) triggers a warning because it may be a note."
+    ],
+    "Lacquer_UF": [
+      "yes (may be blank)",
+      "UV-coating name; use \"+\" to separate front and back.",
+      "Same coating-keyword check as for aqueous coating; accepted keywords include {keywords}."
+    ],
+    "FoilColor": [
+      "no (blank means no foil)",
+      "Enter only the foil material, for example Silver or Gold. The material is normalized using the dictionary in section 5.",
+      "Unknown colors or extra words are accepted as a separate material with a warning."
+    ],
+    "FoilElement": [
+      "no",
+      "Foil die pattern or element, for example \"__/__\" or \"Leaf\". The die is the material plus the pattern; a blank pattern means the material alone.",
+      "An element without a foil color is an ERROR. Notes or dates in the element trigger a warning."
+    ],
+    "FoilLegacy": [
+      "no",
+      "Legacy format used before version 3.7.0, with material and element in one value (for example, \"Silver __/__\"). Still accepted, but not used in this template.",
+      "Filling this together with the new foil color or element columns in one row is an ERROR."
+    ],
+    "Embossing": [
+      "yes (may be blank)",
+      "Embossing die name. Blank means no embossing.",
+      "—"
+    ],
+    "Debossing": [
+      "no",
+      "Debossing process or die name. Blank means none.",
+      "—"
+    ],
+    "FoilMax": [
+      "no",
+      "Maximum positions for this part on one sheet. Integer, decimal rounded down, or a sum such as \"10+10\". Blank or zero means unlimited; applies only to foil parts.",
+      "Invalid text or a negative value is an ERROR. A value for a part without foil is ignored with an informational message."
+    ],
+    "Code": [
+      "no",
+      "Text; leading zeroes are preserved (for example, \"00123456\"). A numeric cell is read as its digits; see section 8 for number-format caveats.",
+      "—"
+    ],
+    "NewItem": [
+      "no",
+      "Text or number. Shown next to the part in the result.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "no",
+      "Part-specific overrun tolerance, in percent. Blank uses the application's global tolerance.",
+      "Negative values, non-numeric text, or values above 999,999,999 are an ERROR."
+    ],
+    "PartTolMinusPct": [
+      "no",
+      "Part-specific underrun tolerance, in percent. Blank uses the application's global tolerance.",
+      "Same as the overrun tolerance."
+    ],
+    "EmbossMax": [
+      "no",
+      "Maximum positions for this part on one sheet (how many embossing dies are available). Integer, decimal rounded down, or a sum such as \"10+10\". Blank or zero means unlimited; applies only to parts with embossing.",
+      "Invalid text or a negative value is an ERROR. A value for a part without embossing is ignored with an informational message."
+    ]
+  },
+  "input_keywords": {
+    "lacquer": [
+      "varnish",
+      "lacquer",
+      "gloss",
+      "glossy",
+      "mat",
+      "matte",
+      "soft",
+      "touch",
+      "uv",
+      "pearl",
+      "glitter",
+      "spot",
+      "texture",
+      "sand",
+      "metallic",
+      "blister",
+      "primer"
+    ]
+  },
+  "schema_abbreviations": {
+    "foil": "HF:",
+    "emboss": "EMB:",
+    "deboss": "DEB:",
+    "aqueous_1": "AQ pass 1:",
+    "aqueous_2": "AQ pass 2:",
+    "uv": "UV:",
+    "back": "BACK:",
+    "back_aqueous_1": "BACK AQ pass 1:",
+    "back_aqueous_2": "BACK AQ pass 2:",
+    "back_uv": "BACK UV:",
+    "pantone": "PMS:"
+  },
+  "timing_stages": {
+    "input_and_norms": "Input and norms",
+    "heuristic": "Heuristic",
+    "exact_model": "Exact model by groups",
+    "type_removal_advisor": "Type-removal advisor",
+    "group_blocking": "Group blocking",
+    "type_cost": "Layout type cost",
+    "alternative_layouts": "Alternative layouts",
+    "blockers": "Blockers",
+    "calculation_variants": "Calculation variants",
+    "excel_result": "Excel result",
+    "pdf_export": "PDF schemes",
+    "selfcheck": "Self-check"
+  },
+  "excel_text_fragments": {
+    "Вхідний файл не знайдено: ": "Input workbook not found: ",
+    "у допуску: ": "within tolerance: ",
+    "у допуску, але понад ": "within tolerance, but above ",
+    " дет.": " parts",
+    "чистих аркушів ": "net sheets ",
+    "тип., чистих аркушів ": "layouts, net sheets ",
+    "типів аркушів ": "layout types ",
+    "порожніх позицій ": "empty positions ",
+    "порожні позиції": "empty positions",
+    "Пошук:": "Search:",
+    "Фаза B": "Phase B",
+    "прибирає 1 тип": "removes 1 layout",
+    "не допомагає (доведено)": "does not help (proven)",
+    "інформаційне повідомлення": "informational message",
+    "\"Так\"": "\"Yes\"",
+    "\"Ні\"": "\"No\"",
+    "\"Дозволено\"": "\"Allowed\"",
+    "\"Заборонено\"": "\"Forbidden\"",
+    "\"Тільки однорідний аркуш\"": "\"Homogeneous sheet only\"",
+    "\"Один елемент + без конгреву\"": "\"One element plus no embossing\"",
+    "\"Будь-який мікс\"": "\"Any mix\"",
+    "\"Разом із деталями без Debossing\"": "\"Combined with parts without Debossing\"",
+    "\"У стовпці лише один елемент\"": "\"Only one element in a flow\"",
+    "\"Один елемент і деталі без фольги\"": "\"One element and parts without foil\"",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "\"Different foil elements without plain parts\"",
+    "\"Різні елементи фольги + елементи без фольги\"": "\"Different foil elements plus plain parts\"",
+    "\"Легкий\"": "\"Light\"",
+    "\"Середній\"": "\"Medium\"",
+    "\"Важкий\"": "\"Heavy\"",
+    "\"Ручний\"": "\"Manual\""
+  },
+  "pdf_text_fragments": {
+    "Ф: ": "HF: ",
+    "К: ": "EMB: ",
+    "Деб: ": "DEB: ",
+    "ВД 1: ": "AQ pass 1: ",
+    "ВД 2: ": "AQ pass 2: ",
+    "УФ: ": "UV: ",
+    "Зв: ": "Back: ",
+    "Зв ВД 1: ": "Back AQ pass 1: ",
+    "Зв ВД 2: ": "Back AQ pass 2: ",
+    "Зв УФ: ": "Back UV: ",
+    "чистих аркушів": "net sheets",
+    "потоки = стовпці ↓": "feeds along columns ↓",
+    "потоки = ряди →": "feeds along rows →",
+    "немає": "none",
+    "без фарб": "no inks",
+    "фарб": "inks",
+    "зворот:": "back:",
+    "лак ВД 1-го прогону:": "aqueous coating, 1st pass:",
+    "лак ВД 2-го прогону:": "aqueous coating, 2nd pass:",
+    "УФ-лак:": "UV coating:",
+    "порожніх позицій": "empty positions",
+    "НЕПОВНИЙ": "PARTIAL",
+    "лице:": "front:",
+    "Синя рамка": "Blue border",
+    "суцільна": "solid",
+    "пунктирна": "dashed",
+    "подвійна": "double",
+    "лише звороту": "back only",
+    "обох сторін": "both sides",
+    "позиції незмінні протягом тиражу": "positions remain fixed throughout the print run"
+  },
+  "template_values": {
+    "Рекомендовано": "Recommended",
+    "Приймається, інформаційне повідомлення": "Accepted; informational message",
+    "Приймається з попередженням": "Accepted with warning",
+    "Рядок пропускається": "Row skipped",
+    "так": "yes",
+    "ні": "no",
+    "Срібний": "Silver",
+    "Срібна": "Silver",
+    "Золотий": "Gold",
+    "Золота": "Gold",
+    "Рожеве золото": "Rose gold",
+    "Голограма": "Holographic",
+    "Мідна": "Copper",
+    "Бронзова": "Bronze",
+    "Фольга біла": "White foil",
+    "Чорна": "Black",
+    "Червона": "Red",
+    "Бордова": "Burgundy",
+    "Малинова": "Raspberry",
+    "Рожева": "Pink",
+    "Помаранчева": "Orange",
+    "Жовта": "Yellow",
+    "Бурштинова фольга": "Amber foil",
+    "Зелена": "Green",
+    "Бірюзова": "Turquoise",
+    "Блакитна": "Light blue",
+    "Синя": "Blue",
+    "Фіолетова": "Violet",
+    "Сіра": "Grey",
+    "Коричнева": "Brown",
+    "Бежева": "Beige",
+    "Перламутрова": "Pearlescent",
+    "Прозора": "Transparent",
+    "Конгрев CCR": "Emboss CCR",
+    "Конгрев A": "Emboss A",
+    "Конгрев B signature": "Emboss B signature",
+    "Конгрев": "Emboss",
+    "Лак матовий": "Matte coating",
+    "ВД лак матовий": "Aqueous matte",
+    "ВД лак глянцевий": "Aqueous gloss",
+    "УФ лак глянцевий": "UV gloss",
+    "Листок": "Leaf",
+    "Квітка": "Flower",
+    "Логотип": "Logo",
+    "Низ Листок": "Bottom leaf",
+    "Листок верх": "Top leaf",
+    "Золота фольга": "Gold foil"
+  },
+  "template_text": {
+    "Внутрішній ключ": "Internal key",
+    "Заголовок у файлі": "Workbook header",
+    "Обов’язкова": "Required",
+    "Рядок Excel": "Excel row",
+    "Рівень": "Level",
+    "Що показує рядок": "What this example demonstrates",
+    "Повідомлення калькулятора": "Calculator message",
+    "№": "#",
+    "Тираж прочитано": "Quantity parsed",
+    "Фарби лице": "Front inks",
+    "Фарби зворот": "Back inks",
+    "Лак ВД лице": "Front aqueous coating",
+    "Лак ВД зворот": "Back aqueous coating",
+    "ВД лак 1-ий прогін лице": "1st-pass aqueous coating, front",
+    "ВД лак 1-ий прогін зворот": "1st-pass aqueous coating, back",
+    "ВД-лак 2-ий прогін лице": "2nd-pass aqueous coating, front",
+    "ВД-лак 2-ий прогін зворот": "2nd-pass aqueous coating, back",
+    "УФ лице": "Front UV coating",
+    "УФ зворот": "Back UV coating",
+    "Колір фольги (у файлі)": "Foil color (as entered)",
+    "Колір фольги (нормалізовано)": "Foil color (normalized)",
+    "Елементи тиснення фольгою": "Hot foil stamping elements",
+    "Фольга: елемент-кліше (колір + візерунок)": "Foil die (color + pattern)",
+    "Конгрев": "Embossing",
+    "Макс. позицій (кліше)": "Max positions (dies)",
+    "Допуск + %": "Overs tolerance, %",
+    "Допуск − %": "Unders tolerance, %",
+    "Колонка": "Column",
+    "Що писати": "What to enter",
+    "Що буде при порушенні": "What happens if invalid",
+    "Колір": "Color",
+    "Ключові слова (початок слова; UA / EN)": "Keywords (word beginnings; UK / EN)",
+    "Запис у клітинці": "Cell entry",
+    "Як калькулятор прочитає": "How the calculator reads it",
+    "Як писати правильно": "Correct format",
+    "Деталь": "Part",
+    "Повідомлення": "Message",
+    "Рядок": "Row",
+    "Шаблон вхідного файлу Print Plan Solver ": "Print Plan Solver input template ",
+    "ПОМИЛКА": "ERROR",
+    " — опис умов формування": " — format and processing guide",
+    "1. Завдання (для ШІ-конвертера)": "1. Task for the AI converter",
+    "2. Як сформовано цей шаблон": "2. How this template was built",
+    "3. Вимоги до файлу": "3. Workbook requirements",
+    "4. Правила значень": "4. Data-entry rules",
+    "4.1. Загальні": "4.1. General",
+    "4.2. По колонках": "4.2. Column reference",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. How each column affects the plan",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Foil color dictionary (normalization for “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Rejected input (errors)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Accepted with warnings (fix in the source where possible)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Ambiguous entries: accepted, but not interpreted as intended",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Calculator messages shown for this template",
+    "10. Порядок роботи ШІ-конвертера": "10. AI conversion workflow",
+    "Мінімальний рядок": "Minimum row",
+    "Тираж цілим числом": "Quantity as an integer",
+    "Тираж текстом із пробілом тисяч": "Quantity as text with a thousands separator",
+    "Тираж з нерозривним пробілом": "Quantity with a non-breaking space",
+    "Тираж текстом без пробілів": "Quantity as text without separators",
+    "Тираж із нульовою дробовою частиною": "Quantity with a zero decimal part",
+    "Малий тираж": "Small quantity",
+    "Дуже великий тираж": "Very large quantity",
+    "Тираж нуль": "Zero quantity",
+    "CMYK скорочено": "CMYK shorthand",
+    "CMYK розгорнуто": "CMYK expanded",
+    "Одна фарба": "Single ink",
+    "CMYK і один Pantone": "CMYK plus one Pantone",
+    "Pantone з повною назвою": "Pantone full names",
+    "Сім фарб на лиці": "Seven front inks",
+    "Лише Pantone без CMYK": "Pantone only, no CMYK",
+    "Довільний регістр і пробіли": "Mixed case and extra spaces",
+    "Те саме Pantone латиницею": "Same Pantone with Latin C",
+    "Фарби через кому": "Inks separated by commas",
+    "Pantone числом у клітинці": "Pantone entered as a number",
+    "Без фарб, лише лак": "No inks, coating only",
+    "Зворот CMYK": "CMYK on front and back",
+    "Зворот з Pantone": "Back side with Pantone",
+    "Зворот лише чорний": "Black-only back side",
+    "Лише зворот": "Back side only",
+    "Зворот на сім фарб": "Seven back-side inks",
+    "Зайвий плюс": "Extra plus sign",
+    "Лак ВД матовий": "Matte aqueous coating",
+    "Лак ВД глянцевий": "Gloss aqueous coating",
+    "Лак без «ВД»": "Coating name without “aqueous”",
+    "ВД лак 1-ий прогін": "Aqueous coating, 1st pass",
+    "ВД-лак 2-ий прогін": "Aqueous coating, 2nd pass",
+    "ВД лак обидва прогони": "Aqueous coating on both passes",
+    "Лак ВД на лиці і на звороті": "Aqueous coating on front and back",
+    "Лак ВД лише на звороті": "Aqueous coating on back only",
+    "ВД-лак 2-ий прогін лише на звороті": "2nd-pass aqueous coating on back only",
+    "Те саме лак з іншим написанням": "Same coating with different spelling",
+    "УФ-лак Glossy": "UV coating: Glossy",
+    "УФ-лак Matt": "UV coating: Matt",
+    "УФ-лак українською": "UV coating entered in Ukrainian",
+    "УФ-лак лице і зворот": "UV coating on front and back",
+    "УФ-лак лише на звороті": "UV coating on back only",
+    "УФ-лак з довільною назвою": "UV coating with a custom name",
+    "Лак ВД і УФ-лак разом": "Aqueous and UV coatings together",
+    "Лише конгрев": "Embossing only",
+    "Лише Debossing": "Debossing only",
+    "Конгрев і Debossing разом": "Embossing and debossing together",
+    "Конгрев з іншим написанням": "Embossing with different spelling",
+    "Ліміт кліше без фольги": "Foil-die limit without foil",
+    "Code текстом із нулями": "Code as text with leading zeros",
+    "Code буквено-цифровий": "Alphanumeric code",
+    "Code числом без формату": "Code as a number without formatting",
+    "Code і New Item порожні": "Code and New Item blank",
+    "Допуск числами": "Tolerance as numbers",
+    "Допуск текстом із %": "Tolerance as text with percent signs",
+    "Допуск з комою": "Tolerance with a decimal comma",
+    "Допуск нуль": "Zero tolerance",
+    "Лише допуск угору": "Overs tolerance only",
+    "Дуже великий допуск угору": "Very large overs tolerance",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "All columns: front, back, coatings, silver foil",
+    "Золота фольга + Pantone + лак окремий прогін": "Gold foil, Pantone, and separate coating pass",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Green foil, seven inks, UV coating on back only",
+    "Лише зворот із лаком і Debossing": "Back side only, with coating and debossing",
+    "Голограма і конгрев без Pantone": "Holographic foil and embossing, no Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Stock part: large quantity, no tolerance",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "No alternatives are available for this result (the calculation was run without alternatives).",
+    "Виберіть рядок.": "Select a row.",
+    "немає": "none",
+    "так": "yes",
+    "ні": "no",
+    "Конгрев з лімітом кліше": "Embossing with a die limit",
+    "Ліміт кліше конгреву без конгреву": "Embossing-die limit without embossing",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "The “Embossing die positions” column: how many positions of the part may be placed on one sheet (how many embossing dies are available).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "The number in the “Embossing die positions” column applies only to parts with embossing; Embossing is blank here, so the number is ignored (informational message).",
+    "Макс. позицій (кліше конгреву)": "Max positions (embossing dies)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Embossing die positions: how many positions of an embossed part are possible on one sheet type."
+  },
+  "template_text_fragments": {
+    "Шаблон вхідного файлу": "Input template",
+    "опис умов": "conditions guide",
+    "опис умов формування": "format and processing guide",
+    "Створено ": "Generated ",
+    "рядків-прикладів": "example rows",
+    "лист «": "sheet “",
+    "кожен рядок показує": "each row demonstrates",
+    "допустимий варіант запису": "a supported way to enter",
+    "Це не реальне замовлення": "This is not a real order",
+    "вигадані": "synthetic",
+    "Завдання": "Task",
+    "Перетворити таблиці менеджерів": "Convert production spreadsheets",
+    "Калькулятор читає лише цей лист": "The calculator reads only this sheet",
+    "порожня клітинка означає": "a blank cell means",
+    "немає": "none",
+    "Одна деталь = один рядок": "One part per row",
+    "унікальна в межах файла": "must be unique in the workbook",
+    "Тираж": "Quantity",
+    "ціле число штук": "a whole number of pieces",
+    "зазначте це у звіті конвертації": "record this in the conversion report",
+    "лишайте порожнім": "leave blank",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Output must be an .xlsx containing VALUES",
+    "помилок бути не повинно": "there should be no errors",
+    "Кожна колонка покрита": "Every column is covered",
+    "рядків-прикладів ": "example rows: ",
+    "калькулятор пропускає": "the calculator skips",
+    "Кожен рядок позначено рівнем": "Each row has a level",
+    "писати саме так": "use this format",
+    "приймається": "accepted",
+    "калькулятор лише повідомляє": "the calculator reports",
+    "калькулятор видає повідомлення": "the calculator issues a message",
+    "у розрахунок не потрапляє": "excluded from calculation",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "The template contains no rows that the calculator would reject",
+    "попереджень ": "warnings: ",
+    "інформаційних ": "informational messages: ",
+    "Список повідомлень": "See the messages",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "shows how the calculator parsed each row",
+    "Формул у шаблоні немає": "The template contains no formulas",
+    "Довідник кольорів фольги": "Foil color dictionary",
+    "Шаблон не залежить від поточних параметрів розрахунку": "The template is independent of the current calculation settings",
+    "стандартними параметрами": "default settings",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "The template contains DIVERSE examples, not a real order",
+    "це очікувано": "this is expected",
+    "Вимоги до файлу": "Workbook requirements",
+    "тимчасові файли": "temporary files",
+    "рядок заголовків": "header row",
+    "інформаційне повідомлення": "informational message",
+    "помилка": "error",
+    "Заголовки колонок унікальні": "Column headers must be unique",
+    "Порядок колонок довільний": "Columns may appear in any order",
+    "Обов’язкові колонки": "Required columns",
+    "Необов’язкові": "Optional",
+    "Повністю порожні рядки пропускаються": "Fully blank rows are skipped",
+    "Калькулятор вхідний файл не змінює": "The calculator does not modify the input workbook",
+    "Правила значень": "Data-entry rules",
+    "Порожньо =": "Blank means",
+    "зайві/нерозривні стискаються до одного": "extra and non-breaking spaces are collapsed",
+    "Регістр і кириличні/латинські двійники": "Case and Cyrillic/Latin lookalike letters",
+    "не роблять назви": "do not make names",
+    "різними": "different",
+    "Лице / зворот": "Front / back",
+    "до першого «+» — лице": "before the first “+” is the front",
+    "після нього — зворот": "everything after it is the back",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Tolerance values are ALWAYS percentages",
+    "По колонках": "By column",
+    "так (може бути порожньою)": "yes (may be blank)",
+    "Порожня назва": "A blank name",
+    "попередження": "warning",
+    "Колір фольги": "Foil color",
+    "Ліміт кліше": "Foil-die limit",
+    "Конгрев": "Embossing",
+    "Зворот": "Back",
+    "Порожньо —": "Blank means",
+    "НЕ приймає": "does NOT accept",
+    "Що приймається з попередженням": "Accepted with a warning",
+    "Небезпечні записи": "Ambiguous entries",
+    "калькулятор прочитає": "the calculator will read",
+    "Як калькулятор прочитає": "How the calculator reads it",
+    "Повідомлення калькулятора": "Calculator messages",
+    "Порядок роботи": "Workflow",
+    "Зберегти .xlsx зі значеннями": "Save an .xlsx workbook containing values",
+    "Рядки: ": "Rows: ",
+    "Деталь:": "Part:",
+    "Фарби:": "Inks:",
+    "Фольга:": "Foil:",
+    "Лаки:": "Coatings:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Rose gold",
+    "silver": "Silver",
+    "gold": "Gold",
+    "copper": "Copper",
+    "bronze": "Bronze",
+    "white": "White",
+    "black": "Black",
+    "burgundy": "Burgundy",
+    "red": "Red",
+    "raspberry": "Raspberry",
+    "pink": "Pink",
+    "orange": "Orange",
+    "yellow": "Yellow",
+    "amber": "Amber",
+    "green": "Green",
+    "turquoise": "Turquoise",
+    "light_blue": "Light blue",
+    "blue": "Blue",
+    "violet": "Violet",
+    "gray": "Gray",
+    "brown": "Brown",
+    "beige": "Beige",
+    "pearl": "Pearlescent",
+    "transparent": "Transparent",
+    "unknown": "Unrecognized color"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} position",
+      "other": "{count} positions"
+    },
+    "column": {
+      "one": "{count} column",
+      "other": "{count} columns"
+    },
+    "row": {
+      "one": "{count} row",
+      "other": "{count} rows"
+    },
+    "flow": {
+      "one": "{count} foil lane",
+      "other": "{count} foil lanes"
+    }
+  },
+  "glossary": {
+    "sheet": "Sheet",
+    "sheet_type": "Sheet type",
+    "part": "Part",
+    "layout": "Layout",
+    "position": "Position",
+    "foil": "Foil",
+    "foil_material": "Foil material",
+    "foil_die": "Foil die",
+    "foil_lane": "Foil lane",
+    "embossing": "Embossing",
+    "debossing": "Debossing",
+    "aqueous_coating": "Aqueous coating",
+    "uv_coating": "UV coating",
+    "back_side": "Reverse side",
+    "net_sheets": "Net sheets",
+    "makeready": "Makeready",
+    "stock_parts": "Stock parts",
+    "pantone": "Pantone"
+  },
+  "common_text": {
+    " (різні елементи і деталі без фольги дозволені)": " (different elements and non-foil parts allowed)",
+    " (різні елементи, без деталей без фольги)": " (different elements, no non-foil parts)",
+    " і один елемент фольги (деталі без фольги дозволені)": " and one foil element (non-foil parts allowed)",
+    " і один елемент фольги без деталей без фольги": " and one foil element without non-foil parts",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "(for another user: place it next to the program — it takes precedence over settings.json)",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = auto: up to 4 processes, one per 2 CPU cores; 1 = sequential.",
+    "1 Читання входу і норм": "1 Reading input and norms",
+    "10 Excel-результат": "10 Excel result",
+    "11 PDF схем": "11 Scheme PDF",
+    "12 Самоперевірка V01–V54": "12 Self-check V01–V54",
+    "2 Евристика": "2 Heuristic",
+    "3 Точна модель по групах": "3 Exact model by group",
+    "4 Порадник «що прибере тип»": "4 Advisor “what removes a layout”",
+    "5 Блокування груп": "5 Group blocking",
+    "6 Ціна типів": "6 Layout cost",
+    "7 Альтернативні розкладки": "7 Alternative layouts",
+    "8 Що заважає": "8 What prevents improvement",
+    "9 Варіанти розрахунку": "9 Calculation variants",
+    "CMYK і Pantone": "CMYK and Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: minimum layouts, then sheets",
+    "Debossing на аркуші": "Debossing on the sheet",
+    "Debossing і без": "Debossing and none",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum proven globally",
+    "PDF схем існує, сторінок = типів": "Scheme PDF exists, pages = layouts",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Alternative layouts” (full check v3.3.0): each layout full; inks, coatings, CMYK/Pantone, embossing, Debossing, compatibility, dies, foil lanes; layout limit per part; all parts of the group covered; tolerance and shared N; sheets incl. makeready at most +% of the main result",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Dies to purchase” = max positions on one layout − input dies; without purchase — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Foil die positions”: part positions on a layout do not exceed it",
+    "«Резерв типів» присутній": "“Layout reserve” is present",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Layout reserve”: sum of layouts = result; bound ≤ layouts; sum of bounds = “Check”; groups = independent count",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Sheet types”: Code and New Item number — same parts, order and positions as in “Parts on sheet”; each on a new line",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Sheet types”: both aqueous-coating passes / UV coating / Foil / Embossing — positions on the sheet; “Coatings” — by side; “…: parts” — “#No:positions” of each part",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Layout cost”: “Pareto = yes” only for non-dominated rows; the main result row = the result",
+    "Є порушення": "Has violations",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Part-specific tolerances: “Part tolerance, %” = input values",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informational — no action needed",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informational — case, extra spaces and Cyrillic/Latin lookalikes do not make a coating or foil different",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informational: 0 or blank = the number of positions of the part on a sheet is not limited",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informational: calculated as in 3.6.7. The “Foil colour” and “Hot foil stamping elements” columns are recommended (conversion: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informational; enter a quantity if the part is needed",
+    "Інших розкладок не знайдено": "No other layouts found",
+    "Інші": "Other",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Without makeready norms",
+    "Без точної моделі (лише евристика)": "Without the exact model (heuristic only)",
+    "Будь-який мікс": "Any mix",
+    "ВД лак 1-ий прогін": "Aqueous coating, 1st pass",
+    "ВД лак 1-ий прогін (зворот)": "Aqueous coating, 1st pass (back)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "2nd-pass aqueous coating and none",
+    "ВД-лак 2-ий прогін": "Aqueous coating, 2nd pass",
+    "ВД-лак 2-ий прогін (зворот)": "Aqueous coating, 2nd pass (back)",
+    "Важкий": "Heavy",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Variants: “Net sheet difference” = net − net of the main result; “best (Pareto)” = not dominated; conclusion by net sheets",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Variants: “default settings” calculated with the same method as the main result",
+    "Варіанти: метод стандартного рядка": "Variants: method of the default row",
+    "Варіанти: перший рядок = основний результат": "Variants: first row = main result",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Variants: net sheet difference, Pareto, conclusion",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "No violation-free variants better than the main result were found.",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "Your saved settings will be overwritten with the defaults.",
+    "Викликів CP-SAT": "CP-SAT calls",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP calls (HiGHS / CBC)",
+    "Вхідний файл": "Input workbook",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Input workbook unchanged (SHA-256 before = after)",
+    "Відхилення і % відхилення пораховані правильно": "Difference and % difference are calculated correctly",
+    "Деталь на будь-якій кількості типів аркушів": "A part on any number of layouts",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "A part placed on a sheet has no “cannot be placed” message; a foil element whose dies do not fill a lane is placed only with die purchase or a partial sheet (the lane holds only it and empty positions)",
+    "Деталі": "Parts",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Stock parts: only the selected parts have no overrun limit; excess does not count towards N; status “Stock”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Parts with front and back together with front-only parts",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Parts with and without back side — according to the switch",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Parts of different compatibility groups never share a sheet",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "For comparison with another PC: “Solver cache” = Yes — the calculation start depends on previous runs on this PC. For identical results on both PCs set “Solver cache” = No (“Solver and time” tab) and recalculate.",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Before the first “+” is the front, everything after is the back. Check the “Parts” sheet",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Add a keyword to settings.json → foil_materials or correct the colour (silver / gold …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Add a keyword to settings.json → foil_materials or correct the name (silver / gold …)",
+    "Дозволено": "Allowed",
+    "Допуск угору деталі, %": "Part overrun tolerance, %",
+    "Допуск униз деталі, %": "Part underrun tolerance, %",
+    "Доуточнення 2–3 типів": "Refining 2–3 layouts",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "No action needed; if the part has foil, fill in “Foil colour”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristic (exact solvers disabled or not installed)",
+    "Елементи тиснення фольгою": "Hot foil stamping elements",
+    "Елементи фольги в одному потоці": "Foil elements in one lane",
+    "Етап": "Stage",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "No part has 0 pcs (except independently confirmed “cannot be placed” with a reason in “Problems”)",
+    "З нормами приладки": "With makeready norms",
+    "Заборонено": "Forbidden",
+    "Застосувати варіант": "Apply variant",
+    "Застосувати вибраний": "Apply selected",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "To apply a variant’s settings, use “Apply variant…”.",
+    "Зупинка розрахунку…": "Stopping the calculation…",
+    "Зупинка…": "Stopping…",
+    "Калькулятор розкладки": "Layout calculator",
+    "Код": "Code",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Each layout: part positions + empty = sheet positions; empty only if a partial sheet is allowed",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "No “Makeready” / “Sheets to issue” columns or rows in the result; no hidden columns",
+    "Колір фольги (як у файлі)": "Foil colour (as in the file)",
+    "Конгрев": "Embossing",
+    "Конгрев на аркуші": "Embossing on the sheet",
+    "Кількість": "Count",
+    "Легкий": "Light",
+    "Ліміт часу вичерпано": "Time limit reached",
+    "Макс. позицій на аркуші (фольга)": "Max positions on a sheet (foil)",
+    "Матеріал фольги": "Foil material",
+    "Матриця розподілу = позицій × аркушів": "Distribution matrix = positions × sheets",
+    "Мікс CMYK і Pantone": "CMYK and Pantone mix",
+    "Мікс УФ-лаку з деталями без УФ": "UV coating mixed with non-UV parts",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Foil and non-foil parts on one sheet",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Parts with and without 2nd-pass aqueous coating",
+    "Надруковано = сума по типах": "Printed = sum over layouts",
+    "Найкращі (Парето)": "Best (Pareto)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Best variants without violations (“Calculation variants” sheet):",
+    "Не вдалося записати журнал автооновлення": "Could not write the update log",
+    "Не вдалося запустити установник:": "Could not start the installer:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Could not check the network update folder:",
+    "Не вдалося прибрати тимчасовий updater": "Could not remove the temporary updater",
+    "Не вдалося підготувати оновлення:": "Could not prepare the update:",
+    "Не вдалося підготувати установник:": "Could not prepare the installer:",
+    "Не знайдено компонент установлення:": "The installation component was not found:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "Do not send it to print — see the “Self-check” sheet.",
+    "Недодрук, шт": "Underrun, pcs",
+    "Немає двох однакових розкладок (мали б бути злиті)": "No two identical layouts (they would have been merged)",
+    "Немає жодної деталі": "There are no parts",
+    "Немає жодної деталі з тиражем більше нуля": "There is no part with a quantity greater than zero",
+    "Немає файла норм": "No norms file",
+    "Ні": "No",
+    "Обрано": "Selected",
+    "Один елемент + без конгреву": "One element plus no embossing",
+    "Один елемент і деталі без фольги": "One element and parts without foil",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Identical elements with different notes count as different dies — remove the note if it is the same die",
+    "Оптимум доведено": "Optimum proven",
+    "Основний результат": "Main result",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Estimate with the current settings; the exact minimum is known after the calculation",
+    "ПОМИЛКА": "ERROR",
+    "Пари перемикачів і пошук N / допуску": "Switch pairs and N / tolerance search",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Pairs of the switches that changed the result most; 0 = do not calculate.",
+    "Перевірка": "Check",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Check the value — it may be a note rather than a coating (parts with different “coatings” will not share a sheet)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Check the number of inks on the “Parts” sheet; the standard separator is “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Give both files to the AI: the template shows the format, the guide the conditions.",
+    "Повідомлення": "Message",
+    "Помилка": "Error",
+    "Помилка автооновлення": "Automatic update error",
+    "Попередження": "Warning",
+    "Порадник: застосована порада прибирає тип": "Advisor: an applied piece of advice removes a layout",
+    "Порадник: застосована порада справді прибирає тип": "Advisor: an applied piece of advice really removes a layout",
+    "Порушень допуску": "Tolerance violations",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT workers. In deterministic mode this number (not the PC cores) determines the result.",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Search: minimum N of parts with tolerance without violations",
+    "Пошук: найменше достатнє N деталей з допуском": "Search: smallest sufficient N of parts with tolerance",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Rules for the first and second aqueous-coating passes on each side",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "CMYK / Pantone rule (front and back separately)",
+    "Правило різних матеріалів фольги": "Rule for different foil materials",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Rule: foil and non-foil parts on one sheet",
+    "Примітка": "Note",
+    "Проблем не виявлено": "No problems found",
+    "Пропущено: тираж = 0": "Skipped: quantity = 0",
+    "Процесор / тривалість": "CPU / duration",
+    "Пул розкладок: головна модель": "Layout pool: main model",
+    "Пул розкладок: збір": "Layout pool: collection",
+    "Підсумки «Перевірки» = сумам по типах": "“Check” totals = sums over layouts",
+    "Підсумок": "Summary",
+    "Разом із деталями без Debossing": "Combined with parts without Debossing",
+    "Резерв типів і порадник": "Layout reserve and advisor",
+    "Результат": "Result",
+    "Розрахунок скасовано": "Calculation cancelled",
+    "Ручний": "Manual",
+    "Рядок": "Row",
+    "Рівень": "Level",
+    "Різниця чистих аркушів": "Net sheet difference",
+    "Різні елементи фольги + елементи без фольги": "Different foil elements plus plain parts",
+    "Різні елементи фольги, крім деталей без фольги": "Different foil elements without plain parts",
+    "Різні матеріали фольги": "Different foil materials",
+    "Самоперевірка результату": "Result self-check",
+    "Середній": "Medium",
+    "Скасовано користувачем.": "Cancelled by user.",
+    "Скасувати розрахунок": "Cancel calculation",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "No single part or rule could remove a layout",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "How many other layouts with the same number of layout types to show (“Alternative layouts” sheet); 0 = do not search.",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Default settings (same method, short time limit)",
+    "Старт, с": "Start, s",
+    "Статус відповідає порушенням": "Status matches the violations",
+    "Створено два файли:": "Two files were created:",
+    "Схема є для кожного типу": "There is a scheme for each layout",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Scheme: ink count in the header = “Sheet types”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Scheme: labels HF / EMB / DEB / AQ 1 / AQ 2 / UV / CMYK / P / Back match the part (front and back)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Scheme: one foil material per lane; foil lane limit",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Scheme: all cells, part numbers = layout positions",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Schemes (Excel) without “issue … sheets”; scheme headers show net sheets only",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Schemes: Code, New Item number and “Foil (colour)” in the legend = input workbook",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Schemes: the legend is to the right of the grid after an empty column and does not overlap the scheme",
+    "Сценарії по одному параметру": "One-parameter scenarios",
+    "Так": "Yes",
+    "Так — глобально": "Yes — globally",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "The term “Net sheets” is used throughout the result (old term absent)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Layouts ↔ net sheets (green — best, Pareto)",
+    "Типів аркушів": "Layouts",
+    "Тираж = 0 — рядок буде пропущено": "Quantity = 0 — the row will be skipped",
+    "Тираж кожного типу ≥ мінімуму": "Quantity of each layout ≥ minimum",
+    "Тривалість, с": "Duration, s",
+    "Тільки однорідний аркуш": "Homogeneous sheet only",
+    "У стовпці лише один елемент": "Only one element in a flow",
+    "УФ і без УФ": "UV and no UV",
+    "УФ-лак (зворот)": "UV coating (back)",
+    "УФ-лак (лице)": "UV coating (front)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV coating: at most one type per side; mix rule",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV coating: positions in “Sheet types” = positions of UV parts",
+    "Увага": "Attention",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "All input parts are in the summary, quantities match",
+    "Усі листи результату присутні": "All result sheets are present",
+    "Усі мікси дозволені": "All mixes allowed",
+    "Усі мікси заборонені": "All mixes forbidden",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "The .variants.json file (“Apply variant” button) = the “Calculation variants” sheet",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "The .variants.json file = the “Calculation variants” sheet",
+    "Файл налаштуваннь": "Settings file",
+    "Фарби (зворот)": "Inks (back)",
+    "Фарби (лице)": "Inks (front)",
+    "Фольга (елемент-кліше)": "Foil (die element)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Foil and embossing: positions in “Sheet types” = parts",
+    "Цей варіант не можна застосувати як параметри програми": "This variant cannot be applied as program settings",
+    "Ціна типів (типи ↔ аркуші)": "Layout cost (layouts ↔ sheets)",
+    "Час процесора, с": "CPU time, s",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Partly by a switch; the remaining pairs are blocked by inks / coatings (fixed rules)",
+    "Чистих аркушів": "Net sheets",
+    "Читання та перевірка даних": "Reading and checking data",
+    "Що зробити": "What to do",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "If it is the same colour, keep only the colour in the column and move the pattern / die to “Hot foil stamping elements”; if it is a different foil (finish, brand), add it to settings.json → foil_materials",
+    "бежевий": "beige",
+    "без змін": "no change",
+    "без порушень": "without violations",
+    "блакитний": "light blue",
+    "блакитно-сірий": "blue-grey",
+    "бордовий": "burgundy",
+    "бронзовий": "bronze",
+    "бузковий": "lilac",
+    "бурштиновий": "amber",
+    "білий": "white",
+    "білий — без фольги": "white — no foil",
+    "бірюзовий": "turquoise",
+    "варіанти вимкнено": "variants disabled",
+    "введіть числа секунд": "enter seconds as numbers",
+    "вимкнено": "disabled",
+    "гірше за всіма показниками": "worse on all measures",
+    "для −1 типу": "for −1 layout",
+    "евристика (лише резерв)": "heuristic (fallback only)",
+    "жовтий": "yellow",
+    "закупівля кліше: ні": "die purchase: no",
+    "закупівля кліше: так": "die purchase: yes",
+    "збігається з поточними параметрами": "same as the current settings",
+    "зелений": "green",
+    "зі зворотом і без звороту": "with and without back side",
+    "колір не розпізнано": "colour not recognized",
+    "конгрев і без конгреву": "embossing and no embossing",
+    "коричневий": "brown",
+    "краще за всіма показниками": "better on all measures",
+    "ледь блакитний": "pale blue",
+    "лимонний": "lemon",
+    "малиновий": "raspberry",
+    "мінімум аркушів доведено": "minimum sheets proven",
+    "найкраще знайдене за ліміт часу (не доведено)": "best found within the time limit (not proven)",
+    "найкращий (Парето)": "best (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "has no effect on this order: no pair of parts changes compatibility",
+    "не встановлено (ліміт часу)": "not established (time limit)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "not established — increase the “What prevents improvement” limit and recalculate",
+    "не допомагає (доведено)": "does not help (proven)",
+    "не заважає: план на 1 тип менше існує і без поступок": "not a blocker: a plan with 1 layout fewer exists even without concessions",
+    "не перераховувався": "not recalculated",
+    "немає значень для перевірки": "no values to check",
+    "несумісні деталі": "incompatible parts",
+    "ні": "no",
+    "ні (доведено)": "no (proven)",
+    "ні (може бути менше)": "no (may be fewer)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "an identical result is guaranteed only with the same input workbook, settings file, solver versions and “Solver cache” = No (or a cleared cache) on both PCs",
+    "оранжево-коричневий": "orange-brown",
+    "основний результат": "main result",
+    "очікувався JSON-об’єкт": "a JSON object was expected",
+    "перламутровий": "pearlescent",
+    "помаранчевий": "orange",
+    "потоки фольги": "foil lanes",
+    "пошук без результату": "search without result",
+    "правило": "rule",
+    "прибирає 1 тип": "removes 1 layout",
+    "рожевий": "pink",
+    "розкладка та сама": "same layout",
+    "різні Debossing": "different Debossing",
+    "різні УФ-лаки": "different UV coatings",
+    "різні кліше конгреву": "different embossing dies",
+    "різні лаки ВД": "different aqueous coatings",
+    "різні лаки ВД 2-го прогону": "different 2nd-pass aqueous coatings",
+    "різні матеріали фольги": "different foil materials",
+    "світло-рожевий": "light pink",
+    "світло-сірий": "light grey",
+    "середньо-сірий": "medium grey",
+    "синій": "blue",
+    "старий формат окремого прогону зі звичайним лаком ВД": "legacy separate-pass format with regular aqueous coating",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "status: found within the limit — a smaller value did not work within the short time limit, but impossibility is not proven",
+    "сірий": "grey",
+    "так": "yes",
+    "темно-сірий": "dark grey",
+    "фольга і без фольги": "foil and no foil",
+    "фіолетовий": "violet",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "this does NOT prove that such a tolerance is insufficient (increase the variants limit)",
+    "червоний": "red",
+    "є порушення допуску — без поступок не застосовувати": "tolerance violations — do not apply without concessions",
+    "ємність аркуша": "sheet capacity",
+    "індивідуальний допуск": "part-specific tolerance",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "part-specific tolerance — PartTolPlusPct / PartTolMinusPct columns in the input workbook",
+    "немає листа": "no sheet",
+    "Закуповувати додаткові кліше конгреву": "Allow purchase of additional embossing dies",
+    "Макс. позицій на аркуші (конгрев)": "Max positions on a sheet (embossing)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "How many embossing dies to purchase: see the “Embossing dies to purchase” column on the “Part summary” sheet",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "“Embossing die positions”: part positions on a layout do not exceed it",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "“Embossing dies to purchase” = max positions on one layout − input embossing dies; without purchase — 0",
+    "закупівля кліше конгреву: так": "embossing die purchase: yes",
+    "закупівля кліше конгреву: ні": "embossing die purchase: no",
+    "немає колонок «Докупити кліше конгреву»": "no “Embossing dies to purchase” columns"
+  },
+  "common_patterns": [
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — opposite"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= default)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Yes"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: No"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "ERROR: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "ERROR {0}"
+    ],
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heuristic search: variant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Exact model: group {0}/{1} ({2} parts)"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Shared N: group {0} — “exact quantity” variant"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternative layouts: group {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "What prevents improvement: group {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Layout cost: group {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} layout"
+    ],
+    [
+      "{0} типи",
+      "{0} layouts"
+    ],
+    [
+      "{0} типів",
+      "{0} layouts"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Done: {0} layouts, {1} net sheets, status: {2}, self-check: {3}"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Refinement: step {0} (layouts {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Variants: {0}/{1} (processes: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Variants: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Pairs and search: {0}/{1} (processes: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Pairs and search: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Result: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Method: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Comparison: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Error: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Report: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Cancelled by user. Incomplete files removed: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Status: {0} · self-check OK ({1}/{2}) · layouts: {3} (lower bound {4}) · net sheets: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Self-check: ERROR ({0}) — see the “Self-check” sheet"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "The result failed the self-check: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Layouts: {0} (lower bound {1}; minimum proven: {2}) · net sheets: {3} · violations: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. #{1} {2} — {3} layouts, {4} net sheets"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Time: {0} · CP-SAT calls: {1}, time limit reached: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Warning: {0} solver calls were stopped by wall-clock time rather than the deterministic limit — this part of the result may differ on another PC (“Stage timing” sheet). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC fallback (only without CP-SAT): increase the advisor time limit."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Input workbook check: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Applied variant #{0} “{1}”: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "File: {0}. Select a row and click “Apply selected”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Layout calculator • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Solver cache cleared (files: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "selected: {0} (inactive: “Stock parts” = No)"
+    ],
+    [
+      "вибрано: {0}",
+      "selected: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Input template: error — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "The parameters contain an error: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "File not found: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Settings file: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json is damaged ({0}) — default settings were applied. The file was not changed."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json is damaged ({0}) — default settings were applied."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "My settings (user_settings.json) contain an error: {0} — defaults were applied."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, default {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "From {0} to {1} seconds. Default {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Set by the “{0}” mode ({1}). To change it, select the “Manual” mode."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "CPU cores: {0} — recommended: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "up to ~{0} {1} per part group + refinement {2}; variants — up to ~{3} per group in each scenario"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Machine constant (settings.json → machine only): maximum foil lanes (inserts) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” is not possible with the current settings — “{2}” selected."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Dimmed “{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Inactive “{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. The full change log is in CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "version {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Input template: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Conditions guide: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Example rows: {0}; calculator messages for the template: errors {1}, warnings {2} (intended — see the “Row guide” sheet)."
+    ],
+    [
+      "Папка: {0}",
+      "Folder: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (not in the input workbook)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Not filled in: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Exact model (OR-Tools CP-SAT) by group (heuristic: {0} → {1} layouts)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Exact model ({0}) by group (heuristic: {1} → {2} layouts)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristic (fallback only)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: highspy failed to load: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Layouts before/after: {0} → {1}; out of tolerance: {2}; above N with tolerance: {3}; net sheets: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "AQ pass 1: {0}; AQ pass 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "front — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "back — {0}"
+    ],
+    [
+      "заливка: {0}",
+      "fill: {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: {0} more parts with tolerance than allowed — increase “{1}” or allow mixes"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "shared N distributed between groups (not enough for all): group — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "lower bound reached ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "To get {0} instead of {1}: Option A — overrun only: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Option B — underrun only: {0}. Part-specific tolerance — PartTolPlusPct / PartTolMinusPct columns, or the “minimum layouts” mode."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Option B — underrun only: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "impossible even with concessions up to {0} % of the quantity (proven)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "impossible even with concessions up to {0} % of the quantity (not established within the time limit)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = Allowed: +{1} pairs in the group, +{2} pairs with other groups (see “Calculation variants” and “Group blocking”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Fewer than {0} is impossible: that many parts of the group are pairwise incompatible (inks, coatings, foil, embossing)."
+    ],
+    [
+      "зворот: {0}",
+      "back: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} inks together > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Removed by the switch: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr.{0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "with the same number of layouts, without violations and with at most +{0} % sheets — not found within the advisor time limit; groups with tolerance violations or a partial sheet are not considered"
+    ],
+    [
+      "так: −{0} тип",
+      "yes: −{0} layout"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} layouts, net sheets {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Within tolerance, but above {0} parts: printed {1}, allowed {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Within tolerance, but above {0} parts"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "The quantity is within tolerance, but more parts than allowed differ from the ordered quantity ({0}) — increase N or allow mixes"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Foil is entered in the legacy “Foil” format (colour and element in one name; rows: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "No makeready norms for {0} inks — the {1}-ink group was used"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: printed {1}, allowed {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Parts: {0}, quantity: {1} pcs, compatible groups: {2}, layouts at least: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Errors: {0}, warnings: {1}. The workbook can be calculated."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Errors: {0}, warnings: {1}. Fix the errors in the input workbook before calculating."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Hot foil stamping elements” = “{0}”: contains a note / date “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Foil die positions” = {0} → 0 after rounding down — no limit"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Foil die positions” = {0}, but no foil is specified — the number is ignored and does not limit placement"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Foil colour” = “{0}”: colour not recognized"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Foil colour” = “{0}”: looks like “{1}”, but has extra words “{2}” — accepted as a separate material (foil roll) “{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Foil colour” = “{0}”: looks like “{1}”, but has extra words “{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "More than one “+” in inks / coatings (rows: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Hot foil stamping elements: identical names with different spelling merged: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Foil colour (as in the file): identical names with different spelling merged: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Embossing: identical names with different spelling merged: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Identical inks with different spelling merged: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: identical names with different spelling merged: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Keep only the colour in the column; the pattern / die goes into “Hot foil stamping elements”. Otherwise it is a separate material “{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: “{1}” does not look like a coating name"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Inks separated by commas — read as separate inks (rows: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Foil “{0}”: material not recognized — accepted as a separate material “{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Foil “{0}”: the name contains a note / date “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Input workbook not found: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "layouts {0}, net sheets {1}, overrun {2} pcs"
+    ],
+    [
+      "гірший за №{0}",
+      "worse than #{0}"
+    ],
+    [
+      "допуск: {0}",
+      "tolerance: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "exact quantity: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "new pairs on a sheet: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "pairs split: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} layouts for +{1} net sheets ({2} sheets per layout)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} layouts for −{1} net sheets"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "same number of layouts, −{0} net sheets"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "same number of layouts, +{0} net sheets — worse"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ most profitable layout reduction: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Embossing on the sheet: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Foil elements in one lane: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Debossing on the sheet: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Overrun tolerance {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Underrun tolerance {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minimum sheets per layout {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Tolerance for {0} parts"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "A part on at most {0} layouts"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "CMYK and Pantone mix allowed + overrun tolerance {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "CMYK and Pantone mix allowed + tolerance for {0} parts"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Pair: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Search: minimum overrun tolerance {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Search: minimum underrun tolerance {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (currently {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "values checked: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "status: not established — not found within {0} in the short time limit"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Group {0} advice, option {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "#{0} over {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "#{0} under {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Not program settings: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "partial: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "input {0}, summary {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Each part within tolerance (+{0} % / −{1} %, part-specific tolerances)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Each part within tolerance (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Inks on each side ≤ {0} and “Ink count” = the larger side"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Scheme: one foil material per lane{0}; foil lane limit"
+    ],
+    [
+      "статус {0}",
+      "status {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "groups {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplicates"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Parts with quantity ≠ ordered ≤ N ({0}); “Within tolerance” in “Part summary” = independent count"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "with tolerance: {0}, allowed: {1}, “Within tolerance”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "pages {0}, layouts {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "advice checked: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "grid {0} col., legend from {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Rules”: sheet geometry = run parameters ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Each part on at most “Maximum layouts per part” ({0}) layouts; “Part summary” columns = independent count"
+    ],
+    [
+      "найбільше: {0}",
+      "maximum: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "short elements: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Group {0} ({1} parts)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Group {0} ({1} parts) — “exact quantity” (shared N)"
+    ],
+    [
+      "типів: {0}",
+      "layouts: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "steps accepted: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "group {0}: infeasibility core, calculations {1}, in the core {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "group {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "processes: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "scenarios recalculated: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "identical by parameters (result taken from the first): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "total worker-process time {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "“Embossing die positions” = {0} → 0 after rounding down — no limit"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "“Embossing die positions” = {0}, but no embossing is specified — the number is ignored and does not limit placement"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "No action needed; if the part has embossing, fill in “{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "“Allow purchase of additional embossing dies” = {0}: the “Embossing die positions” limit does not apply"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "The part may occupy at most {0} positions on a sheet (“Embossing die positions”), and there are no compatible parts to fill the remaining {1} positions: enable “Allow purchase of additional embossing dies”, change “Embossing on a sheet”, or increase the value in the column"
+    ]
+  ]
+}

@@ -1,0 +1,732 @@
+263 Calculadora de planificación de impresión\nVersión 3.8.0
+276 Resultado actual
+277 Resultado principal
+278 Variantes: procesos paralelos (0 = automático)
+279 Variantes: máximo de pares de interruptores
+280 Distribuciones alternativas por grupo
+281 Alternativas: máximo de hojas adicionales, %
+282 Variantes de cálculo: límite de tiempo por grupo, s
+283 «¿Qué lo impide?»: límite de tiempo por comprobación, s
+284 Banco de distribuciones y modelo de selección principal
+285 Análisis «¿Qué lo impide?»
+286 Núcleos del procesador: 
+288 De 1 a 7
+289 Introduce los valores de tiempo en segundos
+290 Por ejemplo
+297 No disponible
+298 Una pista es una columna
+305 Archivo no encontrado: 
+313 Guardar settings.json
+315 La calculadora leyó
+322 Aplicar los ajustes de la alternativa
+323 Archivo: 
+327 Se crearon dos archivos:\n
+328 \nCarpeta: 
+332 no es posible con los ajustes actuales — 
+333 seleccionado: 
+335 hasta aprox. 
+336 por grupo de piezas + refinamiento 
+337 ; variantes — hasta aprox. 
+338 por grupo en cada escenario
+339 Tipos de distribución: 
+340  (cota inferior 
+341 ; mínimo demostrado: 
+342 ) · hojas netas: 
+343  · infracciones: 
+344  distribuciones, 
+348  s (
+350  · llamadas a CP-SAT: 
+351 , límite de tiempo alcanzado: 
+353 No se encontraron problemas
+354 No encontrado
+358 INCOMPLETA
+367 Esquemas de hoja: las posiciones de las piezas permanecen fijas durante toda la tirada. #n.º = número de pieza (leyenda a la derecha).
+368 Foil: — estampado de foil en caliente (relleno — color del foil, explicación en el encabezado de cada hoja y en la leyenda; blanco — sin foil, violeta — color no reconocido). Rel.: — relieve (cliché). BA 1: / BA 2: — barniz acuoso 1.ª / 2.ª pasada en el anverso. UV: — barniz UV del anverso. Borde azul: continuo — UV en el anverso, discontinuo — UV solo en el reverso, doble — UV en ambas caras. CMYK: — tintas CMYK de la pieza (letra ausente — sin tinta). P: — Pantone. REV: — tintas del reverso; REV BA 1: / REV BA 2: / REV UV: — barnices del reverso. Los barnices de ambas caras también aparecen en el encabezado de la hoja.
+369 Versión del programa
+370 Número de tipos de distribución
+371 Método de cálculo
+372 Solucionadores disponibles
+373 Solucionadores no disponibles
+374 Núcleos del procesador
+375 Resultado reproducible (modo determinista)
+376 Hilos de CP-SAT
+377 Grupos iniciados desde la caché
+378 Versiones de los solucionadores
+379 Comparación entre equipos
+380 Distribuciones en el banco (todos los grupos)
+381 Grupos de piezas compatibles
+382 Cota inferior garantizada del número de tipos de distribución
+383 Diferencia respecto a la cota inferior, tipos
+384 Mínimo global del número de distribuciones demostrado
+385 Número de tipos según la heurística
+386 Número de infracciones
+387 Piezas con cantidad impresa distinta de la pedida (dentro de la tolerancia)
+388 Máximo de piezas que pueden variar (N)
+389 Máximo de distribuciones para una pieza (real)
+390 Piezas con sobrante enviado a stock
+391 Sobrante a stock, uds.
+392 Distribuciones parciales (posiciones vacías)
+393 Total de posiciones vacías
+394 Total de clichés de foil por comprar
+395 Total de exceso, uds.
+396 Total de defecto, uds.
+397 Redistribución de cantidades tras la fusión
+398 Piezas procesadas
+399 Suma de comprobación del libro de entrada (SHA-256)
+400 Tiempo de cálculo, s
+401 Orientación
+402 Code:posiciones
+403 New Item number:posiciones
+404 Número de tintas
+406 Barnices
+407 Barniz acuoso, 1.ª pasada: piezas
+408 Barniz acuoso, 2.ª pasada: piezas
+409 Barniz UV: posiciones
+410 Barniz UV: tipos
+411 Barniz UV: piezas
+412 Foil: posiciones
+413 Foil: materiales
+414 Foil: tipos
+415 Foil: piezas
+416 Pistas de foil
+417 Relieve: posiciones
+418 Relieve: tipos
+419 Relieve: piezas
+420 Reverso: posiciones
+421 Reverso: piezas
+422 Bajorrelieve: posiciones
+423 Bajorrelieve: piezas
+425 Mínimo dentro de la tolerancia, uds.
+426 Máximo dentro de la tolerancia, uds.
+427 Diferencia, uds.
+428 Diferencia, %
+429 Tolerancia de la pieza, %
+430 Distribuciones que contienen la pieza
+431 En distribuciones
+432 Clichés de foil (entrada)
+433 Máximo de posiciones en una distribución
+434 Clichés por comprar
+435 Grupo
+436 Cantidad, uds.
+437 Piezas (n.º)
+438 Distribuciones (heurística)
+439 Distribuciones (resultado)
+440 Cota inferior (garantizada)
+441 Mínimo del grupo (modelo exacto)
+442 Mínimo demostrado
+443 Reserva sobre la cota inferior, distribuciones
+444 Explicación de la cota inferior
+445 Distribuciones en el banco
+446 Estado del cálculo
+447 Qué podría eliminar una distribución (asesor)
+448 CP-SAT fase B: objetivo
+449 CP-SAT fase B: cota inferior
+450 CP-SAT fase B: brecha
+451 Grupo A
+452 Grupo B
+453 Piezas A
+454 Piezas B
+455 Pares de piezas
+456 Factor de bloqueo (par: regla)
+457 Interruptores que pueden eliminar el bloqueo
+458 Conclusión
+459 Exceso, uds.
+460 Diferencia respecto al principal, hojas
+461 Hojas por distribución eliminada
+462 Distribuciones por grupo
+463 Pareto (entre las halladas)
+464 Estado (v3.3.0)
+465 Alternativa
+466 Comparado con el principal
+467 Distribuciones en el grupo
+468 Pieza / regla
+469 Sin límite de tolerancia de exceso (stock)
+470 Sin esta pieza
+471 Motivo / cambio sugerido
+472 Indicador
+473 Valor
+474 Regla
+476 Descripción
+477 Parámetros de ejecución (claves internas)
+478 Etapa
+479 Inicio, s
+480 Duración, s
+481 Tiempo de CPU, s
+482 CPU / duración
+483 Llamadas a CP-SAT
+484 Llamadas a PuLP (HiGHS / CBC)
+485 Límite de tiempo alcanzado
+486 Óptimo demostrado
+487 CP-SAT: tiempo determinista
+488 CP-SAT: tiempo real, s
+489 Segundos por unidad de tiempo determinista
+490 Se activó la protección de tiempo real
+491 Cantidad
+492 Nota
+493 Modificado
+495 Diferencia respecto al principal
+496 Qué cambió
+497 Tipos de distribución ↔ hojas netas (verde = mejor, Pareto)
+498 Mejor (Pareto)
+499 Otras
+500 Tipos de distribución ↔ hojas netas
+501 Hoja «Bloqueos»
+502 Stock
+503 Dentro de la tolerancia
+504 Defecto fuera de tolerancia
+505 Exceso fuera de tolerancia
+506 No colocadas (consulta «Problemas»)
+507 sin límite
+508 No hay normas de puesta a punto para 
+509  tintas; se usó el grupo de 
+511  (individual)
+512  · stock: exceso sin límite
+515  · PARCIAL: posiciones vacías 
+516 , alimentación por columnas ↓
+517 , alimentación por filas →
+518 las posiciones permanecen fijas durante toda la tirada
+519 Regla:
+836  (elementos distintos y piezas sin foil permitidos)
+837  (elementos distintos, sin piezas sin foil)
+838  y un elemento de foil (piezas sin foil permitidas)
+839  y un elemento de foil sin piezas sin foil
+841 1 Lectura de la entrada y las normas
+842 10 Resultado en Excel
+843 11 PDF de esquemas
+844 12 Autocomprobación V01–V54
+845 2 Heurística
+846 3 Modelo exacto por grupo
+847 4 Asesor «qué elimina una distribución»
+848 5 Bloqueo de grupos
+849 6 Coste de la distribución
+850 7 Distribuciones alternativas
+851 8 Qué impide mejorar
+852 9 Variantes de cálculo
+853 CMYK y Pantone
+854 CP-SAT: primero el mínimo de distribuciones, luego las hojas
+855 Bajorrelieve y ninguno
+856 OR-Tools CP-SAT: mínimo demostrado globalmente
+857 El PDF de esquemas existe, páginas = distribuciones
+858 «Distribuciones alternativas» (comprobación completa v3.3.0): cada distribución completa; tintas, barnices, CMYK/Pantone, relieve, bajorrelieve, compatibilidad, clichés, pistas de foil; límite de distribuciones por pieza; todas las piezas del grupo cubiertas; tolerancia y N común; hojas con puesta a punto como máximo +% del resultado principal
+859 «Clichés por comprar» = máximo de posiciones en una distribución − clichés de entrada; sin compra — 0
+860 «Posiciones de cliché de foil»: las posiciones de la pieza en una distribución no lo superan
+861 La «Reserva de tipos» está presente
+862 «Reserva de tipos»: suma de distribuciones = resultado; cota ≤ distribuciones; suma de cotas = «Comprobación»; grupos = recuento independiente
+863 «Tipos de hoja»: Code y New Item number — las mismas piezas, orden y posiciones que en «Piezas en la hoja»; cada uno en una línea nueva
+864 «Tipos de hoja»: ambas pasadas de barniz acuoso / barniz UV / foil / relieve — posiciones en la hoja; «Barnices» — por cara; «…: piezas» — «#n.º:posiciones» de cada pieza
+865 «Coste de tipos»: «Pareto = sí» solo en filas no dominadas; la fila del resultado principal = el resultado
+866 Tolerancias propias de cada pieza: «Tolerancia de la pieza, %» = valores de entrada
+867 Info
+868 Información — no se requiere ninguna acción
+869 Información — las mayúsculas, los espacios sobrantes y las letras cirílicas/latinas de aspecto idéntico no hacen que un barniz o un foil sea distinto
+870 Información: 0 o en blanco = el número de posiciones de la pieza en una hoja no está limitado
+871 Información: calculado como en 3.6.7. Se recomiendan las columnas «Color del foil» y «Elementos de estampado en caliente» (conversión: tools/convert_foil_columns.py)
+872 Información; introduce una cantidad si la pieza es necesaria
+873 No se encontraron otras distribuciones
+876 Sin normas de puesta a punto
+877 Sin el modelo exacto (solo heurística)
+878 Barniz acuoso, 1.ª pasada (reverso)
+879 Barniz acuoso 2.ª pasada y ninguno
+880 Barniz acuoso, 2.ª pasada (reverso)
+881 Variantes: «Diferencia de hojas netas» = neto − neto del resultado principal; «mejor (Pareto)» = no dominado; conclusión según las hojas netas
+882 Variantes: los «ajustes predeterminados» se calculan con el mismo método que el resultado principal
+883 Variantes: método de la fila predeterminada
+884 Variantes: primera fila = resultado principal
+885 Variantes: diferencia de hojas netas, Pareto, conclusión
+886 No se encontraron variantes sin infracciones mejores que el resultado principal.
+888 Libro de entrada sin cambios (SHA-256 antes = después)
+889 La diferencia y la diferencia % se calculan correctamente
+890 Una pieza en cualquier número de distribuciones
+891 Una pieza colocada en una hoja no tiene mensaje «no se puede colocar»; un elemento de foil cuyos clichés no llenan una pista solo se coloca con compra de clichés u hoja parcial (la pista solo contiene ese elemento y posiciones vacías)
+892 Piezas de stock: solo las piezas seleccionadas no tienen límite de exceso; el sobrante no cuenta para N; estado «Stock»
+893 Piezas impresas por ambas caras junto con piezas impresas solo por el anverso
+894 Piezas con y sin reverso — según el interruptor
+895 Las piezas de distintos grupos de compatibilidad nunca comparten hoja
+896 Antes del primer «+» está el anverso y todo lo posterior es el reverso. Revisa la hoja «Piezas»
+897 Añade una palabra clave en settings.json → foil_materials o corrige el color (plata / oro …)
+898 Añade una palabra clave en settings.json → foil_materials o corrige el nombre (plata / oro …)
+899 Tolerancia de exceso de la pieza, %
+900 Tolerancia de defecto de la pieza, %
+901 Refinamiento de 2–3 distribuciones
+902 No se requiere ninguna acción; si la pieza tiene foil, rellena «Color del foil»
+903 Heurística (solucionadores exactos desactivados o no instalados)
+904 Elementos de foil en una pista
+905 Ninguna pieza tiene 0 uds. (salvo los «no se puede colocar» confirmados de forma independiente, con el motivo en «Problemas»)
+906 Con normas de puesta a punto
+907 Para aplicar los ajustes de una variante, usa «Aplicar variante…».
+908 Calculadora de distribución
+909 Cada distribución: posiciones de piezas + vacías = posiciones de la hoja; vacías solo si se permite una hoja parcial
+910 No hay columnas ni filas «Puesta a punto» / «Hojas por emitir» en el resultado; no hay columnas ocultas
+911 Color del foil (tal como figura en el archivo)
+912 Máx. de posiciones en una hoja (foil)
+913 Matriz de distribución = posiciones × hojas
+914 Mezcla de CMYK y Pantone
+915 Foil y piezas sin foil en una hoja
+916 Piezas con y sin 2.ª pasada de barniz acuoso
+917 Impreso = suma sobre las distribuciones
+918 Mejores variantes sin infracciones (hoja «Variantes de cálculo»):
+925 Defecto, uds.
+926 No hay dos distribuciones idénticas (se habrían fusionado)
+927 No hay piezas
+928 No hay ninguna pieza con cantidad mayor que cero
+929 No hay archivo de normas
+930 Seleccionado
+931 Los elementos idénticos con notas distintas cuentan como clichés distintos — elimina la nota si es el mismo cliché
+932 Estimación con los ajustes actuales; el mínimo exacto se conocerá tras el cálculo
+933 Pares de interruptores y búsqueda de N / tolerancia
+934 Comprueba el valor: puede ser una nota y no un barniz (las piezas con «barnices» distintos no compartirán hoja)
+935 Comprueba el número de tintas en la hoja «Piezas»; el separador estándar es «;»
+936 Entrega ambos archivos a la IA: la plantilla muestra el formato y la guía las condiciones.
+937 Asesor: un consejo aplicado elimina una distribución
+938 Asesor: un consejo aplicado elimina realmente una distribución
+939 Infracciones de tolerancia
+940 Búsqueda: N mínimo de piezas con tolerancia sin infracciones
+941 Búsqueda: menor N suficiente de piezas con tolerancia
+942 Reglas de la 1.ª y la 2.ª pasada de barniz acuoso en cada cara
+943 Regla CMYK / Pantone (anverso y reverso por separado)
+944 Regla de materiales de foil distintos
+945 Regla: foil y piezas sin foil en una hoja
+946 Omitida: cantidad = 0
+947 Banco de distribuciones: modelo principal
+948 Banco de distribuciones: recopilación
+949 Los totales de «Comprobación» = sumas sobre las distribuciones
+950 Resumen
+952 Diferencia de hojas netas
+953 Materiales de foil distintos
+954 Ninguna pieza ni regla individual pudo eliminar una distribución
+955 Ajustes predeterminados (mismo método, límite de tiempo corto)
+956 El estado coincide con las infracciones
+957 Se crearon dos archivos:
+958 Hay un esquema para cada distribución
+959 Esquema: número de tintas en el encabezado = «Tipos de hoja»
+960 Esquema: las etiquetas Foil / Rel. / Baj. / BA 1 / BA 2 / UV / CMYK / P / Rev. corresponden a la pieza (anverso y reverso)
+961 Esquema: un material de foil por pista; límite de pistas de foil
+962 Esquema: todas las celdas, números de pieza = posiciones de la distribución
+963 Esquemas (Excel) sin «emitir … hojas»; los encabezados de los esquemas muestran solo hojas netas
+964 Esquemas: Code, New Item number y «Foil (color)» en la leyenda = libro de entrada
+965 Esquemas: la leyenda está a la derecha de la cuadrícula, tras una columna vacía, y no se superpone al esquema
+966 Escenarios de un solo parámetro
+967 Sí — globalmente
+968 El término «Hojas netas» se usa en todo el resultado (el término antiguo no aparece)
+969 Distribuciones ↔ hojas netas (verde — mejor, Pareto)
+970 Cantidad = 0 — la fila se omitirá
+971 Cantidad de cada distribución ≥ mínimo
+972 UV y sin UV
+973 Barniz UV (reverso)
+974 Barniz UV: como máximo un tipo por cara; regla de mezcla
+975 Barniz UV: posiciones en «Tipos de hoja» = posiciones de las piezas con UV
+976 Atención
+977 Todas las piezas de entrada están en el resumen, las cantidades coinciden
+978 Todas las hojas del resultado están presentes
+979 Todas las mezclas permitidas
+980 Todas las mezclas prohibidas
+981 El archivo .variants.json (botón «Aplicar variante») = la hoja «Variantes de cálculo»
+982 El archivo .variants.json = la hoja «Variantes de cálculo»
+983 Tintas (reverso)
+984 Tintas (anverso)
+985 Foil (elemento del cliché)
+986 Foil y relieve: posiciones en «Tipos de hoja» = piezas
+987 Esta variante no se puede aplicar como ajustes del programa
+988 Coste de la distribución (distribuciones ↔ hojas)
+989 En parte mediante un interruptor; los pares restantes los bloquean las tintas / barnices (reglas fijas)
+990 Qué hacer
+991 Si es el mismo color, deja solo el color en la columna y pasa el patrón / cliché a «Elementos de estampado en caliente»; si es otro foil (acabado, marca), añádelo en settings.json → foil_materials
+993 sin cambios
+994 sin infracciones
+996 gris azulado
+999 lila
+1002 blanco — sin foil
+1004 variantes desactivadas
+1005 desactivado
+1006 peor en todos los indicadores
+1007 para −1 distribución
+1008 heurística (solo respaldo)
+1010 compra de clichés: no
+1011 compra de clichés: sí
+1012 igual que los ajustes actuales
+1014 con y sin reverso
+1015 color no reconocido
+1016 relieve y sin relieve
+1018 mejor en todos los indicadores
+1019 azul pálido
+1020 limón
+1022 mínimo de hojas demostrado
+1023 mejor hallado dentro del límite de tiempo (no demostrado)
+1024 mejor (Pareto)
+1025 no afecta a este pedido: ningún par de piezas cambia la compatibilidad
+1026 no determinado (límite de tiempo)
+1027 no determinado — aumenta el límite de «Qué impide mejorar» y vuelve a calcular
+1028 no ayuda (demostrado)
+1029 no es un obstáculo: existe un plan con 1 distribución menos incluso sin concesiones
+1030 no recalculado
+1031 no hay valores que comprobar
+1032 piezas incompatibles
+1033 no (demostrado)
+1034 no (puede haber menos)
+1035 solo se garantiza un resultado idéntico con el mismo libro de entrada, archivo de ajustes y versiones de solucionadores, y con «Caché del solucionador» = No (o caché vaciada) en ambos equipos
+1036 naranja amarronado
+1037 resultado principal
+1040 pistas de foil
+1041 búsqueda sin resultado
+1042 regla
+1043 elimina 1 distribución
+1045 misma distribución
+1046 bajorrelieves distintos
+1047 barnices UV distintos
+1048 clichés de relieve distintos
+1049 barnices acuosos distintos
+1050 barnices acuosos de 2.ª pasada distintos
+1051 materiales de foil distintos
+1052 rosa claro
+1053 gris claro
+1054 gris medio
+1056 formato antiguo de pasada separada con barniz acuoso normal
+1057 estado: hallado dentro del límite — un valor menor no funcionó en el límite de tiempo corto, pero la imposibilidad no está demostrada
+1059 gris oscuro
+1060 foil y sin foil
+1062 esto NO demuestra que esa tolerancia sea insuficiente (aumenta el límite de variantes)
+1064 infracciones de tolerancia — no aplicar sin concesiones
+1065 capacidad de la hoja
+1067 tolerancia propia de la pieza — columnas PartTolPlusPct / PartTolMinusPct del libro de entrada
+1068 no hay hoja
+1069 no es un parámetro de la aplicación
+1070 no hay valores que aplicar
+1071 la tolerancia propia de la pieza se define en las columnas de entrada PartTolPlusPct / PartTolMinusPct
+1072 plan principal
+1073 sin cambios
+1074 tolerancia: 
+1075 cantidad exacta: 
+1076 pares nuevos en la hoja: 
+1077 pares separados: 
+1078 peor que #
+1079 distribuciones por +
+1080  hojas netas (
+1081  hojas por distribución)
+1082 mismo número de distribuciones, −
+1083 mismo número de distribuciones, +
+1084  hojas netas — peor
+1085 distribuciones por −
+1086 una distribución menos
+1087 el menor N de piezas con tolerancia permitida sin infracciones
+1088 el menor N suficiente de piezas con tolerancia permitida
+1089 tolerancia mínima de exceso
+1090 tolerancia mínima de defecto
+1091 Búsqueda:
+1092 Guía de columnas
+1093 Guía de ejemplos
+1094 Ejemplos analizados
+1095 Condiciones
+1096 Libro de entrada no encontrado: 
+1097 dentro de la tolerancia: 
+1098 dentro de la tolerancia, pero por encima de 
+1101 distribuciones, hojas netas 
+1102 tipos de distribución 
+1104 Fase B
+1105 mensaje informativo
+1106 «Sí»
+1107 «No»
+1108 «Permitido»
+1109 «Prohibido»
+1110 «Solo hoja homogénea»
+1111 «Un elemento y sin relieve»
+1112 «Cualquier mezcla»
+1113 «Combinado con piezas sin bajorrelieve»
+1114 «Solo un elemento por pista»
+1115 «Un elemento y piezas sin foil»
+1116 «Elementos de foil distintos sin piezas lisas»
+1117 «Elementos de foil distintos y piezas lisas»
+1118 «Ligero»
+1119 «Medio»
+1120 «Pesado»
+1121 «Manual»
+1124 Informe: 
+1125 Autocomprobación: ERROR (
+1126 ) — consulta la hoja «Autocomprobación»
+1127 Autocomprobación correcta (
+1128 Estado: 
+1129  · autocomprobación correcta (
+1130 Listo: 
+1131  distribuciones, netas 
+1132  hojas, estado: 
+1133 , autocomprobación: 
+1134 La plantilla de entrada no superó la comprobación: 
+1136 Guía de condiciones: 
+1137 Caché del solucionador vaciada (archivos: 
+1138  (inactivo: 
+1139  — recomendado: «
+1140 ». 
+1141 Establecido por el modo «
+1142 » (
+1143 ). Para cambiarlo, elige «Manual».
+1144 predeterminado 
+1145 por ejemplo 
+1146  o 
+1147  s por grupo de piezas + refinamiento 
+1148 De 
+1149  a 
+1150  segundos. Predeterminado 
+1151  s.
+1152  (no está en el libro de entrada)
+1153 «Piezas de stock» = No
+1154 Constante de la máquina (solo settings.json → machine): máximo de pistas de foil (insertos) = 
+1155 mínimo demostrado: 
+1158 No se pudo comprobar el recurso compartido de actualizaciones:\n\n
+1159 No se pudo iniciar el instalador:\n\n
+1160 No se encontró el componente del instalador:\n
+1161 Foil: 
+1166 UV: 
+1176 guía de condiciones
+1177 guía de formato y procesamiento
+1178 Generado el 
+1179 filas de ejemplo
+1180 hoja «
+1181 cada fila muestra
+1182 una forma admitida de introducir los datos
+1183 Esto no es un pedido real
+1184 sintético
+1185 Tarea
+1186 Convertir hojas de cálculo de producción
+1187 La calculadora lee solo esta hoja
+1188 una celda vacía significa
+1189 Una pieza por fila
+1190 debe ser único en el libro
+1191 Cantidad
+1192 un número entero de unidades
+1193 regístralo en el informe de conversión
+1194 déjalo en blanco
+1195 La salida debe ser un .xlsx que contenga VALORES
+1196 no debe haber errores
+1197 Se cubre cada columna
+1198 filas de ejemplo: 
+1199 la calculadora omite
+1200 Cada fila tiene un nivel
+1201 usa este formato
+1202 aceptado
+1203 la calculadora informa
+1204 la calculadora emite un mensaje
+1205 excluido del cálculo
+1206 La plantilla no contiene filas que la calculadora rechazaría
+1207 advertencias: 
+1208 mensajes informativos: 
+1209 Consulta los mensajes
+1210 muestra cómo interpretó la calculadora cada fila
+1211 La plantilla no contiene fórmulas
+1212 Diccionario de colores de foil
+1213 La plantilla es independiente de los ajustes de cálculo actuales
+1214 ajustes predeterminados
+1215 La plantilla contiene ejemplos VARIADOS, no un pedido real
+1216 esto es lo esperado
+1217 Requisitos del libro
+1218 archivos temporales
+1219 fila de encabezados
+1220 error
+1221 Los encabezados de columna deben ser únicos
+1222 Las columnas pueden aparecer en cualquier orden
+1223 Columnas obligatorias
+1224 Opcional
+1225 Las filas totalmente vacías se omiten
+1226 La calculadora no modifica el libro de entrada
+1227 Reglas de introducción de datos
+1228 En blanco significa
+1229 los espacios sobrantes y de no separación se unifican
+1230 Las mayúsculas y minúsculas y las letras cirílicas/latinas de aspecto idéntico
+1231 no hacen que los nombres sean
+1232 distintos
+1233 Anverso / reverso
+1234 antes del primer «+» está el anverso
+1235 todo lo posterior es el reverso
+1236 Los valores de tolerancia son SIEMPRE porcentajes
+1237 Por columna
+1238 Un nombre vacío
+1239 advertencia
+1240 Límite de clichés de foil
+1241 NO acepta
+1242 Aceptado con una advertencia
+1243 Entradas ambiguas
+1244 la calculadora leerá
+1245 Mensajes de la calculadora
+1246 Flujo de trabajo
+1247 Guarda un libro .xlsx que contenga valores
+1248 Filas: 
+1249 Pieza:
+1250 Tintas:
+1251 Foil:
+1252 Barnices:
+1258 {0} — lo contrario
+1259 {0} (= predeterminado)
+1260 {0}: Sí
+1261 {0}: No
+1262 ERROR: {0}
+1263 ERROR {0}
+1264 N común: grupo {0} — variante «cantidad exacta»
+1265 Distribuciones alternativas: grupo {0}
+1266 Qué impide mejorar: grupo {0}
+1267 Coste de la distribución: grupo {0}, {1}
+1268 {0} distribución
+1269 {0} distribuciones
+1270 Refinamiento: paso {0} (distribuciones {1})
+1271 Variantes: {0}/{1} (procesos: {2})
+1272 Variantes: {0}/{1}
+1273 Pares y búsqueda: {0}/{1} (procesos: {2})
+1274 Pares y búsqueda: {0}/{1}
+1276 Resultado: {0}
+1277 Método: {0}
+1278 Comparación: {0}
+1279 Error: {0}
+1280 Informe: {0}
+1281 Cancelado por el usuario. Archivos incompletos eliminados: {0}
+1282 Estado: {0} · autocomprobación correcta ({1}/{2}) · distribuciones: {3} (cota inferior {4}) · hojas netas: {5} · {6} s
+1283 Autocomprobación: ERROR ({0}) — consulta la hoja «Autocomprobación»
+1284 El resultado no superó la autocomprobación: {0}
+1285 Distribuciones: {0} (cota inferior {1}; mínimo demostrado: {2}) · hojas netas: {3} · infracciones: {4}
+1286   {0}. #{1} {2} — {3} distribuciones, {4} hojas netas
+1287 Tiempo: {0} · llamadas a CP-SAT: {1}, límite de tiempo alcanzado: {2}
+1288 {0} — {1} s ({2} %)
+1289 Atención: {0} llamadas al solucionador se detuvieron en el límite de tiempo real y no en el determinista — esta parte del resultado puede diferir en otro equipo (hoja «Tiempos por etapa»). Para CP-SAT, establece settings.json → solver → det_wall_cap_sec = 0; para el solucionador de respaldo PuLP/HiGHS/CBC (sin CP-SAT), aumenta el límite de tiempo del asesor.
+1290 Comprobación del libro de entrada: {0}
+1291 Variante #{0} «{1}» aplicada: {2}
+1292 Archivo: {0}. Selecciona una fila y haz clic en «Aplicar selección».
+1293 Calculadora de distribución • Print Plan Solver {0}
+1294 Caché del solucionador vaciada (archivos: {0}).
+1295 seleccionado: {0} (inactivo: «Piezas de stock» = No)
+1296 seleccionado: {0}
+1297 Plantilla de entrada: error — {0}
+1298 Los parámetros contienen un error: {0}
+1299 Archivo no encontrado: {0}
+1300 Archivo de ajustes: {0}
+1301 settings.json está dañado ({0}) — se aplicaron los ajustes predeterminados. El archivo no se modificó.
+1302 user_settings.json está dañado ({0}) — se aplicaron los ajustes predeterminados.
+1303 Mis ajustes (user_settings.json) contienen un error: {0} — se aplicaron los predeterminados.
+1304 {0}–{1}, predeterminado {2}
+1305 De {0} a {1} segundos. Predeterminado {2} s.
+1306 Establecido por el modo «{0}» ({1}). Para cambiarlo, elige el modo «Manual».
+1307 Núcleos del procesador: {0} — recomendado: «{1}». {2}
+1308 hasta aprox. {0} {1} por grupo de piezas + refinamiento {2}; variantes — hasta aprox. {3} por grupo en cada escenario
+1309 Constante de la máquina (solo settings.json → machine): máximo de pistas de foil (insertos) = {0}.
+1310 «{0}»: «{1}» no es posible con los ajustes actuales — se seleccionó «{2}».
+1311 «{0}» atenuado: {1}.
+1312 «{0}» inactivo: {1}.
+1313 Print Plan Solver {0}. El historial completo de cambios está en CHANGELOG.md.
+1314 versión {0}
+1315 Plantilla de entrada: {0}
+1316 Guía de condiciones: {0}
+1317 Filas de ejemplo: {0}; mensajes de la calculadora sobre la plantilla: errores {1}, advertencias {2} (intencionado — consulta la hoja «Guía de ejemplos»).
+1318 Carpeta: {0}
+1319 #{0}: {1}
+1320 {0} (no está en el libro de entrada)
+1321 Sin rellenar: {0}
+1322 Modelo exacto (OR-Tools CP-SAT) por grupo (heurística: {0} → {1} distribuciones)
+1323 Modelo exacto ({0}) por grupo (heurística: {1} → {2} distribuciones)
+1324 {0} → heurística (solo respaldo)
+1325 PuLP/HiGHS: no se pudo cargar highspy: {0}
+1326 Distribuciones antes/después: {0} → {1}; fuera de tolerancia: {2}; por encima de N con tolerancia: {3}; hojas netas: {4}
+1327 Correcto ({0}/{1})
+1328 BA 1: {0}; BA 2: {1}; UV: {2}
+1329 anverso — {0}
+1330 reverso — {0}
+1331 {0} — {1}
+1332 OR-Tools CP-SAT: {0} piezas con tolerancia más de las permitidas — aumenta «{1}» o permite las mezclas
+1333 el N común se repartió entre los grupos (no alcanzaba para todos): grupo — {0}
+1334 cota inferior alcanzada ({0})
+1335 Para obtener {0} en lugar de {1}: opción A — solo exceso: {2}
+1336 Opción B — solo defecto: {0}. Tolerancia propia de la pieza — columnas PartTolPlusPct / PartTolMinusPct, o el modo «mínimo de distribuciones».
+1337 Opción B — solo defecto: {0}
+1338 imposible incluso con concesiones de hasta el {0} % de la cantidad (demostrado)
+1339 imposible incluso con concesiones de hasta el {0} % de la cantidad (no determinado dentro del límite de tiempo)
+1340 «{0}» = Permitido: +{1} pares en el grupo, +{2} pares con otros grupos (consulta «Variantes de cálculo» y «Bloqueo de grupos»)
+1341 Menos de {0} es imposible: tantas piezas del grupo son incompatibles dos a dos (tintas, barnices, foil, relieve).
+1342 reverso: {0}
+1343 {0} tintas en total > {1}
+1344 {0}: {1}
+1345 Lo elimina el interruptor: {0}
+1346 gr.{0}: {1}
+1347 con el mismo número de distribuciones, sin infracciones y con como máximo +{0} % de hojas — no se encontró dentro del límite de tiempo del asesor; no se consideran los grupos con infracciones de tolerancia u hoja parcial
+1348 sí: −{0} distribución
+1349 {0} distribuciones, hojas netas {1}
+1350 Dentro de la tolerancia, pero por encima de {0} piezas: impreso {1}, permitido {2}
+1351 Dentro de la tolerancia, pero por encima de {0} piezas
+1352 La cantidad está dentro de la tolerancia, pero más piezas de las permitidas difieren de la cantidad pedida ({0}) — aumenta N o permite las mezclas
+1353 El foil se introdujo en el formato antiguo «Foil» (color y elemento en un solo nombre; filas: {0})
+1354 No hay normas de puesta a punto para {0} tintas — se usó el grupo de {1} tintas
+1355 {0}: impreso {1}, permitido {2}
+1356 Piezas: {0}, cantidad: {1} uds., grupos compatibles: {2}, distribuciones al menos: {3}
+1357 Errores: {0}, advertencias: {1}. El libro se puede calcular.
+1358 Errores: {0}, advertencias: {1}. Corrige los errores del libro de entrada antes de calcular.
+1359 «Elementos de estampado en caliente» = «{0}»: contiene una nota / fecha «{1}»
+1360 «Posiciones de cliché de foil» = {0} → 0 tras redondear hacia abajo — sin límite
+1361 «Posiciones de cliché de foil» = {0}, pero no se indica foil — el número se ignora y no limita la colocación
+1362 «Color del foil» = «{0}»: color no reconocido
+1363 «Color del foil» = «{0}»: se parece a «{1}», pero tiene palabras adicionales «{2}» — aceptado como material distinto (bobina) «{3}»
+1364 «Color del foil» = «{0}»: se parece a «{1}», pero tiene palabras adicionales «{2}»
+1365 Más de un «+» en tintas / barnices (filas: {0})
+1366 Elementos de estampado en caliente: se fusionaron nombres idénticos con distinta ortografía: {0}
+1367 Color del foil (tal como figura en el archivo): se fusionaron nombres idénticos con distinta ortografía: {0}
+1368 Relieve: se fusionaron nombres idénticos con distinta ortografía: {0}
+1369 Se fusionaron tintas idénticas con distinta ortografía: {0}
+1370 {0}: se fusionaron nombres idénticos con distinta ortografía: {1}
+1371 Deja solo el color en la columna; el patrón / cliché va en «Elementos de estampado en caliente». De lo contrario es un material distinto «{0}»
+1372 {0}: «{1}» no parece un nombre de barniz
+1373 Tintas separadas por comas — leídas como tintas distintas (filas: {0})
+1374 Foil «{0}»: material no reconocido — aceptado como material distinto «{1}»
+1375 Foil «{0}»: el nombre contiene una nota / fecha «{1}»
+1376 Libro de entrada no encontrado: {0}
+1377 distribuciones {0}, hojas netas {1}, exceso {2} uds.
+1378 peor que #{0}
+1379 tolerancia: {0}
+1380 cantidad exacta: {0}
+1381 pares nuevos en una hoja: {0}
+1382 pares separados: {0}
+1383 −{0} distribuciones por +{1} hojas netas ({2} hojas por distribución)
+1384 +{0} distribuciones por −{1} hojas netas
+1385 mismo número de distribuciones, −{0} hojas netas
+1386 mismo número de distribuciones, +{0} hojas netas — peor
+1387 ★ reducción de distribuciones más rentable: {0}
+1388 Relieve en la hoja: {0}
+1389 Elementos de foil en una pista: {0}
+1390 Bajorrelieve en la hoja: {0}
+1391 Tolerancia de exceso {0} %
+1392 Tolerancia de defecto {0} %
+1393 Mínimo de hojas por distribución {0}
+1394 Tolerancia para {0} piezas
+1395 Una pieza en como máximo {0} distribuciones
+1396 Mezcla de CMYK y Pantone permitida + tolerancia de exceso {0} %
+1397 Mezcla de CMYK y Pantone permitida + tolerancia para {0} piezas
+1398 Par: {0} + {1}
+1399 Búsqueda: tolerancia mínima de exceso {0}
+1400 Búsqueda: tolerancia mínima de defecto {0}
+1401 {0} = {1} (actualmente {2})
+1402 valores comprobados: {0}
+1403 estado: no determinado — no encontrado dentro de {0} en el límite de tiempo corto
+1404 Consejo del grupo {0}, opción {1}: {2}
+1405 #{0} exceso {1} %
+1406 #{0} defecto {1} %
+1407 No son ajustes del programa: {0}
+1408 parcial: {0}
+1409 mínimo {0}
+1410 entrada {0}, resumen {1}
+1411 Cada pieza dentro de la tolerancia (+{0} % / −{1} %, tolerancias propias de cada pieza)
+1412 Cada pieza dentro de la tolerancia (+{0} % / −{1} %)
+1413 Tintas en cada cara ≤ {0} y «Número de tintas» = la cara mayor
+1414 Esquema: un material de foil por pista{0}; límite de pistas de foil
+1415 estado {0}
+1416 grupos {0} / {1}
+1417 {0} duplicados
+1418 Piezas con cantidad ≠ pedida ≤ N ({0}); «Dentro de la tolerancia» en «Resumen de piezas» = recuento independiente
+1419 con tolerancia: {0}, permitido: {1}, «Dentro de la tolerancia»: {2}
+1420 páginas {0}, distribuciones {1}
+1421 consejos comprobados: {0}
+1422 cuadrícula {0} col., leyenda desde {1}
+1423 «Reglas»: geometría de la hoja = parámetros de ejecución ({0} × {1} = {2})
+1424 Cada pieza en como máximo «Máximo de tipos de distribución por pieza» ({0}) distribuciones; columnas de «Resumen de piezas» = recuento independiente
+1425 máximo: {0}
+1426 elementos con clichés insuficientes: {0}
+1427 Grupo {0} ({1} piezas)
+1428 Grupo {0} ({1} piezas) — «cantidad exacta» (N común)
+1429 distribuciones: {0}
+1430 pasos aceptados: {0}
+1431 grupo {0}: núcleo de inviabilidad, cálculos {1}, en el núcleo {2}
+1432 grupo {0}: {1}
+1433 procesos: {0}
+1434 escenarios recalculados: {0}
+1435 idénticos por parámetros (resultado tomado del primero): {0}
+1436 tiempo total de los procesos de trabajo {0} s

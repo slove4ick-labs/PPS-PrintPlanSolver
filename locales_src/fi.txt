@@ -1,0 +1,267 @@
+!name=Suomi
+!fallback=en
+!lacquer_keywords=lakka,matta,kiilt,vesi,uv,helmiäis,glitter,rakenne,tekstuur,hiekka,metalli,pohjuste
+001 Arkkityypit
+002 Kaaviot
+003 Jakaumamatriisi
+004 Osien yhteenveto
+005 Tarkistus
+006 Itsetarkistus
+007 Laskentavaihtoehdot
+008 Ongelmat
+009 Osat
+010 Säännöt
+011 Tyyppivaraus
+012 Ryhmien esto
+013 Tyyppien kustannus
+014 Vaihtoehtoiset asettelut
+015 Esteet
+016 Vaiheiden kestot
+017 Vaihtoehtojen kaavio
+018 Osa
+019 Vaadittu painosmäärä
+020 Etupuolen värit
+021 Vesilakka, 1. läpimeno
+022 Vesilakka, 2. läpimeno
+023 Etupuolen UV-lakka
+024 Folio
+025 Kohokuviointi
+026 Painokuviointi
+027 Foliolaattojen paikat
+028 Koodi
+029 Uusi tuotenumero
+030 Folion väri
+031 Foliopainatuksen elementit
+032 Osan ylitystoleranssi, %
+033 Osan alitustoleranssi, %
+034 Nro
+035 Tilattu, kpl
+036 Painettu, kpl
+037 Tila
+038 Osat arkilla (nro nimi:paikat)
+039 Nettoarkit
+040 Kyllä
+041 Ei
+042 Sallittu
+043 Kielletty
+044 Vain homogeeninen arkki
+045 Yksi elementti ilman kohokuviointia
+046 Mikä tahansa yhdistelmä
+047 Yhdessä osien kanssa, joissa ei ole painokuviointia
+048 Vain yksi elementti kaistalla
+049 Yksi elementti ja osat ilman foliota
+050 Eri folioelementit ilman tavallisia osia
+051 Eri folioelementit ja tavalliset osat
+052 Kevyt
+053 Keskitaso
+054 Raskas
+055 Manuaalinen
+056 Lähtötiedot ja normit
+057 Heuristiikka
+058 Tarkka malli ryhmittäin
+059 Tyyppien vähennysneuvoja
+060 Asettelutyypin kustannus
+061 Excel-tulos
+062 PDF-kaaviot
+063 Fol.:
+064 Koho:
+065 Paino:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 TAKA:
+070 TAKA VL 1:
+071 TAKA VL 2:
+072 TAKA UV:
+073 PMS:
+074 Hologrammi
+075 Ruusukulta
+076 Hopea
+077 Kulta
+078 Kupari
+079 Pronssi
+080 Valkoinen
+081 Musta
+082 Viininpunainen
+083 Punainen
+084 Vadelma
+085 Vaaleanpunainen
+086 Oranssi
+087 Keltainen
+088 Meripihka
+089 Vihreä
+090 Turkoosi
+091 Vaaleansininen
+092 Sininen
+093 Violetti
+094 Harmaa
+095 Ruskea
+096 Beige
+097 Helmiäinen
+098 Läpinäkyvä
+099 Tunnistamaton väri
+100 Arkki
+101 Arkkityyppi
+102 Asettelu
+103 Paikka
+104 Folion materiaali
+105 Foliolaatta
+106 Foliokaista
+107 Vesilakka
+108 UV-lakka
+109 Kääntöpuoli
+110 Koneen asetus
+111 Varastoosat
+112 Pantone
+113 Arkin geometria
+114 Etu- ja kääntöpuoli
+115 Värien määrä ja nimet
+116 CMYK- ja Pantone-värien sekoitus yhdellä arkilla
+117 UV-lakka sekoitettuna osiin ilman UV:ta
+118 Folio ja osat ilman foliota yhdellä arkilla
+119 Eri foliomateriaalit yhdellä arkilla
+120 Folioelementit yhdellä kaistalla
+121 Kohokuviointi arkilla
+122 Painokuviointi arkilla
+123 Osittainen jäännösarkki
+124 Painosmäärän toleranssi
+125 Koneen asetusnormit
+126 Foliopaikat osaa kohti arkilla
+127 Foliolaattojen osto
+128 Foliokaistat (koneen raja)
+129 Arkkien määrä (automaattinen)
+130 Asettelutyyppien enimmäismäärä osaa kohti
+131 Optimointijärjestys ja ratkaisijat
+132 Ratkaisijan aikarajat
+133 Tyyppivaraus ja neuvoja
+134 Asettelun kustannus
+135 Asetteluvaranto
+136 Asettelutyyppien alaraja
+137 Toistettavuus ja välimuisti
+138 Kahden tai kolmen asettelun hienosäätö
+139 Laskentatilat
+140 Ristiriitaiset valitsimet
+141 Mikä estää parannuksen
+142 Osakohtainen toleranssi
+143 Painosmäärä, lakat ja tyhjät arvot
+144 Vain sovelluksessa määritettävät parametrit
+145 Kieli
+146 Teema
+147 Käyttöliittymän mittakaava
+148 Arkkikaaviot
+149 tyhjä paikka
+150 Fol.: kuumafoliopainatus; Koho: kohokuviointi; Paino: painokuviointi; VL 1 / VL 2: vesilakat läpimenoittain; UV: UV-lakka; TAKA: kääntöpuoli; PMS: Pantone-värit. Paikat pysyvät muuttumattomina koko painoksen ajan.
+151 tunnistamaton väri
+152 ei foliota
+153 Taka
+154 Etu
+155 ei painovärejä
+156 syöttö sarakkeita pitkin ↓
+157 syöttö rivejä pitkin →
+158 nettoarkkia
+159 OSITTAINEN
+160 tyhjää paikkaa
+161 painovärit
+162 Paikat
+163 Folio (väri)
+164 Kohokuviointi / Painokuviointi
+165 Vesilakka, 1. läpimeno (etu)
+166 Vesilakka, 2. läpimeno (etu)
+167 UV-lakka (etu)
+168 CMYK
+169 Taka: painovärit; VL 1; VL 2; UV
+170 Arkki:
+171 Lähtösarakkeet:
+172 Käytössä olevat asetukset:
+173 Tarkista päivitykset
+174 Järjestelmä
+175 Tumma
+176 Laskenta
+177 Parametrit
+178 Uutta
+179 Painatuksen suunnittelulaskuri
+180 Versio
+181 Lähtötietojen työkirja
+182 Koneen asetusnormien tiedosto
+183 Tuloskansio
+184 Selaa
+185 Luo painosuunnitelma
+186 Peruuta laskenta
+187 Pysäytetään…
+188 Viimeisimmän laskennan yhteenveto
+189 Tarkista lähtötietojen työkirja
+190 Käytä vaihtoehtoa…
+191 Vertaa tuloksia…
+192 Lähtötiedoston malli…
+193 Käsittelysäännöt
+194 Avaa tulos
+195 Avaa kaavioiden PDF
+196 Avaa tuloskansio
+197 Avaa lokit
+198 Asetustiedosto
+199 Loki
+200 Painovärit ja lakat
+201 Folio ja kohokuviointi
+202 Painosmäärä, toleranssi, koneen asetus
+203 Ratkaisija ja aika
+204 Laskentatila
+205 Arvio
+206 Peruuta
+207 Muista asetukseni
+208 Palauta oletusasetukset
+209 Tyhjennä ratkaisijan välimuisti
+210 Sulje
+211 Käytä valittua
+212 Skenaario
+213 Asettelut
+214 Rikkomukset
+215 Pisteet
+216 Taso
+217 Rivi
+218 Viesti
+219 Toimenpide
+220 Kaistoja arkilla (pitkä sivu)
+221 Osia kaistalla (lyhyt sivu)
+222 Nettoarkkien vähimmäismäärä asettelutyyppiä kohti
+223 Sekoita CMYK ja Pantone yhdellä arkilla
+224 Sekoita UV-lakatut ja UV-lakkaamattomat osat
+225 Painokuviointi yhdellä arkilla
+226 Kohokuviointi yhdellä arkilla
+227 Ylitystoleranssi, %
+228 Alitustoleranssi, %
+229 Käytä toleranssia enintään N osaan
+230 Käytä koneen asetusnormeja
+231 Salli lisäfoliolaattojen osto
+232 Osittainen jäännösarkki (tyhjät paikat)
+233 Varastoosat: ei ylitystoleranssin rajaa
+234 Varastoosat (luettelo)
+235 Ratkaisijan välimuisti
+236 Voidaan sekoittaa osiin, joissa ei ole painokuviointia
+237 Yksi folioelementti kaistalla
+238 Yksi folioelementti ja osat ilman foliota
+239 Eri folioelementit ja osat ilman foliota
+240 Tietojen luku ja tarkistus
+241 Tuloksen itsetarkistus
+242 Käyttäjä peruutti.
+243 Laskenta peruutettu
+244 Pysäytetään laskentaa…
+245 Rikkomuksia on
+246 VIRHE
+247 Virhe
+248 Varoitus
+249 Heuristinen haku: vaihtoehto {0}/{1}
+250 Tarkka malli: ryhmä {0}/{1} ({2} osaa)
+251 Valmis: {0} asettelua, {1} nettoarkkia, tila: {2}, itsetarkistus: {3}
+252 ei mitään
+253 Sininen kehys
+254 yhtenäinen
+255 katkoviiva
+256 kaksinkertainen
+257 vain taka
+258 molemmat puolet
+259 paikat pysyvät muuttumattomina koko painoksen ajan
+260 täyttö: {0}
+@position one={count} paikka | other={count} paikkaa
+@column one={count} sarake | other={count} saraketta
+@row one={count} rivi | other={count} riviä
+@flow one={count} foliokaista | other={count} foliokaistaa

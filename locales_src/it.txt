@@ -1,0 +1,267 @@
+!name=Italiano
+!fallback=en
+!lacquer_keywords=vernice,opac,lucid,acquos,uv,perlat,glitter,strutt,textur,sabbia,metalliz,primer
+001 Tipi di foglio
+002 Schemi
+003 Matrice di distribuzione
+004 Riepilogo dei pezzi
+005 Controllo
+006 Autocontrollo
+007 Varianti di calcolo
+008 Problemi
+009 Pezzi
+010 Regole
+011 Riserva di tipi
+012 Blocco dei gruppi
+013 Costo dei tipi
+014 Impaginazioni alternative
+015 Ostacoli
+016 Tempi delle fasi
+017 Grafico delle varianti
+018 Pezzo
+019 Quantità richiesta
+020 Colori fronte
+021 Vernice acquosa, 1ª passata
+022 Vernice acquosa, 2ª passata
+023 Vernice UV fronte
+024 Stampa a caldo
+025 Rilievo
+026 Contro-rilievo
+027 Posizioni dei cliché per stampa a caldo
+028 Codice
+029 Nuovo numero articolo
+030 Colore della lamina
+031 Elementi di stampa a caldo
+032 Tolleranza in più del pezzo, %
+033 Tolleranza in meno del pezzo, %
+034 N.
+035 Ordinato, pz
+036 Stampato, pz
+037 Stato
+038 Pezzi sul foglio (n. nome:posizioni)
+039 Fogli netti
+040 Sì
+041 No
+042 Consentito
+043 Vietato
+044 Solo foglio omogeneo
+045 Un elemento senza rilievo
+046 Qualsiasi combinazione
+047 Combinabile con pezzi senza contro-rilievo
+048 Un solo elemento per pista
+049 Un elemento e pezzi senza lamina
+050 Elementi di lamina diversi senza pezzi semplici
+051 Elementi di lamina diversi con pezzi semplici
+052 Leggero
+053 Medio
+054 Pesante
+055 Manuale
+056 Dati di ingresso e norme
+057 Euristica
+058 Modello esatto per gruppi
+059 Consulente per la riduzione dei tipi
+060 Costo del tipo di impaginazione
+061 Risultato Excel
+062 Schemi PDF
+063 Lam.:
+064 Ril.:
+065 Contr.:
+066 VA 1:
+067 VA 2:
+068 UV:
+069 RETRO:
+070 RETRO VA 1:
+071 RETRO VA 2:
+072 RETRO UV:
+073 PMS:
+074 Ologramma
+075 Oro rosa
+076 Argento
+077 Oro
+078 Rame
+079 Bronzo
+080 Bianco
+081 Nero
+082 Bordeaux
+083 Rosso
+084 Lampone
+085 Rosa
+086 Arancione
+087 Giallo
+088 Ambra
+089 Verde
+090 Turchese
+091 Azzurro
+092 Blu
+093 Viola
+094 Grigio
+095 Marrone
+096 Beige
+097 Perlato
+098 Trasparente
+099 Colore non riconosciuto
+100 Foglio
+101 Tipo di foglio
+102 Impaginazione
+103 Posizione
+104 Materiale della lamina
+105 Cliché per lamina
+106 Pista di lamina
+107 Vernice acquosa
+108 Vernice UV
+109 Retro
+110 Avviamento
+111 Pezzi a magazzino
+112 Pantone
+113 Geometria del foglio
+114 Fronte e retro
+115 Numero e nomi dei colori
+116 Miscela di CMYK e Pantone su un foglio
+117 Vernice UV mescolata con pezzi senza UV
+118 Lamina e pezzi senza lamina su un foglio
+119 Materiali di lamina diversi su un foglio
+120 Elementi di lamina su una pista
+121 Rilievo sul foglio
+122 Contro-rilievo sul foglio
+123 Foglio residuo parziale
+124 Tolleranza di tiratura
+125 Norme di avviamento
+126 Posizioni di lamina per pezzo su un foglio
+127 Acquisto di cliché per lamina
+128 Piste di lamina (limite della macchina)
+129 Quantità di fogli (automatica)
+130 Numero massimo di tipi di impaginazione per pezzo
+131 Ordine di ottimizzazione e risolutori
+132 Limiti di tempo del risolutore
+133 Riserva di tipi e consulente
+134 Costo dell’impaginazione
+135 Insieme di impaginazioni
+136 Limite inferiore dei tipi di impaginazione
+137 Riproducibilità e cache
+138 Affinamento di due o tre impaginazioni
+139 Modalità di calcolo
+140 Interruttori in conflitto
+141 Che cosa impedisce di migliorare
+142 Tolleranza specifica del pezzo
+143 Quantità, vernici e valori vuoti
+144 Parametri impostati solo nell’applicazione
+145 Lingua
+146 Tema
+147 Scala dell’interfaccia
+148 Schemi dei fogli
+149 posizione vuota
+150 Lam.: stampa a caldo; Ril.: rilievo; Contr.: contro-rilievo; VA 1 / VA 2: vernici acquose per passata; UV: vernice UV; RETRO: retro; PMS: colori Pantone. Le posizioni restano invariate per tutta la tiratura.
+151 colore non riconosciuto
+152 senza lamina
+153 Retro
+154 Fronte
+155 senza inchiostri
+156 alimentazione per colonne ↓
+157 alimentazione per righe →
+158 fogli netti
+159 PARZIALE
+160 posizioni vuote
+161 inchiostri
+162 Posizioni
+163 Lamina (colore)
+164 Rilievo / Contro-rilievo
+165 Vernice acquosa, 1ª passata (fronte)
+166 Vernice acquosa, 2ª passata (fronte)
+167 Vernice UV (fronte)
+168 CMYK
+169 Retro: inchiostri; VA 1; VA 2; UV
+170 Foglio:
+171 Colonne di ingresso:
+172 Impostazioni attive:
+173 Verifica aggiornamenti
+174 Sistema
+175 Scuro
+176 Calcolo
+177 Parametri
+178 Novità
+179 Calcolatore di pianificazione della stampa
+180 Versione
+181 Cartella di lavoro di ingresso
+182 File delle norme di avviamento
+183 Cartella dei risultati
+184 Sfoglia
+185 Crea piano di stampa
+186 Annulla calcolo
+187 Arresto…
+188 Riepilogo dell’ultimo calcolo
+189 Controlla la cartella di lavoro
+190 Applica alternativa…
+191 Confronta risultati…
+192 Modello del file di ingresso…
+193 Regole di elaborazione
+194 Apri risultato
+195 Apri PDF degli schemi
+196 Apri cartella dei risultati
+197 Apri registri
+198 File delle impostazioni
+199 Registro
+200 Inchiostri e vernici
+201 Lamina e rilievo
+202 Quantità, tolleranza, avviamento
+203 Risolutore e tempo
+204 Modalità di calcolo
+205 Stima
+206 Annulla
+207 Ricorda le mie impostazioni
+208 Ripristina impostazioni predefinite
+209 Svuota la cache del risolutore
+210 Chiudi
+211 Applica selezione
+212 Scenario
+213 Impaginazioni
+214 Violazioni
+215 Punteggio
+216 Livello
+217 Riga
+218 Messaggio
+219 Azione
+220 Piste per foglio (lato lungo)
+221 Pezzi per pista (lato corto)
+222 Minimo di fogli netti per tipo di impaginazione
+223 Mescola CMYK e Pantone su un foglio
+224 Mescola pezzi con e senza vernice UV
+225 Contro-rilievo su un foglio
+226 Rilievo su un foglio
+227 Tolleranza in più, %
+228 Tolleranza in meno, %
+229 Applica la tolleranza al massimo a N pezzi
+230 Usa le norme di avviamento
+231 Consenti l’acquisto di cliché aggiuntivi per lamina
+232 Foglio residuo parziale (posizioni vuote)
+233 Pezzi a magazzino: nessun limite di tolleranza in più
+234 Pezzi a magazzino (elenco)
+235 Cache del risolutore
+236 Può essere mescolato con pezzi senza contro-rilievo
+237 Un elemento di lamina per pista
+238 Un elemento di lamina e pezzi senza lamina
+239 Elementi di lamina diversi e pezzi senza lamina
+240 Lettura e controllo dei dati
+241 Autocontrollo del risultato
+242 Annullato dall’utente.
+243 Calcolo annullato
+244 Arresto del calcolo…
+245 Ci sono violazioni
+246 ERRORE
+247 Errore
+248 Avviso
+249 Ricerca euristica: variante {0}/{1}
+250 Modello esatto: gruppo {0}/{1} ({2} pezzi)
+251 Fatto: {0} impaginazioni, {1} fogli netti, stato: {2}, autocontrollo: {3}
+252 nessuno
+253 Bordo blu
+254 continuo
+255 tratteggiato
+256 doppio
+257 solo retro
+258 entrambi i lati
+259 le posizioni restano invariate per tutta la tiratura
+260 riempimento: {0}
+@position one={count} posizione | many={count} posizioni | other={count} posizioni
+@column one={count} colonna | many={count} colonne | other={count} colonne
+@row one={count} riga | many={count} righe | other={count} righe
+@flow one={count} pista di lamina | many={count} piste di lamina | other={count} piste di lamina

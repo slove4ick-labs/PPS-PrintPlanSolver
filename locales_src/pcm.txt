@@ -1,0 +1,267 @@
+!name=Naijíriá Píjin
+!fallback=en
+!lacquer_keywords=varnish,varnis,lacquer,matt,matte,gloss,glossy,water,wv,uv,pearl,glitter,texture,sand,metallic,primer
+001 Sheet types
+002 Schemes
+003 Distribution matrix
+004 Summary of parts
+005 Check
+006 Self-check
+007 Different ways to calculate
+008 Wahala dem
+009 Parts
+010 Rules
+011 Types wey dey reserve
+012 Group blocking
+013 Cost of types
+014 Other layouts
+015 Wetin dey block am
+016 How long each step take
+017 Chart of di different ways
+018 Part
+019 How many dem need
+020 Front colours
+021 Water varnish, 1st pass
+022 Water varnish, 2nd pass
+023 UV varnish for front
+024 Foil
+025 Embossing
+026 Debossing
+027 Where foil die go dey
+028 Code
+029 New item number
+030 Foil colour
+031 Foil stamping tins
+032 Extra wey dem fit allow for part, %
+033 Short wey dem fit allow for part, %
+034 No.
+035 Wetin dem order, pcs
+036 Wetin dem print, pcs
+037 Status
+038 Parts for sheet (no. name:positions)
+039 Clean sheets
+040 Yes
+041 No
+042 Dem allow am
+043 Dem no allow am
+044 Same-kind sheet only
+045 One tin wey no get embossing
+046 Any mix
+047 Fit join part wey no get debossing
+048 Only one tin for one lane
+049 One tin and parts wey no get foil
+050 Different foil tins, no plain parts
+051 Different foil tins and plain parts
+052 Light
+053 Medium
+054 Heavy
+055 By hand
+056 Input and norms
+057 Heuristic
+058 Exact model by groups
+059 Adviser wey go reduce types
+060 Cost of layout type
+061 Excel result
+062 PDF schemes
+063 Foil:
+064 Emb.:
+065 Deb.:
+066 WV 1:
+067 WV 2:
+068 UV:
+069 BACK:
+070 BACK WV 1:
+071 BACK WV 2:
+072 BACK UV:
+073 PMS:
+074 Hologram
+075 Rose gold
+076 Silver
+077 Gold
+078 Copper
+079 Bronze
+080 White
+081 Black
+082 Burgundy
+083 Red
+084 Raspberry
+085 Pink
+086 Orange
+087 Yellow
+088 Amber
+089 Green
+090 Turquoise
+091 Light blue
+092 Blue
+093 Violet
+094 Grey
+095 Brown
+096 Beige
+097 Pearl
+098 Transparent
+099 Colour wey dem no recognise
+100 Sheet
+101 Sheet type
+102 Layout
+103 Position
+104 Foil material
+105 Foil die
+106 Foil lane
+107 Water varnish
+108 UV varnish
+109 Back side
+110 Make machine ready
+111 Stock parts
+112 Pantone
+113 Sheet shape
+114 Front and back
+115 How many colours and dia names
+116 Mix of CMYK and Pantone for one sheet
+117 UV varnish wey dem mix with parts wey no get UV
+118 Foil and parts wey no get foil for one sheet
+119 Different foil materials for one sheet
+120 Foil tins for one lane
+121 Embossing for di sheet
+122 Debossing for di sheet
+123 Part leftover sheet
+124 Tolerance for print quantity
+125 Norms to make machine ready
+126 Foil positions for each part for one sheet
+127 To buy foil dies
+128 Foil lanes (machine limit)
+129 How many sheets (automatic)
+130 Maximum layout types for each part
+131 Order of optimisation and solvers
+132 Time limits for solver
+133 Types wey dey reserve and adviser
+134 Cost of layout
+135 Pool of layouts
+136 Lowest limit of layout types
+137 Fit repeat and cache
+138 To polish two or three layouts
+139 Calculation modes
+140 Switches wey dey quarrel
+141 Wetin dey stop improvement
+142 Tolerance for one part
+143 Quantity, varnishes and empty values
+144 Parameters wey dem only set inside di app
+145 Language
+146 Theme
+147 Interface size
+148 Sheet schemes
+149 empty position
+150 Foil: hot foil stamping; Emb.: embossing; Deb.: debossing; WV 1 / WV 2: water varnishes for each pass; UV: UV varnish; BACK: back side; PMS: Pantone colours. Di positions no dey change for di whole print run.
+151 colour wey dem no recognise
+152 no foil
+153 Back
+154 Front
+155 no ink
+156 feed dey follow columns ↓
+157 feed dey follow rows →
+158 clean sheets
+159 PART
+160 empty positions
+161 inks
+162 Positions
+163 Foil (colour)
+164 Embossing / Debossing
+165 Water varnish, 1st pass (front)
+166 Water varnish, 2nd pass (front)
+167 UV varnish (front)
+168 CMYK
+169 Back: inks; WV 1; WV 2; UV
+170 Sheet:
+171 Input columns:
+172 Settings wey dey work:
+173 Check for update
+174 System
+175 Dark
+176 Calculation
+177 Parameters
+178 Wetin new
+179 Print planning calculator
+180 Version
+181 Input workbook
+182 File of norms to make machine ready
+183 Folder for results
+184 Look
+185 Make print plan
+186 Cancel di calculation
+187 E dey stop…
+188 Summary of di last calculation
+189 Check di input workbook
+190 Use di other way…
+191 Compare results…
+192 Template for input file…
+193 Rules for processing
+194 Open di result
+195 Open di schemes PDF
+196 Open di results folder
+197 Open di logs
+198 Settings file
+199 Log
+200 Inks and varnishes
+201 Foil and embossing
+202 Quantity, tolerance, make machine ready
+203 Solver and time
+204 Calculation mode
+205 Estimate
+206 Cancel
+207 Remember my settings
+208 Put back di default settings
+209 Clear solver cache
+210 Close
+211 Use wetin you select
+212 Scenario
+213 Layouts
+214 Rules wey dem break
+215 Score
+216 Level
+217 Row
+218 Message
+219 Wetin to do
+220 Lanes for one sheet (long side)
+221 Parts for one lane (short side)
+222 Least clean sheets for each layout type
+223 Mix CMYK and Pantone for one sheet
+224 Mix parts wey get UV varnish and wey no get
+225 Debossing for one sheet
+226 Embossing for one sheet
+227 Extra tolerance, %
+228 Short tolerance, %
+229 Use tolerance for N parts at most
+230 Use norms to make machine ready
+231 Allow to buy extra foil dies
+232 Part leftover sheet (empty positions)
+233 Stock parts: no limit for extra tolerance
+234 Stock parts (list)
+235 Solver cache
+236 Fit mix with parts wey no get debossing
+237 One foil tin for one lane
+238 One foil tin and parts wey no get foil
+239 Different foil tins and parts wey no get foil
+240 E dey read and check di data
+241 Self-check of di result
+242 Di user cancel am.
+243 Dem don cancel di calculation
+244 E dey stop di calculation…
+245 Dem break some rules
+246 ERROR
+247 Error
+248 Warning
+249 Heuristic search: variant {0}/{1}
+250 Exact model: group {0}/{1} ({2} parts)
+251 E don finish: {0} layouts, {1} clean sheets, status: {2}, self-check: {3}
+252 none
+253 Blue border
+254 solid
+255 dashed
+256 double
+257 back only
+258 both sides
+259 di positions no dey change for di whole print run
+260 fill: {0}
+@position one={count} position | other={count} positions
+@column one={count} column | other={count} columns
+@row one={count} row | other={count} rows
+@flow one={count} foil lane | other={count} foil lanes

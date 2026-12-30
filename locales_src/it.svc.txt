@@ -1,0 +1,723 @@
+263 Calcolatore di pianificazione della stampa\nVersione 3.8.0
+276 Risultato attuale
+277 Risultato principale
+278 Varianti: processi paralleli (0 = automatico)
+279 Varianti: numero massimo di coppie di interruttori
+280 Impaginazioni alternative per gruppo
+281 Alternative: massimo di fogli aggiuntivi, %
+282 Varianti di calcolo: limite di tempo per gruppo, s
+283 «Che cosa lo impedisce?»: limite di tempo per controllo, s
+284 Insieme di impaginazioni e modello di selezione principale
+285 Analisi «Che cosa lo impedisce?»
+286 Core della CPU: 
+288 Da 1 a 7
+289 Inserisci i valori di tempo in secondi
+290 Ad esempio
+297 Non disponibile
+298 Una pista è una colonna
+305 File non trovato: 
+313 Salva settings.json
+315 Il calcolatore ha interpretato
+322 Applica le impostazioni dell’alternativa
+323 File: 
+327 Sono stati creati due file:\n
+328 \nCartella: 
+332 non è possibile con le impostazioni attuali — 
+333 selezionato: 
+335 fino a ~
+336  per gruppo di pezzi + affinamento 
+337 ; varianti — fino a ~
+338  per gruppo in ogni scenario
+339 Tipi di impaginazione: 
+340  (limite inferiore 
+341 ; minimo dimostrato: 
+342 ) · fogli netti: 
+343  · violazioni: 
+344  impaginazioni, 
+348  s (
+350  · chiamate a CP-SAT: 
+351 , limite di tempo raggiunto: 
+353 Nessun problema trovato
+354 Non trovato
+358 INCOMPLETO
+367 Impaginazioni dei fogli: le posizioni dei pezzi restano invariate per tutta la tiratura. # = numero del pezzo (vedi la legenda a destra).
+368 Lam.: — stampa a caldo (riempimento — colore della lamina, indicato nell’intestazione di ogni foglio e nella legenda; bianco — senza lamina, viola — colore non riconosciuto). Ril.: — rilievo (cliché). VA 1: / VA 2: — vernici acquose della prima / seconda passata sul fronte. UV: — vernice UV fronte. Bordo blu: continuo spesso — UV fronte, tratteggiato — UV solo retro, doppio — UV su entrambi i lati. CMYK: — colori di quadricromia del pezzo (una lettera mancante — colore assente). P: — Pantone. Retro: — colori del retro; Retro VA 1: / Retro VA 2: / Retro UV: — vernici del retro. Le vernici su entrambi i lati sono mostrate anche nell’intestazione del foglio.
+369 Versione dell’applicazione
+370 Numero di tipi di impaginazione
+371 Metodo di calcolo
+372 Risolutori disponibili
+373 Risolutori non disponibili
+374 Core della CPU
+375 Risultato riproducibile (modalità deterministica)
+376 Worker di CP-SAT
+377 Gruppi avviati dalla cache
+378 Versioni dei risolutori
+379 Confronto tra PC
+380 Impaginazioni nell’insieme (tutti i gruppi)
+381 Gruppi di pezzi compatibili
+382 Limite inferiore garantito dei tipi di impaginazione
+383 Scarto dal limite inferiore, impaginazioni
+384 Minimo globale di impaginazioni dimostrato
+385 Numero di impaginazioni dell’euristica
+386 Numero di violazioni
+387 Pezzi con quantità stampata diversa dall’ordine (entro la tolleranza)
+388 Numero massimo di pezzi autorizzati a variare (N)
+389 Numero massimo di impaginazioni per un pezzo (effettivo)
+390 Pezzi con eccedenza inviata a magazzino
+391 Eccedenza a magazzino, pz
+392 Impaginazioni parziali (posizioni vuote)
+393 Totale posizioni vuote
+394 Cliché per lamina da acquistare, totale
+395 Eccedenza totale, pz
+396 Quantità in meno totale, pz
+397 Riassegnazione delle quantità dopo l’unione
+398 Pezzi elaborati
+399 Checksum della cartella di lavoro di ingresso (SHA-256)
+400 Tempo di calcolo, s
+401 Orientamento
+402 Codice:posizioni
+403 Nuovo articolo:posizioni
+404 Numero di inchiostri
+406 Vernici
+407 Vernice acquosa, 1ª passata: pezzi
+408 Vernice acquosa, 2ª passata: pezzi
+409 Vernice UV: posizioni
+410 Vernice UV: tipi
+411 Vernice UV: pezzi
+412 Lamina: posizioni
+413 Lamina: materiali
+414 Lamina: tipi
+415 Lamina: pezzi
+416 Piste di lamina
+417 Rilievo: posizioni
+418 Rilievo: tipi
+419 Rilievo: pezzi
+420 Retro: posizioni
+421 Retro: pezzi
+422 Contro-rilievo: posizioni
+423 Contro-rilievo: pezzi
+425 Minimo entro la tolleranza, pz
+426 Massimo entro la tolleranza, pz
+427 Differenza, pz
+428 Differenza, %
+429 Tolleranza del pezzo, %
+430 Impaginazioni che contengono il pezzo
+431 Nelle impaginazioni
+432 Cliché per lamina (ingresso)
+433 Posizioni massime su un’impaginazione
+434 Cliché da acquistare
+435 Gruppo
+436 Quantità, pz
+437 Pezzi (n.)
+438 Impaginazioni (euristica)
+439 Impaginazioni (risultato)
+440 Limite inferiore (garantito)
+441 Minimo del gruppo (modello esatto)
+442 Minimo dimostrato
+443 Riserva sopra il limite inferiore, impaginazioni
+444 Spiegazione del limite inferiore
+445 Impaginazioni nell’insieme
+446 Stato del calcolo
+447 Che cosa potrebbe eliminare un’impaginazione (consulente)
+448 CP-SAT fase B: obiettivo
+449 CP-SAT fase B: limite inferiore
+450 CP-SAT fase B: scarto
+451 Gruppo A
+452 Gruppo B
+453 Pezzi A
+454 Pezzi B
+455 Coppie di pezzi
+456 Fattore di blocco (coppia: regola)
+457 Impostazioni che possono eliminare il blocco
+458 Conclusione
+459 Eccedenza, pz
+460 Differenza dal principale, fogli
+461 Fogli per impaginazione eliminata
+462 Impaginazioni per gruppo
+463 Pareto (tra quelle trovate)
+464 Stato (v3.3.0)
+465 Alternativa
+466 Confronto con il principale
+467 Impaginazioni nel gruppo
+468 Pezzo / regola
+469 Nessun limite di tolleranza in più (magazzino)
+470 Senza questo pezzo
+471 Motivo / modifica suggerita
+472 Metrica
+473 Valore
+474 Regola
+476 Descrizione
+477 Parametri di esecuzione (chiavi interne)
+478 Fase
+479 Inizio, s
+480 Durata, s
+481 Tempo CPU, s
+482 CPU / durata
+483 Chiamate a CP-SAT
+484 Chiamate a PuLP (HiGHS / CBC)
+485 Limite di tempo raggiunto
+486 Ottimo dimostrato
+487 CP-SAT: tempo deterministico
+488 CP-SAT: tempo reale, s
+489 Secondi per unità di tempo deterministico
+490 Salvaguardia del tempo reale attivata
+491 Numero
+492 Nota
+493 Modificato
+495 Differenza dal principale
+496 Che cosa è cambiato
+497 Tipi di impaginazione ↔ fogli netti (verde = migliore, Pareto)
+498 Migliore (Pareto)
+499 Altro
+500 Tipi di impaginazione ↔ fogli netti
+501 Foglio «Ostacoli»
+502 Magazzino
+503 Entro la tolleranza
+504 Quantità in meno oltre la tolleranza
+505 Eccedenza oltre la tolleranza
+506 Non collocato (vedi «Problemi»)
+507 illimitato
+508 Nessuna norma di avviamento per 
+509  inchiostri; si usa il gruppo da 
+511  (singolo)
+512  · magazzino: eccedenza illimitata
+515  · PARZIALE: posizioni vuote 
+516 , alimentazione per colonne ↓
+517 , alimentazione per righe →
+518 le posizioni restano fisse per tutta la tiratura
+519 Regola:
+836  (elementi diversi e pezzi senza lamina consentiti)
+837  (elementi diversi, nessun pezzo senza lamina)
+838  e un elemento di lamina (pezzi senza lamina consentiti)
+839  e un elemento di lamina senza pezzi senza lamina
+841 1 Lettura di ingresso e norme
+842 10 Risultato Excel
+843 11 PDF degli schemi
+844 12 Autocontrollo V01–V54
+845 2 Euristica
+846 3 Modello esatto per gruppo
+847 4 Consulente «che cosa elimina un’impaginazione»
+848 5 Blocco dei gruppi
+849 6 Costo delle impaginazioni
+850 7 Impaginazioni alternative
+851 8 Che cosa impedisce di migliorare
+852 9 Varianti di calcolo
+853 CMYK e Pantone
+854 CP-SAT: minimo di impaginazioni, poi di fogli
+855 Contro-rilievo e nessuno
+856 OR-Tools CP-SAT: minimo dimostrato a livello globale
+857 Il PDF degli schemi esiste, pagine = impaginazioni
+858 «Impaginazioni alternative» (controllo completo v3.3.0): ogni impaginazione completa; inchiostri, vernici, CMYK/Pantone, rilievo, contro-rilievo, compatibilità, cliché, piste di lamina; limite di impaginazioni per pezzo; tutti i pezzi del gruppo coperti; tolleranza e N condiviso; fogli incl. avviamento al massimo +% rispetto al risultato principale
+859 «Cliché da acquistare» = posizioni massime su un’impaginazione − cliché di ingresso; senza acquisto — 0
+860 «Posizioni dei cliché per stampa a caldo»: le posizioni del pezzo su un’impaginazione non lo superano
+861 La «Riserva di tipi» è presente
+862 «Riserva di tipi»: somma delle impaginazioni = risultato; limite ≤ impaginazioni; somma dei limiti = «Controllo»; gruppi = numero indipendente
+863 «Tipi di foglio»: Codice e Nuovo articolo — stessi pezzi, ordine e posizioni di «Pezzi sul foglio»; ciascuno su una nuova riga
+864 «Tipi di foglio»: entrambe le passate di vernice acquosa / vernice UV / Lamina / Rilievo — posizioni sul foglio; «Vernici» — per lato; «…: pezzi» — «n. pezzo:posizioni» di ogni pezzo
+865 «Costo delle impaginazioni»: «Pareto = sì» solo per le righe non dominate; la riga del risultato principale = il risultato
+866 Tolleranze specifiche dei pezzi: «Tolleranza del pezzo, %» = valori di ingresso
+867 Info
+868 Informativo — non occorre alcuna azione
+869 Informativo — maiuscole, spazi superflui e lettere cirilliche/latine simili non rendono diversa una vernice o una lamina
+870 Informativo: 0 o vuoto = il numero di posizioni del pezzo su un foglio non è limitato
+871 Informativo: calcolato come in 3.6.7. Si consigliano le colonne «Colore della lamina» e «Elementi di stampa a caldo» (conversione: tools/convert_foil_columns.py)
+872 Informativo; inserisci una quantità se il pezzo serve
+873 Non sono state trovate altre impaginazioni
+876 Senza norme di avviamento
+877 Senza il modello esatto (solo euristica)
+878 Vernice acquosa, 1ª passata (retro)
+879 Vernice acquosa di 2ª passata e nessuna
+880 Vernice acquosa, 2ª passata (retro)
+881 Varianti: «Differenza di fogli netti» = netti − netti del risultato principale; «migliore (Pareto)» = non dominata; conclusione in base ai fogli netti
+882 Varianti: le «impostazioni predefinite» sono calcolate con lo stesso metodo del risultato principale
+883 Varianti: metodo della riga predefinita
+884 Varianti: la prima riga = risultato principale
+885 Varianti: differenza di fogli netti, Pareto, conclusione
+886 Non sono state trovate varianti senza violazioni migliori del risultato principale.
+888 Cartella di lavoro di ingresso invariata (SHA-256 prima = dopo)
+889 La differenza e la differenza in % sono calcolate correttamente
+890 Un pezzo su un numero qualsiasi di impaginazioni
+891 Un pezzo collocato su un foglio non ha il messaggio «non può essere collocato»; un elemento di lamina i cui cliché non riempiono una pista viene collocato solo con l’acquisto di cliché o con un foglio parziale (la pista contiene solo quell’elemento e posizioni vuote)
+892 Pezzi a magazzino: solo i pezzi selezionati non hanno limite di eccedenza; l’eccedenza non conta per N; stato «Magazzino»
+893 Pezzi con fronte e retro insieme a pezzi solo fronte
+894 Pezzi con e senza retro — secondo l’interruttore
+895 Pezzi di gruppi di compatibilità diversi non condividono mai un foglio
+896 Prima del primo «+» c’è il fronte, tutto ciò che segue è il retro. Controlla il foglio «Pezzi»
+897 Aggiungi una parola chiave in settings.json → foil_materials oppure correggi il colore (argento / oro …)
+898 Aggiungi una parola chiave in settings.json → foil_materials oppure correggi il nome (argento / oro …)
+899 Tolleranza in più del pezzo, %
+900 Tolleranza in meno del pezzo, %
+901 Affinamento di 2–3 impaginazioni
+902 Nessuna azione necessaria; se il pezzo ha la lamina, compila «Colore della lamina»
+903 Euristica (risolutori esatti disattivati o non installati)
+904 Elementi di lamina su una pista
+905 Nessun pezzo ha 0 pz (tranne «non può essere collocato» confermato in modo indipendente con un motivo in «Problemi»)
+906 Con norme di avviamento
+907 Per applicare le impostazioni di una variante usa «Applica variante…».
+908 Calcolatore di impaginazioni
+909 Ogni impaginazione: posizioni dei pezzi + vuote = posizioni del foglio; vuote solo se è consentito un foglio parziale
+910 Nel risultato non ci sono colonne o righe «Avviamento» / «Fogli da emettere»; nessuna colonna nascosta
+911 Colore della lamina (come nel file)
+912 Posizioni massime su un foglio (lamina)
+913 Matrice di distribuzione = posizioni × fogli
+914 Miscela di CMYK e Pantone
+915 Pezzi con e senza lamina su un foglio
+916 Pezzi con e senza vernice acquosa di 2ª passata
+917 Stampato = somma sulle impaginazioni
+918 Migliori varianti senza violazioni (foglio «Varianti di calcolo»):
+925 Quantità in meno, pz
+926 Non ci sono due impaginazioni identiche (sarebbero state unite)
+927 Non ci sono pezzi
+928 Non c’è alcun pezzo con quantità maggiore di zero
+929 Nessun file delle norme
+930 Selezionato
+931 Elementi identici con note diverse contano come cliché diversi — rimuovi la nota se il cliché è lo stesso
+932 Stima con le impostazioni attuali; il minimo esatto si conosce dopo il calcolo
+933 Coppie di interruttori e ricerca di N / tolleranza
+934 Controlla il valore — potrebbe essere una nota e non una vernice (i pezzi con «vernici» diverse non condivideranno un foglio)
+935 Controlla il numero di inchiostri nel foglio «Pezzi»; il separatore standard è «;»
+936 Dai entrambi i file all’IA: il modello mostra il formato, la guida le condizioni.
+937 Consulente: un consiglio applicato elimina un’impaginazione
+938 Consulente: un consiglio applicato elimina davvero un’impaginazione
+939 Violazioni della tolleranza
+940 Ricerca: N minimo di pezzi con tolleranza senza violazioni
+941 Ricerca: N minimo sufficiente di pezzi con tolleranza
+942 Regole per la prima e la seconda passata di vernice acquosa su ciascun lato
+943 Regola CMYK / Pantone (fronte e retro separatamente)
+944 Regola per materiali di lamina diversi
+945 Regola: pezzi con e senza lamina su un foglio
+946 Saltato: quantità = 0
+947 Insieme di impaginazioni: modello principale
+948 Insieme di impaginazioni: raccolta
+949 Totali di «Controllo» = somme sulle impaginazioni
+950 Riepilogo
+952 Differenza di fogli netti
+953 Materiali di lamina diversi
+954 Nessun pezzo o regola singolo potrebbe eliminare un’impaginazione
+955 Impostazioni predefinite (stesso metodo, limite di tempo breve)
+956 Lo stato corrisponde alle violazioni
+957 Sono stati creati due file:
+958 Esiste uno schema per ogni impaginazione
+959 Schema: numero di inchiostri nell’intestazione = «Tipi di foglio»
+960 Schema: le etichette Lam. / Ril. / Contr. / VA 1 / VA 2 / UV / CMYK / P / Retro corrispondono al pezzo (fronte e retro)
+961 Schema: un solo materiale di lamina per pista; limite delle piste di lamina
+962 Schema: tutte le celle, numeri dei pezzi = posizioni dell’impaginazione
+963 Schemi (Excel) senza «emissione … fogli»; le intestazioni degli schemi mostrano solo i fogli netti
+964 Schemi: Codice, Nuovo articolo e «Lamina (colore)» nella legenda = cartella di lavoro di ingresso
+965 Schemi: la legenda è a destra della griglia dopo una colonna vuota e non si sovrappone allo schema
+966 Scenari a un solo parametro
+967 Sì — a livello globale
+968 Il termine «Fogli netti» è usato in tutto il risultato (il vecchio termine è assente)
+969 Impaginazioni ↔ fogli netti (verde — migliore, Pareto)
+970 Quantità = 0 — la riga verrà saltata
+971 Quantità di ogni impaginazione ≥ minimo
+972 UV e senza UV
+973 Vernice UV (retro)
+974 Vernice UV: al massimo un tipo per lato; regola di miscela
+975 Vernice UV: posizioni in «Tipi di foglio» = posizioni dei pezzi UV
+976 Attenzione
+977 Tutti i pezzi di ingresso sono nel riepilogo, le quantità corrispondono
+978 Tutti i fogli del risultato sono presenti
+979 Tutte le miscele consentite
+980 Tutte le miscele vietate
+981 Il file .variants.json (pulsante «Applica variante») = il foglio «Varianti di calcolo»
+982 Il file .variants.json = il foglio «Varianti di calcolo»
+983 Inchiostri (retro)
+984 Inchiostri (fronte)
+985 Lamina (elemento del cliché)
+986 Lamina e rilievo: posizioni in «Tipi di foglio» = pezzi
+987 Questa variante non può essere applicata come impostazione del programma
+988 Costo delle impaginazioni (impaginazioni ↔ fogli)
+989 In parte tramite un interruttore; le coppie rimanenti sono bloccate da inchiostri / vernici (regole fisse)
+990 Che cosa fare
+991 Se è lo stesso colore, mantieni nella colonna solo il colore e sposta il motivo / cliché in «Elementi di stampa a caldo»; se è una lamina diversa (finitura, marchio), aggiungila a settings.json → foil_materials
+993 nessuna modifica
+994 senza violazioni
+996 grigio-azzurro
+999 lilla
+1004 varianti disattivate
+1005 disattivato
+1006 peggiore su tutti i fronti
+1007 per −1 impaginazione
+1008 euristica (solo ripiego)
+1010 acquisto di cliché: no
+1011 acquisto di cliché: sì
+1012 uguale alle impostazioni attuali
+1014 con e senza retro
+1015 colore non riconosciuto
+1016 rilievo e nessun rilievo
+1018 migliore su tutti i fronti
+1019 azzurro chiaro
+1020 limone
+1022 numero minimo di fogli dimostrato
+1023 migliore trovato entro il limite di tempo (non dimostrato)
+1024 migliore (Pareto)
+1025 non ha effetto su questo ordine: nessuna coppia di pezzi cambia compatibilità
+1026 non stabilito (limite di tempo)
+1027 non stabilito — aumenta il limite di «Che cosa impedisce di migliorare» e ricalcola
+1028 non aiuta (dimostrato)
+1029 non è un ostacolo: esiste un piano con 1 impaginazione in meno anche senza concessioni
+1030 non ricalcolato
+1031 nessun valore da controllare
+1032 pezzi incompatibili
+1033 no (dimostrato)
+1034 no (potrebbero essere meno)
+1035 un risultato identico è garantito solo con la stessa cartella di lavoro di ingresso, lo stesso file delle impostazioni, le stesse versioni dei risolutori e «Cache del risolutore» = No (o cache svuotata) su entrambi i PC
+1036 arancio-marrone
+1037 risultato principale
+1040 piste di lamina
+1041 ricerca senza risultato
+1042 regola
+1043 elimina 1 impaginazione
+1045 stessa impaginazione
+1046 contro-rilievo diverso
+1047 vernici UV diverse
+1048 cliché di rilievo diversi
+1049 vernici acquose diverse
+1050 vernici acquose di 2ª passata diverse
+1051 materiali di lamina diversi
+1052 rosa chiaro
+1053 grigio chiaro
+1054 grigio medio
+1056 formato precedente a passate separate con vernice acquosa normale
+1057 stato: trovato entro il limite — un valore più piccolo non ha funzionato entro il breve limite di tempo, ma l’impossibilità non è dimostrata
+1059 grigio scuro
+1060 lamina e senza lamina
+1062 questo NON dimostra che una simile tolleranza sia insufficiente (aumenta il limite delle varianti)
+1064 violazioni della tolleranza — non applicare senza concessioni
+1065 capacità del foglio
+1067 tolleranza specifica del pezzo — colonne PartTolPlusPct / PartTolMinusPct nella cartella di lavoro di ingresso
+1068 nessun foglio
+1069 non è un parametro dell’applicazione
+1070 nessun valore da applicare
+1071 la tolleranza specifica del pezzo si imposta nelle colonne di ingresso PartTolPlusPct / PartTolMinusPct
+1072 piano principale
+1073 nessuna modifica
+1074 tolleranza: 
+1075 quantità esatta: 
+1076 nuove coppie sul foglio: 
+1077 coppie separate: 
+1078 peggiore di n.
+1079 impaginazioni per +
+1080  fogli netti (
+1081  fogli per impaginazione)
+1082 stesso numero di impaginazioni, −
+1083 stesso numero di impaginazioni, +
+1084  fogli netti — peggiore
+1085 impaginazioni per −
+1086 un’impaginazione in meno
+1087 il più piccolo N di pezzi con tolleranza consentita senza violazioni
+1088 il più piccolo N sufficiente di pezzi con tolleranza consentita
+1089 tolleranza minima in più
+1090 tolleranza minima in meno
+1091 Ricerca:
+1092 Guida alle colonne
+1093 Guida agli esempi
+1094 Esempi interpretati
+1095 Condizioni
+1096 Cartella di lavoro di ingresso non trovata: 
+1097 entro la tolleranza: 
+1098 entro la tolleranza, ma oltre 
+1101 impaginazioni, fogli netti 
+1102 tipi di impaginazione 
+1104 Fase B
+1105 messaggio informativo
+1106 «Sì»
+1107 «No»
+1108 «Consentito»
+1109 «Vietato»
+1110 «Solo foglio omogeneo»
+1111 «Un elemento senza rilievo»
+1112 «Qualsiasi combinazione»
+1113 «Combinabile con pezzi senza contro-rilievo»
+1114 «Un solo elemento per pista»
+1115 «Un elemento e pezzi senza lamina»
+1116 «Elementi di lamina diversi senza pezzi semplici»
+1117 «Elementi di lamina diversi con pezzi semplici»
+1118 «Leggero»
+1119 «Medio»
+1120 «Pesante»
+1121 «Manuale»
+1124 Rapporto: 
+1125 Autocontrollo: ERRORE (
+1126 ) — vedi il foglio «Autocontrollo»
+1127 Autocontrollo OK (
+1128 Stato: 
+1129  · autocontrollo OK (
+1130 Fatto: 
+1131  impaginazioni, netti 
+1132  fogli, stato: 
+1133 , autocontrollo: 
+1134 Modello di ingresso non riuscito: 
+1136 Guida alle condizioni: 
+1137 Cache del risolutore svuotata (file: 
+1138  (inattivo: 
+1139  — consigliato: “
+1141 Impostato dalla modalità “
+1143 ). Per modificarlo, seleziona «Manuale».
+1144 predefinito 
+1145 ad esempio 
+1147  s per gruppo di pezzi + affinamento 
+1148 Da 
+1150  secondi. Predefinito 
+1152  (non nella cartella di lavoro di ingresso)
+1153 «Pezzi a magazzino» = No
+1154 Costante della macchina (settings.json → machine): numero massimo di piste di lamina (inserti) = 
+1155 minimo dimostrato: 
+1158 Impossibile controllare la condivisione degli aggiornamenti:\n\n
+1159 Impossibile avviare il programma di installazione:\n\n
+1160 Componente del programma di installazione non trovato:\n
+1161 Lam.: 
+1166 UV: 
+1176 guida alle condizioni
+1177 guida al formato e all’elaborazione
+1178 Generato 
+1179 righe di esempio
+1180 foglio «
+1181 ogni riga dimostra
+1182 un modo supportato di inserire
+1183 Questo non è un ordine reale
+1184 sintetico
+1185 Compito
+1186 Converti i fogli di calcolo di produzione
+1187 Il calcolatore legge solo questo foglio
+1188 una cella vuota significa
+1189 Un pezzo per riga
+1190 deve essere univoco nella cartella di lavoro
+1191 Quantità
+1192 un numero intero di pezzi
+1193 annotalo nel rapporto di conversione
+1194 lascia vuoto
+1195 L’output deve essere un file .xlsx contenente VALORI
+1196 non devono esserci errori
+1197 Ogni colonna è coperta
+1198 righe di esempio: 
+1199 il calcolatore salta
+1200 Ogni riga ha un livello
+1201 usa questo formato
+1202 accettato
+1203 il calcolatore segnala
+1204 il calcolatore emette un messaggio
+1205 escluso dal calcolo
+1206 Il modello non contiene righe che il calcolatore rifiuterebbe
+1207 avvisi: 
+1208 messaggi informativi: 
+1209 Vedi i messaggi
+1210 mostra come il calcolatore ha interpretato ogni riga
+1211 Il modello non contiene formule
+1212 Dizionario dei colori della lamina
+1213 Il modello è indipendente dalle impostazioni di calcolo attuali
+1214 impostazioni predefinite
+1215 Il modello contiene esempi DIVERSI, non un ordine reale
+1216 è previsto
+1217 Requisiti della cartella di lavoro
+1218 file temporanei
+1219 riga di intestazione
+1220 errore
+1221 Le intestazioni delle colonne devono essere univoche
+1222 Le colonne possono comparire in qualsiasi ordine
+1223 Colonne obbligatorie
+1224 Facoltativo
+1225 Le righe completamente vuote vengono saltate
+1226 Il calcolatore non modifica la cartella di lavoro di ingresso
+1227 Regole di inserimento dei dati
+1228 Vuoto significa
+1229 gli spazi superflui e non separabili vengono compressi
+1230 Maiuscole e lettere cirilliche/latine simili
+1231 non rendono i nomi
+1232 diversi
+1233 Fronte / retro
+1234 prima del primo «+» c’è il fronte
+1235 tutto ciò che segue è il retro
+1236 I valori di tolleranza sono SEMPRE percentuali
+1237 Per colonna
+1238 Un nome vuoto
+1239 avviso
+1240 Limite dei cliché per lamina
+1241 NON accetta
+1242 Accettato con un avviso
+1243 Voci ambigue
+1244 il calcolatore leggerà
+1245 Messaggi del calcolatore
+1246 Flusso di lavoro
+1247 Salva una cartella di lavoro .xlsx contenente valori
+1248 Righe: 
+1249 Pezzo:
+1250 Inchiostri:
+1251 Lamina:
+1252 Vernici:
+1258 {0} — opposto
+1259 {0} (= predefinito)
+1260 {0}: Sì
+1261 {0}: No
+1262 ERRORE: {0}
+1263 ERRORE {0}
+1264 N condiviso: gruppo {0} — variante «quantità esatta»
+1265 Impaginazioni alternative: gruppo {0}
+1266 Che cosa impedisce di migliorare: gruppo {0}
+1267 Costo delle impaginazioni: gruppo {0}, {1}
+1268 {0} impaginazione
+1269 {0} impaginazioni
+1270 Affinamento: passo {0} (impaginazioni {1})
+1271 Varianti: {0}/{1} (processi: {2})
+1272 Varianti: {0}/{1}
+1273 Coppie e ricerca: {0}/{1} (processi: {2})
+1274 Coppie e ricerca: {0}/{1}
+1276 Risultato: {0}
+1277 Metodo: {0}
+1278 Confronto: {0}
+1279 Errore: {0}
+1280 Rapporto: {0}
+1281 Annullato dall’utente. File incompleti rimossi: {0}
+1282 Stato: {0} · autocontrollo OK ({1}/{2}) · impaginazioni: {3} (limite inferiore {4}) · fogli netti: {5} · {6} s
+1283 Autocontrollo: ERRORE ({0}) — vedi il foglio «Autocontrollo»
+1284 Il risultato non ha superato l’autocontrollo: {0}
+1285 Impaginazioni: {0} (limite inferiore {1}; minimo dimostrato: {2}) · fogli netti: {3} · violazioni: {4}
+1286   {0}. n. {1} {2} — {3} impaginazioni, {4} fogli netti
+1287 Tempo: {0} · chiamate a CP-SAT: {1}, limite di tempo raggiunto: {2}
+1288 {0} — {1} s ({2} %)
+1289 Avviso: {0} chiamate al risolutore sono state interrotte dal tempo reale e non dal limite deterministico — questa parte del risultato può differire su un altro PC (foglio «Tempi delle fasi»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; ripiego PuLP/HiGHS/CBC (solo senza CP-SAT): aumenta il limite di tempo del consulente.
+1290 Controllo della cartella di lavoro di ingresso: {0}
+1291 Variante n. {0} «{1}» applicata: {2}
+1292 File: {0}. Seleziona una riga e fai clic su «Applica selezione».
+1293 Calcolatore di impaginazioni • Print Plan Solver {0}
+1294 Cache del risolutore svuotata (file: {0}).
+1295 selezionato: {0} (inattivo: «Pezzi a magazzino» = No)
+1296 selezionato: {0}
+1297 Modello di ingresso: errore — {0}
+1298 I parametri contengono un errore: {0}
+1299 File non trovato: {0}
+1300 File delle impostazioni: {0}
+1301 settings.json è danneggiato ({0}) — sono state applicate le impostazioni predefinite. Il file non è stato modificato.
+1302 user_settings.json è danneggiato ({0}) — sono state applicate le impostazioni predefinite.
+1303 Le mie impostazioni (user_settings.json) contengono un errore: {0} — sono stati applicati i valori predefiniti.
+1304 {0}–{1}, predefinito {2}
+1305 Da {0} a {1} secondi. Predefinito {2} s.
+1306 Impostato dalla modalità «{0}» ({1}). Per modificarlo, seleziona la modalità «Manuale».
+1307 Core della CPU: {0} — consigliato: «{1}». {2}
+1308 fino a ~{0} {1} per gruppo di pezzi + affinamento {2}; varianti — fino a ~{3} per gruppo in ogni scenario
+1309 Costante della macchina (solo settings.json → machine): numero massimo di piste di lamina (inserti) = {0}.
+1310 «{0}»: «{1}» non è possibile con le impostazioni attuali — selezionato «{2}».
+1311 «{0}» attenuato: {1}.
+1312 «{0}» inattivo: {1}.
+1313 Print Plan Solver {0}. Il registro completo delle modifiche è in CHANGELOG.md.
+1314 versione {0}
+1315 Modello di ingresso: {0}
+1316 Guida alle condizioni: {0}
+1317 Righe di esempio: {0}; messaggi del calcolatore per il modello: errori {1}, avvisi {2} (voluti — vedi il foglio «Guida alle righe»).
+1318 Cartella: {0}
+1320 {0} (non nella cartella di lavoro di ingresso)
+1321 Non compilato: {0}
+1322 Modello esatto (OR-Tools CP-SAT) per gruppo (euristica: {0} → {1} impaginazioni)
+1323 Modello esatto ({0}) per gruppo (euristica: {1} → {2} impaginazioni)
+1324 {0} → euristica (solo ripiego)
+1325 PuLP/HiGHS: caricamento di highspy non riuscito: {0}
+1326 Impaginazioni prima/dopo: {0} → {1}; fuori tolleranza: {2}; oltre N con tolleranza: {3}; fogli netti: {4}
+1327 OK ({0}/{1})
+1328 VA 1: {0}; VA 2: {1}; UV: {2}
+1329 fronte — {0}
+1330 retro — {0}
+1332 OR-Tools CP-SAT: {0} pezzi con tolleranza in più del consentito — aumenta «{1}» o consenti le miscele
+1333 N condiviso distribuito tra i gruppi (non basta per tutti): gruppo — {0}
+1334 limite inferiore raggiunto ({0})
+1335 Per ottenere {0} invece di {1}: opzione A — solo eccedenza: {2}
+1336 Opzione B — solo quantità in meno: {0}. Tolleranza specifica del pezzo — colonne PartTolPlusPct / PartTolMinusPct, oppure la modalità «minimo di impaginazioni».
+1337 Opzione B — solo quantità in meno: {0}
+1338 impossibile anche con concessioni fino a {0} % della quantità (dimostrato)
+1339 impossibile anche con concessioni fino a {0} % della quantità (non stabilito entro il limite di tempo)
+1340 «{0}» = Consentito: +{1} coppie nel gruppo, +{2} coppie con altri gruppi (vedi «Varianti di calcolo» e «Blocco dei gruppi»)
+1341 Meno di {0} è impossibile: tanti pezzi del gruppo sono a due a due incompatibili (inchiostri, vernici, lamina, rilievo).
+1342 retro: {0}
+1343 {0} inchiostri insieme > {1}
+1345 Eliminato dall’interruttore: {0}
+1346 gr. {0}: {1}
+1347 con lo stesso numero di impaginazioni, senza violazioni e con al massimo +{0} % di fogli — non trovato entro il limite di tempo del consulente; i gruppi con violazioni della tolleranza o con un foglio parziale non sono considerati
+1348 sì: −{0} impaginazione
+1349 {0} impaginazioni, fogli netti {1}
+1350 Entro la tolleranza, ma oltre {0} pezzi: stampati {1}, consentiti {2}
+1351 Entro la tolleranza, ma oltre {0} pezzi
+1352 La quantità è entro la tolleranza, ma più pezzi del consentito differiscono dalla quantità ordinata ({0}) — aumenta N o consenti le miscele
+1353 La lamina è inserita nel formato precedente «Foil» (colore ed elemento in un solo nome; righe: {0})
+1354 Nessuna norma di avviamento per {0} inchiostri — è stato usato il gruppo da {1} inchiostri
+1355 {0}: stampati {1}, consentiti {2}
+1356 Pezzi: {0}, quantità: {1} pz, gruppi compatibili: {2}, impaginazioni almeno: {3}
+1357 Errori: {0}, avvisi: {1}. La cartella di lavoro può essere calcolata.
+1358 Errori: {0}, avvisi: {1}. Correggi gli errori nella cartella di lavoro di ingresso prima di calcolare.
+1359 «Elementi di stampa a caldo» = «{0}»: contiene una nota / data «{1}»
+1360 «Posizioni dei cliché per stampa a caldo» = {0} → 0 dopo l’arrotondamento per difetto — nessun limite
+1361 «Posizioni dei cliché per stampa a caldo» = {0}, ma non è indicata alcuna lamina — il numero viene ignorato e non limita la collocazione
+1362 «Colore della lamina» = «{0}»: colore non riconosciuto
+1363 «Colore della lamina» = «{0}»: somiglia a «{1}», ma ha parole in più «{2}» — accettato come materiale separato (rotolo di lamina) «{3}»
+1364 «Colore della lamina» = «{0}»: somiglia a «{1}», ma ha parole in più «{2}»
+1365 Più di un «+» in inchiostri / vernici (righe: {0})
+1366 Elementi di stampa a caldo: nomi identici con grafia diversa uniti: {0}
+1367 Colore della lamina (come nel file): nomi identici con grafia diversa uniti: {0}
+1368 Rilievo: nomi identici con grafia diversa uniti: {0}
+1369 Inchiostri identici con grafia diversa uniti: {0}
+1370 {0}: nomi identici con grafia diversa uniti: {1}
+1371 Mantieni nella colonna solo il colore; il motivo / cliché va in «Elementi di stampa a caldo». Altrimenti è un materiale separato «{0}»
+1372 {0}: «{1}» non sembra il nome di una vernice
+1373 Inchiostri separati da virgole — letti come inchiostri separati (righe: {0})
+1374 Lamina «{0}»: materiale non riconosciuto — accettato come materiale separato «{1}»
+1375 Lamina «{0}»: il nome contiene una nota / data «{1}»
+1376 Cartella di lavoro di ingresso non trovata: {0}
+1377 impaginazioni {0}, fogli netti {1}, eccedenza {2} pz
+1378 peggiore di n. {0}
+1379 tolleranza: {0}
+1380 quantità esatta: {0}
+1381 nuove coppie su un foglio: {0}
+1382 coppie separate: {0}
+1383 −{0} impaginazioni per +{1} fogli netti ({2} fogli per impaginazione)
+1384 +{0} impaginazioni per −{1} fogli netti
+1385 stesso numero di impaginazioni, −{0} fogli netti
+1386 stesso numero di impaginazioni, +{0} fogli netti — peggiore
+1387 ★ riduzione di impaginazioni più conveniente: {0}
+1388 Rilievo sul foglio: {0}
+1389 Elementi di lamina su una pista: {0}
+1390 Contro-rilievo sul foglio: {0}
+1391 Tolleranza in più {0} %
+1392 Tolleranza in meno {0} %
+1393 Minimo di fogli per impaginazione {0}
+1394 Tolleranza per {0} pezzi
+1395 Un pezzo al massimo in {0} impaginazioni
+1396 Miscela CMYK e Pantone consentita + tolleranza in più {0} %
+1397 Miscela CMYK e Pantone consentita + tolleranza per {0} pezzi
+1398 Coppia: {0} + {1}
+1399 Ricerca: tolleranza minima in più {0}
+1400 Ricerca: tolleranza minima in meno {0}
+1401 {0} = {1} (attualmente {2})
+1402 valori controllati: {0}
+1403 stato: non stabilito — non trovato entro {0} nel breve limite di tempo
+1404 Consiglio per il gruppo {0}, opzione {1}: {2}
+1405 n. {0} oltre {1} %
+1406 n. {0} sotto {1} %
+1407 Non sono impostazioni del programma: {0}
+1408 parziale: {0}
+1409 minimo {0}
+1410 ingresso {0}, riepilogo {1}
+1411 Ogni pezzo entro la tolleranza (+{0} % / −{1} %, tolleranze specifiche dei pezzi)
+1412 Ogni pezzo entro la tolleranza (+{0} % / −{1} %)
+1413 Inchiostri su ciascun lato ≤ {0} e «Numero di inchiostri» = il lato maggiore
+1414 Schema: un solo materiale di lamina per pista{0}; limite delle piste di lamina
+1415 stato {0}
+1416 gruppi {0} / {1}
+1417 {0} duplicati
+1418 Pezzi con quantità ≠ ordinata ≤ N ({0}); «Entro la tolleranza» in «Riepilogo dei pezzi» = conteggio indipendente
+1419 con tolleranza: {0}, consentiti: {1}, «Entro la tolleranza»: {2}
+1420 pagine {0}, impaginazioni {1}
+1421 consigli controllati: {0}
+1422 griglia {0} col., legenda da {1}
+1423 «Regole»: geometria del foglio = parametri di esecuzione ({0} × {1} = {2})
+1424 Ogni pezzo al massimo in «Numero massimo di impaginazioni per pezzo» ({0}) impaginazioni; colonne di «Riepilogo dei pezzi» = conteggio indipendente
+1425 massimo: {0}
+1426 elementi brevi: {0}
+1427 Gruppo {0} ({1} pezzi)
+1428 Gruppo {0} ({1} pezzi) — «quantità esatta» (N condiviso)
+1429 impaginazioni: {0}
+1430 passi accettati: {0}
+1431 gruppo {0}: nucleo di infattibilità, calcoli {1}, nel nucleo {2}
+1432 gruppo {0}: {1}
+1433 processi: {0}
+1434 scenari ricalcolati: {0}
+1435 identici per parametri (risultato preso dal primo): {0}
+1436 tempo totale dei processi worker {0} s

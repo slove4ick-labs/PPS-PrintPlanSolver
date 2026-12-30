@@ -1,0 +1,79 @@
+name: Release
+# Тег vX.Y.Z -> збірка portable onedir на Windows -> ЧЕРНЕТКА релізу з ZIP і SHA256.
+# Публікує чернетку лише людина (кнопка Publish у GitHub).
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Version from engine
+        id: ver
+        shell: pwsh
+        run: |
+          $v = (Select-String -Path engine/processor.py -Pattern "^VERSION = '([^']+)'").Matches[0].Groups[1].Value
+          if (-not $v) { throw "VERSION not found in engine/processor.py" }
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -ne "v$v") {
+            throw "Tag $env:GITHUB_REF_NAME does not match VERSION $v"
+          }
+          "version=$v" >> $env:GITHUB_OUTPUT
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip install -r requirements-build.txt
+          python -m pip check
+      - name: Environment check (build)
+        run: python tools/check_env.py --build
+      - name: Build onedir
+        run: python tools/build_exe.py
+      - name: Build GitHub update assets
+        run: python tools/publish_update.py --github-release-assets-dir release-assets
+      - name: Solver smoke test of built EXE
+        shell: pwsh
+        run: |
+          $exe = (Resolve-Path "dist/PrintPlanSolver/PrintPlanSolver.exe").Path
+          $process = Start-Process -FilePath $exe -ArgumentList "--check-solvers" -WorkingDirectory (Split-Path $exe) -PassThru -Wait
+          if ($process.ExitCode -ne 0) { throw "--check-solvers failed: $($process.ExitCode)" }
+      - name: Pack
+        id: pack
+        shell: pwsh
+        run: |
+          $v = "${{ steps.ver.outputs.version }}"
+          $zip = "PrintPlanSolver_${v}_portable_win64.zip"
+          Compress-Archive -Path dist/PrintPlanSolver -DestinationPath $zip
+          $h = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
+          "$h  $zip" | Out-File -Encoding ascii "$zip.sha256"
+          "zip=$zip" >> $env:GITHUB_OUTPUT
+      - name: Draft release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $zip = "${{ steps.pack.outputs.zip }}"
+          $version = "${{ steps.ver.outputs.version }}"
+          $notes = "kb/RELEASE_NOTES_$version.md"
+          if (-not (Test-Path $notes)) { throw "Release notes not found: $notes" }
+          gh release create "$env:GITHUB_REF_NAME" $zip "$zip.sha256" `
+            "release-assets/update-manifest.json" `
+            "release-assets/PrintPlanSolver-$version-update.zip" `
+            --draft --title "Print Plan Solver $version" --notes-file $notes
+      - name: Upload artifact (manual run)
+        if: github.ref_type != 'tag'
+        uses: actions/upload-artifact@v4
+        with:
+          name: portable
+          path: |
+            PrintPlanSolver_*_portable_win64.zip*
+            release-assets/*

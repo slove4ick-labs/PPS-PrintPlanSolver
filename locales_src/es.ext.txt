@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Posiciones de cliché de relieve
+1440 Posiciones de una pieza con relieve en la hoja
+1441 Compra de clichés de relieve
+1442 Permitir comprar clichés de relieve adicionales
+1443 Clichés de relieve (entrada)
+1444 Clichés de relieve por comprar
+1445 Clichés de relieve por comprar, total
+1446 No (predeterminado): la columna «Posiciones de cliché de relieve» limita las posiciones de una pieza en la hoja al número de clichés de relieve.\nSí elimina este límite y permite comprar clichés; la cantidad a comprar aparece en la columna «Clichés de relieve por comprar» de la hoja «Resumen de piezas».\nEsta columna solo se aplica a piezas con relieve (Embossing).
+1447 Posiciones de cliché de relieve es el número máximo de posiciones de esta pieza en un tipo de hoja (cuántos clichés de relieve hay). Mismo formato que Posiciones de cliché de foil: «10+10» = 20; los decimales se redondean hacia abajo; vacío o cero significa sin límite. Solo se aplica a piezas con valor en Embossing. En una pieza con foil y relieve se aplica el menor de los dos límites.
+1448 Cuando la compra de clichés de relieve adicionales está desactivada (predeterminado), la entrada Posiciones de cliché de relieve limita cuántas posiciones de una pieza pueden aparecer en un tipo de hoja. Al activarla, el límite desaparece; el resumen de piezas muestra los clichés de relieve de entrada y los que hay que comprar (= máximo de posiciones en una distribución − clichés de relieve de entrada). Comprar clichés de relieve no elimina el límite de clichés de foil, y viceversa.
+1449 Máximo de posiciones de esta pieza en una hoja (cuántos clichés de relieve hay). Entero, decimal redondeado hacia abajo o suma como "10+10". Vacío o cero significa sin límite; solo para piezas con relieve.
+1450 Un texto no válido o un valor negativo es un ERROR. Un valor en una pieza sin relieve se ignora con un mensaje informativo.
+1451 Relieve con límite de clichés
+1452 Límite de clichés de relieve sin relieve
+1453 Columna «Posiciones de cliché de relieve»: cuántas posiciones de la pieza caben en una hoja (cuántos clichés de relieve hay).
+1454 El número de la columna «Posiciones de cliché de relieve» solo se aplica a piezas con relieve; aquí Embossing está vacío, así que se ignora (mensaje informativo).
+1455 Máx. posiciones (clichés de relieve)
+1456 Posiciones de cliché de relieve: cuántas posiciones de una pieza con relieve son posibles en un tipo de hoja.
+1457 Máx. posiciones en una hoja (relieve)
+1458 Cuántos clichés de relieve comprar: vea la columna «Clichés de relieve por comprar» de la hoja «Resumen de piezas»
+1459 «Posiciones de cliché de relieve»: las posiciones de la pieza en una distribución no lo superan
+1460 «Clichés de relieve por comprar» = máximo de posiciones en una distribución − clichés de relieve de entrada; sin compra — 0
+1461 compra de clichés de relieve: sí
+1462 compra de clichés de relieve: no
+1463 no hay columnas «Clichés de relieve por comprar»
+1464 «Posiciones de cliché de relieve» = {0} → 0 al redondear hacia abajo — sin límite
+1465 «Posiciones de cliché de relieve» = {0}, pero no se indica relieve — el número se ignora y no limita la colocación
+1466 No se requiere acción; si la pieza lleva relieve, rellene «{0}»
+1467 «Permitir comprar clichés de relieve adicionales» = {0}: el límite «Posiciones de cliché de relieve» no se aplica
+1468 La pieza puede ocupar como máximo {0} posiciones en la hoja («Posiciones de cliché de relieve») y no hay piezas compatibles para las {1} posiciones restantes: active «Permitir comprar clichés de relieve adicionales», cambie «Relieve en una hoja» o aumente el valor de la columna

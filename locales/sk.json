@@ -1,0 +1,2442 @@
+{
+  "locale": "sk",
+  "name": "Slovenčina",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lak",
+      "matn",
+      "lesk",
+      "vodn",
+      "uv",
+      "perle",
+      "glitr",
+      "štrukt",
+      "textúr",
+      "piesok",
+      "metalic",
+      "primer"
+    ]
+  },
+  "sheets": {
+    "types": "Typy hárkov",
+    "schemes": "Schémy",
+    "matrix": "Matica rozdelenia",
+    "summary": "Prehľad dielov",
+    "check": "Kontrola",
+    "selfcheck": "Autokontrola",
+    "variants": "Varianty výpočtu",
+    "problems": "Problémy",
+    "parts": "Diely",
+    "rules": "Pravidlá",
+    "reserve": "Rezerva typov",
+    "blocking": "Blokovanie skupín",
+    "price": "Náklady na typy",
+    "alts": "Alternatívne rozloženia",
+    "blockers": "Prekážky",
+    "timing": "Časy etáp",
+    "variant_chart": "Graf variantov"
+  },
+  "common_text": {
+    "Перевірка": "Kontrola",
+    "Деталі": "Diely",
+    "ВД лак 1-ий прогін": "Vodný lak, 1. prechod",
+    "ВД-лак 2-ий прогін": "Vodný lak, 2. prechod",
+    "Конгрев": "Razba (reliéf)",
+    "Код": "Kód",
+    "Чистих аркушів": "Čisté hárky",
+    "Так": "Áno",
+    "Ні": "Nie",
+    "Дозволено": "Povolené",
+    "Заборонено": "Zakázané",
+    "Тільки однорідний аркуш": "Iba homogénny hárok",
+    "Один елемент + без конгреву": "Jeden prvok bez razby",
+    "Будь-який мікс": "Ľubovoľná zmes",
+    "Разом із деталями без Debossing": "Spolu s dielmi bez slepotlače",
+    "У стовпці лише один елемент": "Iba jeden prvok v páse",
+    "Один елемент і деталі без фольги": "Jeden prvok a diely bez fólie",
+    "Різні елементи фольги, крім деталей без фольги": "Rôzne prvky fólie bez jednoduchých dielov",
+    "Різні елементи фольги + елементи без фольги": "Rôzne prvky fólie a jednoduché diely",
+    "Легкий": "Ľahký",
+    "Середній": "Stredný",
+    "Важкий": "Ťažký",
+    "Ручний": "Ručný",
+    "Матеріал фольги": "Materiál fólie",
+    "Мікс УФ-лаку з деталями без УФ": "UV lak zmiešaný s dielmi bez UV",
+    "Конгрев на аркуші": "Razba na hárku",
+    "Debossing на аркуші": "Slepotlač na hárku",
+    "Резерв типів і порадник": "Rezerva typov a poradca",
+    "УФ-лак (лице)": "UV lak (líc)",
+    "Вхідний файл": "Vstupný zošit",
+    "Скасувати розрахунок": "Zrušiť výpočet",
+    "Зупинка…": "Zastavuje sa…",
+    "Файл налаштуваннь": "Súbor nastavení",
+    "Застосувати вибраний": "Použiť vybrané",
+    "Типів аркушів": "Rozloženia",
+    "Рівень": "Úroveň",
+    "Рядок": "Riadok",
+    "Повідомлення": "Správa",
+    "Читання та перевірка даних": "Čítanie a kontrola údajov",
+    "Самоперевірка результату": "Autokontrola výsledku",
+    "Скасовано користувачем.": "Zrušené používateľom.",
+    "Розрахунок скасовано": "Výpočet zrušený",
+    "Зупинка розрахунку…": "Zastavuje sa výpočet…",
+    "Є порушення": "Existujú porušenia",
+    "ПОМИЛКА": "CHYBA",
+    "Помилка": "Chyba",
+    "Попередження": "Upozornenie",
+    "Основний результат": "Hlavný výsledok",
+    "Проблем не виявлено": "Nenašli sa žiadne problémy",
+    "Етап": "Etapa",
+    "Старт, с": "Začiatok, s",
+    "Тривалість, с": "Trvanie, s",
+    "Час процесора, с": "Čas CPU, s",
+    "Процесор / тривалість": "CPU / trvanie",
+    "Викликів CP-SAT": "Volania CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Volania PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Dosiahnutý časový limit",
+    "Оптимум доведено": "Optimum dokázané",
+    "Кількість": "Počet",
+    "Примітка": "Poznámka",
+    "Найкращі (Парето)": "Najlepšie (Pareto)",
+    "Інші": "Ostatné",
+    "так": "áno",
+    "ні": "nie",
+    "Елементи тиснення фольгою": "Prvky razby fólie za tepla",
+    "Застосувати варіант": "Použiť variant",
+    "введіть числа секунд": "zadajte sekundy ako čísla",
+    "Помилка автооновлення": "Chyba automatickej aktualizácie",
+    "очікувався JSON-об’єкт": "očakával sa objekt JSON",
+    "Не вдалося прибрати тимчасовий updater": "Nepodarilo sa odstrániť dočasný aktualizátor",
+    "Не вдалося записати журнал автооновлення": "Nepodarilo sa zapísať protokol aktualizácie",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Dvojice prepínačov, ktoré zmenili výsledok najviac; 0 = nepočítať.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automaticky: najviac 4 procesy, jeden na 2 jadrá CPU; 1 = postupne.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Pracovné vlákna CP-SAT. V deterministickom režime výsledok určuje toto číslo (nie počet jadier PC).",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Koľko ďalších rozložení s rovnakým počtom typov rozloženia zobraziť (hárok „Alternatívne rozloženia“); 0 = nehľadať.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Pri porovnaní s iným PC: „Vyrovnávacia pamäť riešiča“ = Áno — začiatok výpočtu závisí od predchádzajúcich behov na tomto PC. Pre rovnaké výsledky na oboch PC nastavte „Vyrovnávacia pamäť riešiča“ = Nie (karta „Riešič a čas“) a prepočítajte znova.",
+    " (різні елементи і деталі без фольги дозволені)": " (povolené rôzne prvky a diely bez fólie)",
+    " (різні елементи, без деталей без фольги)": " (rôzne prvky, žiadne diely bez fólie)",
+    " і один елемент фольги (деталі без фольги дозволені)": " a jeden prvok fólie (povolené diely bez fólie)",
+    " і один елемент фольги без деталей без фольги": " a jeden prvok fólie bez dielov bez fólie",
+    "1 Читання входу і норм": "1 Čítanie vstupu a noriem",
+    "10 Excel-результат": "10 Výsledok v Exceli",
+    "11 PDF схем": "11 PDF so schémami",
+    "12 Самоперевірка V01–V54": "12 Autokontrola V01–V54",
+    "2 Евристика": "2 Heuristika",
+    "3 Точна модель по групах": "3 Presný model podľa skupiny",
+    "4 Порадник «що прибере тип»": "4 Poradca „čo odstráni rozloženie“",
+    "5 Блокування груп": "5 Blokovanie skupín",
+    "6 Ціна типів": "6 Náklady na rozloženia",
+    "7 Альтернативні розкладки": "7 Alternatívne rozloženia",
+    "8 Що заважає": "8 Čo bráni zlepšeniu",
+    "9 Варіанти розрахунку": "9 Varianty výpočtu",
+    "CMYK і Pantone": "CMYK a Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: minimum rozložení, potom hárkov",
+    "Debossing і без": "Slepotlač a žiadna",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum dokázané globálne",
+    "PDF схем існує, сторінок = типів": "PDF so schémami existuje, stránky = rozloženia",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "„Alternatívne rozloženia“ (úplná kontrola v3.3.0): každé rozloženie úplné; farby, laky, CMYK/Pantone, razba, slepotlač, zlučiteľnosť, klišé, pásy fólie; limit rozložení na diel; všetky diely skupiny pokryté; tolerancia a spoločné N; hárky vrátane prípravy stroja najviac +% oproti hlavnému výsledku",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "„Klišé na nákup“ = max. pozície na jednom rozložení − vstupné klišé; bez nákupu — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "„Pozície klišé na razbu fólie“: pozície dielu na rozložení ich nepresahujú",
+    "«Резерв типів» присутній": "„Rezerva typov“ je prítomná",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "„Rezerva typov“: súčet rozložení = výsledok; hranica ≤ rozloženia; súčet hraníc = „Kontrola“; skupiny = nezávislý počet",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "„Typy hárkov“: Kód a Nové číslo položky — rovnaké diely, poradie a pozície ako v „Diely na hárku“; každý na novom riadku",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "„Typy hárkov“: oba prechody vodného laku / UV lak / Fólia / Razba — pozície na hárku; „Laky“ — podľa strán; „…: diely“ — „#č.:pozície“ každého dielu",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "„Náklady na rozloženia“: „Pareto = áno“ iba pre nedominované riadky; riadok hlavného výsledku = výsledok",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Tolerancie konkrétnych dielov: „Tolerancia dielu, %“ = vstupné hodnoty",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informatívne — nie je potrebná žiadna akcia",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informatívne — veľkosť písmen, nadbytočné medzery a podobné znaky azbuky/latinky nerobia lak ani fóliu odlišnými",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informatívne: 0 alebo prázdne = počet pozícií dielu na hárku nie je obmedzený",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informatívne: vypočítané ako v 3.6.7. Odporúčajú sa stĺpce „Farba fólie“ a „Prvky razby fólie za tepla“ (konverzia: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informatívne; ak je diel potrebný, zadajte množstvo",
+    "Інших розкладок не знайдено": "Nenašli sa žiadne ďalšie rozloženia",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Bez noriem prípravy stroja",
+    "Без точної моделі (лише евристика)": "Bez presného modelu (iba heuristika)",
+    "ВД лак 1-ий прогін (зворот)": "Vodný lak, 1. prechod (rub)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Vodný lak 2. prechodu a žiadny",
+    "ВД-лак 2-ий прогін (зворот)": "Vodný lak, 2. prechod (rub)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Varianty: „Rozdiel čistých hárkov“ = čisté − čisté hlavného výsledku; „najlepšie (Pareto)“ = nedominované; záver podľa čistých hárkov",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Varianty: „predvolené nastavenia“ sa počítajú rovnakou metódou ako hlavný výsledok",
+    "Варіанти: метод стандартного рядка": "Varianty: metóda predvoleného riadka",
+    "Варіанти: перший рядок = основний результат": "Varianty: prvý riadok = hlavný výsledok",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Varianty: rozdiel čistých hárkov, Pareto, záver",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nenašli sa žiadne varianty bez porušení, ktoré by boli lepšie ako hlavný výsledok.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Vstupný zošit nezmenený (SHA-256 pred = po)",
+    "Відхилення і % відхилення пораховані правильно": "Rozdiel a % rozdiel sú vypočítané správne",
+    "Деталь на будь-якій кількості типів аркушів": "Diel na ľubovoľnom počte rozložení",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Diel umiestnený na hárku nemá správu „nemožno umiestniť“; prvok fólie, ktorého klišé nevyplnia pás, sa umiestni iba pri nákupe klišé alebo s čiastočným hárkom (pás obsahuje iba tento prvok a prázdne pozície)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Skladové diely: iba vybrané diely nemajú limit prebytku; prebytok sa nezapočítava do N; stav „Sklad“",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Diely s lícom a rubom spolu s dielmi iba s lícom",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Diely s rubom a bez rubu — podľa prepínača",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Diely z rôznych skupín zlučiteľnosti nikdy nezdieľajú hárok",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Pred prvým „+“ je líc, všetko za ním je rub. Skontrolujte hárok „Diely“",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Pridajte kľúčové slovo do settings.json → foil_materials alebo opravte farbu (strieborná / zlatá …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Pridajte kľúčové slovo do settings.json → foil_materials alebo opravte názov (strieborná / zlatá …)",
+    "Допуск угору деталі, %": "Tolerancia navyše dielu, %",
+    "Допуск униз деталі, %": "Tolerancia menej dielu, %",
+    "Доуточнення 2–3 типів": "Spresňovanie 2–3 rozložení",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Nie je potrebná žiadna akcia; ak má diel fóliu, vyplňte „Farba fólie“",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristika (presné riešiče sú vypnuté alebo nenainštalované)",
+    "Елементи фольги в одному потоці": "Prvky fólie v jednom páse",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Žiadny diel nemá 0 ks (okrem nezávisle potvrdeného „nemožno umiestniť“ s dôvodom v „Problémy“)",
+    "З нормами приладки": "S normami prípravy stroja",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Ak chcete použiť nastavenia variantu, použite „Použiť variant…“.",
+    "Калькулятор розкладки": "Kalkulačka rozložení",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Každé rozloženie: pozície dielov + prázdne = pozície hárka; prázdne iba ak je povolený čiastočný hárok",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Vo výsledku nie sú stĺpce ani riadky „Príprava stroja“ / „Hárky na vydanie“; žiadne skryté stĺpce",
+    "Колір фольги (як у файлі)": "Farba fólie (ako v súbore)",
+    "Макс. позицій на аркуші (фольга)": "Max. pozície na hárku (fólia)",
+    "Матриця розподілу = позицій × аркушів": "Matica rozdelenia = pozície × hárky",
+    "Мікс CMYK і Pantone": "Zmes CMYK a Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Diely s fóliou a bez fólie na jednom hárku",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Diely s vodným lakom 2. prechodu a bez neho",
+    "Надруковано = сума по типах": "Vytlačené = súčet cez rozloženia",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Najlepšie varianty bez porušení (hárok „Varianty výpočtu“):",
+    "Недодрук, шт": "Nedostatok, ks",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Žiadne dve rozloženia nie sú rovnaké (boli by zlúčené)",
+    "Немає жодної деталі": "Nie sú žiadne diely",
+    "Немає жодної деталі з тиражем більше нуля": "Nie je žiadny diel s množstvom väčším ako nula",
+    "Немає файла норм": "Žiadny súbor noriem",
+    "Обрано": "Vybrané",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Rovnaké prvky s rôznymi poznámkami sa počítajú ako rôzne klišé — ak ide o to isté klišé, poznámku odstráňte",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Odhad s aktuálnymi nastaveniami; presné minimum je známe po výpočte",
+    "Пари перемикачів і пошук N / допуску": "Dvojice prepínačov a hľadanie N / tolerancie",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Skontrolujte hodnotu — môže ísť o poznámku, nie o lak (diely s rôznymi „lakmi“ nebudú zdieľať hárok)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Skontrolujte počet farieb na hárku „Diely“; štandardný oddeľovač je „;“",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Odovzdajte AI oba súbory: šablóna ukazuje formát, príručka podmienky.",
+    "Порадник: застосована порада прибирає тип": "Poradca: použitá rada odstráni rozloženie",
+    "Порадник: застосована порада справді прибирає тип": "Poradca: použitá rada skutočne odstráni rozloženie",
+    "Порушень допуску": "Porušenia tolerancie",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Hľadanie: minimálne N dielov s toleranciou bez porušení",
+    "Пошук: найменше достатнє N деталей з допуском": "Hľadanie: najmenšie postačujúce N dielov s toleranciou",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Pravidlá pre prvý a druhý prechod vodného laku na každej strane",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Pravidlo CMYK / Pantone (líc a rub samostatne)",
+    "Правило різних матеріалів фольги": "Pravidlo pre rôzne materiály fólie",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Pravidlo: diely s fóliou a bez fólie na jednom hárku",
+    "Пропущено: тираж = 0": "Preskočené: množstvo = 0",
+    "Пул розкладок: головна модель": "Zásobník rozložení: hlavný model",
+    "Пул розкладок: збір": "Zásobník rozložení: zber",
+    "Підсумки «Перевірки» = сумам по типах": "Súčty „Kontroly“ = súčty cez rozloženia",
+    "Підсумок": "Súhrn",
+    "Різниця чистих аркушів": "Rozdiel čistých hárkov",
+    "Різні матеріали фольги": "Rôzne materiály fólie",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Žiadny jednotlivý diel ani pravidlo nemohlo odstrániť rozloženie",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Predvolené nastavenia (rovnaká metóda, krátky časový limit)",
+    "Статус відповідає порушенням": "Stav zodpovedá porušeniam",
+    "Створено два файли:": "Boli vytvorené dva súbory:",
+    "Схема є для кожного типу": "Pre každé rozloženie existuje schéma",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Schéma: počet farieb v hlavičke = „Typy hárkov“",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Schéma: štítky Fól. / Raz. / Slep. / VL 1 / VL 2 / UV / CMYK / P / Revers zodpovedajú dielu (líc a rub)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Schéma: jeden materiál fólie na pás; limit pásov fólie",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Schéma: všetky bunky, čísla dielov = pozície rozloženia",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Schémy (Excel) bez „vydania … hárkov“; hlavičky schém zobrazujú iba čisté hárky",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Schémy: Kód, Nové číslo položky a „Fólia (farba)“ v legende = vstupný zošit",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Schémy: legenda je vpravo od mriežky za prázdnym stĺpcom a neprekrýva schému",
+    "Сценарії по одному параметру": "Scenáre s jedným parametrom",
+    "Так — глобально": "Áno — globálne",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Pojem „Čisté hárky“ sa používa v celom výsledku (starý pojem chýba)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Rozloženia ↔ čisté hárky (zelená — najlepšie, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Množstvo = 0 — riadok sa preskočí",
+    "Тираж кожного типу ≥ мінімуму": "Množstvo každého rozloženia ≥ minimum",
+    "УФ і без УФ": "UV a bez UV",
+    "УФ-лак (зворот)": "UV lak (rub)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV lak: najviac jeden typ na stranu; pravidlo zmesi",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV lak: pozície v „Typy hárkov“ = pozície UV dielov",
+    "Увага": "Pozor",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Všetky vstupné diely sú v prehľade, množstvá sa zhodujú",
+    "Усі листи результату присутні": "Všetky výsledné hárky sú prítomné",
+    "Усі мікси дозволені": "Všetky zmesi povolené",
+    "Усі мікси заборонені": "Všetky zmesi zakázané",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Súbor .variants.json (tlačidlo „Použiť variant“) = hárok „Varianty výpočtu“",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Súbor .variants.json = hárok „Varianty výpočtu“",
+    "Фарби (зворот)": "Farby (rub)",
+    "Фарби (лице)": "Farby (líc)",
+    "Фольга (елемент-кліше)": "Fólia (prvok klišé)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Fólia a razba: pozície v „Typy hárkov“ = diely",
+    "Цей варіант не можна застосувати як параметри програми": "Tento variant nemožno použiť ako nastavenie programu",
+    "Ціна типів (типи ↔ аркуші)": "Náklady na rozloženia (rozloženia ↔ hárky)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Čiastočne prepínačom; zvyšné dvojice sú blokované farbami / lakmi (pevné pravidlá)",
+    "Що зробити": "Čo robiť",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Ak ide o rovnakú farbu, v stĺpci ponechajte iba farbu a vzor / klišé presuňte do „Prvky razby fólie za tepla“; ak ide o inú fóliu (povrchová úprava, značka), pridajte ju do settings.json → foil_materials",
+    "без змін": "bez zmeny",
+    "без порушень": "bez porušení",
+    "блакитно-сірий": "modrosivá",
+    "бузковий": "orgovánová",
+    "варіанти вимкнено": "varianty vypnuté",
+    "вимкнено": "vypnuté",
+    "гірше за всіма показниками": "horšie vo všetkých ukazovateľoch",
+    "для −1 типу": "za −1 rozloženie",
+    "евристика (лише резерв)": "heuristika (iba záložná)",
+    "закупівля кліше: ні": "nákup klišé: nie",
+    "закупівля кліше: так": "nákup klišé: áno",
+    "збігається з поточними параметрами": "rovnako ako aktuálne nastavenia",
+    "зі зворотом і без звороту": "s rubom a bez rubu",
+    "колір не розпізнано": "farba nerozpoznaná",
+    "конгрев і без конгреву": "razba a bez razby",
+    "краще за всіма показниками": "lepšie vo všetkých ukazovateľoch",
+    "ледь блакитний": "bledomodrá",
+    "лимонний": "citrónová",
+    "мінімум аркушів доведено": "minimum hárkov dokázané",
+    "найкраще знайдене за ліміт часу (не доведено)": "najlepšie nájdené v časovom limite (nedokázané)",
+    "найкращий (Парето)": "najlepšie (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "nemá vplyv na túto zákazku: žiadna dvojica dielov nemení zlučiteľnosť",
+    "не встановлено (ліміт часу)": "nezistené (časový limit)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "nezistené — zvýšte limit „Čo bráni zlepšeniu“ a prepočítajte",
+    "не допомагає (доведено)": "nepomáha (dokázané)",
+    "не заважає: план на 1 тип менше існує і без поступок": "nie je prekážkou: plán s o 1 rozložením menej existuje aj bez ústupkov",
+    "не перераховувався": "neprepočítané",
+    "немає значень для перевірки": "žiadne hodnoty na kontrolu",
+    "несумісні деталі": "nezlučiteľné diely",
+    "ні (доведено)": "nie (dokázané)",
+    "ні (може бути менше)": "nie (môže byť menej)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "rovnaký výsledok je zaručený iba s rovnakým vstupným zošitom, súborom nastavení, verziami riešičov a „Vyrovnávacia pamäť riešiča“ = Nie (alebo vymazanou pamäťou) na oboch PC",
+    "оранжево-коричневий": "oranžovohnedá",
+    "основний результат": "hlavný výsledok",
+    "потоки фольги": "pásy fólie",
+    "пошук без результату": "hľadanie bez výsledku",
+    "правило": "pravidlo",
+    "прибирає 1 тип": "odstráni 1 rozloženie",
+    "розкладка та сама": "rovnaké rozloženie",
+    "різні Debossing": "iná slepotlač",
+    "різні УФ-лаки": "rôzne UV laky",
+    "різні кліше конгреву": "rôzne razbiace klišé",
+    "різні лаки ВД": "rôzne vodné laky",
+    "різні лаки ВД 2-го прогону": "rôzne vodné laky 2. prechodu",
+    "різні матеріали фольги": "rôzne materiály fólie",
+    "світло-рожевий": "svetloružová",
+    "світло-сірий": "svetlosivá",
+    "середньо-сірий": "stredne sivá",
+    "старий формат окремого прогону зі звичайним лаком ВД": "starý formát samostatných prechodov s bežným vodným lakom",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "stav: nájdené v rámci limitu — menšia hodnota sa v krátkom časovom limite nepodarila, ale nemožnosť nie je dokázaná",
+    "темно-сірий": "tmavosivá",
+    "фольга і без фольги": "fólia a bez fólie",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "to NEDOKAZUJE, že takáto tolerancia nestačí (zvýšte limit variantov)",
+    "є порушення допуску — без поступок не застосовувати": "porušenia tolerancie — nepoužívajte bez ústupkov",
+    "ємність аркуша": "kapacita hárka",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "tolerancia konkrétneho dielu — stĺpce PartTolPlusPct / PartTolMinusPct vo vstupnom zošite",
+    "немає листа": "žiadny hárok",
+    "Закуповувати додаткові кліше конгреву": "Povoliť nákup ďalších klišé na slepotlač",
+    "Макс. позицій на аркуші (конгрев)": "Max. pozície na hárku (razba)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Koľko klišé na slepotlač dokúpiť: pozri stĺpec „Klišé na slepotlač na nákup“ na hárku „Prehľad dielov“",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "„Pozície klišé na slepotlač“: pozície dielu na rozložení ju neprekračujú",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "„Klišé na slepotlač na nákup“ = max. pozície na jednom rozložení − klišé na slepotlač zo vstupu; bez nákupu — 0",
+    "закупівля кліше конгреву: так": "nákup klišé na slepotlač: áno",
+    "закупівля кліше конгреву: ні": "nákup klišé na slepotlač: nie",
+    "немає колонок «Докупити кліше конгреву»": "chýbajú stĺpce „Klišé na slepotlač na nákup“",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (pre iného používateľa: umiestnite ho vedľa programu — má prednosť pred settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nVaše uložené nastavenia budú prepísané predvolenými.",
+    "Не вдалося запустити установник:": "Nepodarilo sa spustiť inštalátor:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Nepodarilo sa skontrolovať sieťový priečinok aktualizácií:\n\n:",
+    "Не вдалося підготувати оновлення:": "Nepodarilo sa pripraviť aktualizáciu:\n\n:",
+    "Не вдалося підготувати установник:": "Nepodarilo sa pripraviť inštalátor:\n\n:",
+    "Не знайдено компонент установлення:": "Inštalačný komponent sa nenašiel:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nNeposielajte do tlače — pozrite si hárok „Autokontrola“.",
+    "Результат": "Výsledok: ",
+    "бежевий": "béžová",
+    "блакитний": "svetlomodrá",
+    "бордовий": "vínová",
+    "бронзовий": "bronzová",
+    "бурштиновий": "jantárová",
+    "білий": "biela",
+    "білий — без фольги": "biela — bez fólie",
+    "бірюзовий": "tyrkysová",
+    "жовтий": "žltá",
+    "зелений": "zelená",
+    "коричневий": "hnedá",
+    "малиновий": "malinová",
+    "перламутровий": "perleťová",
+    "помаранчевий": "oranžová",
+    "рожевий": "ružová",
+    "синій": "modrá",
+    "сірий": "sivá",
+    "фіолетовий": "fialová",
+    "червоний": "červená",
+    "індивідуальний допуск": "individuálna tolerancia dielu"
+  },
+  "timing_stages": {
+    "selfcheck": "Autokontrola",
+    "calculation_variants": "Varianty výpočtu",
+    "group_blocking": "Blokovanie skupín",
+    "alternative_layouts": "Alternatívne rozloženia",
+    "blockers": "Prekážky",
+    "input_and_norms": "Vstup a normy",
+    "heuristic": "Heuristika",
+    "exact_model": "Presný model podľa skupín",
+    "type_removal_advisor": "Poradca na zníženie počtu typov",
+    "type_cost": "Náklady na typ rozloženia",
+    "excel_result": "Výsledok v Exceli",
+    "pdf_export": "Schémy v PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Autokontrola",
+    "rule.variants": "Varianty výpočtu",
+    "rule.group_blocking": "Blokovanie skupín",
+    "rule.alternative_layouts": "Alternatívne rozloženia",
+    "rule.stage_timing": "Časy etáp",
+    "rule.vd_lacquer": "Vodný lak",
+    "rule.stock": "Skladové diely",
+    "rule.sheet_geometry": "Geometria hárka",
+    "rule.sides": "Líc a rub",
+    "rule.colors": "Počet a názvy farieb",
+    "rule.cmyk_pantone": "Zmes CMYK a Pantone na jednom hárku",
+    "rule.uf_lacquer": "UV lak zmiešaný s dielmi bez UV",
+    "rule.foil_none_mix": "Fólia a diely bez fólie na jednom hárku",
+    "rule.foil_material_mix": "Rôzne materiály fólie na jednom hárku",
+    "rule.foil_cliche_mix": "Prvky fólie v jednom páse",
+    "rule.emboss": "Razba na hárku",
+    "rule.deboss": "Slepotlač na hárku",
+    "rule.partial_sheet": "Čiastočný zvyškový hárok",
+    "rule.tolerance": "Tolerancia nákladu",
+    "rule.makeready": "Normy prípravy stroja",
+    "rule.foil_positions": "Pozície fólie na diel na hárku",
+    "rule.foil_die_purchase": "Nákup klišé na fóliu",
+    "rule.foil_flows": "Pásy fólie (limit stroja)",
+    "rule.sheet_quantity": "Počet hárkov (automaticky)",
+    "rule.max_sheet_types_per_part": "Maximálny počet typov rozloženia na diel",
+    "rule.optimization_order": "Poradie optimalizácie a riešiče",
+    "rule.solver_time_limits": "Časové limity riešiča",
+    "rule.type_reserve_advisor": "Rezerva typov a poradca",
+    "rule.type_cost": "Náklady na rozloženie",
+    "rule.layout_pool": "Zásobník rozložení",
+    "rule.lower_bound_sheet_types": "Dolná hranica typov rozloženia",
+    "rule.reproducibility_cache": "Reprodukovateľnosť a vyrovnávacia pamäť",
+    "rule.layout_refinement": "Spresnenie dvoch alebo troch rozložení",
+    "rule.calculation_modes": "Režimy výpočtu",
+    "rule.conflicting_switches": "Konfliktné prepínače",
+    "rule.blockers": "Čo bráni zlepšeniu",
+    "rule.part_tolerance": "Individuálna tolerancia dielu",
+    "rule.input_values": "Náklad, laky a prázdne hodnoty",
+    "rule.app_settings_only": "Parametre nastavované iba v aplikácii",
+    "rule.emboss_positions": "Pozície dielu so slepotlačou na hárku",
+    "rule.emboss_die_purchase": "Nákup klišé na slepotlač"
+  },
+  "ui_text": {
+    "Самоперевірка": "Autokontrola",
+    "Деталь": "Diel",
+    "№": "č.",
+    "Чистих аркушів": "Čisté hárky",
+    "Так": "Áno",
+    "Ні": "Nie",
+    "Дозволено": "Povolené",
+    "Заборонено": "Zakázané",
+    "Тільки однорідний аркуш": "Iba homogénny hárok",
+    "Один елемент + без конгреву": "Jeden prvok bez razby",
+    "Будь-який мікс": "Ľubovoľná zmes",
+    "Світла": "Ľahký",
+    "Легкий": "Ľahký",
+    "Середній": "Stredný",
+    "Важкий": "Ťažký",
+    "Ручний": "Ručný",
+    "Аркуш": "Hárok",
+    "Мова": "Jazyk",
+    "Тема": "Motív",
+    "Масштаб інтерфейсу": "Mierka rozhrania",
+    "Перевірити оновлення": "Skontrolovať aktualizácie",
+    "Перевірка оновлень": "Skontrolovať aktualizácie",
+    "Як у системі": "Systémový",
+    "Темна": "Tmavý",
+    "Розрахунок": "Výpočet",
+    "Параметри": "Parametre",
+    "Що змінено": "Čo je nové",
+    "Калькулятор розкладки": "Kalkulačka plánovania tlače",
+    "версія": "Verzia",
+    "Вхідний Excel": "Vstupný zošit",
+    "Вхідний файл": "Vstupný zošit",
+    "Файл норм приладки": "Súbor noriem prípravy stroja",
+    "Папка результату": "Priečinok výsledkov",
+    "Вибрати": "Prehľadávať",
+    "Побудувати план друку": "Vytvoriť tlačový plán",
+    "Скасувати розрахунок": "Zrušiť výpočet",
+    "Зупинка…": "Zastavuje sa…",
+    "Підсумок останнього розрахунку": "Súhrn posledného výpočtu",
+    "Перевірити вхідний файл": "Skontrolovať vstupný zošit",
+    "Застосувати варіант…": "Použiť alternatívu…",
+    "Порівняти результати…": "Porovnať výsledky…",
+    "Шаблон вхідного файлу…": "Šablóna vstupného súboru…",
+    "Опис умов обробки": "Pravidlá spracovania",
+    "Відкрити результат": "Otvoriť výsledok",
+    "Відкрити PDF схем": "Otvoriť PDF schém",
+    "Відкрити output": "Otvoriť priečinok výsledkov",
+    "Відкрити logs": "Otvoriť protokoly",
+    "Файл налаштувань": "Súbor nastavení",
+    "Журнал": "Protokol",
+    "Фарби і лаки": "Farby a laky",
+    "Фольга і тиснення": "Fólia a razba",
+    "Тираж, допуск, приладка": "Náklad, tolerancia, príprava stroja",
+    "Розв’язувач і час": "Riešič a čas",
+    "Режим розрахунку": "Režim výpočtu",
+    "Орієнтовно": "Odhad",
+    "Скасувати": "Zrušiť",
+    "Зберігати мої налаштування": "Pamätať si moje nastavenia",
+    "Відновити налаштування за замовчуванням": "Obnoviť predvolené nastavenia",
+    "Очистити кеш розв’язків": "Vymazať vyrovnávaciu pamäť riešiča",
+    "Закрити": "Zavrieť",
+    "Застосувати вибраний": "Použiť vybrané",
+    "Сценарій": "Scenár",
+    "Типів": "Rozloženia",
+    "Порушень": "Porušenia",
+    "Оцінка": "Hodnotenie",
+    "Рівень": "Úroveň",
+    "Рядок": "Riadok",
+    "Повідомлення": "Správa",
+    "Що зробити": "Akcia",
+    "Потоків на аркуші (довга сторона)": "Pásov na hárok (dlhšia strana)",
+    "Деталей у потоці (коротка сторона)": "Dielov v páse (kratšia strana)",
+    "Мінімум чистих аркушів одного типу": "Minimum čistých hárkov na typ rozloženia",
+    "Мікс CMYK і Pantone на одному аркуші": "Miešať CMYK a Pantone na jednom hárku",
+    "Мікс УФ-лаку з деталями без УФ": "Miešať diely s UV lakom a bez UV",
+    "Debossing на аркуші": "Slepotlač na hárku",
+    "Конгрев на аркуші": "Razba na hárku",
+    "Допуск угору, %": "Tolerancia navyše, %",
+    "Допуск униз, %": "Tolerancia menej, %",
+    "Допуск діє не більше ніж для N деталей": "Použiť toleranciu najviac pre N dielov",
+    "Враховувати норми приладки": "Používať normy prípravy stroja",
+    "Закуповувати додаткові кліше тиснення фольгою": "Povoliť nákup ďalších klišé na fóliu",
+    "Неповний залишковий аркуш (порожні позиції)": "Čiastočný zvyškový hárok (prázdne pozície)",
+    "Деталі на склад: без ліміту допуску вгору": "Skladové diely: bez limitu tolerancie navyše",
+    "Деталі на склад (перелік)": "Skladové diely (zoznam)",
+    "Кеш розв’язків": "Vyrovnávacia pamäť riešiča",
+    "Разом із деталями без Debossing": "Možno miešať s dielmi bez slepotlače",
+    "У стовпці лише один елемент": "Jeden prvok fólie v páse",
+    "Один елемент і деталі без фольги": "Jeden prvok fólie a diely bez fólie",
+    "Різні елементи фольги + елементи без фольги": "Rôzne prvky fólie a diely bez fólie",
+    "Скасовано користувачем.": "Zrušené používateľom.",
+    "Розрахунок скасовано": "Výpočet zrušený",
+    "Помилка": "Chyba",
+    "Калькулятор розкладки\nверсія 3.8.0": "Kalkulačka plánovania tlače\nVerzia 3.8.0",
+    "Доступне оновлення": "K dispozícii je aktualizácia",
+    "Автооновлення": "Automatické aktualizácie",
+    "У вас установлена актуальна версія.": "Máte najnovšiu verziu.",
+    "Автооновлення доступне у portable EXE-збірці.": "Automatické aktualizácie sú dostupné v prenosnej zostave EXE.",
+    "Доступна нова версія програми.": "K dispozícii je nová verzia.",
+    "Поточна версія:": "Aktuálna verzia:",
+    "Зміни:": "Zmeny:",
+    "Зменшити масштаб (Ctrl + −)": "Oddialiť (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Priblížiť (Ctrl + +)",
+    "Стандартні ліміти": "Predvolené limity",
+    "Оновити перелік з вхідного файла": "Obnoviť zoznam zo vstupného zošita",
+    "Що буде застосовано": "Zmeny na použitie",
+    "Поточний результат": "Aktuálny výsledok",
+    "Основний результат": "Hlavný výsledok",
+    "Варіанти: паралельних процесів (0 = авто)": "Varianty: paralelné procesy (0 = automaticky)",
+    "Варіанти: пар перемикачів, не більше": "Varianty: maximálny počet dvojíc prepínačov",
+    "Альтернативних розкладок (на групу)": "Alternatívne rozloženia na skupinu",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatívy: maximum ďalších hárkov, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Varianty výpočtu: časový limit na skupinu, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "„Čo tomu bráni?“: časový limit na kontrolu, s",
+    "Пул розкладок і головна модель вибору": "Zásobník rozložení a hlavný výberový model",
+    "Аналіз «Що заважає»": "Analýza „Čo tomu bráni?“",
+    "Ядер процесора: ": "Jadrá CPU: ",
+    "Різні кольори в одному потоці — заборонено.": "Rôzne farby fólie v rovnakom páse nie sú povolené.",
+    "Від 1 до 7": "Od 1 do 7",
+    "Введіть числа секунд": "Zadajte časové hodnoty v sekundách",
+    "Наприклад": "Napríklad",
+    "0 = без обмеження": "0 = bez obmedzenia",
+    "«Варіанти розрахунку»:": "„Varianty výpočtu“:",
+    "Варіанти: пошук мінімального N / допуску": "Varianty: hľadanie minimálneho N / tolerancie",
+    "с": "s",
+    "наприклад 15 або 0,5": "napríklad 15 alebo 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Nedostupné: „Alternatívne rozloženia“ je nastavené na 0",
+    "Тьмяне": "Nedostupné",
+    "Потік = стовпець": "Pás je stĺpec",
+    "Виберіть рядок.": "Vyberte riadok.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Vyberte presne dva súbory (Ctrl+kliknutie).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Skontrolujte vstupné údaje. Podrobnosti nájdete v protokoloch a správe.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF ešte nebolo vytvorené. Najprv spustite výpočet.",
+    "Не вдалося записати user_settings.json": "Nepodarilo sa uložiť user_settings.json",
+    "Файл не знайдено: ": "Súbor sa nenašiel: ",
+    "Вибір файла": "Vyberte súbor",
+    "Файл результату": "Výsledný zošit",
+    "Виберіть ДВА файли результату": "Vyberte DVA výsledné zošity",
+    "Шаблон вхідного файлу": "Vstupná šablóna",
+    "PDF схем": "PDF so schémami",
+    "Обробку зупинено": "Spracovanie zastavené",
+    "Мої налаштування": "Moje nastavenia",
+    "Зберегти settings.json": "Uložiť settings.json",
+    "Перевірка вхідного файла": "Kontrola vstupného zošita",
+    "Калькулятор прочитав": "Kalkulačka prečítala",
+    "Відновлено налаштування за замовчуванням.": "Predvolené nastavenia boli obnovené.",
+    "Зупинка розрахунку…": "Zastavuje sa výpočet…",
+    "Результат: ": "Výsledok: ",
+    "Метод: ": "Metóda: ",
+    "Порівняння: ": "Porovnanie: ",
+    "Виберіть папку результату.": "Vyberte výstupný priečinok.",
+    "Застосуйте параметри варіанта": "Použiť nastavenia alternatívy",
+    "Файл: ": "Súbor: ",
+    "Порівняти результати": "Porovnať výsledky",
+    "Правила останнього запуску": "Pravidlá posledného spustenia",
+    "Розрахунок триває": "Prebieha výpočet",
+    "Створено два файли:\n": "Boli vytvorené dva súbory:\n",
+    "\nПапка: ": "\nPriečinok: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row musí byť celé číslo väčšie alebo rovné 1",
+    "Не заповнено: ": "Chýbajú povinné hodnoty: ",
+    "Введіть число": "Zadajte číslo",
+    "неможливе за поточних параметрів — ": "nie je možné s aktuálnymi nastaveniami — ",
+    "вибрано: ": "vybrané: ",
+    " (не діє: «Деталі на склад» = Ні)": " (neaktívne: „Skladové diely“ = Nie)",
+    "до ~": "do ~",
+    " на кожну групу деталей + доуточнення ": " na skupinu dielov + spresňovanie ",
+    "; варіанти — до ~": "; varianty — do ~",
+    " на групу у сценарії": " na skupinu v každom scenári",
+    "Типів аркушів: ": "Typy rozloženia: ",
+    " (нижня межа ": " (dolná hranica ",
+    "; мінімум доведено: ": "; minimum dokázané: ",
+    ") · чистих аркушів: ": ") · čisté hárky: ",
+    " · порушень: ": " · porušenia: ",
+    " типів, ": " rozložení, ",
+    "Час: ": "Časy: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · volania CP-SAT: ",
+    ", ліміт вичерпано: ": ", dosiahnutý časový limit: ",
+    "Відтворюваний результат (детермінований режим)": "Reprodukovateľný výsledok (deterministický režim)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Neposielajte do tlače — pozrite si hárok „Autokontrola“",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Stiahnuť a nainštalovať aktualizáciu teraz? Aplikácia sa reštartuje; nastavenia, šablóny, vstupné/výstupné údaje a protokoly zostanú zachované.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Pred inštaláciou aktualizácie počkajte na dokončenie výpočtu.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Inštalácia je dostupná iba v prenosnej zostave EXE pre Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Nepodarilo sa určiť súbor EXE aplikácie na reštart.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Celý balík aplikácie je potrebné znova rozbaliť.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Obnoviť na 100 % (Ctrl + 0). Na zmenu mierky použite Ctrl + koliesko myši.\nMierka a motív sa ukladajú, keď je zapnuté „Pamätať si moje nastavenia“.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Zastaví výpočet v ktorejkoľvek fáze. Čiastočne zapísané súbory tohto behu sa odstránia.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Počet rozložení, porušení a najlepších alternatív sa tu zobrazí po výpočte.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Rýchla kontrola bez spustenia výpočtu: duplicitné názvy, prázdne náklady, podozrivé laky alebo fólia a príliš veľa farieb.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Vyberte riadok z hárka „Varianty výpočtu“, aby sa jeho nastavenia skopírovali na kartu Parametre.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Vyberte dva súbory PrintPlan_*.xlsx na porovnanie typov rozloženia, nákladov a umiestnenia dielov.",
+    "Різні елементи фольги, крім деталей без фольги": "Rôzne prvky fólie; žiadne diely bez fólie",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Maximálny počet farieb na hárku (bez vodného laku; max. 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Miešať diely s lícom a rubom s dielmi iba s lícom",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Miešať diely s vodným lakom a bez neho v druhom prechode",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Vodný lak v druhom prechode. Zakázané (predvolené): každý diel na hárku musí používať rovnaký lak druhého prechodu alebo žiadny. Povolené: druhý prechod môžu vyžadovať iba niektoré diely, ale dva rôzne laky druhého prechodu zostávajú nezlučiteľné.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "V stĺpcoch Colors, v oboch stĺpcoch vodného laku a v Lacquer_UF text za „+“ popisuje rub. Predvolene povolené: diely tlačené na rube môžu zdieľať hárok s dielmi iba s lícom.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Miešať diely s razbou fólie a bez nej na jednom hárku",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Rôzne materiály fólie (striebro + zlato) na jednom hárku",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Prvky fólie (klišé) v jednom páse (stĺpci)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Maximálny počet typov rozloženia na diel (0 = bez obmedzenia)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Pracovné vlákna CP-SAT (pevné v deterministickom režime)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Hlavný výpočet: časový limit na skupinu dielov, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Poradca „Odstrániť typ rozloženia“: časový limit na možnosť, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Varianty: spresniť počet hárkov po minimalizácii typov rozloženia, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "„Náklady na typ rozloženia“: časový limit na počet rozložení, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Spresniť 2–3 typy rozloženia: časový limit na skupinu, s (0 = vypnuté)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Slabší PC (do 4 jadier, 8 GB RAM): kratšie limity a 4 pracovné vlákna. Varianty sa stále počítajú paralelne. Zásobník rozložení a spresňovanie sú zapnuté, takže počet typov rozloženia je zvyčajne rovnaký ako v režime Stredný; počet hárkov môže byť mierne vyšší.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Bežný kancelársky PC (4–8 jadier): vyvážené nastavenia. Predvolené.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Výkonný PC (8+ jadier, 16+ GB): dlhšie limity, 16 pracovných vlákien, viac spresňovania, 3 alternatívy a viac dvojíc prepínačov pre lepšie výsledky a viac možností; výpočty trvajú niekoľkonásobne dlhšie.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Všetky limity a počty nastavte ručne (polia nižšie sa stanú upraviteľnými).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Predvoľby Ľahký / Stredný / Ťažký nastavujú časové limity, pracovné vlákna CP-SAT, alternatívy a dvojice prepínačov (polia nižšie sú iba na čítanie). V ručnom režime upravte polia nižšie.\nRežim nezávisí od počtu jadier CPU, takže rovnaký režim dáva rovnaký výsledok na akomkoľvek PC; pomalšie PC potrebujú viac času. Odporúčanie podľa počtu jadier sa zobrazuje vpravo.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Časové limity presných riešičov. Vyšší limit môže zlepšiť výsledok (menej hárkov na vydanie),\nale trvá dlhšie. Počet typov rozloženia sa zvyčajne dokáže v priebehu sekúnd.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Skladové diely (označte diely zo vstupného zošita):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Vyberte skladové diely, ktoré možno vytlačiť nad objednaný náklad bez limitu tolerancie navyše (prebytok ide na sklad). Platí, ak je „Skladové diely“ nastavené na Áno.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Hľadá minimálne N a minimálnu toleranciu navyše/menej, ktoré odstránia porušenia alebo jeden typ rozloženia.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Vo vstupnom zošite „+“ v Colors / vodný lak 1. prechod / vodný lak 2. prechod / Lacquer_UF oddeľuje líc (pred „+“) od rubu (za „+“).\nLimity farieb, CMYK/Pantone, každý prechod vodného laku a UV lak sa kontrolujú samostatne pre každú stranu.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Áno (predvolené): rovnaký vstup a nastavenia dávajú rovnaký výsledok na akomkoľvek PC, s pevným počtom pracovných vlákien CP-SAT a deterministickými časovými limitmi. Nie: rýchlejšie na viacjadrových PC, ale výsledky sa môžu medzi behmi mierne líšiť.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Predvolené: Nie (v3.6.3). Výsledky závisia iba od vstupného zošita a nastavení. Áno: najlepšie rozloženia sa ukladajú do priečinka vyrovnávacej pamäte vedľa aplikácie a používajú sa ako východisko pre ďalší výpočet tej istej zákazky (aj po zmene nastavení, ak rozloženie zostáva platné).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Áno: všetky rozloženia nájdené heuristikou, presným modelom, vyrovnávacou pamäťou, behmi pre jednotlivé diely a dvojice sa zhromaždia do zásobníka; samostatný model vyberie najlepšiu kombináciu typov rozloženia a nákladov.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Áno: pridá hárok „Prekážky“, ktorý ukazuje, ktorý diel alebo pravidlo bráni odstráneniu typu rozloženia.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Od 1 do 7. Hárok nemôže obsahovať viac ako 7 farieb (vodný lak má samostatnú sekciu).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Vždy zadávajte percentá: 15 alebo 15 % znamená 15 %; 0,5 znamená 0,5 %. Do 999 999 999 % (prakticky neobmedzené).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Vždy zadajte percento. 0 zakazuje tlač menej; 100 alebo viac umožňuje tlač až po 1 kus (diel nemôže mať nulový náklad).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Tolerancia sa vzťahuje najviac na N dielov (vyberá ich program); všetky ostatné diely sa tlačia v presne objednanom množstve.\nNávrhy nájdete v hárkoch „Rezerva typov“, „Blokovanie skupín“ a „Náklady na typy“.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Rozmiestni diely na hárky. Vstupný zošit sa nemení; výsledky sa ukladajú do samostatného súboru.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Áno: vybrané skladové diely možno vytlačiť nad objednaný náklad bez limitu tolerancie navyše; prebytok ide na sklad a nezapočítava sa do N.\nNie (predvolené): pre všetky ostatné diely platí bežná tolerancia.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Nie (predvolené): stĺpec „Pozície klišé na razbu fólie“ obmedzuje počet pozícií, ktoré môže diel zaberať na hárku, na počet klišé.\nÁno tento limit vypne a umožní nákup ďalších klišé; počet na nákup sa zobrazí v stĺpci „Klišé na fóliu na nákup“ na hárku „Prehľad dielov“.\nTento stĺpec platí iba pre diely s fóliou (stĺpec „Farba fólie“ alebo starý stĺpec Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Alternatíva môže použiť až o toto percento viac hárkov (vrátane prípravy stroja) než hlavný výsledok.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Vo vstupnom zošite „+“ v Colors, v stĺpcoch vodného laku 1. a 2. prechodu a v Lacquer_UF oddeľuje líc (pred „+“) od rubu (za „+“).\nKaždý prechod vodného laku, limit farieb, CMYK/Pantone a UV lak sa kontrolujú samostatne pre každú stranu.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Zapnuté: vaše nastavenia, časové limity, mierka a motív sa ukladajú do user_settings.json a pri ďalšom spustení majú prednosť pred predvolenými (settings.json).\nVypnuté: aplikácia sa vždy spustí s predvolenými nastaveniami.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Obnoví všetky polia na predvolené hodnoty (settings.json). Vyžaduje sa potvrdenie.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Odstráni uložené rozloženia z priečinka vyrovnávacej pamäte. Ďalší výpočet začne od nuly.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Vytvorí vo vybranom priečinku šablónu vstupného zošita s príkladmi platných hodnôt v každom stĺpci a príručku podmienok (.md). Tieto súbory možno odovzdať AI na prevod tabuliek manažérov do formátu kalkulačky.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Otvorí priečinok aplikácie a označí súbor nastavení (user_settings.json alebo settings.json), aby ste ho mohli zdieľať s iným používateľom na porovnanie výsledkov.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Stĺpec „Farba fólie“ (alebo starý stĺpec Foil). Úroveň HÁRKA: Povolené umožňuje dielom s fóliou a bez nej zdieľať hárok; Zakázané vyžaduje, aby hárok obsahoval iba diely s fóliou alebo iba diely bez fólie.\nČi môžu diely bez fólie zdieľať pás, určuje „Prvky fólie v jednom páse“.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Materiál fólie pochádza zo stĺpca „Farba fólie“ a normalizuje sa podľa slovníka materiálov (napríklad Strieborná). Pás vždy používa jeden materiál.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Pás je stĺpec pozdĺž dlhšej strany hárka. Rôzne farby fólie nikdy nemôžu zdieľať pás.\n„Jeden prvok fólie v páse“ povoľuje iba ten istý prvok.\n„Jeden prvok fólie a diely bez fólie“ povoľuje jeden prvok a diely bez fólie.\n„Rôzne prvky fólie; žiadne diely bez fólie“ povoľuje rôzne prvky, ale žiadne diely bez fólie.\n„Rôzne prvky fólie a diely bez fólie“ (predvolené) povoľuje všetko spolu.\nAk nie je dosť klišé na vyplnenie pásu (prvý a tretí režim), dokúpte klišé alebo povoľte čiastočný hárok.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Umožňuje dielom používajúcim iba farby CMYK zdieľať hárok s dielmi Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Stĺpec Lacquer_UF. Dva rôzne UV laky sa nikdy nemôžu použiť na rovnakom hárku.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Stĺpec Embossing. Homogénny: všetky diely používajú rovnaké klišé alebo žiadne. Jeden prvok bez razby: jedno klišé možno kombinovať s dielmi bez razby. Ľubovoľná zmes (predvolené): rôzne klišé a diely bez razby môžu zdieľať hárok.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Stĺpec Debossing. Homogénny (predvolené): všetky diely používajú rovnakú hodnotu slepotlače alebo žiadnu. Zmiešaný režim povoľuje jednu hodnotu slepotlače spolu s dielmi bez slepotlače.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Normy prípravy stroja zo zošita noriem: percento z množstva rozloženia podľa kroku množstva a počtu farieb.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Tolerancia navyše/menej sa vzťahuje najviac na tento počet dielov v zákazke. Všetky ostatné diely sa tlačia v presne objednanom množstve. Aplikácia vyberie, ktoré diely dostanú toleranciu.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Maximálny počet rôznych typov rozloženia (T1, T2, …), na ktorých sa môže objaviť ten istý diel. 1 znamená, že každý diel je na jednom type rozloženia; 0 znamená bez obmedzenia; predvolená hodnota je 2. Toto obmedzenie platí pre heuristiku, presný model, varianty a autokontrolu (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Iba pre ZVYŠKOVÝ hárok: použite, keď diel nedokáže sám vyplniť hárok (napríklad preto, že má iba dve klišé na fóliu) a plný hárok by vyžadoval ďalší typ rozloženia alebo by porušil toleranciu.\nÁno povoľuje jeden čiastočný typ rozloženia na skupinu zlučiteľných dielov; prázdne pozície sa minimalizujú (v schéme sa zobrazia ako „○ prázdna pozícia“).\nNie (predvolené): zlučiteľné diely vyplnia zostávajúce pozície podľa pravidiel tolerancie (N dielov s toleranciou a „Skladové diely“).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "„Čiastočný zvyškový hárok“ sa vzťahuje iba na zvyšný diel, ktorý nedokáže sám vyplniť hárok (pozrite popis poľa).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "„Maximálny počet typov rozloženia na diel“ obmedzuje, na koľkých rôznych typoch rozloženia sa môže objaviť ten istý diel (0 znamená bez obmedzenia).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Zastaviť výpočet? Výsledok tohto behu sa neuloží.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Tento výsledok nemá varianty (výpočet bol spustený bez variantov).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Vyberte, kam sa uloží vstupná šablóna a príručka podmienok",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "„Skladové diely“ je Áno, ale nie je vybraný žiadny diel (pozrite kartu „Náklad, tolerancia, príprava stroja“).",
+    "Мої налаштування збережено (user_settings.json).": "Moje nastavenia boli uložené (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "„Pamätať si moje nastavenia“ je vypnuté; nabudúce sa použijú predvolené hodnoty.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Obnoviť všetky parametre, časové limity a štruktúru údajov na predvolené hodnoty?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Vyberte existujúci zošit Excelu (nie dočasný súbor ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Nastavenia boli použité na karte Parametre.\nSpustite „Vytvoriť tlačový plán“, aby sa s týmito nastaveniami vygeneroval úplný výsledok.",
+    "Правила для вибраного файла і поточних параметрів": "Pravidlá pre vybraný zošit a aktuálne nastavenia",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Výpočet stále prebieha. Zrušiť ho a ukončiť aplikáciu?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Aktuálne nastavenia sa líšia od predvolených (settings.json).\n\nUložiť ich do user_settings.json a zobraziť tento súbor? „Pamätať si moje nastavenia“ sa zapne.\nNie — zobraziť predvolený settings.json (NEZODPOVEDÁ aktuálnym nastaveniam).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nOdovzdajte AI oba súbory: šablóna ukazuje formát, príručka vysvetľuje pravidlá.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json sa nenašiel; použili sa predvolené nastavenia. Uložte ich tlačidlom „Uložiť settings.json“.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: prázdna hlavička stĺpca pre ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: dva stĺpce majú rovnakú hlavičku",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: názov hárka s dielmi (sheets → parts) nemôže byť prázdny",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministické časové jednotky (≈ sekundy na PC s 8 jadrami; dlhšie na pomalšom PC)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Najlepšie alternatívy bez porušení (pozrite hárok „Varianty výpočtu“):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Ak chcete použiť nastavenia alternatívy, použite „Použiť alternatívu…“.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nenašli sa žiadne alternatívy bez porušení, ktoré by boli lepšie ako hlavný výsledok.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " volaní riešiča bolo zastavených časovým limitom reálneho času, nie deterministickým limitom; táto časť výsledku sa môže na inom PC líšiť (pozrite hárok „Časy etáp“). Pre CP-SAT nastavte settings.json → solver → det_wall_cap_sec = 0; pre záložný PuLP/HiGHS/CBC (bez CP-SAT) zvýšte časový limit poradcu.",
+    "так": "áno",
+    "ні": "nie",
+    "наприклад 3": "napríklad 3",
+    "Застосувати варіант": "Použiť variant",
+    "введіть числа секунд": "zadajte sekundy ako čísla",
+    "Помилка автооновлення": "Chyba automatickej aktualizácie",
+    "очікувався JSON-об’єкт": "očakával sa objekt JSON",
+    "Не вдалося запустити установник:\n\n": "Nepodarilo sa spustiť inštalátor:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Nepodarilo sa pripraviť aktualizáciu:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Nepodarilo sa pripraviť inštalátor:\n\n",
+    "Не знайдено компонент установлення:\n": "Inštalačný komponent sa nenašiel:\n",
+    "Результат не пройшов самоперевірку: ": "Výsledok neprešiel autokontrolou: ",
+    "Не вдалося прибрати тимчасовий updater": "Nepodarilo sa odstrániť dočasný aktualizátor",
+    "Не вдалося записати журнал автооновлення": "Nepodarilo sa zapísať protokol aktualizácie",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Nepodarilo sa skontrolovať sieťový priečinok aktualizácií:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nNeposielajte do tlače — pozrite si hárok „Autokontrola“.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nVaše uložené nastavenia budú prepísané predvolenými.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Dvojice prepínačov, ktoré zmenili výsledok najviac; 0 = nepočítať.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automaticky: najviac 4 procesy, jeden na 2 jadrá CPU; 1 = postupne.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Pracovné vlákna CP-SAT. V deterministickom režime výsledok určuje toto číslo (nie počet jadier PC).",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (pre iného používateľa: umiestnite ho vedľa programu — má prednosť pred settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Koľko ďalších rozložení s rovnakým počtom typov rozloženia zobraziť (hárok „Alternatívne rozloženia“); 0 = nehľadať.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Pri porovnaní s iným PC: „Vyrovnávacia pamäť riešiča“ = Áno — začiatok výpočtu závisí od predchádzajúcich behov na tomto PC. Pre rovnaké výsledky na oboch PC nastavte „Vyrovnávacia pamäť riešiča“ = Nie (karta „Riešič a čas“) a prepočítajte znova.",
+    "Закуповувати додаткові кліше конгреву": "Povoliť nákup ďalších klišé na slepotlač",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Nie (predvolené): stĺpec „Pozície klišé na slepotlač“ obmedzuje počet pozícií dielu na hárku na počet klišé na slepotlač.\nÁno toto obmedzenie ruší a umožňuje klišé dokúpiť; počet na nákup je v stĺpci „Klišé na slepotlač na nákup“ na hárku „Prehľad dielov“.\nStĺpec platí len pre diely s razbou (Embossing).",
+    "Результат не пройшов самоперевірку:": "Výsledok neprešiel autokontrolou: :",
+    "Результат не пройшов самоперевірку": "Výsledok neprešiel autokontrolou: ",
+    "Наприклад 15 або 0,5": "napríklad 15 alebo 0,5",
+    " чистих аркушів": " čistých hárkov",
+    "Увага: ": "upozornenie: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Autokontrola",
+    "Деталей": "Diely",
+    "Деталь": "Diel",
+    "Лак ВД 1-ий прогін": "Vodný lak, 1. prechod",
+    "Лак ВД 2-ий прогін": "Vodný lak, 2. prechod",
+    "№": "č.",
+    "Замовлено, шт": "Objednané, ks",
+    "Надруковано, шт": "Vytlačené, ks",
+    "Статус": "Stav",
+    "Деталі на аркуші (№ назва:позицій)": "Diely na hárku (č. názov:pozície)",
+    "Чистих аркушів": "Čisté hárky",
+    "Так": "Áno",
+    "Ні": "Nie",
+    "Дозволено": "Povolené",
+    "Заборонено": "Zakázané",
+    "Ф:": "Fól.:",
+    "К:": "Raz.:",
+    "Деб:": "Slep.:",
+    "ВД 1:": "VL 1:",
+    "ВД 2:": "VL 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Rozloženie",
+    "Тип": "Rozloženie",
+    "УФ-лак": "UV lak",
+    "порожня позиція": "prázdna pozícia",
+    "без фольги": "bez fólie",
+    "без фарб": "bez farieb",
+    "чистих аркушів": "čistých hárkov",
+    "порожніх позицій": "prázdnych pozícií",
+    "фарб": "farieb",
+    "Сценарій": "Scenár",
+    "Типів аркушів": "Rozloženia",
+    "Оцінка": "Hodnotenie",
+    "Рівень": "Úroveň",
+    "Рядок": "Riadok",
+    "Повідомлення": "Správa",
+    "Деталі на склад (перелік)": "Skladové diely (zoznam)",
+    "Кеш розв’язків": "Vyrovnávacia pamäť riešiča",
+    "Є порушення": "Existujú porušenia",
+    "ПОМИЛКА": "CHYBA",
+    "Помилка": "Chyba",
+    "немає": "žiadny",
+    "Проблем не виявлено": "Nenašli sa žiadne problémy",
+    "Не знайдено": "Nenájdené",
+    "НЕПОВНИЙ": "NEÚPLNÉ",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Rozloženia hárkov: pozície dielov sa počas celého nákladu nemenia. # = číslo dielu (pozrite legendu vpravo).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fól.: — razba fólie za tepla (výplň — farba fólie, kľúč v hlavičke každého hárka a v legende; biela — bez fólie, fialová — farba nerozpoznaná). Raz.: — razba (klišé). VL 1: / VL 2: — vodné laky pre prvý / druhý prechod na líci. UV: — UV lak líca. Modrý rámik: plný hrubý — UV líc, prerušovaný — UV iba rub, dvojitý — UV na oboch stranách. CMYK: — procesné farby dielu (chýbajúce písmeno — farba nie je prítomná). P: — Pantone. Revers: — farby rubu; Revers VL 1: / Revers VL 2: / Revers UV: — laky rubu. Laky na oboch stranách sú zobrazené aj v hlavičke hárka.",
+    "Версія програми": "Verzia aplikácie",
+    "Кількість типів аркушів": "Počet typov rozloženia",
+    "Метод розрахунку": "Metóda výpočtu",
+    "Розв’язувачі (доступні)": "Dostupné riešiče",
+    "Розв’язувачі (недоступні)": "Nedostupné riešiče",
+    "Ядер процесора": "Jadrá CPU",
+    "Відтворюваний результат (детермінований режим)": "Reprodukovateľný výsledok (deterministický režim)",
+    "Потоків CP-SAT": "Pracovné vlákna CP-SAT",
+    "Груп зі стартом із кешу": "Skupiny spustené z vyrovnávacej pamäte",
+    "Версії розв’язувачів": "Verzie riešičov",
+    "Звірка з іншим ПК": "Porovnanie medzi PC",
+    "Розкладок у пулі (усі групи)": "Rozloženia v zásobníku (všetky skupiny)",
+    "Груп сумісних деталей": "Zlučiteľné skupiny dielov",
+    "Нижня межа кількості типів (гарантована)": "Zaručená dolná hranica typov rozloženia",
+    "Розрив до нижньої межі, типів": "Odstup od dolnej hranice, rozloženia",
+    "Мінімум типів доведено глобально": "Globálne minimum počtu rozložení dokázané",
+    "Типів у евристиці": "Počet rozložení podľa heuristiky",
+    "Кількість порушень": "Počet porušení",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Diely s vytlačeným množstvom odlišným od objednávky (v rámci tolerancie)",
+    "Дозволено таких деталей (N)": "Maximálny počet dielov, ktoré sa smú líšiť (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Maximálny počet rozložení pre jeden diel (skutočný)",
+    "Деталей з надлишком на склад": "Diely s prebytkom na sklad",
+    "Надлишок на склад, шт": "Prebytok na sklad, ks",
+    "Неповних типів аркушів (порожні позиції)": "Čiastočné rozloženia (prázdne pozície)",
+    "Порожніх позицій усього": "Celkový počet prázdnych pozícií",
+    "Докупити кліше фольги усього, шт": "Klišé na fóliu na nákup, spolu",
+    "Надтираж усього, шт": "Celkový prebytok, ks",
+    "Недодрук усього, шт": "Celkový nedostatok, ks",
+    "Перепідбір тиражів після злиття": "Prerozdelenie množstiev po zlúčení",
+    "Оброблено деталей": "Spracované diely",
+    "Контрольна сума вхідного файла (SHA-256)": "Kontrolný súčet vstupného zošita (SHA-256)",
+    "Час розрахунку, с": "Čas výpočtu, s",
+    "Орієнтація": "Orientácia",
+    "Code:позицій": "Kód:pozície",
+    "New Item number:позицій": "Nové číslo položky:pozície",
+    "К-сть фарб": "Počet farieb",
+    "Лаки": "Laky",
+    "Лак ВД 1-ий прогін: деталі": "Vodný lak, 1. prechod: diely",
+    "Лак ВД 2-ий прогін: деталі": "Vodný lak, 2. prechod: diely",
+    "УФ-лак: позицій": "UV lak: pozície",
+    "УФ-лак: типи": "UV lak: typy",
+    "УФ-лак: деталі": "UV lak: diely",
+    "Фольга: позицій": "Fólia: pozície",
+    "Фольга: матеріали": "Fólia: materiály",
+    "Фольга: типи": "Fólia: typy",
+    "Фольга: деталі": "Fólia: diely",
+    "Потоків з фольгою": "Pásy fólie",
+    "Конгрев: позицій": "Razba: pozície",
+    "Конгрев: типи": "Razba: typy",
+    "Конгрев: деталі": "Razba: diely",
+    "Зі зворотом: позицій": "Rub: pozície",
+    "Зворот: деталі": "Rub: diely",
+    "Debossing: позицій": "Slepotlač: pozície",
+    "Debossing: деталі": "Slepotlač: diely",
+    "Мінімум за допуском, шт": "Minimum v rámci tolerancie, ks",
+    "Максимум за допуском, шт": "Maximum v rámci tolerancie, ks",
+    "Відхилення, шт": "Rozdiel, ks",
+    "Відхилення, %": "Rozdiel, %",
+    "Допуск деталі, %": "Tolerancia dielu, %",
+    "Типів аркушів з деталлю": "Rozloženia obsahujúce diel",
+    "На типах аркушів": "Na rozloženiach",
+    "Кліше фольги (вхід)": "Klišé na fóliu (vstup)",
+    "Макс. позицій на одному типі": "Max. pozície na jednom rozložení",
+    "Докупити кліше": "Klišé na nákup",
+    "Група": "Skupina",
+    "Тираж, шт": "Množstvo, ks",
+    "Деталі (№)": "Diely (č.)",
+    "Типів (евристика)": "Rozloženia (heuristika)",
+    "Типів (результат)": "Rozloženia (výsledok)",
+    "Нижня межа (гарантована)": "Dolná hranica (zaručená)",
+    "Мінімум групи (точна модель)": "Minimum skupiny (presný model)",
+    "Мінімум доведено": "Minimum dokázané",
+    "Резерв до нижньої межі, типів": "Rezerva nad dolnou hranicou, rozloženia",
+    "Що визначає нижню межу": "Vysvetlenie dolnej hranice",
+    "Розкладок у пулі": "Rozloženia v zásobníku",
+    "Стан розрахунку": "Stav výpočtu",
+    "Що прибере тип (порадник)": "Čo by mohlo odstrániť rozloženie (poradca)",
+    "Фаза B CP-SAT: ціль": "CP-SAT fáza B: cieľ",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT fáza B: dolná hranica",
+    "Фаза B CP-SAT: розрив": "CP-SAT fáza B: medzera",
+    "Група A": "Skupina A",
+    "Група B": "Skupina B",
+    "Деталі A": "Diely A",
+    "Деталі B": "Diely B",
+    "Пар деталей": "Dvojice dielov",
+    "Що блокує (пар: правило)": "Blokujúci faktor (dvojica: pravidlo)",
+    "Перемикачі, що можуть зняти блокування": "Nastavenia, ktoré môžu odstrániť blokádu",
+    "Висновок": "Záver",
+    "Надтираж, шт": "Prebytok, ks",
+    "Різниця від основного, аркушів": "Rozdiel oproti hlavnému, hárky",
+    "Аркушів за кожен прибраний тип": "Hárky na odstránené rozloženie",
+    "Розподіл типів по групах": "Rozloženia podľa skupín",
+    "Парето (серед знайдених)": "Pareto (spomedzi nájdených)",
+    "Статус (v3.3.0)": "Stav (v3.3.0)",
+    "Альтернатива": "Alternatíva",
+    "Порівняно з основним": "V porovnaní s hlavným",
+    "Типів у групі": "Rozloženia v skupine",
+    "Деталь / правило": "Diel / pravidlo",
+    "Без ліміту допуску вгору (на склад)": "Bez limitu tolerancie navyše (sklad)",
+    "Без цієї деталі": "Bez tohto dielu",
+    "Причина / що змінити": "Dôvod / navrhovaná zmena",
+    "Показник": "Metrika",
+    "Значення": "Hodnota",
+    "Правило": "Pravidlo",
+    "Опис": "Popis",
+    "Параметри запуску (внутрішні ключі)": "Parametre behu (interné kľúče)",
+    "Етап": "Etapa",
+    "Старт, с": "Začiatok, s",
+    "Тривалість, с": "Trvanie, s",
+    "Час процесора, с": "Čas CPU, s",
+    "Процесор / тривалість": "CPU / trvanie",
+    "Викликів CP-SAT": "Volania CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Volania PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Dosiahnutý časový limit",
+    "Оптимум доведено": "Optimum dokázané",
+    "CP-SAT: детермінований час": "CP-SAT: deterministický čas",
+    "CP-SAT: реальний час, с": "CP-SAT: reálny čas, s",
+    "Секунд на одиницю детермінованого часу": "Sekundy na jednotku deterministického času",
+    "Спрацював запобіжник реального часу": "Poistka reálneho času aktivovaná",
+    "Кількість": "Počet",
+    "Примітка": "Poznámka",
+    "Змінено": "Zmenené",
+    "Різниця від основного": "Rozdiel oproti hlavnému",
+    "Що змінилось": "Čo sa zmenilo",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Typy rozloženia ↔ čisté hárky (zelená = najlepšie, Pareto)",
+    "Найкращі (Парето)": "Najlepšie (Pareto)",
+    "Інші": "Ostatné",
+    "Типи аркушів ↔ чисті аркуші": "Typy rozloženia ↔ čisté hárky",
+    "Лист «Що заважає»": "Hárok „Prekážky“",
+    "На склад": "Sklad",
+    "У допуску": "V rámci tolerancie",
+    "Недодрук понад допуск": "Nedostatok mimo tolerancie",
+    "Надтираж понад допуск": "Prebytok mimo tolerancie",
+    "Не розміщено (див. «Проблеми»)": "Neumiestnené (pozrite „Problémy“)",
+    "без обмеження": "bez obmedzenia",
+    "Немає норм приладки для ": "Žiadne normy prípravy stroja pre ",
+    " фарб — взято групу ": " farieb; používa sa skupina s ",
+    " (індивідуальний)": " (jednotlivo)",
+    " · на склад: угору без обмеження": " · sklad: neobmedzený prebytok",
+    " · НЕПОВНИЙ: порожніх позицій ": " · ČIASTOČNÝ: prázdne pozície ",
+    ", потоки = стовпці ↓": ", podávanie po stĺpcoch ↓",
+    ", потоки = ряди →": ", podávanie po riadkoch →",
+    "позиції незмінні протягом тиражу": "pozície sa počas celého nákladu nemenia",
+    "Правило:": "Pravidlo:",
+    "Закуповувати додаткові кліше конгреву": "Povoliť nákup ďalších klišé na slepotlač",
+    "Кліше конгреву (вхід)": "Klišé na slepotlač (vstup)",
+    "Докупити кліше конгреву": "Klišé na slepotlač na nákup",
+    "Докупити кліше конгреву усього, шт": "Klišé na slepotlač na nákup, spolu",
+    "Немає": "žiadny",
+    "потоки = стовпці ↓": "podávanie po stĺpcoch ↓",
+    "потоки = ряди →": "podávanie po riadkoch →",
+    "зворот": "rub",
+    "ВД 1-го прогону": "VL 1",
+    "ВД 2-го прогону": "VL 2",
+    "неповний": "ČIASTOČNÝ",
+    "Зв:": "Rub:",
+    "Зв ВД 1:": "REVERS VL 1:",
+    "Зв ВД 2:": "REVERS VL 2:",
+    "Зв УФ:": "REVERS UV:",
+    "Фарби": "Farby",
+    "Порожніх позицій": "prázdnych pozícií",
+    "Колонки вхідного файла": "Vstupné stĺpce",
+    "Метод": "Metóda: ",
+    " фарб": " farby",
+    "зворот: ": "rub: ",
+    "лице: ": "líc: ",
+    "Параметри:": "Parametre:"
+  },
+  "template": {
+    "parts_sheet": "Diely",
+    "columns_sheet": "Príručka stĺpcov",
+    "rows_sheet": "Príručka príkladov",
+    "parsed_sheet": "Prečítané príklady",
+    "rules_sheet": "Podmienky"
+  },
+  "columns": {
+    "PartName": "Diel",
+    "SummaryPart": "Diel",
+    "RequiredQty": "Požadovaný náklad",
+    "Colors": "Farby lícnej strany",
+    "Lacquer_VD": "Vodný lak, 1. prechod",
+    "Lacquer_VD2": "Vodný lak, 2. prechod",
+    "Lacquer_UF": "UV lak lícnej strany",
+    "Foil": "Fólia",
+    "Embossing": "Razba (reliéf)",
+    "Debossing": "Slepotlač (hĺbená)",
+    "FoilMax": "Pozície klišé na razbu fólie",
+    "Code": "Kód",
+    "NewItem": "Nové číslo položky",
+    "FoilColor": "Farba fólie",
+    "FoilElement": "Prvky razby fólie",
+    "PartTolPlusPct": "Tolerancia navyše dielu, %",
+    "PartTolMinusPct": "Tolerancia menej dielu, %",
+    "SummaryNo": "č.",
+    "SummaryRequiredQty": "Objednané, ks",
+    "SummaryPrintedQty": "Vytlačené, ks",
+    "SummaryStatus": "Stav",
+    "TypeParts": "Diely na hárku (č. názov:pozície)",
+    "TypeNetSheets": "Čisté hárky",
+    "EmbossMax": "Pozície klišé na slepotlač"
+  },
+  "glossary": {
+    "part": "Diel",
+    "foil": "Fólia",
+    "embossing": "Razba (reliéf)",
+    "debossing": "Slepotlač (hĺbená)",
+    "net_sheets": "Čisté hárky",
+    "sheet": "Hárok",
+    "sheet_type": "Typ hárka",
+    "layout": "Rozloženie",
+    "position": "Pozícia",
+    "foil_material": "Materiál fólie",
+    "foil_die": "Klišé na fóliu",
+    "foil_lane": "Pás fólie",
+    "aqueous_coating": "Vodný lak",
+    "uv_coating": "UV lak",
+    "back_side": "Rub",
+    "makeready": "Príprava stroja",
+    "stock_parts": "Skladové diely",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "č.",
+      "Diel",
+      "Kód",
+      "Nové číslo položky",
+      "Pozície",
+      "Fólia (farba)",
+      "Razba / Slepotlač",
+      "Vodný lak, 1. prechod (líc)",
+      "Vodný lak, 2. prechod (líc)",
+      "UV lak (líc)",
+      "CMYK",
+      "Pantone",
+      "Rub: farby; VL 1; VL 2; UV"
+    ],
+    "aqueous": "Vodný lak",
+    "uv": "UV lak",
+    "title": "Schémy hárkov",
+    "empty": "prázdna pozícia",
+    "note": "Fól.: razba fólie za tepla; Raz.: razba; Slep.: slepotlač; VL 1 / VL 2: vodné laky podľa prechodu; UV: UV lak; REVERS: rub; PMS: farby Pantone. Pozície sa počas celého nákladu nemenia.",
+    "unknown_colour": "nerozpoznaná farba",
+    "no_foil": "bez fólie",
+    "back": "Rub",
+    "front": "Líc",
+    "no_inks": "bez farieb",
+    "flows_columns": "podávanie po stĺpcoch ↓",
+    "flows_rows": "podávanie po riadkoch →",
+    "net_sheets": "čistých hárkov",
+    "partial": "ČIASTOČNÝ",
+    "empty_positions": "prázdnych pozícií",
+    "colors": "farieb"
+  },
+  "template_text": {
+    "Деталь": "Diel",
+    "ВД лак 1-ий прогін": "Vodný lak, 1. prechod",
+    "ВД-лак 2-ий прогін": "Vodný lak, 2. prechod",
+    "УФ лице": "UV lak lícnej strany",
+    "Конгрев": "Razba (reliéf)",
+    "№": "č.",
+    "Рівень": "Úroveň",
+    "Рядок": "Riadok",
+    "Повідомлення": "Správa",
+    "Допуск + %": "Tolerancia navyše, %",
+    "Допуск − %": "Tolerancia menej, %",
+    "ПОМИЛКА": "CHYBA",
+    "немає": "žiadny",
+    "Виберіть рядок.": "Vyberte riadok.",
+    "так": "áno",
+    "ні": "nie",
+    "Внутрішній ключ": "Interný kľúč",
+    "Заголовок у файлі": "Hlavička v zošite",
+    "Обов’язкова": "Povinné",
+    "Рядок Excel": "Riadok Excelu",
+    "Що показує рядок": "Čo tento príklad ukazuje",
+    "Повідомлення калькулятора": "Správa kalkulačky",
+    "Тираж прочитано": "Prečítané množstvo",
+    "Фарби лице": "Farby líca",
+    "Фарби зворот": "Farby rubu",
+    "Лак ВД лице": "Vodný lak líca",
+    "Лак ВД зворот": "Vodný lak rubu",
+    "ВД лак 1-ий прогін лице": "Vodný lak 1. prechod, líc",
+    "ВД лак 1-ий прогін зворот": "Vodný lak 1. prechod, rub",
+    "ВД-лак 2-ий прогін лице": "Vodný lak 2. prechod, líc",
+    "ВД-лак 2-ий прогін зворот": "Vodný lak 2. prechod, rub",
+    "УФ зворот": "UV lak rubu",
+    "Колір фольги (у файлі)": "Farba fólie (ako bola zadaná)",
+    "Колір фольги (нормалізовано)": "Farba fólie (normalizovaná)",
+    "Елементи тиснення фольгою": "Prvky razby fólie za tepla",
+    "Фольга: елемент-кліше (колір + візерунок)": "Klišé na fóliu (farba + vzor)",
+    "Макс. позицій (кліше)": "Max. pozície (klišé)",
+    "Колонка": "Stĺpec",
+    "Що писати": "Čo zadať",
+    "Що буде при порушенні": "Čo sa stane pri neplatnej hodnote",
+    "Колір": "Farba",
+    "Ключові слова (початок слова; UA / EN)": "Kľúčové slová (začiatky slov; UK / EN)",
+    "Запис у клітинці": "Zápis v bunke",
+    "Як калькулятор прочитає": "Ako to kalkulačka číta",
+    "Як писати правильно": "Správny formát",
+    "Шаблон вхідного файлу Print Plan Solver ": "Vstupná šablóna Print Plan Solver ",
+    " — опис умов формування": " — príručka formátu a spracovania",
+    "1. Завдання (для ШІ-конвертера)": "1. Úloha pre AI konvertor",
+    "2. Як сформовано цей шаблон": "2. Ako bola táto šablóna vytvorená",
+    "3. Вимоги до файлу": "3. Požiadavky na zošit",
+    "4. Правила значень": "4. Pravidlá zadávania údajov",
+    "4.1. Загальні": "4.1. Všeobecné",
+    "4.2. По колонках": "4.2. Prehľad stĺpcov",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Ako každý stĺpec ovplyvňuje plán",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Slovník farieb fólie (normalizácia pre „",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Odmietnuté vstupy (chyby)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Akceptované s upozorneniami (opravte pri zdroji, ak je to možné)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Nejednoznačné zápisy: akceptované, ale nie interpretované tak, ako sa zamýšľalo",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Správy kalkulačky zobrazené pre túto šablónu",
+    "10. Порядок роботи ШІ-конвертера": "10. Postup konverzie s AI",
+    "Мінімальний рядок": "Minimálny riadok",
+    "Тираж цілим числом": "Množstvo ako celé číslo",
+    "Тираж текстом із пробілом тисяч": "Množstvo ako text s oddeľovačom tisícov",
+    "Тираж з нерозривним пробілом": "Množstvo s nedeliteľnou medzerou",
+    "Тираж текстом без пробілів": "Množstvo ako text bez oddeľovačov",
+    "Тираж із нульовою дробовою частиною": "Množstvo s nulovou desatinnou časťou",
+    "Малий тираж": "Malé množstvo",
+    "Дуже великий тираж": "Veľmi veľké množstvo",
+    "Тираж нуль": "Nulové množstvo",
+    "CMYK скорочено": "Skratka CMYK",
+    "CMYK розгорнуто": "CMYK rozpísané",
+    "Одна фарба": "Jedna farba",
+    "CMYK і один Pantone": "CMYK plus jedno Pantone",
+    "Pantone з повною назвою": "Úplné názvy Pantone",
+    "Сім фарб на лиці": "Sedem farieb na líci",
+    "Лише Pantone без CMYK": "Iba Pantone, bez CMYK",
+    "Довільний регістр і пробіли": "Zmiešané veľké a malé písmená a nadbytočné medzery",
+    "Те саме Pantone латиницею": "To isté Pantone s latinským C",
+    "Фарби через кому": "Farby oddelené čiarkami",
+    "Pantone числом у клітинці": "Pantone zadané ako číslo",
+    "Без фарб, лише лак": "Bez farieb, iba lak",
+    "Зворот CMYK": "CMYK na líci a rube",
+    "Зворот з Pantone": "Rub s Pantone",
+    "Зворот лише чорний": "Rub iba čierny",
+    "Лише зворот": "Iba rub",
+    "Зворот на сім фарб": "Sedem farieb na rube",
+    "Зайвий плюс": "Nadbytočné znamienko plus",
+    "Лак ВД матовий": "Matný vodný lak",
+    "Лак ВД глянцевий": "Lesklý vodný lak",
+    "Лак без «ВД»": "Názov laku bez slova „vodný“",
+    "ВД лак обидва прогони": "Vodný lak v oboch prechodoch",
+    "Лак ВД на лиці і на звороті": "Vodný lak na líci a rube",
+    "Лак ВД лише на звороті": "Vodný lak iba na rube",
+    "ВД-лак 2-ий прогін лише на звороті": "Vodný lak 2. prechodu iba na rube",
+    "Те саме лак з іншим написанням": "Rovnaký lak s iným pravopisom",
+    "УФ-лак Glossy": "UV lak: lesklý",
+    "УФ-лак Matt": "UV lak: matný",
+    "УФ-лак українською": "UV lak zadaný v ukrajinčine",
+    "УФ-лак лице і зворот": "UV lak na líci a rube",
+    "УФ-лак лише на звороті": "UV lak iba na rube",
+    "УФ-лак з довільною назвою": "UV lak s vlastným názvom",
+    "Лак ВД і УФ-лак разом": "Vodný a UV lak spolu",
+    "Лише конгрев": "Iba razba",
+    "Лише Debossing": "Iba slepotlač",
+    "Конгрев і Debossing разом": "Razba a slepotlač spolu",
+    "Конгрев з іншим написанням": "Razba s iným pravopisom",
+    "Ліміт кліше без фольги": "Limit klišé na fóliu bez fólie",
+    "Code текстом із нулями": "Kód ako text s počiatočnými nulami",
+    "Code буквено-цифровий": "Alfanumerický kód",
+    "Code числом без формату": "Kód ako číslo bez formátovania",
+    "Code і New Item порожні": "Kód a Nová položka prázdne",
+    "Допуск числами": "Tolerancia ako čísla",
+    "Допуск текстом із %": "Tolerancia ako text so znakmi percenta",
+    "Допуск з комою": "Tolerancia s desatinnou čiarkou",
+    "Допуск нуль": "Nulová tolerancia",
+    "Лише допуск угору": "Iba tolerancia navyše",
+    "Дуже великий допуск угору": "Veľmi veľká tolerancia navyše",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Všetky stĺpce: líc, rub, laky, strieborná fólia",
+    "Золота фольга + Pantone + лак окремий прогін": "Zlatá fólia, Pantone a samostatný prechod laku",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Zelená fólia, sedem farieb, UV lak iba na rube",
+    "Лише зворот із лаком і Debossing": "Iba rub, s lakom a slepotlačou",
+    "Голограма і конгрев без Pantone": "Hologramová fólia a razba, bez Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Skladový diel: veľké množstvo, bez tolerancie",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Pre tento výsledok nie sú k dispozícii žiadne alternatívy (výpočet bol spustený bez alternatív).",
+    "Конгрев з лімітом кліше": "Razba s limitom klišé",
+    "Ліміт кліше конгреву без конгреву": "Limit klišé na slepotlač bez razby",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Stĺpec „Pozície klišé na slepotlač“: koľko pozícií dielu môže byť na jednom hárku (koľko klišé na slepotlač je k dispozícii).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Číslo v stĺpci „Pozície klišé na slepotlač“ platí len pre diely s razbou; tu je Embossing prázdne, takže sa číslo ignoruje (informačné hlásenie).",
+    "Макс. позицій (кліше конгреву)": "Max. pozície (klišé na slepotlač)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Pozície klišé na slepotlač: koľko pozícií dielu s razbou je možných na jednom type hárku."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Razba (reliéf)",
+    "Колір фольги": "Farba fólie",
+    "Зворот": "Rub",
+    "немає": "žiadny",
+    "Шаблон вхідного файлу": "Vstupná šablóna",
+    "так (може бути порожньою)": "áno (môže byť prázdne)",
+    "Як калькулятор прочитає": "Ako to kalkulačka číta",
+    "інформаційне повідомлення": "informatívna správa",
+    "опис умов": "príručka podmienok",
+    "опис умов формування": "príručka formátu a spracovania",
+    "Створено ": "Vygenerované ",
+    "рядків-прикладів": "príkladové riadky",
+    "лист «": "hárok „",
+    "кожен рядок показує": "každý riadok ukazuje",
+    "допустимий варіант запису": "podporovaný spôsob zadania",
+    "Це не реальне замовлення": "Toto nie je skutočná zákazka",
+    "вигадані": "syntetické",
+    "Завдання": "Úloha",
+    "Перетворити таблиці менеджерів": "Previesť výrobné tabuľky",
+    "Калькулятор читає лише цей лист": "Kalkulačka číta iba tento hárok",
+    "порожня клітинка означає": "prázdna bunka znamená",
+    "Одна деталь = один рядок": "Jeden diel na riadok",
+    "унікальна в межах файла": "musí byť v zošite jedinečný",
+    "Тираж": "Množstvo",
+    "ціле число штук": "celé číslo kusov",
+    "зазначте це у звіті конвертації": "zaznamenajte to do správy o konverzii",
+    "лишайте порожнім": "nechajte prázdne",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Výstup musí byť súbor .xlsx obsahujúci HODNOTY",
+    "помилок бути не повинно": "nesmú byť žiadne chyby",
+    "Кожна колонка покрита": "Každý stĺpec je pokrytý",
+    "рядків-прикладів ": "príkladové riadky: ",
+    "калькулятор пропускає": "kalkulačka preskočí",
+    "Кожен рядок позначено рівнем": "Každý riadok má úroveň",
+    "писати саме так": "použite tento formát",
+    "приймається": "akceptované",
+    "калькулятор лише повідомляє": "kalkulačka hlási",
+    "калькулятор видає повідомлення": "kalkulačka vydá správu",
+    "у розрахунок не потрапляє": "vylúčené z výpočtu",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Šablóna neobsahuje riadky, ktoré by kalkulačka odmietla",
+    "попереджень ": "upozornenia: ",
+    "інформаційних ": "informatívne správy: ",
+    "Список повідомлень": "Pozrite správy",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "ukazuje, ako kalkulačka prečítala každý riadok",
+    "Формул у шаблоні немає": "Šablóna neobsahuje vzorce",
+    "Довідник кольорів фольги": "Slovník farieb fólie",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Šablóna nezávisí od aktuálnych nastavení výpočtu",
+    "стандартними параметрами": "predvolené nastavenia",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Šablóna obsahuje RÔZNORODÉ príklady, nie skutočnú zákazku",
+    "це очікувано": "to sa očakáva",
+    "Вимоги до файлу": "Požiadavky na zošit",
+    "тимчасові файли": "dočasné súbory",
+    "рядок заголовків": "riadok hlavičky",
+    "помилка": "chyba",
+    "Заголовки колонок унікальні": "Hlavičky stĺpcov musia byť jedinečné",
+    "Порядок колонок довільний": "Stĺpce môžu byť v ľubovoľnom poradí",
+    "Обов’язкові колонки": "Povinné stĺpce",
+    "Необов’язкові": "Voliteľné",
+    "Повністю порожні рядки пропускаються": "Úplne prázdne riadky sa preskočia",
+    "Калькулятор вхідний файл не змінює": "Kalkulačka nemení vstupný zošit",
+    "Правила значень": "Pravidlá zadávania údajov",
+    "Порожньо =": "Prázdne znamená",
+    "Порожньо —": "Prázdne znamená",
+    "зайві/нерозривні стискаються до одного": "nadbytočné a nedeliteľné medzery sa zlučujú",
+    "Регістр і кириличні/латинські двійники": "Veľkosť písmen a podobné písmená azbuky/latinky",
+    "не роблять назви": "nerobia názvy",
+    "різними": "odlišnými",
+    "Лице / зворот": "Líc / rub",
+    "до першого «+» — лице": "pred prvým „+“ je líc",
+    "після нього — зворот": "všetko za ním je rub",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Hodnoty tolerancie sú VŽDY percentá",
+    "По колонках": "Podľa stĺpca",
+    "Порожня назва": "Prázdny názov",
+    "попередження": "upozornenie",
+    "Ліміт кліше": "Limit klišé na fóliu",
+    "НЕ приймає": "NEakceptuje",
+    "Що приймається з попередженням": "Akceptované s upozornením",
+    "Небезпечні записи": "Nejednoznačné zápisy",
+    "калькулятор прочитає": "kalkulačka prečíta",
+    "Повідомлення калькулятора": "Správy kalkulačky",
+    "Порядок роботи": "Postup",
+    "Зберегти .xlsx зі значеннями": "Uložte zošit .xlsx obsahujúci hodnoty",
+    "Рядки: ": "Riadky: ",
+    "Деталь:": "Diel:",
+    "Фарби:": "Farby:",
+    "Фольга:": "Fólia:",
+    "Лаки:": "Laky:"
+  },
+  "parameter_values": {
+    "yes": "Áno",
+    "no": "Nie",
+    "allow": "Povolené",
+    "forbid": "Zakázané",
+    "emb_same": "Iba homogénny hárok",
+    "deb_same": "Iba homogénny hárok",
+    "emb_one": "Jeden prvok bez razby",
+    "emb_any": "Ľubovoľná zmes",
+    "deb_mix": "Spolu s dielmi bez slepotlače",
+    "fc_one": "Iba jeden prvok v páse",
+    "fc_plain": "Jeden prvok a diely bez fólie",
+    "fc_mixed": "Rôzne prvky fólie bez jednoduchých dielov",
+    "fc_any": "Rôzne prvky fólie a jednoduché diely",
+    "calc_light": "Ľahký",
+    "calc_medium": "Stredný",
+    "calc_heavy": "Ťažký",
+    "calc_manual": "Ručný"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Ľahký",
+    "Середній": "Stredný",
+    "Важкий": "Ťažký",
+    "Ручний": "Ručný",
+    "Ядер процесора: ": "Jadrá CPU: ",
+    "до ~": "do ~",
+    "; варіанти — до ~": "; varianty — do ~",
+    " на групу у сценарії": " na skupinu v každom scenári",
+    "Типів аркушів: ": "Typy rozloženia: ",
+    " (нижня межа ": " (dolná hranica ",
+    " типів, ": " rozložení, ",
+    "Час: ": "Časy: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · volania CP-SAT: ",
+    ", ліміт вичерпано: ": ", dosiahnutý časový limit: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Slabší PC (do 4 jadier, 8 GB RAM): kratšie limity a 4 pracovné vlákna. Varianty sa stále počítajú paralelne. Zásobník rozložení a spresňovanie sú zapnuté, takže počet typov rozloženia je zvyčajne rovnaký ako v režime Stredný; počet hárkov môže byť mierne vyšší.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Bežný kancelársky PC (4–8 jadier): vyvážené nastavenia. Predvolené.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Výkonný PC (8+ jadier, 16+ GB): dlhšie limity, 16 pracovných vlákien, viac spresňovania, 3 alternatívy a viac dvojíc prepínačov pre lepšie výsledky a viac možností; výpočty trvajú niekoľkonásobne dlhšie.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Najlepšie alternatívy bez porušení (pozrite hárok „Varianty výpočtu“):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Ak chcete použiť nastavenia alternatívy, použite „Použiť alternatívu…“.",
+    "так": "áno",
+    "ні": "nie",
+    "Не вдалося підготувати оновлення:\n\n": "Nepodarilo sa pripraviť aktualizáciu:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Nepodarilo sa pripraviť inštalátor:\n\n",
+    " — рекомендовано: «": " — odporúčané: “",
+    "». ": "”. ",
+    "Задає режим «": "Nastavené režimom “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Ak ho chcete zmeniť, vyberte „Ručný“.",
+    "стандартно ": "predvolené ",
+    "наприклад ": "napríklad ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " s na skupinu dielov + spresňovanie ",
+    "Від ": "Od ",
+    " до ": " to ",
+    " секунд. Стандартно ": " sekúnd. Predvolené ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (nie je vo vstupnom zošite)",
+    "«Деталі на склад» = Ні": "„Skladové diely“ = Nie",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Konštanta stroja (settings.json → machine): maximálny počet pásov fólie (vložiek) = ",
+    "мінімум доведено: ": "minimum dokázané: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Nepodarilo sa skontrolovať zdieľanie aktualizácií:\n\n",
+    "Не вдалося запустити установник:\n\n": "Nepodarilo sa spustiť inštalátor:\n\n",
+    "Не знайдено компонент установлення:\n": "Komponent inštalátora sa nenašiel:\n",
+    "чистих аркушів: ": "čistých hárkov: ",
+    "порушень: ": "porušenia: ",
+    " чистих аркушів": " čistých hárkov"
+  },
+  "schema_abbreviations": {
+    "foil": "Fól.:",
+    "emboss": "Raz.:",
+    "deboss": "Slep.:",
+    "aqueous_1": "VL 1:",
+    "aqueous_2": "VL 2:",
+    "uv": "UV:",
+    "back": "REVERS:",
+    "back_aqueous_1": "REVERS VL 1:",
+    "back_aqueous_2": "REVERS VL 2:",
+    "back_uv": "REVERS UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Ružové zlato",
+    "silver": "Strieborná",
+    "gold": "Zlatá",
+    "copper": "Medená",
+    "bronze": "Bronzová",
+    "white": "Biela",
+    "black": "Čierna",
+    "burgundy": "Vínová",
+    "red": "Červená",
+    "raspberry": "Malinová",
+    "pink": "Ružová",
+    "orange": "Oranžová",
+    "yellow": "Žltá",
+    "amber": "Jantárová",
+    "green": "Zelená",
+    "turquoise": "Tyrkysová",
+    "light_blue": "Svetlomodrá",
+    "blue": "Modrá",
+    "violet": "Fialová",
+    "gray": "Sivá",
+    "brown": "Hnedá",
+    "beige": "Béžová",
+    "pearl": "Perleťová",
+    "transparent": "Priehľadná",
+    "unknown": "Nerozpoznaná farba"
+  },
+  "ui": {
+    "language": "Jazyk",
+    "theme": "Motív",
+    "scale": "Mierka rozhrania"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "bez farieb",
+    "потоки = стовпці ↓": "podávanie po stĺpcoch ↓",
+    "потоки = ряди →": "podávanie po riadkoch →",
+    "чистих аркушів": "čistých hárkov",
+    "НЕПОВНИЙ": "ČIASTOČNÝ",
+    "порожніх позицій": "prázdnych pozícií",
+    "фарб": "farieb",
+    "немає": "žiadny",
+    "Синя рамка": "Modrý rámik",
+    "суцільна": "plný",
+    "пунктирна": "prerušovaný",
+    "подвійна": "dvojitý",
+    "лише звороту": "iba rub",
+    "обох сторін": "obe strany",
+    "позиції незмінні протягом тиражу": "pozície sa počas celého nákladu nemenia",
+    "Ф: ": "Fól.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Raz.: ",
+    "Деб: ": "Slep.: ",
+    "ВД 1: ": "VL 1: ",
+    "ВД 2: ": "VL 2: ",
+    "Зв: ": "Rub: ",
+    "Зв ВД 1: ": "REVERS VL 1: ",
+    "Зв ВД 2: ": "REVERS VL 2: ",
+    "Зв УФ: ": "REVERS UV: ",
+    "зворот:": "rub:",
+    "лак ВД 1-го прогону:": "vodný lak, 1. prechod:",
+    "лак ВД 2-го прогону:": "vodný lak, 2. prechod:",
+    "УФ-лак:": "UV lak:",
+    "лице:": "líc:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "prázdnych pozícií",
+    "не допомагає (доведено)": "nepomáha (dokázané)",
+    "прибирає 1 тип": "odstráni 1 rozloženie",
+    "Пошук:": "Hľadanie:",
+    "Вхідний файл не знайдено: ": "Vstupný zošit sa nenašiel: ",
+    "у допуску: ": "v rámci tolerancie: ",
+    "у допуску, але понад ": "v rámci tolerancie, ale nad ",
+    "тип., чистих аркушів ": "rozložení, čistých hárkov ",
+    "типів аркушів ": "typov rozloženia ",
+    "Фаза B": "Fáza B",
+    "інформаційне повідомлення": "informatívna správa",
+    "\"Так\"": "„Áno“",
+    "\"Ні\"": "„Nie“",
+    "\"Дозволено\"": "„Povolené“",
+    "\"Заборонено\"": "„Zakázané“",
+    "\"Тільки однорідний аркуш\"": "„Iba homogénny hárok“",
+    "\"Один елемент + без конгреву\"": "„Jeden prvok bez razby“",
+    "\"Будь-який мікс\"": "„Ľubovoľná zmes“",
+    "\"Разом із деталями без Debossing\"": "„Spolu s dielmi bez slepotlače“",
+    "\"У стовпці лише один елемент\"": "„Iba jeden prvok v páse“",
+    "\"Один елемент і деталі без фольги\"": "„Jeden prvok a diely bez fólie“",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "„Rôzne prvky fólie bez jednoduchých dielov“",
+    "\"Різні елементи фольги + елементи без фольги\"": "„Rôzne prvky fólie a jednoduché diely“",
+    "\"Легкий\"": "„Ľahký“",
+    "\"Середній\"": "„Stredný“",
+    "\"Важкий\"": "„Ťažký“",
+    "\"Ручний\"": "„Ručný“",
+    " дет.": " diely",
+    "чистих аркушів ": "čistých hárkov ",
+    "порожніх позицій ": "prázdnych pozícií "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Výsledok: ",
+    "Метод: ": "Metóda: ",
+    "вибрано: ": "vybrané: ",
+    "Вхідний файл не знайдено: ": "Vstupný zošit sa nenašiel: ",
+    "Звіт: ": "Správa: ",
+    "Самоперевірка: ПОМИЛКА (": "Autokontrola: CHYBA (",
+    ") — див. лист «Самоперевірка»": ") — pozrite hárok „Autokontrola“",
+    "Самоперевірка OK (": "Autokontrola OK (",
+    "Статус: ": "Stav: ",
+    " · самоперевірка OK (": " · autokontrola OK (",
+    "Готово: ": "Hotovo: ",
+    " типів, чистих ": " rozložení, čistých ",
+    " аркушів, статус: ": " hárkov, stav: ",
+    ", самоперевірка: ": ", autokontrola: ",
+    "Шаблон вхідного файлу: помилка — ": "Vstupná šablóna zlyhala: ",
+    "Опис умов: ": "Príručka podmienok: ",
+    "Кеш розв’язків очищено (файлів: ": "Vyrovnávacia pamäť riešiča bola vymazaná (súbory: ",
+    " (не діє: ": " (neaktívne: ",
+    "Перевірка вхідного файла: ": "Kontrola vstupného zošita: ",
+    "Помилка: ": "chyba: ",
+    "Шаблон вхідного файлу: ": "Vstupná šablóna: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Hárok obsahuje {L} pásov × {S} pozícií na pás = {POS}. Pás je línia v smere podávania: {SPOS}. Bez fólie je mriežka {PLAIN}; s fóliou je {FOILG} (pás prebieha po stĺpci pozdĺž širšej strany hárka). Hárok sa podáva širšou hranou dopredu a neotáča sa. Každá pozícia si počas celého nákladu zachováva ten istý diel. Schéma a PDF označujú každú pozíciu a zobrazujú fóliu, razbu, vodný/UV lak, farby CMYK/Pantone a procesy na rube. Okraje buniek označujú, na ktorej strane je UV lak; výplne fólie zobrazujú skutočný materiál fólie (biela znamená bez fólie; fialová znamená neznámy).",
+    "rule.sides": "V stĺpcoch Colors, v oboch stĺpcoch vodného laku a v Lacquer_UF text pred „+“ popisuje líc a text za ním rub. Dva stĺpce vodného laku nezávisle určujú prvý a druhý prechod. Fólia sa nedelí podľa strán. Limity farieb, zlučiteľnosť CMYK/Pantone a pravidlá lakov sa kontrolujú samostatne pre každú stranu; pravidlá rubu platia iba pre diely s tlačou na rube. Príprava stroja používa počet farieb väčšej strany. Výsledky a schémy zobrazujú oba prechody vodného laku, UV lak a farby podľa strán. Prepínač určujúci, či sa diely s tlačou na rube môžu miešať s dielmi iba s lícom, je predvolene zapnutý.",
+    "rule.colors": "Farby zo vstupného stĺpca sa kombinujú v rámci hárka a kontrolujú sa samostatne pre líc a rub. Štandardným oddeľovačom je bodkočiarka; čiarky sa akceptujú s upozornením. CMYK znamená Cyan, Magenta, Yellow a Black. Každá strana môže používať najviac nastavený limit farieb a nikdy viac ako sedem farieb. Diel, ktorý limit prekračuje sám, nemožno umiestniť. Názvy farieb sa normalizujú podľa veľkosti písmen, medzier a bežných podobných znakov azbuky/latinky. Lomka, ampersand, „a“ alebo jeho ukrajinský ekvivalent medzi názvami sa nepovažuje za oddeľovač a vyvolá upozornenie.",
+    "rule.cmyk_pantone": "Ak je to povolené, diel používajúci iba farby CMYK môže zdieľať hárok s dielom používajúcim farby Pantone. Ak je to zakázané, musia sa tlačiť na samostatných hárkoch. Limit počtu farieb platí vždy.",
+    "rule.vd_lacquer": "Vodný lak sa zadáva v samostatných stĺpcoch pre prvý a druhý prechod; „+“ nezávisle oddeľuje líc a rub v každom stĺpci. Na každej strane musia diely používať rovnaký lak prvého prechodu (alebo ho všetky vynechať). Rôzne pomenované laky v stĺpci druhého prechodu nikdy nemôžu zdieľať hárok. Predvolene sa diely vyžadujúce druhý prechod nemôžu miešať s dielmi, ktoré ho nevyžadujú; zapnutím prepínača sa povolí toto miešanie prítomnosti/neprítomnosti, ak je pomenovaný lak druhého prechodu inak rovnaký. Názvy sa normalizujú podľa veľkosti písmen, nadbytočných medzier a bežných podobných znakov azbuky/latinky.",
+    "rule.uf_lacquer": "Ak je to povolené, diely s UV lakom môžu zdieľať hárok s dielmi bez UV laku. Ak je to zakázané, hárok musí obsahovať jeden spoločný typ UV laku alebo iba diely bez laku. Dva rôzne typy UV laku nikdy nemôžu zdieľať hárok.",
+    "rule.foil_none_mix": "Diel je razený fóliou, keď je vyplnený stĺpec Farba fólie (alebo starý stĺpec Foil). Ak je to povolené, diely s razbou fólie a bez nej môžu zdieľať hárok. Ak je to zakázané, hárok musí obsahovať iba diely s razbou fólie alebo iba diely bez fólie.",
+    "rule.foil_material_mix": "Materiál fólie sa číta zo stĺpca Farba fólie a normalizuje sa podľa slovníka materiálov fólie; napríklad „Strieborná“ a „strieborná fólia“ sa zhodujú so striebrom. Hodnota sa rozpozná, iba ak celá bunka pomenúva jeden materiál zo slovníka; nadbytočné slová vytvoria samostatný nerozpoznaný materiál a upozornenie. Staré hodnoty Foil sa normalizujú podľa názvu farby, zatiaľ čo neznáme názvy zostávajú odlišné. Slová označujúce pozíciu neovplyvňujú identitu materiálu. V jednom páse je povolený jeden materiál fólie. Rôzne pásy môžu používať rôzne materiály, iba ak je tento prepínač zapnutý; inak je celý hárok obmedzený na jeden materiál. Čiastočne prázdne pásy fólie podporujú iba príslušné režimy prvkov fólie.",
+    "rule.foil_cliche_mix": "Pás je stĺpec prebiehajúci pozdĺž širšej strany hárka. Prvok fólie je normalizovaný materiál plus hodnota Prvky razby fólie; prázdny vzor znamená, že prvkom je samotný materiál. Vo starom formáte Foil môžu rôzne označenia pozícií definovať rôzne prvky. Pás nikdy nesmie miešať materiály fólie. Štyri režimy určujú, či pás môže obsahovať jeden alebo viac prvkov fólie a či ho môžu zdieľať diely bez fólie. V režimoch vyžadujúcich plný pás fólie si nedostatok klišé vyžaduje dokúpenie klišé alebo zapnutie čiastočného zvyškového hárka; inak sa diel nedá umiestniť. Staré hodnoty prepínačov sa mapujú na zodpovedajúce aktuálne režimy.",
+    "rule.emboss": "Vyplnená bunka Embossing identifikuje razbiace klišé. „Iba homogénny hárok“ vyžaduje, aby všetky diely na hárku mali rovnaký prvok razby alebo žiadny. „Jeden prvok bez razby“ povoľuje jeden prvok spolu s dielmi bez razby. „Ľubovoľná zmes“ povoľuje rôzne prvky a diely bez razby. Staršie nastavenia EmbossNoneMix sa s upozornením prevedú na ekvivalentný aktuálny režim.",
+    "rule.deboss": "Stĺpec Debossing identifikuje proces slepotlače. V predvolenom homogénnom režime hárok obsahuje jednu spoločnú hodnotu slepotlače alebo iba diely bez slepotlače. Zmiešaný režim povoľuje jednu hodnotu slepotlače spolu s dielmi bez nej. Rôzne hodnoty slepotlače nikdy nemôžu zdieľať hárok.",
+    "rule.foil_positions": "Pozície klišé na fóliu je maximálny počet pozícií tohto dielu na jednom type hárka. Hodnoty ako „10+10“ sa sčítajú; zlomky sa zaokrúhľujú nadol. Prázdna hodnota alebo nula po zaokrúhlení znamená bez obmedzenia, pričom kladný zlomok zaokrúhlený na nulu vyvolá upozornenie. Pri dieloch bez fólie sa limit ignoruje.",
+    "rule.foil_die_purchase": "Ak je nákup ďalších klišé na fóliu vypnutý (predvolené), vstup Pozície klišé na fóliu obmedzuje, koľko pozícií dielu sa môže objaviť na jednom type hárka. Keď je zapnutý, tento limit sa zruší; prehľad dielov uvádza maximálny počet pozícií a ďalšie klišé na nákup. Vstupný limit platí iba pre diely s hodnotou Farba fólie (alebo starý Foil).",
+    "rule.partial_sheet": "Predvolene musí každá pozícia hárka obsahovať diel. Ak limit klišé na fóliu zanechá pozície nevyplnené, zlučiteľné diely ich môžu vyplniť podľa pravidiel tolerancie a skladu. Ak sú povolené čiastočné zvyškové hárky, presný model CP-SAT môže ponechať pozície prázdne najviac na jednom type hárka na skupinu zlučiteľnosti, a to iba vtedy, keď je to potrebné na zníženie počtu typov alebo na vyhnutie sa porušeniu tolerancie; prázdne pozície sa minimalizujú. Heuristika používa čiastočné hárky iba vtedy, keď by sa diel inak nedal umiestniť. Prázdne pozície sú v schémach označené a započítané v správe o typoch hárkov. Záložné riešiče PuLP/HiGHS/CBC čiastočné hárky nevytvárajú.",
+    "rule.stock": "Keď je zapnutý skladový režim, vybrané diely možno vytlačiť nad ich objednaný náklad bez hornej hranice tolerancie; prebytok je sklad a nečerpá spoločnú rezervu pre diely vytlačené v rámci tolerancie. Podprodukcia sa do tejto rezervy stále počíta. Skladové diely môžu pomôcť vyplniť hárok, keď ho iný diel nedokáže vyplniť sám. Vybrané názvy chýbajúce vo vstupe sa ignorujú s upozornením.",
+    "rule.foil_flows": "Počet pásov fólie nemôže prekročiť {L} pásov rozloženia ani limit {MF} staníc fólie stroja. Účinný limit pre tento beh je {FF}. Používatelia nemôžu túto konštantu stroja meniť. Schémy, legendy a PDF podporujú ľubovoľný nastavený počet pásov.",
+    "rule.tolerance": "Tolerancie navyše a menej sú vždy percentá. Diel môže byť mimo tolerancie, iba ak patrí medzi najviac N dielov, ktoré smú toleranciu použiť; všetky ostatné diely sa musia presne zhodovať s objednaným množstvom. Riešič vyberá, ktoré diely rezervu využijú. Tolerancia sa kontroluje na čistých hárkoch, žiadny diel nesmie mať nulový výstup a porušenia sa hlásia s príčinou. Prehľad dielov označuje presné množstvá ako OK a diely využívajúce toleranciu samostatne.",
+    "rule.sheet_quantity": "Program automaticky vyberá tlačový náklad pre každý typ hárka. Množstvo typu nemôže byť nižšie ako nastavený minimálny počet čistých hárkov.",
+    "rule.max_sheet_types_per_part": "Diel sa môže objaviť na najviac N rôznych typoch hárkov. N = 1 ponechá celý jeho náklad na jednom rozložení; N = 0 znamená bez obmedzenia a predvolená hodnota je 2. Tento limit platí počas celého plánovania, presného riešenia, analýzy nákladov, rád a variantov výpočtu. Prehľad dielov zobrazuje skutočný počet a názvy typov; nezávislá autokontrola limit overuje. Nižší limit môže zvýšiť počet typov, prebytok alebo porušenia tolerancie.",
+    "rule.makeready": "Príprava stroja sa počíta ako percento z čistých hárkov typu hárka pomocou templates/makeready_norms.xlsx. Príslušný rozsah sa vyberá podľa množstva hárkov; skupina stroja je najmenší podporovaný počet farieb, ktorý je aspoň rovný počtu farieb hárka, a použije sa najvyššia aktívna norma v tejto skupine. Chýbajúce normy stroja vyvolajú upozornenie. Presný model CP-SAT minimalizuje čisté hárky spolu s prípravou stroja, ale dodaný Excel, schémy a PDF uvádzajú iba čisté hárky.",
+    "rule.optimization_order": "Rovnaké poradie priorít používa presný model, zásobník rozložení, spresňovanie aj konečný plán: nikdy neporušovať tvrdé pravidlá zlučiteľnosti alebo stroja; najprv minimalizovať diely mimo tolerancie a veľkosť každej odchýlky; potom minimalizovať diely prekračujúce spoločnú rezervu N; potom minimalizovať typy hárkov; pri zapnutých čiastočných hárkoch minimalizovať prázdne pozície; potom minimalizovať počet dielov využívajúcich toleranciu, celkové čisté hárky plus prípravu stroja a nakoniec rozptyl tlačových nákladov. N je spoločné pre celú zákazku, takže riešič vyhodnocuje kombinácie naprieč skupinami zlučiteľnosti namiesto čerpania rezervy v poradí spracovania. Najprv beží heuristika, potom sa zlučiteľné diely riešia skupinu po skupine. Riešiče sa skúšajú v tomto poradí: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, potom heuristika. CP-SAT podporuje ľubovoľné množstvá hárkov a môže dokázať globálne minimum; záložné riešiče používajú kandidátske množstvá. Ak časový limit bráni dokázať minimum, presný riešič tiež otestuje, či je možný o jeden typ menej. Výsledok sa akceptuje, iba ak zlepší heuristiku; potom sa duplicitné rozloženia a množstvá spresnia a výstup sa nezávisle skontroluje.",
+    "rule.solver_time_limits": "Časové limity riešičov sa nastavujú v aplikácii alebo v settings.json. Samostatné limity platia pre hlavné riešenie na skupinu zlučiteľnosti, poradcu na návrh, varianty výpočtu na skupinu, spresnenie počtu hárkov a analýzu nákladov na typy na kandidátsky počet typov. Vyššie limity môžu zlepšiť výsledok, ale trvajú dlhšie; časovo obmedzené hľadanie množstiev hárkov môže využiť celú rezervu. Neplatné hodnoty alebo hodnoty mimo rozsahu zastavia spracovanie s vysvetľujúcou chybou.",
+    "rule.type_reserve_advisor": "Správa Rezerva typov zobrazuje pre každú skupinu zlučiteľnosti diely, množstvá, počty typov podľa heuristiky a konečné, zaručenú dolnú hranicu, dokázané minimum, rezervu a návrhy poradcu. Návrhy testujú najmenšie individuálne ústupky v tolerancii alebo zmeny prepínačov, ktoré by mohli odstrániť typ, a potom sa kontrolujú vo Variantoch výpočtu. CP-SAT používa deterministický časový limit, ak je k dispozícii; výsledky rozlišujú nájdené, dokázané ako nemožné a nezistené v rámci limitu. Cieľ fázy B, dolná hranica a diagnostika medzery sa uvádzajú, ak sú k dispozícii.",
+    "rule.group_blocking": "Správa Blokovanie skupín vysvetľuje, ktoré pravidlo bráni každej dvojici skupín zlučiteľnosti zdieľať hárok — napríklad limity farieb, CMYK/Pantone, lak, fólia alebo razba — a či by konflikt mohol odstrániť prepínač.",
+    "rule.type_cost": "Analýza nákladov na typy testuje celkové počty typov od zaručenej dolnej hranice až po dva nad výsledok. Pre každého kandidáta uvádza čisté hárky najlepšieho plánu, s prípravou stroja zahrnutou v cieľovej funkcii, a prebytok. Príznak Pareto označuje riadky, ktoré nie sú dominované súčasne v počte typov, hárkoch a prebytku. Stav rozlišuje dokázané minimum od najlepšieho výsledku nájdeného v časovom limite.",
+    "rule.layout_pool": "Prípustné rozloženia nájdené heuristikou, presným riešičom, vyrovnávacou pamäťou alebo generovaním sa zhromažďujú v zásobníku. Samostatný model CP-SAT vyberá kombináciu rozložení zo zásobníka a tlačových nákladov podľa rovnakých pravidiel tolerancie, spoločného N, typov na diel a prípravy stroja. Výsledok zo zásobníka sa akceptuje, iba ak zlepší aktuálny plán; jeho veľkosť je uvedená v správe Rezerva typov.",
+    "rule.lower_bound_sheet_types": "Zaručená dolná hranica pre skupinu zlučiteľnosti je maximum z jej najväčšej podmnožiny navzájom nezlučiteľných dielov, minimálneho počtu typov potrebných na umiestnenie všetkých dielov a minimálneho počtu typov vyžadovaného limitmi pásov fólie. Správa Rezerva typov vysvetľuje, ktoré obmedzenie hranicu určuje. Presný model sa potom pokúsi dokázať, že menej typov je nemožných.",
+    "rule.reproducibility_cache": "Pri zapnutom reprodukovateľnom režime rovnaký vstup, nastavenia a verzie riešičov dávajú rovnaký výsledok na rôznych počítačoch; pomalší počítač môže trvať dlhšie. Voliteľný bezpečnostný limit reálneho času môže beh zastaviť a zaznamená sa v hárku Časy etáp. Vyrovnávacia pamäť riešení môže znovu použiť platné rozloženia z predchádzajúcich behov, preto ju pri porovnávaní výsledkov vypnite na oboch počítačoch. Výstupné súbory sa zverejňujú až po autokontrole; zrušenie behu odstráni iba súbory tohto behu.",
+    "rule.layout_refinement": "Po presnom riešení a výbere zo zásobníka lokálne spresňovanie zafixuje väčšinu rozložení a znova rieši diely na vybraných skupinách dvoch alebo troch rozložení. Zmenu akceptuje iba vtedy, keď sa zlepší celá cieľová funkcia, a opakuje sa až do dosiahnutia limitu spresňovania. Spresňovanie môže plán zlepšiť, ale nedokazuje minimálny počet typov. Priebeh a zisky sa zobrazujú v správe Rezerva typov.",
+    "rule.calculation_modes": "Režimy Ľahký, Stredný a Ťažký nastavujú časové limity riešičov, pracovné vlákna CP-SAT, úsilie spresňovania, alternatívy a testy dvojíc prepínačov; ručný režim ponecháva tieto nastavenia na používateľa. Zvolený režim nezávisí od počtu jadier počítača. V reprodukovateľnom režime dáva rovnaký režim rovnaký výsledok, hoci pomalší počítač môže trvať dlhšie. Odporúčanie režimu je dostupné v nastaveniach Riešič a čas.",
+    "rule.conflicting_switches": "Aplikácia vypína nastavenia v konflikte s inými voľbami alebo na ne upozorňuje. Napríklad zákaz miešania fólie a jednoduchých dielov znemožní režimy vyžadujúce jednoduché diely v páse fólie. Nulový limit dielov s toleranciou vypne polia tolerancie; nulová tolerancia navyše aj menej vypne limit N; žiadosť o žiadne alternatívy vypne ich rezervu hárkov. Staré nastavenia v konflikte sa opravia s upozornením.",
+    "rule.alternative_layouts": "Pre najväčšie vhodné skupiny môže riešič nájsť ďalšie plány s rovnakým počtom typov, bez porušení a s celkovým počtom hárkov (vrátane prípravy stroja) v nastavenom percente hlavného plánu. Každá alternatíva sa líši aspoň jednou dvojicou dielov zdieľajúcich hárok. Alternatívy prechádzajú rovnakými nezávislými kontrolami uskutočniteľnosti ako hlavný plán.",
+    "rule.blockers": "Pre skupiny nad ich dolnou hranicou poradca testuje každý diel odstránením jeho hornej hranice tolerancie a odstránením dielu pomocou krátkych presných riešení. Uvádza, či to dokazuje možnosť zníženia o jeden typ, dokazuje jeho nemožnosť, alebo nedokáže zistiť ani jedno v časovom limite. CP-SAT môže identifikovať jadro dielov zodpovedných za nerealizovateľnosť a vyhnúť sa nadbytočným kontrolám. Samostatná správa uvádza zmeny pravidiel, ktoré by mohli odstrániť typ; nedokázané výsledky sa nikdy neprezentujú ako nemožné.",
+    "rule.part_tolerance": "Voliteľné stĺpce PartTolPlusPct a PartTolMinusPct nastavujú tolerancie navyše a menej jednotlivého dielu v percentách (napríklad 15 znamená 15 %). Prázdne bunky používajú globálnu toleranciu. Spoločný limit počtu dielov využívajúcich toleranciu platí aj pre tieto diely.",
+    "rule.stage_timing": "Každý beh zaznamenáva uplynutý čas a čas CPU pre čítanie vstupu, heuristiku, presné riešenie, poradcu, analýzu nákladov na typy, alternatívy, analýzu prekážok, varianty, Excel, PDF a autokontrolu. Správa obsahuje volania riešiča, dosiahnuté časové limity, dokázané optimá, deterministický čas a jeho približné náklady špecifické pre stroj. Časy neovplyvňujú plánovanie. Ekvivalentné reprodukovateľné scenáre sa počítajú raz a znova používajú.",
+    "rule.selfcheck": "Po plánovaní aplikácia nezávisle overí zošit, schémy a PDF. Kontroly zahŕňajú tolerancie a spoločné N, množstvá a prípravu stroja, farby a laky podľa strán, fóliu a razbu, kapacity hárkov, skupiny, rezervy, duplicitné rozloženia, integritu vstupného súboru, varianty a výsledky poradcu, limity typov na diel a konzistenciu správ. Výsledky sa zobrazujú na hárku Autokontrola; každá neúspešná kontrola označí celkový stav ako chybu.",
+    "rule.variants": "Varianty výpočtu porovnávajú hlavný plán so štandardnými nastaveniami, plánom iba heuristiky, jednotlivými zmenami parametrov, kombináciami prepínačov, nastaveniami tolerancie, minimálnymi množstvami hárkov a vybranými kombináciami. Nastavenia, ktoré nemôžu ovplyvniť zákazku, sa hlásia bez prepočtu. Binárne vyhľadávanie môže nájsť najmenšie N alebo toleranciu, ktorá odstráni porušenia alebo jeden typ. Správa zobrazuje zmeny, rozdiely v čistých hárkoch, či je minimum dokázané, odporúčania a kvalitu Pareto; graf znázorňuje typy voči čistým hárkom. Scenáre môžu bežať paralelne a vybraný variant možno použiť v aplikácii.",
+    "rule.input_values": "Názvy dielov musia byť jedinečné; duplicitné názvy sú vstupná chyba a treba ich zlúčiť. Množstvá musia byť celé čísla väčšie alebo rovné nule; riadky s nulovým množstvom sa preskakujú. Prázdne bunky a pomlčka znamenajú žiadnu hodnotu. Záporné množstvá, tolerancie a minimálne počty hárkov nie sú povolené. Medzery v číslach ako „10 000“ sa ignorujú. Vzorce sa neprepočítavajú, kódy zachovávajú počiatočné nuly a vstupný zošit sa nikdy nemení; výsledky sa zapisujú do nového súboru.",
+    "rule.app_settings_only": "Všetky nastavenia plánovania sa nastavujú v aplikácii a ukladajú sa do settings.json. Hárok Parametre vo vstupnom zošite nie je potrebný a ignoruje sa s upozornením. Názov vstupného hárka, riadok hlavičky a názvy stĺpcov sa nastavujú v settings.json. Ak zošit nemá hárok Diely a obsahuje iba jeden hárok, použije sa tento hárok. Príkaz vstupnej šablóny vytvorí zošit s podporovanými hodnotami a vysvetleniami.",
+    "rule.emboss_positions": "Pozície klišé na slepotlač je najvyšší počet pozícií tohto dielu na jednom type hárku (koľko klišé na slepotlač je k dispozícii). Formát ako pri pozíciách klišé na fóliu: „10+10“ = 20; desatinné čísla sa zaokrúhľujú nadol; prázdne alebo nula znamená bez obmedzenia. Platí len pre diely s hodnotou Embossing. Pri diele s fóliou aj razbou platí menší z oboch limitov.",
+    "rule.emboss_die_purchase": "Ak je nákup ďalších klišé na slepotlač vypnutý (predvolené), údaj Pozície klišé na slepotlač obmedzuje počet pozícií dielu na jednom type hárku. Po zapnutí limit neplatí; prehľad dielov ukazuje klišé na slepotlač zo vstupu a klišé na nákup (= max. pozície na jednom rozložení − klišé na slepotlač zo vstupu). Nákup klišé na slepotlač neruší limit klišé na fóliu a naopak."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "áno",
+      "Text (číselné bunky sa tiež čítajú ako text). Musí byť jedinečný; rozlišuje sa veľkosť písmen a nadbytočné medzery sa zlučujú.",
+      "Prázdny názov v neprázdnom riadku alebo duplicitný názov je CHYBA; zlúčte riadky pre ten istý diel."
+    ],
+    "RequiredQty": [
+      "áno",
+      "Celé číslo >= 0: číselná bunka, text ako „10 000“ alebo „5000,0“ s nulovou desatinnou časťou. Nula riadok preskočí.",
+      "Prázdna hodnota, nečíselný text, zlomkové množstvo, záporná hodnota alebo vzorec bez hodnoty vo vyrovnávacej pamäti je CHYBA."
+    ],
+    "Colors": [
+      "áno (môže byť prázdne)",
+      "Farby oddeľujte bodkočiarkami; čiarky sa akceptujú s upozornením. CMYK znamená Cyan, Magenta, Yellow a Black. Na oddelenie líca a rubu použite „+“. Každá strana je obmedzená nastaveným maximom (nikdy nad 7).",
+      "Prekročenie limitu farieb je CHYBA. Čiarky namiesto bodkočiarok a nadbytočné znamienka plus sa akceptujú s upozornením."
+    ],
+    "Lacquer_VD": [
+      "áno (môže byť prázdne)",
+      "Vodný lak prvého prechodu. Na oddelenie líca a rubu použite „+“.",
+      "Hodnota bez kľúčového slova laku ({keywords}) vyvolá upozornenie, pretože môže ísť o poznámku."
+    ],
+    "Lacquer_VD2": [
+      "áno (môže byť prázdne)",
+      "Vodný lak druhého prechodu. Na oddelenie líca a rubu použite „+“. Oba prechody sú nezávislé.",
+      "Hodnota bez kľúčového slova laku ({keywords}) vyvolá upozornenie, pretože môže ísť o poznámku."
+    ],
+    "Lacquer_UF": [
+      "áno (môže byť prázdne)",
+      "Názov UV laku; na oddelenie líca a rubu použite „+“.",
+      "Rovnaká kontrola kľúčových slov laku ako pri vodnom laku; akceptované kľúčové slová zahŕňajú {keywords}."
+    ],
+    "Embossing": [
+      "áno (môže byť prázdne)",
+      "Názov razbiaceho klišé. Prázdne znamená bez razby.",
+      "—"
+    ],
+    "FoilColor": [
+      "nie (prázdne znamená bez fólie)",
+      "Zadajte iba materiál fólie, napríklad Strieborná alebo Zlatá. Materiál sa normalizuje podľa slovníka v sekcii 5.",
+      "Neznáme farby alebo nadbytočné slová sa akceptujú ako samostatný materiál s upozornením."
+    ],
+    "FoilElement": [
+      "nie",
+      "Vzor alebo prvok klišé na fóliu, napríklad „__/__“ alebo „List“. Klišé je materiál plus vzor; prázdny vzor znamená samotný materiál.",
+      "Prvok bez farby fólie je CHYBA. Poznámky alebo dátumy v prvku vyvolajú upozornenie."
+    ],
+    "FoilLegacy": [
+      "nie",
+      "Starý formát používaný pred verziou 3.7.0, s materiálom a prvkom v jednej hodnote (napríklad „Strieborná __/__“). Stále sa akceptuje, ale v tejto šablóne sa nepoužíva.",
+      "Vyplnenie spolu s novými stĺpcami farby alebo prvku fólie v jednom riadku je CHYBA."
+    ],
+    "Debossing": [
+      "nie",
+      "Proces alebo názov klišé slepotlače. Prázdne znamená žiadna.",
+      "—"
+    ],
+    "FoilMax": [
+      "nie",
+      "Maximálny počet pozícií tohto dielu na jednom hárku. Celé číslo, desatinné číslo zaokrúhlené nadol alebo súčet ako „10+10“. Prázdne alebo nula znamená bez obmedzenia; platí iba pre diely s fóliou.",
+      "Neplatný text alebo záporná hodnota je CHYBA. Hodnota pri diele bez fólie sa ignoruje s informatívnou správou."
+    ],
+    "Code": [
+      "nie",
+      "Text; počiatočné nuly sa zachovajú (napríklad „00123456“). Číselná bunka sa číta ako jej číslice; formátovacie upozornenia pozrite v sekcii 8.",
+      "—"
+    ],
+    "NewItem": [
+      "nie",
+      "Text alebo číslo. Zobrazuje sa vo výsledku vedľa dielu.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "nie",
+      "Tolerancia navyše pre konkrétny diel v percentách. Prázdne používa globálnu toleranciu aplikácie.",
+      "Záporné hodnoty, nečíselný text alebo hodnoty nad 999 999 999 sú CHYBA."
+    ],
+    "PartTolMinusPct": [
+      "nie",
+      "Tolerancia menej pre konkrétny diel v percentách. Prázdne používa globálnu toleranciu aplikácie.",
+      "Rovnako ako tolerancia navyše."
+    ],
+    "EmbossMax": [
+      "nie",
+      "Najvyšší počet pozícií tohto dielu na hárku (koľko klišé na slepotlač je k dispozícii). Celé číslo, desatinné zaokrúhlené nadol alebo súčet ako \"10+10\". Prázdne alebo nula znamená bez obmedzenia; platí len pre diely s razbou.",
+      "Neplatný text alebo záporná hodnota je CHYBA. Hodnota pri diele bez razby sa ignoruje s informačným hlásením."
+    ]
+  },
+  "template_values": {
+    "так": "áno",
+    "ні": "nie",
+    "Рекомендовано": "Odporúčané",
+    "Приймається, інформаційне повідомлення": "Akceptované; informatívna správa",
+    "Приймається з попередженням": "Akceptované s upozornením",
+    "Рядок пропускається": "Riadok preskočený",
+    "Конгрев CCR": "Razba CCR",
+    "Конгрев A": "Razba A",
+    "Конгрев B signature": "Razba B s podpisom",
+    "Конгрев": "Razba",
+    "Лак матовий": "Matný lak",
+    "ВД лак матовий": "Vodný matný",
+    "ВД лак глянцевий": "Vodný lesklý",
+    "УФ лак глянцевий": "UV lesklý",
+    "Листок": "List",
+    "Квітка": "Kvet",
+    "Логотип": "Logo",
+    "Низ Листок": "Spodný list",
+    "Листок верх": "Horný list"
+  },
+  "variant_text": {
+    "без порушень": "bez porušení",
+    "гірше за всіма показниками": "horšie vo všetkých ukazovateľoch",
+    "краще за всіма показниками": "lepšie vo všetkých ukazovateľoch",
+    "найкращий (Парето)": "najlepšie (Pareto)",
+    "розкладка та сама": "rovnaké rozloženie",
+    "є порушення допуску — без поступок не застосовувати": "porušenia tolerancie — nepoužívajte bez ústupkov",
+    "не є параметром програми": "nie je parametrom aplikácie",
+    "немає значень для застосування": "žiadne hodnoty na použitie",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "tolerancia konkrétneho dielu sa nastavuje vo vstupných stĺpcoch PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "hlavný plán",
+    "без змін": "bez zmien",
+    "допуск: ": "tolerancia: ",
+    "точно в кількість: ": "presné množstvo: ",
+    "нові пари на аркуші: ": "nové dvojice na hárku: ",
+    "розділено пар: ": "rozdelené dvojice: ",
+    "гірший за №": "horšie ako č.",
+    "тип. за +": "rozloženia za +",
+    " чистих аркушів (": " čistých hárkov (",
+    " аркушів на тип)": " hárkov na rozloženie)",
+    "та сама кількість типів, −": "rovnaký počet rozložení, −",
+    "та сама кількість типів, +": "rovnaký počet rozložení, +",
+    " чистих аркушів — гірше": " čistých hárkov — horšie",
+    "тип. за −": "rozloženia za −",
+    "−1 типу": "o jedno rozloženie menej",
+    "мінімальне N деталей з допуском без порушень": "najmenšie N dielov s povolenou toleranciou bez porušení",
+    "найменше достатнє N деталей з допуском": "najmenšie postačujúce N dielov s povolenou toleranciou",
+    "мінімальний допуск угору": "minimálna tolerancia navyše",
+    "мінімальний допуск униз": "minimálna tolerancia menej",
+    "Пошук:": "Hľadanie:",
+    "Закуповувати додаткові кліше конгреву": "Povoliť nákup ďalších klišé na slepotlač"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} pozícia",
+      "few": "{count} pozície",
+      "many": "{count} pozície",
+      "other": "{count} pozícií"
+    },
+    "column": {
+      "one": "{count} stĺpec",
+      "few": "{count} stĺpce",
+      "many": "{count} stĺpca",
+      "other": "{count} stĺpcov"
+    },
+    "row": {
+      "one": "{count} riadok",
+      "few": "{count} riadky",
+      "many": "{count} riadka",
+      "other": "{count} riadkov"
+    },
+    "flow": {
+      "one": "{count} pás fólie",
+      "few": "{count} pásy fólie",
+      "many": "{count} pásu fólie",
+      "other": "{count} pásov fólie"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nHárok: {sheet}\nVstupné stĺpce: {columns}\n{description}",
+    "active_settings": "\nAktívne nastavenia: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heuristické hľadanie: variant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Presný model: skupina {0}/{1} ({2} dielov)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Hotovo: {0} rozložení, {1} čistých hárkov, stav: {2}, autokontrola: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "výplň: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — opačné"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= predvolené)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Áno"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Nie"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "CHYBA: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "CHYBA {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Spoločné N: skupina {0} — variant „presné množstvo“"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternatívne rozloženia: skupina {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Čo bráni zlepšeniu: skupina {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Náklady na rozloženia: skupina {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} rozloženie"
+    ],
+    [
+      "{0} типи",
+      "{0} rozložení"
+    ],
+    [
+      "{0} типів",
+      "{0} rozložení"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Spresňovanie: krok {0} (rozloženia {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Varianty: {0}/{1} (procesy: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Varianty: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Dvojice a hľadanie: {0}/{1} (procesy: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Dvojice a hľadanie: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Výsledok: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Metóda: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Porovnanie: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Chyba: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Správa: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Zrušené používateľom. Neúplné súbory odstránené: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Stav: {0} · autokontrola OK ({1}/{2}) · rozloženia: {3} (dolná hranica {4}) · čisté hárky: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Autokontrola: CHYBA ({0}) — pozrite hárok „Autokontrola“"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Výsledok neprešiel autokontrolou: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Rozloženia: {0} (dolná hranica {1}; minimum dokázané: {2}) · čisté hárky: {3} · porušenia: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. č. {1} {2} — {3} rozložení, {4} čistých hárkov"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Čas: {0} · volania CP-SAT: {1}, dosiahnutý časový limit: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Upozornenie: {0} volaní riešiča bolo zastavených reálnym časom, nie deterministickým limitom — táto časť výsledku sa môže na inom PC líšiť (hárok „Časy etáp“). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; záloha PuLP/HiGHS/CBC (iba bez CP-SAT): zvýšte časový limit poradcu."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Kontrola vstupného zošita: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Použitý variant č. {0} „{1}“: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Súbor: {0}. Vyberte riadok a kliknite na „Použiť vybraný“."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Kalkulačka rozložení • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Vyrovnávacia pamäť riešiča bola vymazaná (súbory: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "vybrané: {0} (neaktívne: „Skladové diely“ = Nie)"
+    ],
+    [
+      "вибрано: {0}",
+      "vybrané: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Vstupná šablóna: chyba — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parametre obsahujú chybu: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Súbor sa nenašiel: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Súbor nastavení: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json je poškodený ({0}) — použili sa predvolené nastavenia. Súbor sa nezmenil."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json je poškodený ({0}) — použili sa predvolené nastavenia."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Moje nastavenia (user_settings.json) obsahujú chybu: {0} — použili sa predvolené hodnoty."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, predvolené {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Od {0} do {1} sekúnd. Predvolené {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Nastavené režimom „{0}“ ({1}). Ak ho chcete zmeniť, vyberte režim „Ručný“."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Jadrá CPU: {0} — odporúčané: „{1}“. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "do ~{0} {1} na skupinu dielov + spresňovanie {2}; varianty — do ~{3} na skupinu v každom scenári"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Konštanta stroja (iba settings.json → machine): maximálny počet pásov fólie (vložiek) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "„{0}“: „{1}“ nie je možné s aktuálnymi nastaveniami — vybrané „{2}“."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Stlmené „{0}“: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Neaktívne „{0}“: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Úplný zoznam zmien je v CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "verzia {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Vstupná šablóna: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Príručka podmienok: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Príkladové riadky: {0}; správy kalkulačky pre šablónu: chyby {1}, upozornenia {2} (zámerné — pozrite hárok „Príručka riadkov“)."
+    ],
+    [
+      "Папка: {0}",
+      "Priečinok: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (nie je vo vstupnom zošite)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Nevyplnené: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Presný model (OR-Tools CP-SAT) podľa skupiny (heuristika: {0} → {1} rozložení)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Presný model ({0}) podľa skupiny (heuristika: {1} → {2} rozložení)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristika (iba záložná)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: načítanie highspy zlyhalo: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Rozloženia pred/po: {0} → {1}; mimo tolerancie: {2}; nad N s toleranciou: {3}; čisté hárky: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "VL 1: {0}; VL 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "líc — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "rub — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: o {0} dielov viac s toleranciou, než je povolené — zvýšte „{1}“ alebo povoľte zmesi"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "spoločné N rozdelené medzi skupiny (nestačí pre všetky): skupina — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "dolná hranica dosiahnutá ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Ak chcete získať {0} namiesto {1}: možnosť A — iba prebytok: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Možnosť B — iba nedostatok: {0}. Tolerancia konkrétneho dielu — stĺpce PartTolPlusPct / PartTolMinusPct, alebo režim „minimum rozložení“."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Možnosť B — iba nedostatok: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "nemožné aj s ústupkami do {0} % množstva (dokázané)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "nemožné aj s ústupkami do {0} % množstva (nezistené v časovom limite)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "„{0}“ = Povolené: +{1} dvojíc v skupine, +{2} dvojíc s inými skupinami (pozrite „Varianty výpočtu“ a „Blokovanie skupín“)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Menej ako {0} je nemožné: toľko dielov skupiny je navzájom nezlučiteľných (farby, laky, fólia, razba)."
+    ],
+    [
+      "зворот: {0}",
+      "rub: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} farieb spolu > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Odstránené prepínačom: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "sk. {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "s rovnakým počtom rozložení, bez porušení a s najviac +{0} % hárkov — nenájdené v časovom limite poradcu; skupiny s porušením tolerancie alebo čiastočným hárkom sa neuvažujú"
+    ],
+    [
+      "так: −{0} тип",
+      "áno: −{0} rozloženie"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} rozložení, čistých hárkov {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "V rámci tolerancie, ale nad {0} dielov: vytlačené {1}, povolené {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "V rámci tolerancie, ale nad {0} dielov"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Množstvo je v rámci tolerancie, ale viac dielov, než je povolené, sa líši od objednaného množstva ({0}) — zvýšte N alebo povoľte zmesi"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Fólia je zadaná v starom formáte „Foil“ (farba a prvok v jednom názve; riadky: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Žiadne normy prípravy stroja pre {0} farieb — použila sa skupina s {1} farbami"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: vytlačené {1}, povolené {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Diely: {0}, množstvo: {1} ks, zlučiteľné skupiny: {2}, rozložení najmenej: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Chyby: {0}, upozornenia: {1}. Zošit možno vypočítať."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Chyby: {0}, upozornenia: {1}. Pred výpočtom opravte chyby vo vstupnom zošite."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "„Prvky razby fólie za tepla“ = „{0}“: obsahuje poznámku / dátum „{1}“"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "„Pozície klišé na razbu fólie“ = {0} → 0 po zaokrúhlení nadol — bez limitu"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "„Pozície klišé na razbu fólie“ = {0}, ale fólia nie je uvedená — číslo sa ignoruje a neobmedzuje umiestnenie"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "„Farba fólie“ = „{0}“: farba nerozpoznaná"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "„Farba fólie“ = „{0}“: vyzerá ako „{1}“, ale obsahuje nadbytočné slová „{2}“ — akceptované ako samostatný materiál (kotúč fólie) „{3}“"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "„Farba fólie“ = „{0}“: vyzerá ako „{1}“, ale obsahuje nadbytočné slová „{2}“"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Viac ako jedno „+“ vo farbách / lakoch (riadky: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Prvky razby fólie za tepla: rovnaké názvy s rôznym pravopisom zlúčené: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Farba fólie (ako v súbore): rovnaké názvy s rôznym pravopisom zlúčené: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Razba: rovnaké názvy s rôznym pravopisom zlúčené: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Rovnaké farby s rôznym pravopisom zlúčené: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: rovnaké názvy s rôznym pravopisom zlúčené: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "V stĺpci ponechajte iba farbu; vzor / klišé patrí do „Prvky razby fólie za tepla“. Inak ide o samostatný materiál „{0}“"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: „{1}“ nevyzerá ako názov laku"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Farby oddelené čiarkami — prečítané ako samostatné farby (riadky: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Fólia „{0}“: materiál nerozpoznaný — akceptovaný ako samostatný materiál „{1}“"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Fólia „{0}“: názov obsahuje poznámku / dátum „{1}“"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Vstupný zošit sa nenašiel: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "rozloženia {0}, čisté hárky {1}, prebytok {2} ks"
+    ],
+    [
+      "гірший за №{0}",
+      "horšie ako č. {0}"
+    ],
+    [
+      "допуск: {0}",
+      "tolerancia: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "presné množstvo: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "nové dvojice na hárku: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "rozdelené dvojice: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} rozložení za +{1} čistých hárkov ({2} hárkov na rozloženie)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} rozložení za −{1} čistých hárkov"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "rovnaký počet rozložení, −{0} čistých hárkov"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "rovnaký počet rozložení, +{0} čistých hárkov — horšie"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ najvýhodnejšie zníženie počtu rozložení: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Razba na hárku: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Prvky fólie v jednom páse: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Slepotlač na hárku: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Tolerancia navyše {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Tolerancia menej {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minimum hárkov na rozloženie {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Tolerancia pre {0} dielov"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Diel najviac na {0} rozloženiach"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Zmes CMYK a Pantone povolená + tolerancia navyše {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Zmes CMYK a Pantone povolená + tolerancia pre {0} dielov"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Dvojica: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Hľadanie: minimálna tolerancia navyše {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Hľadanie: minimálna tolerancia menej {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (teraz {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "skontrolované hodnoty: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "stav: nezistené — nenájdené v rámci {0} v krátkom časovom limite"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Rada pre skupinu {0}, možnosť {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "č. {0} nad {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "č. {0} pod {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Nie sú nastavenia programu: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "čiastočné: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "vstup {0}, prehľad {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Každý diel v rámci tolerancie (+{0} % / −{1} %, tolerancie konkrétnych dielov)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Každý diel v rámci tolerancie (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Farby na každej strane ≤ {0} a „Počet farieb“ = väčšia strana"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Schéma: jeden materiál fólie na pás{0}; limit pásov fólie"
+    ],
+    [
+      "статус {0}",
+      "stav {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "skupiny {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplikátov"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Diely s množstvom ≠ objednanému ≤ N ({0}); „V rámci tolerancie“ v „Prehľad dielov“ = nezávislý počet"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "s toleranciou: {0}, povolené: {1}, „V rámci tolerancie“: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "stránky {0}, rozloženia {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "skontrolované rady: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "mriežka {0} stĺp., legenda od {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "„Pravidlá“: geometria hárka = parametre behu ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Každý diel najviac na „Maximálny počet rozložení na diel“ ({0}) rozloženiach; stĺpce „Prehľad dielov“ = nezávislý počet"
+    ],
+    [
+      "найбільше: {0}",
+      "maximum: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "krátke prvky: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Skupina {0} ({1} dielov)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Skupina {0} ({1} dielov) — „presné množstvo“ (spoločné N)"
+    ],
+    [
+      "типів: {0}",
+      "rozloženia: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "prijaté kroky: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "skupina {0}: jadro nerealizovateľnosti, výpočty {1}, v jadre {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "skupina {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "procesy: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "prepočítané scenáre: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "rovnaké podľa parametrov (výsledok prevzatý z prvého): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "celkový čas pracovných procesov {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "„Pozície klišé na slepotlač“ = {0} → 0 po zaokrúhlení nadol — bez obmedzenia"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "„Pozície klišé na slepotlač“ = {0}, ale razba nie je uvedená — číslo sa ignoruje a rozmiestnenie neobmedzuje"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Nie je potrebné nič robiť; ak má diel razbu, vyplňte „{0}“"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "„Povoliť nákup ďalších klišé na slepotlač“ = {0}: limit „Pozície klišé na slepotlač“ neplatí"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Diel môže zaberať najviac {0} pozícií na hárku („Pozície klišé na slepotlač“) a nie sú kompatibilné diely na zvyšných {1} pozícií: zapnite „Povoliť nákup ďalších klišé na slepotlač“, zmeňte „Razba na hárku“ alebo zvýšte hodnotu v stĺpci"
+    ]
+  ]
+}

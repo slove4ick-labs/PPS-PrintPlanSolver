@@ -1,0 +1,67 @@
+264 Update beschikbaar
+265 Automatische updates
+266 U hebt de nieuwste versie.
+267 Automatische updates zijn beschikbaar in de draagbare EXE-build.
+268 Er is een nieuwe versie beschikbaar.
+269 Huidige versie:
+270 Wijzigingen:
+271 Uitzoomen (Ctrl + −)
+272 Inzoomen (Ctrl + +)
+273 Standaardlimieten
+274 Lijst vernieuwen vanuit de invoerwerkmap
+275 Toe te passen wijzigingen
+287 Folie-elementen met verschillende foliekleuren op dezelfde baan zijn niet toegestaan.
+291 0 = onbeperkt
+292 “Berekeningsvarianten”:
+293 Varianten: zoeken naar minimale N / tolerantie
+294 s
+295 bijvoorbeeld 15 of 0,5
+296 Niet beschikbaar: “Alternatieve indelingen” staat op 0
+300 Selecteer een rij.
+301 Selecteer precies twee bestanden (Ctrl+klik).
+302 Controleer de invoergegevens. Zie de logbestanden en het rapport voor details.\n\n
+303 De PDF is nog niet gemaakt. Voer eerst een berekening uit.
+304 Kan user_settings.json niet opslaan
+306 Selecteer een bestand
+307 Resultaatwerkmap
+308 Selecteer TWEE resultaatwerkmappen
+309 Invoersjabloon
+310 Schema-PDF
+311 Verwerking gestopt
+312 Mijn instellingen
+314 Controle van de invoerwerkmap
+316 Standaardinstellingen hersteld.
+317 Berekening wordt gestopt…
+318 Resultaat: 
+319 Methode: 
+320 Vergelijking: 
+321 Selecteer een uitvoermap.
+324 Resultaten vergelijken
+325 Regels voor de laatste run
+326 Berekening bezig
+329 settings.json: header_row moet een geheel getal groter dan of gelijk aan 1 zijn
+330 Vereiste waarden ontbreken: 
+331 Voer een getal in
+334  (inactief: “Voorraadonderdelen” = Nee)
+346 Tijden: 
+815 bijvoorbeeld 3
+816 Variant toepassen
+817 voer seconden in als getallen
+818 Fout bij automatische update
+819 er werd een JSON-object verwacht
+820 Kan het installatieprogramma niet starten:\n\n
+821 Kan de update niet voorbereiden:\n\n
+822 Kan het installatieprogramma niet voorbereiden:\n\n
+823 Het installatieonderdeel is niet gevonden:\n
+824 Het resultaat heeft de zelfcontrole niet doorstaan: 
+825 Kan het tijdelijke updateprogramma niet verwijderen
+826 Kan het updatelogboek niet schrijven
+827 Kan de netwerkmap met updates niet controleren:\n\n
+828 \nNiet ter productie doorsturen — zie het blad “Zelfcontrole”.
+829 \nUw opgeslagen instellingen worden overschreven met de standaardinstellingen.
+830 Paren schakelaars die het resultaat het sterkst hebben gewijzigd; 0 = niet berekenen.
+831 0 = automatisch: maximaal 4 processen, één per 2 CPU-kernen; 1 = achtereenvolgens.
+832 CP-SAT-workers. In deterministische modus bepaalt dit aantal (niet de pc-kernen) het resultaat.
+833   (voor een andere gebruiker: plaats het naast het programma — het heeft voorrang op settings.json)
+834 Hoeveel andere indelingen met hetzelfde aantal indelingstypen worden getoond (blad “Alternatieve indelingen”); 0 = niet zoeken.
+835 Voor vergelijking met een andere pc: “Solvercache” = Ja — de start van de berekening hangt af van eerdere runs op deze pc. Voor identieke resultaten op beide pc’s zet u “Solvercache” op Nee (tabblad “Solver en tijd”) en rekent u opnieuw.

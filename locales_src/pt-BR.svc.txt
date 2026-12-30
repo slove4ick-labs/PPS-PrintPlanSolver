@@ -1,0 +1,732 @@
+263 Calculadora de planejamento de impressão\nVersão 3.8.0
+276 Resultado atual
+277 Resultado principal
+278 Variantes: processos paralelos (0 = automático)
+279 Variantes: máximo de pares de chaves
+280 Imposições alternativas por grupo
+281 Alternativas: máximo de folhas adicionais, %
+282 Variantes de cálculo: limite de tempo por grupo, s
+283 “O que impede isso?”: limite de tempo por verificação, s
+284 Conjunto de imposições e modelo de seleção principal
+285 Análise “O que impede isso?”
+286 Núcleos do processador: 
+288 De 1 a 7
+289 Informe os valores de tempo em segundos
+290 Por exemplo
+297 Indisponível
+298 Uma faixa é uma coluna
+305 Arquivo não encontrado: 
+313 Salvar settings.json
+315 A calculadora leu
+322 Aplicar as configurações da alternativa
+323 Arquivo: 
+327 Dois arquivos foram criados:\n
+328 \nPasta: 
+332 não é possível com as configurações atuais — 
+333 selecionado: 
+335 até cerca de 
+336 por grupo de peças + refinamento 
+337 ; variantes — até cerca de 
+338 por grupo em cada cenário
+339 Tipos de imposição: 
+340  (limite inferior 
+341 ; mínimo provado: 
+342 ) · folhas líquidas: 
+343  · violações: 
+344  imposições, 
+348  s (
+350  · chamadas ao CP-SAT: 
+351 , limite de tempo atingido: 
+353 Nenhum problema encontrado
+354 Não encontrado
+358 INCOMPLETA
+367 Esquemas de folha: as posições das peças permanecem inalteradas durante toda a tiragem. #nº = número da peça (legenda à direita).
+368 HS: — hot stamping (preenchimento — cor da lâmina, explicação no cabeçalho de cada folha e na legenda; branco — sem lâmina, roxo — cor não reconhecida). Rel.: — relevo (clichê). VA 1: / VA 2: — verniz aquoso 1ª / 2ª passada na frente. UV: — verniz UV da frente. Borda azul: contínua — UV na frente, tracejada — UV somente no verso, dupla — UV nas duas faces. CMYK: — tintas CMYK da peça (letra ausente — sem tinta). P: — Pantone. VERSO: — tintas do verso; VERSO VA 1: / VERSO VA 2: / VERSO UV: — vernizes do verso. Os vernizes das duas faces também aparecem no cabeçalho da folha.
+369 Versão do programa
+370 Número de tipos de imposição
+371 Método de cálculo
+372 Solucionadores disponíveis
+373 Solucionadores indisponíveis
+374 Núcleos do processador
+375 Resultado reproduzível (modo determinístico)
+376 Threads do CP-SAT
+377 Grupos iniciados a partir do cache
+378 Versões dos solucionadores
+379 Comparação entre computadores
+380 Imposições no conjunto (todos os grupos)
+381 Grupos de peças compatíveis
+382 Limite inferior garantido do número de tipos de imposição
+383 Diferença em relação ao limite inferior, tipos
+384 Mínimo global do número de imposições provado
+385 Número de tipos pela heurística
+386 Número de violações
+387 Peças com quantidade impressa diferente da pedida (dentro da tolerância)
+388 Máximo de peças que podem variar (N)
+389 Máximo de imposições para uma peça (real)
+390 Peças com excedente enviado ao estoque
+391 Excedente para o estoque, un.
+392 Imposições parciais (posições vazias)
+393 Total de posições vazias
+394 Total de clichês de hot stamping a comprar
+395 Total do excesso, un.
+396 Total do déficit, un.
+397 Redistribuição das quantidades após a fusão
+398 Peças processadas
+399 Soma de verificação da pasta de trabalho de entrada (SHA-256)
+400 Tempo de cálculo, s
+401 Orientação
+402 Code:posições
+403 New Item number:posições
+404 Número de tintas
+406 Vernizes
+407 Verniz aquoso, 1ª passada: peças
+408 Verniz aquoso, 2ª passada: peças
+409 Verniz UV: posições
+410 Verniz UV: tipos
+411 Verniz UV: peças
+412 Hot stamping: posições
+413 Hot stamping: materiais
+414 Hot stamping: tipos
+415 Hot stamping: peças
+416 Faixas de hot stamping
+417 Relevo: posições
+418 Relevo: tipos
+419 Relevo: peças
+420 Verso: posições
+421 Verso: peças
+422 Baixo-relevo: posições
+423 Baixo-relevo: peças
+425 Mínimo dentro da tolerância, un.
+426 Máximo dentro da tolerância, un.
+427 Diferença, un.
+428 Diferença, %
+429 Tolerância da peça, %
+430 Imposições que contêm a peça
+431 Nas imposições
+432 Clichês de hot stamping (entrada)
+433 Máximo de posições em uma imposição
+434 Clichês a comprar
+435 Grupo
+436 Quantidade, un.
+437 Peças (nº)
+438 Imposições (heurística)
+439 Imposições (resultado)
+440 Limite inferior (garantido)
+441 Mínimo do grupo (modelo exato)
+442 Mínimo provado
+443 Reserva acima do limite inferior, imposições
+444 Explicação do limite inferior
+445 Imposições no conjunto
+446 Status do cálculo
+447 O que poderia remover uma imposição (consultor)
+448 CP-SAT fase B: objetivo
+449 CP-SAT fase B: limite inferior
+450 CP-SAT fase B: lacuna
+451 Grupo A
+452 Grupo B
+453 Peças A
+454 Peças B
+455 Pares de peças
+456 Fator de bloqueio (par: regra)
+457 Chaves que podem remover o bloqueio
+458 Conclusão
+459 Excesso, un.
+460 Diferença em relação ao principal, folhas
+461 Folhas por imposição removida
+462 Imposições por grupo
+463 Pareto (entre as encontradas)
+464 Status (v3.3.0)
+465 Alternativa
+466 Comparado com o principal
+467 Imposições no grupo
+468 Peça / regra
+469 Sem limite de tolerância para mais (estoque)
+470 Sem esta peça
+471 Motivo / mudança sugerida
+472 Indicador
+473 Valor
+474 Regra
+476 Descrição
+477 Parâmetros de execução (chaves internas)
+478 Etapa
+479 Início, s
+480 Duração, s
+481 Tempo de CPU, s
+482 CPU / duração
+483 Chamadas ao CP-SAT
+484 Chamadas ao PuLP (HiGHS / CBC)
+485 Limite de tempo atingido
+486 Ótimo provado
+487 CP-SAT: tempo determinístico
+488 CP-SAT: tempo real, s
+489 Segundos por unidade de tempo determinístico
+490 A proteção de tempo real foi acionada
+491 Quantidade
+492 Observação
+493 Alterado
+495 Diferença em relação ao principal
+496 O que mudou
+497 Tipos de imposição ↔ folhas líquidas (verde = melhor, Pareto)
+498 Melhor (Pareto)
+499 Outras
+500 Tipos de imposição ↔ folhas líquidas
+501 Planilha “Bloqueios”
+502 Estoque
+503 Dentro da tolerância
+504 Déficit fora da tolerância
+505 Excesso fora da tolerância
+506 Não posicionadas (consulte “Problemas”)
+507 sem limite
+508 Não há normas de acerto para 
+509  tintas; foi usado o grupo de 
+511  (individual)
+512  · estoque: excesso sem limite
+515  · PARCIAL: posições vazias 
+516 , alimentação ao longo das colunas ↓
+517 , alimentação ao longo das linhas →
+518 as posições permanecem inalteradas durante toda a tiragem
+519 Regra:
+836  (elementos diferentes e peças sem hot stamping permitidos)
+837  (elementos diferentes, sem peças sem hot stamping)
+838  e um elemento de hot stamping (peças sem hot stamping permitidas)
+839  e um elemento de hot stamping sem peças sem hot stamping
+841 1 Leitura da entrada e das normas
+842 10 Resultado em Excel
+843 11 PDF dos esquemas
+844 12 Autoverificação V01–V54
+845 2 Heurística
+846 3 Modelo exato por grupo
+847 4 Consultor “o que remove uma imposição”
+848 5 Bloqueio de grupos
+849 6 Custo da imposição
+850 7 Imposições alternativas
+851 8 O que impede a melhoria
+852 9 Variantes de cálculo
+853 CMYK e Pantone
+854 CP-SAT: primeiro o mínimo de imposições, depois as folhas
+855 Baixo-relevo e nenhum
+856 OR-Tools CP-SAT: mínimo provado globalmente
+857 O PDF dos esquemas existe, páginas = imposições
+858 “Imposições alternativas” (verificação completa v3.3.0): cada imposição completa; tintas, vernizes, CMYK/Pantone, relevo, baixo-relevo, compatibilidade, clichês, faixas de hot stamping; limite de imposições por peça; todas as peças do grupo cobertas; tolerância e N compartilhado; folhas com acerto no máximo +% do resultado principal
+859 “Clichês a comprar” = máximo de posições em uma imposição − clichês de entrada; sem compra — 0
+860 “Posições de clichê de hot stamping”: as posições da peça em uma imposição não a ultrapassam
+861 A “Reserva de tipos” está presente
+862 “Reserva de tipos”: soma das imposições = resultado; limite ≤ imposições; soma dos limites = “Verificação”; grupos = contagem independente
+863 “Tipos de folha”: Code e New Item number — as mesmas peças, ordem e posições de “Peças na folha”; cada um em uma nova linha
+864 “Tipos de folha”: as duas passadas de verniz aquoso / verniz UV / hot stamping / relevo — posições na folha; “Vernizes” — por face; “…: peças” — “#nº:posições” de cada peça
+865 “Custo dos tipos”: “Pareto = sim” somente para linhas não dominadas; a linha do resultado principal = o resultado
+866 Tolerâncias específicas das peças: “Tolerância da peça, %” = valores de entrada
+867 Info
+868 Informação — nenhuma ação necessária
+869 Informação — maiúsculas e minúsculas, espaços extras e letras cirílicas/latinas de aparência idêntica não tornam um verniz ou uma lâmina diferente
+870 Informação: 0 ou em branco = o número de posições da peça em uma folha não é limitado
+871 Informação: calculado como na 3.6.7. Recomendam-se as colunas “Cor da lâmina” e “Elementos de hot stamping a quente” (conversão: tools/convert_foil_columns.py)
+872 Informação; informe uma quantidade se a peça for necessária
+873 Nenhuma outra imposição foi encontrada
+876 Sem normas de acerto
+877 Sem o modelo exato (somente heurística)
+878 Verniz aquoso, 1ª passada (verso)
+879 Verniz aquoso 2ª passada e nenhum
+880 Verniz aquoso, 2ª passada (verso)
+881 Variantes: “Diferença de folhas líquidas” = líquido − líquido do resultado principal; “melhor (Pareto)” = não dominado; conclusão pelas folhas líquidas
+882 Variantes: as “configurações padrão” são calculadas com o mesmo método do resultado principal
+883 Variantes: método da linha padrão
+884 Variantes: primeira linha = resultado principal
+885 Variantes: diferença de folhas líquidas, Pareto, conclusão
+886 Nenhuma variante sem violações melhor que o resultado principal foi encontrada.
+888 Pasta de trabalho de entrada inalterada (SHA-256 antes = depois)
+889 A diferença e a diferença % são calculadas corretamente
+890 Uma peça em qualquer número de imposições
+891 Uma peça posicionada em uma folha não tem mensagem “não pode ser posicionada”; um elemento de hot stamping cujos clichês não preenchem uma faixa só é posicionado com compra de clichês ou folha parcial (a faixa contém apenas ele e posições vazias)
+892 Peças em estoque: somente as peças selecionadas não têm limite de excesso; o excedente não conta para N; status “Estoque”
+893 Peças impressas frente e verso junto com peças impressas só na frente
+894 Peças com e sem verso — conforme a chave
+895 Peças de grupos de compatibilidade diferentes nunca dividem a folha
+896 Antes do primeiro “+” fica a frente, e tudo o que vem depois é o verso. Verifique a planilha “Peças”
+897 Adicione uma palavra-chave em settings.json → foil_materials ou corrija a cor (prata / ouro …)
+898 Adicione uma palavra-chave em settings.json → foil_materials ou corrija o nome (prata / ouro …)
+899 Tolerância para mais da peça, %
+900 Tolerância para menos da peça, %
+901 Refinamento de 2–3 imposições
+902 Nenhuma ação necessária; se a peça tiver lâmina, preencha “Cor da lâmina”
+903 Heurística (solucionadores exatos desativados ou não instalados)
+904 Elementos de hot stamping em uma faixa
+905 Nenhuma peça tem 0 un. (exceto os “não pode ser posicionada” confirmados de forma independente, com o motivo em “Problemas”)
+906 Com normas de acerto
+907 Para aplicar as configurações de uma variante, use “Aplicar variante…”.
+908 Calculadora de imposição
+909 Cada imposição: posições de peças + vazias = posições da folha; vazias somente se uma folha parcial for permitida
+910 Não há colunas nem linhas “Acerto” / “Folhas a emitir” no resultado; não há colunas ocultas
+911 Cor da lâmina (como no arquivo)
+912 Máx. de posições em uma folha (hot stamping)
+913 Matriz de distribuição = posições × folhas
+914 Mistura de CMYK e Pantone
+915 Hot stamping e peças sem hot stamping em uma folha
+916 Peças com e sem 2ª passada de verniz aquoso
+917 Impresso = soma sobre as imposições
+918 Melhores variantes sem violações (planilha “Variantes de cálculo”):
+925 Déficit, un.
+926 Não há duas imposições idênticas (teriam sido mescladas)
+927 Não há peças
+928 Não há peça com quantidade maior que zero
+929 Sem arquivo de normas
+930 Selecionado
+931 Elementos idênticos com observações diferentes contam como clichês diferentes — remova a observação se for o mesmo clichê
+932 Estimativa com as configurações atuais; o mínimo exato será conhecido após o cálculo
+933 Pares de chaves e busca de N / tolerância
+934 Verifique o valor — pode ser uma observação e não um verniz (peças com “vernizes” diferentes não dividirão a folha)
+935 Verifique o número de tintas na planilha “Peças”; o separador padrão é “;”
+936 Entregue os dois arquivos à IA: o modelo mostra o formato e o guia as condições.
+937 Consultor: um conselho aplicado remove uma imposição
+938 Consultor: um conselho aplicado realmente remove uma imposição
+939 Violações de tolerância
+940 Busca: menor N de peças com tolerância sem violações
+941 Busca: menor N suficiente de peças com tolerância
+942 Regras da 1ª e da 2ª passada de verniz aquoso em cada face
+943 Regra CMYK / Pantone (frente e verso separadamente)
+944 Regra de materiais de lâmina diferentes
+945 Regra: hot stamping e peças sem hot stamping em uma folha
+946 Ignorada: quantidade = 0
+947 Conjunto de imposições: modelo principal
+948 Conjunto de imposições: coleta
+949 Os totais de “Verificação” = somas sobre as imposições
+950 Resumo
+952 Diferença de folhas líquidas
+953 Materiais de lâmina diferentes
+954 Nenhuma peça ou regra isolada conseguiu remover uma imposição
+955 Configurações padrão (mesmo método, limite de tempo curto)
+956 O status corresponde às violações
+957 Dois arquivos foram criados:
+958 Há um esquema para cada imposição
+959 Esquema: número de tintas no cabeçalho = “Tipos de folha”
+960 Esquema: os rótulos HS / Rel. / Baixo / VA 1 / VA 2 / UV / CMYK / P / Verso correspondem à peça (frente e verso)
+961 Esquema: um material de lâmina por faixa; limite de faixas de hot stamping
+962 Esquema: todas as células, números das peças = posições da imposição
+963 Esquemas (Excel) sem “emitir … folhas”; os cabeçalhos dos esquemas mostram apenas folhas líquidas
+964 Esquemas: Code, New Item number e “Hot stamping (cor)” na legenda = pasta de trabalho de entrada
+965 Esquemas: a legenda fica à direita da grade, após uma coluna vazia, e não se sobrepõe ao esquema
+966 Cenários de um único parâmetro
+967 Sim — globalmente
+968 O termo “Folhas líquidas” é usado em todo o resultado (o termo antigo não aparece)
+969 Imposições ↔ folhas líquidas (verde — melhor, Pareto)
+970 Quantidade = 0 — a linha será ignorada
+971 Quantidade de cada imposição ≥ mínimo
+972 UV e sem UV
+973 Verniz UV (verso)
+974 Verniz UV: no máximo um tipo por face; regra de mistura
+975 Verniz UV: posições em “Tipos de folha” = posições das peças com UV
+976 Atenção
+977 Todas as peças de entrada estão no resumo, as quantidades coincidem
+978 Todas as planilhas do resultado estão presentes
+979 Todas as misturas permitidas
+980 Todas as misturas proibidas
+981 O arquivo .variants.json (botão “Aplicar variante”) = a planilha “Variantes de cálculo”
+982 O arquivo .variants.json = a planilha “Variantes de cálculo”
+983 Tintas (verso)
+984 Tintas (frente)
+985 Hot stamping (elemento do clichê)
+986 Hot stamping e relevo: posições em “Tipos de folha” = peças
+987 Esta variante não pode ser aplicada como configurações do programa
+988 Custo da imposição (imposições ↔ folhas)
+989 Em parte por uma chave; os demais pares são bloqueados por tintas / vernizes (regras fixas)
+990 O que fazer
+991 Se for a mesma cor, deixe só a cor na coluna e mova o padrão / clichê para “Elementos de hot stamping a quente”; se for outra lâmina (acabamento, marca), adicione-a em settings.json → foil_materials
+993 sem alteração
+994 sem violações
+996 cinza-azulado
+999 lilás
+1002 branco — sem lâmina
+1004 variantes desativadas
+1005 desativado
+1006 pior em todos os indicadores
+1007 para −1 imposição
+1008 heurística (somente reserva)
+1010 compra de clichês: não
+1011 compra de clichês: sim
+1012 igual às configurações atuais
+1014 com e sem verso
+1015 cor não reconhecida
+1016 relevo e sem relevo
+1018 melhor em todos os indicadores
+1019 azul-claro
+1020 limão
+1022 mínimo de folhas provado
+1023 melhor encontrado dentro do limite de tempo (não provado)
+1024 melhor (Pareto)
+1025 não afeta este pedido: nenhum par de peças muda a compatibilidade
+1026 não estabelecido (limite de tempo)
+1027 não estabelecido — aumente o limite de “O que impede a melhoria” e recalcule
+1028 não ajuda (provado)
+1029 não é um obstáculo: existe um plano com 1 imposição a menos mesmo sem concessões
+1030 não recalculado
+1031 não há valores para verificar
+1032 peças incompatíveis
+1033 não (provado)
+1034 não (pode haver menos)
+1035 um resultado idêntico só é garantido com a mesma pasta de trabalho de entrada, o mesmo arquivo de configurações e as mesmas versões dos solucionadores, e com “Cache do solucionador” = Não (ou cache limpo) nos dois computadores
+1036 laranja amarronzado
+1037 resultado principal
+1040 faixas de hot stamping
+1041 busca sem resultado
+1042 regra
+1043 remove 1 imposição
+1045 mesma imposição
+1046 baixos-relevos diferentes
+1047 vernizes UV diferentes
+1048 clichês de relevo diferentes
+1049 vernizes aquosos diferentes
+1050 vernizes aquosos de 2ª passada diferentes
+1051 materiais de lâmina diferentes
+1052 rosa-claro
+1053 cinza-claro
+1054 cinza-médio
+1056 formato antigo de passada separada com verniz aquoso comum
+1057 status: encontrado dentro do limite — um valor menor não funcionou no limite de tempo curto, mas a impossibilidade não está provada
+1059 cinza-escuro
+1060 hot stamping e sem hot stamping
+1062 isto NÃO prova que essa tolerância seja insuficiente (aumente o limite das variantes)
+1064 violações de tolerância — não aplicar sem concessões
+1065 capacidade da folha
+1067 tolerância específica da peça — colunas PartTolPlusPct / PartTolMinusPct da pasta de trabalho de entrada
+1068 sem planilha
+1069 não é um parâmetro do aplicativo
+1070 não há valores a aplicar
+1071 a tolerância específica da peça é definida nas colunas de entrada PartTolPlusPct / PartTolMinusPct
+1072 plano principal
+1073 sem alterações
+1074 tolerância: 
+1075 quantidade exata: 
+1076 novos pares na folha: 
+1077 pares separados: 
+1078 pior que #
+1079 imposições por +
+1080  folhas líquidas (
+1081  folhas por imposição)
+1082 mesmo número de imposições, −
+1083 mesmo número de imposições, +
+1084  folhas líquidas — pior
+1085 imposições por −
+1086 uma imposição a menos
+1087 o menor N de peças com tolerância permitida sem violações
+1088 o menor N suficiente de peças com tolerância permitida
+1089 tolerância mínima para mais
+1090 tolerância mínima para menos
+1091 Busca:
+1092 Guia das colunas
+1093 Guia dos exemplos
+1094 Exemplos analisados
+1095 Condições
+1096 Pasta de trabalho de entrada não encontrada: 
+1097 dentro da tolerância: 
+1098 dentro da tolerância, mas acima de 
+1101 imposições, folhas líquidas 
+1102 tipos de imposição 
+1104 Fase B
+1105 mensagem informativa
+1106 “Sim”
+1107 “Não”
+1108 “Permitido”
+1109 “Proibido”
+1110 “Somente folha homogênea”
+1111 “Um elemento e sem relevo”
+1112 “Qualquer mistura”
+1113 “Combinado com peças sem baixo-relevo”
+1114 “Somente um elemento por faixa”
+1115 “Um elemento e peças sem hot stamping”
+1116 “Elementos de lâmina diferentes sem peças simples”
+1117 “Elementos de lâmina diferentes e peças simples”
+1118 “Leve”
+1119 “Médio”
+1120 “Pesado”
+1121 “Manual”
+1124 Relatório: 
+1125 Autoverificação: ERRO (
+1126 ) — consulte a planilha “Autoverificação”
+1127 Autoverificação OK (
+1128 Status: 
+1129  · autoverificação OK (
+1130 Concluído: 
+1131  imposições, líquidas 
+1132  folhas, status: 
+1133 , autoverificação: 
+1134 O modelo de entrada não passou na verificação: 
+1136 Guia de condições: 
+1137 Cache do solucionador limpo (arquivos: 
+1138  (inativo: 
+1139  — recomendado: “
+1140 ”. 
+1141 Definido pelo modo “
+1142 ” (
+1143 ). Para alterar, selecione “Manual”.
+1144 padrão 
+1145 por exemplo 
+1146  ou 
+1147  s por grupo de peças + refinamento 
+1148 De 
+1149  a 
+1150  segundos. Padrão 
+1151  s.
+1152  (não está na pasta de trabalho de entrada)
+1153 “Peças em estoque” = Não
+1154 Constante da máquina (somente settings.json → machine): máximo de faixas de hot stamping (insertos) = 
+1155 mínimo provado: 
+1158 Não foi possível verificar o compartilhamento de atualizações:\n\n
+1159 Não foi possível iniciar o instalador:\n\n
+1160 O componente do instalador não foi encontrado:\n
+1161 HS: 
+1166 UV: 
+1176 guia de condições
+1177 guia de formato e processamento
+1178 Gerado em 
+1179 linhas de exemplo
+1180 planilha “
+1181 cada linha demonstra
+1182 uma forma suportada de informar os dados
+1183 Este não é um pedido real
+1184 sintético
+1185 Tarefa
+1186 Converter planilhas de produção
+1187 A calculadora lê somente esta planilha
+1188 uma célula em branco significa
+1189 Uma peça por linha
+1190 deve ser único na pasta de trabalho
+1191 Quantidade
+1192 um número inteiro de unidades
+1193 registre isso no relatório de conversão
+1194 deixe em branco
+1195 A saída deve ser um .xlsx contendo VALORES
+1196 não deve haver erros
+1197 Todas as colunas são cobertas
+1198 linhas de exemplo: 
+1199 a calculadora ignora
+1200 Cada linha tem um nível
+1201 use este formato
+1202 aceito
+1203 a calculadora informa
+1204 a calculadora emite uma mensagem
+1205 excluído do cálculo
+1206 O modelo não contém linhas que a calculadora rejeitaria
+1207 avisos: 
+1208 mensagens informativas: 
+1209 Consulte as mensagens
+1210 mostra como a calculadora interpretou cada linha
+1211 O modelo não contém fórmulas
+1212 Dicionário de cores de lâmina
+1213 O modelo é independente das configurações de cálculo atuais
+1214 configurações padrão
+1215 O modelo contém exemplos VARIADOS, não um pedido real
+1216 isto é esperado
+1217 Requisitos da pasta de trabalho
+1218 arquivos temporários
+1219 linha de cabeçalhos
+1220 erro
+1221 Os cabeçalhos das colunas devem ser únicos
+1222 As colunas podem aparecer em qualquer ordem
+1223 Colunas obrigatórias
+1224 Opcional
+1225 Linhas totalmente em branco são ignoradas
+1226 A calculadora não modifica a pasta de trabalho de entrada
+1227 Regras de entrada de dados
+1228 Em branco significa
+1229 espaços extras e não separáveis são unificados
+1230 Maiúsculas e minúsculas e letras cirílicas/latinas de aparência idêntica
+1231 não tornam os nomes
+1232 diferentes
+1233 Frente / verso
+1234 antes do primeiro “+” fica a frente
+1235 tudo o que vem depois é o verso
+1236 Os valores de tolerância são SEMPRE porcentagens
+1237 Por coluna
+1238 Um nome vazio
+1239 aviso
+1240 Limite de clichês de hot stamping
+1241 NÃO aceita
+1242 Aceito com um aviso
+1243 Entradas ambíguas
+1244 a calculadora lerá
+1245 Mensagens da calculadora
+1246 Fluxo de trabalho
+1247 Salve uma pasta de trabalho .xlsx contendo valores
+1248 Linhas: 
+1249 Peça:
+1250 Tintas:
+1251 Hot stamping:
+1252 Vernizes:
+1258 {0} — o oposto
+1259 {0} (= padrão)
+1260 {0}: Sim
+1261 {0}: Não
+1262 ERRO: {0}
+1263 ERRO {0}
+1264 N compartilhado: grupo {0} — variante “quantidade exata”
+1265 Imposições alternativas: grupo {0}
+1266 O que impede a melhoria: grupo {0}
+1267 Custo da imposição: grupo {0}, {1}
+1268 {0} imposição
+1269 {0} imposições
+1270 Refinamento: etapa {0} (imposições {1})
+1271 Variantes: {0}/{1} (processos: {2})
+1272 Variantes: {0}/{1}
+1273 Pares e busca: {0}/{1} (processos: {2})
+1274 Pares e busca: {0}/{1}
+1276 Resultado: {0}
+1277 Método: {0}
+1278 Comparação: {0}
+1279 Erro: {0}
+1280 Relatório: {0}
+1281 Cancelado pelo usuário. Arquivos incompletos removidos: {0}
+1282 Status: {0} · autoverificação OK ({1}/{2}) · imposições: {3} (limite inferior {4}) · folhas líquidas: {5} · {6} s
+1283 Autoverificação: ERRO ({0}) — consulte a planilha “Autoverificação”
+1284 O resultado não passou na autoverificação: {0}
+1285 Imposições: {0} (limite inferior {1}; mínimo provado: {2}) · folhas líquidas: {3} · violações: {4}
+1286   {0}. #{1} {2} — {3} imposições, {4} folhas líquidas
+1287 Tempo: {0} · chamadas ao CP-SAT: {1}, limite de tempo atingido: {2}
+1288 {0} — {1} s ({2} %)
+1289 Atenção: {0} chamadas ao solucionador pararam no limite de tempo real e não no determinístico — esta parte do resultado pode diferir em outro computador (planilha “Tempo por etapa”). Para o CP-SAT, defina settings.json → solver → det_wall_cap_sec = 0; para o solucionador reserva PuLP/HiGHS/CBC (sem CP-SAT), aumente o limite de tempo do consultor.
+1290 Verificação da pasta de trabalho de entrada: {0}
+1291 Variante #{0} “{1}” aplicada: {2}
+1292 Arquivo: {0}. Selecione uma linha e clique em “Aplicar selecionado”.
+1293 Calculadora de imposição • Print Plan Solver {0}
+1294 Cache do solucionador limpo (arquivos: {0}).
+1295 selecionado: {0} (inativo: “Peças em estoque” = Não)
+1296 selecionado: {0}
+1297 Modelo de entrada: erro — {0}
+1298 Os parâmetros contêm um erro: {0}
+1299 Arquivo não encontrado: {0}
+1300 Arquivo de configurações: {0}
+1301 O settings.json está danificado ({0}) — as configurações padrão foram aplicadas. O arquivo não foi alterado.
+1302 O user_settings.json está danificado ({0}) — as configurações padrão foram aplicadas.
+1303 Minhas configurações (user_settings.json) contêm um erro: {0} — os padrões foram aplicados.
+1304 {0}–{1}, padrão {2}
+1305 De {0} a {1} segundos. Padrão {2} s.
+1306 Definido pelo modo “{0}” ({1}). Para alterar, selecione o modo “Manual”.
+1307 Núcleos do processador: {0} — recomendado: “{1}”. {2}
+1308 até cerca de {0} {1} por grupo de peças + refinamento {2}; variantes — até cerca de {3} por grupo em cada cenário
+1309 Constante da máquina (somente settings.json → machine): máximo de faixas de hot stamping (insertos) = {0}.
+1310 “{0}”: “{1}” não é possível com as configurações atuais — “{2}” selecionado.
+1311 “{0}” esmaecido: {1}.
+1312 “{0}” inativo: {1}.
+1313 Print Plan Solver {0}. O histórico completo de alterações está em CHANGELOG.md.
+1314 versão {0}
+1315 Modelo de entrada: {0}
+1316 Guia de condições: {0}
+1317 Linhas de exemplo: {0}; mensagens da calculadora sobre o modelo: erros {1}, avisos {2} (intencional — consulte a planilha “Guia dos exemplos”).
+1318 Pasta: {0}
+1319 #{0}: {1}
+1320 {0} (não está na pasta de trabalho de entrada)
+1321 Não preenchido: {0}
+1322 Modelo exato (OR-Tools CP-SAT) por grupo (heurística: {0} → {1} imposições)
+1323 Modelo exato ({0}) por grupo (heurística: {1} → {2} imposições)
+1324 {0} → heurística (somente reserva)
+1325 PuLP/HiGHS: não foi possível carregar o highspy: {0}
+1326 Imposições antes/depois: {0} → {1}; fora da tolerância: {2}; acima de N com tolerância: {3}; folhas líquidas: {4}
+1327 OK ({0}/{1})
+1328 VA 1: {0}; VA 2: {1}; UV: {2}
+1329 frente — {0}
+1330 verso — {0}
+1331 {0} — {1}
+1332 OR-Tools CP-SAT: {0} peças com tolerância a mais que o permitido — aumente “{1}” ou permita as misturas
+1333 o N compartilhado foi distribuído entre os grupos (não bastava para todos): grupo — {0}
+1334 limite inferior atingido ({0})
+1335 Para obter {0} em vez de {1}: opção A — somente excesso: {2}
+1336 Opção B — somente déficit: {0}. Tolerância específica da peça — colunas PartTolPlusPct / PartTolMinusPct, ou o modo “mínimo de imposições”.
+1337 Opção B — somente déficit: {0}
+1338 impossível mesmo com concessões de até {0} % da quantidade (provado)
+1339 impossível mesmo com concessões de até {0} % da quantidade (não estabelecido dentro do limite de tempo)
+1340 “{0}” = Permitido: +{1} pares no grupo, +{2} pares com outros grupos (consulte “Variantes de cálculo” e “Bloqueio de grupos”)
+1341 Menos que {0} é impossível: essa quantidade de peças do grupo é incompatível entre si, duas a duas (tintas, vernizes, hot stamping, relevo).
+1342 verso: {0}
+1343 {0} tintas no total > {1}
+1344 {0}: {1}
+1345 Removido pela chave: {0}
+1346 gr.{0}: {1}
+1347 com o mesmo número de imposições, sem violações e com no máximo +{0} % de folhas — não encontrado dentro do limite de tempo do consultor; grupos com violações de tolerância ou folha parcial não são considerados
+1348 sim: −{0} imposição
+1349 {0} imposições, folhas líquidas {1}
+1350 Dentro da tolerância, mas acima de {0} peças: impresso {1}, permitido {2}
+1351 Dentro da tolerância, mas acima de {0} peças
+1352 A quantidade está dentro da tolerância, mas mais peças que o permitido diferem da quantidade pedida ({0}) — aumente N ou permita as misturas
+1353 A lâmina foi informada no formato antigo “Foil” (cor e elemento em um único nome; linhas: {0})
+1354 Não há normas de acerto para {0} tintas — foi usado o grupo de {1} tintas
+1355 {0}: impresso {1}, permitido {2}
+1356 Peças: {0}, quantidade: {1} un., grupos compatíveis: {2}, imposições no mínimo: {3}
+1357 Erros: {0}, avisos: {1}. A pasta de trabalho pode ser calculada.
+1358 Erros: {0}, avisos: {1}. Corrija os erros da pasta de trabalho de entrada antes de calcular.
+1359 “Elementos de hot stamping a quente” = “{0}”: contém uma observação / data “{1}”
+1360 “Posições de clichê de hot stamping” = {0} → 0 após arredondar para baixo — sem limite
+1361 “Posições de clichê de hot stamping” = {0}, mas nenhuma lâmina foi indicada — o número é ignorado e não limita o posicionamento
+1362 “Cor da lâmina” = “{0}”: cor não reconhecida
+1363 “Cor da lâmina” = “{0}”: parece “{1}”, mas tem palavras extras “{2}” — aceito como material separado (rolo de lâmina) “{3}”
+1364 “Cor da lâmina” = “{0}”: parece “{1}”, mas tem palavras extras “{2}”
+1365 Mais de um “+” nas tintas / vernizes (linhas: {0})
+1366 Elementos de hot stamping a quente: nomes idênticos com grafias diferentes mesclados: {0}
+1367 Cor da lâmina (como no arquivo): nomes idênticos com grafias diferentes mesclados: {0}
+1368 Relevo: nomes idênticos com grafias diferentes mesclados: {0}
+1369 Tintas idênticas com grafias diferentes mescladas: {0}
+1370 {0}: nomes idênticos com grafias diferentes mesclados: {1}
+1371 Deixe só a cor na coluna; o padrão / clichê vai em “Elementos de hot stamping a quente”. Caso contrário, é um material separado “{0}”
+1372 {0}: “{1}” não parece um nome de verniz
+1373 Tintas separadas por vírgulas — lidas como tintas separadas (linhas: {0})
+1374 Lâmina “{0}”: material não reconhecido — aceito como material separado “{1}”
+1375 Lâmina “{0}”: o nome contém uma observação / data “{1}”
+1376 Pasta de trabalho de entrada não encontrada: {0}
+1377 imposições {0}, folhas líquidas {1}, excesso {2} un.
+1378 pior que #{0}
+1379 tolerância: {0}
+1380 quantidade exata: {0}
+1381 novos pares em uma folha: {0}
+1382 pares separados: {0}
+1383 −{0} imposições por +{1} folhas líquidas ({2} folhas por imposição)
+1384 +{0} imposições por −{1} folhas líquidas
+1385 mesmo número de imposições, −{0} folhas líquidas
+1386 mesmo número de imposições, +{0} folhas líquidas — pior
+1387 ★ redução de imposições mais vantajosa: {0}
+1388 Relevo na folha: {0}
+1389 Elementos de hot stamping em uma faixa: {0}
+1390 Baixo-relevo na folha: {0}
+1391 Tolerância para mais {0} %
+1392 Tolerância para menos {0} %
+1393 Mínimo de folhas por imposição {0}
+1394 Tolerância para {0} peças
+1395 Uma peça em no máximo {0} imposições
+1396 Mistura de CMYK e Pantone permitida + tolerância para mais {0} %
+1397 Mistura de CMYK e Pantone permitida + tolerância para {0} peças
+1398 Par: {0} + {1}
+1399 Busca: tolerância mínima para mais {0}
+1400 Busca: tolerância mínima para menos {0}
+1401 {0} = {1} (atualmente {2})
+1402 valores verificados: {0}
+1403 status: não estabelecido — não encontrado dentro de {0} no limite de tempo curto
+1404 Conselho do grupo {0}, opção {1}: {2}
+1405 #{0} excesso {1} %
+1406 #{0} déficit {1} %
+1407 Não são configurações do programa: {0}
+1408 parcial: {0}
+1409 mínimo {0}
+1410 entrada {0}, resumo {1}
+1411 Cada peça dentro da tolerância (+{0} % / −{1} %, tolerâncias específicas das peças)
+1412 Cada peça dentro da tolerância (+{0} % / −{1} %)
+1413 Tintas em cada face ≤ {0} e “Número de tintas” = a face maior
+1414 Esquema: um material de lâmina por faixa{0}; limite de faixas de hot stamping
+1415 status {0}
+1416 grupos {0} / {1}
+1417 {0} duplicatas
+1418 Peças com quantidade ≠ pedida ≤ N ({0}); “Dentro da tolerância” em “Resumo das peças” = contagem independente
+1419 com tolerância: {0}, permitido: {1}, “Dentro da tolerância”: {2}
+1420 páginas {0}, imposições {1}
+1421 conselhos verificados: {0}
+1422 grade {0} col., legenda a partir de {1}
+1423 “Regras”: geometria da folha = parâmetros de execução ({0} × {1} = {2})
+1424 Cada peça em no máximo “Máximo de tipos de imposição por peça” ({0}) imposições; colunas de “Resumo das peças” = contagem independente
+1425 máximo: {0}
+1426 elementos com clichês insuficientes: {0}
+1427 Grupo {0} ({1} peças)
+1428 Grupo {0} ({1} peças) — “quantidade exata” (N compartilhado)
+1429 imposições: {0}
+1430 etapas aceitas: {0}
+1431 grupo {0}: núcleo de inviabilidade, cálculos {1}, no núcleo {2}
+1432 grupo {0}: {1}
+1433 processos: {0}
+1434 cenários recalculados: {0}
+1435 idênticos nos parâmetros (resultado tirado do primeiro): {0}
+1436 tempo total dos processos de trabalho {0} s

@@ -1,0 +1,723 @@
+263 Calculator sa pagpaplano ng print\nBersyon 3.8.0
+276 Kasalukuyang resulta
+277 Pangunahing resulta
+278 Mga variant: parallel na proseso (0 = awtomatiko)
+279 Mga variant: pinakamaraming pares ng switch
+280 Mga alternatibong layout bawat grupo
+281 Mga alternatibo: pinakamaraming karagdagang sheet, %
+282 Mga variant ng kalkulasyon: limitasyon sa oras bawat grupo, s
+283 “Ano ang humahadlang?”: limitasyon sa oras bawat pagsusuri, s
+284 Pool ng mga layout at modelo ng pangunahing pagpili
+285 Pagsusuring “Ano ang humahadlang?”
+286 Mga CPU core:
+288 Mula 1 hanggang 7
+289 Ilagay ang mga halaga ng oras sa segundo
+290 Halimbawa
+297 Hindi available
+298 Ang lane ay isang column
+305 Hindi nahanap ang file:
+313 I-save ang settings.json
+315 Nabasa ng calculator
+322 Ilapat ang mga setting ng alternatibo
+323 File:
+327 Dalawang file ang nagawa:\n
+328 \nFolder:
+332 ay hindi posible sa kasalukuyang mga setting —
+333 napili:
+335 hanggang humigit-kumulang
+336 bawat grupo ng bahagi + pagpino
+337 ; mga variant — hanggang humigit-kumulang
+338 bawat grupo sa bawat senaryo
+339 Mga uri ng layout:
+340 (pinakamababang hangganan
+341 ; napatunayang pinakamababa:
+342 ) · netong sheet:
+343 · mga paglabag:
+344 layout,
+348 s (
+350 · mga tawag sa CP-SAT:
+351 , naabot ang limitasyon sa oras:
+353 Walang nakitang problema
+354 Hindi nahanap
+358 HINDI KUMPLETO
+367 Mga layout ng sheet: nananatiling nakapirmi ang mga posisyon ng bahagi sa buong print run. # = numero ng bahagi (tingnan ang alamat sa kanan).
+368 Foil: — hot foil stamping (punô — kulay ng foil, ang susi ay nasa header ng bawat sheet at sa alamat; puti — walang foil, lila — hindi nakilala ang kulay). Emb.: — emboss (die). WB 1: / WB 2: — water-based na barnis para sa una / ikalawang pasada sa harap. UV: — UV na barnis sa harap. Asul na hangganan: makapal na tuloy-tuloy — UV sa harap, putol-putol — UV sa likod lamang, doble — UV sa magkabilang panig. CMYK: — mga process color ng bahagi (ang nawawalang titik ay nangangahulugang walang ganoong kulay). P: — Pantone. LIKOD: — mga kulay sa likod; LIKOD WB 1: / LIKOD WB 2: / LIKOD UV: — mga barnis sa likod. Ipinapakita rin sa header ng sheet ang mga barnis sa magkabilang panig.
+369 Bersyon ng aplikasyon
+370 Bilang ng mga uri ng layout
+371 Paraan ng kalkulasyon
+372 Mga available na solver
+373 Mga hindi available na solver
+374 Mga CPU core
+375 Maaaring ulitin na resulta (deterministic na mode)
+376 Mga CP-SAT worker
+377 Mga grupong nagsimula mula sa cache
+378 Mga bersyon ng solver
+379 Paghahambing sa pagitan ng mga PC
+380 Mga layout sa pool (lahat ng grupo)
+381 Mga grupo ng bahagi na magkatugma
+382 Garantisadong pinakamababang hangganan ng mga uri ng layout
+383 Agwat sa pinakamababang hangganan, mga layout
+384 Napatunayan ang pandaigdigang pinakamababang bilang ng layout
+385 Bilang ng layout ayon sa heuristic
+386 Bilang ng mga paglabag
+387 Mga bahaging iba ang naka-print na dami sa order (loob ng toleransiya)
+388 Pinakamaraming bahaging maaaring magkaiba (N)
+389 Pinakamaraming layout para sa isang bahagi (aktwal)
+390 Mga bahaging may sobrang inilipat sa stock
+391 Sobra sa stock, piraso
+392 Mga bahagyang layout (may walang lamang posisyon)
+393 Kabuuang walang lamang posisyon
+394 Kabuuang foil die na bibilhin
+395 Kabuuang sobra, piraso
+396 Kabuuang kulang, piraso
+397 Muling pamamahagi ng dami pagkatapos ng pagsasama
+398 Mga naprosesong bahagi
+399 Checksum ng input na workbook (SHA-256)
+400 Oras ng kalkulasyon, segundo
+401 Oryentasyon
+402 Code:mga posisyon
+403 Bagong numero ng item:mga posisyon
+404 Bilang ng tinta
+406 Mga barnis
+407 Water-based na barnis, unang pasada: mga bahagi
+408 Water-based na barnis, ikalawang pasada: mga bahagi
+409 UV na barnis: mga posisyon
+410 UV na barnis: mga uri
+411 UV na barnis: mga bahagi
+412 Foil: mga posisyon
+413 Foil: mga materyal
+414 Foil: mga uri
+415 Foil: mga bahagi
+416 Mga lane ng foil
+417 Emboss: mga posisyon
+418 Emboss: mga uri
+419 Emboss: mga bahagi
+420 Likod: mga posisyon
+421 Likod: mga bahagi
+422 Deboss: mga posisyon
+423 Deboss: mga bahagi
+425 Pinakamababa sa loob ng toleransiya, piraso
+426 Pinakamataas sa loob ng toleransiya, piraso
+427 Pagkakaiba, piraso
+428 Pagkakaiba, %
+429 Toleransiya ng bahagi, %
+430 Mga layout na naglalaman ng bahagi
+431 Sa mga layout
+432 Mga foil die (input)
+433 Pinakamaraming posisyon sa isang layout
+434 Mga die na bibilhin
+435 Grupo
+436 Dami, piraso
+437 Mga bahagi (#)
+438 Mga layout (heuristic)
+439 Mga layout (resulta)
+440 Pinakamababang hangganan (garantisado)
+441 Pinakamababa ng grupo (eksaktong modelo)
+442 Napatunayang pinakamababa
+443 Reserba sa itaas ng pinakamababang hangganan, mga layout
+444 Paliwanag sa pinakamababang hangganan
+445 Mga layout sa pool
+446 Katayuan ng kalkulasyon
+447 Ang maaaring mag-alis ng isang layout (tagapayo)
+448 CP-SAT Phase B: layunin
+449 CP-SAT Phase B: pinakamababang hangganan
+450 CP-SAT Phase B: agwat
+451 Grupo A
+452 Grupo B
+453 Mga bahagi A
+454 Mga bahagi B
+455 Mga pares ng bahagi
+456 Salik na humaharang (pares: panuntunan)
+457 Mga setting na maaaring mag-alis ng hadlang
+458 Konklusyon
+459 Sobra, piraso
+460 Pagkakaiba mula sa pangunahin, mga sheet
+461 Mga sheet bawat inalis na layout
+462 Mga layout ayon sa grupo
+463 Pareto (sa mga nahanap)
+464 Katayuan (v3.3.0)
+465 Alternatibo
+466 Kumpara sa pangunahin
+467 Mga layout sa grupo
+468 Bahagi / panuntunan
+469 Walang limitasyon sa toleransiya sa sobra (stock)
+470 Kung wala ang bahaging ito
+471 Dahilan / iminumungkahing pagbabago
+472 Sukatan
+473 Halaga
+474 Panuntunan
+476 Paglalarawan
+477 Mga parametro ng pagpapatakbo (panloob na susi)
+478 Yugto
+479 Simula, s
+480 Tagal, s
+481 Oras ng CPU, s
+482 CPU / tagal
+483 Mga tawag sa CP-SAT
+484 Mga tawag sa PuLP (HiGHS / CBC)
+485 Naabot ang limitasyon sa oras
+486 Napatunayan ang optimum
+487 CP-SAT: deterministic na oras
+488 CP-SAT: aktwal na oras, s
+489 Segundo bawat yunit ng deterministic na oras
+490 Na-trigger ang proteksyon sa aktwal na oras
+491 Bilang
+492 Tala
+493 Binago
+495 Pagkakaiba mula sa pangunahing resulta
+496 Ano ang nagbago
+497 Mga uri ng layout ↔ netong sheet (berde = pinakamahusay, Pareto)
+498 Pinakamahusay (Pareto)
+499 Iba pa
+500 Mga uri ng layout ↔ netong sheet
+501 Sheet na “Mga hadlang”
+502 Stock
+503 Sa loob ng toleransiya
+504 Kulang na lampas sa toleransiya
+505 Sobra na lampas sa toleransiya
+506 Hindi nailagay (tingnan ang “Mga problema”)
+507 walang limitasyon
+508 Walang mga pamantayan sa paghahanda ng makina para sa
+509 tinta; ginamit ang grupong
+511 (indibidwal)
+512 · stock: walang limitasyong sobra
+515 · BAHAGYA: mga walang lamang posisyon
+516 , pagpapakain sa mga column ↓
+517 , pagpapakain sa mga hilera →
+518 nananatiling nakapirmi ang mga posisyon sa buong print run
+519 Panuntunan:
+836 (pinapayagan ang magkakaibang elemento at mga bahaging walang foil)
+837 (magkakaibang elemento, walang mga bahaging walang foil)
+838 at isang elemento ng foil (pinapayagan ang mga bahaging walang foil)
+839 at isang elemento ng foil na walang mga bahaging walang foil
+841 1 Pagbasa ng input at mga pamantayan
+842 10 Resulta sa Excel
+843 11 PDF ng mga iskema
+844 12 Sariling pagsusuri V01–V54
+845 2 Heuristic
+846 3 Eksaktong modelo ayon sa grupo
+847 4 Tagapayo na “ano ang nag-aalis ng layout”
+848 5 Pagharang sa mga grupo
+849 6 Gastos ng layout
+850 7 Mga alternatibong layout
+851 8 Ano ang humahadlang sa pagpapabuti
+852 9 Mga variant ng kalkulasyon
+853 CMYK at Pantone
+854 CP-SAT: pinakamababang layout, pagkatapos ay mga sheet
+855 Deboss at wala
+856 OR-Tools CP-SAT: napatunayang pandaigdigang pinakamababa
+857 May PDF ng iskema, bilang ng pahina = bilang ng layout
+858 “Mga alternatibong layout” (buong pagsusuri v3.3.0): puno ang bawat layout; tinta, barnis, CMYK/Pantone, emboss, Debossing, pagkakatugma, mga die, mga lane ng foil; limitasyon ng layout bawat bahagi; saklaw ang lahat ng bahagi ng grupo; toleransiya at pinagsasaluhang N; mga sheet kasama ang paghahanda ng makina nang hindi hihigit sa +% ng pangunahing resulta
+859 “Mga die na bibilhin” = pinakamaraming posisyon sa isang layout − mga input na die; kung walang bibilhin — 0
+860 “Mga posisyon ng foil die”: hindi lalampas dito ang mga posisyon ng bahagi sa isang layout
+861 Mayroong “Reserba ng mga uri”
+862 “Reserba ng mga uri”: kabuuan ng mga layout = resulta; hangganan ≤ mga layout; kabuuan ng mga hangganan = “Pagsusuri”; mga grupo = independiyenteng bilang
+863 “Mga uri ng sheet”: Code at Bagong numero ng item — parehong mga bahagi, pagkakasunod-sunod, at mga posisyon gaya ng sa “Mga bahagi sa sheet”; bawat isa sa bagong linya
+864 “Mga uri ng sheet”: parehong pasada ng water-based na barnis / UV na barnis / Foil / Emboss — mga posisyon sa sheet; “Mga barnis” — ayon sa panig; “…: mga bahagi” — “#Blg:mga posisyon” ng bawat bahagi
+865 “Gastos ng layout”: “Pareto = oo” para lamang sa mga hilerang hindi natatalo; ang hilera ng pangunahing resulta = ang resulta
+866 Mga toleransiyang partikular sa bahagi: “Toleransiya ng bahagi, %” = mga halaga ng input
+867 Impormasyon
+868 Impormasyon — walang kailangang gawin
+869 Impormasyon — hindi nagpapaiba sa barnis o foil ang laki ng titik, labis na espasyo, at magkakamukhang titik na Cyrillic/Latin
+870 Impormasyon: 0 o walang laman = walang limitasyon ang bilang ng mga posisyon ng bahagi sa isang sheet
+871 Impormasyon: kinalkula gaya sa 3.6.7. Inirerekomenda ang mga column na “Kulay ng foil” at “Mga elemento ng hot foil stamping” (conversion: tools/convert_foil_columns.py)
+872 Impormasyon; maglagay ng dami kung kailangan ang bahagi
+873 Walang nakitang ibang layout
+876 Walang mga pamantayan sa paghahanda ng makina
+877 Walang eksaktong modelo (heuristic lamang)
+878 Water-based na barnis, unang pasada (likod)
+879 Water-based na barnis sa ikalawang pasada at wala
+880 Water-based na barnis, ikalawang pasada (likod)
+881 Mga variant: “Pagkakaiba sa netong sheet” = net − net ng pangunahing resulta; “pinakamahusay (Pareto)” = hindi natatalo; ang konklusyon ay ayon sa netong sheet
+882 Mga variant: ang “mga default na setting” ay kinakalkula sa parehong paraan gaya ng pangunahing resulta
+883 Mga variant: paraan ng default na hilera
+884 Mga variant: ang unang hilera = pangunahing resulta
+885 Mga variant: pagkakaiba sa netong sheet, Pareto, konklusyon
+886 Walang nakitang mga variant na walang paglabag na mas mahusay kaysa sa pangunahing resulta.
+888 Hindi nagbago ang input na workbook (SHA-256 bago = pagkatapos)
+889 Wastong kinakalkula ang pagkakaiba at % na pagkakaiba
+890 Isang bahagi sa anumang bilang ng mga layout
+891 Ang bahaging nailagay sa sheet ay walang mensaheng “hindi mailalagay”; ang elemento ng foil na hindi napupunan ng mga die nito ang isang lane ay mailalagay lamang kapag bumili ng die o gumamit ng bahagyang sheet (ang lane ay naglalaman lamang nito at ng mga walang lamang posisyon)
+892 Mga bahaging nasa stock: ang mga napiling bahagi lamang ang walang limitasyon sa sobra; hindi binibilang sa N ang sobra; katayuang “Stock”
+893 Mga bahaging may harap at likod kasama ng mga bahaging sa harap lamang
+894 Mga bahaging may at walang likod na bahagi — ayon sa switch
+895 Hindi kailanman nagbabahagi ng sheet ang mga bahaging nasa magkaibang grupo ng pagkakatugma
+896 Ang bago ang unang “+” ay ang harap, ang lahat ng pagkatapos nito ay ang likod. Suriin ang sheet na “Mga bahagi”
+897 Magdagdag ng keyword sa settings.json → foil_materials o itama ang kulay (pilak / ginto …)
+898 Magdagdag ng keyword sa settings.json → foil_materials o itama ang pangalan (pilak / ginto …)
+899 Toleransiya ng bahagi sa sobrang print, %
+900 Toleransiya ng bahagi sa kulang na print, %
+901 Pagpino sa 2–3 layout
+902 Walang kailangang gawin; kung may foil ang bahagi, punan ang “Kulay ng foil”
+903 Heuristic (naka-disable o hindi naka-install ang mga eksaktong solver)
+904 Mga elemento ng foil sa isang lane
+905 Walang bahaging may 0 piraso (maliban sa independiyenteng nakumpirmang “hindi mailalagay” na may dahilan sa “Mga problema”)
+906 May mga pamantayan sa paghahanda ng makina
+907 Para ilapat ang mga setting ng isang variant, gamitin ang “Ilapat ang variant…”.
+908 Calculator ng layout
+909 Bawat layout: mga posisyon ng bahagi + walang laman = mga posisyon ng sheet; may walang laman lamang kung pinapayagan ang bahagyang sheet
+910 Walang mga column o hilerang “Paghahanda ng makina” / “Mga sheet na ilalabas” sa resulta; walang nakatagong column
+911 Kulay ng foil (ayon sa file)
+912 Pinakamaraming posisyon sa isang sheet (foil)
+913 Matrix ng distribusyon = mga posisyon × mga sheet
+914 Halo ng CMYK at Pantone
+915 Mga bahaging may foil at walang foil sa isang sheet
+916 Mga bahaging may at walang water-based na barnis sa ikalawang pasada
+917 Na-print = kabuuan sa lahat ng layout
+918 Pinakamahuhusay na variant na walang paglabag (sheet na “Mga variant ng kalkulasyon”):
+925 Kulang, piraso
+926 Walang dalawang magkaparehong layout (pagsasamahin sana ang mga ito)
+927 Walang mga bahagi
+928 Walang bahaging may dami na mas malaki sa zero
+929 Walang file ng mga pamantayan
+930 Napili
+931 Ang magkaparehong elemento na magkaiba ang tala ay binibilang na magkaibang die — alisin ang tala kung iisang die lamang ito
+932 Pagtataya gamit ang kasalukuyang mga setting; malalaman ang eksaktong pinakamababa pagkatapos ng kalkulasyon
+933 Mga pares ng switch at paghahanap ng N / toleransiya
+934 Suriin ang halaga — maaaring tala ito at hindi barnis (hindi magbabahagi ng sheet ang mga bahaging magkaiba ang “barnis”)
+935 Suriin ang bilang ng tinta sa sheet na “Mga bahagi”; ang karaniwang panghati ay “;”
+936 Ibigay ang parehong file sa AI: ipinapakita ng template ang format, ipinapaliwanag ng gabay ang mga kondisyon.
+937 Tagapayo: inaalis ng inilapat na payo ang isang layout
+938 Tagapayo: tunay na inaalis ng inilapat na payo ang isang layout
+939 Mga paglabag sa toleransiya
+940 Paghahanap: pinakamababang N ng mga bahaging may toleransiya na walang paglabag
+941 Paghahanap: pinakamaliit na sapat na N ng mga bahaging may toleransiya
+942 Mga panuntunan para sa una at ikalawang pasada ng water-based na barnis sa bawat panig
+943 Panuntunan sa CMYK / Pantone (magkahiwalay ang harap at likod)
+944 Panuntunan para sa magkakaibang materyal ng foil
+945 Panuntunan: mga bahaging may foil at walang foil sa isang sheet
+946 Nilaktawan: dami = 0
+947 Pool ng mga layout: pangunahing modelo
+948 Pool ng mga layout: pangongolekta
+949 Mga kabuuan ng “Pagsusuri” = kabuuan sa lahat ng layout
+950 Buod
+952 Pagkakaiba sa netong sheet
+953 Magkakaibang materyal ng foil
+954 Walang iisang bahagi o panuntunan na makapag-aalis ng isang layout
+955 Mga default na setting (parehong paraan, maikling limitasyon sa oras)
+956 Tugma ang katayuan sa mga paglabag
+957 Dalawang file ang nagawa:
+958 May iskema para sa bawat layout
+959 Iskema: bilang ng tinta sa header = “Mga uri ng sheet”
+960 Iskema: ang mga label na Foil / Emb. / Deb. / WB 1 / WB 2 / UV / CMYK / P / Likod ay tugma sa bahagi (harap at likod)
+961 Iskema: isang materyal ng foil bawat lane; limitasyon ng lane ng foil
+962 Iskema: lahat ng cell, mga numero ng bahagi = mga posisyon ng layout
+963 Mga iskema (Excel) na walang “ilabas … sheet”; netong sheet lamang ang ipinapakita ng mga header ng iskema
+964 Mga iskema: ang Code, Bagong numero ng item, at “Foil (kulay)” sa alamat = input na workbook
+965 Mga iskema: nasa kanan ng grid ang alamat pagkatapos ng isang walang lamang column at hindi nito natatakpan ang iskema
+966 Mga senaryong may isang parametro
+967 Oo — sa pangkalahatan
+968 Ginagamit sa buong resulta ang terminong “Netong sheet” (wala na ang lumang termino)
+969 Mga layout ↔ netong sheet (berde — pinakamahusay, Pareto)
+970 Dami = 0 — lalaktawan ang hilera
+971 Dami ng bawat layout ≥ pinakamababa
+972 UV at walang UV
+973 UV na barnis (likod)
+974 UV na barnis: hindi hihigit sa isang uri bawat panig; panuntunan sa paghahalo
+975 UV na barnis: ang mga posisyon sa “Mga uri ng sheet” = mga posisyon ng mga bahaging UV
+976 Pansin
+977 Nasa buod ang lahat ng bahagi ng input, tugma ang mga dami
+978 Naroon ang lahat ng sheet ng resulta
+979 Pinapayagan ang lahat ng halo
+980 Ipinagbabawal ang lahat ng halo
+981 Ang file na .variants.json (button na “Ilapat ang variant”) = ang sheet na “Mga variant ng kalkulasyon”
+982 Ang file na .variants.json = ang sheet na “Mga variant ng kalkulasyon”
+983 Mga tinta (likod)
+984 Mga tinta (harap)
+985 Foil (elemento ng die)
+986 Foil at emboss: ang mga posisyon sa “Mga uri ng sheet” = mga bahagi
+987 Hindi mailalapat ang variant na ito bilang mga setting ng programa
+988 Gastos ng layout (mga layout ↔ mga sheet)
+989 Bahagya sa pamamagitan ng switch; ang natitirang pares ay hinaharangan ng tinta / barnis (mga nakapirming panuntunan)
+990 Ano ang gagawin
+991 Kung pareho ang kulay, kulay lamang ang itira sa column at ilipat ang pattern / die sa “Mga elemento ng hot foil stamping”; kung ibang foil ito (finish, brand), idagdag sa settings.json → foil_materials
+993 walang pagbabago
+994 walang paglabag
+996 asul-abo
+999 lilac
+1004 naka-disable ang mga variant
+1005 naka-disable
+1006 mas masama sa lahat ng sukatan
+1007 para sa −1 layout
+1008 heuristic (panghalili lamang)
+1010 pagbili ng die: hindi
+1011 pagbili ng die: oo
+1012 kapareho ng kasalukuyang mga setting
+1014 may at walang likod na bahagi
+1015 hindi nakilala ang kulay
+1016 emboss at walang emboss
+1018 mas mahusay sa lahat ng sukatan
+1019 maputlang asul
+1020 lemon
+1022 napatunayang pinakamababang bilang ng sheet
+1023 pinakamahusay na nahanap sa loob ng limitasyon sa oras (hindi napatunayan)
+1024 pinakamahusay (Pareto)
+1025 walang epekto sa order na ito: walang pares ng bahagi na nagbabago ang pagkakatugma
+1026 hindi natiyak (limitasyon sa oras)
+1027 hindi natiyak — dagdagan ang limitasyon ng “Ano ang humahadlang sa pagpapabuti” at muling kalkulahin
+1028 hindi nakatutulong (napatunayan)
+1029 hindi hadlang: may planong mas kaunti ng 1 layout kahit walang konsesyon
+1030 hindi muling kinalkula
+1031 walang mga halagang susuriin
+1032 mga bahaging hindi magkatugma
+1033 hindi (napatunayan)
+1034 hindi (maaaring mas kaunti)
+1035 garantisado lamang ang magkaparehong resulta kapag pareho ang input na workbook, file ng mga setting, bersyon ng solver, at “Cache ng solver” = Hindi (o nabura ang cache) sa dalawang PC
+1036 kahel-kayumanggi
+1037 pangunahing resulta
+1040 mga lane ng foil
+1041 paghahanap na walang resulta
+1042 panuntunan
+1043 nag-aalis ng 1 layout
+1045 parehong layout
+1046 magkakaibang Debossing
+1047 magkakaibang UV na barnis
+1048 magkakaibang emboss na die
+1049 magkakaibang water-based na barnis
+1050 magkakaibang water-based na barnis sa ikalawang pasada
+1051 magkakaibang materyal ng foil
+1052 mapusyaw na rosas
+1053 mapusyaw na abo
+1054 katamtamang abo
+1056 lumang format ng hiwalay na pasada na may karaniwang water-based na barnis
+1057 katayuan: nahanap sa loob ng limitasyon — hindi umubra ang mas maliit na halaga sa maikling limitasyon sa oras, ngunit hindi napatunayang imposible
+1059 madilim na abo
+1060 foil at walang foil
+1062 HINDI nito pinatutunayan na kulang ang ganoong toleransiya (dagdagan ang limitasyon ng mga variant)
+1064 mga paglabag sa toleransiya — huwag ilapat nang walang konsesyon
+1065 kapasidad ng sheet
+1067 toleransiyang partikular sa bahagi — mga column na PartTolPlusPct / PartTolMinusPct sa input na workbook
+1068 walang sheet
+1069 hindi parametro ng aplikasyon
+1070 walang mga halagang ilalapat
+1071 itinatakda ang toleransiyang partikular sa bahagi sa mga input na column na PartTolPlusPct / PartTolMinusPct
+1072 pangunahing plano
+1073 walang pagbabago
+1074 toleransiya:
+1075 eksaktong dami:
+1076 mga bagong pares sa sheet:
+1077 mga nahating pares:
+1078 mas masama kaysa #
+1079 mga layout para sa +
+1080 netong sheet (
+1081 sheet bawat layout)
+1082 parehong bilang ng layout, −
+1083 parehong bilang ng layout, +
+1084 netong sheet — mas masama
+1085 mga layout para sa −
+1086 isang layout na mas kaunti
+1087 pinakamaliit na N ng mga bahaging pinapayagang magkaroon ng toleransiya na walang paglabag
+1088 pinakamaliit na sapat na N ng mga bahaging pinapayagang magkaroon ng toleransiya
+1089 pinakamababang toleransiya sa sobrang print
+1090 pinakamababang toleransiya sa kulang na print
+1091 Paghahanap:
+1092 Gabay sa mga column
+1093 Gabay sa mga halimbawa
+1094 Mga nabasang halimbawa
+1095 Mga kondisyon
+1096 Hindi nahanap ang input na workbook:
+1097 sa loob ng toleransiya:
+1098 sa loob ng toleransiya, ngunit lampas sa
+1101 mga layout, netong sheet
+1102 mga uri ng layout
+1104 Phase B
+1105 mensaheng impormasyon
+1106 "Oo"
+1107 "Hindi"
+1108 "Pinapayagan"
+1109 "Ipinagbabawal"
+1110 "Homogeneous na sheet lamang"
+1111 "Isang elemento na walang emboss"
+1112 "Anumang halo"
+1113 "Maaaring isama sa mga bahaging walang Debossing"
+1114 "Isang elemento lamang bawat lane"
+1115 "Isang elemento at mga bahaging walang foil"
+1116 "Magkakaibang elemento ng foil na walang karaniwang bahagi"
+1117 "Magkakaibang elemento ng foil at karaniwang bahagi"
+1118 "Magaan"
+1119 "Katamtaman"
+1120 "Mabigat"
+1121 "Manwal"
+1124 Ulat:
+1125 Sariling pagsusuri: ERROR (
+1126 ) — tingnan ang sheet na “Sariling pagsusuri”
+1127 Sariling pagsusuri OK (
+1128 Katayuan:
+1129 · sariling pagsusuri OK (
+1130 Tapos na:
+1131 layout, bilang ng netong sheet:
+1132 sheet, katayuan:
+1133 , sariling pagsusuri:
+1134 Pumalya ang template ng input:
+1136 Gabay sa mga kondisyon:
+1137 Na-clear ang cache ng solver (mga file:
+1138 (hindi aktibo:
+1139 — inirerekomenda: “
+1141 Itinakda ng mode na “
+1143 ). Para baguhin ito, piliin ang “Manwal”.
+1144 default
+1145 halimbawa
+1147 s bawat grupo ng bahagi + pagpino
+1148 Mula
+1150 segundo. Default
+1152 (wala sa input na workbook)
+1153 “Mga bahaging nasa stock” = Hindi
+1154 Konstante ng makina (settings.json → machine): pinakamaraming lane ng foil (insert) =
+1155 napatunayang pinakamababa:
+1158 Hindi masuri ang shared na folder ng update:\n\n
+1159 Hindi mapatakbo ang installer:\n\n
+1160 Hindi nahanap ang bahagi ng installer:\n
+1161 Foil:
+1166 UV:
+1176 gabay sa mga kondisyon
+1177 gabay sa format at pagproseso
+1178 Nabuo noong
+1179 mga halimbawang hilera
+1180 sheet na “
+1181 ipinapakita ng bawat hilera
+1182 isang sinusuportahang paraan ng paglalagay
+1183 Hindi ito totoong order
+1184 sintetiko
+1185 Gawain
+1186 I-convert ang mga spreadsheet ng produksyon
+1187 Ang sheet na ito lamang ang binabasa ng calculator
+1188 ang walang lamang cell ay nangangahulugang
+1189 Isang bahagi bawat hilera
+1190 dapat natatangi sa workbook
+1191 Dami
+1192 buong bilang ng piraso
+1193 itala ito sa ulat ng conversion
+1194 iwanang walang laman
+1195 Dapat na .xlsx ang output na naglalaman ng mga HALAGA
+1196 hindi dapat may mga error
+1197 Saklaw ang bawat column
+1198 mga halimbawang hilera:
+1199 nilalaktawan ng calculator
+1200 May antas ang bawat hilera
+1201 gamitin ang format na ito
+1202 tinatanggap
+1203 iniuulat ng calculator
+1204 naglalabas ng mensahe ang calculator
+1205 hindi kasama sa kalkulasyon
+1206 Walang laman ang template na mga hilerang tatanggihan ng calculator
+1207 mga babala:
+1208 mga mensaheng impormasyon:
+1209 Tingnan ang mga mensahe
+1210 ipinapakita kung paano binasa ng calculator ang bawat hilera
+1211 Walang mga formula ang template
+1212 Diksiyonaryo ng kulay ng foil
+1213 Hindi nakadepende ang template sa kasalukuyang mga setting ng kalkulasyon
+1214 mga default na setting
+1215 Naglalaman ang template ng IBA'T IBANG halimbawa, hindi totoong order
+1216 inaasahan ito
+1217 Mga kinakailangan sa workbook
+1218 mga pansamantalang file
+1219 hilera ng header
+1220 error
+1221 Dapat natatangi ang mga header ng column
+1222 Maaaring nasa anumang pagkakasunod-sunod ang mga column
+1223 Mga kinakailangang column
+1224 Opsyonal
+1225 Nilalaktawan ang mga hilerang ganap na walang laman
+1226 Hindi binabago ng calculator ang input na workbook
+1227 Mga panuntunan sa pagpasok ng data
+1228 Ang walang laman ay nangangahulugang
+1229 pinagsasama ang labis na espasyo at non-breaking na espasyo
+1230 Laki ng titik at magkakamukhang titik na Cyrillic/Latin
+1231 ay hindi nagpapaiba sa mga pangalan
+1232 magkaiba
+1233 Harap / likod
+1234 ang bago ang unang “+” ay ang harap
+1235 ang lahat ng pagkatapos nito ay ang likod
+1236 Palaging porsiyento ang mga halaga ng toleransiya
+1237 Ayon sa column
+1238 Walang lamang pangalan
+1239 babala
+1240 Limitasyon ng foil die
+1241 HINDI tumatanggap ng
+1242 Tinatanggap na may babala
+1243 Malalabong entry
+1244 babasahin ng calculator
+1245 Mga mensahe ng calculator
+1246 Daloy ng trabaho
+1247 I-save bilang .xlsx na workbook na naglalaman ng mga halaga
+1248 Mga hilera:
+1249 Bahagi:
+1250 Mga tinta:
+1251 Foil:
+1252 Mga barnis:
+1258 {0} — kabaligtaran
+1259 {0} (= default)
+1260 {0}: Oo
+1261 {0}: Hindi
+1262 ERROR: {0}
+1263 ERROR {0}
+1264 Pinagsasaluhang N: grupo {0} — variant na “eksaktong dami”
+1265 Mga alternatibong layout: grupo {0}
+1266 Ano ang humahadlang sa pagpapabuti: grupo {0}
+1267 Gastos ng layout: grupo {0}, {1}
+1268 {0} layout
+1269 {0} layout
+1270 Pagpino: hakbang {0} (mga layout {1})
+1271 Mga variant: {0}/{1} (mga proseso: {2})
+1272 Mga variant: {0}/{1}
+1273 Mga pares at paghahanap: {0}/{1} (mga proseso: {2})
+1274 Mga pares at paghahanap: {0}/{1}
+1276 Resulta: {0}
+1277 Paraan: {0}
+1278 Paghahambing: {0}
+1279 Error: {0}
+1280 Ulat: {0}
+1281 Kinansela ng user. Inalis ang mga hindi kumpletong file: {0}
+1282 Katayuan: {0} · sariling pagsusuri OK ({1}/{2}) · mga layout: {3} (pinakamababang hangganan {4}) · netong sheet: {5} · {6} s
+1283 Sariling pagsusuri: ERROR ({0}) — tingnan ang sheet na “Sariling pagsusuri”
+1284 Hindi pumasa ang resulta sa sariling pagsusuri: {0}
+1285 Mga layout: {0} (pinakamababang hangganan {1}; napatunayang pinakamababa: {2}) · netong sheet: {3} · mga paglabag: {4}
+1286   {0}. #{1} {2} — {3} layout, {4} netong sheet
+1287 Oras: {0} · mga tawag sa CP-SAT: {1}, naabot ang limitasyon sa oras: {2}
+1288 {0} — {1} s ({2} %)
+1289 Babala: {0} tawag sa solver ang itinigil ng aktwal na oras at hindi ng deterministic na limitasyon — maaaring magkaiba sa ibang PC ang bahaging ito ng resulta (sheet na “Oras ng bawat yugto”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC na panghalili (kung walang CP-SAT lamang): dagdagan ang limitasyon sa oras ng tagapayo.
+1290 Pagsusuri sa input na workbook: {0}
+1291 Inilapat ang variant #{0} “{1}”: {2}
+1292 File: {0}. Pumili ng hilera at i-click ang “Ilapat ang napili”.
+1293 Calculator ng layout • Print Plan Solver {0}
+1294 Na-clear ang cache ng solver (mga file: {0}).
+1295 napili: {0} (hindi aktibo: “Mga bahaging nasa stock” = Hindi)
+1296 napili: {0}
+1297 Template ng input: error — {0}
+1298 May error ang mga parametro: {0}
+1299 Hindi nahanap ang file: {0}
+1300 File ng mga setting: {0}
+1301 Sira ang settings.json ({0}) — inilapat ang mga default na setting. Hindi binago ang file.
+1302 Sira ang user_settings.json ({0}) — inilapat ang mga default na setting.
+1303 May error ang aking mga setting (user_settings.json): {0} — inilapat ang mga default.
+1304 {0}–{1}, default {2}
+1305 Mula {0} hanggang {1} segundo. Default {2} s.
+1306 Itinakda ng mode na “{0}” ({1}). Para baguhin ito, piliin ang mode na “Manwal”.
+1307 Mga CPU core: {0} — inirerekomenda: “{1}”. {2}
+1308 hanggang humigit-kumulang {0} {1} bawat grupo ng bahagi + pagpino {2}; mga variant — hanggang humigit-kumulang {3} bawat grupo sa bawat senaryo
+1309 Konstante ng makina (settings.json → machine lamang): pinakamaraming lane ng foil (insert) = {0}.
+1310 “{0}”: ang “{1}” ay hindi posible sa kasalukuyang mga setting — napili ang “{2}”.
+1311 Pinadilim na “{0}”: {1}.
+1312 Hindi aktibong “{0}”: {1}.
+1313 Print Plan Solver {0}. Nasa CHANGELOG.md ang buong talaan ng mga pagbabago.
+1314 bersyon {0}
+1315 Template ng input: {0}
+1316 Gabay sa mga kondisyon: {0}
+1317 Mga halimbawang hilera: {0}; mga mensahe ng calculator para sa template: mga error {1}, mga babala {2} (sinadya — tingnan ang sheet na “Gabay sa mga hilera”).
+1318 Folder: {0}
+1320 {0} (wala sa input na workbook)
+1321 Hindi napunan: {0}
+1322 Eksaktong modelo (OR-Tools CP-SAT) ayon sa grupo (heuristic: {0} → {1} layout)
+1323 Eksaktong modelo ({0}) ayon sa grupo (heuristic: {1} → {2} layout)
+1324 {0} → heuristic (panghalili lamang)
+1325 PuLP/HiGHS: hindi nai-load ang highspy: {0}
+1326 Mga layout bago/pagkatapos: {0} → {1}; labas sa toleransiya: {2}; lampas sa N na may toleransiya: {3}; netong sheet: {4}
+1327 OK ({0}/{1})
+1328 WB pasada 1: {0}; WB pasada 2: {1}; UV: {2}
+1329 harap — {0}
+1330 likod — {0}
+1332 OR-Tools CP-SAT: {0} pang bahaging may toleransiya kaysa sa pinapayagan — dagdagan ang “{1}” o payagan ang mga halo
+1333 Ipinamahagi ang pinagsasaluhang N sa mga grupo (kulang para sa lahat): grupo — {0}
+1334 naabot ang pinakamababang hangganan ({0})
+1335 Para makuha ang {0} sa halip na {1}: Opsyon A — sobra lamang: {2}
+1336 Opsyon B — kulang lamang: {0}. Toleransiyang partikular sa bahagi — mga column na PartTolPlusPct / PartTolMinusPct, o ang mode na “pinakamababang layout”.
+1337 Opsyon B — kulang lamang: {0}
+1338 imposible kahit may konsesyon hanggang {0} % ng dami (napatunayan)
+1339 imposible kahit may konsesyon hanggang {0} % ng dami (hindi natiyak sa loob ng limitasyon sa oras)
+1340 “{0}” = Pinapayagan: +{1} pares sa grupo, +{2} pares sa ibang mga grupo (tingnan ang “Mga variant ng kalkulasyon” at “Pagharang sa mga grupo”)
+1341 Imposible ang mas mababa sa {0}: ganoon karaming bahagi ng grupo ang magkakapares na hindi magkatugma (tinta, barnis, foil, emboss).
+1342 likod: {0}
+1343 Kabuuang tinta {0} > {1}
+1345 Inalis ng switch: {0}
+1346 gr.{0}: {1}
+1347 na may parehong bilang ng layout, walang paglabag, at hindi hihigit sa +{0} % na sheet — hindi nahanap sa loob ng limitasyon sa oras ng tagapayo; hindi isinasaalang-alang ang mga grupong may paglabag sa toleransiya o bahagyang sheet
+1348 oo: −{0} layout
+1349 {0} layout, netong sheet {1}
+1350 Sa loob ng toleransiya, ngunit higit sa {0} bahagi: na-print {1}, pinapayagan {2}
+1351 Sa loob ng toleransiya, ngunit higit sa {0} bahagi
+1352 Nasa loob ng toleransiya ang dami, ngunit mas maraming bahagi kaysa sa pinapayagan ang naiiba sa inorder na dami ({0}) — dagdagan ang N o payagan ang mga halo
+1353 Inilagay ang foil sa lumang format na “Foil” (kulay at elemento sa iisang pangalan; mga hilera: {0})
+1354 Walang mga pamantayan sa paghahanda ng makina para sa {0} tinta — ginamit ang grupong may {1} tinta
+1355 {0}: na-print {1}, pinapayagan {2}
+1356 Mga bahagi: {0}, dami: {1} piraso, magkatugmang grupo: {2}, mga layout na hindi bababa sa: {3}
+1357 Mga error: {0}, mga babala: {1}. Maaaring kalkulahin ang workbook.
+1358 Mga error: {0}, mga babala: {1}. Itama ang mga error sa input na workbook bago kalkulahin.
+1359 “Mga elemento ng hot foil stamping” = “{0}”: naglalaman ng tala / petsa na “{1}”
+1360 “Mga posisyon ng foil die” = {0} → 0 pagkatapos ibaba — walang limitasyon
+1361 “Mga posisyon ng foil die” = {0}, ngunit walang tinukoy na foil — hindi pinapansin ang numero at hindi nito nililimitahan ang paglalagay
+1362 “Kulay ng foil” = “{0}”: hindi nakilala ang kulay
+1363 “Kulay ng foil” = “{0}”: mukhang “{1}”, ngunit may mga dagdag na salita na “{2}” — tinatanggap bilang hiwalay na materyal (rolyo ng foil) na “{3}”
+1364 “Kulay ng foil” = “{0}”: mukhang “{1}”, ngunit may mga dagdag na salita na “{2}”
+1365 Higit sa isang “+” sa mga tinta / barnis (mga hilera: {0})
+1366 Mga elemento ng hot foil stamping: pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {0}
+1367 Kulay ng foil (ayon sa file): pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {0}
+1368 Emboss: pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {0}
+1369 Pinagsama ang magkaparehong tinta na magkaiba ang baybay: {0}
+1370 {0}: pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {1}
+1371 Kulay lamang ang itira sa column; ang pattern / die ay ilagay sa “Mga elemento ng hot foil stamping”. Kung hindi, magiging hiwalay na materyal ito na “{0}”
+1372 {0}: ang “{1}” ay hindi mukhang pangalan ng barnis
+1373 Mga tinta na pinaghihiwalay ng kuwit — binabasa bilang magkakahiwalay na tinta (mga hilera: {0})
+1374 Foil na “{0}”: hindi nakilala ang materyal — tinatanggap bilang hiwalay na materyal na “{1}”
+1375 Foil na “{0}”: naglalaman ang pangalan ng tala / petsa na “{1}”
+1376 Hindi nahanap ang input na workbook: {0}
+1377 mga layout {0}, netong sheet {1}, sobra {2} piraso
+1378 mas masama kaysa #{0}
+1379 toleransiya: {0}
+1380 eksaktong dami: {0}
+1381 mga bagong pares sa sheet: {0}
+1382 mga nahating pares: {0}
+1383 −{0} layout kapalit ng +{1} netong sheet ({2} sheet bawat layout)
+1384 +{0} layout kapalit ng −{1} netong sheet
+1385 parehong bilang ng layout, −{0} netong sheet
+1386 parehong bilang ng layout, +{0} netong sheet — mas masama
+1387 ★ pinakakapaki-pakinabang na pagbabawas ng layout: {0}
+1388 Emboss sa sheet: {0}
+1389 Mga elemento ng foil sa isang lane: {0}
+1390 Deboss sa sheet: {0}
+1391 Toleransiya sa sobra {0} %
+1392 Toleransiya sa kulang {0} %
+1393 Pinakamababang sheet bawat layout {0}
+1394 Toleransiya para sa {0} bahagi
+1395 Isang bahagi sa hindi hihigit sa {0} layout
+1396 Pinapayagan ang halo ng CMYK at Pantone + toleransiya sa sobra {0} %
+1397 Pinapayagan ang halo ng CMYK at Pantone + toleransiya para sa {0} bahagi
+1398 Pares: {0} + {1}
+1399 Paghahanap: pinakamababang toleransiya sa sobra {0}
+1400 Paghahanap: pinakamababang toleransiya sa kulang {0}
+1401 {0} = {1} (kasalukuyang {2})
+1402 mga halagang sinuri: {0}
+1403 katayuan: hindi natiyak — hindi nahanap sa loob ng {0} sa maikling limitasyon sa oras
+1404 Payo sa grupo {0}, opsyon {1}: {2}
+1405 #{0} sobra ng {1} %
+1406 #{0} kulang ng {1} %
+1407 Hindi mga setting ng programa: {0}
+1408 bahagya: {0}
+1409 pinakamababa {0}
+1410 input {0}, buod {1}
+1411 Nasa loob ng toleransiya ang bawat bahagi (+{0} % / −{1} %, mga toleransiyang partikular sa bahagi)
+1412 Nasa loob ng toleransiya ang bawat bahagi (+{0} % / −{1} %)
+1413 Mga tinta sa bawat panig ≤ {0} at “Bilang ng tinta” = ang panig na mas marami
+1414 Iskema: isang materyal ng foil bawat lane{0}; limitasyon ng lane ng foil
+1415 katayuan {0}
+1416 mga grupo {0} / {1}
+1417 {0} duplicate
+1418 Mga bahaging may dami na ≠ inorder ≤ N ({0}); ang “Sa loob ng toleransiya” sa “Buod ng mga bahagi” = independiyenteng bilang
+1419 may toleransiya: {0}, pinapayagan: {1}, “Sa loob ng toleransiya”: {2}
+1420 mga pahina {0}, mga layout {1}
+1421 mga payong nasuri: {0}
+1422 grid {0} col., alamat mula sa {1}
+1423 “Mga panuntunan”: heometriya ng sheet = mga parametro ng pagpapatakbo ({0} × {1} = {2})
+1424 Bawat bahagi sa hindi hihigit sa “Pinakamaraming uri ng layout bawat bahagi” ({0}) layout; mga column ng “Buod ng mga bahagi” = independiyenteng bilang
+1425 pinakamarami: {0}
+1426 maiikling elemento: {0}
+1427 Grupo {0} ({1} bahagi)
+1428 Grupo {0} ({1} bahagi) — “eksaktong dami” (pinagsasaluhang N)
+1429 mga layout: {0}
+1430 mga tinanggap na hakbang: {0}
+1431 grupo {0}: core ng kawalan ng solusyon, mga kalkulasyon {1}, sa core {2}
+1432 grupo {0}: {1}
+1433 mga proseso: {0}
+1434 mga senaryong muling kinalkula: {0}
+1435 magkapareho ayon sa mga parametro (kinuha ang resulta mula sa una): {0}
+1436 kabuuang oras ng mga worker na proseso {0} s

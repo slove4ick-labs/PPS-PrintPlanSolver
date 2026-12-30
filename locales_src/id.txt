@@ -1,0 +1,267 @@
+!name=Bahasa Indonesia
+!fallback=en
+!lacquer_keywords=pernis,doff,mengilap,berbasis air,uv,mutiara,glitter,tekstur,pasir,metalik,primer
+001 Jenis lembar
+002 Skema
+003 Matriks distribusi
+004 Ringkasan komponen
+005 Pemeriksaan
+006 Pemeriksaan mandiri
+007 Varian perhitungan
+008 Masalah
+009 Komponen
+010 Aturan
+011 Cadangan jenis
+012 Pemblokiran grup
+013 Biaya jenis
+014 Tata letak alternatif
+015 Hambatan
+016 Waktu tiap tahap
+017 Grafik varian
+018 Komponen
+019 Jumlah yang diminta
+020 Warna sisi depan
+021 Pernis berbasis air, lintasan ke-1
+022 Pernis berbasis air, lintasan ke-2
+023 Pernis UV sisi depan
+024 Foil
+025 Emboss
+026 Deboss
+027 Posisi klise foil
+028 Kode
+029 Nomor item baru
+030 Warna foil
+031 Elemen stamping foil
+032 Toleransi kelebihan komponen, %
+033 Toleransi kekurangan komponen, %
+034 No.
+035 Dipesan, pcs
+036 Dicetak, pcs
+037 Status
+038 Komponen pada lembar (no. nama:posisi)
+039 Lembar bersih
+040 Ya
+041 Tidak
+042 Diizinkan
+043 Dilarang
+044 Hanya lembar homogen
+045 Satu elemen tanpa emboss
+046 Campuran apa pun
+047 Digabung dengan komponen tanpa deboss
+048 Hanya satu elemen per jalur
+049 Satu elemen dan komponen tanpa foil
+050 Elemen foil berbeda tanpa komponen biasa
+051 Elemen foil berbeda dengan komponen biasa
+052 Ringan
+053 Sedang
+054 Berat
+055 Manual
+056 Input dan norma
+057 Heuristik
+058 Model eksak per grup
+059 Penasihat pengurangan jenis
+060 Biaya jenis tata letak
+061 Hasil Excel
+062 Skema PDF
+063 Foil:
+064 Emb.:
+065 Deb.:
+066 PA 1:
+067 PA 2:
+068 UV:
+069 BELAKANG:
+070 BELAKANG PA 1:
+071 BELAKANG PA 2:
+072 BELAKANG UV:
+073 PMS:
+074 Hologram
+075 Emas mawar
+076 Perak
+077 Emas
+078 Tembaga
+079 Perunggu
+080 Putih
+081 Hitam
+082 Merah marun
+083 Merah
+084 Raspberi
+085 Merah muda
+086 Oranye
+087 Kuning
+088 Kuning ambar
+089 Hijau
+090 Biru kehijauan
+091 Biru muda
+092 Biru
+093 Ungu
+094 Abu-abu
+095 Cokelat
+096 Krem
+097 Mutiara
+098 Transparan
+099 Warna tidak dikenali
+100 Lembar
+101 Jenis lembar
+102 Tata letak
+103 Posisi
+104 Bahan foil
+105 Klise foil
+106 Jalur foil
+107 Pernis berbasis air
+108 Pernis UV
+109 Sisi belakang
+110 Persiapan mesin
+111 Komponen stok
+112 Pantone
+113 Geometri lembar
+114 Sisi depan dan belakang
+115 Jumlah dan nama warna
+116 Campuran CMYK dan Pantone pada satu lembar
+117 Pernis UV bercampur dengan komponen tanpa UV
+118 Foil dan komponen tanpa foil pada satu lembar
+119 Bahan foil berbeda pada satu lembar
+120 Elemen foil dalam satu jalur
+121 Emboss pada lembar
+122 Deboss pada lembar
+123 Lembar sisa sebagian
+124 Toleransi jumlah cetak
+125 Norma persiapan mesin
+126 Posisi foil per komponen pada lembar
+127 Pembelian klise foil
+128 Jalur foil (batas mesin)
+129 Jumlah lembar (otomatis)
+130 Jumlah maksimum jenis tata letak per komponen
+131 Urutan optimasi dan solver
+132 Batas waktu solver
+133 Cadangan jenis dan penasihat
+134 Biaya tata letak
+135 Kumpulan tata letak
+136 Batas bawah jenis tata letak
+137 Reproduksibilitas dan cache
+138 Penyempurnaan dua atau tiga tata letak
+139 Mode perhitungan
+140 Sakelar yang bertentangan
+141 Apa yang menghambat perbaikan
+142 Toleransi khusus komponen
+143 Jumlah cetak, pernis, dan nilai kosong
+144 Parameter yang hanya diatur di aplikasi
+145 Bahasa
+146 Tema
+147 Skala antarmuka
+148 Skema lembar
+149 posisi kosong
+150 Foil: hot stamping foil; Emb.: emboss; Deb.: deboss; PA 1 / PA 2: pernis berbasis air per lintasan; UV: pernis UV; BELAKANG: sisi belakang; PMS: warna Pantone. Posisi tidak berubah selama seluruh proses cetak.
+151 warna tidak dikenali
+152 tanpa foil
+153 Belakang
+154 Depan
+155 tanpa tinta
+156 pengumpanan sepanjang kolom ↓
+157 pengumpanan sepanjang baris →
+158 lembar bersih
+159 SEBAGIAN
+160 posisi kosong
+161 tinta
+162 Posisi
+163 Foil (warna)
+164 Emboss / Deboss
+165 Pernis berbasis air, lintasan ke-1 (depan)
+166 Pernis berbasis air, lintasan ke-2 (depan)
+167 Pernis UV (depan)
+168 CMYK
+169 Belakang: tinta; PA 1; PA 2; UV
+170 Lembar:
+171 Kolom input:
+172 Pengaturan aktif:
+173 Periksa pembaruan
+174 Sistem
+175 Gelap
+176 Perhitungan
+177 Parameter
+178 Yang baru
+179 Kalkulator perencanaan cetak
+180 Versi
+181 Buku kerja input
+182 Berkas norma persiapan mesin
+183 Folder hasil
+184 Telusuri
+185 Buat rencana cetak
+186 Batalkan perhitungan
+187 Menghentikan…
+188 Ringkasan perhitungan terakhir
+189 Periksa buku kerja input
+190 Terapkan alternatif…
+191 Bandingkan hasil…
+192 Templat berkas input…
+193 Aturan pemrosesan
+194 Buka hasil
+195 Buka PDF skema
+196 Buka folder hasil
+197 Buka log
+198 Berkas pengaturan
+199 Log
+200 Tinta dan pernis
+201 Foil dan emboss
+202 Jumlah cetak, toleransi, persiapan mesin
+203 Solver dan waktu
+204 Mode perhitungan
+205 Perkiraan
+206 Batal
+207 Ingat pengaturan saya
+208 Pulihkan pengaturan default
+209 Hapus cache solver
+210 Tutup
+211 Terapkan yang dipilih
+212 Skenario
+213 Tata letak
+214 Pelanggaran
+215 Skor
+216 Tingkat
+217 Baris
+218 Pesan
+219 Tindakan
+220 Jalur per lembar (sisi panjang)
+221 Komponen per jalur (sisi pendek)
+222 Minimum lembar bersih per jenis tata letak
+223 Campur CMYK dan Pantone pada satu lembar
+224 Campur komponen dengan dan tanpa pernis UV
+225 Deboss pada satu lembar
+226 Emboss pada satu lembar
+227 Toleransi kelebihan, %
+228 Toleransi kekurangan, %
+229 Terapkan toleransi pada paling banyak N komponen
+230 Gunakan norma persiapan mesin
+231 Izinkan pembelian klise foil tambahan
+232 Lembar sisa sebagian (posisi kosong)
+233 Komponen stok: tanpa batas toleransi kelebihan
+234 Komponen stok (daftar)
+235 Cache solver
+236 Dapat dicampur dengan komponen tanpa deboss
+237 Satu elemen foil per jalur
+238 Satu elemen foil dan komponen tanpa foil
+239 Elemen foil berbeda dan komponen tanpa foil
+240 Membaca dan memeriksa data
+241 Pemeriksaan mandiri hasil
+242 Dibatalkan oleh pengguna.
+243 Perhitungan dibatalkan
+244 Menghentikan perhitungan…
+245 Ada pelanggaran
+246 KESALAHAN
+247 Kesalahan
+248 Peringatan
+249 Pencarian heuristik: varian {0}/{1}
+250 Model eksak: grup {0}/{1} ({2} komponen)
+251 Selesai: {0} tata letak, {1} lembar bersih, status: {2}, pemeriksaan mandiri: {3}
+252 tidak ada
+253 Bingkai biru
+254 penuh
+255 putus-putus
+256 ganda
+257 hanya belakang
+258 kedua sisi
+259 posisi tidak berubah selama seluruh proses cetak
+260 isian: {0}
+@position other={count} posisi
+@column other={count} kolom
+@row other={count} baris
+@flow other={count} jalur foil

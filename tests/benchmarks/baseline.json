@@ -1,0 +1,37 @@
+{
+  "B1_labels_8": {
+    "types": 2,
+    "good": 2200,
+    "viol": 0
+  },
+  "B2_labels_15": {
+    "types": 3,
+    "good": 5800,
+    "viol": 0
+  },
+  "B3_labels_30": {
+    "types": 8,
+    "good": 11940,
+    "viol": 0
+  },
+  "B4_foil_14": {
+    "types": 3,
+    "good": 5200,
+    "viol": 0
+  },
+  "B5_pantone_vd_12": {
+    "types": 7,
+    "good": 3406,
+    "viol": 2
+  },
+  "B6_demo_user": {
+    "types": 9,
+    "good": 30043,
+    "viol": 3
+  },
+  "B7_real_20261014": {
+    "types": 2,
+    "good": 21696,
+    "viol": 0
+  }
+}

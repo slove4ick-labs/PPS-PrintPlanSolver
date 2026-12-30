@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Posições de clichê de relevo
+1440 Posições de uma peça com relevo na folha
+1441 Compra de clichês de relevo
+1442 Permitir a compra de clichês de relevo adicionais
+1443 Clichês de relevo (entrada)
+1444 Clichês de relevo a comprar
+1445 Clichês de relevo a comprar, total
+1446 Não (padrão): a coluna “Posições de clichê de relevo” limita as posições de uma peça na folha ao número de clichês de relevo.\nSim remove esse limite e permite comprar clichês; a quantidade a comprar aparece na coluna “Clichês de relevo a comprar” da planilha “Resumo das peças”.\nEsta coluna vale apenas para peças com relevo (Embossing).
+1447 Posições de clichê de relevo é o número máximo de posições desta peça em um tipo de folha (quantos clichês de relevo existem). Mesmo formato das posições de clichê de hot stamping: “10+10” = 20; decimais são arredondados para baixo; vazio ou zero significa sem limite. Vale apenas para peças com valor em Embossing. Para peça com hot stamping e relevo, vale o menor dos dois limites.
+1448 Quando a compra de clichês de relevo adicionais está desativada (padrão), a entrada Posições de clichê de relevo limita quantas posições de uma peça podem aparecer em um tipo de folha. Quando ativada, o limite é removido; o resumo das peças mostra os clichês de relevo da entrada e os clichês de relevo a comprar (= máximo de posições em uma imposição − clichês de relevo da entrada). Comprar clichês de relevo não remove o limite de clichês de hot stamping, e vice-versa.
+1449 Máximo de posições desta peça em uma folha (quantos clichês de relevo existem). Inteiro, decimal arredondado para baixo ou soma como "10+10". Vazio ou zero significa sem limite; vale apenas para peças com relevo.
+1450 Texto inválido ou valor negativo é um ERRO. Um valor em peça sem relevo é ignorado com uma mensagem informativa.
+1451 Relevo com limite de clichês
+1452 Limite de clichês de relevo sem relevo
+1453 Coluna “Posições de clichê de relevo”: quantas posições da peça cabem em uma folha (quantos clichês de relevo existem).
+1454 O número na coluna “Posições de clichê de relevo” vale apenas para peças com relevo; aqui Embossing está vazio, então o número é ignorado (mensagem informativa).
+1455 Máx. posições (clichês de relevo)
+1456 Posições de clichê de relevo: quantas posições de uma peça com relevo são possíveis em um tipo de folha.
+1457 Máx. posições na folha (relevo)
+1458 Quantos clichês de relevo comprar: veja a coluna “Clichês de relevo a comprar” na planilha “Resumo das peças”
+1459 “Posições de clichê de relevo”: as posições da peça em uma imposição não o excedem
+1460 “Clichês de relevo a comprar” = máximo de posições em uma imposição − clichês de relevo da entrada; sem compra — 0
+1461 compra de clichês de relevo: sim
+1462 compra de clichês de relevo: não
+1463 não há colunas “Clichês de relevo a comprar”
+1464 “Posições de clichê de relevo” = {0} → 0 após arredondar para baixo — sem limite
+1465 “Posições de clichê de relevo” = {0}, mas não há relevo indicado — o número é ignorado e não limita o posicionamento
+1466 Nenhuma ação necessária; se a peça tiver relevo, preencha “{0}”
+1467 “Permitir a compra de clichês de relevo adicionais” = {0}: o limite “Posições de clichê de relevo” não se aplica
+1468 A peça pode ocupar no máximo {0} posições na folha (“Posições de clichê de relevo”) e não há peças compatíveis para as {1} posições restantes: ative “Permitir a compra de clichês de relevo adicionais”, altere “Relevo em uma folha” ou aumente o valor na coluna

@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": false,
+  "files.encoding": "utf8",
+  "files.eol": "auto",
+  "files.exclude": { "**/__pycache__": true, "build": true },
+  "search.exclude": { "locales/**": true, "locales_src/**": true, "dist/**": true, "templates/fonts/**": true },
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "[bat]": { "files.eol": "\r\n" }
+}

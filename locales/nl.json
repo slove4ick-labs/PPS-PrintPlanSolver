@@ -1,0 +1,2435 @@
+{
+  "locale": "nl",
+  "name": "Nederlands",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lak",
+      "mat",
+      "glans",
+      "glanz",
+      "waterlak",
+      "uv",
+      "parelmoer",
+      "glitter",
+      "structuur",
+      "textuur",
+      "zand",
+      "metallic",
+      "primer"
+    ]
+  },
+  "sheets": {
+    "types": "Veltypen",
+    "schemes": "Schema’s",
+    "matrix": "Verdelingsmatrix",
+    "summary": "Overzicht van onderdelen",
+    "check": "Controle",
+    "selfcheck": "Zelfcontrole",
+    "variants": "Berekeningsvarianten",
+    "problems": "Problemen",
+    "parts": "Onderdelen",
+    "rules": "Regels",
+    "reserve": "Typereserve",
+    "blocking": "Groepsblokkering",
+    "price": "Typekosten",
+    "alts": "Alternatieve indelingen",
+    "blockers": "Belemmeringen",
+    "timing": "Tijden per stap",
+    "variant_chart": "Variantengrafiek"
+  },
+  "common_text": {
+    "Перевірка": "Controle",
+    "Деталі": "Onderdelen",
+    "ВД лак 1-ий прогін": "Waterlak, 1e doorgang",
+    "ВД-лак 2-ий прогін": "Waterlak, 2e doorgang",
+    "Конгрев": "Reliëf",
+    "Код": "Code",
+    "Чистих аркушів": "Netto vellen",
+    "Так": "Ja",
+    "Ні": "Nee",
+    "Дозволено": "Toegestaan",
+    "Заборонено": "Verboden",
+    "Тільки однорідний аркуш": "Alleen homogeen vel",
+    "Один елемент + без конгреву": "Eén element zonder reliëf",
+    "Будь-який мікс": "Elke combinatie",
+    "Разом із деталями без Debossing": "Te combineren met onderdelen zonder negatief reliëf",
+    "У стовпці лише один елемент": "Slechts één element per baan",
+    "Один елемент і деталі без фольги": "Eén element en onderdelen zonder folie",
+    "Різні елементи фольги, крім деталей без фольги": "Verschillende folie-elementen zonder gewone onderdelen",
+    "Різні елементи фольги + елементи без фольги": "Verschillende folie-elementen plus gewone onderdelen",
+    "Легкий": "Licht",
+    "Середній": "Gemiddeld",
+    "Важкий": "Zwaar",
+    "Ручний": "Handmatig",
+    "Матеріал фольги": "Foliemateriaal",
+    "Мікс УФ-лаку з деталями без УФ": "UV-lak gemengd met onderdelen zonder UV",
+    "Конгрев на аркуші": "Reliëf op het vel",
+    "Debossing на аркуші": "Negatief reliëf op het vel",
+    "Резерв типів і порадник": "Typereserve en adviseur",
+    "УФ-лак (лице)": "UV-lak (voor)",
+    "Вхідний файл": "Invoerwerkmap",
+    "Скасувати розрахунок": "Berekening annuleren",
+    "Зупинка…": "Stoppen…",
+    "Файл налаштуваннь": "Instellingenbestand",
+    "Застосувати вибраний": "Selectie toepassen",
+    "Типів аркушів": "Indelingen",
+    "Рівень": "Niveau",
+    "Рядок": "Rij",
+    "Повідомлення": "Bericht",
+    "Читання та перевірка даних": "Gegevens lezen en controleren",
+    "Самоперевірка результату": "Zelfcontrole van het resultaat",
+    "Скасовано користувачем.": "Geannuleerd door de gebruiker.",
+    "Розрахунок скасовано": "Berekening geannuleerd",
+    "Зупинка розрахунку…": "Berekening wordt gestopt…",
+    "Є порушення": "Er zijn overtredingen",
+    "ПОМИЛКА": "FOUT",
+    "Помилка": "Fout",
+    "Попередження": "Waarschuwing",
+    "Основний результат": "Hoofdresultaat",
+    "Проблем не виявлено": "Geen problemen gevonden",
+    "Етап": "Stap",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Duur, s",
+    "Час процесора, с": "CPU-tijd, s",
+    "Процесор / тривалість": "CPU / duur",
+    "Викликів CP-SAT": "CP-SAT-aanroepen",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-aanroepen (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Tijdslimiet bereikt",
+    "Оптимум доведено": "Optimum bewezen",
+    "Кількість": "Aantal",
+    "Примітка": "Opmerking",
+    "Найкращі (Парето)": "Beste (Pareto)",
+    "Інші": "Overig",
+    "так": "ja",
+    "ні": "nee",
+    "Елементи тиснення фольгою": "Warmtefolie-stempelelementen",
+    "Застосувати варіант": "Variant toepassen",
+    "введіть числа секунд": "voer seconden in als getallen",
+    "Помилка автооновлення": "Fout bij automatische update",
+    "очікувався JSON-об’єкт": "er werd een JSON-object verwacht",
+    "Не вдалося прибрати тимчасовий updater": "Kan het tijdelijke updateprogramma niet verwijderen",
+    "Не вдалося записати журнал автооновлення": "Kan het updatelogboek niet schrijven",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Paren schakelaars die het resultaat het sterkst hebben gewijzigd; 0 = niet berekenen.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatisch: maximaal 4 processen, één per 2 CPU-kernen; 1 = achtereenvolgens.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT-workers. In deterministische modus bepaalt dit aantal (niet de pc-kernen) het resultaat.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hoeveel andere indelingen met hetzelfde aantal indelingstypen worden getoond (blad “Alternatieve indelingen”); 0 = niet zoeken.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Voor vergelijking met een andere pc: “Solvercache” = Ja — de start van de berekening hangt af van eerdere runs op deze pc. Voor identieke resultaten op beide pc’s zet u “Solvercache” op Nee (tabblad “Solver en tijd”) en rekent u opnieuw.",
+    " (різні елементи і деталі без фольги дозволені)": " (verschillende elementen en onderdelen zonder folie toegestaan)",
+    " (різні елементи, без деталей без фольги)": " (verschillende elementen, geen onderdelen zonder folie)",
+    " і один елемент фольги (деталі без фольги дозволені)": " en één folie-element (onderdelen zonder folie toegestaan)",
+    " і один елемент фольги без деталей без фольги": " en één folie-element zonder onderdelen zonder folie",
+    "1 Читання входу і норм": "1 Invoer en normen lezen",
+    "10 Excel-результат": "10 Excel-resultaat",
+    "11 PDF схем": "11 Schema-PDF",
+    "12 Самоперевірка V01–V54": "12 Zelfcontrole V01–V54",
+    "2 Евристика": "2 Heuristiek",
+    "3 Точна модель по групах": "3 Exact model per groep",
+    "4 Порадник «що прибере тип»": "4 Adviseur “wat verwijdert een indeling”",
+    "5 Блокування груп": "5 Groepsblokkering",
+    "6 Ціна типів": "6 Indelingskosten",
+    "7 Альтернативні розкладки": "7 Alternatieve indelingen",
+    "8 Що заважає": "8 Wat verbetering belemmert",
+    "9 Варіанти розрахунку": "9 Berekeningsvarianten",
+    "CMYK і Pantone": "CMYK en Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: minimaal aantal indelingen, daarna vellen",
+    "Debossing і без": "Negatief reliëf en geen",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum globaal bewezen",
+    "PDF схем існує, сторінок = типів": "Schema-PDF bestaat, pagina’s = indelingen",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Alternatieve indelingen” (volledige controle v3.3.0): elke indeling volledig; inkten, lakken, CMYK/Pantone, reliëf, negatief reliëf, compatibiliteit, cliché’s, foliebanen; indelingslimiet per onderdeel; alle onderdelen van de groep gedekt; tolerantie en gedeelde N; vellen incl. machine-instelling hooguit +% ten opzichte van het hoofdresultaat",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Aan te kopen cliché’s” = max. posities op één indeling − invoercliché’s; zonder aankoop — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Posities van foliecliché’s”: de posities van het onderdeel op een indeling overschrijden dit niet",
+    "«Резерв типів» присутній": "“Typereserve” is aanwezig",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Typereserve”: som van indelingen = resultaat; ondergrens ≤ indelingen; som van ondergrenzen = “Controle”; groepen = onafhankelijk aantal",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Veltypen”: Code en Nieuw artikelnummer — dezelfde onderdelen, volgorde en posities als in “Onderdelen op vel”; elk op een nieuwe regel",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Veltypen”: beide waterlakdoorgangen / UV-lak / Folie / Reliëf — posities op het vel; “Lakken” — per zijde; “…: onderdelen” — “#Nr:posities” van elk onderdeel",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Indelingskosten”: “Pareto = ja” alleen voor niet-gedomineerde rijen; de rij van het hoofdresultaat = het resultaat",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Onderdeelspecifieke toleranties: “Tolerantie onderdeel, %” = invoerwaarden",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informatief — geen actie nodig",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informatief — hoofdletters, extra spaties en Cyrillische/Latijnse look-alikes maken een lak of folie niet anders",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informatief: 0 of leeg = het aantal posities van het onderdeel op een vel is niet beperkt",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informatief: berekend zoals in 3.6.7. De kolommen “Foliekleur” en “Warmtefolie-stempelelementen” worden aanbevolen (conversie: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informatief; voer een oplage in als het onderdeel nodig is",
+    "Інших розкладок не знайдено": "Geen andere indelingen gevonden",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Zonder normen voor machine-instelling",
+    "Без точної моделі (лише евристика)": "Zonder het exacte model (alleen heuristiek)",
+    "ВД лак 1-ий прогін (зворот)": "Waterlak, 1e doorgang (achterzijde)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Waterlak 2e doorgang en geen",
+    "ВД-лак 2-ий прогін (зворот)": "Waterlak, 2e doorgang (achterzijde)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Varianten: “Verschil in netto vellen” = netto − netto van het hoofdresultaat; “beste (Pareto)” = niet gedomineerd; conclusie op basis van netto vellen",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Varianten: “standaardinstellingen” berekend met dezelfde methode als het hoofdresultaat",
+    "Варіанти: метод стандартного рядка": "Varianten: methode van de standaardrij",
+    "Варіанти: перший рядок = основний результат": "Varianten: eerste rij = hoofdresultaat",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Varianten: verschil in netto vellen, Pareto, conclusie",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Er zijn geen varianten zonder overtredingen gevonden die beter zijn dan het hoofdresultaat.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Invoerwerkmap ongewijzigd (SHA-256 voor = na)",
+    "Відхилення і % відхилення пораховані правильно": "Verschil en % verschil zijn correct berekend",
+    "Деталь на будь-якій кількості типів аркушів": "Een onderdeel op een willekeurig aantal indelingen",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Een onderdeel dat op een vel is geplaatst heeft geen melding “kan niet worden geplaatst”; een folie-element waarvan de cliché’s een baan niet vullen, wordt alleen geplaatst met aankoop van cliché’s of een gedeeltelijk vel (de baan bevat alleen dat element en lege posities)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Voorraadonderdelen: alleen de geselecteerde onderdelen hebben geen meerdruklimiet; het teveel telt niet mee voor N; status “Voorraad”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Onderdelen met voor- en achterzijde samen met onderdelen met alleen voorzijde",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Onderdelen met en zonder achterzijde — volgens de schakelaar",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Onderdelen uit verschillende compatibiliteitsgroepen delen nooit een vel",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Vóór de eerste “+” staat de voorzijde, alles daarna is de achterzijde. Controleer het blad “Onderdelen”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Voeg een trefwoord toe in settings.json → foil_materials of corrigeer de kleur (zilver / goud …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Voeg een trefwoord toe in settings.json → foil_materials of corrigeer de naam (zilver / goud …)",
+    "Допуск угору деталі, %": "Meerdruktolerantie onderdeel, %",
+    "Допуск униз деталі, %": "Minderdruktolerantie onderdeel, %",
+    "Доуточнення 2–3 типів": "2–3 indelingen verfijnen",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Geen actie nodig; vul “Foliekleur” in als het onderdeel folie heeft",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristiek (exacte solvers uitgeschakeld of niet geïnstalleerd)",
+    "Елементи фольги в одному потоці": "Folie-elementen op één baan",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Geen enkel onderdeel heeft 0 st. (behalve onafhankelijk bevestigd “kan niet worden geplaatst” met een reden in “Problemen”)",
+    "З нормами приладки": "Met normen voor machine-instelling",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Gebruik “Variant toepassen…” om de instellingen van een variant toe te passen.",
+    "Калькулятор розкладки": "Indelingscalculator",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Elke indeling: posities van onderdelen + leeg = velposities; leeg alleen als een gedeeltelijk vel is toegestaan",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Geen kolommen of rijen “Machine-instelling” / “Uit te geven vellen” in het resultaat; geen verborgen kolommen",
+    "Колір фольги (як у файлі)": "Foliekleur (zoals in het bestand)",
+    "Макс. позицій на аркуші (фольга)": "Max. posities op een vel (folie)",
+    "Матриця розподілу = позицій × аркушів": "Verdelingsmatrix = posities × vellen",
+    "Мікс CMYK і Pantone": "Mix van CMYK en Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Onderdelen met en zonder folie op één vel",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Onderdelen met en zonder waterlak in de 2e doorgang",
+    "Надруковано = сума по типах": "Gedrukt = som over de indelingen",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Beste varianten zonder overtredingen (blad “Berekeningsvarianten”):",
+    "Недодрук, шт": "Minderdruk, st.",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Geen twee identieke indelingen (ze zouden zijn samengevoegd)",
+    "Немає жодної деталі": "Er zijn geen onderdelen",
+    "Немає жодної деталі з тиражем більше нуля": "Er is geen onderdeel met een oplage groter dan nul",
+    "Немає файла норм": "Geen normenbestand",
+    "Обрано": "Geselecteerd",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Identieke elementen met verschillende opmerkingen tellen als verschillende cliché’s — verwijder de opmerking als het hetzelfde cliché is",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Schatting met de huidige instellingen; het exacte minimum is bekend na de berekening",
+    "Пари перемикачів і пошук N / допуску": "Schakelaarparen en zoeken naar N / tolerantie",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Controleer de waarde — het kan een notitie zijn en geen lak (onderdelen met verschillende “lakken” delen geen vel)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Controleer het aantal inkten op het blad “Onderdelen”; het standaardscheidingsteken is “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Geef beide bestanden aan de AI: het sjabloon toont het formaat, de gids de voorwaarden.",
+    "Порадник: застосована порада прибирає тип": "Adviseur: een toegepast advies verwijdert een indeling",
+    "Порадник: застосована порада справді прибирає тип": "Adviseur: een toegepast advies verwijdert echt een indeling",
+    "Порушень допуску": "Toleratieoverschrijdingen",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Zoeken: minimale N onderdelen met tolerantie zonder overtredingen",
+    "Пошук: найменше достатнє N деталей з допуском": "Zoeken: kleinste voldoende N onderdelen met tolerantie",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Regels voor de eerste en tweede waterlakdoorgang op elke zijde",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "CMYK-/Pantone-regel (voor- en achterzijde afzonderlijk)",
+    "Правило різних матеріалів фольги": "Regel voor verschillende foliematerialen",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Regel: onderdelen met en zonder folie op één vel",
+    "Пропущено: тираж = 0": "Overgeslagen: oplage = 0",
+    "Пул розкладок: головна модель": "Indelingspool: hoofdmodel",
+    "Пул розкладок: збір": "Indelingspool: verzameling",
+    "Підсумки «Перевірки» = сумам по типах": "Totalen in “Controle” = sommen over indelingen",
+    "Підсумок": "Samenvatting",
+    "Різниця чистих аркушів": "Verschil in netto vellen",
+    "Різні матеріали фольги": "Verschillende foliematerialen",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Geen enkel onderdeel of regel kon een indeling verwijderen",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Standaardinstellingen (zelfde methode, korte tijdslimiet)",
+    "Статус відповідає порушенням": "Status komt overeen met de overtredingen",
+    "Створено два файли:": "Er zijn twee bestanden gemaakt:",
+    "Схема є для кожного типу": "Er is een schema voor elke indeling",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Schema: aantal inkten in de kop = “Veltypen”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Schema: labels Fol. / Rel. / Neg. / WL 1 / WL 2 / UV / CMYK / P / Achter komen overeen met het onderdeel (voor- en achterzijde)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Schema: één foliemateriaal per baan; limiet voor foliebanen",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Schema: alle cellen, onderdeelnummers = indelingsposities",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Schema’s (Excel) zonder “uitgifte … vellen”; schemakoppen tonen alleen netto vellen",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Schema’s: Code, Nieuw artikelnummer en “Folie (kleur)” in de legenda = invoerwerkmap",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Schema’s: de legenda staat rechts van het raster na een lege kolom en overlapt het schema niet",
+    "Сценарії по одному параметру": "Scenario’s met één parameter",
+    "Так — глобально": "Ja — globaal",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "De term “Netto vellen” wordt in het hele resultaat gebruikt (oude term afwezig)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Indelingen ↔ netto vellen (groen — beste, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Oplage = 0 — de rij wordt overgeslagen",
+    "Тираж кожного типу ≥ мінімуму": "Oplage van elke indeling ≥ minimum",
+    "УФ і без УФ": "UV en geen UV",
+    "УФ-лак (зворот)": "UV-lak (achterzijde)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV-lak: maximaal één type per zijde; mixregel",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV-lak: posities in “Veltypen” = posities van UV-onderdelen",
+    "Увага": "Let op",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Alle invoeronderdelen staan in het overzicht, oplagen komen overeen",
+    "Усі листи результату присутні": "Alle resultaatbladen zijn aanwezig",
+    "Усі мікси дозволені": "Alle mixen toegestaan",
+    "Усі мікси заборонені": "Alle mixen verboden",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Het bestand .variants.json (knop “Variant toepassen”) = het blad “Berekeningsvarianten”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Het bestand .variants.json = het blad “Berekeningsvarianten”",
+    "Фарби (зворот)": "Inkten (achterzijde)",
+    "Фарби (лице)": "Inkten (voorzijde)",
+    "Фольга (елемент-кліше)": "Folie (cliché-element)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Folie en reliëf: posities in “Veltypen” = onderdelen",
+    "Цей варіант не можна застосувати як параметри програми": "Deze variant kan niet als programma-instelling worden toegepast",
+    "Ціна типів (типи ↔ аркуші)": "Indelingskosten (indelingen ↔ vellen)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Gedeeltelijk door een schakelaar; de overige paren worden geblokkeerd door inkten / lakken (vaste regels)",
+    "Що зробити": "Wat te doen",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Als het dezelfde kleur is, houd dan alleen de kleur in de kolom en verplaats het patroon / cliché naar “Warmtefolie-stempelelementen”; als het een andere folie is (afwerking, merk), voeg die toe aan settings.json → foil_materials",
+    "без змін": "geen wijziging",
+    "без порушень": "zonder overtredingen",
+    "блакитно-сірий": "blauwgrijs",
+    "бузковий": "lila",
+    "варіанти вимкнено": "varianten uitgeschakeld",
+    "вимкнено": "uitgeschakeld",
+    "гірше за всіма показниками": "slechter op alle punten",
+    "для −1 типу": "voor −1 indeling",
+    "евристика (лише резерв)": "heuristiek (alleen terugval)",
+    "закупівля кліше: ні": "aankoop van cliché’s: nee",
+    "закупівля кліше: так": "aankoop van cliché’s: ja",
+    "збігається з поточними параметрами": "gelijk aan de huidige instellingen",
+    "зі зворотом і без звороту": "met en zonder achterzijde",
+    "колір не розпізнано": "kleur niet herkend",
+    "конгрев і без конгреву": "reliëf en geen reliëf",
+    "краще за всіма показниками": "beter op alle punten",
+    "ледь блакитний": "lichtblauw",
+    "лимонний": "citroen",
+    "мінімум аркушів доведено": "minimum aantal vellen bewezen",
+    "найкраще знайдене за ліміт часу (не доведено)": "beste gevonden binnen de tijdslimiet (niet bewezen)",
+    "найкращий (Парето)": "beste (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "heeft geen effect op deze opdracht: geen enkel paar onderdelen verandert van compatibiliteit",
+    "не встановлено (ліміт часу)": "niet vastgesteld (tijdslimiet)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "niet vastgesteld — verhoog de limiet van “Wat verbetering belemmert” en bereken opnieuw",
+    "не допомагає (доведено)": "helpt niet (bewezen)",
+    "не заважає: план на 1 тип менше існує і без поступок": "geen belemmering: er bestaat een plan met 1 indeling minder, ook zonder concessies",
+    "не перераховувався": "niet opnieuw berekend",
+    "немає значень для перевірки": "geen waarden om te controleren",
+    "несумісні деталі": "onverenigbare onderdelen",
+    "ні (доведено)": "nee (bewezen)",
+    "ні (може бути менше)": "nee (kan minder zijn)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "een identiek resultaat is alleen gegarandeerd met dezelfde invoerwerkmap, hetzelfde instellingenbestand, dezelfde solverversies en “Solvercache” = Nee (of een leeggemaakte cache) op beide pc’s",
+    "оранжево-коричневий": "oranjebruin",
+    "основний результат": "hoofdresultaat",
+    "потоки фольги": "foliebanen",
+    "пошук без результату": "zoekopdracht zonder resultaat",
+    "правило": "regel",
+    "прибирає 1 тип": "verwijdert 1 indeling",
+    "розкладка та сама": "dezelfde indeling",
+    "різні Debossing": "ander negatief reliëf",
+    "різні УФ-лаки": "verschillende UV-lakken",
+    "різні кліше конгреву": "verschillende reliëfcliché’s",
+    "різні лаки ВД": "verschillende waterlakken",
+    "різні лаки ВД 2-го прогону": "verschillende waterlakken in de 2e doorgang",
+    "різні матеріали фольги": "verschillende foliematerialen",
+    "світло-рожевий": "lichtroze",
+    "світло-сірий": "lichtgrijs",
+    "середньо-сірий": "middengrijs",
+    "старий формат окремого прогону зі звичайним лаком ВД": "oud formaat met aparte doorgangen en gewone waterlak",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "status: gevonden binnen de limiet — een kleinere waarde lukte niet binnen de korte tijdslimiet, maar onmogelijkheid is niet bewezen",
+    "темно-сірий": "donkergrijs",
+    "фольга і без фольги": "folie en geen folie",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "dit bewijst NIET dat zo’n tolerantie ontoereikend is (verhoog de limiet voor varianten)",
+    "є порушення допуску — без поступок не застосовувати": "toleratieoverschrijdingen — niet toepassen zonder concessies",
+    "ємність аркуша": "velcapaciteit",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "onderdeelspecifieke tolerantie — kolommen PartTolPlusPct / PartTolMinusPct in de invoerwerkmap",
+    "немає листа": "geen vel",
+    "Закуповувати додаткові кліше конгреву": "Aankoop van extra reliëfcliché’s toestaan",
+    "Макс. позицій на аркуші (конгрев)": "Max. posities op een vel (reliëf)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Hoeveel reliëfcliché’s bijkopen: zie de kolom ‘Aan te kopen reliëfcliché’s’ op het blad ‘Overzicht van onderdelen’",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "‘Posities van reliëfcliché’s’: posities van het onderdeel op een indeling overschrijden dit niet",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "‘Aan te kopen reliëfcliché’s’ = max. posities op één indeling − ingevoerde reliëfcliché’s; zonder aankoop — 0",
+    "закупівля кліше конгреву: так": "aankoop van reliëfcliché’s: ja",
+    "закупівля кліше конгреву: ні": "aankoop van reliëfcliché’s: nee",
+    "немає колонок «Докупити кліше конгреву»": "geen kolommen ‘Aan te kopen reliëfcliché’s’",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (voor een andere gebruiker: plaats het naast het programma — het heeft voorrang op settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nUw opgeslagen instellingen worden overschreven met de standaardinstellingen.",
+    "Не вдалося запустити установник:": "Kan het installatieprogramma niet starten:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Kan de netwerkmap met updates niet controleren:\n\n:",
+    "Не вдалося підготувати оновлення:": "Kan de update niet voorbereiden:\n\n:",
+    "Не вдалося підготувати установник:": "Kan het installatieprogramma niet voorbereiden:\n\n:",
+    "Не знайдено компонент установлення:": "Het installatieonderdeel is niet gevonden:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nNiet ter productie doorsturen — zie het blad “Zelfcontrole”.",
+    "Результат": "Resultaat: ",
+    "бежевий": "beige",
+    "блакитний": "lichtblauw",
+    "бордовий": "bordeaux",
+    "бронзовий": "brons",
+    "бурштиновий": "amber",
+    "білий": "wit",
+    "білий — без фольги": "wit — geen folie",
+    "бірюзовий": "turkoois",
+    "жовтий": "geel",
+    "зелений": "groen",
+    "коричневий": "bruin",
+    "малиновий": "framboos",
+    "перламутровий": "parelmoer",
+    "помаранчевий": "oranje",
+    "рожевий": "roze",
+    "синій": "blauw",
+    "сірий": "grijs",
+    "фіолетовий": "violet",
+    "червоний": "rood",
+    "індивідуальний допуск": "onderdeelspecifieke tolerantie"
+  },
+  "timing_stages": {
+    "selfcheck": "Zelfcontrole",
+    "calculation_variants": "Berekeningsvarianten",
+    "group_blocking": "Groepsblokkering",
+    "alternative_layouts": "Alternatieve indelingen",
+    "blockers": "Belemmeringen",
+    "input_and_norms": "Invoer en normen",
+    "heuristic": "Heuristiek",
+    "exact_model": "Exact model per groep",
+    "type_removal_advisor": "Adviseur typereductie",
+    "type_cost": "Kosten van het indelingstype",
+    "excel_result": "Excel-resultaat",
+    "pdf_export": "PDF-schema’s"
+  },
+  "rules": {
+    "rule.selfcheck": "Zelfcontrole",
+    "rule.variants": "Berekeningsvarianten",
+    "rule.group_blocking": "Groepsblokkering",
+    "rule.alternative_layouts": "Alternatieve indelingen",
+    "rule.stage_timing": "Tijden per stap",
+    "rule.vd_lacquer": "Waterlak",
+    "rule.stock": "Voorraadonderdelen",
+    "rule.sheet_geometry": "Velgeometrie",
+    "rule.sides": "Voor- en achterzijde",
+    "rule.colors": "Aantal en namen van kleuren",
+    "rule.cmyk_pantone": "Mix van CMYK en Pantone op één vel",
+    "rule.uf_lacquer": "UV-lak gemengd met onderdelen zonder UV",
+    "rule.foil_none_mix": "Folie en onderdelen zonder folie op één vel",
+    "rule.foil_material_mix": "Verschillende foliematerialen op één vel",
+    "rule.foil_cliche_mix": "Folie-elementen in één baan",
+    "rule.emboss": "Reliëf op het vel",
+    "rule.deboss": "Negatief reliëf op het vel",
+    "rule.partial_sheet": "Gedeeltelijk restvel",
+    "rule.tolerance": "Oplagetolerantie",
+    "rule.makeready": "Normen voor machine-instelling",
+    "rule.foil_positions": "Folieposities per onderdeel op een vel",
+    "rule.foil_die_purchase": "Aankoop van foliecliché’s",
+    "rule.foil_flows": "Foliebanen (machinelimiet)",
+    "rule.sheet_quantity": "Aantal vellen (automatisch)",
+    "rule.max_sheet_types_per_part": "Maximum aantal indelingstypen per onderdeel",
+    "rule.optimization_order": "Optimalisatievolgorde en solvers",
+    "rule.solver_time_limits": "Tijdslimieten van de solver",
+    "rule.type_reserve_advisor": "Typereserve en adviseur",
+    "rule.type_cost": "Indelingskosten",
+    "rule.layout_pool": "Indelingspool",
+    "rule.lower_bound_sheet_types": "Ondergrens voor indelingstypen",
+    "rule.reproducibility_cache": "Reproduceerbaarheid en cache",
+    "rule.layout_refinement": "Verfijning van twee of drie indelingen",
+    "rule.calculation_modes": "Berekeningsmodi",
+    "rule.conflicting_switches": "Conflicterende schakelaars",
+    "rule.blockers": "Wat verbetering belemmert",
+    "rule.part_tolerance": "Onderdeelspecifieke tolerantie",
+    "rule.input_values": "Oplage, lakken en lege waarden",
+    "rule.app_settings_only": "Parameters die alleen in de app worden ingesteld",
+    "rule.emboss_positions": "Posities van een onderdeel met reliëf op een vel",
+    "rule.emboss_die_purchase": "Aankoop van reliëfcliché’s"
+  },
+  "ui_text": {
+    "Самоперевірка": "Zelfcontrole",
+    "Деталь": "Onderdeel",
+    "№": "Nr.",
+    "Чистих аркушів": "Netto vellen",
+    "Так": "Ja",
+    "Ні": "Nee",
+    "Дозволено": "Toegestaan",
+    "Заборонено": "Verboden",
+    "Тільки однорідний аркуш": "Alleen homogeen vel",
+    "Один елемент + без конгреву": "Eén element zonder reliëf",
+    "Будь-який мікс": "Elke combinatie",
+    "Світла": "Licht",
+    "Легкий": "Licht",
+    "Середній": "Gemiddeld",
+    "Важкий": "Zwaar",
+    "Ручний": "Handmatig",
+    "Аркуш": "Vel",
+    "Мова": "Taal",
+    "Тема": "Thema",
+    "Масштаб інтерфейсу": "Interfaceschaal",
+    "Перевірити оновлення": "Controleren op updates",
+    "Перевірка оновлень": "Controleren op updates",
+    "Як у системі": "Systeem",
+    "Темна": "Donker",
+    "Розрахунок": "Berekening",
+    "Параметри": "Parameters",
+    "Що змінено": "Wat is er nieuw",
+    "Калькулятор розкладки": "Rekenhulp voor drukplanning",
+    "версія": "Versie",
+    "Вхідний Excel": "Invoerwerkmap",
+    "Вхідний файл": "Invoerwerkmap",
+    "Файл норм приладки": "Bestand met machine-instellingsnormen",
+    "Папка результату": "Resultatenmap",
+    "Вибрати": "Bladeren",
+    "Побудувати план друку": "Drukplan maken",
+    "Скасувати розрахунок": "Berekening annuleren",
+    "Зупинка…": "Stoppen…",
+    "Підсумок останнього розрахунку": "Samenvatting van de laatste berekening",
+    "Перевірити вхідний файл": "Invoerwerkmap controleren",
+    "Застосувати варіант…": "Alternatief toepassen…",
+    "Порівняти результати…": "Resultaten vergelijken…",
+    "Шаблон вхідного файлу…": "Sjabloon voor invoerbestand…",
+    "Опис умов обробки": "Verwerkingsregels",
+    "Відкрити результат": "Resultaat openen",
+    "Відкрити PDF схем": "Schema-PDF openen",
+    "Відкрити output": "Resultatenmap openen",
+    "Відкрити logs": "Logboeken openen",
+    "Файл налаштувань": "Instellingenbestand",
+    "Журнал": "Logboek",
+    "Фарби і лаки": "Inkten en lakken",
+    "Фольга і тиснення": "Folie en reliëf",
+    "Тираж, допуск, приладка": "Oplage, tolerantie, machine-instelling",
+    "Розв’язувач і час": "Solver en tijd",
+    "Режим розрахунку": "Berekeningsmodus",
+    "Орієнтовно": "Schatting",
+    "Скасувати": "Annuleren",
+    "Зберігати мої налаштування": "Mijn instellingen onthouden",
+    "Відновити налаштування за замовчуванням": "Standaardinstellingen herstellen",
+    "Очистити кеш розв’язків": "Solvercache wissen",
+    "Закрити": "Sluiten",
+    "Застосувати вибраний": "Selectie toepassen",
+    "Сценарій": "Scenario",
+    "Типів": "Indelingen",
+    "Порушень": "Overtredingen",
+    "Оцінка": "Score",
+    "Рівень": "Niveau",
+    "Рядок": "Rij",
+    "Повідомлення": "Bericht",
+    "Що зробити": "Actie",
+    "Потоків на аркуші (довга сторона)": "Banen per vel (lange zijde)",
+    "Деталей у потоці (коротка сторона)": "Onderdelen per baan (korte zijde)",
+    "Мінімум чистих аркушів одного типу": "Minimum netto vellen per indelingstype",
+    "Мікс CMYK і Pantone на одному аркуші": "CMYK en Pantone mengen op één vel",
+    "Мікс УФ-лаку з деталями без УФ": "Onderdelen met en zonder UV-lak mengen",
+    "Debossing на аркуші": "Negatief reliëf op een vel",
+    "Конгрев на аркуші": "Reliëf op een vel",
+    "Допуск угору, %": "Tolerantie meerdruk, %",
+    "Допуск униз, %": "Tolerantie minderdruk, %",
+    "Допуск діє не більше ніж для N деталей": "Tolerantie toepassen op maximaal N onderdelen",
+    "Враховувати норми приладки": "Normen voor machine-instelling gebruiken",
+    "Закуповувати додаткові кліше тиснення фольгою": "Aankoop van extra foliecliché’s toestaan",
+    "Неповний залишковий аркуш (порожні позиції)": "Gedeeltelijk restvel (lege posities)",
+    "Деталі на склад: без ліміту допуску вгору": "Voorraadonderdelen: geen limiet voor meerdruktolerantie",
+    "Деталі на склад (перелік)": "Voorraadonderdelen (lijst)",
+    "Кеш розв’язків": "Solvercache",
+    "Разом із деталями без Debossing": "Kan worden gemengd met onderdelen zonder negatief reliëf",
+    "У стовпці лише один елемент": "Eén folie-element per baan",
+    "Один елемент і деталі без фольги": "Eén folie-element en onderdelen zonder folie",
+    "Різні елементи фольги + елементи без фольги": "Verschillende folie-elementen en onderdelen zonder folie",
+    "Скасовано користувачем.": "Geannuleerd door de gebruiker.",
+    "Розрахунок скасовано": "Berekening geannuleerd",
+    "Помилка": "Fout",
+    "Калькулятор розкладки\nверсія 3.8.0": "Calculator voor drukplanning\nVersie 3.8.0",
+    "Доступне оновлення": "Update beschikbaar",
+    "Автооновлення": "Automatische updates",
+    "У вас установлена актуальна версія.": "U hebt de nieuwste versie.",
+    "Автооновлення доступне у portable EXE-збірці.": "Automatische updates zijn beschikbaar in de draagbare EXE-build.",
+    "Доступна нова версія програми.": "Er is een nieuwe versie beschikbaar.",
+    "Поточна версія:": "Huidige versie:",
+    "Зміни:": "Wijzigingen:",
+    "Зменшити масштаб (Ctrl + −)": "Uitzoomen (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Inzoomen (Ctrl + +)",
+    "Стандартні ліміти": "Standaardlimieten",
+    "Оновити перелік з вхідного файла": "Lijst vernieuwen vanuit de invoerwerkmap",
+    "Що буде застосовано": "Toe te passen wijzigingen",
+    "Поточний результат": "Huidig resultaat",
+    "Основний результат": "Hoofdresultaat",
+    "Варіанти: паралельних процесів (0 = авто)": "Varianten: parallelle processen (0 = automatisch)",
+    "Варіанти: пар перемикачів, не більше": "Varianten: maximaal aantal schakelaarparen",
+    "Альтернативних розкладок (на групу)": "Alternatieve indelingen per groep",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatieven: maximaal extra vellen, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Berekeningsvarianten: tijdslimiet per groep, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "“Wat belemmert dit?”: tijdslimiet per controle, s",
+    "Пул розкладок і головна модель вибору": "Indelingspool en hoofdselectiemodel",
+    "Аналіз «Що заважає»": "Analyse “Wat belemmert dit?”",
+    "Ядер процесора: ": "CPU-kernen: ",
+    "Різні кольори в одному потоці — заборонено.": "Folie-elementen met verschillende foliekleuren op dezelfde baan zijn niet toegestaan.",
+    "Від 1 до 7": "Van 1 tot 7",
+    "Введіть числа секунд": "Voer tijdwaarden in seconden in",
+    "Наприклад": "Bijvoorbeeld",
+    "0 = без обмеження": "0 = onbeperkt",
+    "«Варіанти розрахунку»:": "“Berekeningsvarianten”:",
+    "Варіанти: пошук мінімального N / допуску": "Varianten: zoeken naar minimale N / tolerantie",
+    "с": "s",
+    "наприклад 15 або 0,5": "bijvoorbeeld 15 of 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Niet beschikbaar: “Alternatieve indelingen” staat op 0",
+    "Тьмяне": "Niet beschikbaar",
+    "Потік = стовпець": "Een baan is een kolom",
+    "Виберіть рядок.": "Selecteer een rij.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Selecteer precies twee bestanden (Ctrl+klik).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Controleer de invoergegevens. Zie de logbestanden en het rapport voor details.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "De PDF is nog niet gemaakt. Voer eerst een berekening uit.",
+    "Не вдалося записати user_settings.json": "Kan user_settings.json niet opslaan",
+    "Файл не знайдено: ": "Bestand niet gevonden: ",
+    "Вибір файла": "Selecteer een bestand",
+    "Файл результату": "Resultaatwerkmap",
+    "Виберіть ДВА файли результату": "Selecteer TWEE resultaatwerkmappen",
+    "Шаблон вхідного файлу": "Invoersjabloon",
+    "PDF схем": "Schema-PDF",
+    "Обробку зупинено": "Verwerking gestopt",
+    "Мої налаштування": "Mijn instellingen",
+    "Зберегти settings.json": "settings.json opslaan",
+    "Перевірка вхідного файла": "Controle van de invoerwerkmap",
+    "Калькулятор прочитав": "De calculator heeft gelezen",
+    "Відновлено налаштування за замовчуванням.": "Standaardinstellingen hersteld.",
+    "Зупинка розрахунку…": "Berekening wordt gestopt…",
+    "Результат: ": "Resultaat: ",
+    "Метод: ": "Methode: ",
+    "Порівняння: ": "Vergelijking: ",
+    "Виберіть папку результату.": "Selecteer een uitvoermap.",
+    "Застосуйте параметри варіанта": "De instellingen van het alternatief toepassen",
+    "Файл: ": "Bestand: ",
+    "Порівняти результати": "Resultaten vergelijken",
+    "Правила останнього запуску": "Regels voor de laatste run",
+    "Розрахунок триває": "Berekening bezig",
+    "Створено два файли:\n": "Er zijn twee bestanden gemaakt:\n",
+    "\nПапка: ": "\nMap: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row moet een geheel getal groter dan of gelijk aan 1 zijn",
+    "Не заповнено: ": "Vereiste waarden ontbreken: ",
+    "Введіть число": "Voer een getal in",
+    "неможливе за поточних параметрів — ": "is niet mogelijk met de huidige instellingen — ",
+    "вибрано: ": "geselecteerd: ",
+    " (не діє: «Деталі на склад» = Ні)": " (inactief: “Voorraadonderdelen” = Nee)",
+    "до ~": "tot ~",
+    " на кожну групу деталей + доуточнення ": " per onderdelengroep + verfijning ",
+    "; варіанти — до ~": "; varianten — tot ~",
+    " на групу у сценарії": " per groep in elk scenario",
+    "Типів аркушів: ": "Indelingstypen: ",
+    " (нижня межа ": " (ondergrens ",
+    "; мінімум доведено: ": "; minimum bewezen: ",
+    ") · чистих аркушів: ": ") · netto vellen: ",
+    " · порушень: ": " · overtredingen: ",
+    " типів, ": " indelingen, ",
+    "Час: ": "Tijden: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · CP-SAT-aanroepen: ",
+    ", ліміт вичерпано: ": ", tijdslimiet bereikt: ",
+    "Відтворюваний результат (детермінований режим)": "Reproduceerbaar resultaat (deterministische modus)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Niet ter productie doorsturen — zie het blad “Zelfcontrole”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "De update nu downloaden en installeren? De app wordt opnieuw gestart; instellingen, sjablonen, invoer-/uitvoergegevens en logbestanden blijven behouden.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Wacht tot de berekening klaar is voordat u de update installeert.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Installatie is alleen beschikbaar in de draagbare EXE-build voor Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Kan het EXE-bestand van de toepassing dat opnieuw moet worden gestart niet bepalen.",
+    "Потрібно повторно розпакувати повний пакет програми.": "U moet het volledige toepassingspakket opnieuw uitpakken.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Terugzetten naar 100% (Ctrl + 0). Gebruik Ctrl + muiswiel om te zoomen.\nSchaal en thema worden opgeslagen als “Mijn instellingen onthouden” is ingeschakeld.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Stopt de berekening in elke fase. Gedeeltelijk geschreven bestanden van deze run worden verwijderd.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Het aantal indelingen, overtredingen en de beste alternatieven verschijnt hier na de berekening.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Snelle controle zonder berekening: dubbele namen, lege oplagen, verdachte lakken of folie en te veel kleuren.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Selecteer een rij in het blad “Berekeningsvarianten” om de instellingen ervan naar het tabblad Parameters te kopiëren.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Selecteer twee PrintPlan_*.xlsx-bestanden om indelingstypen, oplagen en de plaatsing van onderdelen te vergelijken.",
+    "Різні елементи фольги, крім деталей без фольги": "Verschillende folie-elementen; geen onderdelen zonder folie",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Maximaal aantal inkten per vel (exclusief waterlak; max. 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Onderdelen met voor- en achterzijde mengen met onderdelen met alleen voorzijde",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Onderdelen met en zonder waterlak in de tweede doorgang mengen",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Waterlak in de tweede doorgang. Verboden (standaard): elk onderdeel op een vel moet dezelfde tweedelaagse waterlak gebruiken of geen. Toegestaan: slechts sommige onderdelen mogen de tweede doorgang vereisen, maar twee verschillende waterlakken in de tweede doorgang blijven onverenigbaar.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "In Colors, beide waterlakkolommen en Lacquer_UF beschrijft de tekst na “+” de achterzijde. Standaard toegestaan: onderdelen met achterzijdedruk mogen een vel delen met onderdelen met alleen voorzijde.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Onderdelen met en zonder warmtefolie op één vel mengen",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Verschillende foliematerialen (zilver + goud) op één vel",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Folie-elementen (cliché’s) op één baan (kolom)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Maximaal aantal indelingstypen per onderdeel (0 = onbeperkt)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "CP-SAT-workers (vast in deterministische modus)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Hoofdberekening: tijdslimiet per onderdelengroep, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Adviseur “Een indelingstype verwijderen”: tijdslimiet per optie, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Varianten: aantal vellen verfijnen na het minimaliseren van indelingstypen, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Kosten van het indelingstype”: tijdslimiet per aantal indelingen, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "2–3 indelingstypen verfijnen: tijdslimiet per groep, s (0 = uit)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Pc van de lage klasse (maximaal 4 kernen, 8 GB RAM): kortere limieten en 4 workers. Varianten draaien nog steeds parallel. De indelingspool en de verfijning zijn ingeschakeld, dus het aantal indelingstypen is meestal gelijk aan dat van Gemiddeld; het aantal vellen kan iets hoger zijn.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Gewone kantoor-pc (4–8 kernen): evenwichtige instellingen. Standaard.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Krachtige pc (8+ kernen, 16+ GB): langere limieten, 16 workers, meer verfijning, 3 alternatieven en meer schakelaarparen voor betere resultaten en meer opties; berekeningen duren aanzienlijk langer.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Stel alle limieten en aantallen handmatig in (de onderstaande velden worden bewerkbaar).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "De voorinstellingen Licht / Gemiddeld / Zwaar bepalen de tijdslimieten, CP-SAT-workers, alternatieven en schakelaarparen (de onderstaande velden zijn alleen-lezen). Bewerk in de modus Handmatig de onderstaande velden.\nDe modus is onafhankelijk van het aantal CPU-kernen, dus dezelfde modus geeft op elke pc hetzelfde resultaat; tragere pc’s hebben meer tijd nodig. De op kernen gebaseerde aanbeveling staat rechts.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Tijdslimieten voor exacte solvers. Een hogere limiet kan het resultaat verbeteren (minder vellen om uit te geven),\nmaar kost meer tijd. Het aantal indelingstypen wordt meestal binnen enkele seconden bewezen.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Voorraadonderdelen (vink de onderdelen uit de invoerwerkmap aan):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Selecteer voorraadonderdelen die boven de bestelde oplage mogen worden gedrukt zonder limiet voor de meerdruktolerantie (het teveel gaat naar voorraad). Geldt wanneer “Voorraadonderdelen” op Ja staat.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Zoek naar de minimale N en de minimale meer-/minderdruktolerantie waarmee overtredingen of een indelingstype verdwijnen.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "In de invoerwerkmap scheidt “+” in Colors / waterlak 1e doorgang / waterlak 2e doorgang / Lacquer_UF de voorzijde (vóór “+”) van de achterzijde (na “+”).\nInktlimieten, CMYK/Pantone, elke waterlakdoorgang en UV-lak worden voor elke zijde afzonderlijk gecontroleerd.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Ja (standaard): dezelfde invoer en instellingen geven op elke pc hetzelfde resultaat, met een vast aantal CP-SAT-workers en deterministische tijdslimieten. Nee: sneller op pc’s met meerdere kernen, maar resultaten kunnen per run licht verschillen.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Standaard: Nee (v3.6.3). Resultaten hangen alleen af van de invoerwerkmap en de instellingen. Ja: de beste indelingen worden opgeslagen in de cachemap naast de app en gebruikt als uitgangspunt voor de volgende berekening van dezelfde opdracht (ook na het wijzigen van instellingen, als de indeling geldig blijft).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Ja: alle indelingen die door de heuristiek, het exacte model, de cache, runs per enkel onderdeel en paren zijn gevonden, worden in een pool verzameld; een afzonderlijk model selecteert de beste combinatie van indelingstypen en oplagen.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Ja: voegt een blad “Belemmeringen” toe dat laat zien welk onderdeel of welke regel het verwijderen van een indelingstype verhindert.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Van 1 tot 7. Een vel kan niet meer dan 7 inkten bevatten (waterlak heeft een aparte sectie).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Voer altijd percentages in: 15 of 15% betekent 15%; 0,5 betekent 0,5%. Tot 999.999.999% (feitelijk onbeperkt).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Voer altijd een percentage in. 0 verbiedt minderdruk; 100 of meer staat drukken tot 1 exemplaar toe (een onderdeel kan geen oplage van nul hebben).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "De tolerantie geldt voor maximaal N onderdelen (het programma kiest welke); alle andere onderdelen worden in exact de bestelde oplage gedrukt.\nZie de bladen “Typereserve”, “Groepsblokkering” en “Typekosten” voor suggesties.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Plaats onderdelen op vellen. De invoerwerkmap wordt niet gewijzigd; resultaten worden in een apart bestand opgeslagen.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Ja: geselecteerde voorraadonderdelen mogen boven de bestelde oplage worden gedrukt zonder limiet voor de meerdruktolerantie; het teveel gaat naar voorraad en telt niet mee voor N.\nNee (standaard): voor alle andere onderdelen geldt de normale tolerantie.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Nee (standaard): de kolom “Posities van foliecliché’s” beperkt het aantal posities dat een onderdeel op een vel mag innemen tot het aantal cliché’s.\nJa schakelt deze limiet uit en maakt de aankoop van extra cliché’s mogelijk; het aantal aan te kopen cliché’s staat in de kolom “Aan te kopen foliecliché’s” op het blad “Overzicht van onderdelen”.\nDeze kolom geldt alleen voor onderdelen met folie (de kolom “Foliekleur” of de oude kolom Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Een alternatief mag tot dit percentage meer vellen gebruiken (inclusief machine-instelling) dan het hoofdresultaat.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "In de invoerwerkmap scheidt “+” in Colors, de waterlakkolommen voor de eerste en tweede doorgang en Lacquer_UF de voorzijde (vóór “+”) van de achterzijde (na “+”).\nElke waterlakdoorgang, de inktlimiet, CMYK/Pantone en UV-lak worden voor elke zijde afzonderlijk gecontroleerd.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Ingeschakeld: uw instellingen, tijdslimieten, schaal en thema worden opgeslagen in user_settings.json en hebben de volgende keer voorrang op de standaardwaarden (settings.json).\nUitgeschakeld: de app start telkens met de standaardinstellingen.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Zet alle velden terug naar hun standaardwaarden (settings.json). Bevestiging is vereist.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Verwijdert opgeslagen indelingen uit de cachemap. De volgende berekening begint helemaal opnieuw.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Maakt in de gekozen map een invoerwerkmapsjabloon met voorbeelden van geldige waarden in elke kolom, plus een gids met voorwaarden (.md). Deze bestanden kunnen aan een AI worden gegeven om spreadsheets van managers om te zetten naar het formaat van de calculator.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Opent de map van de app en selecteert het instellingenbestand (user_settings.json of settings.json) zodat u het met een andere gebruiker kunt delen om resultaten te vergelijken.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "De kolom “Foliekleur” (of de oude kolom Foil). VEL-niveau: Toegestaan laat onderdelen met en zonder folie een vel delen; Verboden vereist dat het vel alleen onderdelen met folie of alleen onderdelen zonder folie bevat.\nOf onderdelen zonder folie een baan mogen delen, wordt bepaald door “Folie-elementen op één baan”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Het foliemateriaal komt uit de kolom “Foliekleur” en wordt genormaliseerd met het materiaalwoordenboek (bijvoorbeeld Zilver). Een baan gebruikt altijd één materiaal.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Een baan is een kolom langs de lange zijde van het vel. Verschillende foliekleuren kunnen nooit een baan delen.\n“Eén folie-element per baan” staat alleen hetzelfde element toe.\n“Eén folie-element en onderdelen zonder folie” staat één element en onderdelen zonder folie toe.\n“Verschillende folie-elementen; geen onderdelen zonder folie” staat verschillende elementen toe maar geen onderdelen zonder folie.\n“Verschillende folie-elementen plus onderdelen zonder folie” (standaard) staat alles samen toe.\nAls er te weinig cliché’s zijn om een baan te vullen (eerste en derde modus), koop dan meer cliché’s of sta een gedeeltelijk vel toe.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Staat toe dat onderdelen die alleen CMYK-inkten gebruiken een vel delen met Pantone-onderdelen.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "De kolom Lacquer_UF. Twee verschillende UV-lakken kunnen nooit op hetzelfde vel worden gebruikt.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "De kolom Embossing. Homogeen: alle onderdelen gebruiken hetzelfde cliché of geen. Eén element zonder reliëf: één cliché mag worden gecombineerd met onderdelen zonder reliëf. Elke combinatie (standaard): verschillende cliché’s en onderdelen zonder reliëf mogen een vel delen.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "De kolom Debossing. Homogeen (standaard): alle onderdelen gebruiken dezelfde waarde voor negatief reliëf of geen. De gemengde modus staat één waarde voor negatief reliëf toe samen met onderdelen zonder negatief reliëf.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Normen voor machine-instelling uit de normenwerkmap: een percentage van de oplage van de indeling, op basis van de oplagestap en het aantal kleuren.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "De meer-/minderdruktolerantie geldt voor maximaal dit aantal onderdelen in de opdracht. Alle andere onderdelen worden in exact de bestelde oplage gedrukt. De app kiest welke onderdelen de tolerantie krijgen.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Het maximale aantal verschillende indelingstypen (T1, T2, …) waarop hetzelfde onderdeel mag voorkomen. 1 betekent dat elk onderdeel op één indelingstype voorkomt; 0 betekent onbeperkt; de standaardwaarde is 2. Deze beperking geldt voor de heuristiek, het exacte model, varianten en de zelfcontrole (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Alleen voor een RESTVEL: gebruik dit wanneer een onderdeel niet in zijn eentje een vel kan vullen (bijvoorbeeld omdat het maar twee foliecliché’s heeft) en een vol vel een extra indelingstype zou vereisen of de tolerantie zou schenden.\nJa staat één gedeeltelijk indelingstype per groep compatibele onderdelen toe; lege posities worden geminimaliseerd (in het schema weergegeven als “○ lege positie”).\nNee (standaard): compatibele onderdelen vullen de resterende posities volgens de toleratieregels (N onderdelen met tolerantie en “Voorraadonderdelen”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "Het “Gedeeltelijk restvel” geldt alleen voor een overgebleven onderdeel dat niet in zijn eentje een vel kan vullen (zie de tooltip van het veld).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "“Maximum aantal indelingstypen per onderdeel” beperkt op hoeveel verschillende indelingstypen hetzelfde onderdeel mag voorkomen (0 betekent onbeperkt).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "De berekening stoppen? Het resultaat van deze run wordt niet opgeslagen.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Dit resultaat heeft geen varianten (de berekening is zonder varianten uitgevoerd).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Kies waar het invoersjabloon en de gids met voorwaarden worden opgeslagen",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Voorraadonderdelen” staat op Ja, maar er zijn geen onderdelen geselecteerd (zie het tabblad “Oplage, tolerantie, machine-instelling”).",
+    "Мої налаштування збережено (user_settings.json).": "Mijn instellingen zijn opgeslagen (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "Mijn instellingen onthouden is uit; de volgende keer worden de standaardwaarden gebruikt.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Alle parameters, tijdslimieten en de gegevensstructuur terugzetten naar de standaardwaarden?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Selecteer een bestaande Excel-werkmap (geen tijdelijk ~$…-bestand).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "De instellingen zijn toegepast op het tabblad Parameters.\nVoer “Drukplan maken” uit om met deze instellingen een volledig resultaat te genereren.",
+    "Правила для вибраного файла і поточних параметрів": "Regels voor de geselecteerde werkmap en de huidige instellingen",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "De berekening loopt nog. Annuleren en de toepassing afsluiten?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "De huidige instellingen wijken af van de standaardinstellingen (settings.json).\n\nOpslaan in user_settings.json en dat bestand tonen? “Mijn instellingen onthouden” wordt ingeschakeld.\nNee — toon de standaard settings.json (die komt NIET overeen met de huidige instellingen).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nGeef beide bestanden aan de AI: het sjabloon toont het formaat, de gids legt de regels uit.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json is niet gevonden; de standaardinstellingen zijn toegepast. Sla ze op met de knop “settings.json opslaan”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: lege kolomkop voor ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: twee kolommen hebben dezelfde kop",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: de bladnaam voor onderdelen (sheets → parts) mag niet leeg zijn",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministische tijdseenheden (≈ seconden op een pc met 8 kernen; langer op een tragere pc)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Beste alternatieven zonder overtredingen (zie het blad “Berekeningsvarianten”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Gebruik “Alternatief toepassen…” om de instellingen van een alternatief toe te passen.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Er zijn geen alternatieven zonder overtredingen gevonden die beter zijn dan het hoofdresultaat.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " solveraanroepen zijn gestopt door de kloktijdlimiet in plaats van de deterministische limiet; dit deel van het resultaat kan op een andere pc afwijken (zie het blad “Tijden per stap”). Stel voor CP-SAT settings.json → solver → det_wall_cap_sec = 0 in; verhoog voor de terugvaloptie PuLP/HiGHS/CBC (zonder CP-SAT) de tijdslimiet van de adviseur.",
+    "так": "ja",
+    "ні": "nee",
+    "наприклад 3": "bijvoorbeeld 3",
+    "Застосувати варіант": "Variant toepassen",
+    "введіть числа секунд": "voer seconden in als getallen",
+    "Помилка автооновлення": "Fout bij automatische update",
+    "очікувався JSON-об’єкт": "er werd een JSON-object verwacht",
+    "Не вдалося запустити установник:\n\n": "Kan het installatieprogramma niet starten:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Kan de update niet voorbereiden:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Kan het installatieprogramma niet voorbereiden:\n\n",
+    "Не знайдено компонент установлення:\n": "Het installatieonderdeel is niet gevonden:\n",
+    "Результат не пройшов самоперевірку: ": "Het resultaat heeft de zelfcontrole niet doorstaan: ",
+    "Не вдалося прибрати тимчасовий updater": "Kan het tijdelijke updateprogramma niet verwijderen",
+    "Не вдалося записати журнал автооновлення": "Kan het updatelogboek niet schrijven",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Kan de netwerkmap met updates niet controleren:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nNiet ter productie doorsturen — zie het blad “Zelfcontrole”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nUw opgeslagen instellingen worden overschreven met de standaardinstellingen.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Paren schakelaars die het resultaat het sterkst hebben gewijzigd; 0 = niet berekenen.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatisch: maximaal 4 processen, één per 2 CPU-kernen; 1 = achtereenvolgens.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT-workers. In deterministische modus bepaalt dit aantal (niet de pc-kernen) het resultaat.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (voor een andere gebruiker: plaats het naast het programma — het heeft voorrang op settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hoeveel andere indelingen met hetzelfde aantal indelingstypen worden getoond (blad “Alternatieve indelingen”); 0 = niet zoeken.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Voor vergelijking met een andere pc: “Solvercache” = Ja — de start van de berekening hangt af van eerdere runs op deze pc. Voor identieke resultaten op beide pc’s zet u “Solvercache” op Nee (tabblad “Solver en tijd”) en rekent u opnieuw.",
+    "Закуповувати додаткові кліше конгреву": "Aankoop van extra reliëfcliché’s toestaan",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Nee (standaard): de kolom ‘Posities van reliëfcliché’s’ beperkt het aantal posities van een onderdeel op een vel tot het aantal reliëfcliché’s.\nJa heft deze beperking op en staat bijkopen toe; het aantal staat in de kolom ‘Aan te kopen reliëfcliché’s’ op het blad ‘Overzicht van onderdelen’.\nDeze kolom geldt alleen voor onderdelen met reliëf (Embossing).",
+    "Результат не пройшов самоперевірку:": "Het resultaat heeft de zelfcontrole niet doorstaan: :",
+    "Результат не пройшов самоперевірку": "Het resultaat heeft de zelfcontrole niet doorstaan: ",
+    "Наприклад 15 або 0,5": "bijvoorbeeld 15 of 0,5",
+    " чистих аркушів": " netto vellen",
+    "Увага: ": "waarschuwing: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Zelfcontrole",
+    "Деталей": "Onderdelen",
+    "Деталь": "Onderdeel",
+    "Лак ВД 1-ий прогін": "Waterlak, 1e doorgang",
+    "Лак ВД 2-ий прогін": "Waterlak, 2e doorgang",
+    "№": "Nr.",
+    "Замовлено, шт": "Besteld, st.",
+    "Надруковано, шт": "Gedrukt, st.",
+    "Статус": "Status",
+    "Деталі на аркуші (№ назва:позицій)": "Onderdelen op vel (nr. naam:posities)",
+    "Чистих аркушів": "Netto vellen",
+    "Так": "Ja",
+    "Ні": "Nee",
+    "Дозволено": "Toegestaan",
+    "Заборонено": "Verboden",
+    "Ф:": "Fol.:",
+    "К:": "Rel.:",
+    "Деб:": "Neg.:",
+    "ВД 1:": "WL 1:",
+    "ВД 2:": "WL 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Indeling",
+    "Тип": "Indeling",
+    "УФ-лак": "UV-lak",
+    "порожня позиція": "lege positie",
+    "без фольги": "geen folie",
+    "без фарб": "geen inkten",
+    "чистих аркушів": "netto vellen",
+    "порожніх позицій": "lege posities",
+    "фарб": "inkten",
+    "Сценарій": "Scenario",
+    "Типів аркушів": "Indelingen",
+    "Оцінка": "Score",
+    "Рівень": "Niveau",
+    "Рядок": "Rij",
+    "Повідомлення": "Bericht",
+    "Деталі на склад (перелік)": "Voorraadonderdelen (lijst)",
+    "Кеш розв’язків": "Solvercache",
+    "Є порушення": "Er zijn overtredingen",
+    "ПОМИЛКА": "FOUT",
+    "Помилка": "Fout",
+    "немає": "geen",
+    "Проблем не виявлено": "Geen problemen gevonden",
+    "Не знайдено": "Niet gevonden",
+    "НЕПОВНИЙ": "ONVOLLEDIG",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Velindelingen: de posities van onderdelen blijven tijdens de hele oplage ongewijzigd. # = onderdeelnummer (zie de legenda rechts).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fol.: — warmtefolie (vulling — foliekleur, sleutel in de kop van elk vel en in de legenda; wit — geen folie, paars — kleur niet herkend). Rel.: — reliëf (cliché). WL 1: / WL 2: — waterlakken voor de eerste / tweede doorgang op de voorzijde. UV: — UV-lak voorzijde. Blauwe rand: doorlopend dik — UV voorzijde, gestippeld — alleen UV achterzijde, dubbel — UV op beide zijden. CMYK: — proceskleuren van het onderdeel (een ontbrekende letter — die kleur ontbreekt). P: — Pantone. Achter: — kleuren achterzijde; Achter WL 1: / Achter WL 2: / Achter UV: — lakken achterzijde. Lakken op beide zijden staan ook in de kop van het vel.",
+    "Версія програми": "Versie van de toepassing",
+    "Кількість типів аркушів": "Aantal indelingstypen",
+    "Метод розрахунку": "Berekeningsmethode",
+    "Розв’язувачі (доступні)": "Beschikbare solvers",
+    "Розв’язувачі (недоступні)": "Niet-beschikbare solvers",
+    "Ядер процесора": "CPU-kernen",
+    "Відтворюваний результат (детермінований режим)": "Reproduceerbaar resultaat (deterministische modus)",
+    "Потоків CP-SAT": "CP-SAT-workers",
+    "Груп зі стартом із кешу": "Groepen gestart vanuit de cache",
+    "Версії розв’язувачів": "Solverversies",
+    "Звірка з іншим ПК": "Vergelijking tussen pc’s",
+    "Розкладок у пулі (усі групи)": "Indelingen in de pool (alle groepen)",
+    "Груп сумісних деталей": "Compatibele onderdelengroepen",
+    "Нижня межа кількості типів (гарантована)": "Gegarandeerde ondergrens voor indelingstypen",
+    "Розрив до нижньої межі, типів": "Kloof met de ondergrens, indelingen",
+    "Мінімум типів доведено глобально": "Globaal minimum aantal indelingen bewezen",
+    "Типів у евристиці": "Aantal indelingen van de heuristiek",
+    "Кількість порушень": "Aantal overtredingen",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Onderdelen met gedrukte oplage afwijkend van de bestelling (binnen tolerantie)",
+    "Дозволено таких деталей (N)": "Maximaal aantal onderdelen dat mag afwijken (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Maximaal aantal indelingen voor één onderdeel (werkelijk)",
+    "Деталей з надлишком на склад": "Onderdelen met teveel naar voorraad",
+    "Надлишок на склад, шт": "Teveel naar voorraad, st.",
+    "Неповних типів аркушів (порожні позиції)": "Gedeeltelijke indelingen (lege posities)",
+    "Порожніх позицій усього": "Totaal aantal lege posities",
+    "Докупити кліше фольги усього, шт": "Aan te kopen foliecliché’s, totaal",
+    "Надтираж усього, шт": "Totale meerdruk, st.",
+    "Недодрук усього, шт": "Totale minderdruk, st.",
+    "Перепідбір тиражів після злиття": "Herverdeling van oplagen na samenvoegen",
+    "Оброблено деталей": "Verwerkte onderdelen",
+    "Контрольна сума вхідного файла (SHA-256)": "Controlesom van de invoerwerkmap (SHA-256)",
+    "Час розрахунку, с": "Rekentijd, s",
+    "Орієнтація": "Oriëntatie",
+    "Code:позицій": "Code:posities",
+    "New Item number:позицій": "Nieuw artikelnummer:posities",
+    "К-сть фарб": "Aantal inkten",
+    "Лаки": "Lakken",
+    "Лак ВД 1-ий прогін: деталі": "Waterlak, 1e doorgang: onderdelen",
+    "Лак ВД 2-ий прогін: деталі": "Waterlak, 2e doorgang: onderdelen",
+    "УФ-лак: позицій": "UV-lak: posities",
+    "УФ-лак: типи": "UV-lak: typen",
+    "УФ-лак: деталі": "UV-lak: onderdelen",
+    "Фольга: позицій": "Folie: posities",
+    "Фольга: матеріали": "Folie: materialen",
+    "Фольга: типи": "Folie: typen",
+    "Фольга: деталі": "Folie: onderdelen",
+    "Потоків з фольгою": "Foliebanen",
+    "Конгрев: позицій": "Reliëf: posities",
+    "Конгрев: типи": "Reliëf: typen",
+    "Конгрев: деталі": "Reliëf: onderdelen",
+    "Зі зворотом: позицій": "Achterzijde: posities",
+    "Зворот: деталі": "Achterzijde: onderdelen",
+    "Debossing: позицій": "Negatief reliëf: posities",
+    "Debossing: деталі": "Negatief reliëf: onderdelen",
+    "Мінімум за допуском, шт": "Minimum binnen tolerantie, st.",
+    "Максимум за допуском, шт": "Maximum binnen tolerantie, st.",
+    "Відхилення, шт": "Verschil, st.",
+    "Відхилення, %": "Verschil, %",
+    "Допуск деталі, %": "Tolerantie onderdeel, %",
+    "Типів аркушів з деталлю": "Indelingen met het onderdeel",
+    "На типах аркушів": "Op indelingen",
+    "Кліше фольги (вхід)": "Foliecliché’s (invoer)",
+    "Макс. позицій на одному типі": "Max. posities op één indeling",
+    "Докупити кліше": "Aan te kopen cliché’s",
+    "Група": "Groep",
+    "Тираж, шт": "Oplage, st.",
+    "Деталі (№)": "Onderdelen (nr.)",
+    "Типів (евристика)": "Indelingen (heuristiek)",
+    "Типів (результат)": "Indelingen (resultaat)",
+    "Нижня межа (гарантована)": "Ondergrens (gegarandeerd)",
+    "Мінімум групи (точна модель)": "Groepsminimum (exact model)",
+    "Мінімум доведено": "Minimum bewezen",
+    "Резерв до нижньої межі, типів": "Reserve boven de ondergrens, indelingen",
+    "Що визначає нижню межу": "Toelichting op de ondergrens",
+    "Розкладок у пулі": "Indelingen in de pool",
+    "Стан розрахунку": "Berekeningsstatus",
+    "Що прибере тип (порадник)": "Wat een indeling zou kunnen verwijderen (adviseur)",
+    "Фаза B CP-SAT: ціль": "CP-SAT fase B: doelfunctie",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT fase B: ondergrens",
+    "Фаза B CP-SAT: розрив": "CP-SAT fase B: kloof",
+    "Група A": "Groep A",
+    "Група B": "Groep B",
+    "Деталі A": "Onderdelen A",
+    "Деталі B": "Onderdelen B",
+    "Пар деталей": "Onderdeelparen",
+    "Що блокує (пар: правило)": "Blokkerende factor (paar: regel)",
+    "Перемикачі, що можуть зняти блокування": "Instellingen die de blokkade kunnen opheffen",
+    "Висновок": "Conclusie",
+    "Надтираж, шт": "Meerdruk, st.",
+    "Різниця від основного, аркушів": "Verschil met hoofdresultaat, vellen",
+    "Аркушів за кожен прибраний тип": "Vellen per verwijderde indeling",
+    "Розподіл типів по групах": "Indelingen per groep",
+    "Парето (серед знайдених)": "Pareto (onder de gevonden)",
+    "Статус (v3.3.0)": "Status (v3.3.0)",
+    "Альтернатива": "Alternatief",
+    "Порівняно з основним": "Vergeleken met het hoofdresultaat",
+    "Типів у групі": "Indelingen in de groep",
+    "Деталь / правило": "Onderdeel / regel",
+    "Без ліміту допуску вгору (на склад)": "Geen limiet voor meerdruktolerantie (voorraad)",
+    "Без цієї деталі": "Zonder dit onderdeel",
+    "Причина / що змінити": "Reden / voorgestelde wijziging",
+    "Показник": "Maat",
+    "Значення": "Waarde",
+    "Правило": "Regel",
+    "Опис": "Beschrijving",
+    "Параметри запуску (внутрішні ключі)": "Runparameters (interne sleutels)",
+    "Етап": "Stap",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Duur, s",
+    "Час процесора, с": "CPU-tijd, s",
+    "Процесор / тривалість": "CPU / duur",
+    "Викликів CP-SAT": "CP-SAT-aanroepen",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-aanroepen (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Tijdslimiet bereikt",
+    "Оптимум доведено": "Optimum bewezen",
+    "CP-SAT: детермінований час": "CP-SAT: deterministische tijd",
+    "CP-SAT: реальний час, с": "CP-SAT: kloktijd, s",
+    "Секунд на одиницю детермінованого часу": "Seconden per eenheid deterministische tijd",
+    "Спрацював запобіжник реального часу": "Kloktijdbeveiliging geactiveerd",
+    "Кількість": "Aantal",
+    "Примітка": "Opmerking",
+    "Змінено": "Gewijzigd",
+    "Різниця від основного": "Verschil met hoofdresultaat",
+    "Що змінилось": "Wat is gewijzigd",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Indelingstypen ↔ netto vellen (groen = beste, Pareto)",
+    "Найкращі (Парето)": "Beste (Pareto)",
+    "Інші": "Overig",
+    "Типи аркушів ↔ чисті аркуші": "Indelingstypen ↔ netto vellen",
+    "Лист «Що заважає»": "Blad “Belemmeringen”",
+    "На склад": "Voorraad",
+    "У допуску": "Binnen tolerantie",
+    "Недодрук понад допуск": "Minderdruk buiten tolerantie",
+    "Надтираж понад допуск": "Meerdruk buiten tolerantie",
+    "Не розміщено (див. «Проблеми»)": "Niet geplaatst (zie “Problemen”)",
+    "без обмеження": "onbeperkt",
+    "Немає норм приладки для ": "Geen normen voor machine-instelling voor ",
+    " фарб — взято групу ": " inkten; de groep met ",
+    " (індивідуальний)": " (individueel)",
+    " · на склад: угору без обмеження": " · voorraad: onbeperkte meerdruk",
+    " · НЕПОВНИЙ: порожніх позицій ": " · GEDEELTELIJK: lege posities ",
+    ", потоки = стовпці ↓": ", invoer langs kolommen ↓",
+    ", потоки = ряди →": ", invoer langs rijen →",
+    "позиції незмінні протягом тиражу": "posities blijven tijdens de hele oplage ongewijzigd",
+    "Правило:": "Regel:",
+    "Закуповувати додаткові кліше конгреву": "Aankoop van extra reliëfcliché’s toestaan",
+    "Кліше конгреву (вхід)": "Reliëfcliché’s (invoer)",
+    "Докупити кліше конгреву": "Aan te kopen reliëfcliché’s",
+    "Докупити кліше конгреву усього, шт": "Aan te kopen reliëfcliché’s, totaal",
+    "Немає": "geen",
+    "потоки = стовпці ↓": "invoer langs kolommen ↓",
+    "потоки = ряди →": "invoer langs rijen →",
+    "зворот": "achter",
+    "ВД 1-го прогону": "WL 1",
+    "ВД 2-го прогону": "WL 2",
+    "неповний": "GEDEELTELIJK",
+    "Зв:": "Achter:",
+    "Зв ВД 1:": "ACHTER WL 1:",
+    "Зв ВД 2:": "ACHTER WL 2:",
+    "Зв УФ:": "ACHTER UV:",
+    "Фарби": "Inkten",
+    "Порожніх позицій": "lege posities",
+    "Колонки вхідного файла": "Invoerkolommen",
+    "Метод": "Methode: ",
+    " фарб": " inkten",
+    "зворот: ": "achter: ",
+    "лице: ": "voor: ",
+    "Параметри:": "Parameters:"
+  },
+  "template": {
+    "parts_sheet": "Onderdelen",
+    "columns_sheet": "Kolomgids",
+    "rows_sheet": "Voorbeeldgids",
+    "parsed_sheet": "Gelezen voorbeelden",
+    "rules_sheet": "Voorwaarden"
+  },
+  "columns": {
+    "PartName": "Onderdeel",
+    "SummaryPart": "Onderdeel",
+    "RequiredQty": "Gevraagde oplage",
+    "Colors": "Kleuren voorzijde",
+    "Lacquer_VD": "Waterlak, 1e doorgang",
+    "Lacquer_VD2": "Waterlak, 2e doorgang",
+    "Lacquer_UF": "UV-lak voorzijde",
+    "Foil": "Folie",
+    "Embossing": "Reliëf",
+    "Debossing": "Negatief reliëf",
+    "FoilMax": "Posities van foliecliché’s",
+    "Code": "Code",
+    "NewItem": "Nieuw artikelnummer",
+    "FoilColor": "Foliekleur",
+    "FoilElement": "Foliestempelelementen",
+    "PartTolPlusPct": "Tolerantie meerdruk onderdeel, %",
+    "PartTolMinusPct": "Tolerantie minderdruk onderdeel, %",
+    "SummaryNo": "Nr.",
+    "SummaryRequiredQty": "Besteld, st.",
+    "SummaryPrintedQty": "Gedrukt, st.",
+    "SummaryStatus": "Status",
+    "TypeParts": "Onderdelen op vel (nr. naam:posities)",
+    "TypeNetSheets": "Netto vellen",
+    "EmbossMax": "Posities van reliëfcliché’s"
+  },
+  "glossary": {
+    "part": "Onderdeel",
+    "foil": "Folie",
+    "embossing": "Reliëf",
+    "debossing": "Negatief reliëf",
+    "net_sheets": "Netto vellen",
+    "sheet": "Vel",
+    "sheet_type": "Veltype",
+    "layout": "Indeling",
+    "position": "Positie",
+    "foil_material": "Foliemateriaal",
+    "foil_die": "Foliecliché",
+    "foil_lane": "Foliebaan",
+    "aqueous_coating": "Waterlak",
+    "uv_coating": "UV-lak",
+    "back_side": "Achterzijde",
+    "makeready": "Instellen van de machine",
+    "stock_parts": "Voorraadonderdelen",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Nr.",
+      "Onderdeel",
+      "Code",
+      "Nieuw artikelnummer",
+      "Posities",
+      "Folie (kleur)",
+      "Reliëf / Negatief reliëf",
+      "Waterlak, 1e doorgang (voor)",
+      "Waterlak, 2e doorgang (voor)",
+      "UV-lak (voor)",
+      "CMYK",
+      "Pantone",
+      "Achter: inkten; WL 1; WL 2; UV"
+    ],
+    "aqueous": "Waterlak",
+    "uv": "UV-lak",
+    "title": "Velschema’s",
+    "empty": "lege positie",
+    "note": "Fol.: warmtefolie; Rel.: reliëf; Neg.: negatief reliëf; WL 1 / WL 2: waterlakken per doorgang; UV: UV-lak; ACHTER: achterzijde; PMS: Pantone-kleuren. De posities blijven tijdens de hele oplage ongewijzigd.",
+    "unknown_colour": "niet-herkende kleur",
+    "no_foil": "geen folie",
+    "back": "Achter",
+    "front": "Voor",
+    "no_inks": "geen inkten",
+    "flows_columns": "invoer langs kolommen ↓",
+    "flows_rows": "invoer langs rijen →",
+    "net_sheets": "netto vellen",
+    "partial": "GEDEELTELIJK",
+    "empty_positions": "lege posities",
+    "colors": "inkten"
+  },
+  "template_text": {
+    "Деталь": "Onderdeel",
+    "ВД лак 1-ий прогін": "Waterlak, 1e doorgang",
+    "ВД-лак 2-ий прогін": "Waterlak, 2e doorgang",
+    "УФ лице": "UV-lak voorzijde",
+    "Конгрев": "Reliëf",
+    "№": "Nr.",
+    "Рівень": "Niveau",
+    "Рядок": "Rij",
+    "Повідомлення": "Bericht",
+    "Допуск + %": "Tolerantie meerdruk, %",
+    "Допуск − %": "Tolerantie minderdruk, %",
+    "ПОМИЛКА": "FOUT",
+    "немає": "geen",
+    "Виберіть рядок.": "Selecteer een rij.",
+    "так": "ja",
+    "ні": "nee",
+    "Внутрішній ключ": "Interne sleutel",
+    "Заголовок у файлі": "Kop in de werkmap",
+    "Обов’язкова": "Verplicht",
+    "Рядок Excel": "Excel-rij",
+    "Що показує рядок": "Wat dit voorbeeld laat zien",
+    "Повідомлення калькулятора": "Bericht van de calculator",
+    "Тираж прочитано": "Gelezen oplage",
+    "Фарби лице": "Inkten voorzijde",
+    "Фарби зворот": "Inkten achterzijde",
+    "Лак ВД лице": "Waterlak voorzijde",
+    "Лак ВД зворот": "Waterlak achterzijde",
+    "ВД лак 1-ий прогін лице": "Waterlak 1e doorgang, voorzijde",
+    "ВД лак 1-ий прогін зворот": "Waterlak 1e doorgang, achterzijde",
+    "ВД-лак 2-ий прогін лице": "Waterlak 2e doorgang, voorzijde",
+    "ВД-лак 2-ий прогін зворот": "Waterlak 2e doorgang, achterzijde",
+    "УФ зворот": "UV-lak achterzijde",
+    "Колір фольги (у файлі)": "Foliekleur (zoals ingevoerd)",
+    "Колір фольги (нормалізовано)": "Foliekleur (genormaliseerd)",
+    "Елементи тиснення фольгою": "Warmtefolie-stempelelementen",
+    "Фольга: елемент-кліше (колір + візерунок)": "Foliecliché (kleur + patroon)",
+    "Макс. позицій (кліше)": "Max. posities (cliché’s)",
+    "Колонка": "Kolom",
+    "Що писати": "Wat in te voeren",
+    "Що буде при порушенні": "Wat er gebeurt als het ongeldig is",
+    "Колір": "Kleur",
+    "Ключові слова (початок слова; UA / EN)": "Trefwoorden (woordbegin; UK / EN)",
+    "Запис у клітинці": "Invoer in de cel",
+    "Як калькулятор прочитає": "Hoe de calculator het leest",
+    "Як писати правильно": "Juiste notatie",
+    "Шаблон вхідного файлу Print Plan Solver ": "Invoersjabloon van Print Plan Solver ",
+    " — опис умов формування": " — gids voor formaat en verwerking",
+    "1. Завдання (для ШІ-конвертера)": "1. Opdracht voor de AI-converter",
+    "2. Як сформовано цей шаблон": "2. Hoe dit sjabloon is opgebouwd",
+    "3. Вимоги до файлу": "3. Vereisten voor de werkmap",
+    "4. Правила значень": "4. Regels voor gegevensinvoer",
+    "4.1. Загальні": "4.1. Algemeen",
+    "4.2. По колонках": "4.2. Kolomoverzicht",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Hoe elke kolom het plan beïnvloedt",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Woordenboek van foliekleuren (normalisatie voor “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Geweigerde invoer (fouten)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Geaccepteerd met waarschuwingen (corrigeer indien mogelijk aan de bron)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Dubbelzinnige invoer: geaccepteerd, maar niet zoals bedoeld geïnterpreteerd",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Berichten van de calculator voor dit sjabloon",
+    "10. Порядок роботи ШІ-конвертера": "10. Werkwijze voor AI-conversie",
+    "Мінімальний рядок": "Minimale rij",
+    "Тираж цілим числом": "Oplage als geheel getal",
+    "Тираж текстом із пробілом тисяч": "Oplage als tekst met duizendtalscheidingsteken",
+    "Тираж з нерозривним пробілом": "Oplage met een niet-afbrekende spatie",
+    "Тираж текстом без пробілів": "Oplage als tekst zonder scheidingstekens",
+    "Тираж із нульовою дробовою частиною": "Oplage met een decimaal deel van nul",
+    "Малий тираж": "Kleine oplage",
+    "Дуже великий тираж": "Zeer grote oplage",
+    "Тираж нуль": "Oplage nul",
+    "CMYK скорочено": "CMYK-afkorting",
+    "CMYK розгорнуто": "CMYK voluit",
+    "Одна фарба": "Eén inkt",
+    "CMYK і один Pantone": "CMYK plus één Pantone",
+    "Pantone з повною назвою": "Volledige Pantone-namen",
+    "Сім фарб на лиці": "Zeven inkten op de voorzijde",
+    "Лише Pantone без CMYK": "Alleen Pantone, geen CMYK",
+    "Довільний регістр і пробіли": "Gemengde hoofdletters en extra spaties",
+    "Те саме Pantone латиницею": "Dezelfde Pantone met Latijnse C",
+    "Фарби через кому": "Inkten gescheiden door komma’s",
+    "Pantone числом у клітинці": "Pantone als getal ingevoerd",
+    "Без фарб, лише лак": "Geen inkten, alleen lak",
+    "Зворот CMYK": "CMYK op voor- en achterzijde",
+    "Зворот з Pantone": "Achterzijde met Pantone",
+    "Зворот лише чорний": "Achterzijde alleen zwart",
+    "Лише зворот": "Alleen achterzijde",
+    "Зворот на сім фарб": "Zeven inkten op de achterzijde",
+    "Зайвий плюс": "Extra plusteken",
+    "Лак ВД матовий": "Matte waterlak",
+    "Лак ВД глянцевий": "Glanzende waterlak",
+    "Лак без «ВД»": "Laknaam zonder “water”",
+    "ВД лак обидва прогони": "Waterlak in beide doorgangen",
+    "Лак ВД на лиці і на звороті": "Waterlak op voor- en achterzijde",
+    "Лак ВД лише на звороті": "Waterlak alleen op de achterzijde",
+    "ВД-лак 2-ий прогін лише на звороті": "Waterlak 2e doorgang alleen op de achterzijde",
+    "Те саме лак з іншим написанням": "Dezelfde lak met andere spelling",
+    "УФ-лак Glossy": "UV-lak: glanzend",
+    "УФ-лак Matt": "UV-lak: mat",
+    "УФ-лак українською": "UV-lak ingevoerd in het Oekraïens",
+    "УФ-лак лице і зворот": "UV-lak op voor- en achterzijde",
+    "УФ-лак лише на звороті": "UV-lak alleen op de achterzijde",
+    "УФ-лак з довільною назвою": "UV-lak met een eigen naam",
+    "Лак ВД і УФ-лак разом": "Water- en UV-lak samen",
+    "Лише конгрев": "Alleen reliëf",
+    "Лише Debossing": "Alleen negatief reliëf",
+    "Конгрев і Debossing разом": "Reliëf en negatief reliëf samen",
+    "Конгрев з іншим написанням": "Reliëf met andere spelling",
+    "Ліміт кліше без фольги": "Limiet voor foliecliché’s zonder folie",
+    "Code текстом із нулями": "Code als tekst met voorloopnullen",
+    "Code буквено-цифровий": "Alfanumerieke code",
+    "Code числом без формату": "Code als getal zonder opmaak",
+    "Code і New Item порожні": "Code en Nieuw artikel leeg",
+    "Допуск числами": "Tolerantie als getallen",
+    "Допуск текстом із %": "Tolerantie als tekst met procenttekens",
+    "Допуск з комою": "Tolerantie met decimale komma",
+    "Допуск нуль": "Nultolerantie",
+    "Лише допуск угору": "Alleen meerdruktolerantie",
+    "Дуже великий допуск угору": "Zeer grote meerdruktolerantie",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Alle kolommen: voorzijde, achterzijde, lakken, zilverfolie",
+    "Золота фольга + Pantone + лак окремий прогін": "Goudfolie, Pantone en aparte lakdoorgang",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Groene folie, zeven inkten, UV-lak alleen op de achterzijde",
+    "Лише зворот із лаком і Debossing": "Alleen achterzijde, met lak en negatief reliëf",
+    "Голограма і конгрев без Pantone": "Holografische folie en reliëf, geen Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Voorraadonderdeel: grote oplage, geen tolerantie",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Voor dit resultaat zijn geen alternatieven beschikbaar (de berekening is zonder alternatieven uitgevoerd).",
+    "Конгрев з лімітом кліше": "Reliëf met cliché-limiet",
+    "Ліміт кліше конгреву без конгреву": "Reliëfcliché-limiet zonder reliëf",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Kolom ‘Posities van reliëfcliché’s’: hoeveel posities van het onderdeel op één vel mogen staan (zoveel reliëfcliché’s zijn er).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Het getal in de kolom ‘Posities van reliëfcliché’s’ geldt alleen voor onderdelen met reliëf; hier is Embossing leeg, dus het getal wordt genegeerd (informatieve melding).",
+    "Макс. позицій (кліше конгреву)": "Max. posities (reliëfcliché’s)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Posities van reliëfcliché’s: hoeveel posities van een onderdeel met reliëf mogelijk zijn op één veltype."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Reliëf",
+    "Колір фольги": "Foliekleur",
+    "Зворот": "Achter",
+    "немає": "geen",
+    "Шаблон вхідного файлу": "Invoersjabloon",
+    "так (може бути порожньою)": "ja (mag leeg zijn)",
+    "Як калькулятор прочитає": "Hoe de calculator het leest",
+    "інформаційне повідомлення": "informatief bericht",
+    "опис умов": "gids met voorwaarden",
+    "опис умов формування": "gids voor formaat en verwerking",
+    "Створено ": "Gegenereerd ",
+    "рядків-прикладів": "voorbeeldrijen",
+    "лист «": "blad “",
+    "кожен рядок показує": "elke rij toont",
+    "допустимий варіант запису": "een ondersteunde manier om in te voeren",
+    "Це не реальне замовлення": "Dit is geen echte opdracht",
+    "вигадані": "synthetisch",
+    "Завдання": "Opdracht",
+    "Перетворити таблиці менеджерів": "Zet productiespreadsheets om",
+    "Калькулятор читає лише цей лист": "De calculator leest alleen dit blad",
+    "порожня клітинка означає": "een lege cel betekent",
+    "Одна деталь = один рядок": "Eén onderdeel per rij",
+    "унікальна в межах файла": "moet uniek zijn in de werkmap",
+    "Тираж": "Oplage",
+    "ціле число штук": "een geheel aantal stuks",
+    "зазначте це у звіті конвертації": "leg dit vast in het conversierapport",
+    "лишайте порожнім": "laat leeg",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "De uitvoer moet een .xlsx-bestand met WAARDEN zijn",
+    "помилок бути не повинно": "er mogen geen fouten zijn",
+    "Кожна колонка покрита": "Elke kolom is gedekt",
+    "рядків-прикладів ": "voorbeeldrijen: ",
+    "калькулятор пропускає": "de calculator slaat over",
+    "Кожен рядок позначено рівнем": "Elke rij heeft een niveau",
+    "писати саме так": "gebruik dit formaat",
+    "приймається": "geaccepteerd",
+    "калькулятор лише повідомляє": "de calculator meldt",
+    "калькулятор видає повідомлення": "de calculator geeft een bericht",
+    "у розрахунок не потрапляє": "uitgesloten van de berekening",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Het sjabloon bevat geen rijen die de calculator zou weigeren",
+    "попереджень ": "waarschuwingen: ",
+    "інформаційних ": "informatieve berichten: ",
+    "Список повідомлень": "Zie de berichten",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "toont hoe de calculator elke rij heeft gelezen",
+    "Формул у шаблоні немає": "Het sjabloon bevat geen formules",
+    "Довідник кольорів фольги": "Woordenboek van foliekleuren",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Het sjabloon is onafhankelijk van de huidige berekeningsinstellingen",
+    "стандартними параметрами": "standaardinstellingen",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Het sjabloon bevat DIVERSE voorbeelden, geen echte opdracht",
+    "це очікувано": "dit is te verwachten",
+    "Вимоги до файлу": "Vereisten voor de werkmap",
+    "тимчасові файли": "tijdelijke bestanden",
+    "рядок заголовків": "koprij",
+    "помилка": "fout",
+    "Заголовки колонок унікальні": "Kolomkoppen moeten uniek zijn",
+    "Порядок колонок довільний": "Kolommen mogen in elke volgorde staan",
+    "Обов’язкові колонки": "Verplichte kolommen",
+    "Необов’язкові": "Optioneel",
+    "Повністю порожні рядки пропускаються": "Volledig lege rijen worden overgeslagen",
+    "Калькулятор вхідний файл не змінює": "De calculator wijzigt de invoerwerkmap niet",
+    "Правила значень": "Regels voor gegevensinvoer",
+    "Порожньо =": "Leeg betekent",
+    "Порожньо —": "Leeg betekent",
+    "зайві/нерозривні стискаються до одного": "extra en niet-afbrekende spaties worden samengevoegd",
+    "Регістр і кириличні/латинські двійники": "Hoofdletters en Cyrillische/Latijnse look-alike letters",
+    "не роблять назви": "maken namen niet",
+    "різними": "verschillend",
+    "Лице / зворот": "Voorzijde / achterzijde",
+    "до першого «+» — лице": "vóór de eerste “+” staat de voorzijde",
+    "після нього — зворот": "alles daarna is de achterzijde",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Toleratiewaarden zijn ALTIJD percentages",
+    "По колонках": "Per kolom",
+    "Порожня назва": "Een lege naam",
+    "попередження": "waarschuwing",
+    "Ліміт кліше": "Limiet voor foliecliché’s",
+    "НЕ приймає": "accepteert NIET",
+    "Що приймається з попередженням": "Geaccepteerd met een waarschuwing",
+    "Небезпечні записи": "Dubbelzinnige invoer",
+    "калькулятор прочитає": "de calculator zal lezen",
+    "Повідомлення калькулятора": "Berichten van de calculator",
+    "Порядок роботи": "Werkwijze",
+    "Зберегти .xlsx зі значеннями": "Sla een .xlsx-werkmap met waarden op",
+    "Рядки: ": "Rijen: ",
+    "Деталь:": "Onderdeel:",
+    "Фарби:": "Inkten:",
+    "Фольга:": "Folie:",
+    "Лаки:": "Lakken:"
+  },
+  "parameter_values": {
+    "yes": "Ja",
+    "no": "Nee",
+    "allow": "Toegestaan",
+    "forbid": "Verboden",
+    "emb_same": "Alleen homogeen vel",
+    "deb_same": "Alleen homogeen vel",
+    "emb_one": "Eén element zonder reliëf",
+    "emb_any": "Elke combinatie",
+    "deb_mix": "Te combineren met onderdelen zonder negatief reliëf",
+    "fc_one": "Slechts één element per baan",
+    "fc_plain": "Eén element en onderdelen zonder folie",
+    "fc_mixed": "Verschillende folie-elementen zonder gewone onderdelen",
+    "fc_any": "Verschillende folie-elementen plus gewone onderdelen",
+    "calc_light": "Licht",
+    "calc_medium": "Gemiddeld",
+    "calc_heavy": "Zwaar",
+    "calc_manual": "Handmatig"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Licht",
+    "Середній": "Gemiddeld",
+    "Важкий": "Zwaar",
+    "Ручний": "Handmatig",
+    "Ядер процесора: ": "CPU-kernen: ",
+    "до ~": "tot ~",
+    "; варіанти — до ~": "; varianten — tot ~",
+    " на групу у сценарії": " per groep in elk scenario",
+    "Типів аркушів: ": "Indelingstypen: ",
+    " (нижня межа ": " (ondergrens ",
+    " типів, ": " indelingen, ",
+    "Час: ": "Tijden: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · CP-SAT-aanroepen: ",
+    ", ліміт вичерпано: ": ", tijdslimiet bereikt: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Pc van de lage klasse (maximaal 4 kernen, 8 GB RAM): kortere limieten en 4 workers. Varianten draaien nog steeds parallel. De indelingspool en de verfijning zijn ingeschakeld, dus het aantal indelingstypen is meestal gelijk aan dat van Gemiddeld; het aantal vellen kan iets hoger zijn.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Gewone kantoor-pc (4–8 kernen): evenwichtige instellingen. Standaard.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Krachtige pc (8+ kernen, 16+ GB): langere limieten, 16 workers, meer verfijning, 3 alternatieven en meer schakelaarparen voor betere resultaten en meer opties; berekeningen duren aanzienlijk langer.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Beste alternatieven zonder overtredingen (zie het blad “Berekeningsvarianten”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Gebruik “Alternatief toepassen…” om de instellingen van een alternatief toe te passen.",
+    "так": "ja",
+    "ні": "nee",
+    "Не вдалося підготувати оновлення:\n\n": "Kan de update niet voorbereiden:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Kan het installatieprogramma niet voorbereiden:\n\n",
+    " — рекомендовано: «": " — aanbevolen: “",
+    "». ": "”. ",
+    "Задає режим «": "Ingesteld door modus “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Selecteer “Handmatig” om dit te wijzigen.",
+    "стандартно ": "standaard ",
+    "наприклад ": "bijvoorbeeld ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " s per onderdelengroep + verfijning ",
+    "Від ": "Van ",
+    " до ": " to ",
+    " секунд. Стандартно ": " seconden. Standaard ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (niet in de invoerwerkmap)",
+    "«Деталі на склад» = Ні": "“Voorraadonderdelen” = Nee",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Machineconstante (settings.json → machine): maximaal aantal foliebanen (inzetstukken) = ",
+    "мінімум доведено: ": "minimum bewezen: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Kan de updatemap niet controleren:\n\n",
+    "Не вдалося запустити установник:\n\n": "Kan het installatieprogramma niet starten:\n\n",
+    "Не знайдено компонент установлення:\n": "Het installatieonderdeel is niet gevonden:\n",
+    "чистих аркушів: ": "netto vellen: ",
+    "порушень: ": "overtredingen: ",
+    " чистих аркушів": " netto vellen"
+  },
+  "schema_abbreviations": {
+    "foil": "Fol.:",
+    "emboss": "Rel.:",
+    "deboss": "Neg.:",
+    "aqueous_1": "WL 1:",
+    "aqueous_2": "WL 2:",
+    "uv": "UV:",
+    "back": "ACHTER:",
+    "back_aqueous_1": "ACHTER WL 1:",
+    "back_aqueous_2": "ACHTER WL 2:",
+    "back_uv": "ACHTER UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Roségoud",
+    "silver": "Zilver",
+    "gold": "Goud",
+    "copper": "Koper",
+    "bronze": "Brons",
+    "white": "Wit",
+    "black": "Zwart",
+    "burgundy": "Bordeaux",
+    "red": "Rood",
+    "raspberry": "Framboos",
+    "pink": "Roze",
+    "orange": "Oranje",
+    "yellow": "Geel",
+    "amber": "Amber",
+    "green": "Groen",
+    "turquoise": "Turkoois",
+    "light_blue": "Lichtblauw",
+    "blue": "Blauw",
+    "violet": "Violet",
+    "gray": "Grijs",
+    "brown": "Bruin",
+    "beige": "Beige",
+    "pearl": "Parelmoer",
+    "transparent": "Transparant",
+    "unknown": "Niet-herkende kleur"
+  },
+  "ui": {
+    "language": "Taal",
+    "theme": "Thema",
+    "scale": "Interfaceschaal"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "geen inkten",
+    "потоки = стовпці ↓": "invoer langs kolommen ↓",
+    "потоки = ряди →": "invoer langs rijen →",
+    "чистих аркушів": "netto vellen",
+    "НЕПОВНИЙ": "GEDEELTELIJK",
+    "порожніх позицій": "lege posities",
+    "фарб": "inkten",
+    "немає": "geen",
+    "Синя рамка": "Blauwe rand",
+    "суцільна": "doorlopend",
+    "пунктирна": "gestippeld",
+    "подвійна": "dubbel",
+    "лише звороту": "alleen achterzijde",
+    "обох сторін": "beide zijden",
+    "позиції незмінні протягом тиражу": "de posities blijven tijdens de hele oplage ongewijzigd",
+    "Ф: ": "Fol.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Rel.: ",
+    "Деб: ": "Neg.: ",
+    "ВД 1: ": "WL 1: ",
+    "ВД 2: ": "WL 2: ",
+    "Зв: ": "Achter: ",
+    "Зв ВД 1: ": "ACHTER WL 1: ",
+    "Зв ВД 2: ": "ACHTER WL 2: ",
+    "Зв УФ: ": "ACHTER UV: ",
+    "зворот:": "achter:",
+    "лак ВД 1-го прогону:": "waterlak, 1e doorgang:",
+    "лак ВД 2-го прогону:": "waterlak, 2e doorgang:",
+    "УФ-лак:": "UV-lak:",
+    "лице:": "voor:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "lege posities",
+    "не допомагає (доведено)": "helpt niet (bewezen)",
+    "прибирає 1 тип": "verwijdert 1 indeling",
+    "Пошук:": "Zoeken:",
+    "Вхідний файл не знайдено: ": "Invoerwerkmap niet gevonden: ",
+    "у допуску: ": "binnen tolerantie: ",
+    "у допуску, але понад ": "binnen tolerantie, maar boven ",
+    "тип., чистих аркушів ": "indelingen, netto vellen ",
+    "типів аркушів ": "indelingstypen ",
+    "Фаза B": "Fase B",
+    "інформаційне повідомлення": "informatief bericht",
+    "\"Так\"": "“Ja”",
+    "\"Ні\"": "“Nee”",
+    "\"Дозволено\"": "“Toegestaan”",
+    "\"Заборонено\"": "“Verboden”",
+    "\"Тільки однорідний аркуш\"": "“Alleen homogeen vel”",
+    "\"Один елемент + без конгреву\"": "“Eén element zonder reliëf”",
+    "\"Будь-який мікс\"": "“Elke combinatie”",
+    "\"Разом із деталями без Debossing\"": "“Te combineren met onderdelen zonder negatief reliëf”",
+    "\"У стовпці лише один елемент\"": "“Slechts één element per baan”",
+    "\"Один елемент і деталі без фольги\"": "“Eén element en onderdelen zonder folie”",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "“Verschillende folie-elementen zonder gewone onderdelen”",
+    "\"Різні елементи фольги + елементи без фольги\"": "“Verschillende folie-elementen plus gewone onderdelen”",
+    "\"Легкий\"": "“Licht”",
+    "\"Середній\"": "“Gemiddeld”",
+    "\"Важкий\"": "“Zwaar”",
+    "\"Ручний\"": "“Handmatig”",
+    " дет.": " onderdelen",
+    "чистих аркушів ": "netto vellen ",
+    "порожніх позицій ": "lege posities "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Resultaat: ",
+    "Метод: ": "Methode: ",
+    "вибрано: ": "geselecteerd: ",
+    "Вхідний файл не знайдено: ": "Invoerwerkmap niet gevonden: ",
+    "Звіт: ": "Rapport: ",
+    "Самоперевірка: ПОМИЛКА (": "Zelfcontrole: FOUT (",
+    ") — див. лист «Самоперевірка»": ") — zie het blad “Zelfcontrole”",
+    "Самоперевірка OK (": "Zelfcontrole OK (",
+    "Статус: ": "Status: ",
+    " · самоперевірка OK (": " · zelfcontrole OK (",
+    "Готово: ": "Klaar: ",
+    " типів, чистих ": " indelingen, netto ",
+    " аркушів, статус: ": " vellen, status: ",
+    ", самоперевірка: ": ", zelfcontrole: ",
+    "Шаблон вхідного файлу: помилка — ": "Invoersjabloon mislukt: ",
+    "Опис умов: ": "Gids met voorwaarden: ",
+    "Кеш розв’язків очищено (файлів: ": "Solvercache gewist (bestanden: ",
+    " (не діє: ": " (inactief: ",
+    "Перевірка вхідного файла: ": "Controle van de invoerwerkmap: ",
+    "Помилка: ": "fout: ",
+    "Шаблон вхідного файлу: ": "Invoersjabloon: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Een vel bevat {L} banen × {S} posities per baan = {POS}. Een baan is een lijn in de invoerrichting: {SPOS}. Zonder folie is het raster {PLAIN}; met folie is het {FOILG} (een baan loopt langs een kolom aan de bredere zijde van het vel). Het vel wordt met de brede rand voorop ingevoerd en niet gedraaid. Elke positie behoudt gedurende de hele oplage hetzelfde onderdeel. Het schema en de PDF identificeren elke positie en tonen folie, reliëf, waterlak/UV-lak, CMYK-/Pantone-inkten en bewerkingen op de achterzijde. Celranden geven aan welke zijde UV-lak heeft; foliekleuren tonen het werkelijke foliemateriaal (wit betekent geen folie; paars betekent onbekend).",
+    "rule.sides": "In Colors, beide waterlakkolommen en Lacquer_UF beschrijft de tekst vóór “+” de voorzijde en de tekst erna de achterzijde. De twee waterlakkolommen geven onafhankelijk de eerste en tweede doorgang aan. Folie wordt niet per zijde gesplitst. Inktlimieten, CMYK-/Pantone-compatibiliteit en lakregels worden voor elke zijde afzonderlijk gecontroleerd; regels voor de achterzijde gelden alleen voor onderdelen met achterzijdedruk. Voor de machine-instelling wordt het aantal inkten van de grootste zijde gebruikt. Resultaten en schema’s tonen beide waterlakdoorgangen, UV-lak en inkten per zijde. De schakelaar die bepaalt of onderdelen met achterzijdedruk met onderdelen met alleen voorzijde mogen worden gemengd, staat standaard aan.",
+    "rule.colors": "Kleuren uit de invoerkolom worden over het vel gecombineerd en afzonderlijk voor voor- en achterzijde gecontroleerd. De puntkomma is het standaardscheidingsteken; komma’s worden met een waarschuwing geaccepteerd. CMYK betekent Cyan, Magenta, Yellow en Black. Elke zijde mag niet meer inkten gebruiken dan de ingestelde inktlimiet en nooit meer dan zeven. Een onderdeel dat alleen al de limiet overschrijdt, kan niet worden geplaatst. Inktnamen worden genormaliseerd op hoofdletters, spaties en veelvoorkomende Cyrillische/Latijnse look-alikes. Een schuine streep, ampersand, “en” of het Oekraïense equivalent tussen namen wordt niet als scheidingsteken beschouwd en geeft een waarschuwing.",
+    "rule.cmyk_pantone": "Indien toegestaan mag een onderdeel dat alleen CMYK-inkten gebruikt een vel delen met een onderdeel dat Pantone-inkten gebruikt. Indien verboden moeten ze op afzonderlijke vellen worden gedrukt. De limiet voor het aantal inkten geldt altijd.",
+    "rule.vd_lacquer": "Waterlak wordt ingevoerd in afzonderlijke kolommen voor de eerste en tweede doorgang; “+” splitst voor- en achterzijde onafhankelijk in elke kolom. Op elke zijde moeten onderdelen dezelfde lak voor de eerste doorgang gebruiken (of die allemaal weglaten). Verschillende benoemde lakken in de kolom van de tweede doorgang kunnen nooit een vel delen. Standaard mogen onderdelen die een tweede doorgang vereisen niet worden gemengd met onderdelen zonder; met de schakelaar wordt dit mengen van aan- en afwezigheid toegestaan als de benoemde lak van de tweede doorgang verder gelijk is. Namen worden genormaliseerd op hoofdletters, extra spaties en veelvoorkomende Cyrillische/Latijnse look-alikes.",
+    "rule.uf_lacquer": "Indien toegestaan mogen onderdelen met UV-lak een vel delen met onderdelen zonder UV-lak. Indien verboden moet een vel één gedeeld type UV-lak bevatten of alleen onderdelen zonder lak. Twee verschillende typen UV-lak mogen nooit een vel delen.",
+    "rule.foil_none_mix": "Een onderdeel wordt met warmtefolie bedrukt wanneer de kolom Foliekleur (of de oude kolom Foil) is ingevuld. Indien toegestaan mogen onderdelen met en zonder folie een vel delen. Indien verboden moet een vel alleen onderdelen met folie of alleen onderdelen zonder folie bevatten.",
+    "rule.foil_material_mix": "Het foliemateriaal wordt gelezen uit Foliekleur en genormaliseerd met het woordenboek van foliematerialen; bijvoorbeeld “Zilver” en “zilverfolie” worden herkend als zilver. Een waarde wordt alleen herkend als de hele cel precies één materiaal uit het woordenboek noemt; extra woorden leiden tot een afzonderlijk, niet-herkend materiaal en een waarschuwing. Oude Foil-waarden worden genormaliseerd op kleurnaam, terwijl onbekende namen afzonderlijk blijven. Positiewoorden hebben geen invloed op de identiteit van het materiaal. Binnen één baan is één foliemateriaal toegestaan. Verschillende banen mogen alleen verschillende materialen gebruiken als deze schakelaar is ingeschakeld; anders is het hele vel beperkt tot één materiaal. Gedeeltelijk lege foliebanen worden alleen ondersteund door de toepasselijke modi voor folie-elementen.",
+    "rule.foil_cliche_mix": "Een baan is een kolom langs de bredere zijde van het vel. Een folie-element is het genormaliseerde materiaal plus de waarde van Foliestempelelementen; een leeg patroon betekent dat het element alleen het materiaal is. In het oude Foil-formaat kunnen verschillende positie-aanduidingen verschillende elementen definiëren. Een baan mag nooit foliematerialen mengen. De vier modi bepalen of een baan één of meerdere folie-elementen mag bevatten en of onderdelen zonder folie hem mogen delen. In de modi die een volle foliebaan vereisen, moeten bij onvoldoende cliché’s extra cliché’s worden gekocht of moet een gedeeltelijk restvel worden ingeschakeld; anders kan het onderdeel niet worden geplaatst. Oude schakelaarwaarden worden omgezet naar de overeenkomstige huidige modi.",
+    "rule.emboss": "Een ingevulde cel Embossing identificeert een reliëfcliché. “Alleen homogeen vel” vereist dat alle onderdelen op een vel hetzelfde reliëfelement hebben of geen. “Eén element zonder reliëf” staat één element toe samen met onderdelen zonder reliëf. “Elke combinatie” staat verschillende elementen en onderdelen zonder reliëf toe. Oudere EmbossNoneMix-instellingen worden met een melding omgezet naar de equivalente huidige modus.",
+    "rule.deboss": "De kolom Debossing identificeert de bewerking voor negatief reliëf. In de standaard homogene modus bevat een vel één gedeelde waarde voor negatief reliëf of alleen onderdelen zonder. De gemengde modus staat één waarde voor negatief reliëf toe samen met onderdelen zonder. Verschillende waarden voor negatief reliëf mogen nooit een vel delen.",
+    "rule.foil_positions": "Posities van foliecliché’s is het maximale aantal posities van dit onderdeel op één veltype. Waarden zoals “10+10” worden opgeteld; breuken worden naar beneden afgerond. Leeg of nul na afronding betekent onbeperkt, met een melding voor een positieve breuk die op nul afrondt. De limiet wordt genegeerd voor onderdelen zonder folie.",
+    "rule.foil_die_purchase": "Als de aankoop van extra foliecliché’s is uitgeschakeld (standaard), beperkt de invoer Posities van foliecliché’s hoeveel posities van een onderdeel op één veltype mogen voorkomen. Als die is ingeschakeld, wordt die limiet opgeheven; het overzicht van onderdelen toont het maximale aantal posities en de aan te kopen extra cliché’s. De invoerlimiet geldt alleen voor onderdelen met een waarde voor Foliekleur (of oude Foil).",
+    "rule.partial_sheet": "Standaard moet elke vel-positie een onderdeel bevatten. Als een limiet voor foliecliché’s posities leeg laat, mogen compatibele onderdelen die vullen volgens de regels voor tolerantie en voorraad. Als gedeeltelijke restvellen zijn toegestaan, kan het exacte CP-SAT-model posities leeg laten op maximaal één veltype per compatibiliteitsgroep, en alleen als dat nodig is om het aantal typen te verminderen of toleratieoverschrijdingen te voorkomen; lege posities worden geminimaliseerd. De heuristiek gebruikt gedeeltelijke vellen alleen als een onderdeel anders niet kan worden geplaatst. Lege posities worden in schema’s gemarkeerd en geteld in het rapport over veltypen. De reserve-solvers PuLP/HiGHS/CBC bouwen geen gedeeltelijke vellen.",
+    "rule.stock": "Als de voorraadmodus is ingeschakeld, mogen geselecteerde onderdelen boven hun bestelde oplage worden gedrukt zonder bovengrens voor de tolerantie; het teveel is voorraad en verbruikt de gedeelde ruimte voor onderdelen binnen tolerantie niet. Minderproductie telt wel mee voor die ruimte. Voorraadonderdelen kunnen helpen een vel te vullen wanneer een ander onderdeel dat niet alleen kan. Geselecteerde namen die in de invoer ontbreken, worden met een melding genegeerd.",
+    "rule.foil_flows": "Het aantal foliebanen mag niet meer zijn dan de {L} banen van de indeling of de limiet van {MF} foliestations van de machine. De effectieve limiet voor deze run is {FF}. Gebruikers kunnen deze machineconstante niet wijzigen. Schema’s, legenda’s en PDF’s ondersteunen elk ingesteld aantal banen.",
+    "rule.tolerance": "Meer- en minderdruktoleranties zijn altijd percentages. Een onderdeel mag alleen buiten de tolerantie vallen als het een van de maximaal N onderdelen is die tolerantie mogen gebruiken; alle andere onderdelen moeten exact overeenkomen met de bestelde oplage. De solver kiest welke onderdelen de ruimte gebruiken. De tolerantie wordt gecontroleerd op netto vellen, geen onderdeel mag nul opleveren en overtredingen worden met hun oorzaak gemeld. Het overzicht van onderdelen markeert exacte oplagen als OK en onderdelen die tolerantie gebruiken afzonderlijk.",
+    "rule.sheet_quantity": "Het programma kiest automatisch de drukoplage voor elk veltype. De oplage van een type mag niet lager zijn dan het ingestelde minimale aantal netto vellen.",
+    "rule.max_sheet_types_per_part": "Een onderdeel mag op niet meer dan N verschillende veltypen voorkomen. N = 1 houdt de hele oplage op één indeling; N = 0 betekent onbeperkt en de standaardwaarde is 2. Deze limiet geldt tijdens de hele planning, het exacte oplossen, de kostenanalyse, het advies en de berekeningsvarianten. Het overzicht van onderdelen toont het werkelijke aantal en de namen van de typen; de onafhankelijke zelfcontrole controleert de limiet. Een lagere limiet kan het aantal typen, de meerdruk of de toleratieoverschrijdingen vergroten.",
+    "rule.makeready": "De machine-instelling wordt berekend als percentage van de netto vellen van een veltype met templates/makeready_norms.xlsx. Het toepasselijke bereik wordt gekozen op basis van de velhoeveelheid; de machinegroep is het kleinste ondersteunde aantal inkten dat minstens gelijk is aan dat van het vel, en de hoogste actieve norm in die groep wordt gebruikt. Ontbrekende machinenormen geven een waarschuwing. Het exacte CP-SAT-model minimaliseert netto vellen samen met de machine-instelling, maar de geleverde Excel, schema’s en PDF rapporteren alleen netto vellen.",
+    "rule.optimization_order": "Dezelfde prioriteitsvolgorde wordt gebruikt door het exacte model, de indelingspool, de verfijning en het eindplan: schend nooit harde compatibiliteits- of machineregels; minimaliseer eerst onderdelen buiten tolerantie en de grootte van elke afwijking; minimaliseer dan onderdelen die de gedeelde ruimte N overschrijden; minimaliseer dan veltypen; met gedeeltelijke vellen ingeschakeld, minimaliseer lege posities; minimaliseer dan het aantal onderdelen dat tolerantie gebruikt, het totaal aan netto vellen plus machine-instelling en ten slotte de spreiding van de drukoplagen. N wordt gedeeld over de hele opdracht, dus de solver beoordeelt combinaties over compatibiliteitsgroepen heen in plaats van de ruimte in verwerkingsvolgorde te verbruiken. Eerst draait de heuristiek, daarna worden compatibele onderdelen groep voor groep opgelost. Solvers worden in deze volgorde geprobeerd: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, daarna de heuristiek. CP-SAT ondersteunt willekeurige velhoeveelheden en kan een globaal minimum bewijzen; reserve-solvers gebruiken kandidaathoeveelheden. Als een tijdslimiet verhindert het minimum te bewijzen, test de exacte solver ook of één type minder haalbaar is. Het resultaat wordt alleen geaccepteerd als het de heuristiek verbetert; daarna worden dubbele indelingen en oplagen verfijnd en wordt de uitvoer onafhankelijk gecontroleerd.",
+    "rule.solver_time_limits": "Tijdslimieten voor solvers worden ingesteld in de app of in settings.json. Afzonderlijke limieten gelden voor de hoofdoplossing per compatibiliteitsgroep, de adviseur per suggestie, berekeningsvarianten per groep, verfijning van het aantal vellen en de analyse van typekosten per kandidaataantal typen. Hogere limieten kunnen het resultaat verbeteren maar kosten meer tijd; een in tijd beperkte zoektocht naar velhoeveelheden kan de volledige ruimte gebruiken. Ongeldige waarden of waarden buiten het bereik stoppen de verwerking met een verklarende fout.",
+    "rule.type_reserve_advisor": "Het rapport Typereserve toont per compatibiliteitsgroep de onderdelen, oplagen, het aantal typen van de heuristiek en het eindresultaat, de gegarandeerde ondergrens, het bewezen minimum, de reserve en de suggesties van de adviseur. Suggesties testen de kleinste individuele toleratieconcessies of schakelaarwijzigingen die een type kunnen verwijderen en worden daarna gecontroleerd in Berekeningsvarianten. CP-SAT gebruikt een deterministische tijdslimiet indien beschikbaar; resultaten maken onderscheid tussen gevonden, bewezen onmogelijk en niet vastgesteld binnen de limiet. Doel, ondergrens en kloof van fase B worden gerapporteerd indien beschikbaar.",
+    "rule.group_blocking": "Het rapport Groepsblokkering legt uit welke regel voorkomt dat elk paar compatibiliteitsgroepen een vel deelt — bijvoorbeeld inktlimieten, CMYK/Pantone, lak, folie of reliëf — en of een schakelaar het conflict kan opheffen.",
+    "rule.type_cost": "De analyse van typekosten test totale aantallen typen van de gegarandeerde ondergrens tot twee boven het resultaat. Voor elke kandidaat rapporteert ze de netto vellen van het beste plan, met machine-instelling in de doelfunctie, en de meerdruk. De Pareto-vlag identificeert rijen die niet tegelijkertijd op aantal typen, vellen en meerdruk worden gedomineerd. De status maakt onderscheid tussen een bewezen minimum en het beste resultaat binnen de tijdslimiet.",
+    "rule.layout_pool": "Haalbare indelingen die door de heuristiek, de exacte solver, de cache of de generatie zijn gevonden, worden in een pool verzameld. Een afzonderlijk CP-SAT-model selecteert een combinatie van indelingen uit de pool en drukoplagen volgens dezelfde regels voor tolerantie, gedeelde N, typen per onderdeel en machine-instelling. Het poolresultaat wordt alleen geaccepteerd als het het huidige plan verbetert; de omvang ervan staat in het rapport Typereserve.",
+    "rule.lower_bound_sheet_types": "De gegarandeerde ondergrens voor een compatibiliteitsgroep is het maximum van de grootste deelverzameling van onderling onverenigbare onderdelen, het minimale aantal typen dat nodig is om alle onderdelen te plaatsen en het minimale aantal typen dat de limieten voor foliebanen vereisen. Het rapport Typereserve legt uit welke beperking de ondergrens bepaalt. Het exacte model probeert vervolgens te bewijzen dat minder typen onmogelijk zijn.",
+    "rule.reproducibility_cache": "Met de reproduceerbare modus ingeschakeld geven dezelfde invoer, instellingen en solverversies op alle computers hetzelfde resultaat; een tragere computer kan er langer over doen. Een optionele realtime-veiligheidslimiet kan een run stoppen en wordt vastgelegd in Tijden per stap. De oplossingscache kan geldige indelingen van eerdere runs hergebruiken; schakel haar daarom op beide computers uit bij het vergelijken van resultaten. Uitvoerbestanden worden pas gepubliceerd na de zelfcontrole; het annuleren van een run verwijdert alleen de bestanden van die run.",
+    "rule.layout_refinement": "Na het exacte oplossen en de selectie uit de pool zet de lokale verfijning de meeste indelingen vast en lost ze onderdelen opnieuw op voor geselecteerde groepen van twee of drie indelingen. Een wijziging wordt alleen geaccepteerd als de volledige doelfunctie verbetert, en dit herhaalt zich tot de verfijningslimiet is bereikt. Verfijning kan een plan verbeteren maar bewijst het minimale aantal typen niet. Voortgang en winst worden getoond in het rapport Typereserve.",
+    "rule.calculation_modes": "De modi Licht, Gemiddeld en Zwaar bepalen de tijdslimieten van de solver, CP-SAT-workers, verfijningsinspanning, alternatieven en tests met schakelaarparen; de modus Handmatig laat deze instellingen aan de gebruiker. De gekozen modus is onafhankelijk van het aantal kernen van de computer. In reproduceerbare modus levert dezelfde modus hetzelfde resultaat, hoewel een tragere computer er langer over kan doen. Een moduspaanbeveling is beschikbaar in de instellingen Solver en tijd.",
+    "rule.conflicting_switches": "De app schakelt instellingen uit of waarschuwt ervoor als ze botsen met andere keuzes. Bijvoorbeeld: het verbieden van het mengen van folie en gewone onderdelen maakt modi die gewone onderdelen op een foliebaan vereisen niet beschikbaar. Een limiet van nul voor onderdelen met tolerantie schakelt de toleratievelden uit; nul meer- en minderdruktolerantie schakelt de N-limiet uit; het opvragen van geen alternatieven schakelt hun velmarge uit. Oude conflicterende instellingen worden met een melding gecorrigeerd.",
+    "rule.alternative_layouts": "Voor de grootste in aanmerking komende groepen kan de solver extra plannen vinden met hetzelfde aantal typen, zonder overtredingen en met totale vellen (inclusief machine-instelling) binnen het ingestelde percentage van het hoofdplan. Elk alternatief verschilt in minstens één paar onderdelen dat een vel deelt. Alternatieven ondergaan dezelfde onafhankelijke haalbaarheidscontroles als het hoofdplan.",
+    "rule.blockers": "Voor groepen boven hun ondergrens test de adviseur elk onderdeel door de bovengrens van de tolerantie te verwijderen en door het onderdeel te verwijderen, met korte exacte oplossingen. Hij rapporteert of dit een vermindering met één type bewijsbaar mogelijk maakt, bewijst dat het onmogelijk is, of geen van beide binnen de tijdslimiet kan vaststellen. CP-SAT kan een kernverzameling van onderdelen identificeren die verantwoordelijk is voor de onhaalbaarheid en overbodige controles vermijden. Een afzonderlijk rapport toont regelwijzigingen die een type kunnen verwijderen; onbewezen resultaten worden nooit als onmogelijk gepresenteerd.",
+    "rule.part_tolerance": "De optionele kolommen PartTolPlusPct en PartTolMinusPct stellen de meer- en minderdruktoleranties van een afzonderlijk onderdeel in als percentages (bijvoorbeeld 15 betekent 15%). Lege cellen gebruiken de globale tolerantie. De gedeelde limiet voor het aantal onderdelen met tolerantie geldt ook voor deze onderdelen.",
+    "rule.stage_timing": "Elke run registreert de verstreken tijd en CPU-tijd voor het lezen van de invoer, de heuristiek, het exacte oplossen, de adviseur, de typekostenanalyse, alternatieven, de analyse van belemmeringen, varianten, Excel, PDF en zelfcontrole. Het rapport bevat solveraanroepen, bereikte tijdslimieten, bewezen optima, deterministische tijd en de bij benadering machinespecifieke kosten ervan. Tijden hebben geen invloed op de planning. Gelijkwaardige reproduceerbare scenario’s worden één keer berekend en hergebruikt.",
+    "rule.selfcheck": "Na de planning valideert de app de werkmap, de schema’s en de PDF onafhankelijk. De controles betreffen toleranties en gedeelde N, oplagen en machine-instelling, inkten en lakken per zijde, folie en reliëf, velcapaciteiten, groepen, reserves, dubbele indelingen, integriteit van het invoerbestand, varianten en adviseurresultaten, limieten voor typen per onderdeel en consistentie van de rapporten. Resultaten verschijnen op het blad Zelfcontrole; elke mislukte controle markeert de totale status als fout.",
+    "rule.variants": "Berekeningsvarianten vergelijken het hoofdplan met standaardinstellingen, een plan met alleen heuristiek, individuele parameterwijzigingen, schakelaarcombinaties, toleratie-instellingen, minimale velhoeveelheden en geselecteerde combinaties. Instellingen die de opdracht niet kunnen beïnvloeden, worden zonder herberekening gemeld. Binaire zoekopdrachten kunnen de kleinste N of tolerantie vinden die overtredingen of één type verwijdert. Het rapport toont wijzigingen, verschillen in netto vellen, of het minimum bewezen is, aanbevelingen en Pareto-kwaliteit; het diagram zet typen uit tegen netto vellen. Scenario’s kunnen parallel draaien en een geselecteerde variant kan in de app worden toegepast.",
+    "rule.input_values": "Namen van onderdelen moeten uniek zijn; dubbele namen zijn een invoerfout en moeten worden samengevoegd. Oplagen moeten gehele getallen groter dan of gelijk aan nul zijn; rijen met oplage nul worden overgeslagen. Lege cellen en een streepje betekenen geen waarde. Negatieve oplagen, toleranties en minimale aantallen vellen zijn niet toegestaan. Spaties in getallen zoals “10 000” worden genegeerd. Formules worden niet opnieuw berekend, codes behouden voorloopnullen en de invoerwerkmap wordt nooit gewijzigd; resultaten worden naar een nieuw bestand geschreven.",
+    "rule.app_settings_only": "Alle planningsinstellingen worden in de app ingesteld en opgeslagen in settings.json. Een blad Parameters in de invoerwerkmap is niet nodig en wordt met een melding genegeerd. De naam van het invoerblad, de koprij en de kolomnamen worden ingesteld in settings.json. Als de werkmap geen blad Onderdelen heeft en slechts één blad bevat, wordt dat blad gebruikt. Gebruik de opdracht voor het invoersjabloon voor een werkmap met ondersteunde waarden en uitleg.",
+    "rule.emboss_positions": "Posities van reliëfcliché’s is het maximale aantal posities van dit onderdeel op één veltype (zoveel reliëfcliché’s zijn er). Zelfde notatie als bij foliecliché’s: ‘10+10’ = 20; decimalen worden naar beneden afgerond; leeg of nul betekent onbeperkt. Geldt alleen voor onderdelen met een Embossing-waarde. Bij een onderdeel met folie en reliëf geldt de kleinste van beide limieten.",
+    "rule.emboss_die_purchase": "Als de aankoop van extra reliëfcliché’s is uitgeschakeld (standaard), beperkt de invoer Posities van reliëfcliché’s het aantal posities van een onderdeel op één veltype. Ingeschakeld vervalt die limiet; het overzicht van onderdelen toont de ingevoerde reliëfcliché’s en de aan te kopen reliëfcliché’s (= max. posities op één indeling − ingevoerde reliëfcliché’s). Aankoop van reliëfcliché’s heft de limiet van foliecliché’s niet op, en omgekeerd."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "ja",
+      "Tekst (numerieke cellen worden ook als tekst gelezen). Moet uniek zijn; hoofdlettergevoelig en extra spaties worden samengevoegd.",
+      "Een lege naam in een niet-lege rij of een dubbele naam is een FOUT; voeg rijen voor hetzelfde onderdeel samen."
+    ],
+    "RequiredQty": [
+      "ja",
+      "Geheel getal >= 0: een numerieke cel, tekst zoals “10 000”, of “5000,0” met een gebroken deel van nul. Nul slaat de rij over.",
+      "Leeg, niet-numerieke tekst, een gebroken oplage, een negatieve waarde of een formule zonder gecachete waarde is een FOUT."
+    ],
+    "Colors": [
+      "ja (mag leeg zijn)",
+      "Scheid inkten met puntkomma’s; komma’s worden met een waarschuwing geaccepteerd. CMYK betekent Cyan, Magenta, Yellow en Black. Gebruik “+” om voor- en achterzijde te scheiden. Elke zijde is beperkt tot het ingestelde maximum (nooit hoger dan 7).",
+      "Het overschrijden van de inktlimiet is een FOUT. Komma’s in plaats van puntkomma’s en extra plustekens worden met een waarschuwing geaccepteerd."
+    ],
+    "Lacquer_VD": [
+      "ja (mag leeg zijn)",
+      "Waterlak in de eerste doorgang. Gebruik “+” om voor- en achterzijde te scheiden.",
+      "Een waarde zonder lakkernwoord ({keywords}) geeft een waarschuwing omdat het een notitie kan zijn."
+    ],
+    "Lacquer_VD2": [
+      "ja (mag leeg zijn)",
+      "Waterlak in de tweede doorgang. Gebruik “+” om voor- en achterzijde te scheiden. De twee doorgangen zijn onafhankelijk.",
+      "Een waarde zonder lakkernwoord ({keywords}) geeft een waarschuwing omdat het een notitie kan zijn."
+    ],
+    "Lacquer_UF": [
+      "ja (mag leeg zijn)",
+      "Naam van de UV-lak; gebruik “+” om voor- en achterzijde te scheiden.",
+      "Dezelfde controle op lakkernwoorden als bij waterlak; geaccepteerde kernwoorden zijn onder meer {keywords}."
+    ],
+    "Embossing": [
+      "ja (mag leeg zijn)",
+      "Naam van het reliëfcliché. Leeg betekent geen reliëf.",
+      "—"
+    ],
+    "FoilColor": [
+      "nee (leeg betekent geen folie)",
+      "Voer alleen het foliemateriaal in, bijvoorbeeld Zilver of Goud. Het materiaal wordt genormaliseerd met het woordenboek in sectie 5.",
+      "Onbekende kleuren of extra woorden worden met een waarschuwing als afzonderlijk materiaal geaccepteerd."
+    ],
+    "FoilElement": [
+      "nee",
+      "Foliecliché-patroon of -element, bijvoorbeeld “__/__” of “Blad”. Het cliché is het materiaal plus het patroon; een leeg patroon betekent alleen het materiaal.",
+      "Een element zonder foliekleur is een FOUT. Notities of datums in het element geven een waarschuwing."
+    ],
+    "FoilLegacy": [
+      "nee",
+      "Oud formaat dat vóór versie 3.7.0 werd gebruikt, met materiaal en element in één waarde (bijvoorbeeld “Zilver __/__”). Wordt nog geaccepteerd, maar niet gebruikt in dit sjabloon.",
+      "Dit samen met de nieuwe kolommen voor foliekleur of -element in dezelfde rij invullen is een FOUT."
+    ],
+    "Debossing": [
+      "nee",
+      "Bewerking of cliché-naam voor negatief reliëf. Leeg betekent geen.",
+      "—"
+    ],
+    "FoilMax": [
+      "nee",
+      "Maximaal aantal posities van dit onderdeel op één vel. Geheel getal, decimaal naar beneden afgerond of een som zoals “10+10”. Leeg of nul betekent onbeperkt; geldt alleen voor onderdelen met folie.",
+      "Ongeldige tekst of een negatieve waarde is een FOUT. Een waarde voor een onderdeel zonder folie wordt genegeerd met een informatief bericht."
+    ],
+    "Code": [
+      "nee",
+      "Tekst; voorloopnullen blijven behouden (bijvoorbeeld “00123456”). Een numerieke cel wordt als zijn cijfers gelezen; zie sectie 8 voor kanttekeningen bij getalnotaties.",
+      "—"
+    ],
+    "NewItem": [
+      "nee",
+      "Tekst of getal. Wordt in het resultaat naast het onderdeel getoond.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "nee",
+      "Meerdruktolerantie voor dit onderdeel, in procenten. Leeg gebruikt de globale tolerantie van de toepassing.",
+      "Negatieve waarden, niet-numerieke tekst of waarden boven 999.999.999 zijn een FOUT."
+    ],
+    "PartTolMinusPct": [
+      "nee",
+      "Minderdruktolerantie voor dit onderdeel, in procenten. Leeg gebruikt de globale tolerantie van de toepassing.",
+      "Hetzelfde als de meerdruktolerantie."
+    ],
+    "EmbossMax": [
+      "nee",
+      "Maximale posities van dit onderdeel op een vel (zoveel reliëfcliché’s zijn er). Geheel getal, decimaal naar beneden afgerond of een som zoals \"10+10\". Leeg of nul betekent onbeperkt; alleen voor onderdelen met reliëf.",
+      "Ongeldige tekst of een negatieve waarde is een FOUT. Een waarde bij een onderdeel zonder reliëf wordt genegeerd met een informatieve melding."
+    ]
+  },
+  "template_values": {
+    "так": "ja",
+    "ні": "nee",
+    "Рекомендовано": "Aanbevolen",
+    "Приймається, інформаційне повідомлення": "Geaccepteerd; informatief bericht",
+    "Приймається з попередженням": "Geaccepteerd met waarschuwing",
+    "Рядок пропускається": "Rij overgeslagen",
+    "Конгрев CCR": "Reliëf CCR",
+    "Конгрев A": "Reliëf A",
+    "Конгрев B signature": "Reliëf B-handtekening",
+    "Конгрев": "Reliëf",
+    "Лак матовий": "Matte lak",
+    "ВД лак матовий": "Waterlak mat",
+    "ВД лак глянцевий": "Waterlak glans",
+    "УФ лак глянцевий": "UV glans",
+    "Листок": "Blad",
+    "Квітка": "Bloem",
+    "Логотип": "Logo",
+    "Низ Листок": "Onderste blad",
+    "Листок верх": "Bovenste blad"
+  },
+  "variant_text": {
+    "без порушень": "zonder overtredingen",
+    "гірше за всіма показниками": "slechter op alle punten",
+    "краще за всіма показниками": "beter op alle punten",
+    "найкращий (Парето)": "beste (Pareto)",
+    "розкладка та сама": "dezelfde indeling",
+    "є порушення допуску — без поступок не застосовувати": "toleratieoverschrijdingen — niet toepassen zonder concessies",
+    "не є параметром програми": "geen parameter van de toepassing",
+    "немає значень для застосування": "geen waarden om toe te passen",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "de onderdeelspecifieke tolerantie wordt ingesteld in de invoerkolommen PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "hoofdplan",
+    "без змін": "geen wijzigingen",
+    "допуск: ": "tolerantie: ",
+    "точно в кількість: ": "exacte oplage: ",
+    "нові пари на аркуші: ": "nieuwe paren op het vel: ",
+    "розділено пар: ": "gesplitste paren: ",
+    "гірший за №": "slechter dan nr.",
+    "тип. за +": "indelingen voor +",
+    " чистих аркушів (": " netto vellen (",
+    " аркушів на тип)": " vellen per indeling)",
+    "та сама кількість типів, −": "zelfde aantal indelingen, −",
+    "та сама кількість типів, +": "zelfde aantal indelingen, +",
+    " чистих аркушів — гірше": " netto vellen — slechter",
+    "тип. за −": "indelingen voor −",
+    "−1 типу": "één indeling minder",
+    "мінімальне N деталей з допуском без порушень": "de kleinste N onderdelen met tolerantie zonder overtredingen",
+    "найменше достатнє N деталей з допуском": "de kleinste voldoende N onderdelen met tolerantie",
+    "мінімальний допуск угору": "minimale meerdruktolerantie",
+    "мінімальний допуск униз": "minimale minderdruktolerantie",
+    "Пошук:": "Zoeken:",
+    "Закуповувати додаткові кліше конгреву": "Aankoop van extra reliëfcliché’s toestaan"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} positie",
+      "other": "{count} posities"
+    },
+    "column": {
+      "one": "{count} kolom",
+      "other": "{count} kolommen"
+    },
+    "row": {
+      "one": "{count} rij",
+      "other": "{count} rijen"
+    },
+    "flow": {
+      "one": "{count} foliebaan",
+      "other": "{count} foliebanen"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nVel: {sheet}\nInvoerkolommen: {columns}\n{description}",
+    "active_settings": "\nActieve instellingen: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heuristisch zoeken: variant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Exact model: groep {0}/{1} ({2} onderdelen)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Klaar: {0} indelingen, {1} netto vellen, status: {2}, zelfcontrole: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "vulling: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — tegengesteld"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= standaard)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Ja"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Nee"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "FOUT: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "FOUT {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Gedeelde N: groep {0} — variant “exacte oplage”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternatieve indelingen: groep {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Wat verbetering belemmert: groep {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Indelingskosten: groep {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} indeling"
+    ],
+    [
+      "{0} типи",
+      "{0} indelingen"
+    ],
+    [
+      "{0} типів",
+      "{0} indelingen"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Verfijning: stap {0} (indelingen {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Varianten: {0}/{1} (processen: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Varianten: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Paren en zoeken: {0}/{1} (processen: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Paren en zoeken: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Resultaat: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Methode: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Vergelijking: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Fout: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Rapport: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Geannuleerd door de gebruiker. Onvolledige bestanden verwijderd: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Status: {0} · zelfcontrole OK ({1}/{2}) · indelingen: {3} (ondergrens {4}) · netto vellen: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Zelfcontrole: FOUT ({0}) — zie het blad “Zelfcontrole”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Het resultaat heeft de zelfcontrole niet doorstaan: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Indelingen: {0} (ondergrens {1}; minimum bewezen: {2}) · netto vellen: {3} · overtredingen: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. nr. {1} {2} — {3} indelingen, {4} netto vellen"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Tijd: {0} · CP-SAT-aanroepen: {1}, tijdslimiet bereikt: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Waarschuwing: {0} solveraanroepen zijn gestopt door de kloktijd en niet door de deterministische limiet — dit deel van het resultaat kan op een andere pc afwijken (blad “Tijden per stap”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; terugval PuLP/HiGHS/CBC (alleen zonder CP-SAT): verhoog de tijdslimiet van de adviseur."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Controle van de invoerwerkmap: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Variant nr. {0} “{1}” toegepast: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Bestand: {0}. Selecteer een rij en klik op “Geselecteerde toepassen”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Indelingscalculator • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Solvercache gewist (bestanden: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "geselecteerd: {0} (inactief: “Voorraadonderdelen” = Nee)"
+    ],
+    [
+      "вибрано: {0}",
+      "geselecteerd: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Invoersjabloon: fout — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "De parameters bevatten een fout: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Bestand niet gevonden: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Instellingenbestand: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json is beschadigd ({0}) — de standaardinstellingen zijn toegepast. Het bestand is niet gewijzigd."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json is beschadigd ({0}) — de standaardinstellingen zijn toegepast."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Mijn instellingen (user_settings.json) bevatten een fout: {0} — de standaardwaarden zijn toegepast."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, standaard {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Van {0} tot {1} seconden. Standaard {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Ingesteld door de modus “{0}” ({1}). Selecteer de modus “Handmatig” om dit te wijzigen."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "CPU-kernen: {0} — aanbevolen: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "tot ~{0} {1} per onderdelengroep + verfijning {2}; varianten — tot ~{3} per groep in elk scenario"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Machineconstante (alleen settings.json → machine): maximaal aantal foliebanen (inzetstukken) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” is niet mogelijk met de huidige instellingen — “{2}” geselecteerd."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Gedimd “{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Inactief “{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Het volledige wijzigingslogboek staat in CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "versie {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Invoersjabloon: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Gids met voorwaarden: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Voorbeeldrijen: {0}; berichten van de calculator voor het sjabloon: fouten {1}, waarschuwingen {2} (bedoeld — zie het blad “Rijgids”)."
+    ],
+    [
+      "Папка: {0}",
+      "Map: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (niet in de invoerwerkmap)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Niet ingevuld: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Exact model (OR-Tools CP-SAT) per groep (heuristiek: {0} → {1} indelingen)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Exact model ({0}) per groep (heuristiek: {1} → {2} indelingen)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristiek (alleen terugval)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: laden van highspy mislukt: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Indelingen voor/na: {0} → {1}; buiten tolerantie: {2}; boven N met tolerantie: {3}; netto vellen: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "WL 1: {0}; WL 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "voorzijde — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "achterzijde — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: {0} onderdelen meer met tolerantie dan toegestaan — verhoog “{1}” of sta mixen toe"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "gedeelde N verdeeld over groepen (niet genoeg voor alle): groep — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "ondergrens bereikt ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Om {0} in plaats van {1} te krijgen: optie A — alleen meerdruk: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Optie B — alleen minderdruk: {0}. Onderdeelspecifieke tolerantie — kolommen PartTolPlusPct / PartTolMinusPct, of de modus “minimaal aantal indelingen”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Optie B — alleen minderdruk: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "onmogelijk, zelfs met concessies tot {0} % van de oplage (bewezen)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "onmogelijk, zelfs met concessies tot {0} % van de oplage (niet vastgesteld binnen de tijdslimiet)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = Toegestaan: +{1} paren in de groep, +{2} paren met andere groepen (zie “Berekeningsvarianten” en “Groepsblokkering”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Minder dan {0} is onmogelijk: zoveel onderdelen van de groep zijn onderling onverenigbaar (inkten, lakken, folie, reliëf)."
+    ],
+    [
+      "зворот: {0}",
+      "achterzijde: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} inkten samen > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Verwijderd door de schakelaar: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr. {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "met hetzelfde aantal indelingen, zonder overtredingen en met hooguit +{0} % vellen — niet gevonden binnen de tijdslimiet van de adviseur; groepen met toleratieoverschrijdingen of een gedeeltelijk vel worden niet meegenomen"
+    ],
+    [
+      "так: −{0} тип",
+      "ja: −{0} indeling"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} indelingen, netto vellen {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Binnen tolerantie, maar boven {0} onderdelen: gedrukt {1}, toegestaan {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Binnen tolerantie, maar boven {0} onderdelen"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "De oplage ligt binnen de tolerantie, maar meer onderdelen dan toegestaan wijken af van de bestelde oplage ({0}) — verhoog N of sta mixen toe"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Folie is ingevoerd in het oude formaat “Foil” (kleur en element in één naam; rijen: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Geen normen voor machine-instelling voor {0} inkten — de groep met {1} inkten is gebruikt"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: gedrukt {1}, toegestaan {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Onderdelen: {0}, oplage: {1} st., compatibele groepen: {2}, indelingen minimaal: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Fouten: {0}, waarschuwingen: {1}. De werkmap kan worden berekend."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Fouten: {0}, waarschuwingen: {1}. Corrigeer de fouten in de invoerwerkmap voordat u berekent."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Warmtefolie-stempelelementen” = “{0}”: bevat een notitie / datum “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Posities van foliecliché’s” = {0} → 0 na naar beneden afronden — geen limiet"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Posities van foliecliché’s” = {0}, maar er is geen folie opgegeven — het getal wordt genegeerd en beperkt de plaatsing niet"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Foliekleur” = “{0}”: kleur niet herkend"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Foliekleur” = “{0}”: lijkt op “{1}”, maar bevat extra woorden “{2}” — geaccepteerd als afzonderlijk materiaal (foliereel) “{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Foliekleur” = “{0}”: lijkt op “{1}”, maar bevat extra woorden “{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Meer dan één “+” in inkten / lakken (rijen: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Warmtefolie-stempelelementen: identieke namen met verschillende spelling samengevoegd: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Foliekleur (zoals in het bestand): identieke namen met verschillende spelling samengevoegd: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Reliëf: identieke namen met verschillende spelling samengevoegd: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Identieke inkten met verschillende spelling samengevoegd: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: identieke namen met verschillende spelling samengevoegd: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Houd alleen de kleur in de kolom; het patroon / cliché komt in “Warmtefolie-stempelelementen”. Anders is het een afzonderlijk materiaal “{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: “{1}” lijkt niet op een laknaam"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Inkten gescheiden door komma’s — gelezen als afzonderlijke inkten (rijen: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Folie “{0}”: materiaal niet herkend — geaccepteerd als afzonderlijk materiaal “{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Folie “{0}”: de naam bevat een notitie / datum “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Invoerwerkmap niet gevonden: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "indelingen {0}, netto vellen {1}, meerdruk {2} st."
+    ],
+    [
+      "гірший за №{0}",
+      "slechter dan nr. {0}"
+    ],
+    [
+      "допуск: {0}",
+      "tolerantie: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "exacte oplage: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "nieuwe paren op een vel: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "gesplitste paren: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} indelingen voor +{1} netto vellen ({2} vellen per indeling)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} indelingen voor −{1} netto vellen"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "zelfde aantal indelingen, −{0} netto vellen"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "zelfde aantal indelingen, +{0} netto vellen — slechter"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ voordeligste vermindering van indelingen: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Reliëf op het vel: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Folie-elementen op één baan: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Negatief reliëf op het vel: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Meerdruktolerantie {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Minderdruktolerantie {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minimaal aantal vellen per indeling {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Tolerantie voor {0} onderdelen"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Een onderdeel op hooguit {0} indelingen"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Mix van CMYK en Pantone toegestaan + meerdruktolerantie {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Mix van CMYK en Pantone toegestaan + tolerantie voor {0} onderdelen"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Paar: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Zoeken: minimale meerdruktolerantie {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Zoeken: minimale minderdruktolerantie {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (nu {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "gecontroleerde waarden: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "status: niet vastgesteld — niet gevonden binnen {0} in de korte tijdslimiet"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Advies voor groep {0}, optie {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "nr. {0} boven {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "nr. {0} onder {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Geen programma-instellingen: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "gedeeltelijk: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "invoer {0}, overzicht {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Elk onderdeel binnen tolerantie (+{0} % / −{1} %, onderdeelspecifieke toleranties)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Elk onderdeel binnen tolerantie (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Inkten op elke zijde ≤ {0} en “Aantal inkten” = de grootste zijde"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Schema: één foliemateriaal per baan{0}; limiet voor foliebanen"
+    ],
+    [
+      "статус {0}",
+      "status {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "groepen {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplicaten"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Onderdelen met oplage ≠ bestelde ≤ N ({0}); “Binnen tolerantie” in “Overzicht van onderdelen” = onafhankelijke telling"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "met tolerantie: {0}, toegestaan: {1}, “Binnen tolerantie”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "pagina’s {0}, indelingen {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "adviezen gecontroleerd: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "raster {0} kol., legenda vanaf {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Regels”: velgeometrie = runparameters ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Elk onderdeel op hooguit “Maximum aantal indelingen per onderdeel” ({0}) indelingen; kolommen in “Overzicht van onderdelen” = onafhankelijke telling"
+    ],
+    [
+      "найбільше: {0}",
+      "maximum: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "korte elementen: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Groep {0} ({1} onderdelen)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Groep {0} ({1} onderdelen) — “exacte oplage” (gedeelde N)"
+    ],
+    [
+      "типів: {0}",
+      "indelingen: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "geaccepteerde stappen: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "groep {0}: onhaalbaarheidskern, berekeningen {1}, in de kern {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "groep {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "processen: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "opnieuw berekende scenario’s: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "identiek qua parameters (resultaat overgenomen van de eerste): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "totale tijd van workerprocessen {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "‘Posities van reliëfcliché’s’ = {0} → 0 na naar beneden afronden — geen limiet"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "‘Posities van reliëfcliché’s’ = {0}, maar er is geen reliëf opgegeven — het getal wordt genegeerd en beperkt de plaatsing niet"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Geen actie nodig; als het onderdeel reliëf heeft, vul ‘{0}’ in"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "‘Aankoop van extra reliëfcliché’s toestaan’ = {0}: de limiet ‘Posities van reliëfcliché’s’ geldt niet"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Het onderdeel mag maximaal {0} posities op een vel innemen (‘Posities van reliëfcliché’s’) en er zijn geen compatibele onderdelen voor de overige {1} posities: schakel ‘Aankoop van extra reliëfcliché’s toestaan’ in, wijzig ‘Reliëf op een vel’ of verhoog de waarde in de kolom"
+    ]
+  ]
+}

@@ -1,0 +1,723 @@
+263 Kalkulator perencanaan cetak\nVersi 3.8.0
+276 Hasil saat ini
+277 Hasil utama
+278 Varian: proses paralel (0 = otomatis)
+279 Varian: jumlah maksimum pasangan sakelar
+280 Tata letak alternatif per grup
+281 Alternatif: maksimum tambahan lembar, %
+282 Varian perhitungan: batas waktu per grup, detik
+283 “Apa yang menghalangi?”: batas waktu per pemeriksaan, detik
+284 Kumpulan tata letak dan model pemilihan utama
+285 Analisis “Apa yang menghalangi?”
+286 Inti CPU:
+288 Dari 1 sampai 7
+289 Masukkan nilai waktu dalam detik
+290 Misalnya
+297 Tidak tersedia
+298 Jalur adalah kolom
+305 Berkas tidak ditemukan:
+313 Simpan settings.json
+315 Kalkulator membaca
+322 Terapkan pengaturan alternatif
+323 Berkas:
+327 Dua berkas telah dibuat:\n
+328 \nFolder:
+332 tidak dimungkinkan dengan pengaturan saat ini —
+333 dipilih:
+335 hingga sekitar
+336 per grup komponen + penyempurnaan
+337 ; varian — hingga sekitar
+338 per grup di setiap skenario
+339 Jenis tata letak:
+340 (batas bawah
+341 ; minimum terbukti:
+342 ) · lembar bersih:
+343 · pelanggaran:
+344 tata letak,
+348 dtk (
+350 · panggilan CP-SAT:
+351 , batas waktu tercapai:
+353 Tidak ada masalah
+354 Tidak ditemukan
+358 BELUM LENGKAP
+367 Tata letak lembar: posisi komponen tetap selama seluruh proses cetak. # = nomor komponen (lihat legenda di sebelah kanan).
+368 Foil: — hot stamping foil (isian — warna foil, kunci ada di header setiap lembar dan di legenda; putih — tanpa foil, ungu — warna tidak dikenali). Emb.: — emboss (klise). PA 1: / PA 2: — pernis berbasis air untuk lintasan ke-1 / ke-2 sisi depan. UV: — pernis UV sisi depan. Bingkai biru: tebal penuh — UV sisi depan, putus-putus — hanya UV sisi belakang, ganda — UV pada kedua sisi. CMYK: — warna proses komponen (huruf yang tidak ada berarti warna itu tidak ada). P: — Pantone. BELAKANG: — warna sisi belakang; BELAKANG PA 1: / BELAKANG PA 2: / BELAKANG UV: — pernis sisi belakang. Pernis pada kedua sisi juga ditampilkan di header lembar.
+369 Versi aplikasi
+370 Jumlah jenis tata letak
+371 Metode perhitungan
+372 Solver yang tersedia
+373 Solver yang tidak tersedia
+374 Inti CPU
+375 Hasil yang dapat direproduksi (mode deterministik)
+376 Worker CP-SAT
+377 Grup yang dimulai dari cache
+378 Versi solver
+379 Perbandingan antar-PC
+380 Tata letak dalam kumpulan (semua grup)
+381 Grup komponen yang kompatibel
+382 Batas bawah terjamin jenis tata letak
+383 Selisih terhadap batas bawah, tata letak
+384 Jumlah tata letak minimum global terbukti
+385 Jumlah tata letak heuristik
+386 Jumlah pelanggaran
+387 Komponen dengan jumlah cetak berbeda dari pesanan (dalam toleransi)
+388 Maksimum komponen yang boleh berbeda (N)
+389 Maksimum tata letak untuk satu komponen (aktual)
+390 Komponen dengan kelebihan dikirim ke stok
+391 Kelebihan ke stok, pcs
+392 Tata letak sebagian (posisi kosong)
+393 Total posisi kosong
+394 Total klise foil yang harus dibeli
+395 Total kelebihan cetak, pcs
+396 Total kekurangan cetak, pcs
+397 Pembagian ulang jumlah setelah penggabungan
+398 Komponen yang diproses
+399 Checksum buku kerja input (SHA-256)
+400 Waktu perhitungan, detik
+401 Orientasi
+402 Kode:posisi
+403 Nomor item baru:posisi
+404 Jumlah tinta
+406 Pernis
+407 Pernis berbasis air, lintasan ke-1: komponen
+408 Pernis berbasis air, lintasan ke-2: komponen
+409 Pernis UV: posisi
+410 Pernis UV: jenis
+411 Pernis UV: komponen
+412 Foil: posisi
+413 Foil: bahan
+414 Foil: jenis
+415 Foil: komponen
+416 Jalur foil
+417 Emboss: posisi
+418 Emboss: jenis
+419 Emboss: komponen
+420 Sisi belakang: posisi
+421 Sisi belakang: komponen
+422 Deboss: posisi
+423 Deboss: komponen
+425 Minimum dalam toleransi, pcs
+426 Maksimum dalam toleransi, pcs
+427 Selisih, pcs
+428 Selisih, %
+429 Toleransi komponen, %
+430 Tata letak yang memuat komponen
+431 Pada tata letak
+432 Klise foil (input)
+433 Posisi maksimum pada satu tata letak
+434 Klise yang harus dibeli
+435 Grup
+436 Jumlah, pcs
+437 Komponen (#)
+438 Tata letak (heuristik)
+439 Tata letak (hasil)
+440 Batas bawah (terjamin)
+441 Minimum grup (model eksak)
+442 Minimum terbukti
+443 Cadangan di atas batas bawah, tata letak
+444 Penjelasan batas bawah
+445 Tata letak dalam kumpulan
+446 Status perhitungan
+447 Apa yang dapat mengurangi satu tata letak (penasihat)
+448 CP-SAT Fase B: fungsi tujuan
+449 CP-SAT Fase B: batas bawah
+450 CP-SAT Fase B: selisih
+451 Grup A
+452 Grup B
+453 Komponen A
+454 Komponen B
+455 Pasangan komponen
+456 Faktor penghambat (pasangan: aturan)
+457 Pengaturan yang dapat menghilangkan hambatan
+458 Kesimpulan
+459 Kelebihan cetak, pcs
+460 Selisih dari hasil utama, lembar
+461 Lembar per tata letak yang dihapus
+462 Tata letak per grup
+463 Pareto (di antara yang ditemukan)
+464 Status (v3.3.0)
+465 Alternatif
+466 Dibandingkan dengan hasil utama
+467 Tata letak dalam grup
+468 Komponen / aturan
+469 Tanpa batas toleransi kelebihan (stok)
+470 Tanpa komponen ini
+471 Alasan / perubahan yang disarankan
+472 Metrik
+473 Nilai
+474 Aturan
+476 Deskripsi
+477 Parameter proses (kunci internal)
+478 Tahap
+479 Mulai, detik
+480 Durasi, detik
+481 Waktu CPU, detik
+482 CPU / durasi
+483 Panggilan CP-SAT
+484 Panggilan PuLP (HiGHS / CBC)
+485 Batas waktu tercapai
+486 Optimum terbukti
+487 CP-SAT: waktu deterministik
+488 CP-SAT: waktu nyata, detik
+489 Detik per satuan waktu deterministik
+490 Pengaman waktu nyata aktif
+491 Jumlah
+492 Catatan
+493 Diubah
+495 Selisih dari hasil utama
+496 Apa yang berubah
+497 Jenis tata letak ↔ lembar bersih (hijau = terbaik, Pareto)
+498 Terbaik (Pareto)
+499 Lainnya
+500 Jenis tata letak ↔ lembar bersih
+501 Lembar “Penghambat”
+502 Stok
+503 Dalam toleransi
+504 Kekurangan melebihi toleransi
+505 Kelebihan melebihi toleransi
+506 Tidak ditempatkan (lihat “Masalah”)
+507 tanpa batas
+508 Tidak ada norma persiapan mesin untuk
+509 tinta; menggunakan
+511 (individual)
+512 · stok: kelebihan tanpa batas
+515 · SEBAGIAN: posisi kosong
+516 , pengumpanan sepanjang kolom ↓
+517 , pengumpanan sepanjang baris →
+518 posisi tetap selama seluruh proses cetak
+519 Aturan:
+836 (elemen berbeda dan komponen tanpa foil diizinkan)
+837 (elemen berbeda, tanpa komponen tanpa foil)
+838 dan satu elemen foil (komponen tanpa foil diizinkan)
+839 dan satu elemen foil tanpa komponen tanpa foil
+841 1 Membaca input dan norma
+842 10 Hasil Excel
+843 11 PDF skema
+844 12 Pemeriksaan mandiri V01–V54
+845 2 Heuristik
+846 3 Model eksak per grup
+847 4 Penasihat “apa yang menghapus satu tata letak”
+848 5 Pemblokiran grup
+849 6 Biaya tata letak
+850 7 Tata letak alternatif
+851 8 Apa yang menghalangi perbaikan
+852 9 Varian perhitungan
+853 CMYK dan Pantone
+854 CP-SAT: tata letak minimum, lalu lembar
+855 Deboss dan tanpa deboss
+856 OR-Tools CP-SAT: minimum global terbukti
+857 PDF skema ada, jumlah halaman = jumlah tata letak
+858 “Tata letak alternatif” (pemeriksaan penuh v3.3.0): setiap tata letak penuh; tinta, pernis, CMYK/Pantone, emboss, Debossing, kompatibilitas, klise, jalur foil; batas tata letak per komponen; semua komponen grup tercakup; toleransi dan N bersama; lembar termasuk persiapan mesin paling banyak +% dari hasil utama
+859 “Klise yang harus dibeli” = posisi maksimum pada satu tata letak − klise input; tanpa pembelian — 0
+860 “Posisi klise foil”: posisi komponen pada tata letak tidak melebihinya
+861 “Cadangan jenis” tersedia
+862 “Cadangan jenis”: jumlah tata letak = hasil; batas bawah ≤ tata letak; jumlah batas bawah = “Pemeriksaan”; grup = jumlah independen
+863 “Jenis lembar”: Kode dan Nomor item baru — komponen, urutan, dan posisi yang sama seperti pada “Komponen pada lembar”; masing-masing pada baris baru
+864 “Jenis lembar”: kedua lintasan pernis berbasis air / pernis UV / Foil / Emboss — posisi pada lembar; “Pernis” — per sisi; “…: komponen” — “#No:posisi” setiap komponen
+865 “Biaya tata letak”: “Pareto = ya” hanya untuk baris yang tidak didominasi; baris hasil utama = hasil
+866 Toleransi khusus komponen: “Toleransi komponen, %” = nilai input
+867 Info
+868 Informasi — tidak perlu tindakan
+869 Informasi — huruf besar/kecil, spasi berlebih, dan karakter Sirilik/Latin yang mirip tidak membuat pernis atau foil menjadi berbeda
+870 Informasi: 0 atau kosong = jumlah posisi komponen pada lembar tidak dibatasi
+871 Informasi: dihitung seperti pada 3.6.7. Kolom “Warna foil” dan “Elemen hot foil stamping” disarankan (konversi: tools/convert_foil_columns.py)
+872 Informasi; masukkan jumlah jika komponen diperlukan
+873 Tidak ada tata letak lain yang ditemukan
+876 Tanpa norma persiapan mesin
+877 Tanpa model eksak (hanya heuristik)
+878 Pernis berbasis air, lintasan ke-1 (belakang)
+879 Pernis berbasis air lintasan ke-2 dan tanpa pernis
+880 Pernis berbasis air, lintasan ke-2 (belakang)
+881 Varian: “Selisih lembar bersih” = lembar bersih − lembar bersih hasil utama; “terbaik (Pareto)” = tidak didominasi; kesimpulan berdasarkan lembar bersih
+882 Varian: “pengaturan default” dihitung dengan metode yang sama seperti hasil utama
+883 Varian: metode baris default
+884 Varian: baris pertama = hasil utama
+885 Varian: selisih lembar bersih, Pareto, kesimpulan
+886 Tidak ditemukan varian tanpa pelanggaran yang lebih baik daripada hasil utama.
+888 Buku kerja input tidak berubah (SHA-256 sebelum = sesudah)
+889 Selisih dan selisih % dihitung dengan benar
+890 Komponen pada sejumlah tata letak berapa pun
+891 Komponen yang ditempatkan pada lembar tidak memiliki pesan “tidak dapat ditempatkan”; elemen foil yang klisenya tidak mengisi satu jalur hanya ditempatkan dengan pembelian klise atau lembar sebagian (jalur hanya memuat elemen itu dan posisi kosong)
+892 Komponen stok: hanya komponen terpilih yang tidak memiliki batas kelebihan cetak; kelebihan tidak dihitung dalam N; status “Stok”
+893 Komponen cetak depan-belakang bersama komponen satu sisi
+894 Komponen dengan dan tanpa sisi belakang — sesuai sakelar
+895 Komponen dari grup kompatibilitas berbeda tidak pernah berbagi lembar
+896 Sebelum “+” pertama adalah sisi depan, semua setelahnya adalah sisi belakang. Periksa lembar “Komponen”
+897 Tambahkan kata kunci ke settings.json → foil_materials atau perbaiki warnanya (perak / emas …)
+898 Tambahkan kata kunci ke settings.json → foil_materials atau perbaiki namanya (perak / emas …)
+899 Toleransi kelebihan cetak komponen, %
+900 Toleransi kekurangan cetak komponen, %
+901 Penyempurnaan 2–3 tata letak
+902 Tidak perlu tindakan; jika komponen berfoil, isi “Warna foil”
+903 Heuristik (solver eksak dinonaktifkan atau tidak terpasang)
+904 Elemen foil dalam satu jalur
+905 Tidak ada komponen dengan 0 pcs (kecuali “tidak dapat ditempatkan” yang dikonfirmasi secara independen dengan alasan di “Masalah”)
+906 Dengan norma persiapan mesin
+907 Untuk menerapkan pengaturan sebuah varian, gunakan “Terapkan varian…”.
+908 Kalkulator tata letak
+909 Setiap tata letak: posisi komponen + kosong = posisi lembar; kosong hanya jika lembar sebagian diizinkan
+910 Tidak ada kolom atau baris “Persiapan mesin” / “Lembar yang dikeluarkan” pada hasil; tidak ada kolom tersembunyi
+911 Warna foil (seperti pada berkas)
+912 Posisi maksimum pada lembar (foil)
+913 Matriks distribusi = posisi × lembar
+914 Campuran CMYK dan Pantone
+915 Komponen berfoil dan non-foil pada satu lembar
+916 Komponen dengan dan tanpa pernis berbasis air lintasan ke-2
+917 Dicetak = jumlah pada semua tata letak
+918 Varian terbaik tanpa pelanggaran (lembar “Varian perhitungan”):
+925 Kekurangan cetak, pcs
+926 Tidak ada dua tata letak yang identik (jika ada, sudah digabung)
+927 Tidak ada komponen
+928 Tidak ada komponen dengan jumlah lebih besar dari nol
+929 Tidak ada berkas norma
+930 Dipilih
+931 Elemen identik dengan catatan berbeda dianggap sebagai klise yang berbeda — hapus catatan jika klisenya sama
+932 Perkiraan dengan pengaturan saat ini; minimum yang tepat diketahui setelah perhitungan
+933 Pasangan sakelar dan pencarian N / toleransi
+934 Periksa nilainya — mungkin itu catatan, bukan pernis (komponen dengan “pernis” berbeda tidak akan berbagi lembar)
+935 Periksa jumlah tinta pada lembar “Komponen”; pemisah standar adalah “;”
+936 Berikan kedua berkas ke AI: templat menunjukkan formatnya, panduan menjelaskan ketentuannya.
+937 Penasihat: saran yang diterapkan menghapus satu tata letak
+938 Penasihat: saran yang diterapkan benar-benar menghapus satu tata letak
+939 Pelanggaran toleransi
+940 Pencarian: N minimum komponen bertoleransi tanpa pelanggaran
+941 Pencarian: N komponen bertoleransi terkecil yang mencukupi
+942 Aturan untuk lintasan ke-1 dan ke-2 pernis berbasis air pada setiap sisi
+943 Aturan CMYK / Pantone (sisi depan dan belakang terpisah)
+944 Aturan untuk bahan foil yang berbeda
+945 Aturan: komponen berfoil dan non-foil pada satu lembar
+946 Dilewati: jumlah = 0
+947 Kumpulan tata letak: model utama
+948 Kumpulan tata letak: pengumpulan
+949 Total “Pemeriksaan” = jumlah pada semua tata letak
+950 Ringkasan
+952 Selisih lembar bersih
+953 Bahan foil berbeda
+954 Tidak ada satu komponen atau aturan pun yang dapat menghapus satu tata letak
+955 Pengaturan default (metode sama, batas waktu singkat)
+956 Status sesuai dengan pelanggaran
+957 Dua berkas telah dibuat:
+958 Ada skema untuk setiap tata letak
+959 Skema: jumlah tinta pada header = “Jenis lembar”
+960 Skema: label Foil / Emb. / Deb. / PA 1 / PA 2 / UV / CMYK / P / Belakang sesuai dengan komponen (depan dan belakang)
+961 Skema: satu bahan foil per jalur; batas jalur foil
+962 Skema: semua sel, nomor komponen = posisi tata letak
+963 Skema (Excel) tanpa “keluarkan … lembar”; header skema hanya menampilkan lembar bersih
+964 Skema: Kode, Nomor item baru, dan “Foil (warna)” pada legenda = buku kerja input
+965 Skema: legenda berada di sebelah kanan grid setelah satu kolom kosong dan tidak menimpa skema
+966 Skenario satu parameter
+967 Ya — secara global
+968 Istilah “Lembar bersih” dipakai di seluruh hasil (istilah lama tidak ada)
+969 Tata letak ↔ lembar bersih (hijau — terbaik, Pareto)
+970 Jumlah = 0 — baris akan dilewati
+971 Jumlah setiap tata letak ≥ minimum
+972 UV dan tanpa UV
+973 Pernis UV (belakang)
+974 Pernis UV: paling banyak satu jenis per sisi; aturan pencampuran
+975 Pernis UV: posisi pada “Jenis lembar” = posisi komponen UV
+976 Perhatian
+977 Semua komponen input ada dalam ringkasan, jumlah sesuai
+978 Semua lembar hasil tersedia
+979 Semua pencampuran diizinkan
+980 Semua pencampuran dilarang
+981 Berkas .variants.json (tombol “Terapkan varian”) = lembar “Varian perhitungan”
+982 Berkas .variants.json = lembar “Varian perhitungan”
+983 Tinta (belakang)
+984 Tinta (depan)
+985 Foil (elemen klise)
+986 Foil dan emboss: posisi pada “Jenis lembar” = komponen
+987 Varian ini tidak dapat diterapkan sebagai pengaturan program
+988 Biaya tata letak (tata letak ↔ lembar)
+989 Sebagian melalui sakelar; pasangan lainnya diblokir oleh tinta / pernis (aturan tetap)
+990 Yang harus dilakukan
+991 Jika warnanya sama, simpan hanya warna di kolom dan pindahkan pola / klise ke “Elemen hot foil stamping”; jika foilnya berbeda (finishing, merek), tambahkan ke settings.json → foil_materials
+993 tidak ada perubahan
+994 tanpa pelanggaran
+996 biru keabu-abuan
+999 lilac
+1004 varian dinonaktifkan
+1005 dinonaktifkan
+1006 lebih buruk pada semua ukuran
+1007 untuk −1 tata letak
+1008 heuristik (hanya cadangan)
+1010 pembelian klise: tidak
+1011 pembelian klise: ya
+1012 sama dengan pengaturan saat ini
+1014 dengan dan tanpa sisi belakang
+1015 warna tidak dikenali
+1016 emboss dan tanpa emboss
+1018 lebih baik pada semua ukuran
+1019 biru muda pucat
+1020 kuning lemon
+1022 lembar minimum terbukti
+1023 terbaik yang ditemukan dalam batas waktu (belum terbukti)
+1024 terbaik (Pareto)
+1025 tidak berpengaruh pada pesanan ini: tidak ada pasangan komponen yang berubah kompatibilitasnya
+1026 belum dapat ditetapkan (batas waktu)
+1027 belum dapat ditetapkan — naikkan batas “Apa yang menghalangi perbaikan” lalu hitung ulang
+1028 tidak membantu (terbukti)
+1029 bukan penghambat: rencana dengan 1 tata letak lebih sedikit ada bahkan tanpa konsesi
+1030 tidak dihitung ulang
+1031 tidak ada nilai untuk diperiksa
+1032 komponen tidak kompatibel
+1033 tidak (terbukti)
+1034 tidak (mungkin lebih sedikit)
+1035 hasil yang identik dijamin hanya dengan buku kerja input, berkas pengaturan, versi solver yang sama dan “Cache solver” = Tidak (atau cache dikosongkan) di kedua PC
+1036 oranye kecokelatan
+1037 hasil utama
+1040 jalur foil
+1041 pencarian tanpa hasil
+1042 aturan
+1043 menghapus 1 tata letak
+1045 tata letak yang sama
+1046 Deboss berbeda
+1047 pernis UV berbeda
+1048 klise emboss berbeda
+1049 pernis berbasis air berbeda
+1050 pernis berbasis air lintasan ke-2 berbeda
+1051 bahan foil berbeda
+1052 merah muda terang
+1053 abu-abu terang
+1054 abu-abu sedang
+1056 format lintasan terpisah lama dengan pernis berbasis air biasa
+1057 status: ditemukan dalam batas — nilai yang lebih kecil tidak berhasil dalam batas waktu singkat, tetapi ketidakmungkinannya belum terbukti
+1059 abu-abu tua
+1060 foil dan tanpa foil
+1062 ini TIDAK membuktikan bahwa toleransi tersebut tidak mencukupi (naikkan batas varian)
+1064 pelanggaran toleransi — jangan diterapkan tanpa konsesi
+1065 kapasitas lembar
+1067 toleransi khusus komponen — kolom PartTolPlusPct / PartTolMinusPct pada buku kerja input
+1068 tidak ada lembar
+1069 bukan parameter aplikasi
+1070 tidak ada nilai untuk diterapkan
+1071 toleransi khusus komponen diatur pada kolom input PartTolPlusPct / PartTolMinusPct
+1072 rencana utama
+1073 tidak ada perubahan
+1074 toleransi:
+1075 jumlah tepat:
+1076 pasangan baru pada lembar:
+1077 pasangan terpisah:
+1078 lebih buruk dari #
+1079 tata letak untuk +
+1080 lembar bersih (
+1081 lembar per tata letak)
+1082 jumlah tata letak sama, −
+1083 jumlah tata letak sama, +
+1084 lembar bersih — lebih buruk
+1085 tata letak untuk −
+1086 satu tata letak lebih sedikit
+1087 N terkecil komponen yang boleh bertoleransi tanpa pelanggaran
+1088 N terkecil yang mencukupi untuk komponen yang boleh bertoleransi
+1089 toleransi kelebihan cetak minimum
+1090 toleransi kekurangan cetak minimum
+1091 Pencarian:
+1092 Panduan kolom
+1093 Panduan contoh
+1094 Contoh yang terbaca
+1095 Ketentuan
+1096 Buku kerja input tidak ditemukan:
+1097 dalam toleransi:
+1098 dalam toleransi, tetapi di atas
+1101 tata letak, lembar bersih
+1102 jenis tata letak
+1104 Fase B
+1105 pesan informasi
+1106 "Ya"
+1107 "Tidak"
+1108 "Diizinkan"
+1109 "Dilarang"
+1110 "Hanya lembar homogen"
+1111 "Satu elemen tanpa emboss"
+1112 "Campuran apa pun"
+1113 "Digabung dengan komponen tanpa Debossing"
+1114 "Hanya satu elemen per jalur"
+1115 "Satu elemen dan komponen tanpa foil"
+1116 "Elemen foil berbeda tanpa komponen biasa"
+1117 "Elemen foil berbeda dengan komponen biasa"
+1118 "Ringan"
+1119 "Sedang"
+1120 "Berat"
+1121 "Manual"
+1124 Laporan:
+1125 Pemeriksaan mandiri: KESALAHAN (
+1126 ) — lihat lembar “Pemeriksaan mandiri”
+1127 Pemeriksaan mandiri OK (
+1128 Status:
+1129 · pemeriksaan mandiri OK (
+1130 Selesai:
+1131 tata letak, bersih
+1132 lembar, status:
+1133 , pemeriksaan mandiri:
+1134 Templat input gagal:
+1136 Panduan ketentuan:
+1137 Cache solver dikosongkan (berkas:
+1138 (tidak aktif:
+1139 — disarankan: “
+1141 Ditetapkan oleh mode “
+1143 ). Untuk mengubahnya, pilih “Manual”.
+1144 default
+1145 misalnya
+1147 dtk per grup komponen + penyempurnaan
+1148 Dari
+1150 detik. Default
+1152 (tidak ada di buku kerja input)
+1153 “Komponen stok” = Tidak
+1154 Konstanta mesin (settings.json → machine): jumlah maksimum jalur foil (sisipan) =
+1155 minimum terbukti:
+1158 Tidak dapat memeriksa folder bersama pembaruan:\n\n
+1159 Tidak dapat menjalankan penginstal:\n\n
+1160 Komponen penginstal tidak ditemukan:\n
+1161 Foil:
+1166 UV:
+1176 panduan ketentuan
+1177 panduan format dan pemrosesan
+1178 Dibuat
+1179 baris contoh
+1180 lembar “
+1181 setiap baris memperagakan
+1182 cara pengisian yang didukung
+1183 Ini bukan pesanan sungguhan
+1184 sintetis
+1185 Tugas
+1186 Konversi spreadsheet produksi
+1187 Kalkulator hanya membaca lembar ini
+1188 sel kosong berarti
+1189 Satu komponen per baris
+1190 harus unik di dalam buku kerja
+1191 Jumlah
+1192 bilangan bulat satuan
+1193 catat hal ini dalam laporan konversi
+1194 biarkan kosong
+1195 Keluaran harus berupa .xlsx yang berisi NILAI
+1196 tidak boleh ada kesalahan
+1197 Setiap kolom tercakup
+1198 baris contoh:
+1199 kalkulator melewati
+1200 Setiap baris memiliki tingkat
+1201 gunakan format ini
+1202 diterima
+1203 kalkulator melaporkan
+1204 kalkulator menampilkan pesan
+1205 dikecualikan dari perhitungan
+1206 Templat tidak berisi baris yang akan ditolak kalkulator
+1207 peringatan:
+1208 pesan informasi:
+1209 Lihat pesan
+1210 menunjukkan bagaimana kalkulator membaca setiap baris
+1211 Templat tidak berisi rumus
+1212 Kamus warna foil
+1213 Templat tidak bergantung pada pengaturan perhitungan saat ini
+1214 pengaturan default
+1215 Templat berisi contoh YANG BERAGAM, bukan pesanan sungguhan
+1216 hal ini wajar
+1217 Persyaratan buku kerja
+1218 berkas sementara
+1219 baris header
+1220 kesalahan
+1221 Header kolom harus unik
+1222 Kolom boleh dalam urutan apa pun
+1223 Kolom wajib
+1224 Opsional
+1225 Baris yang sepenuhnya kosong dilewati
+1226 Kalkulator tidak mengubah buku kerja input
+1227 Aturan pengisian data
+1228 Kosong berarti
+1229 spasi berlebih dan spasi tanpa putus digabung
+1230 Huruf besar/kecil dan huruf Sirilik/Latin yang mirip
+1231 tidak membuat nama
+1232 berbeda
+1233 Depan / belakang
+1234 sebelum “+” pertama adalah sisi depan
+1235 semua setelahnya adalah sisi belakang
+1236 Nilai toleransi SELALU berupa persentase
+1237 Menurut kolom
+1238 Nama kosong
+1239 peringatan
+1240 Batas klise foil
+1241 TIDAK menerima
+1242 Diterima dengan peringatan
+1243 Isian yang ambigu
+1244 kalkulator akan membaca
+1245 Pesan kalkulator
+1246 Alur kerja
+1247 Simpan buku kerja .xlsx yang berisi nilai
+1248 Baris:
+1249 Komponen:
+1250 Tinta:
+1251 Foil:
+1252 Pernis:
+1258 {0} — kebalikan
+1259 {0} (= default)
+1260 {0}: Ya
+1261 {0}: Tidak
+1262 KESALAHAN: {0}
+1263 KESALAHAN {0}
+1264 N bersama: grup {0} — varian “jumlah tepat”
+1265 Tata letak alternatif: grup {0}
+1266 Apa yang menghalangi perbaikan: grup {0}
+1267 Biaya tata letak: grup {0}, {1}
+1268 {0} tata letak
+1269 {0} tata letak
+1270 Penyempurnaan: langkah {0} (tata letak {1})
+1271 Varian: {0}/{1} (proses: {2})
+1272 Varian: {0}/{1}
+1273 Pasangan dan pencarian: {0}/{1} (proses: {2})
+1274 Pasangan dan pencarian: {0}/{1}
+1276 Hasil: {0}
+1277 Metode: {0}
+1278 Perbandingan: {0}
+1279 Kesalahan: {0}
+1280 Laporan: {0}
+1281 Dibatalkan oleh pengguna. Berkas tidak lengkap dihapus: {0}
+1282 Status: {0} · pemeriksaan mandiri OK ({1}/{2}) · tata letak: {3} (batas bawah {4}) · lembar bersih: {5} · {6} dtk
+1283 Pemeriksaan mandiri: KESALAHAN ({0}) — lihat lembar “Pemeriksaan mandiri”
+1284 Hasil gagal dalam pemeriksaan mandiri: {0}
+1285 Tata letak: {0} (batas bawah {1}; minimum terbukti: {2}) · lembar bersih: {3} · pelanggaran: {4}
+1286   {0}. #{1} {2} — {3} tata letak, {4} lembar bersih
+1287 Waktu: {0} · panggilan CP-SAT: {1}, batas waktu tercapai: {2}
+1288 {0} — {1} dtk ({2} %)
+1289 Peringatan: {0} panggilan solver dihentikan oleh waktu nyata, bukan batas deterministik — bagian hasil ini dapat berbeda pada PC lain (lembar “Waktu tiap tahap”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; cadangan PuLP/HiGHS/CBC (hanya tanpa CP-SAT): naikkan batas waktu penasihat.
+1290 Pemeriksaan buku kerja input: {0}
+1291 Varian #{0} “{1}” diterapkan: {2}
+1292 Berkas: {0}. Pilih satu baris lalu klik “Terapkan yang dipilih”.
+1293 Kalkulator tata letak • Print Plan Solver {0}
+1294 Cache solver dikosongkan (berkas: {0}).
+1295 dipilih: {0} (tidak aktif: “Komponen stok” = Tidak)
+1296 dipilih: {0}
+1297 Templat input: kesalahan — {0}
+1298 Parameter mengandung kesalahan: {0}
+1299 Berkas tidak ditemukan: {0}
+1300 Berkas pengaturan: {0}
+1301 settings.json rusak ({0}) — pengaturan default diterapkan. Berkas tidak diubah.
+1302 user_settings.json rusak ({0}) — pengaturan default diterapkan.
+1303 Pengaturan saya (user_settings.json) mengandung kesalahan: {0} — default diterapkan.
+1304 {0}–{1}, default {2}
+1305 Dari {0} sampai {1} detik. Default {2} dtk.
+1306 Ditetapkan oleh mode “{0}” ({1}). Untuk mengubahnya, pilih mode “Manual”.
+1307 Inti CPU: {0} — disarankan: “{1}”. {2}
+1308 hingga sekitar {0} {1} per grup komponen + penyempurnaan {2}; varian — hingga sekitar {3} per grup di setiap skenario
+1309 Konstanta mesin (hanya settings.json → machine): jumlah maksimum jalur foil (sisipan) = {0}.
+1310 “{0}”: “{1}” tidak dimungkinkan dengan pengaturan saat ini — “{2}” dipilih.
+1311 “{0}” diredupkan: {1}.
+1312 “{0}” tidak aktif: {1}.
+1313 Print Plan Solver {0}. Catatan perubahan lengkap ada di CHANGELOG.md.
+1314 versi {0}
+1315 Templat input: {0}
+1316 Panduan ketentuan: {0}
+1317 Baris contoh: {0}; pesan kalkulator untuk templat: kesalahan {1}, peringatan {2} (disengaja — lihat lembar “Panduan baris”).
+1318 Folder: {0}
+1320 {0} (tidak ada di buku kerja input)
+1321 Belum diisi: {0}
+1322 Model eksak (OR-Tools CP-SAT) per grup (heuristik: {0} → {1} tata letak)
+1323 Model eksak ({0}) per grup (heuristik: {1} → {2} tata letak)
+1324 {0} → heuristik (hanya cadangan)
+1325 PuLP/HiGHS: highspy gagal dimuat: {0}
+1326 Tata letak sebelum/sesudah: {0} → {1}; di luar toleransi: {2}; di atas N dengan toleransi: {3}; lembar bersih: {4}
+1327 OK ({0}/{1})
+1328 PA lintasan 1: {0}; PA lintasan 2: {1}; UV: {2}
+1329 depan — {0}
+1330 belakang — {0}
+1332 OR-Tools CP-SAT: {0} komponen bertoleransi lebih banyak daripada yang diizinkan — naikkan “{1}” atau izinkan pencampuran
+1333 N bersama dibagi antar grup (tidak cukup untuk semua): grup — {0}
+1334 batas bawah tercapai ({0})
+1335 Untuk mendapatkan {0} sebagai ganti {1}: Opsi A — hanya kelebihan cetak: {2}
+1336 Opsi B — hanya kekurangan cetak: {0}. Toleransi khusus komponen — kolom PartTolPlusPct / PartTolMinusPct, atau mode “tata letak minimum”.
+1337 Opsi B — hanya kekurangan cetak: {0}
+1338 mustahil bahkan dengan konsesi hingga {0} % dari jumlah (terbukti)
+1339 mustahil bahkan dengan konsesi hingga {0} % dari jumlah (belum dapat ditetapkan dalam batas waktu)
+1340 “{0}” = Diizinkan: +{1} pasangan dalam grup, +{2} pasangan dengan grup lain (lihat “Varian perhitungan” dan “Pemblokiran grup”)
+1341 Kurang dari {0} mustahil: sebanyak itu komponen dalam grup saling tidak kompatibel secara berpasangan (tinta, pernis, foil, emboss).
+1342 belakang: {0}
+1343 Total tinta {0} > {1}
+1345 Dihapus oleh sakelar: {0}
+1346 grup {0}: {1}
+1347 dengan jumlah tata letak yang sama, tanpa pelanggaran, dan dengan lembar paling banyak +{0} % — tidak ditemukan dalam batas waktu penasihat; grup dengan pelanggaran toleransi atau lembar sebagian tidak dipertimbangkan
+1348 ya: −{0} tata letak
+1349 {0} tata letak, lembar bersih {1}
+1350 Dalam toleransi, tetapi di atas {0} komponen: dicetak {1}, diizinkan {2}
+1351 Dalam toleransi, tetapi di atas {0} komponen
+1352 Jumlahnya dalam toleransi, tetapi lebih banyak komponen daripada yang diizinkan berbeda dari jumlah pesanan ({0}) — naikkan N atau izinkan pencampuran
+1353 Foil dimasukkan dalam format “Foil” lama (warna dan elemen dalam satu nama; baris: {0})
+1354 Tidak ada norma persiapan mesin untuk {0} tinta — grup {1} tinta dipakai
+1355 {0}: dicetak {1}, diizinkan {2}
+1356 Komponen: {0}, jumlah: {1} pcs, grup kompatibel: {2}, tata letak paling sedikit: {3}
+1357 Kesalahan: {0}, peringatan: {1}. Buku kerja dapat dihitung.
+1358 Kesalahan: {0}, peringatan: {1}. Perbaiki kesalahan pada buku kerja input sebelum menghitung.
+1359 “Elemen hot foil stamping” = “{0}”: berisi catatan / tanggal “{1}”
+1360 “Posisi klise foil” = {0} → 0 setelah dibulatkan ke bawah — tanpa batas
+1361 “Posisi klise foil” = {0}, tetapi foil tidak ditentukan — angka diabaikan dan tidak membatasi penempatan
+1362 “Warna foil” = “{0}”: warna tidak dikenali
+1363 “Warna foil” = “{0}”: mirip “{1}”, tetapi ada kata tambahan “{2}” — diterima sebagai bahan terpisah (gulungan foil) “{3}”
+1364 “Warna foil” = “{0}”: mirip “{1}”, tetapi ada kata tambahan “{2}”
+1365 Lebih dari satu “+” pada tinta / pernis (baris: {0})
+1366 Elemen hot foil stamping: nama identik dengan ejaan berbeda digabungkan: {0}
+1367 Warna foil (seperti pada berkas): nama identik dengan ejaan berbeda digabungkan: {0}
+1368 Emboss: nama identik dengan ejaan berbeda digabungkan: {0}
+1369 Tinta identik dengan ejaan berbeda digabungkan: {0}
+1370 {0}: nama identik dengan ejaan berbeda digabungkan: {1}
+1371 Simpan hanya warna di kolom; pola / klise masuk ke “Elemen hot foil stamping”. Jika tidak, itu menjadi bahan terpisah “{0}”
+1372 {0}: “{1}” tidak tampak seperti nama pernis
+1373 Tinta dipisahkan koma — dibaca sebagai tinta terpisah (baris: {0})
+1374 Foil “{0}”: bahan tidak dikenali — diterima sebagai bahan terpisah “{1}”
+1375 Foil “{0}”: nama mengandung catatan / tanggal “{1}”
+1376 Buku kerja input tidak ditemukan: {0}
+1377 tata letak {0}, lembar bersih {1}, kelebihan cetak {2} pcs
+1378 lebih buruk dari #{0}
+1379 toleransi: {0}
+1380 jumlah tepat: {0}
+1381 pasangan baru pada lembar: {0}
+1382 pasangan terpisah: {0}
+1383 −{0} tata letak untuk +{1} lembar bersih ({2} lembar per tata letak)
+1384 +{0} tata letak untuk −{1} lembar bersih
+1385 jumlah tata letak sama, −{0} lembar bersih
+1386 jumlah tata letak sama, +{0} lembar bersih — lebih buruk
+1387 ★ pengurangan tata letak paling menguntungkan: {0}
+1388 Emboss pada lembar: {0}
+1389 Elemen foil dalam satu jalur: {0}
+1390 Deboss pada lembar: {0}
+1391 Toleransi kelebihan {0} %
+1392 Toleransi kekurangan {0} %
+1393 Lembar minimum per tata letak {0}
+1394 Toleransi untuk {0} komponen
+1395 Satu komponen pada paling banyak {0} tata letak
+1396 Campuran CMYK dan Pantone diizinkan + toleransi kelebihan {0} %
+1397 Campuran CMYK dan Pantone diizinkan + toleransi untuk {0} komponen
+1398 Pasangan: {0} + {1}
+1399 Pencarian: toleransi kelebihan minimum {0}
+1400 Pencarian: toleransi kekurangan minimum {0}
+1401 {0} = {1} (saat ini {2})
+1402 nilai yang diperiksa: {0}
+1403 status: belum dapat ditetapkan — tidak ditemukan dalam {0} pada batas waktu singkat
+1404 Saran grup {0}, opsi {1}: {2}
+1405 #{0} lebih {1} %
+1406 #{0} kurang {1} %
+1407 Bukan pengaturan program: {0}
+1408 sebagian: {0}
+1409 minimum {0}
+1410 input {0}, ringkasan {1}
+1411 Setiap komponen dalam toleransi (+{0} % / −{1} %, toleransi khusus komponen)
+1412 Setiap komponen dalam toleransi (+{0} % / −{1} %)
+1413 Tinta pada setiap sisi ≤ {0} dan “Jumlah tinta” = sisi yang lebih banyak
+1414 Skema: satu bahan foil per jalur{0}; batas jalur foil
+1415 status {0}
+1416 grup {0} / {1}
+1417 {0} duplikat
+1418 Komponen dengan jumlah ≠ pesanan ≤ N ({0}); “Dalam toleransi” pada “Ringkasan komponen” = hitungan independen
+1419 dengan toleransi: {0}, diizinkan: {1}, “Dalam toleransi”: {2}
+1420 halaman {0}, tata letak {1}
+1421 saran yang diperiksa: {0}
+1422 grid {0} kol., legenda mulai dari {1}
+1423 “Aturan”: geometri lembar = parameter proses ({0} × {1} = {2})
+1424 Setiap komponen pada paling banyak “Jumlah maksimum tata letak per komponen” ({0}) tata letak; kolom “Ringkasan komponen” = hitungan independen
+1425 maksimum: {0}
+1426 elemen pendek: {0}
+1427 Grup {0} ({1} komponen)
+1428 Grup {0} ({1} komponen) — “jumlah tepat” (N bersama)
+1429 tata letak: {0}
+1430 langkah diterima: {0}
+1431 grup {0}: inti ketidaklayakan, perhitungan {1}, dalam inti {2}
+1432 grup {0}: {1}
+1433 proses: {0}
+1434 skenario yang dihitung ulang: {0}
+1435 identik menurut parameter (hasil diambil dari yang pertama): {0}
+1436 total waktu proses worker {0} dtk

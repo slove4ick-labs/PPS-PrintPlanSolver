@@ -1,0 +1,67 @@
+264 Aggiornamento disponibile
+265 Aggiornamenti automatici
+266 Hai già la versione più recente.
+267 Gli aggiornamenti automatici sono disponibili nella build portatile EXE.
+268 È disponibile una nuova versione.
+269 Versione attuale:
+270 Modifiche:
+271 Riduci (Ctrl + −)
+272 Ingrandisci (Ctrl + +)
+273 Limiti predefiniti
+274 Aggiorna l’elenco dalla cartella di lavoro di ingresso
+275 Modifiche da applicare
+287 Elementi di lamina di colore diverso nella stessa pista non sono consentiti.
+291 0 = illimitato
+292 «Varianti di calcolo»:
+293 Varianti: ricerca del minimo N / della tolleranza
+294 s
+295 ad esempio 15 oppure 0,5
+296 Non disponibile: «Impaginazioni alternative» è impostato su 0
+300 Seleziona una riga.
+301 Seleziona esattamente due file (Ctrl+clic).
+302 Controlla i dati di ingresso. Per i dettagli vedi i registri e il rapporto.\n\n
+303 Il PDF non è stato ancora creato. Esegui prima un calcolo.
+304 Impossibile salvare user_settings.json
+306 Seleziona un file
+307 Cartella di lavoro del risultato
+308 Seleziona DUE cartelle di lavoro dei risultati
+309 Modello di ingresso
+310 PDF degli schemi
+311 Elaborazione interrotta
+312 Le mie impostazioni
+314 Controllo della cartella di lavoro di ingresso
+316 Impostazioni predefinite ripristinate.
+317 Arresto del calcolo…
+318 Risultato: 
+319 Metodo: 
+320 Confronto: 
+321 Seleziona una cartella dei risultati.
+324 Confronta risultati
+325 Regole dell’ultima esecuzione
+326 Calcolo in corso
+329 settings.json: header_row deve essere un numero intero maggiore o uguale a 1
+330 Mancano valori obbligatori: 
+331 Inserisci un numero
+334  (inattivo: «Pezzi a magazzino» = No)
+346 Tempi: 
+815 ad esempio 3
+816 Applica variante
+817 inserisci i secondi come numeri
+818 Errore dell’aggiornamento automatico
+819 era previsto un oggetto JSON
+820 Impossibile avviare il programma di installazione:\n\n
+821 Impossibile preparare l’aggiornamento:\n\n
+822 Impossibile preparare il programma di installazione:\n\n
+823 Componente di installazione non trovato:\n
+824 Il risultato non ha superato l’autocontrollo: 
+825 Impossibile rimuovere l’updater temporaneo
+826 Impossibile scrivere il registro dell’aggiornamento
+827 Impossibile controllare la cartella di rete degli aggiornamenti:\n\n
+828 \nNon inviare in stampa — vedi il foglio «Autocontrollo».
+829 \nLe impostazioni salvate verranno sovrascritte con quelle predefinite.
+830 Coppie di interruttori che hanno modificato di più il risultato; 0 = non calcolare.
+831 0 = automatico: fino a 4 processi, uno ogni 2 core della CPU; 1 = sequenziale.
+832 Worker di CP-SAT. In modalità deterministica è questo numero (non i core del PC) a determinare il risultato.
+833   (per un altro utente: posizionalo accanto al programma — ha la precedenza su settings.json)
+834 Quante altre impaginazioni con lo stesso numero di tipi di impaginazione mostrare (foglio «Impaginazioni alternative»); 0 = non cercare.
+835 Per il confronto con un altro PC: «Cache del risolutore» = Sì — l’avvio del calcolo dipende dalle esecuzioni precedenti su questo PC. Per ottenere risultati identici su entrambi i PC imposta «Cache del risolutore» = No (scheda «Risolutore e tempo») e ricalcola.

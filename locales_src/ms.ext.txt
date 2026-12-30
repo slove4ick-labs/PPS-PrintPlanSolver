@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Kedudukan klise timbul
+1440 Kedudukan komponen timbul pada helaian
+1441 Pembelian klise timbul
+1442 Benarkan pembelian klise timbul tambahan
+1443 Klise timbul (input)
+1444 Klise timbul untuk dibeli
+1445 Klise timbul untuk dibeli, jumlah
+1446 Tidak (lalai): lajur “Kedudukan klise timbul” mengehadkan bilangan kedudukan komponen pada helaian kepada bilangan klise timbul.\nYa membuang had ini dan membenarkan pembelian klise; bilangan untuk dibeli dipaparkan dalam lajur “Klise timbul untuk dibeli” pada helaian “Ringkasan komponen”.\nLajur ini hanya terpakai bagi komponen dengan timbul (Embossing).
+1447 Kedudukan klise timbul ialah bilangan maksimum kedudukan komponen ini pada satu jenis helaian (bilangan klise timbul yang ada). Formatnya sama seperti kedudukan klise kerajang: “10+10” = 20; perpuluhan dibundarkan ke bawah; kosong atau sifar bermaksud tanpa had. Hanya terpakai bagi komponen yang mempunyai nilai Embossing. Bagi komponen dengan kerajang dan timbul, had yang lebih kecil terpakai.
+1448 Apabila pembelian klise timbul tambahan dimatikan (lalai), input Kedudukan klise timbul mengehadkan bilangan kedudukan komponen pada satu jenis helaian. Apabila dihidupkan, had dibuang; ringkasan komponen memaparkan klise timbul input dan klise yang perlu dibeli (= kedudukan maksimum pada satu susun atur − klise timbul input). Membeli klise timbul tidak membuang had klise kerajang, dan sebaliknya.
+1449 Bilangan maksimum kedudukan komponen ini pada satu helaian (bilangan klise timbul yang ada). Integer, perpuluhan dibundarkan ke bawah atau jumlah seperti "10+10". Kosong atau sifar bermaksud tanpa had; hanya bagi komponen dengan timbul.
+1450 Teks tidak sah atau nilai negatif ialah RALAT. Nilai bagi komponen tanpa timbul diabaikan dengan mesej makluman.
+1451 Timbul dengan had klise
+1452 Had klise timbul tanpa timbul
+1453 Lajur “Kedudukan klise timbul”: berapa kedudukan komponen boleh diletakkan pada satu helaian (bilangan klise timbul yang ada).
+1454 Nombor dalam lajur “Kedudukan klise timbul” hanya terpakai bagi komponen dengan timbul; di sini Embossing kosong, jadi nombor diabaikan (mesej makluman).
+1455 Kedudukan maks. (klise timbul)
+1456 Kedudukan klise timbul: berapa kedudukan komponen timbul yang mungkin pada satu jenis helaian.
+1457 Kedudukan maks. pada helaian (timbul)
+1458 Berapa klise timbul perlu dibeli: lihat lajur “Klise timbul untuk dibeli” pada helaian “Ringkasan komponen”
+1459 “Kedudukan klise timbul”: kedudukan komponen pada susun atur tidak melebihinya
+1460 “Klise timbul untuk dibeli” = kedudukan maksimum pada satu susun atur − klise timbul input; tanpa pembelian — 0
+1461 pembelian klise timbul: ya
+1462 pembelian klise timbul: tidak
+1463 tiada lajur “Klise timbul untuk dibeli”
+1464 “Kedudukan klise timbul” = {0} → 0 selepas dibundarkan ke bawah — tanpa had
+1465 “Kedudukan klise timbul” = {0}, tetapi timbul tidak dinyatakan — nombor diabaikan dan tidak mengehadkan penempatan
+1466 Tiada tindakan diperlukan; jika komponen mempunyai timbul, isikan “{0}”
+1467 “Benarkan pembelian klise timbul tambahan” = {0}: had “Kedudukan klise timbul” tidak terpakai
+1468 Komponen boleh menduduki paling banyak {0} kedudukan pada helaian (“Kedudukan klise timbul”), dan tiada komponen serasi untuk mengisi baki {1} kedudukan: hidupkan “Benarkan pembelian klise timbul tambahan”, tukar “Timbul pada satu helaian” atau naikkan nilai dalam lajur

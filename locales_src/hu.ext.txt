@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Dombornyomó klisé pozíciók
+1440 Dombornyomott alkatrész pozíciói az íven
+1441 Dombornyomó klisék vásárlása
+1442 További dombornyomó klisék vásárlásának engedélyezése
+1443 Dombornyomó klisék (bemenet)
+1444 Megvásárlandó dombornyomó klisék
+1445 Megvásárlandó dombornyomó klisék, összesen
+1446 Nem (alapértelmezett): a „Dombornyomó klisé pozíciók” oszlop az alkatrész íven lévő pozícióit a dombornyomó klisék számára korlátozza.\nIgen esetén a korlát megszűnik, és klisé vásárolható; a megvásárlandó mennyiség a „Megvásárlandó dombornyomó klisék” oszlopban látható az „Alkatrészek összesítése” lapon.\nAz oszlop csak dombornyomott (Embossing) alkatrészekre vonatkozik.
+1447 A Dombornyomó klisé pozíciók az alkatrész legnagyobb pozíciószáma egy ívtípuson (ennyi dombornyomó klisé áll rendelkezésre). A formátum ugyanaz, mint a fóliaklisé pozícióknál: „10+10” = 20; a tizedes értékeket lefelé kerekítjük; üres vagy nulla korlátlant jelent. Csak Embossing értékkel rendelkező alkatrészekre vonatkozik. Fóliás és dombornyomott alkatrésznél a két korlát közül a kisebb érvényes.
+1448 Ha a további dombornyomó klisék vásárlása ki van kapcsolva (alapértelmezett), a Dombornyomó klisé pozíciók bemenet korlátozza, hány pozíciója lehet egy alkatrésznek egy ívtípuson. Bekapcsolva a korlát megszűnik; az alkatrészek összesítése megmutatja a bemeneti dombornyomó kliséket és a megvásárlandókat (= legnagyobb pozíciószám egy elrendezésen − bemeneti dombornyomó klisék). A dombornyomó klisék vásárlása nem szünteti meg a fóliaklisé-korlátot, és fordítva.
+1449 Az alkatrész legnagyobb pozíciószáma egy íven (ennyi dombornyomó klisé áll rendelkezésre). Egész szám, lefelé kerekített tizedes vagy összeg, pl. "10+10". Üres vagy nulla korlátlant jelent; csak dombornyomott alkatrészekre vonatkozik.
+1450 Érvénytelen szöveg vagy negatív érték HIBA. Dombornyomás nélküli alkatrész értékét tájékoztató üzenettel figyelmen kívül hagyjuk.
+1451 Dombornyomás klisékorláttal
+1452 Dombornyomó klisékorlát dombornyomás nélkül
+1453 A „Dombornyomó klisé pozíciók” oszlop: az alkatrész hány pozíciója lehet egy íven (ennyi dombornyomó klisé áll rendelkezésre).
+1454 A „Dombornyomó klisé pozíciók” oszlop száma csak dombornyomott alkatrészekre vonatkozik; itt az Embossing üres, ezért a számot figyelmen kívül hagyjuk (tájékoztató üzenet).
+1455 Max. pozíció (dombornyomó klisék)
+1456 Dombornyomó klisé pozíciók: egy dombornyomott alkatrész hány pozíciója lehetséges egy ívtípuson.
+1457 Max. pozíció az íven (dombornyomás)
+1458 Hány dombornyomó klisét kell vásárolni: lásd a „Megvásárlandó dombornyomó klisék” oszlopot az „Alkatrészek összesítése” lapon
+1459 „Dombornyomó klisé pozíciók”: az alkatrész pozíciói egy elrendezésen nem lépik túl
+1460 „Megvásárlandó dombornyomó klisék” = legnagyobb pozíciószám egy elrendezésen − bemeneti dombornyomó klisék; vásárlás nélkül — 0
+1461 dombornyomó klisék vásárlása: igen
+1462 dombornyomó klisék vásárlása: nem
+1463 nincsenek „Megvásárlandó dombornyomó klisék” oszlopok
+1464 „Dombornyomó klisé pozíciók” = {0} → 0 lefelé kerekítés után — nincs korlát
+1465 „Dombornyomó klisé pozíciók” = {0}, de nincs megadva dombornyomás — a számot figyelmen kívül hagyjuk, és nem korlátozza az elhelyezést
+1466 Nincs teendő; ha az alkatrész dombornyomott, töltse ki: „{0}”
+1467 „További dombornyomó klisék vásárlásának engedélyezése” = {0}: a „Dombornyomó klisé pozíciók” korlát nem érvényes
+1468 Az alkatrész legfeljebb {0} pozíciót foglalhat el az íven („Dombornyomó klisé pozíciók”), és nincs kompatibilis alkatrész a maradék {1} pozícióhoz: kapcsolja be a „További dombornyomó klisék vásárlásának engedélyezése” lehetőséget, módosítsa a „Dombornyomás egy íven” beállítást, vagy növelje az oszlop értékét

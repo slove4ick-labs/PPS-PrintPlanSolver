@@ -1,0 +1,67 @@
+264 Oppdatering tilgjengelig
+265 Automatiske oppdateringer
+266 Du har den nyeste versjonen.
+267 Automatiske oppdateringer er tilgjengelige i den bærbare EXE-versjonen.
+268 En ny versjon er tilgjengelig.
+269 Gjeldende versjon:
+270 Endringer:
+271 Zoom ut (Ctrl + −)
+272 Zoom inn (Ctrl + +)
+273 Standardgrenser
+274 Oppdater listen fra inndataarbeidsboken
+275 Endringer som skal brukes
+287 Ulike foliefarger i samme bane er ikke tillatt.
+291 0 = ubegrenset
+292 «Beregningsvarianter»:
+293 Varianter: søk etter minste N / toleranse
+294 s
+295 for eksempel 15 eller 0,5
+296 Ikke tilgjengelig: «Alternative oppsett» er satt til 0
+300 Velg en rad.
+301 Velg nøyaktig to filer (Ctrl+klikk).
+302 Kontroller inndataene. Se loggene og rapporten for detaljer.\n\n
+303 PDF-filen er ikke opprettet ennå. Kjør en beregning først.
+304 Kunne ikke lagre user_settings.json
+306 Velg en fil
+307 Resultatarbeidsbok
+308 Velg TO resultatarbeidsbøker
+309 Inndatamal
+310 Skjema-PDF
+311 Behandlingen ble stoppet
+312 Mine innstillinger
+314 Kontroll av inndataarbeidsboken
+316 Standardinnstillingene er gjenopprettet.
+317 Stopper beregningen…
+318 Resultat: 
+319 Metode: 
+320 Sammenligning: 
+321 Velg en utdatamappe.
+324 Sammenlign resultater
+325 Regler for siste kjøring
+326 Beregning pågår
+329 settings.json: header_row må være et heltall som er større enn eller lik 1
+330 Obligatoriske verdier mangler: 
+331 Skriv inn et tall
+334  (inaktiv: «Lagerdeler» = Nei)
+346 Tider: 
+815 for eksempel 3
+816 Bruk variant
+817 skriv inn sekunder som tall
+818 Feil ved automatisk oppdatering
+819 et JSON-objekt var forventet
+820 Kunne ikke starte installasjonsprogrammet:\n\n
+821 Kunne ikke klargjøre oppdateringen:\n\n
+822 Kunne ikke klargjøre installasjonsprogrammet:\n\n
+823 Installasjonskomponenten ble ikke funnet:\n
+824 Resultatet besto ikke selvkontrollen: 
+825 Kunne ikke fjerne det midlertidige oppdateringsprogrammet
+826 Kunne ikke skrive oppdateringsloggen
+827 Kunne ikke kontrollere oppdateringsmappen på nettverket:\n\n
+828 \nIkke send til trykk — se arket «Selvkontroll».
+829 \nDe lagrede innstillingene dine overskrives med standardinnstillingene.
+830 Par av brytere som endret resultatet mest; 0 = ikke beregn.
+831 0 = automatisk: opptil 4 prosesser, én per 2 CPU-kjerner; 1 = sekvensielt.
+832 CP-SAT-arbeidere. I deterministisk modus er det dette tallet (ikke datamaskinens kjerner) som avgjør resultatet.
+833   (for en annen bruker: plasser den ved siden av programmet — den har forrang over settings.json)
+834 Hvor mange andre oppsett med samme antall oppsettstyper som skal vises (arket «Alternative oppsett»); 0 = ikke søk.
+835 For sammenligning med en annen datamaskin: «Løserens hurtigbuffer» = Ja — beregningens start avhenger av tidligere kjøringer på denne datamaskinen. For identiske resultater på begge datamaskinene setter du «Løserens hurtigbuffer» = Nei (fanen «Løser og tid») og beregner på nytt.

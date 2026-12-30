@@ -1,0 +1,67 @@
+264 Güncelleme mevcut
+265 Otomatik güncellemeler
+266 En son sürümü kullanıyorsunuz.
+267 Otomatik güncellemeler taşınabilir EXE sürümünde kullanılabilir.
+268 Yeni bir sürüm mevcut.
+269 Geçerli sürüm:
+270 Değişiklikler:
+271 Uzaklaştır (Ctrl + −)
+272 Yakınlaştır (Ctrl + +)
+273 Varsayılan sınırlar
+274 Listeyi girdi çalışma kitabından yenile
+275 Uygulanacak değişiklikler
+287 Aynı şeritte farklı folyo renklerine izin verilmez.
+291 0 = sınırsız
+292 “Hesaplama varyantları”:
+293 Varyantlar: en küçük N / tolerans araması
+294 sn
+295 örneğin 15 veya 0,5
+296 Kullanılamıyor: “Alternatif dizilimler” 0 olarak ayarlı
+300 Bir satır seçin.
+301 Tam olarak iki dosya seçin (Ctrl+tıklama).
+302 Girdi verilerini kontrol edin. Ayrıntılar için günlüklere ve rapora bakın.\n\n
+303 PDF henüz oluşturulmadı. Önce bir hesaplama çalıştırın.
+304 user_settings.json kaydedilemedi
+306 Bir dosya seçin
+307 Sonuç çalışma kitabı
+308 İKİ sonuç çalışma kitabı seçin
+309 Girdi şablonu
+310 Şema PDF’si
+311 İşlem durduruldu
+312 Ayarlarım
+314 Girdi çalışma kitabı kontrolü
+316 Varsayılan ayarlar geri yüklendi.
+317 Hesaplama durduruluyor…
+318 Sonuç: 
+319 Yöntem: 
+320 Karşılaştırma: 
+321 Bir çıktı klasörü seçin.
+324 Sonuçları karşılaştır
+325 Son çalıştırmanın kuralları
+326 Hesaplama sürüyor
+329 settings.json: header_row, 1’e eşit veya daha büyük bir tam sayı olmalıdır
+330 Zorunlu değerler eksik: 
+331 Bir sayı girin
+334  (etkin değil: “Stok parçalar” = Hayır)
+346 Süreler: 
+815 örneğin 3
+816 Varyantı uygula
+817 saniyeleri sayı olarak girin
+818 Otomatik güncelleme hatası
+819 bir JSON nesnesi bekleniyordu
+820 Yükleyici başlatılamadı:\n\n
+821 Güncelleme hazırlanamadı:\n\n
+822 Yükleyici hazırlanamadı:\n\n
+823 Yükleme bileşeni bulunamadı:\n
+824 Sonuç otomatik kontrolü geçemedi: 
+825 Geçici güncelleyici kaldırılamadı
+826 Güncelleme günlüğü yazılamadı
+827 Ağdaki güncelleme klasörü kontrol edilemedi:\n\n
+828 \nBaskıya göndermeyin — “Otomatik kontrol” sayfasına bakın.
+829 \nKayıtlı ayarlarınızın üzerine varsayılanlar yazılacak.
+830 Sonucu en çok değiştiren anahtar çiftleri; 0 = hesaplama.
+831 0 = otomatik: en fazla 4 işlem, her 2 CPU çekirdeği için bir işlem; 1 = sırayla.
+832 CP-SAT işçileri. Deterministik modda sonucu bu sayı belirler (bilgisayarın çekirdekleri değil).
+833   (başka bir kullanıcı için: programın yanına koyun — settings.json’dan önceliklidir)
+834 Aynı sayıda dizilim türüne sahip kaç başka dizilimin gösterileceği (“Alternatif dizilimler” sayfası); 0 = arama yapma.
+835 Başka bir bilgisayarla karşılaştırma için: “Çözücü önbelleği” = Evet — hesaplamanın başlangıcı bu bilgisayardaki önceki çalıştırmalara bağlıdır. Her iki bilgisayarda aynı sonuçlar için “Çözücü önbelleği” = Hayır yapın (“Çözücü ve süre” sekmesi) ve yeniden hesaplayın.

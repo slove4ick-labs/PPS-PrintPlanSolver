@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "PPS: автотести", "type": "process", "command": "${command:python.interpreterPath}", "args": ["tests/run_tests.py"], "options": { "cwd": "${workspaceFolder}" }, "group": "test", "problemMatcher": [] },
+    { "label": "PPS: перевірка середовища", "type": "process", "command": "${command:python.interpreterPath}", "args": ["tools/check_env.py"], "options": { "cwd": "${workspaceFolder}" }, "problemMatcher": [] },
+    { "label": "PPS: еталони (лише Windows, вручну)", "type": "process", "command": "${command:python.interpreterPath}", "args": ["tools/benchmark.py"], "options": { "cwd": "${workspaceFolder}" }, "problemMatcher": [] },
+    { "label": "PPS: збірка onedir", "type": "process", "command": "${command:python.interpreterPath}", "args": ["tools/build_exe.py"], "options": { "cwd": "${workspaceFolder}" }, "group": "build", "problemMatcher": [] },
+    { "label": "PPS: DEBUG-збірка", "type": "process", "command": "${command:python.interpreterPath}", "args": ["tools/build_exe.py", "--debug"], "options": { "cwd": "${workspaceFolder}" }, "problemMatcher": [] }
+  ]
+}

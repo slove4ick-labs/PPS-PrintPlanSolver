@@ -1,0 +1,67 @@
+264 Opdatering tilgængelig
+265 Automatiske opdateringer
+266 Du har den nyeste version.
+267 Automatiske opdateringer er tilgængelige i den bærbare EXE-version.
+268 Der er en ny version tilgængelig.
+269 Aktuel version:
+270 Ændringer:
+271 Zoom ud (Ctrl + −)
+272 Zoom ind (Ctrl + +)
+273 Standardgrænser
+274 Opdater listen fra input-projektmappen
+275 Ændringer, der skal anvendes
+287 Forskellige foliefarver i samme bane er ikke tilladt.
+291 0 = ubegrænset
+292 “Beregningsvarianter”:
+293 Varianter: søgning efter mindste N / tolerance
+294 s
+295 for eksempel 15 eller 0,5
+296 Ikke tilgængelig: “Alternative opstillinger” er sat til 0
+300 Vælg en række.
+301 Vælg præcis to filer (Ctrl+klik).
+302 Kontrollér inputdataene. Se logfilerne og rapporten for detaljer.\n\n
+303 PDF-filen er endnu ikke oprettet. Kør først en beregning.
+304 Kunne ikke gemme user_settings.json
+306 Vælg en fil
+307 Resultat-projektmappe
+308 Vælg TO resultat-projektmapper
+309 Inputskabelon
+310 Skema-PDF
+311 Behandlingen blev stoppet
+312 Mine indstillinger
+314 Kontrol af input-projektmappen
+316 Standardindstillingerne er gendannet.
+317 Beregningen stoppes…
+318 Resultat: 
+319 Metode: 
+320 Sammenligning: 
+321 Vælg en outputmappe.
+324 Sammenlign resultater
+325 Regler for den seneste kørsel
+326 Beregning i gang
+329 settings.json: header_row skal være et heltal, der er større end eller lig med 1
+330 Obligatoriske værdier mangler: 
+331 Angiv et tal
+334  (inaktiv: “Lagerejemner” = Nej)
+346 Tider: 
+815 for eksempel 3
+816 Anvend variant
+817 angiv sekunder som tal
+818 Fejl ved automatisk opdatering
+819 et JSON-objekt var forventet
+820 Kunne ikke starte installationsprogrammet:\n\n
+821 Kunne ikke forberede opdateringen:\n\n
+822 Kunne ikke forberede installationsprogrammet:\n\n
+823 Installationskomponenten blev ikke fundet:\n
+824 Resultatet bestod ikke selvkontrollen: 
+825 Kunne ikke fjerne det midlertidige opdateringsprogram
+826 Kunne ikke skrive opdateringsloggen
+827 Kunne ikke kontrollere opdateringsmappen på netværket:\n\n
+828 \nSend det ikke til tryk — se arket “Selvkontrol”.
+829 \nDine gemte indstillinger overskrives med standardindstillingerne.
+830 Par af kontakter, der ændrede resultatet mest; 0 = beregn ikke.
+831 0 = automatisk: op til 4 processer, én pr. 2 CPU-kerner; 1 = sekventielt.
+832 CP-SAT-arbejdere. I deterministisk tilstand er det dette tal (ikke computerens kerner), der bestemmer resultatet.
+833   (til en anden bruger: placér den ved siden af programmet — den har forrang for settings.json)
+834 Hvor mange andre opstillinger med samme antal opstillingstyper der skal vises (arket “Alternative opstillinger”); 0 = søg ikke.
+835 Til sammenligning med en anden computer: “Løserens cache” = Ja — beregningens start afhænger af tidligere kørsler på denne computer. For identiske resultater på begge computere sættes “Løserens cache” = Nej (fanen “Løser og tid”), og der beregnes igen.

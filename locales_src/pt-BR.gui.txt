@@ -1,0 +1,67 @@
+264 Atualização disponível
+265 Atualizações automáticas
+266 Você tem a versão mais recente.
+267 As atualizações automáticas estão disponíveis na versão EXE portátil.
+268 Uma nova versão está disponível.
+269 Versão atual:
+270 Alterações:
+271 Reduzir escala (Ctrl + −)
+272 Aumentar escala (Ctrl + +)
+273 Limites padrão
+274 Atualizar a lista a partir da pasta de trabalho de entrada
+275 Alterações a aplicar
+287 Lâminas de cores diferentes não são permitidas na mesma faixa.
+291 0 = sem limite
+292 “Variantes de cálculo”:
+293 Variantes: busca do menor N / tolerância
+294 s
+295 por exemplo, 15 ou 0,5
+296 Indisponível: “Imposições alternativas” está em 0
+300 Selecione uma linha.
+301 Selecione exatamente dois arquivos (Ctrl + clique).
+302 Verifique os dados de entrada. Os detalhes estão nos registros e no relatório.\n\n
+303 O PDF ainda não foi criado. Execute um cálculo primeiro.
+304 Não foi possível salvar o user_settings.json
+306 Selecionar um arquivo
+307 Pasta de trabalho de resultados
+308 Selecione DUAS pastas de trabalho de resultados
+309 Modelo de entrada
+310 PDF dos esquemas
+311 Processamento interrompido
+312 Minhas configurações
+314 Verificação da pasta de trabalho de entrada
+316 Configurações padrão restauradas.
+317 Interrompendo o cálculo…
+318 Resultado: 
+319 Método: 
+320 Comparação: 
+321 Selecione uma pasta de resultados.
+324 Comparar resultados
+325 Regras da última execução
+326 Cálculo em andamento
+329 settings.json: header_row deve ser um inteiro maior ou igual a 1
+330 Valores obrigatórios ausentes: 
+331 Informe um número
+334  (inativo: “Peças em estoque” = Não)
+346 Tempo: 
+815 por exemplo, 3
+816 Aplicar variante
+817 informe os segundos como números
+818 Erro de atualização automática
+819 era esperado um objeto JSON
+820 Não foi possível iniciar o instalador:\n\n
+821 Não foi possível preparar a atualização:\n\n
+822 Não foi possível preparar o instalador:\n\n
+823 O componente de instalação não foi encontrado:\n
+824 O resultado não passou na autoverificação: 
+825 Não foi possível remover o atualizador temporário
+826 Não foi possível gravar o registro de atualização
+827 Não foi possível verificar a pasta de rede de atualizações:\n\n
+828 \nNão envie para impressão — consulte a planilha “Autoverificação”.
+829 \nSuas configurações salvas serão substituídas pelas padrão.
+830 Pares de chaves que mais mudaram o resultado; 0 = não calcular.
+831 0 = auto: até 4 processos, um para cada 2 núcleos do processador; 1 = sequencial.
+832 Threads do CP-SAT. No modo determinístico, esse número (e não os núcleos do computador) determina o resultado.
+833   (para outro usuário: coloque ao lado do programa — tem prioridade sobre o settings.json)
+834 Quantas outras imposições com o mesmo número de tipos mostrar (planilha “Imposições alternativas”); 0 = não procurar.
+835 Para comparar com outro computador: “Cache do solucionador” = Sim — o início do cálculo depende de execuções anteriores neste computador. Para obter resultados idênticos nos dois computadores, defina “Cache do solucionador” = Não (guia “Solucionador e tempo”) e recalcule.

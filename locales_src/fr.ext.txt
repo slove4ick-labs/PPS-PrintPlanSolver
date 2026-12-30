@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Positions de clichés de gaufrage
+1440 Positions d’une pièce gaufrée sur une feuille
+1441 Achat de clichés de gaufrage
+1442 Autoriser l’achat de clichés de gaufrage supplémentaires
+1443 Clichés de gaufrage (entrée)
+1444 Clichés de gaufrage à acheter
+1445 Clichés de gaufrage à acheter, total
+1446 Non (par défaut) : la colonne « Positions de clichés de gaufrage » limite le nombre de positions d’une pièce sur une feuille au nombre de clichés de gaufrage.\nOui supprime cette limite et permet d’acheter des clichés ; le nombre à acheter figure dans la colonne « Clichés de gaufrage à acheter » de la feuille « Récapitulatif des pièces ».\nCette colonne ne s’applique qu’aux pièces avec gaufrage (Embossing).
+1447 Positions de clichés de gaufrage est le nombre maximal de positions de cette pièce sur un type de feuille (nombre de clichés de gaufrage disponibles). Même format que Positions de clichés de dorure : « 10+10 » = 20 ; les décimales sont arrondies à l’inférieur ; vide ou zéro signifie sans limite. S’applique uniquement aux pièces ayant une valeur Embossing. Pour une pièce avec dorure et gaufrage, la plus petite des deux limites s’applique.
+1448 Lorsque l’achat de clichés de gaufrage supplémentaires est désactivé (par défaut), l’entrée Positions de clichés de gaufrage limite le nombre de positions d’une pièce sur un type de feuille. Lorsqu’il est activé, la limite est levée ; le récapitulatif des pièces indique les clichés de gaufrage en entrée et ceux à acheter (= positions max. sur un montage − clichés de gaufrage en entrée). L’achat de clichés de gaufrage ne lève pas la limite des clichés de dorure, et inversement.
+1449 Nombre maximal de positions de cette pièce sur une feuille (nombre de clichés de gaufrage disponibles). Entier, décimal arrondi à l’inférieur ou somme comme "10+10". Vide ou zéro signifie sans limite ; s’applique uniquement aux pièces gaufrées.
+1450 Un texte invalide ou une valeur négative est une ERREUR. Une valeur pour une pièce sans gaufrage est ignorée avec un message d’information.
+1451 Gaufrage avec limite de clichés
+1452 Limite de clichés de gaufrage sans gaufrage
+1453 Colonne « Positions de clichés de gaufrage » : combien de positions de la pièce peuvent figurer sur une feuille (nombre de clichés de gaufrage disponibles).
+1454 Le nombre de la colonne « Positions de clichés de gaufrage » ne s’applique qu’aux pièces gaufrées ; ici Embossing est vide, le nombre est donc ignoré (message d’information).
+1455 Positions max. (clichés de gaufrage)
+1456 Positions de clichés de gaufrage : combien de positions d’une pièce gaufrée sont possibles sur un type de feuille.
+1457 Positions max. sur une feuille (gaufrage)
+1458 Nombre de clichés de gaufrage à acheter : voir la colonne « Clichés de gaufrage à acheter » de la feuille « Récapitulatif des pièces »
+1459 « Positions de clichés de gaufrage » : les positions de la pièce sur un montage ne la dépassent pas
+1460 « Clichés de gaufrage à acheter » = positions max. sur un montage − clichés de gaufrage en entrée ; sans achat — 0
+1461 achat de clichés de gaufrage : oui
+1462 achat de clichés de gaufrage : non
+1463 aucune colonne « Clichés de gaufrage à acheter »
+1464 « Positions de clichés de gaufrage » = {0} → 0 après arrondi inférieur — sans limite
+1465 « Positions de clichés de gaufrage » = {0}, mais aucun gaufrage n’est indiqué — le nombre est ignoré et ne limite pas le placement
+1466 Aucune action requise ; si la pièce est gaufrée, remplissez « {0} »
+1467 « Autoriser l’achat de clichés de gaufrage supplémentaires » = {0} : la limite « Positions de clichés de gaufrage » ne s’applique pas
+1468 La pièce peut occuper au plus {0} positions sur une feuille (« Positions de clichés de gaufrage ») et aucune pièce compatible ne peut remplir les {1} positions restantes : activez « Autoriser l’achat de clichés de gaufrage supplémentaires », modifiez « Gaufrage sur une feuille » ou augmentez la valeur de la colonne

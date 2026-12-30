@@ -1,0 +1,286 @@
+521 Ikke send til trykk — se arket «Selvkontroll»
+523 Laste ned og installere oppdateringen nå? Appen starter på nytt; innstillinger, maler, inn- og utdata og logger beholdes.
+524 Vent til beregningen er ferdig før du installerer oppdateringen.
+525 Installasjon er bare tilgjengelig i den bærbare EXE-versjonen for Windows.
+526 Kunne ikke avgjøre hvilken EXE-fil for programmet som skal startes på nytt.
+527 Du må pakke ut hele programpakken på nytt.
+528 Tilbakestill til 100 % (Ctrl + 0). Bruk Ctrl + musehjulet for å zoome.\nSkala og tema lagres når «Husk innstillingene mine» er slått på.
+529 Stopper beregningen på et hvilket som helst trinn. Delvis skrevne filer fra denne kjøringen fjernes.
+530 Antall oppsett, brudd og de beste alternativene vises her etter beregningen.
+531 Hurtigkontroll uten å kjøre en beregning: dupliserte navn, tomme opplag, mistenkelige lakker eller folier og for mange farger.
+532 Velg en rad i arket «Beregningsvarianter» for å kopiere innstillingene til fanen Parametere.
+533 Velg to PrintPlan_*.xlsx-filer for å sammenligne oppsettstyper, opplag og plassering av deler.
+534 Ulike folieelementer; ingen deler uten folie
+535 Maksimalt antall farger per ark (unntatt vannbasert lakk; maks 7)
+536 Bland deler med for- og bakside med deler med bare forside
+537 Bland deler med og uten vannbasert lakk i andre omgang
+538 Vannbasert lakk i andre omgang. Forbudt (standard): alle delene på et ark må bruke samme lakk i andre omgang, eller ingen. Tillatt: bare enkelte deler kan kreve andre omgang, men to ulike lakker i andre omgang er fortsatt uforenlige.
+539 I Colors, begge kolonnene for vannbasert lakk og Lacquer_UF beskriver teksten etter «+» baksiden. Tillatt som standard: deler med trykk på baksiden kan dele ark med deler med bare forside.
+540 Bland deler med og uten varmfolieprint på ett ark
+541 Ulike foliematerialer (sølv + gull) på ett ark
+542 Folieelementer (klisjeer) i én bane (kolonne)
+543 Maksimalt antall oppsettstyper per del (0 = ubegrenset)
+544 CP-SAT-arbeidere (faste i deterministisk modus)
+545 Hovedberegning: tidsgrense per delgruppe, s
+546 Rådgiveren «Fjern en oppsettstype»: tidsgrense per alternativ, s
+547 Varianter: finjuster antall ark etter minimering av oppsettstyper, s
+548 «Kostnad for oppsettstypen»: tidsgrense per antall oppsett, s
+549 Finjuster 2–3 oppsettstyper: tidsgrense per gruppe, s (0 = av)
+550 Svak datamaskin (opptil 4 kjerner, 8 GB RAM): kortere grenser og 4 arbeidere. Variantene kjøres fortsatt parallelt. Oppsettspuljen og finjusteringen er aktivert, så antall oppsettstyper er vanligvis det samme som i modusen Middels; antall ark kan bli litt høyere.
+551 Typisk kontormaskin (4–8 kjerner): balanserte innstillinger. Standard.
+552 Kraftig datamaskin (8+ kjerner, 16+ GB): lengre grenser, 16 arbeidere, mer finjustering, 3 alternativer og flere bryterpar for bedre resultater og flere alternativer; beregningene tar flere ganger lengre tid.
+553 Angi alle grenser og antall manuelt (feltene nedenfor blir redigerbare).
+554 Forhåndsinnstillingene Lett / Middels / Tung angir tidsgrenser, CP-SAT-arbeidere, alternativer og bryterpar (feltene nedenfor er skrivebeskyttet). I modusen Manuell redigerer du feltene nedenfor.\nModusen er uavhengig av antall CPU-kjerner, så samme modus gir samme resultat på enhver datamaskin; tregere datamaskiner bruker lengre tid. Anbefalingen basert på kjerner vises til høyre.
+555 Tidsgrenser for de eksakte løserne. En høyere grense kan forbedre resultatet (færre ark å levere),\nmen tar lengre tid. Antall oppsettstyper bevises vanligvis i løpet av få sekunder.
+556 Lagerdeler (merk delene fra inndataarbeidsboken):
+557 Velg lagerdeler som kan trykkes over det bestilte opplaget uten grense for overskuddstoleranse (overskuddet går til lager). Gjelder når «Lagerdeler» er satt til Ja.
+558 Søker etter minste N og minste overskudds-/underskuddstoleranse som fjerner brudd eller en oppsettstype.
+559 I inndataarbeidsboken skiller «+» i Colors / vannbasert lakk 1. omgang / vannbasert lakk 2. omgang / Lacquer_UF forsiden (før «+») fra baksiden (etter «+»).\nFargegrenser, CMYK/Pantone, hver omgang med vannbasert lakk og UV-lakk kontrolleres separat for hver side.
+560 Ja (standard): samme inndata og innstillinger gir samme resultat på enhver datamaskin, med et fast antall CP-SAT-arbeidere og deterministiske tidsgrenser. Nei: raskere på flerkjernede datamaskiner, men resultatene kan variere litt mellom kjøringer.
+561 Standard: Nei (v3.6.3). Resultatene avhenger bare av inndataarbeidsboken og innstillingene. Ja: de beste oppsettene lagres i hurtigbuffermappen ved siden av appen og brukes som utgangspunkt for neste beregning av den samme ordren (også etter at innstillinger er endret, hvis oppsettet fortsatt er gyldig).
+562 Ja: alle oppsett som er funnet av heuristikken, den eksakte modellen, hurtigbufferen, kjøringer for enkeltdeler og par samles i en pulje; en egen modell velger den beste kombinasjonen av oppsettstyper og opplag.
+563 Ja: legger til et ark «Hindringer» som viser hvilken del eller regel som hindrer at en oppsettstype fjernes.
+564 Fra 1 til 7. Et ark kan ikke inneholde mer enn 7 farger (vannbasert lakk har en egen del).
+565 Skriv alltid inn prosent: 15 eller 15 % betyr 15 %; 0,5 betyr 0,5 %. Opptil 999 999 999 % (i praksis ubegrenset).
+566 Skriv alltid inn en prosentsats. 0 forbyr underskudd; 100 eller mer tillater trykking ned til 1 eksemplar (en del kan ikke ha opplaget null).
+567 Toleransen gjelder for høyst N deler (programmet velger hvilke); alle andre deler trykkes i nøyaktig bestilt opplag.\nSe arkene «Typereserve», «Gruppeblokkering» og «Typekostnad» for forslag.
+568 Plasserer deler på ark. Inndataarbeidsboken endres ikke; resultatene lagres i en egen fil.
+570 Ja: valgte lagerdeler kan trykkes over det bestilte opplaget uten grense for overskuddstoleranse; overskuddet går til lager og telles ikke med i N.\nNei (standard): normal toleranse gjelder for alle andre deler.
+571 Nei (standard): kolonnen «Klisjéposisjoner for folie» begrenser antall posisjoner en del kan oppta på et ark til antall klisjeer.\nJa opphever denne grensen og tillater kjøp av ekstra klisjeer; antallet som skal kjøpes, vises i kolonnen «Folieklisjeer som skal kjøpes» i arket «Oversikt over deler».\nDenne kolonnen gjelder bare deler med folie (kolonnen «Foliefarge» eller den eldre kolonnen Foil).
+572 Et alternativ kan bruke inntil denne prosentandelen flere ark (inkludert maskinoppsett) enn hovedresultatet.
+573 I inndataarbeidsboken skiller «+» i Colors, kolonnene for vannbasert lakk i første og andre omgang og Lacquer_UF forsiden (før «+») fra baksiden (etter «+»).\nHver omgang med vannbasert lakk, fargegrensen, CMYK/Pantone og UV-lakk kontrolleres separat for hver side.
+574 Slått på: innstillingene dine, tidsgrensene, skalaen og temaet lagres i user_settings.json og har forrang over standardverdiene (settings.json) neste gang.\nSlått av: appen starter med standardinnstillingene hver gang.
+575 Tilbakestiller alle felt til standardverdiene (settings.json). Bekreftelse kreves.
+576 Sletter lagrede oppsett fra hurtigbuffermappen. Neste beregning starter fra bunnen av.
+577 Oppretter i den valgte mappen en mal for inndataarbeidsboken med eksempler på gyldige verdier i hver kolonne, pluss en betingelsesveiledning (.md). Disse filene kan gis til en AI for å konvertere lederes regneark til kalkulatorens format.
+578 Åpner programmappen og merker innstillingsfilen (user_settings.json eller settings.json) slik at du kan dele den med en annen bruker for å sammenligne resultater.
+579 Kolonnen «Foliefarge» (eller den eldre kolonnen Foil). ARK-nivå: Tillatt lar deler med og uten folie dele ark; Forbudt krever at arket bare inneholder deler med folie eller bare deler uten folie.\nOm deler uten folie kan dele en bane, styres av «Folieelementer i én bane».
+580 Foliematerialet kommer fra kolonnen «Foliefarge» og normaliseres med materialordlisten (for eksempel Sølv). En bane bruker alltid ett materiale.
+581 En bane er en kolonne langs arkets lengste side. Ulike foliefarger kan aldri dele en bane.\n«Ett folieelement per bane» tillater bare det samme elementet.\n«Ett folieelement og deler uten folie» tillater ett element og deler uten folie.\n«Ulike folieelementer; ingen deler uten folie» tillater ulike elementer, men ingen deler uten folie.\n«Ulike folieelementer og deler uten folie» (standard) tillater alt sammen.\nHvis det ikke er nok klisjeer til å fylle en bane (første og tredje modus), kjøper du flere klisjeer eller tillater et delvis ark.
+582 Lar deler som bare bruker CMYK-farger, dele ark med Pantone-deler.
+583 Kolonnen Lacquer_UF. To ulike UV-lakker kan aldri brukes på samme ark.
+584 Kolonnen Embossing. Homogent: alle deler bruker samme klisjé, eller ingen gjør det. Ett element uten preging: én klisjé kan kombineres med deler uten preging. Vilkårlig blanding (standard): ulike klisjeer og deler uten preging kan dele ark.
+585 Kolonnen Debossing. Homogent (standard): alle deler bruker samme verdi for fordypet preging, eller ingen gjør det. Den blandede modusen tillater én verdi for fordypet preging sammen med deler uten fordypet preging.
+586 Normer for maskinoppsett fra normarbeidsboken: en prosentandel av oppsettets opplag, basert på opplagstrinnet og antall farger.
+587 Overskudds-/underskuddstoleransen gjelder for høyst så mange deler i ordren. Alle andre deler trykkes i nøyaktig bestilt opplag. Appen velger hvilke deler som får toleransen.
+588 Det største antallet ulike oppsettstyper (T1, T2, …) den samme delen kan inngå i. 1 betyr at hver del inngår i én oppsettstype; 0 betyr ubegrenset; standardverdien er 2. Denne begrensningen gjelder for heuristikken, den eksakte modellen, variantene og selvkontrollen (V49).
+589 Bare for et RESTARK: bruk det når en del ikke kan fylle et ark alene (for eksempel fordi den bare har to folieklisjeer) og et fullt ark ville kreve en ekstra oppsettstype eller bryte toleransen.\nJa tillater én delvis oppsettstype per gruppe av kompatible deler; tomme posisjoner minimeres (vises som «○ tom posisjon» i skjemaet).\nNei (standard): kompatible deler fyller de gjenværende posisjonene etter toleransereglene (N deler med toleranse og «Lagerdeler»).
+590 «Delvis restark» gjelder bare en gjenværende del som ikke kan fylle et ark alene (se feltets verktøytips).
+591 «Maksimalt antall oppsettstyper per del» begrenser hvor mange ulike oppsettstyper den samme delen kan inngå i (0 betyr ubegrenset).
+592 Stoppe beregningen? Resultatet av denne kjøringen lagres ikke.
+593 Dette resultatet har ingen varianter (beregningen ble kjørt uten varianter).
+594 Velg hvor inndatamalen og betingelsesveiledningen skal lagres
+595 «Lagerdeler» er Ja, men ingen deler er valgt (se fanen «Opplag, toleranse, maskinoppsett»).
+596 Innstillingene mine er lagret (user_settings.json).
+597 «Husk innstillingene mine» er slått av; standardverdiene brukes neste gang.
+598 Tilbakestille alle parametere, tidsgrenser og datastrukturen til standardverdiene?
+599 Velg en eksisterende Excel-arbeidsbok (ikke en midlertidig ~$…-fil).
+600 Innstillingene er brukt på fanen Parametere.\nKjør «Lag trykkplan» for å generere et fullstendig resultat med disse innstillingene.
+601 Regler for den valgte arbeidsboken og gjeldende innstillinger
+602 Beregningen kjører fortsatt. Avbryte den og avslutte programmet?
+603 De gjeldende innstillingene avviker fra standardverdiene (settings.json).\n\nLagre dem i user_settings.json og vise den filen? «Husk innstillingene mine» slås på.\nNei — vis standardfilen settings.json (den samsvarer IKKE med de gjeldende innstillingene).
+604 \nGi begge filene til AI-en: malen viser formatet, og veiledningen forklarer reglene.
+605 settings.json ble ikke funnet; standardinnstillinger ble brukt. Lagre dem med knappen «Lagre settings.json».
+606 settings.json: tom kolonneoverskrift for 
+607 settings.json: to kolonner har samme overskrift
+608 settings.json: navnet på delarket (sheets → parts) kan ikke være tomt
+609 deterministiske tidsenheter (≈ sekunder på en datamaskin med 8 kjerner; lengre på en tregere datamaskin)
+610 Beste alternativer uten brudd (se arket «Beregningsvarianter»):
+611 Bruk «Bruk alternativ…» for å bruke innstillingene til et alternativ.
+612 Det ble ikke funnet alternativer uten brudd som er bedre enn hovedresultatet.
+613  løserkall ble stoppet av grensen for reell tid og ikke av den deterministiske grensen; denne delen av resultatet kan avvike på en annen datamaskin (se arket «Tid per trinn»). For CP-SAT setter du settings.json → solver → det_wall_cap_sec = 0; for reserveløseren PuLP/HiGHS/CBC (uten CP-SAT) øker du rådgiverens tidsgrense.
+614 Et ark rommer {L} baner × {S} posisjoner per bane = {POS}. En bane er en linje i matingsretningen: {SPOS}. Uten folie er rutenettet {PLAIN}; med folie er det {FOILG} (en bane går langs en kolonne på arkets bredeste side). Arket mates med bredsiden først og roteres ikke. Hver posisjon beholder den samme delen gjennom hele opplaget. Skjemaet og PDF-filen identifiserer hver posisjon og viser folie, preging, vannbasert/UV-lakk, CMYK-/Pantone-farger og prosesser på baksiden. Cellekantene viser hvilken side som har UV-lakk; foliefyllingene viser det faktiske foliematerialet (hvit betyr ingen folie; lilla betyr ukjent).
+615 I Colors, begge kolonnene for vannbasert lakk og Lacquer_UF beskriver teksten før «+» forsiden og teksten etter den baksiden. De to kolonnene for vannbasert lakk angir første og andre omgang uavhengig av hverandre. Folie deles ikke opp etter side. Fargegrenser, CMYK-/Pantone-kompatibilitet og lakkregler kontrolleres separat for hver side; regler for baksiden gjelder bare deler med trykk på baksiden. Maskinoppsettet bruker fargeantallet på den største siden. Resultater og skjemaer viser begge omgangene med vannbasert lakk, UV-lakk og farger per side. Bryteren som styrer om deler med trykk på baksiden kan blandes med deler med bare forside, er på som standard.
+616 Fargene fra inndatakolonnen kombineres på tvers av arket og kontrolleres separat for forside og bakside. Semikolon er standard skilletegn; komma godtas med en advarsel. CMYK betyr Cyan, Magenta, Yellow og Black. Hver side kan bruke høyst den innstilte fargegrensen og aldri mer enn sju farger. En del som alene overskrider grensen, kan ikke plasseres. Fargenavn normaliseres med hensyn til store/små bokstaver, mellomrom og vanlige kyrilliske/latinske lookalikes. En skråstrek, et og-tegn, «og» eller dets ukrainske tilsvarende mellom navn behandles ikke som skilletegn og gir en advarsel.
+617 Når det er tillatt, kan en del som bare bruker CMYK-farger, dele ark med en del som bruker Pantone-farger. Når det er forbudt, må de trykkes på separate ark. Grensen for antall farger gjelder alltid.
+618 Vannbasert lakk angis i separate kolonner for første og andre omgang; «+» skiller forside og bakside uavhengig i hver kolonne. På hver side må delene bruke den samme lakken i første omgang (eller alle utelate den). Ulike navngitte lakker i kolonnen for andre omgang kan aldri dele ark. Som standard kan deler som krever andre omgang, ikke blandes med deler som ikke gjør det; hvis bryteren slås på, tillates denne blandingen av tilstedeværelse/fravær når den navngitte lakken i andre omgang ellers er den samme. Navn normaliseres med hensyn til store/små bokstaver, ekstra mellomrom og vanlige kyrilliske/latinske lookalikes.
+619 Når det er tillatt, kan deler med UV-lakk dele ark med deler uten UV-lakk. Når det er forbudt, må et ark inneholde enten én felles type UV-lakk eller bare ulakkerte deler. To ulike typer UV-lakk kan aldri dele ark.
+620 En del er foliepreget når kolonnen Foliefarge (eller den eldre kolonnen Foil) er fylt ut. Når det er tillatt, kan foliepregede deler og deler uten folie dele ark. Når det er forbudt, må et ark inneholde enten bare foliepregede deler eller bare deler uten folie.
+621 Foliematerialet leses fra Foliefarge og normaliseres med foliematerialordlisten; for eksempel gjenkjennes «Sølv» og «sølvfolie» som sølv. En verdi gjenkjennes bare når hele cellen angir ett enkelt materiale i ordlisten; ekstra ord gir et separat, ikke-gjenkjent materiale og en advarsel. Eldre Foil-verdier normaliseres etter fargenavn, mens ukjente navn forblir adskilte. Posisjonsord påvirker ikke materialets identitet. Ett foliemateriale er tillatt innenfor én enkelt bane. Ulike baner kan bare bruke ulike materialer når denne bryteren er slått på; ellers er hele arket begrenset til ett materiale. Delvis tomme foliebaner støttes bare av de aktuelle modusene for folieelementer.
+622 En bane er en kolonne som går langs arkets bredeste side. Et folieelement er det normaliserte materialet pluss verdien for Folieelementer; et tomt mønster betyr at elementet bare er materialet. I det eldre Foil-formatet kan ulike posisjonsbeskrivelser definere ulike elementer. En bane kan aldri blande foliematerialer. De fire modusene styrer om en bane kan inneholde ett eller flere folieelementer og om deler uten folie kan dele den. I modusene som krever en full foliebane, innebærer for få klisjeer at flere klisjeer må kjøpes eller at et delvis restark må slås på; ellers kan ikke delen plasseres. Eldre bryterverdier tilordnes tilsvarende gjeldende moduser.
+623 En utfylt Embossing-celle identifiserer en pregeklisjé. «Bare homogent ark» krever at alle delene på et ark har samme pregeelement, eller at ingen har det. «Ett element uten preging» tillater ett element sammen med upregede deler. «Vilkårlig blanding» tillater ulike elementer og upregede deler. Eldre EmbossNoneMix-innstillinger konverteres til tilsvarende gjeldende modus med en melding.
+624 Kolonnen Debossing identifiserer prosessen for fordypet preging. I den homogene standardmodusen inneholder et ark enten én felles verdi for fordypet preging eller bare deler uten fordypet preging. Den blandede modusen tillater én verdi for fordypet preging sammen med deler uten den. Ulike verdier for fordypet preging kan aldri dele ark.
+625 Klisjéposisjoner for folie er det største antallet posisjoner for denne delen på en arktype. Verdier som «10+10» legges sammen; brøker rundes ned. Tomt eller null etter avrunding betyr ubegrenset, med en melding for en positiv brøk som avrundes til null. Grensen ignoreres for deler uten folie.
+626 Når kjøp av ekstra folieklisjeer er slått av (standard), begrenser inndataene Klisjéposisjoner for folie hvor mange posisjoner av en del som kan forekomme på en arktype. Når det er slått på, oppheves grensen; oversikten over deler rapporterer det største antallet posisjoner og ekstra klisjeer som skal kjøpes. Inndatagrensen gjelder bare deler med en verdi for Foliefarge (eller eldre Foil).
+627 Som standard må hver arkposisjon inneholde en del. Hvis en grense for folieklisjeer lar posisjoner stå ufylt, kan kompatible deler fylle dem etter reglene for toleranse og lager. Når delvise restark er tillatt, kan den eksakte CP-SAT-modellen la posisjoner stå tomme på høyst én arktype per kompatibilitetsgruppe, og bare når det er nødvendig for å redusere antall typer eller unngå toleransebrudd; tomme posisjoner minimeres. Heuristikken bruker delvise ark bare når en del ellers ikke kan plasseres. Tomme posisjoner markeres i skjemaer og telles i rapporten om arktyper. Reserveløserne PuLP/HiGHS/CBC bygger ikke delvise ark.
+628 Når lagermodus er slått på, kan valgte deler trykkes over det bestilte opplaget uten øvre toleransegrense; overskuddet er lager og bruker ikke den felles kvoten for deler som trykkes innenfor toleransen. Underproduksjon teller fortsatt mot kvoten. Lagerdeler kan hjelpe til med å fylle et ark når en annen del ikke kan fylle det alene. Valgte navn som mangler i inndataene, ignoreres med en melding.
+629 Antall foliebaner kan ikke overstige oppsettets {L} baner eller maskinens grense på {MF} foliestasjoner. Den gjeldende grensen for denne kjøringen er {FF}. Brukere kan ikke endre denne maskinkonstanten. Skjemaer, forklaringer og PDF-filer støtter ethvert innstilt antall baner.
+630 Overskudds- og underskuddstoleranser er alltid prosent. En del kan bare ligge utenfor toleransen når den er en av de høyst N delene som får bruke toleranse; alle andre deler må samsvare nøyaktig med det bestilte opplaget. Løseren velger hvilke deler som bruker kvoten. Toleransen kontrolleres på nettoark, ingen del kan ha null i produksjon, og brudd rapporteres med årsak. Oversikten over deler markerer nøyaktige opplag som OK og deler som bruker toleranse, separat.
+631 Programmet velger trykkopplaget for hver arktype automatisk. En typens opplag kan ikke være lavere enn det innstilte minste antallet nettoark.
+632 En del kan inngå i høyst N ulike arktyper. N = 1 holder hele opplaget på ett oppsett; N = 0 betyr ubegrenset, og standardverdien er 2. Denne grensen gjelder under hele planleggingen, den eksakte løsningen, kostnadsanalysen, rådene og beregningsvariantene. Oversikten over deler viser det faktiske antallet og navnene på typene; den uavhengige selvkontrollen verifiserer grensen. En lavere grense kan øke antall typer, overskuddet eller toleransebruddene.
+633 Maskinoppsettet beregnes som en prosentandel av en arktypes nettoark ved hjelp av templates/makeready_norms.xlsx. Det aktuelle intervallet velges etter arkantallet; maskingruppen er det minste støttede fargeantallet som er minst like stort som arkets fargeantall, og den høyeste aktive normen i den gruppen brukes. Manglende maskinnormer gir en advarsel. Den eksakte CP-SAT-modellen minimerer nettoark sammen med maskinoppsettet, men den leverte Excel-filen, skjemaene og PDF-filen rapporterer bare nettoark.
+634 Den samme prioriteringsrekkefølgen brukes av den eksakte modellen, oppsettspuljen, finjusteringen og den endelige planen: bryt aldri harde kompatibilitets- eller maskinregler; minimer først deler utenfor toleransen og størrelsen på hvert avvik; minimer deretter deler som overskrider den felles kvoten N; minimer deretter arktyper; med delvise ark slått på minimeres tomme posisjoner; minimer deretter antall deler som bruker toleranse, totalt antall nettoark pluss maskinoppsett og til slutt spredningen i trykkopplagene. N deles på tvers av hele ordren, så løseren vurderer kombinasjoner på tvers av kompatibilitetsgrupper i stedet for å bruke opp kvoten i behandlingsrekkefølge. Heuristikken kjører først, deretter løses kompatible deler gruppe for gruppe. Løserne prøves i rekkefølgen: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, deretter heuristikken. CP-SAT støtter vilkårlige arkantall og kan bevise et globalt minimum; reserveløserne bruker kandidatantall. Hvis en tidsgrense hindrer at minimum bevises, tester den eksakte løseren også om én type færre er mulig. Resultatet godtas bare når det forbedrer heuristikken; deretter finjusteres dupliserte oppsett og opplag, og utdataene kontrolleres uavhengig.
+635 Løsernes tidsgrenser angis i appen eller i settings.json. Separate grenser gjelder for hovedløsningen per kompatibilitetsgruppe, rådgiveren per forslag, beregningsvarianter per gruppe, finjustering av arkantall og analyse av typekostnad per kandidatantall typer. Høyere grenser kan forbedre resultatet, men tar lengre tid; et tidsbegrenset søk etter arkantall kan bruke hele kvoten. Ugyldige verdier eller verdier utenfor området stopper behandlingen med en forklarende feil.
+636 Rapporten Typereserve viser for hver kompatibilitetsgruppe deler, opplag, antall typer etter heuristikken og endelig antall, garantert nedre grense, bevist minimum, reserve og rådgiverens forslag. Forslagene tester de minste individuelle toleranseettergivelsene eller bryterendringene som kan fjerne en type, og kontrolleres deretter i Beregningsvarianter. CP-SAT bruker en deterministisk tidsgrense når den er tilgjengelig; resultatene skiller mellom funnet, bevist umulig og ikke fastslått innenfor grensen. Mål, nedre grense og gap for fase B rapporteres når de er tilgjengelige.
+637 Rapporten Gruppeblokkering forklarer hvilken regel som hindrer hvert par av kompatibilitetsgrupper i å dele ark — for eksempel fargegrenser, CMYK/Pantone, lakk, folie eller preging — og om en bryter kan fjerne konflikten.
+638 Typekostnadsanalysen tester samlede typeantall fra den garanterte nedre grensen opp til to over resultatet. For hver kandidat rapporterer den nettoark for den beste planen, med maskinoppsett inkludert i målfunksjonen, og overskudd. Pareto-flagget identifiserer rader som ikke er dominert samtidig med hensyn til antall typer, ark og overskudd. Statusen skiller et bevist minimum fra det beste resultatet funnet innenfor tidsgrensen.
+639 Gjennomførbare oppsett funnet av heuristikken, den eksakte løseren, hurtigbufferen eller genereringen samles i en pulje. En egen CP-SAT-modell velger en kombinasjon av oppsett i puljen og trykkopplag med de samme reglene for toleranse, felles N, typer per del og maskinoppsett. Puljeresultatet godtas bare hvis det forbedrer gjeldende plan; størrelsen vises i rapporten Typereserve.
+640 Den garanterte nedre grensen for en kompatibilitetsgruppe er det største av dens største delmengde av parvis uforenlige deler, det minste antallet typer som trengs for å romme alle delene, og det minste antallet typer som grensene for foliebaner krever. Rapporten Typereserve forklarer hvilken begrensning som bestemmer grensen. Den eksakte modellen prøver deretter å bevise at færre typer er umulig.
+641 Med reproduserbar modus slått på gir samme inndata, innstillinger og løserversjoner samme resultat på ulike datamaskiner; en tregere datamaskin kan bruke lengre tid. En valgfri sikkerhetsgrense i reell tid kan stoppe en kjøring og registreres i Tid per trinn. Løsningsbufferen kan gjenbruke gyldige oppsett fra tidligere kjøringer, så slå den av på begge datamaskinene når du sammenligner resultater. Utdatafiler publiseres først etter selvkontrollen; avbrytes en kjøring, fjernes bare filene fra den kjøringen.
+642 Etter den eksakte løsningen og utvelgelsen fra puljen fester den lokale finjusteringen de fleste oppsettene og løser delene på nytt for utvalgte grupper på to eller tre oppsett. Den godtar en endring bare når hele målfunksjonen forbedres, og gjentas til finjusteringsgrensen er nådd. Finjustering kan forbedre en plan, men beviser ikke det minste antallet typer. Framgang og gevinster vises i rapporten Typereserve.
+643 Modusene Lett, Middels og Tung angir løsernes tidsgrenser, CP-SAT-arbeidere, finjusteringsinnsats, alternativer og tester av bryterpar; modusen Manuell overlater disse innstillingene til brukeren. Den valgte modusen er uavhengig av datamaskinens kjerneantall. I reproduserbar modus gir samme modus samme resultat, selv om en tregere datamaskin kan bruke lengre tid. En modusanbefaling finnes i innstillingene Løser og tid.
+644 Appen deaktiverer eller advarer om innstillinger som er i konflikt med andre valg. Hvis du for eksempel forbyr blanding av folie og vanlige deler, blir moduser som krever vanlige deler i en foliebane, utilgjengelige. En grense på null for deler med toleranse deaktiverer toleransefeltene; null overskudds- og underskuddstoleranse deaktiverer N-grensen; hvis det ikke bes om noen alternativer, deaktiveres arkkvoten for dem. Eldre innstillinger i konflikt rettes med en melding.
+645 For de største kvalifiserte gruppene kan løseren finne flere planer med samme antall typer, uten brudd og med totalt antall ark (inkludert maskinoppsett) innenfor den innstilte prosentandelen av hovedplanen. Hvert alternativ skiller seg i minst ett par deler som deler ark. Alternativene gjennomgår de samme uavhengige gjennomførbarhetskontrollene som hovedplanen.
+646 For grupper over sin nedre grense tester rådgiveren hver del ved å fjerne dens øvre toleransegrense og ved å fjerne delen, med korte eksakte løsninger. Den rapporterer om dette beviser at en reduksjon med én type er mulig, beviser at den er umulig, eller ikke kan avgjøre noen av delene innenfor tidsgrensen. CP-SAT kan identifisere en kjerne av deler som er ansvarlige for at noe er umulig, og unngå overflødige kontroller. En egen rapport viser regelendringer som kan fjerne en type; ubeviste resultater presenteres aldri som umulige.
+647 De valgfrie kolonnene PartTolPlusPct og PartTolMinusPct angir en enkelt dels overskudds- og underskuddstoleranser i prosent (for eksempel betyr 15 15 %). Tomme celler bruker den globale toleransen. Den felles grensen for antall deler som bruker toleranse, gjelder også for disse delene.
+648 Hver kjøring registrerer medgått tid og CPU-tid for innlesing av inndata, heuristikk, eksakt løsning, rådgiver, typekostnadsanalyse, alternativer, hindringsanalyse, varianter, Excel, PDF og selvkontroll. Rapporten inneholder løserkall, nådde tidsgrenser, beviste optima, deterministisk tid og dens omtrentlige maskinspesifikke kostnad. Tidene påvirker ikke planleggingen. Tilsvarende reproduserbare scenarier beregnes én gang og gjenbrukes.
+649 Etter planleggingen validerer appen arbeidsboken, skjemaene og PDF-filen uavhengig. Kontrollene omfatter toleranser og felles N, opplag og maskinoppsett, farger og lakker per side, folie og preging, arkkapasiteter, grupper, reserver, dupliserte oppsett, inndatafilens integritet, varianter og rådgiverens resultater, grenser for typer per del og rapportenes konsistens. Resultatene vises i arket Selvkontroll; enhver mislykket kontroll markerer den samlede statusen som feil.
+650 Beregningsvarianter sammenligner hovedplanen med standardinnstillinger, en plan med bare heuristikk, enkeltstående parameterendringer, bryterkombinasjoner, toleranseinnstillinger, minste arkantall og utvalgte kombinasjoner. Innstillinger som ikke kan påvirke ordren, rapporteres uten ny beregning. Binære søk kan finne det minste N eller den minste toleransen som fjerner brudd eller én type. Rapporten viser endringer, forskjeller i nettoark, om minimum er bevist, anbefalinger og Pareto-kvalitet; diagrammet setter typer opp mot nettoark. Scenarier kan kjøres parallelt, og en valgt variant kan brukes i appen.
+651 Delenavn må være unike; dupliserte navn er en inndatafeil og bør slås sammen. Opplag må være heltall som er større enn eller lik null; rader med opplag null hoppes over. Tomme celler og en bindestrek betyr ingen verdi. Negative opplag, toleranser og minste arkantall er ikke tillatt. Mellomrom i tall som «10 000» ignoreres. Formler beregnes ikke på nytt, koder beholder innledende nuller, og inndataarbeidsboken endres aldri; resultatene skrives til en ny fil.
+652 Alle planleggingsinnstillinger konfigureres i appen og lagres i settings.json. Et ark Parametere i inndataarbeidsboken er unødvendig og ignoreres med en melding. Navnet på inndataarket, overskriftsraden og kolonnenavnene konfigureres i settings.json. Hvis arbeidsboken ikke har et ark Deler og bare inneholder ett ark, brukes det arket. Bruk kommandoen for inndatamalen for å få en arbeidsbok med støttede verdier og forklaringer.
+653 ja
+654 Tekst (numeriske celler leses også som tekst). Må være unik; det skilles mellom store og små bokstaver, og ekstra mellomrom slås sammen.
+655 Et tomt navn i en ikke-tom rad eller et duplisert navn er en FEIL; slå sammen radene for den samme delen.
+656 Heltall >= 0: en numerisk celle, tekst som «10 000» eller «5000,0» med null som desimaldel. Null hopper over raden.
+657 Tomt, ikke-numerisk tekst, et brøkopplag, en negativ verdi eller en formel uten bufret verdi er en FEIL.
+658 ja (kan være tomt)
+659 Skill farger med semikolon; komma godtas med en advarsel. CMYK betyr Cyan, Magenta, Yellow og Black. Bruk «+» for å skille forside og bakside. Hver side er begrenset til det innstilte maksimum (aldri over 7).
+660 Å overskride fargegrensen er en FEIL. Komma i stedet for semikolon og ekstra plusstegn godtas med en advarsel.
+661 Vannbasert lakk i første omgang. Bruk «+» for å skille forside og bakside.
+662 En verdi uten lakknøkkelord ({keywords}) gir en advarsel fordi den kan være et notat.
+663 Vannbasert lakk i andre omgang. Bruk «+» for å skille forside og bakside. De to omgangene er uavhengige.
+664 Navn på UV-lakken; bruk «+» for å skille forside og bakside.
+665 Samme kontroll av lakknøkkelord som for vannbasert lakk; godtatte nøkkelord omfatter blant annet {keywords}.
+666 nei (tomt betyr ingen folie)
+667 Skriv bare inn foliematerialet, for eksempel Sølv eller Gull. Materialet normaliseres med ordlisten i avsnitt 5.
+668 Ukjente farger eller ekstra ord godtas som et separat materiale med en advarsel.
+669 nei
+670 Folieklisjé-mønster eller -element, for eksempel «__/__» eller «Blad». Klisjeen er materialet pluss mønsteret; et tomt mønster betyr bare materialet.
+671 Et element uten foliefarge er en FEIL. Notater eller datoer i elementet gir en advarsel.
+672 Eldre format brukt før versjon 3.7.0, med materiale og element i én verdi (for eksempel «Sølv __/__»). Godtas fortsatt, men brukes ikke i denne malen.
+673 Å fylle ut dette sammen med de nye kolonnene for foliefarge eller folieelement på samme rad er en FEIL.
+674 Navn på pregeklisjeen. Tomt betyr ingen preging.
+676 Prosess eller klisjénavn for fordypet preging. Tomt betyr ingen.
+677 Maksimalt antall posisjoner for denne delen på ett ark. Heltall, desimaltall avrundet ned eller en sum som «10+10». Tomt eller null betyr ubegrenset; gjelder bare deler med folie.
+678 Ugyldig tekst eller en negativ verdi er en FEIL. En verdi for en del uten folie ignoreres med en informasjonsmelding.
+679 Tekst; innledende nuller beholdes (for eksempel «00123456»). En numerisk celle leses som sifrene sine; se avsnitt 8 for forbehold om tallformater.
+680 Tekst eller tall. Vises ved siden av delen i resultatet.
+681 Delspesifikk overskuddstoleranse, i prosent. Tomt bruker programmets globale toleranse.
+682 Negative verdier, ikke-numerisk tekst eller verdier over 999 999 999 er en FEIL.
+683 Delspesifikk underskuddstoleranse, i prosent. Tomt bruker programmets globale toleranse.
+684 Samme som overskuddstoleransen.
+685 Intern nøkkel
+686 Overskrift i arbeidsboken
+687 Obligatorisk
+688 Excel-rad
+689 Hva dette eksemplet viser
+690 Kalkulatorens melding
+691 Tolket opplag
+692 Farger, forside
+693 Farger, bakside
+694 Vannbasert lakk, forside
+695 Vannbasert lakk, bakside
+696 Vannbasert lakk 1. omgang, forside
+697 Vannbasert lakk 1. omgang, bakside
+698 Vannbasert lakk 2. omgang, forside
+699 Vannbasert lakk 2. omgang, bakside
+700 UV-lakk, bakside
+701 Foliefarge (som angitt)
+702 Foliefarge (normalisert)
+703 Elementer for varmfolieprint
+704 Folieklisjé (farge + mønster)
+705 Maks. posisjoner (klisjeer)
+706 Kolonne
+707 Hva som skal angis
+708 Hva som skjer hvis det er ugyldig
+709 Farge
+710 Nøkkelord (ordbegynnelser; UK / EN)
+711 Celleinnhold
+712 Hvordan kalkulatoren leser det
+713 Riktig format
+714 Inndatamal for Print Plan Solver 
+715  — veiledning om format og behandling
+716 1. Oppgave for AI-konverteren
+717 2. Slik ble denne malen bygget
+718 3. Krav til arbeidsboken
+719 4. Regler for dataregistrering
+720 4.1. Generelt
+721 4.2. Kolonnereferanse
+722 4.3. Hvordan hver kolonne påvirker planen
+723 5. Ordliste over foliefarger (normalisering for «
+724 6. Avvist inndata (feil)
+725 7. Godtatt med advarsler (rett ved kilden når det er mulig)
+726 8. Tvetydige oppføringer: godtatt, men ikke tolket som tiltenkt
+727 9. Kalkulatorens meldinger vist for denne malen
+728 10. Arbeidsflyt for AI-konvertering
+729 Minste rad
+730 Opplag som heltall
+731 Opplag som tekst med tusenskilletegn
+732 Opplag med hardt mellomrom
+733 Opplag som tekst uten skilletegn
+734 Opplag med null som desimaldel
+735 Lite opplag
+736 Veldig stort opplag
+737 Opplag null
+738 CMYK i forkortet form
+739 CMYK utskrevet
+740 Én enkelt farge
+741 CMYK pluss én Pantone
+742 Pantones fulle navn
+743 Sju farger på forsiden
+744 Bare Pantone, ingen CMYK
+745 Blandede store/små bokstaver og ekstra mellomrom
+746 Samme Pantone med latinsk C
+747 Farger atskilt med komma
+748 Pantone angitt som tall
+749 Ingen farger, bare lakk
+750 CMYK på for- og bakside
+751 Bakside med Pantone
+752 Bakside bare svart
+753 Bare bakside
+754 Sju farger på baksiden
+755 Ekstra plusstegn
+756 Matt vannbasert lakk
+757 Blank vannbasert lakk
+758 Lakknavn uten «vannbasert»
+759 Vannbasert lakk i begge omganger
+760 Vannbasert lakk på for- og bakside
+761 Vannbasert lakk bare på baksiden
+762 Vannbasert lakk i 2. omgang bare på baksiden
+763 Samme lakk med annen skrivemåte
+764 UV-lakk: blank
+765 UV-lakk: matt
+766 UV-lakk angitt på ukrainsk
+767 UV-lakk på for- og bakside
+768 UV-lakk bare på baksiden
+769 UV-lakk med eget navn
+770 Vannbasert lakk og UV-lakk sammen
+771 Bare preging
+772 Bare fordypet preging
+773 Preging og fordypet preging sammen
+774 Preging med annen skrivemåte
+775 Klisjégrense uten folie
+776 Kode som tekst med innledende nuller
+777 Alfanumerisk kode
+778 Kode som tall uten formatering
+779 Kode og Nytt artikkelnummer tomme
+780 Toleranse som tall
+781 Toleranse som tekst med prosenttegn
+782 Toleranse med desimalkomma
+783 Null toleranse
+784 Bare overskuddstoleranse
+785 Veldig stor overskuddstoleranse
+786 Alle kolonner: forside, bakside, lakker, sølvfolie
+787 Gullfolie, Pantone og separat lakkomgang
+788 Grønn folie, sju farger, UV-lakk bare på baksiden
+789 Bare bakside, med lakk og fordypet preging
+790 Holografisk folie og preging, ingen Pantone
+791 Lagerdel: stort opplag, ingen toleranse
+792 Ingen alternativer er tilgjengelige for dette resultatet (beregningen ble kjørt uten alternativer).
+793 Anbefalt
+794 Godtatt; informasjonsmelding
+795 Godtatt med advarsel
+796 Raden ble hoppet over
+801 Preging CCR
+802 Preging A
+803 Preging B-signatur
+804 Preging
+805 Matt lakk
+806 Vannbasert matt
+807 Vannbasert blank
+808 UV blank
+809 Blad
+810 Blomst
+811 Logo
+812 Nederste blad
+813 Øverste blad

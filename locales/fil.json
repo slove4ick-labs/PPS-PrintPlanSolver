@@ -1,0 +1,2434 @@
+{
+  "locale": "fil",
+  "name": "Filipino",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "barnis",
+      "matte",
+      "makintab",
+      "glossy",
+      "water-based",
+      "uv",
+      "perlas",
+      "glitter",
+      "texture",
+      "buhangin",
+      "metallic",
+      "primer"
+    ]
+  },
+  "sheets": {
+    "types": "Mga uri ng sheet",
+    "schemes": "Mga iskema",
+    "matrix": "Matrix ng distribusyon",
+    "summary": "Buod ng mga bahagi",
+    "check": "Pagsusuri",
+    "selfcheck": "Sariling pagsusuri",
+    "variants": "Mga variant ng kalkulasyon",
+    "problems": "Mga problema",
+    "parts": "Mga bahagi",
+    "rules": "Mga panuntunan",
+    "reserve": "Reserba ng mga uri",
+    "blocking": "Pagharang sa mga grupo",
+    "price": "Gastos ng mga uri",
+    "alts": "Mga alternatibong layout",
+    "blockers": "Mga hadlang",
+    "timing": "Oras ng bawat yugto",
+    "variant_chart": "Tsart ng mga variant"
+  },
+  "common_text": {
+    "Перевірка": "Pagsusuri",
+    "Деталі": "Mga bahagi",
+    "ВД лак 1-ий прогін": "Water-based na barnis, unang pasada",
+    "ВД-лак 2-ий прогін": "Water-based na barnis, ikalawang pasada",
+    "Конгрев": "Emboss",
+    "Код": "Code",
+    "Чистих аркушів": "Netong sheet",
+    "Так": "Oo",
+    "Ні": "Hindi",
+    "Дозволено": "Pinapayagan",
+    "Заборонено": "Ipinagbabawal",
+    "Тільки однорідний аркуш": "Homogeneous na sheet lamang",
+    "Один елемент + без конгреву": "Isang elemento na walang emboss",
+    "Будь-який мікс": "Anumang halo",
+    "Разом із деталями без Debossing": "Maaaring isama sa mga bahaging walang deboss",
+    "У стовпці лише один елемент": "Isang elemento lamang bawat lane",
+    "Один елемент і деталі без фольги": "Isang elemento at mga bahaging walang foil",
+    "Різні елементи фольги, крім деталей без фольги": "Magkakaibang elemento ng foil na walang karaniwang bahagi",
+    "Різні елементи фольги + елементи без фольги": "Magkakaibang elemento ng foil at karaniwang bahagi",
+    "Легкий": "Magaan",
+    "Середній": "Katamtaman",
+    "Важкий": "Mabigat",
+    "Ручний": "Manwal",
+    "Матеріал фольги": "Materyal ng foil",
+    "Мікс УФ-лаку з деталями без УФ": "UV na barnis na hinaluan ng mga bahaging walang UV",
+    "Конгрев на аркуші": "Emboss sa sheet",
+    "Debossing на аркуші": "Deboss sa sheet",
+    "Резерв типів і порадник": "Reserba ng mga uri at tagapayo",
+    "УФ-лак (лице)": "UV na barnis (harap)",
+    "Вхідний файл": "Input na workbook",
+    "Скасувати розрахунок": "Kanselahin ang kalkulasyon",
+    "Зупинка…": "Humihinto…",
+    "Файл налаштуваннь": "File ng mga setting",
+    "Застосувати вибраний": "Ilapat ang napili",
+    "Типів аркушів": "Mga layout",
+    "Рівень": "Antas",
+    "Рядок": "Hilera",
+    "Повідомлення": "Mensahe",
+    "Читання та перевірка даних": "Binabasa at sinusuri ang data",
+    "Самоперевірка результату": "Sariling pagsusuri ng resulta",
+    "Скасовано користувачем.": "Kinansela ng user.",
+    "Розрахунок скасовано": "Nakansela ang kalkulasyon",
+    "Зупинка розрахунку…": "Hinihinto ang kalkulasyon…",
+    "Є порушення": "May mga paglabag",
+    "ПОМИЛКА": "ERROR",
+    "Помилка": "Error",
+    "Попередження": "Babala",
+    "Основний результат": "Pangunahing resulta",
+    "Проблем не виявлено": "Walang nakitang problema",
+    "Етап": "Yugto",
+    "Старт, с": "Simula, s",
+    "Тривалість, с": "Tagal, s",
+    "Час процесора, с": "Oras ng CPU, s",
+    "Процесор / тривалість": "CPU / tagal",
+    "Викликів CP-SAT": "Mga tawag sa CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Mga tawag sa PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Naabot ang limitasyon sa oras",
+    "Оптимум доведено": "Napatunayan ang optimum",
+    "Кількість": "Bilang",
+    "Примітка": "Tala",
+    "Найкращі (Парето)": "Pinakamahusay (Pareto)",
+    "Інші": "Iba pa",
+    "так": "oo",
+    "ні": "hindi",
+    "Елементи тиснення фольгою": "Mga elemento ng hot foil stamping",
+    "Застосувати варіант": "Ilapat ang variant",
+    "введіть числа секунд": "ilagay ang segundo bilang mga numero",
+    "Помилка автооновлення": "Error sa awtomatikong update",
+    "очікувався JSON-об’єкт": "inaasahan ang isang JSON object",
+    "Не вдалося прибрати тимчасовий updater": "Hindi maalis ang pansamantalang updater",
+    "Не вдалося записати журнал автооновлення": "Hindi maisulat ang log ng update",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Mga pares ng switch na pinakamalaki ang naging epekto sa resulta; 0 = huwag kalkulahin.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = awtomatiko: hanggang 4 na proseso, isa bawat 2 CPU core; 1 = sunud-sunod.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Mga CP-SAT worker. Sa deterministic na mode, ang bilang na ito (hindi ang mga core ng PC) ang tumutukoy sa resulta.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Ilang iba pang layout na pareho ang bilang ng mga uri ng layout ang ipapakita (sheet na “Mga alternatibong layout”); 0 = huwag maghanap.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Para sa paghahambing sa ibang PC: “Cache ng solver” = Oo — nakadepende ang simula ng kalkulasyon sa mga naunang pagpapatakbo sa PC na ito. Para sa magkaparehong resulta sa dalawang PC, itakda ang “Cache ng solver” = Hindi (tab na “Solver at oras”) at muling kalkulahin.",
+    " (різні елементи і деталі без фольги дозволені)": " (pinapayagan ang magkakaibang elemento at mga bahaging walang foil)",
+    " (різні елементи, без деталей без фольги)": " (magkakaibang elemento, walang mga bahaging walang foil)",
+    " і один елемент фольги (деталі без фольги дозволені)": " at isang elemento ng foil (pinapayagan ang mga bahaging walang foil)",
+    " і один елемент фольги без деталей без фольги": " at isang elemento ng foil na walang mga bahaging walang foil",
+    "1 Читання входу і норм": "1 Pagbasa ng input at mga pamantayan",
+    "10 Excel-результат": "10 Resulta sa Excel",
+    "11 PDF схем": "11 PDF ng mga iskema",
+    "12 Самоперевірка V01–V54": "12 Sariling pagsusuri V01–V54",
+    "2 Евристика": "2 Heuristic",
+    "3 Точна модель по групах": "3 Eksaktong modelo ayon sa grupo",
+    "4 Порадник «що прибере тип»": "4 Tagapayo na “ano ang nag-aalis ng layout”",
+    "5 Блокування груп": "5 Pagharang sa mga grupo",
+    "6 Ціна типів": "6 Gastos ng layout",
+    "7 Альтернативні розкладки": "7 Mga alternatibong layout",
+    "8 Що заважає": "8 Ano ang humahadlang sa pagpapabuti",
+    "9 Варіанти розрахунку": "9 Mga variant ng kalkulasyon",
+    "CMYK і Pantone": "CMYK at Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: pinakamababang layout, pagkatapos ay mga sheet",
+    "Debossing і без": "Deboss at wala",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: napatunayang pandaigdigang pinakamababa",
+    "PDF схем існує, сторінок = типів": "May PDF ng iskema, bilang ng pahina = bilang ng layout",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Mga alternatibong layout” (buong pagsusuri v3.3.0): puno ang bawat layout; tinta, barnis, CMYK/Pantone, emboss, Debossing, pagkakatugma, mga die, mga lane ng foil; limitasyon ng layout bawat bahagi; saklaw ang lahat ng bahagi ng grupo; toleransiya at pinagsasaluhang N; mga sheet kasama ang paghahanda ng makina nang hindi hihigit sa +% ng pangunahing resulta",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Mga die na bibilhin” = pinakamaraming posisyon sa isang layout − mga input na die; kung walang bibilhin — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Mga posisyon ng foil die”: hindi lalampas dito ang mga posisyon ng bahagi sa isang layout",
+    "«Резерв типів» присутній": "Mayroong “Reserba ng mga uri”",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Reserba ng mga uri”: kabuuan ng mga layout = resulta; hangganan ≤ mga layout; kabuuan ng mga hangganan = “Pagsusuri”; mga grupo = independiyenteng bilang",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Mga uri ng sheet”: Code at Bagong numero ng item — parehong mga bahagi, pagkakasunod-sunod, at mga posisyon gaya ng sa “Mga bahagi sa sheet”; bawat isa sa bagong linya",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Mga uri ng sheet”: parehong pasada ng water-based na barnis / UV na barnis / Foil / Emboss — mga posisyon sa sheet; “Mga barnis” — ayon sa panig; “…: mga bahagi” — “#Blg:mga posisyon” ng bawat bahagi",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Gastos ng layout”: “Pareto = oo” para lamang sa mga hilerang hindi natatalo; ang hilera ng pangunahing resulta = ang resulta",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Mga toleransiyang partikular sa bahagi: “Toleransiya ng bahagi, %” = mga halaga ng input",
+    "Інфо": "Impormasyon",
+    "Інформаційно — дій не потрібно": "Impormasyon — walang kailangang gawin",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Impormasyon — hindi nagpapaiba sa barnis o foil ang laki ng titik, labis na espasyo, at magkakamukhang titik na Cyrillic/Latin",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Impormasyon: 0 o walang laman = walang limitasyon ang bilang ng mga posisyon ng bahagi sa isang sheet",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Impormasyon: kinalkula gaya sa 3.6.7. Inirerekomenda ang mga column na “Kulay ng foil” at “Mga elemento ng hot foil stamping” (conversion: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Impormasyon; maglagay ng dami kung kailangan ang bahagi",
+    "Інших розкладок не знайдено": "Walang nakitang ibang layout",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Walang mga pamantayan sa paghahanda ng makina",
+    "Без точної моделі (лише евристика)": "Walang eksaktong modelo (heuristic lamang)",
+    "ВД лак 1-ий прогін (зворот)": "Water-based na barnis, unang pasada (likod)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Water-based na barnis sa ikalawang pasada at wala",
+    "ВД-лак 2-ий прогін (зворот)": "Water-based na barnis, ikalawang pasada (likod)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Mga variant: “Pagkakaiba sa netong sheet” = net − net ng pangunahing resulta; “pinakamahusay (Pareto)” = hindi natatalo; ang konklusyon ay ayon sa netong sheet",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Mga variant: ang “mga default na setting” ay kinakalkula sa parehong paraan gaya ng pangunahing resulta",
+    "Варіанти: метод стандартного рядка": "Mga variant: paraan ng default na hilera",
+    "Варіанти: перший рядок = основний результат": "Mga variant: ang unang hilera = pangunahing resulta",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Mga variant: pagkakaiba sa netong sheet, Pareto, konklusyon",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Walang nakitang mga variant na walang paglabag na mas mahusay kaysa sa pangunahing resulta.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Hindi nagbago ang input na workbook (SHA-256 bago = pagkatapos)",
+    "Відхилення і % відхилення пораховані правильно": "Wastong kinakalkula ang pagkakaiba at % na pagkakaiba",
+    "Деталь на будь-якій кількості типів аркушів": "Isang bahagi sa anumang bilang ng mga layout",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Ang bahaging nailagay sa sheet ay walang mensaheng “hindi mailalagay”; ang elemento ng foil na hindi napupunan ng mga die nito ang isang lane ay mailalagay lamang kapag bumili ng die o gumamit ng bahagyang sheet (ang lane ay naglalaman lamang nito at ng mga walang lamang posisyon)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Mga bahaging nasa stock: ang mga napiling bahagi lamang ang walang limitasyon sa sobra; hindi binibilang sa N ang sobra; katayuang “Stock”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Mga bahaging may harap at likod kasama ng mga bahaging sa harap lamang",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Mga bahaging may at walang likod na bahagi — ayon sa switch",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Hindi kailanman nagbabahagi ng sheet ang mga bahaging nasa magkaibang grupo ng pagkakatugma",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Ang bago ang unang “+” ay ang harap, ang lahat ng pagkatapos nito ay ang likod. Suriin ang sheet na “Mga bahagi”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Magdagdag ng keyword sa settings.json → foil_materials o itama ang kulay (pilak / ginto …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Magdagdag ng keyword sa settings.json → foil_materials o itama ang pangalan (pilak / ginto …)",
+    "Допуск угору деталі, %": "Toleransiya ng bahagi sa sobrang print, %",
+    "Допуск униз деталі, %": "Toleransiya ng bahagi sa kulang na print, %",
+    "Доуточнення 2–3 типів": "Pagpino sa 2–3 layout",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Walang kailangang gawin; kung may foil ang bahagi, punan ang “Kulay ng foil”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristic (naka-disable o hindi naka-install ang mga eksaktong solver)",
+    "Елементи фольги в одному потоці": "Mga elemento ng foil sa isang lane",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Walang bahaging may 0 piraso (maliban sa independiyenteng nakumpirmang “hindi mailalagay” na may dahilan sa “Mga problema”)",
+    "З нормами приладки": "May mga pamantayan sa paghahanda ng makina",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Para ilapat ang mga setting ng isang variant, gamitin ang “Ilapat ang variant…”.",
+    "Калькулятор розкладки": "Calculator ng layout",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Bawat layout: mga posisyon ng bahagi + walang laman = mga posisyon ng sheet; may walang laman lamang kung pinapayagan ang bahagyang sheet",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Walang mga column o hilerang “Paghahanda ng makina” / “Mga sheet na ilalabas” sa resulta; walang nakatagong column",
+    "Колір фольги (як у файлі)": "Kulay ng foil (ayon sa file)",
+    "Макс. позицій на аркуші (фольга)": "Pinakamaraming posisyon sa isang sheet (foil)",
+    "Матриця розподілу = позицій × аркушів": "Matrix ng distribusyon = mga posisyon × mga sheet",
+    "Мікс CMYK і Pantone": "Halo ng CMYK at Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Mga bahaging may foil at walang foil sa isang sheet",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Mga bahaging may at walang water-based na barnis sa ikalawang pasada",
+    "Надруковано = сума по типах": "Na-print = kabuuan sa lahat ng layout",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Pinakamahuhusay na variant na walang paglabag (sheet na “Mga variant ng kalkulasyon”):",
+    "Недодрук, шт": "Kulang, piraso",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Walang dalawang magkaparehong layout (pagsasamahin sana ang mga ito)",
+    "Немає жодної деталі": "Walang mga bahagi",
+    "Немає жодної деталі з тиражем більше нуля": "Walang bahaging may dami na mas malaki sa zero",
+    "Немає файла норм": "Walang file ng mga pamantayan",
+    "Обрано": "Napili",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Ang magkaparehong elemento na magkaiba ang tala ay binibilang na magkaibang die — alisin ang tala kung iisang die lamang ito",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Pagtataya gamit ang kasalukuyang mga setting; malalaman ang eksaktong pinakamababa pagkatapos ng kalkulasyon",
+    "Пари перемикачів і пошук N / допуску": "Mga pares ng switch at paghahanap ng N / toleransiya",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Suriin ang halaga — maaaring tala ito at hindi barnis (hindi magbabahagi ng sheet ang mga bahaging magkaiba ang “barnis”)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Suriin ang bilang ng tinta sa sheet na “Mga bahagi”; ang karaniwang panghati ay “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Ibigay ang parehong file sa AI: ipinapakita ng template ang format, ipinapaliwanag ng gabay ang mga kondisyon.",
+    "Порадник: застосована порада прибирає тип": "Tagapayo: inaalis ng inilapat na payo ang isang layout",
+    "Порадник: застосована порада справді прибирає тип": "Tagapayo: tunay na inaalis ng inilapat na payo ang isang layout",
+    "Порушень допуску": "Mga paglabag sa toleransiya",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Paghahanap: pinakamababang N ng mga bahaging may toleransiya na walang paglabag",
+    "Пошук: найменше достатнє N деталей з допуском": "Paghahanap: pinakamaliit na sapat na N ng mga bahaging may toleransiya",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Mga panuntunan para sa una at ikalawang pasada ng water-based na barnis sa bawat panig",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Panuntunan sa CMYK / Pantone (magkahiwalay ang harap at likod)",
+    "Правило різних матеріалів фольги": "Panuntunan para sa magkakaibang materyal ng foil",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Panuntunan: mga bahaging may foil at walang foil sa isang sheet",
+    "Пропущено: тираж = 0": "Nilaktawan: dami = 0",
+    "Пул розкладок: головна модель": "Pool ng mga layout: pangunahing modelo",
+    "Пул розкладок: збір": "Pool ng mga layout: pangongolekta",
+    "Підсумки «Перевірки» = сумам по типах": "Mga kabuuan ng “Pagsusuri” = kabuuan sa lahat ng layout",
+    "Підсумок": "Buod",
+    "Різниця чистих аркушів": "Pagkakaiba sa netong sheet",
+    "Різні матеріали фольги": "Magkakaibang materyal ng foil",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Walang iisang bahagi o panuntunan na makapag-aalis ng isang layout",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Mga default na setting (parehong paraan, maikling limitasyon sa oras)",
+    "Статус відповідає порушенням": "Tugma ang katayuan sa mga paglabag",
+    "Створено два файли:": "Dalawang file ang nagawa:",
+    "Схема є для кожного типу": "May iskema para sa bawat layout",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Iskema: bilang ng tinta sa header = “Mga uri ng sheet”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Iskema: ang mga label na Foil / Emb. / Deb. / WB 1 / WB 2 / UV / CMYK / P / Likod ay tugma sa bahagi (harap at likod)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Iskema: isang materyal ng foil bawat lane; limitasyon ng lane ng foil",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Iskema: lahat ng cell, mga numero ng bahagi = mga posisyon ng layout",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Mga iskema (Excel) na walang “ilabas … sheet”; netong sheet lamang ang ipinapakita ng mga header ng iskema",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Mga iskema: ang Code, Bagong numero ng item, at “Foil (kulay)” sa alamat = input na workbook",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Mga iskema: nasa kanan ng grid ang alamat pagkatapos ng isang walang lamang column at hindi nito natatakpan ang iskema",
+    "Сценарії по одному параметру": "Mga senaryong may isang parametro",
+    "Так — глобально": "Oo — sa pangkalahatan",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Ginagamit sa buong resulta ang terminong “Netong sheet” (wala na ang lumang termino)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Mga layout ↔ netong sheet (berde — pinakamahusay, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Dami = 0 — lalaktawan ang hilera",
+    "Тираж кожного типу ≥ мінімуму": "Dami ng bawat layout ≥ pinakamababa",
+    "УФ і без УФ": "UV at walang UV",
+    "УФ-лак (зворот)": "UV na barnis (likod)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV na barnis: hindi hihigit sa isang uri bawat panig; panuntunan sa paghahalo",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV na barnis: ang mga posisyon sa “Mga uri ng sheet” = mga posisyon ng mga bahaging UV",
+    "Увага": "Pansin",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Nasa buod ang lahat ng bahagi ng input, tugma ang mga dami",
+    "Усі листи результату присутні": "Naroon ang lahat ng sheet ng resulta",
+    "Усі мікси дозволені": "Pinapayagan ang lahat ng halo",
+    "Усі мікси заборонені": "Ipinagbabawal ang lahat ng halo",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Ang file na .variants.json (button na “Ilapat ang variant”) = ang sheet na “Mga variant ng kalkulasyon”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Ang file na .variants.json = ang sheet na “Mga variant ng kalkulasyon”",
+    "Фарби (зворот)": "Mga tinta (likod)",
+    "Фарби (лице)": "Mga tinta (harap)",
+    "Фольга (елемент-кліше)": "Foil (elemento ng die)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Foil at emboss: ang mga posisyon sa “Mga uri ng sheet” = mga bahagi",
+    "Цей варіант не можна застосувати як параметри програми": "Hindi mailalapat ang variant na ito bilang mga setting ng programa",
+    "Ціна типів (типи ↔ аркуші)": "Gastos ng layout (mga layout ↔ mga sheet)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Bahagya sa pamamagitan ng switch; ang natitirang pares ay hinaharangan ng tinta / barnis (mga nakapirming panuntunan)",
+    "Що зробити": "Ano ang gagawin",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Kung pareho ang kulay, kulay lamang ang itira sa column at ilipat ang pattern / die sa “Mga elemento ng hot foil stamping”; kung ibang foil ito (finish, brand), idagdag sa settings.json → foil_materials",
+    "без змін": "walang pagbabago",
+    "без порушень": "walang paglabag",
+    "блакитно-сірий": "asul-abo",
+    "бузковий": "lilac",
+    "варіанти вимкнено": "naka-disable ang mga variant",
+    "вимкнено": "naka-disable",
+    "гірше за всіма показниками": "mas masama sa lahat ng sukatan",
+    "для −1 типу": "para sa −1 layout",
+    "евристика (лише резерв)": "heuristic (panghalili lamang)",
+    "закупівля кліше: ні": "pagbili ng die: hindi",
+    "закупівля кліше: так": "pagbili ng die: oo",
+    "збігається з поточними параметрами": "kapareho ng kasalukuyang mga setting",
+    "зі зворотом і без звороту": "may at walang likod na bahagi",
+    "колір не розпізнано": "hindi nakilala ang kulay",
+    "конгрев і без конгреву": "emboss at walang emboss",
+    "краще за всіма показниками": "mas mahusay sa lahat ng sukatan",
+    "ледь блакитний": "maputlang asul",
+    "лимонний": "lemon",
+    "мінімум аркушів доведено": "napatunayang pinakamababang bilang ng sheet",
+    "найкраще знайдене за ліміт часу (не доведено)": "pinakamahusay na nahanap sa loob ng limitasyon sa oras (hindi napatunayan)",
+    "найкращий (Парето)": "pinakamahusay (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "walang epekto sa order na ito: walang pares ng bahagi na nagbabago ang pagkakatugma",
+    "не встановлено (ліміт часу)": "hindi natiyak (limitasyon sa oras)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "hindi natiyak — dagdagan ang limitasyon ng “Ano ang humahadlang sa pagpapabuti” at muling kalkulahin",
+    "не допомагає (доведено)": "hindi nakatutulong (napatunayan)",
+    "не заважає: план на 1 тип менше існує і без поступок": "hindi hadlang: may planong mas kaunti ng 1 layout kahit walang konsesyon",
+    "не перераховувався": "hindi muling kinalkula",
+    "немає значень для перевірки": "walang mga halagang susuriin",
+    "несумісні деталі": "mga bahaging hindi magkatugma",
+    "ні (доведено)": "hindi (napatunayan)",
+    "ні (може бути менше)": "hindi (maaaring mas kaunti)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "garantisado lamang ang magkaparehong resulta kapag pareho ang input na workbook, file ng mga setting, bersyon ng solver, at “Cache ng solver” = Hindi (o nabura ang cache) sa dalawang PC",
+    "оранжево-коричневий": "kahel-kayumanggi",
+    "основний результат": "pangunahing resulta",
+    "потоки фольги": "mga lane ng foil",
+    "пошук без результату": "paghahanap na walang resulta",
+    "правило": "panuntunan",
+    "прибирає 1 тип": "nag-aalis ng 1 layout",
+    "розкладка та сама": "parehong layout",
+    "різні Debossing": "magkakaibang Debossing",
+    "різні УФ-лаки": "magkakaibang UV na barnis",
+    "різні кліше конгреву": "magkakaibang emboss na die",
+    "різні лаки ВД": "magkakaibang water-based na barnis",
+    "різні лаки ВД 2-го прогону": "magkakaibang water-based na barnis sa ikalawang pasada",
+    "різні матеріали фольги": "magkakaibang materyal ng foil",
+    "світло-рожевий": "mapusyaw na rosas",
+    "світло-сірий": "mapusyaw na abo",
+    "середньо-сірий": "katamtamang abo",
+    "старий формат окремого прогону зі звичайним лаком ВД": "lumang format ng hiwalay na pasada na may karaniwang water-based na barnis",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "katayuan: nahanap sa loob ng limitasyon — hindi umubra ang mas maliit na halaga sa maikling limitasyon sa oras, ngunit hindi napatunayang imposible",
+    "темно-сірий": "madilim na abo",
+    "фольга і без фольги": "foil at walang foil",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "HINDI nito pinatutunayan na kulang ang ganoong toleransiya (dagdagan ang limitasyon ng mga variant)",
+    "є порушення допуску — без поступок не застосовувати": "mga paglabag sa toleransiya — huwag ilapat nang walang konsesyon",
+    "ємність аркуша": "kapasidad ng sheet",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "toleransiyang partikular sa bahagi — mga column na PartTolPlusPct / PartTolMinusPct sa input na workbook",
+    "немає листа": "walang sheet",
+    "Закуповувати додаткові кліше конгреву": "Payagan ang pagbili ng karagdagang emboss die",
+    "Макс. позицій на аркуші (конгрев)": "Pinakamaraming posisyon sa sheet (emboss)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Ilang emboss die ang bibilhin: tingnan ang column na “Mga emboss die na bibilhin” sa sheet na “Buod ng mga bahagi”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "“Mga posisyon ng emboss die”: hindi ito nilalampasan ng mga posisyon ng bahagi sa isang layout",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "“Mga emboss die na bibilhin” = pinakamaraming posisyon sa isang layout − mga emboss die sa input; kung walang pagbili — 0",
+    "закупівля кліше конгреву: так": "pagbili ng emboss die: oo",
+    "закупівля кліше конгреву: ні": "pagbili ng emboss die: hindi",
+    "немає колонок «Докупити кліше конгреву»": "walang column na “Mga emboss die na bibilhin”",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "(para sa ibang user: ilagay sa tabi ng programa — nangingibabaw ito sa settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nMao-overwrite ng mga default ang iyong mga naka-save na setting.",
+    "Не вдалося запустити установник:": "Hindi masimulan ang installer:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Hindi masuri ang network na folder ng update:\n\n:",
+    "Не вдалося підготувати оновлення:": "Hindi mahanda ang update:\n\n:",
+    "Не вдалося підготувати установник:": "Hindi mahanda ang installer:\n\n:",
+    "Не знайдено компонент установлення:": "Hindi nahanap ang bahagi ng pag-install:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nHuwag ipadala sa print — tingnan ang sheet na “Sariling pagsusuri”.",
+    "Результат": "Resulta",
+    "бежевий": "beige",
+    "блакитний": "mapusyaw na asul",
+    "бордовий": "burgundy",
+    "бронзовий": "bronse",
+    "бурштиновий": "amber",
+    "білий": "puti",
+    "білий — без фольги": "puti — walang foil",
+    "бірюзовий": "turkesa",
+    "жовтий": "dilaw",
+    "зелений": "berde",
+    "коричневий": "kayumanggi",
+    "малиновий": "raspberry",
+    "перламутровий": "perlas",
+    "помаранчевий": "kahel",
+    "рожевий": "rosas",
+    "синій": "asul",
+    "сірий": "abo",
+    "фіолетовий": "lila",
+    "червоний": "pula",
+    "індивідуальний допуск": "toleransiyang partikular sa bahagi"
+  },
+  "timing_stages": {
+    "selfcheck": "Sariling pagsusuri",
+    "calculation_variants": "Mga variant ng kalkulasyon",
+    "group_blocking": "Pagharang sa mga grupo",
+    "alternative_layouts": "Mga alternatibong layout",
+    "blockers": "Mga hadlang",
+    "input_and_norms": "Input at mga pamantayan",
+    "heuristic": "Heuristic",
+    "exact_model": "Eksaktong modelo ayon sa grupo",
+    "type_removal_advisor": "Tagapayo sa pagbabawas ng uri",
+    "type_cost": "Gastos ng uri ng layout",
+    "excel_result": "Resulta sa Excel",
+    "pdf_export": "Mga iskema sa PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Sariling pagsusuri",
+    "rule.variants": "Mga variant ng kalkulasyon",
+    "rule.group_blocking": "Pagharang sa mga grupo",
+    "rule.alternative_layouts": "Mga alternatibong layout",
+    "rule.stage_timing": "Oras ng bawat yugto",
+    "rule.vd_lacquer": "Water-based na barnis",
+    "rule.stock": "Mga bahaging nasa stock",
+    "rule.sheet_geometry": "Heometriya ng sheet",
+    "rule.sides": "Harap at likod",
+    "rule.colors": "Bilang at pangalan ng mga kulay",
+    "rule.cmyk_pantone": "Halo ng CMYK at Pantone sa isang sheet",
+    "rule.uf_lacquer": "UV na barnis na hinaluan ng mga bahaging walang UV",
+    "rule.foil_none_mix": "Foil at mga bahaging walang foil sa isang sheet",
+    "rule.foil_material_mix": "Magkakaibang materyal ng foil sa isang sheet",
+    "rule.foil_cliche_mix": "Mga elemento ng foil sa isang lane",
+    "rule.emboss": "Emboss sa sheet",
+    "rule.deboss": "Deboss sa sheet",
+    "rule.partial_sheet": "Bahagyang natirang sheet",
+    "rule.tolerance": "Toleransiya ng dami ng print",
+    "rule.makeready": "Mga pamantayan sa paghahanda ng makina",
+    "rule.foil_positions": "Mga posisyon ng foil bawat bahagi sa isang sheet",
+    "rule.foil_die_purchase": "Pagbili ng mga foil die",
+    "rule.foil_flows": "Mga lane ng foil (limitasyon ng makina)",
+    "rule.sheet_quantity": "Bilang ng sheet (awtomatiko)",
+    "rule.max_sheet_types_per_part": "Pinakamaraming uri ng layout bawat bahagi",
+    "rule.optimization_order": "Pagkakasunod-sunod ng optimisasyon at mga solver",
+    "rule.solver_time_limits": "Mga limitasyon sa oras ng solver",
+    "rule.type_reserve_advisor": "Reserba ng mga uri at tagapayo",
+    "rule.type_cost": "Gastos ng layout",
+    "rule.layout_pool": "Pool ng mga layout",
+    "rule.lower_bound_sheet_types": "Pinakamababang hangganan ng mga uri ng layout",
+    "rule.reproducibility_cache": "Reproducibility at cache",
+    "rule.layout_refinement": "Pagpino sa dalawa o tatlong layout",
+    "rule.calculation_modes": "Mga mode ng kalkulasyon",
+    "rule.conflicting_switches": "Magkasalungat na switch",
+    "rule.blockers": "Ano ang humahadlang sa pagpapabuti",
+    "rule.part_tolerance": "Toleransiyang partikular sa bahagi",
+    "rule.input_values": "Dami, mga barnis, at mga walang laman na halaga",
+    "rule.app_settings_only": "Mga parametrong itinatakda lamang sa app",
+    "rule.emboss_positions": "Mga posisyon ng bahaging may emboss sa sheet",
+    "rule.emboss_die_purchase": "Pagbili ng emboss die"
+  },
+  "ui_text": {
+    "Самоперевірка": "Sariling pagsusuri",
+    "Деталь": "Bahagi",
+    "№": "Blg.",
+    "Чистих аркушів": "Netong sheet",
+    "Так": "Oo",
+    "Ні": "Hindi",
+    "Дозволено": "Pinapayagan",
+    "Заборонено": "Ipinagbabawal",
+    "Тільки однорідний аркуш": "Homogeneous na sheet lamang",
+    "Один елемент + без конгреву": "Isang elemento na walang emboss",
+    "Будь-який мікс": "Anumang halo",
+    "Світла": "Magaan",
+    "Легкий": "Magaan",
+    "Середній": "Katamtaman",
+    "Важкий": "Mabigat",
+    "Ручний": "Manwal",
+    "Аркуш": "Sheet",
+    "Мова": "Wika",
+    "Тема": "Tema",
+    "Масштаб інтерфейсу": "Sukat ng interface",
+    "Перевірити оновлення": "Tingnan ang mga update",
+    "Перевірка оновлень": "Tingnan ang mga update",
+    "Як у системі": "Sistema",
+    "Темна": "Madilim",
+    "Розрахунок": "Kalkulasyon",
+    "Параметри": "Mga parametro",
+    "Що змінено": "Ano ang bago",
+    "Калькулятор розкладки": "Calculator sa pagpaplano ng print",
+    "версія": "Bersyon",
+    "Вхідний Excel": "Input na workbook",
+    "Вхідний файл": "Input na workbook",
+    "Файл норм приладки": "File ng mga pamantayan sa paghahanda ng makina",
+    "Папка результату": "Folder ng mga resulta",
+    "Вибрати": "Mag-browse",
+    "Побудувати план друку": "Buuin ang plano sa pag-print",
+    "Скасувати розрахунок": "Kanselahin ang kalkulasyon",
+    "Зупинка…": "Humihinto…",
+    "Підсумок останнього розрахунку": "Buod ng huling kalkulasyon",
+    "Перевірити вхідний файл": "Suriin ang input na workbook",
+    "Застосувати варіант…": "Ilapat ang alternatibo…",
+    "Порівняти результати…": "Ihambing ang mga resulta…",
+    "Шаблон вхідного файлу…": "Template ng input na file…",
+    "Опис умов обробки": "Mga panuntunan sa pagproseso",
+    "Відкрити результат": "Buksan ang resulta",
+    "Відкрити PDF схем": "Buksan ang PDF ng mga iskema",
+    "Відкрити output": "Buksan ang folder ng mga resulta",
+    "Відкрити logs": "Buksan ang mga log",
+    "Файл налаштувань": "File ng mga setting",
+    "Журнал": "Log",
+    "Фарби і лаки": "Mga tinta at barnis",
+    "Фольга і тиснення": "Foil at emboss",
+    "Тираж, допуск, приладка": "Dami, toleransiya, paghahanda ng makina",
+    "Розв’язувач і час": "Solver at oras",
+    "Режим розрахунку": "Mode ng kalkulasyon",
+    "Орієнтовно": "Pagtataya",
+    "Скасувати": "Kanselahin",
+    "Зберігати мої налаштування": "Tandaan ang aking mga setting",
+    "Відновити налаштування за замовчуванням": "Ibalik ang mga default na setting",
+    "Очистити кеш розв’язків": "I-clear ang cache ng solver",
+    "Закрити": "Isara",
+    "Застосувати вибраний": "Ilapat ang napili",
+    "Сценарій": "Senaryo",
+    "Типів": "Mga layout",
+    "Порушень": "Mga paglabag",
+    "Оцінка": "Marka",
+    "Рівень": "Antas",
+    "Рядок": "Hilera",
+    "Повідомлення": "Mensahe",
+    "Що зробити": "Aksyon",
+    "Потоків на аркуші (довга сторона)": "Mga lane bawat sheet (mahabang gilid)",
+    "Деталей у потоці (коротка сторона)": "Mga bahagi bawat lane (maikling gilid)",
+    "Мінімум чистих аркушів одного типу": "Pinakamababang netong sheet bawat uri ng layout",
+    "Мікс CMYK і Pantone на одному аркуші": "Paghaluin ang CMYK at Pantone sa isang sheet",
+    "Мікс УФ-лаку з деталями без УФ": "Paghaluin ang mga bahaging may UV at walang UV na barnis",
+    "Debossing на аркуші": "Deboss sa isang sheet",
+    "Конгрев на аркуші": "Emboss sa isang sheet",
+    "Допуск угору, %": "Toleransiya sa sobra, %",
+    "Допуск униз, %": "Toleransiya sa kulang, %",
+    "Допуск діє не більше ніж для N деталей": "Ilapat ang toleransiya sa hindi hihigit sa N bahagi",
+    "Враховувати норми приладки": "Gamitin ang mga pamantayan sa paghahanda ng makina",
+    "Закуповувати додаткові кліше тиснення фольгою": "Payagan ang pagbili ng karagdagang foil die",
+    "Неповний залишковий аркуш (порожні позиції)": "Bahagyang natirang sheet (walang lamang posisyon)",
+    "Деталі на склад: без ліміту допуску вгору": "Mga bahaging nasa stock: walang limitasyon sa toleransiya sa sobra",
+    "Деталі на склад (перелік)": "Mga bahaging nasa stock (listahan)",
+    "Кеш розв’язків": "Cache ng solver",
+    "Разом із деталями без Debossing": "Maaaring ihalo sa mga bahaging walang deboss",
+    "У стовпці лише один елемент": "Isang elemento ng foil bawat lane",
+    "Один елемент і деталі без фольги": "Isang elemento ng foil at mga bahaging walang foil",
+    "Різні елементи фольги + елементи без фольги": "Magkakaibang elemento ng foil at mga bahaging walang foil",
+    "Скасовано користувачем.": "Kinansela ng user.",
+    "Розрахунок скасовано": "Nakansela ang kalkulasyon",
+    "Помилка": "Error",
+    "Калькулятор розкладки\nверсія 3.8.0": "Calculator sa pagpaplano ng print\nBersyon 3.8.0",
+    "Доступне оновлення": "May available na update",
+    "Автооновлення": "Mga awtomatikong update",
+    "У вас установлена актуальна версія.": "Ginagamit mo na ang pinakabagong bersyon.",
+    "Автооновлення доступне у portable EXE-збірці.": "Available ang mga awtomatikong update sa portable na EXE build.",
+    "Доступна нова версія програми.": "May bagong bersyon na available.",
+    "Поточна версія:": "Kasalukuyang bersyon:",
+    "Зміни:": "Mga pagbabago:",
+    "Зменшити масштаб (Ctrl + −)": "I-zoom out (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "I-zoom in (Ctrl + +)",
+    "Стандартні ліміти": "Mga default na limitasyon",
+    "Оновити перелік з вхідного файла": "I-refresh ang listahan mula sa input na workbook",
+    "Що буде застосовано": "Mga pagbabagong ilalapat",
+    "Поточний результат": "Kasalukuyang resulta",
+    "Основний результат": "Pangunahing resulta",
+    "Варіанти: паралельних процесів (0 = авто)": "Mga variant: parallel na proseso (0 = awtomatiko)",
+    "Варіанти: пар перемикачів, не більше": "Mga variant: pinakamaraming pares ng switch",
+    "Альтернативних розкладок (на групу)": "Mga alternatibong layout bawat grupo",
+    "Альтернативи: аркушів не більше ніж +%": "Mga alternatibo: pinakamaraming karagdagang sheet, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Mga variant ng kalkulasyon: limitasyon sa oras bawat grupo, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "“Ano ang humahadlang?”: limitasyon sa oras bawat pagsusuri, s",
+    "Пул розкладок і головна модель вибору": "Pool ng mga layout at modelo ng pangunahing pagpili",
+    "Аналіз «Що заважає»": "Pagsusuring “Ano ang humahadlang?”",
+    "Ядер процесора: ": "Mga CPU core: ",
+    "Різні кольори в одному потоці — заборонено.": "Hindi pinapayagan ang magkakaibang kulay ng foil sa iisang lane.",
+    "Від 1 до 7": "Mula 1 hanggang 7",
+    "Введіть числа секунд": "Ilagay ang mga halaga ng oras sa segundo",
+    "Наприклад": "Halimbawa",
+    "0 = без обмеження": "0 = walang limitasyon",
+    "«Варіанти розрахунку»:": "“Mga variant ng kalkulasyon”:",
+    "Варіанти: пошук мінімального N / допуску": "Mga variant: paghahanap ng pinakamababang N / toleransiya",
+    "с": "s",
+    "наприклад 15 або 0,5": "halimbawa, 15 o 0.5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Hindi available: nakatakda sa 0 ang “Mga alternatibong layout”",
+    "Тьмяне": "Hindi available",
+    "Потік = стовпець": "Ang lane ay isang column",
+    "Виберіть рядок.": "Pumili ng hilera.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Pumili ng eksaktong dalawang file (Ctrl+click).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Suriin ang input na data. Tingnan ang mga log at ulat para sa mga detalye.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "Hindi pa nagagawa ang PDF. Magpatakbo muna ng kalkulasyon.",
+    "Не вдалося записати user_settings.json": "Hindi mai-save ang user_settings.json",
+    "Файл не знайдено: ": "Hindi nahanap ang file: ",
+    "Вибір файла": "Pumili ng file",
+    "Файл результату": "Workbook ng resulta",
+    "Виберіть ДВА файли результату": "Pumili ng DALAWANG workbook ng resulta",
+    "Шаблон вхідного файлу": "Template ng input na file",
+    "PDF схем": "PDF ng mga iskema",
+    "Обробку зупинено": "Itinigil ang pagproseso",
+    "Мої налаштування": "Aking mga setting",
+    "Зберегти settings.json": "I-save ang settings.json",
+    "Перевірка вхідного файла": "Pagsusuri sa input na workbook",
+    "Калькулятор прочитав": "Nabasa ng calculator",
+    "Відновлено налаштування за замовчуванням.": "Naibalik ang mga default na setting.",
+    "Зупинка розрахунку…": "Hinihinto ang kalkulasyon…",
+    "Результат: ": "Resulta: ",
+    "Метод: ": "Paraan: ",
+    "Порівняння: ": "Paghahambing: ",
+    "Виберіть папку результату.": "Pumili ng folder ng mga resulta.",
+    "Застосуйте параметри варіанта": "Ilapat ang mga setting ng alternatibo",
+    "Файл: ": "File: ",
+    "Порівняти результати": "Ihambing ang mga resulta",
+    "Правила останнього запуску": "Mga panuntunan para sa huling pagpapatakbo",
+    "Розрахунок триває": "Isinasagawa ang kalkulasyon",
+    "Створено два файли:\n": "Dalawang file ang nagawa:\n",
+    "\nПапка: ": "\nFolder: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: ang header_row ay dapat na buong numero na mas malaki o katumbas ng 1",
+    "Не заповнено: ": "Kulang ang mga kinakailangang halaga: ",
+    "Введіть число": "Maglagay ng numero",
+    "неможливе за поточних параметрів — ": "ay hindi posible sa kasalukuyang mga setting — ",
+    "вибрано: ": "napili: ",
+    " (не діє: «Деталі на склад» = Ні)": " (hindi aktibo: “Mga bahaging nasa stock” = Hindi)",
+    "до ~": "hanggang humigit-kumulang",
+    " на кожну групу деталей + доуточнення ": " bawat grupo ng bahagi + pagpino ",
+    "; варіанти — до ~": "; mga variant — hanggang humigit-kumulang",
+    " на групу у сценарії": " bawat grupo sa bawat senaryo",
+    "Типів аркушів: ": "Mga uri ng layout: ",
+    " (нижня межа ": " (pinakamababang hangganan ",
+    "; мінімум доведено: ": "; napatunayang pinakamababa: ",
+    ") · чистих аркушів: ": ") · netong sheet: ",
+    " · порушень: ": " · mga paglabag: ",
+    " типів, ": " layout, ",
+    "Час: ": "Oras: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · mga tawag sa CP-SAT: ",
+    ", ліміт вичерпано: ": ", naabot ang limitasyon sa oras: ",
+    "Відтворюваний результат (детермінований режим)": "Maaaring ulitin na resulta (deterministic na mode)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Huwag ipadala sa print — tingnan ang sheet na “Sariling pagsusuri”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "I-download at i-install ang update ngayon? Magre-restart ang app; mananatili ang mga setting, template, input/output na data, at mga log.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Hintaying matapos ang kalkulasyon bago mag-install ng update.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Available lamang ang pag-install sa portable na EXE build para sa Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Hindi matukoy ang EXE ng aplikasyon na kailangang i-restart.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Kailangan mong i-extract muli ang buong package ng aplikasyon.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "I-reset sa 100% (Ctrl + 0). Gamitin ang Ctrl + gulong ng mouse para mag-zoom.\nNase-save ang sukat at tema kapag naka-on ang “Tandaan ang aking mga setting”.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Hinihinto ang kalkulasyon sa anumang yugto. Aalisin ang mga file na bahagya lamang na naisulat sa pagpapatakbong ito.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Lalabas dito ang bilang ng mga layout, paglabag, at pinakamahuhusay na alternatibo pagkatapos ng kalkulasyon.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Mabilis na pagsusuri nang hindi nagpapatakbo ng kalkulasyon: magkaparehong pangalan, walang lamang dami, kahina-hinalang barnis o foil, at sobrang daming kulay.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Pumili ng hilera mula sa sheet na “Mga variant ng kalkulasyon” para kopyahin ang mga setting nito sa tab na Mga parametro.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Pumili ng dalawang file na PrintPlan_*.xlsx para ihambing ang mga uri ng layout, dami, at pagkakalagay ng mga bahagi.",
+    "Різні елементи фольги, крім деталей без фольги": "Magkakaibang elemento ng foil; walang mga bahaging walang foil",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Pinakamaraming tinta bawat sheet (hindi kasama ang water-based na barnis; max. 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Paghaluin ang mga bahaging may print sa harap at likod at mga bahaging sa harap lamang",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Paghaluin ang mga bahaging may at walang water-based na barnis sa ikalawang pasada",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Water-based na barnis sa ikalawang pasada. Ipinagbabawal (default): ang bawat bahagi sa isang sheet ay dapat gumamit ng parehong barnis sa ikalawang pasada o wala. Pinapayagan: ilang bahagi lamang ang maaaring mangailangan ng ikalawang pasada, ngunit hindi pa rin magkatugma ang dalawang magkaibang barnis sa ikalawang pasada.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Sa Colors, sa parehong column ng water-based na barnis, at sa Lacquer_UF, inilalarawan ng teksto pagkatapos ng “+” ang likod na bahagi. Pinapayagan bilang default: ang mga bahaging may print sa likod ay maaaring makihati ng sheet sa mga bahaging sa harap lamang.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Paghaluin ang mga bahaging may foil at walang foil sa isang sheet",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Magkakaibang materyal ng foil (pilak + ginto) sa isang sheet",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Mga elemento ng foil (die) sa isang lane (column)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Pinakamaraming uri ng layout bawat bahagi (0 = walang limitasyon)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Mga CP-SAT worker (nakapirmi sa deterministic na mode)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Pangunahing kalkulasyon: limitasyon sa oras bawat grupo ng bahagi, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Tagapayong “Alisin ang isang uri ng layout”: limitasyon sa oras bawat opsyon, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Mga variant: pinuhin ang bilang ng sheet matapos paliitin ang mga uri ng layout, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Gastos ng uri ng layout”: limitasyon sa oras bawat bilang ng layout, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Pinuhin ang 2–3 uri ng layout: limitasyon sa oras bawat grupo, s (0 = naka-off)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "PC na mababa ang specs (hanggang 4 na core, 8 GB RAM): mas maiikling limitasyon at 4 na worker. Parallel pa ring tumatakbo ang mga variant. Naka-enable ang pool ng mga layout at ang pagpino, kaya kadalasang pareho sa Katamtaman ang bilang ng mga uri ng layout; maaaring bahagyang mas marami ang bilang ng sheet.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Karaniwang PC sa opisina (4–8 core): balanseng mga setting. Default.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "PC na mataas ang performance (8+ core, 16+ GB): mas mahahabang limitasyon, 16 na worker, mas maraming pagpino, 3 alternatibo, at mas maraming pares ng switch para sa mas magagandang resulta at mas maraming opsyon; ilang beses na mas matagal ang kalkulasyon.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Manu-manong itakda ang lahat ng limitasyon at bilang (maaaring i-edit ang mga field sa ibaba).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Itinatakda ng mga preset na Magaan / Katamtaman / Mabigat ang mga limitasyon sa oras, mga CP-SAT worker, mga alternatibo, at mga pares ng switch (read-only ang mga field sa ibaba). Sa Manwal na mode, i-edit ang mga field sa ibaba.\nHindi nakadepende ang mode sa bilang ng CPU core, kaya pareho ang resulta ng parehong mode sa anumang PC; mas matagal sa mas mabagal na PC. Ipinapakita sa kanan ang rekomendasyon batay sa bilang ng core.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Mga limitasyon sa oras para sa mga eksaktong solver. Maaaring mapabuti ng mas mataas na limitasyon ang resulta (mas kaunting sheet na ilalabas),\nngunit mas matagal. Karaniwang napapatunayan sa loob ng ilang segundo ang bilang ng mga uri ng layout.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Mga bahaging nasa stock (lagyan ng tsek ang mga bahagi mula sa input na workbook):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Piliin ang mga bahaging nasa stock na maaaring i-print nang higit sa inorder na dami nang walang limitasyon sa toleransiya sa sobra (mapupunta sa stock ang sobra). Nalalapat kapag nakatakda sa Oo ang “Mga bahaging nasa stock”.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Hanapin ang pinakamababang N at pinakamababang toleransiya sa sobra/kulang na mag-aalis ng mga paglabag o ng isang uri ng layout.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Sa input na workbook, ang “+” sa Colors / water-based na barnis sa unang pasada / water-based na barnis sa ikalawang pasada / Lacquer_UF ay naghihiwalay sa harap (bago ang “+”) at likod (pagkatapos ng “+”).\nHiwalay na sinusuri para sa bawat panig ang limitasyon sa tinta, CMYK/Pantone, bawat pasada ng water-based na barnis, at UV na barnis.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Oo (default): pareho ang resulta ng parehong input at mga setting sa anumang PC, gamit ang nakapirming bilang ng CP-SAT worker at deterministic na mga limitasyon sa oras. Hindi: mas mabilis sa mga PC na maraming core, ngunit maaaring bahagyang magkaiba ang mga resulta sa bawat pagpapatakbo.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Default: Hindi (v3.6.3). Nakadepende lamang sa input na workbook at mga setting ang mga resulta. Oo: ang pinakamahuhusay na layout ay iniimbak sa cache folder sa tabi ng app at ginagamit bilang panimulang punto sa susunod na kalkulasyon ng parehong order (kahit nagbago ang mga setting, basta valid pa ang layout).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Oo: pinagsasama sa isang pool ang lahat ng layout na nahanap ng heuristic, eksaktong modelo, cache, mga pagpapatakbo ng iisang bahagi, at mga pares; isang hiwalay na modelo ang pumipili ng pinakamahusay na kombinasyon ng mga uri ng layout at dami.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Oo: magdagdag ng sheet na “Mga hadlang” na nagpapakita kung aling bahagi o panuntunan ang pumipigil sa pag-alis ng isang uri ng layout.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Mula 1 hanggang 7. Hindi maaaring maglaman ang isang sheet ng higit sa 7 tinta (may hiwalay na seksyon ang water-based na barnis).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Palaging maglagay ng porsiyento: ang 15 o 15% ay 15%; ang 0.5 ay 0.5%. Hanggang 999,999,999% (halos walang limitasyon).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Palaging maglagay ng porsiyento. Hindi pinapayagan ng 0 ang kulang; pinapayagan ng 100 o higit pa ang pag-print hanggang 1 kopya (hindi maaaring zero ang dami ng isang bahagi).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Nalalapat ang toleransiya sa hindi hihigit sa N bahagi (ang programa ang pipili); ang lahat ng iba pang bahagi ay ipi-print sa eksaktong inorder na dami.\nTingnan ang mga sheet na “Reserba ng mga uri”, “Pagharang sa mga grupo”, at “Gastos ng mga uri” para sa mga mungkahi.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Ayusin ang mga bahagi sa mga sheet. Hindi binabago ang input na workbook; sine-save ang mga resulta sa hiwalay na file.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Oo: ang mga napiling bahaging nasa stock ay maaaring i-print nang higit sa inorder na dami nang walang limitasyon sa toleransiya sa sobra; mapupunta sa stock ang sobra at hindi ito kasama sa N.\nHindi (default): nalalapat ang normal na toleransiya sa lahat ng iba pang bahagi.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Hindi (default): nililimitahan ng column na “Mga posisyon ng foil die” ang bilang ng posisyong maaaring okupahin ng isang bahagi sa sheet sa bilang ng mga die.\nPinapatay ito ng Oo at pinapayagan ang pagbili ng karagdagang die; lalabas ang bilang na bibilhin sa column na “Mga foil die na bibilhin” sa sheet na “Buod ng mga bahagi”.\nNalalapat lamang ang column na ito sa mga bahaging may foil (ang column na “Kulay ng foil” o ang lumang column na Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Maaaring gumamit ang isang alternatibo ng hanggang ganitong porsiyentong mas maraming sheet (kasama ang paghahanda ng makina) kaysa sa pangunahing resulta.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Sa input na workbook, ang “+” sa Colors, sa mga column ng water-based na barnis sa una at ikalawang pasada, at sa Lacquer_UF ay naghihiwalay sa harap (bago ang “+”) mula sa likod (pagkatapos ng “+”).\nHiwalay na sinusuri para sa bawat panig ang bawat pasada ng water-based na barnis, ang limitasyon sa tinta, CMYK/Pantone, at UV na barnis.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Naka-on: nase-save sa user_settings.json ang iyong mga setting, limitasyon sa oras, sukat, at tema, at nangingibabaw ang mga ito sa mga default (settings.json) sa susunod.\nNaka-off: nagsisimula ang app sa mga default na setting tuwing bubuksan.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Ibinabalik ang lahat ng field sa kanilang mga default na halaga (settings.json). Kailangan ng kumpirmasyon.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Binubura ang mga naka-save na layout mula sa cache folder. Magsisimula sa simula ang susunod na kalkulasyon.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Gumagawa ng template ng input na workbook na may mga halimbawa ng valid na halaga sa bawat column, kasama ang gabay sa mga kondisyon (.md), sa napiling folder. Maaaring ibigay ang mga file na ito sa AI para i-convert ang mga spreadsheet ng mga manager sa format ng calculator.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Binubuksan ang folder ng app at pinipili ang file ng mga setting (user_settings.json o settings.json) para maibahagi mo ito sa ibang user upang maghambing ng mga resulta.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Ang column na “Kulay ng foil” (o ang lumang column na Foil). Antas ng SHEET: ang Pinapayagan ay nagpapahintulot sa mga bahaging may foil at walang foil na magbahagi ng sheet; ang Ipinagbabawal ay nangangailangan na ang sheet ay maglaman lamang ng mga bahaging may foil o lamang ng mga bahaging walang foil.\nAng “Mga elemento ng foil sa isang lane” ang kumokontrol kung maaaring makihati sa lane ang mga bahaging walang foil.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Ang materyal ng foil ay kinukuha sa column na “Kulay ng foil” at ginagawang pamantayan gamit ang diksiyonaryo ng materyal (halimbawa, Pilak). Palaging isang materyal ang gamit ng isang lane.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Ang lane ay isang column sa mahabang gilid ng sheet. Hindi kailanman maaaring magbahagi ng lane ang magkakaibang kulay ng foil.\nAng “Isang elemento ng foil bawat lane” ay nagpapahintulot lamang sa parehong elemento.\nAng “Isang elemento ng foil at mga bahaging walang foil” ay nagpapahintulot ng isang elemento at mga bahaging walang foil.\nAng “Magkakaibang elemento ng foil na walang karaniwang bahagi” ay nagpapahintulot ng magkakaibang elemento ngunit walang bahaging walang foil.\nAng “Magkakaibang elemento ng foil at karaniwang bahagi” (default) ay nagpapahintulot sa lahat nang magkakasama.\nKung kulang ang mga die para mapunan ang isang lane (ang una at ikatlong mode), bumili ng karagdagang die o payagan ang bahagyang sheet.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Pinapayagan ang mga bahaging CMYK lamang ang tinta na makihati ng sheet sa mga bahaging Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Ang column na Lacquer_UF. Hindi kailanman maaaring gamitin sa iisang sheet ang dalawang magkaibang UV na barnis.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Ang column na Embossing. Homogeneous: iisang die ang gamit ng lahat ng bahagi o wala. Isang elemento na walang emboss: maaaring isama ang isang die sa mga bahaging walang emboss. Anumang halo (default): maaaring magbahagi ng sheet ang magkakaibang die at mga bahaging walang emboss.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Ang column na Debossing. Homogeneous (default): iisang halaga ng Debossing ang gamit ng lahat ng bahagi o wala. Pinapayagan ng pinaghalong mode ang isang halaga ng Debossing kasama ang mga bahaging walang Debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Mga pamantayan sa paghahanda ng makina mula sa workbook ng mga pamantayan: porsiyento ng dami ng layout, batay sa pagtaas ng dami at bilang ng kulay.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Nalalapat ang toleransiya sa sobra/kulang sa hindi hihigit sa ganitong bilang ng bahagi sa order. Ang lahat ng iba pang bahagi ay ipi-print sa eksaktong inorder na dami. Ang app ang pipili kung aling mga bahagi ang tatanggap ng toleransiya.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Ang pinakamaraming magkakaibang uri ng layout (T1, T2, …) kung saan maaaring lumitaw ang parehong bahagi. Ang 1 ay nangangahulugang sa isang uri ng layout lamang lumilitaw ang bawat bahagi; ang 0 ay walang limitasyon; ang default ay 2. Nalalapat ang limitasyong ito sa heuristic, eksaktong modelo, mga variant, at sariling pagsusuri (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Para sa NATIRANG sheet lamang: gamitin kapag hindi mapupunan ng isang bahagi ang sheet nang mag-isa (halimbawa, dahil dalawang foil die lamang ang mayroon) at mangangailangan ng karagdagang uri ng layout o lalabag sa toleransiya ang buong sheet.\nPinapayagan ng Oo ang isang bahagyang uri ng layout bawat grupo ng magkatugmang bahagi; pinapaliit ang mga walang lamang posisyon (ipinapakita bilang “○ walang lamang posisyon” sa iskema).\nHindi (default): pinupunan ng magkatugmang bahagi ang natitirang posisyon ayon sa mga panuntunan sa toleransiya (N bahaging may toleransiya at “Mga bahaging nasa stock”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "Nalalapat lamang ang “Bahagyang natirang sheet” sa natirang bahagi na hindi makapupuno ng sheet nang mag-isa (tingnan ang tooltip ng field).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "Nililimitahan ng “Pinakamaraming uri ng layout bawat bahagi” kung ilang magkakaibang uri ng layout ang maaaring maglaman ng parehong bahagi (0 ay walang limitasyon).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Ihinto ang kalkulasyon? Hindi ise-save ang resulta ng pagpapatakbong ito.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Walang mga variant ang resultang ito (pinatakbo ang kalkulasyon nang walang mga variant).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Pumili kung saan ise-save ang template ng input at ang gabay sa mga kondisyon",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "Oo ang “Mga bahaging nasa stock”, ngunit walang napiling bahagi (tingnan ang tab na “Dami, toleransiya, paghahanda ng makina”).",
+    "Мої налаштування збережено (user_settings.json).": "Na-save ang aking mga setting (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "Naka-off ang Tandaan ang aking mga setting; gagamitin ang mga default sa susunod.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Ibalik ang lahat ng parametro, limitasyon sa oras, at istruktura ng data sa kanilang mga default na halaga?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Pumili ng umiiral na Excel workbook (hindi pansamantalang file na ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Nailapat ang mga setting sa tab na Mga parametro.\nPatakbuhin ang “Buuin ang plano sa pag-print” para makabuo ng kumpletong resulta gamit ang mga setting na ito.",
+    "Правила для вибраного файла і поточних параметрів": "Mga panuntunan para sa napiling workbook at kasalukuyang mga setting",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Tumatakbo pa ang kalkulasyon. Kanselahin ito at lumabas sa aplikasyon?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Iba ang kasalukuyang mga setting sa mga default (settings.json).\n\nI-save ang mga ito sa user_settings.json at ipakita ang file na iyon? Mao-on ang “Tandaan ang aking mga setting”.\nHindi — ipakita ang default na settings.json (HINDI ito tugma sa kasalukuyang mga setting).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nIbigay ang parehong file sa AI: ipinapakita ng template ang format, ipinapaliwanag ng gabay ang mga panuntunan.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "Hindi nahanap ang settings.json; inilapat ang mga default na setting. I-save ang mga ito gamit ang button na “I-save ang settings.json”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: walang laman ang header ng column para sa ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: pareho ang header ng dalawang column",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: hindi maaaring walang laman ang pangalan ng sheet ng mga bahagi (sheets → parts)",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "mga yunit ng deterministic na oras (≈ segundo sa PC na may 8 core; mas matagal sa mas mabagal na PC)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Pinakamahuhusay na alternatibong walang paglabag (tingnan ang sheet na “Mga variant ng kalkulasyon”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Para ilapat ang mga setting ng isang alternatibo, gamitin ang “Ilapat ang alternatibo…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Walang nakitang alternatibong walang paglabag na mas mahusay kaysa sa pangunahing resulta.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " mga tawag sa solver na itinigil sa limitasyon ng aktwal na oras sa halip na sa deterministic na limitasyon; maaaring magkaiba sa ibang PC ang bahaging ito ng resulta (tingnan ang sheet na “Oras ng bawat yugto”). Para sa CP-SAT, itakda ang settings.json → solver → det_wall_cap_sec = 0; para sa PuLP/HiGHS/CBC na panghalili (walang CP-SAT), dagdagan ang limitasyon sa oras ng tagapayo.",
+    "так": "oo",
+    "ні": "hindi",
+    "наприклад 3": "halimbawa, 3",
+    "Застосувати варіант": "Ilapat ang variant",
+    "введіть числа секунд": "ilagay ang segundo bilang mga numero",
+    "Помилка автооновлення": "Error sa awtomatikong update",
+    "очікувався JSON-об’єкт": "inaasahan ang isang JSON object",
+    "Не вдалося запустити установник:\n\n": "Hindi masimulan ang installer:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Hindi mahanda ang update:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Hindi mahanda ang installer:\n\n",
+    "Не знайдено компонент установлення:\n": "Hindi nahanap ang bahagi ng pag-install:\n",
+    "Результат не пройшов самоперевірку: ": "Hindi pumasa ang resulta sa sariling pagsusuri: ",
+    "Не вдалося прибрати тимчасовий updater": "Hindi maalis ang pansamantalang updater",
+    "Не вдалося записати журнал автооновлення": "Hindi maisulat ang log ng update",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Hindi masuri ang network na folder ng update:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nHuwag ipadala sa print — tingnan ang sheet na “Sariling pagsusuri”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nMao-overwrite ng mga default ang iyong mga naka-save na setting.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Mga pares ng switch na pinakamalaki ang naging epekto sa resulta; 0 = huwag kalkulahin.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = awtomatiko: hanggang 4 na proseso, isa bawat 2 CPU core; 1 = sunud-sunod.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Mga CP-SAT worker. Sa deterministic na mode, ang bilang na ito (hindi ang mga core ng PC) ang tumutukoy sa resulta.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (para sa ibang user: ilagay sa tabi ng programa — nangingibabaw ito sa settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Ilang iba pang layout na pareho ang bilang ng mga uri ng layout ang ipapakita (sheet na “Mga alternatibong layout”); 0 = huwag maghanap.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Para sa paghahambing sa ibang PC: “Cache ng solver” = Oo — nakadepende ang simula ng kalkulasyon sa mga naunang pagpapatakbo sa PC na ito. Para sa magkaparehong resulta sa dalawang PC, itakda ang “Cache ng solver” = Hindi (tab na “Solver at oras”) at muling kalkulahin.",
+    "Закуповувати додаткові кліше конгреву": "Payagan ang pagbili ng karagdagang emboss die",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Hindi (default): nililimitahan ng column na “Mga posisyon ng emboss die” ang bilang ng posisyon ng bahagi sa sheet ayon sa bilang ng emboss die.\nOo: inaalis ang limitasyong ito at pinapayagan ang pagbili ng die; ang bilang na bibilhin ay nasa column na “Mga emboss die na bibilhin” sa sheet na “Buod ng mga bahagi”.\nPara lamang ang column na ito sa mga bahaging may emboss (Embossing).",
+    "Результат не пройшов самоперевірку:": "Hindi pumasa ang resulta sa sariling pagsusuri:",
+    "Результат не пройшов самоперевірку": "Hindi pumasa ang resulta sa sariling pagsusuri",
+    "Наприклад 15 або 0,5": "halimbawa, 15 o 0.5",
+    " чистих аркушів": " netong sheet",
+    "Увага: ": "babala: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Sariling pagsusuri",
+    "Деталей": "Mga bahagi",
+    "Деталь": "Bahagi",
+    "Лак ВД 1-ий прогін": "Water-based na barnis, unang pasada",
+    "Лак ВД 2-ий прогін": "Water-based na barnis, ikalawang pasada",
+    "№": "Blg.",
+    "Замовлено, шт": "Inorder, piraso",
+    "Надруковано, шт": "Na-print, piraso",
+    "Статус": "Katayuan",
+    "Деталі на аркуші (№ назва:позицій)": "Mga bahagi sa sheet (blg. pangalan:posisyon)",
+    "Чистих аркушів": "Netong sheet",
+    "Так": "Oo",
+    "Ні": "Hindi",
+    "Дозволено": "Pinapayagan",
+    "Заборонено": "Ipinagbabawal",
+    "Ф:": "Foil:",
+    "К:": "Emb.:",
+    "Деб:": "Deb.:",
+    "ВД 1:": "WB 1:",
+    "ВД 2:": "WB 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Layout",
+    "Тип": "Layout",
+    "УФ-лак": "UV na barnis",
+    "порожня позиція": "walang lamang posisyon",
+    "без фольги": "walang foil",
+    "без фарб": "walang tinta",
+    "чистих аркушів": "netong sheet",
+    "порожніх позицій": "walang lamang posisyon",
+    "фарб": "mga tinta",
+    "Сценарій": "Senaryo",
+    "Типів аркушів": "Mga layout",
+    "Оцінка": "Marka",
+    "Рівень": "Antas",
+    "Рядок": "Hilera",
+    "Повідомлення": "Mensahe",
+    "Деталі на склад (перелік)": "Mga bahaging nasa stock (listahan)",
+    "Кеш розв’язків": "Cache ng solver",
+    "Є порушення": "May mga paglabag",
+    "ПОМИЛКА": "ERROR",
+    "Помилка": "Error",
+    "немає": "wala",
+    "Проблем не виявлено": "Walang nakitang problema",
+    "Не знайдено": "Hindi nahanap",
+    "НЕПОВНИЙ": "HINDI KUMPLETO",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Mga layout ng sheet: nananatiling nakapirmi ang mga posisyon ng bahagi sa buong print run. # = numero ng bahagi (tingnan ang alamat sa kanan).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Foil: — hot foil stamping (punô — kulay ng foil, ang susi ay nasa header ng bawat sheet at sa alamat; puti — walang foil, lila — hindi nakilala ang kulay). Emb.: — emboss (die). WB 1: / WB 2: — water-based na barnis para sa una / ikalawang pasada sa harap. UV: — UV na barnis sa harap. Asul na hangganan: makapal na tuloy-tuloy — UV sa harap, putol-putol — UV sa likod lamang, doble — UV sa magkabilang panig. CMYK: — mga process color ng bahagi (ang nawawalang titik ay nangangahulugang walang ganoong kulay). P: — Pantone. LIKOD: — mga kulay sa likod; LIKOD WB 1: / LIKOD WB 2: / LIKOD UV: — mga barnis sa likod. Ipinapakita rin sa header ng sheet ang mga barnis sa magkabilang panig.",
+    "Версія програми": "Bersyon ng aplikasyon",
+    "Кількість типів аркушів": "Bilang ng mga uri ng layout",
+    "Метод розрахунку": "Paraan ng kalkulasyon",
+    "Розв’язувачі (доступні)": "Mga available na solver",
+    "Розв’язувачі (недоступні)": "Mga hindi available na solver",
+    "Ядер процесора": "Mga CPU core",
+    "Відтворюваний результат (детермінований режим)": "Maaaring ulitin na resulta (deterministic na mode)",
+    "Потоків CP-SAT": "Mga CP-SAT worker",
+    "Груп зі стартом із кешу": "Mga grupong nagsimula mula sa cache",
+    "Версії розв’язувачів": "Mga bersyon ng solver",
+    "Звірка з іншим ПК": "Paghahambing sa pagitan ng mga PC",
+    "Розкладок у пулі (усі групи)": "Mga layout sa pool (lahat ng grupo)",
+    "Груп сумісних деталей": "Mga grupo ng bahagi na magkatugma",
+    "Нижня межа кількості типів (гарантована)": "Garantisadong pinakamababang hangganan ng mga uri ng layout",
+    "Розрив до нижньої межі, типів": "Agwat sa pinakamababang hangganan, mga layout",
+    "Мінімум типів доведено глобально": "Napatunayan ang pandaigdigang pinakamababang bilang ng layout",
+    "Типів у евристиці": "Bilang ng layout ayon sa heuristic",
+    "Кількість порушень": "Bilang ng mga paglabag",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Mga bahaging iba ang naka-print na dami sa order (loob ng toleransiya)",
+    "Дозволено таких деталей (N)": "Pinakamaraming bahaging maaaring magkaiba (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Pinakamaraming layout para sa isang bahagi (aktwal)",
+    "Деталей з надлишком на склад": "Mga bahaging may sobrang inilipat sa stock",
+    "Надлишок на склад, шт": "Sobra sa stock, piraso",
+    "Неповних типів аркушів (порожні позиції)": "Mga bahagyang layout (may walang lamang posisyon)",
+    "Порожніх позицій усього": "Kabuuang walang lamang posisyon",
+    "Докупити кліше фольги усього, шт": "Kabuuang foil die na bibilhin",
+    "Надтираж усього, шт": "Kabuuang sobra, piraso",
+    "Недодрук усього, шт": "Kabuuang kulang, piraso",
+    "Перепідбір тиражів після злиття": "Muling pamamahagi ng dami pagkatapos ng pagsasama",
+    "Оброблено деталей": "Mga naprosesong bahagi",
+    "Контрольна сума вхідного файла (SHA-256)": "Checksum ng input na workbook (SHA-256)",
+    "Час розрахунку, с": "Oras ng kalkulasyon, segundo",
+    "Орієнтація": "Oryentasyon",
+    "Code:позицій": "Code:mga posisyon",
+    "New Item number:позицій": "Bagong numero ng item:mga posisyon",
+    "К-сть фарб": "Bilang ng tinta",
+    "Лаки": "Mga barnis",
+    "Лак ВД 1-ий прогін: деталі": "Water-based na barnis, unang pasada: mga bahagi",
+    "Лак ВД 2-ий прогін: деталі": "Water-based na barnis, ikalawang pasada: mga bahagi",
+    "УФ-лак: позицій": "UV na barnis: mga posisyon",
+    "УФ-лак: типи": "UV na barnis: mga uri",
+    "УФ-лак: деталі": "UV na barnis: mga bahagi",
+    "Фольга: позицій": "Foil: mga posisyon",
+    "Фольга: матеріали": "Foil: mga materyal",
+    "Фольга: типи": "Foil: mga uri",
+    "Фольга: деталі": "Foil: mga bahagi",
+    "Потоків з фольгою": "Mga lane ng foil",
+    "Конгрев: позицій": "Emboss: mga posisyon",
+    "Конгрев: типи": "Emboss: mga uri",
+    "Конгрев: деталі": "Emboss: mga bahagi",
+    "Зі зворотом: позицій": "Likod: mga posisyon",
+    "Зворот: деталі": "Likod: mga bahagi",
+    "Debossing: позицій": "Deboss: mga posisyon",
+    "Debossing: деталі": "Deboss: mga bahagi",
+    "Мінімум за допуском, шт": "Pinakamababa sa loob ng toleransiya, piraso",
+    "Максимум за допуском, шт": "Pinakamataas sa loob ng toleransiya, piraso",
+    "Відхилення, шт": "Pagkakaiba, piraso",
+    "Відхилення, %": "Pagkakaiba, %",
+    "Допуск деталі, %": "Toleransiya ng bahagi, %",
+    "Типів аркушів з деталлю": "Mga layout na naglalaman ng bahagi",
+    "На типах аркушів": "Sa mga layout",
+    "Кліше фольги (вхід)": "Mga foil die (input)",
+    "Макс. позицій на одному типі": "Pinakamaraming posisyon sa isang layout",
+    "Докупити кліше": "Mga die na bibilhin",
+    "Група": "Grupo",
+    "Тираж, шт": "Dami, piraso",
+    "Деталі (№)": "Mga bahagi (#)",
+    "Типів (евристика)": "Mga layout (heuristic)",
+    "Типів (результат)": "Mga layout (resulta)",
+    "Нижня межа (гарантована)": "Pinakamababang hangganan (garantisado)",
+    "Мінімум групи (точна модель)": "Pinakamababa ng grupo (eksaktong modelo)",
+    "Мінімум доведено": "Napatunayang pinakamababa",
+    "Резерв до нижньої межі, типів": "Reserba sa itaas ng pinakamababang hangganan, mga layout",
+    "Що визначає нижню межу": "Paliwanag sa pinakamababang hangganan",
+    "Розкладок у пулі": "Mga layout sa pool",
+    "Стан розрахунку": "Katayuan ng kalkulasyon",
+    "Що прибере тип (порадник)": "Ang maaaring mag-alis ng isang layout (tagapayo)",
+    "Фаза B CP-SAT: ціль": "CP-SAT Phase B: layunin",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT Phase B: pinakamababang hangganan",
+    "Фаза B CP-SAT: розрив": "CP-SAT Phase B: agwat",
+    "Група A": "Grupo A",
+    "Група B": "Grupo B",
+    "Деталі A": "Mga bahagi A",
+    "Деталі B": "Mga bahagi B",
+    "Пар деталей": "Mga pares ng bahagi",
+    "Що блокує (пар: правило)": "Salik na humaharang (pares: panuntunan)",
+    "Перемикачі, що можуть зняти блокування": "Mga setting na maaaring mag-alis ng hadlang",
+    "Висновок": "Konklusyon",
+    "Надтираж, шт": "Sobra, piraso",
+    "Різниця від основного, аркушів": "Pagkakaiba mula sa pangunahin, mga sheet",
+    "Аркушів за кожен прибраний тип": "Mga sheet bawat inalis na layout",
+    "Розподіл типів по групах": "Mga layout ayon sa grupo",
+    "Парето (серед знайдених)": "Pareto (sa mga nahanap)",
+    "Статус (v3.3.0)": "Katayuan (v3.3.0)",
+    "Альтернатива": "Alternatibo",
+    "Порівняно з основним": "Kumpara sa pangunahin",
+    "Типів у групі": "Mga layout sa grupo",
+    "Деталь / правило": "Bahagi / panuntunan",
+    "Без ліміту допуску вгору (на склад)": "Walang limitasyon sa toleransiya sa sobra (stock)",
+    "Без цієї деталі": "Kung wala ang bahaging ito",
+    "Причина / що змінити": "Dahilan / iminumungkahing pagbabago",
+    "Показник": "Sukatan",
+    "Значення": "Halaga",
+    "Правило": "Panuntunan",
+    "Опис": "Paglalarawan",
+    "Параметри запуску (внутрішні ключі)": "Mga parametro ng pagpapatakbo (panloob na susi)",
+    "Етап": "Yugto",
+    "Старт, с": "Simula, s",
+    "Тривалість, с": "Tagal, s",
+    "Час процесора, с": "Oras ng CPU, s",
+    "Процесор / тривалість": "CPU / tagal",
+    "Викликів CP-SAT": "Mga tawag sa CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Mga tawag sa PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Naabot ang limitasyon sa oras",
+    "Оптимум доведено": "Napatunayan ang optimum",
+    "CP-SAT: детермінований час": "CP-SAT: deterministic na oras",
+    "CP-SAT: реальний час, с": "CP-SAT: aktwal na oras, s",
+    "Секунд на одиницю детермінованого часу": "Segundo bawat yunit ng deterministic na oras",
+    "Спрацював запобіжник реального часу": "Na-trigger ang proteksyon sa aktwal na oras",
+    "Кількість": "Bilang",
+    "Примітка": "Tala",
+    "Змінено": "Binago",
+    "Різниця від основного": "Pagkakaiba mula sa pangunahing resulta",
+    "Що змінилось": "Ano ang nagbago",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Mga uri ng layout ↔ netong sheet (berde = pinakamahusay, Pareto)",
+    "Найкращі (Парето)": "Pinakamahusay (Pareto)",
+    "Інші": "Iba pa",
+    "Типи аркушів ↔ чисті аркуші": "Mga uri ng layout ↔ netong sheet",
+    "Лист «Що заважає»": "Sheet na “Mga hadlang”",
+    "На склад": "Stock",
+    "У допуску": "Sa loob ng toleransiya",
+    "Недодрук понад допуск": "Kulang na lampas sa toleransiya",
+    "Надтираж понад допуск": "Sobra na lampas sa toleransiya",
+    "Не розміщено (див. «Проблеми»)": "Hindi nailagay (tingnan ang “Mga problema”)",
+    "без обмеження": "walang limitasyon",
+    "Немає норм приладки для ": "Walang mga pamantayan sa paghahanda ng makina para sa ",
+    " фарб — взято групу ": " tinta; ginamit ang grupong ",
+    " (індивідуальний)": " (indibidwal)",
+    " · на склад: угору без обмеження": " · stock: walang limitasyong sobra",
+    " · НЕПОВНИЙ: порожніх позицій ": " · BAHAGYA: mga walang lamang posisyon ",
+    ", потоки = стовпці ↓": ", pagpapakain sa mga column ↓",
+    ", потоки = ряди →": ", pagpapakain sa mga hilera →",
+    "позиції незмінні протягом тиражу": "nananatiling nakapirmi ang mga posisyon sa buong print run",
+    "Правило:": "Panuntunan:",
+    "Закуповувати додаткові кліше конгреву": "Payagan ang pagbili ng karagdagang emboss die",
+    "Кліше конгреву (вхід)": "Mga emboss die (input)",
+    "Докупити кліше конгреву": "Mga emboss die na bibilhin",
+    "Докупити кліше конгреву усього, шт": "Mga emboss die na bibilhin, kabuuan",
+    "Немає": "wala",
+    "потоки = стовпці ↓": "pagpapakain sa mga column ↓",
+    "потоки = ряди →": "pagpapakain sa mga hilera →",
+    "зворот": "likod",
+    "ВД 1-го прогону": "WB 1",
+    "ВД 2-го прогону": "WB 2",
+    "неповний": "BAHAGYA",
+    "Зв:": "Likod:",
+    "Зв ВД 1:": "LIKOD WB 1:",
+    "Зв ВД 2:": "LIKOD WB 2:",
+    "Зв УФ:": "LIKOD UV:",
+    "Фарби": "Mga tinta",
+    "Порожніх позицій": "walang lamang posisyon",
+    "Колонки вхідного файла": "Mga input na column",
+    "Метод": "Paraan",
+    " фарб": " mga tinta",
+    "зворот: ": "likod: ",
+    "лице: ": "harap: ",
+    "Параметри:": "Mga parametro:"
+  },
+  "template": {
+    "parts_sheet": "Mga bahagi",
+    "columns_sheet": "Gabay sa mga column",
+    "rows_sheet": "Gabay sa mga halimbawa",
+    "parsed_sheet": "Mga nabasang halimbawa",
+    "rules_sheet": "Mga kondisyon"
+  },
+  "columns": {
+    "PartName": "Bahagi",
+    "SummaryPart": "Bahagi",
+    "RequiredQty": "Kinakailangang dami",
+    "Colors": "Mga kulay sa harap",
+    "Lacquer_VD": "Water-based na barnis, unang pasada",
+    "Lacquer_VD2": "Water-based na barnis, ikalawang pasada",
+    "Lacquer_UF": "UV na barnis sa harap",
+    "Foil": "Foil",
+    "Embossing": "Emboss",
+    "Debossing": "Deboss",
+    "FoilMax": "Mga posisyon ng foil die",
+    "Code": "Code",
+    "NewItem": "Bagong numero ng item",
+    "FoilColor": "Kulay ng foil",
+    "FoilElement": "Mga elemento ng foil stamping",
+    "PartTolPlusPct": "Toleransiya sa sobra ng bahagi, %",
+    "PartTolMinusPct": "Toleransiya sa kulang ng bahagi, %",
+    "SummaryNo": "Blg.",
+    "SummaryRequiredQty": "Inorder, piraso",
+    "SummaryPrintedQty": "Na-print, piraso",
+    "SummaryStatus": "Katayuan",
+    "TypeParts": "Mga bahagi sa sheet (blg. pangalan:posisyon)",
+    "TypeNetSheets": "Netong sheet",
+    "EmbossMax": "Mga posisyon ng emboss die"
+  },
+  "glossary": {
+    "part": "Bahagi",
+    "foil": "Foil",
+    "embossing": "Emboss",
+    "debossing": "Deboss",
+    "net_sheets": "Netong sheet",
+    "sheet": "Sheet",
+    "sheet_type": "Uri ng sheet",
+    "layout": "Layout",
+    "position": "Posisyon",
+    "foil_material": "Materyal ng foil",
+    "foil_die": "Foil die",
+    "foil_lane": "Lane ng foil",
+    "aqueous_coating": "Water-based na barnis",
+    "uv_coating": "UV na barnis",
+    "back_side": "Likod na bahagi",
+    "makeready": "Paghahanda ng makina",
+    "stock_parts": "Mga bahaging nasa stock",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Blg.",
+      "Bahagi",
+      "Code",
+      "Bagong numero ng item",
+      "Mga posisyon",
+      "Foil (kulay)",
+      "Emboss / Deboss",
+      "Water-based na barnis, unang pasada (harap)",
+      "Water-based na barnis, ikalawang pasada (harap)",
+      "UV na barnis (harap)",
+      "CMYK",
+      "Pantone",
+      "Likod: mga tinta; WB 1; WB 2; UV"
+    ],
+    "aqueous": "Water-based na barnis",
+    "uv": "UV na barnis",
+    "title": "Mga iskema ng sheet",
+    "empty": "walang lamang posisyon",
+    "note": "Foil: hot foil stamping; Emb.: emboss; Deb.: deboss; WB 1 / WB 2: water-based na barnis bawat pasada; UV: UV na barnis; LIKOD: likod na bahagi; PMS: mga kulay ng Pantone. Hindi nagbabago ang mga posisyon sa buong print run.",
+    "unknown_colour": "hindi nakilalang kulay",
+    "no_foil": "walang foil",
+    "back": "Likod",
+    "front": "Harap",
+    "no_inks": "walang tinta",
+    "flows_columns": "pagpapakain sa mga column ↓",
+    "flows_rows": "pagpapakain sa mga hilera →",
+    "net_sheets": "netong sheet",
+    "partial": "BAHAGYA",
+    "empty_positions": "walang lamang posisyon",
+    "colors": "mga tinta"
+  },
+  "template_text": {
+    "Деталь": "Bahagi",
+    "ВД лак 1-ий прогін": "Water-based na barnis, unang pasada",
+    "ВД-лак 2-ий прогін": "Water-based na barnis, ikalawang pasada",
+    "УФ лице": "UV na barnis sa harap",
+    "Конгрев": "Emboss",
+    "№": "Blg.",
+    "Рівень": "Antas",
+    "Рядок": "Hilera",
+    "Повідомлення": "Mensahe",
+    "Допуск + %": "Toleransiya sa sobra, %",
+    "Допуск − %": "Toleransiya sa kulang, %",
+    "ПОМИЛКА": "ERROR",
+    "немає": "wala",
+    "Виберіть рядок.": "Pumili ng hilera.",
+    "так": "oo",
+    "ні": "hindi",
+    "Внутрішній ключ": "Panloob na susi",
+    "Заголовок у файлі": "Header ng workbook",
+    "Обов’язкова": "Kinakailangan",
+    "Рядок Excel": "Hilera sa Excel",
+    "Що показує рядок": "Ipinapakita ng halimbawang ito",
+    "Повідомлення калькулятора": "Mensahe ng calculator",
+    "Тираж прочитано": "Nabasang dami",
+    "Фарби лице": "Mga tinta sa harap",
+    "Фарби зворот": "Mga tinta sa likod",
+    "Лак ВД лице": "Water-based na barnis sa harap",
+    "Лак ВД зворот": "Water-based na barnis sa likod",
+    "ВД лак 1-ий прогін лице": "Water-based na barnis sa unang pasada, harap",
+    "ВД лак 1-ий прогін зворот": "Water-based na barnis sa unang pasada, likod",
+    "ВД-лак 2-ий прогін лице": "Water-based na barnis sa ikalawang pasada, harap",
+    "ВД-лак 2-ий прогін зворот": "Water-based na barnis sa ikalawang pasada, likod",
+    "УФ зворот": "UV na barnis sa likod",
+    "Колір фольги (у файлі)": "Kulay ng foil (ayon sa pagkakalagay)",
+    "Колір фольги (нормалізовано)": "Kulay ng foil (pinamantayan)",
+    "Елементи тиснення фольгою": "Mga elemento ng hot foil stamping",
+    "Фольга: елемент-кліше (колір + візерунок)": "Foil die (kulay + pattern)",
+    "Макс. позицій (кліше)": "Pinakamaraming posisyon (mga die)",
+    "Колонка": "Column",
+    "Що писати": "Ano ang ilalagay",
+    "Що буде при порушенні": "Ano ang mangyayari kung hindi valid",
+    "Колір": "Kulay",
+    "Ключові слова (початок слова; UA / EN)": "Mga keyword (simula ng salita; UK / EN)",
+    "Запис у клітинці": "Laman ng cell",
+    "Як калькулятор прочитає": "Paano ito binabasa ng calculator",
+    "Як писати правильно": "Tamang format",
+    "Шаблон вхідного файлу Print Plan Solver ": "Template ng input ng Print Plan Solver ",
+    " — опис умов формування": " — gabay sa format at pagproseso",
+    "1. Завдання (для ШІ-конвертера)": "1. Gawain para sa AI converter",
+    "2. Як сформовано цей шаблон": "2. Paano binuo ang template na ito",
+    "3. Вимоги до файлу": "3. Mga kinakailangan sa workbook",
+    "4. Правила значень": "4. Mga panuntunan sa pagpasok ng data",
+    "4.1. Загальні": "4.1. Pangkalahatan",
+    "4.2. По колонках": "4.2. Sanggunian ng mga column",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Paano nakaaapekto ang bawat column sa plano",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Diksiyonaryo ng kulay ng foil (pamantayan para sa “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Mga tinanggihang input (mga error)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Tinatanggap na may babala (iwasto sa pinagmulan kung maaari)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Malalabong entry: tinatanggap, ngunit hindi binibigyang-kahulugan ayon sa layunin",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Mga mensahe ng calculator na ipinapakita para sa template na ito",
+    "10. Порядок роботи ШІ-конвертера": "10. Daloy ng trabaho sa AI conversion",
+    "Мінімальний рядок": "Pinakamaliit na hilera",
+    "Тираж цілим числом": "Dami bilang buong numero",
+    "Тираж текстом із пробілом тисяч": "Dami bilang teksto na may panghati ng libo",
+    "Тираж з нерозривним пробілом": "Dami na may non-breaking na espasyo",
+    "Тираж текстом без пробілів": "Dami bilang teksto na walang panghati",
+    "Тираж із нульовою дробовою частиною": "Dami na may zero na bahaging decimal",
+    "Малий тираж": "Maliit na dami",
+    "Дуже великий тираж": "Napakalaking dami",
+    "Тираж нуль": "Zero na dami",
+    "CMYK скорочено": "Pinaikling CMYK",
+    "CMYK розгорнуто": "Buong CMYK",
+    "Одна фарба": "Isang tinta",
+    "CMYK і один Pantone": "CMYK kasama ang isang Pantone",
+    "Pantone з повною назвою": "Buong pangalan ng Pantone",
+    "Сім фарб на лиці": "Pitong tinta sa harap",
+    "Лише Pantone без CMYK": "Pantone lamang, walang CMYK",
+    "Довільний регістр і пробіли": "Halu-halong laki ng titik at labis na espasyo",
+    "Те саме Pantone латиницею": "Parehong Pantone na may Latin na C",
+    "Фарби через кому": "Mga tinta na pinaghihiwalay ng kuwit",
+    "Pantone числом у клітинці": "Pantone na inilagay bilang numero",
+    "Без фарб, лише лак": "Walang tinta, barnis lamang",
+    "Зворот CMYK": "CMYK sa harap at likod",
+    "Зворот з Pantone": "Likod na may Pantone",
+    "Зворот лише чорний": "Likod na itim lamang",
+    "Лише зворот": "Likod lamang",
+    "Зворот на сім фарб": "Pitong tinta sa likod",
+    "Зайвий плюс": "Sobrang plus",
+    "Лак ВД матовий": "Matte na water-based na barnis",
+    "Лак ВД глянцевий": "Makintab na water-based na barnis",
+    "Лак без «ВД»": "Pangalan ng barnis na walang salitang “water-based”",
+    "ВД лак обидва прогони": "Water-based na barnis sa parehong pasada",
+    "Лак ВД на лиці і на звороті": "Water-based na barnis sa harap at likod",
+    "Лак ВД лише на звороті": "Water-based na barnis sa likod lamang",
+    "ВД-лак 2-ий прогін лише на звороті": "Water-based na barnis sa ikalawang pasada sa likod lamang",
+    "Те саме лак з іншим написанням": "Parehong barnis na magkaiba ang baybay",
+    "УФ-лак Glossy": "UV na barnis: Makintab",
+    "УФ-лак Matt": "UV na barnis: Matte",
+    "УФ-лак українською": "UV na barnis na inilagay sa Ukrainian",
+    "УФ-лак лице і зворот": "UV na barnis sa harap at likod",
+    "УФ-лак лише на звороті": "UV na barnis sa likod lamang",
+    "УФ-лак з довільною назвою": "UV na barnis na may pasadyang pangalan",
+    "Лак ВД і УФ-лак разом": "Water-based at UV na barnis nang magkasama",
+    "Лише конгрев": "Emboss lamang",
+    "Лише Debossing": "Deboss lamang",
+    "Конгрев і Debossing разом": "Emboss at deboss nang magkasama",
+    "Конгрев з іншим написанням": "Emboss na magkaiba ang baybay",
+    "Ліміт кліше без фольги": "Limitasyon ng foil die na walang foil",
+    "Code текстом із нулями": "Code bilang teksto na may mga zero sa unahan",
+    "Code буквено-цифровий": "Alphanumeric na code",
+    "Code числом без формату": "Code bilang numerong walang format",
+    "Code і New Item порожні": "Walang laman ang Code at Bagong numero ng item",
+    "Допуск числами": "Toleransiya bilang mga numero",
+    "Допуск текстом із %": "Toleransiya bilang teksto na may simbolo ng porsiyento",
+    "Допуск з комою": "Toleransiya na may decimal na kuwit",
+    "Допуск нуль": "Zero na toleransiya",
+    "Лише допуск угору": "Toleransiya sa sobra lamang",
+    "Дуже великий допуск угору": "Napakalaking toleransiya sa sobra",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Lahat ng column: harap, likod, mga barnis, pilak na foil",
+    "Золота фольга + Pantone + лак окремий прогін": "Gintong foil, Pantone, at hiwalay na pasada ng barnis",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Berdeng foil, pitong tinta, UV na barnis sa likod lamang",
+    "Лише зворот із лаком і Debossing": "Likod lamang, may barnis at deboss",
+    "Голограма і конгрев без Pantone": "Holographic na foil at emboss, walang Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Bahaging nasa stock: malaking dami, walang toleransiya",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Walang available na alternatibo para sa resultang ito (pinatakbo ang kalkulasyon nang walang mga alternatibo).",
+    "Конгрев з лімітом кліше": "Emboss na may limitasyon ng die",
+    "Ліміт кліше конгреву без конгреву": "Limitasyon ng emboss die nang walang emboss",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Column na “Mga posisyon ng emboss die”: ilang posisyon ng bahagi ang maaaring ilagay sa isang sheet (ilan ang emboss die na mayroon).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Ang numero sa column na “Mga posisyon ng emboss die” ay para lamang sa mga bahaging may emboss; blangko rito ang Embossing, kaya binabalewala ang numero (mensaheng pang-impormasyon).",
+    "Макс. позицій (кліше конгреву)": "Pinakamaraming posisyon (emboss die)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Mga posisyon ng emboss die: ilang posisyon ng bahaging may emboss ang posible sa isang uri ng sheet."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Emboss",
+    "Колір фольги": "Kulay ng foil",
+    "Зворот": "Likod",
+    "немає": "wala",
+    "Шаблон вхідного файлу": "Template ng input na file",
+    "так (може бути порожньою)": "oo (maaaring walang laman)",
+    "Як калькулятор прочитає": "Paano ito binabasa ng calculator",
+    "інформаційне повідомлення": "mensaheng impormasyon",
+    "опис умов": "gabay sa mga kondisyon",
+    "опис умов формування": "gabay sa format at pagproseso",
+    "Створено ": "Nabuo noong ",
+    "рядків-прикладів": "mga halimbawang hilera",
+    "лист «": "sheet na “",
+    "кожен рядок показує": "ipinapakita ng bawat hilera",
+    "допустимий варіант запису": "isang sinusuportahang paraan ng paglalagay",
+    "Це не реальне замовлення": "Hindi ito totoong order",
+    "вигадані": "sintetiko",
+    "Завдання": "Gawain",
+    "Перетворити таблиці менеджерів": "I-convert ang mga spreadsheet ng produksyon",
+    "Калькулятор читає лише цей лист": "Ang sheet na ito lamang ang binabasa ng calculator",
+    "порожня клітинка означає": "ang walang lamang cell ay nangangahulugang",
+    "Одна деталь = один рядок": "Isang bahagi bawat hilera",
+    "унікальна в межах файла": "dapat natatangi sa workbook",
+    "Тираж": "Dami",
+    "ціле число штук": "buong bilang ng piraso",
+    "зазначте це у звіті конвертації": "itala ito sa ulat ng conversion",
+    "лишайте порожнім": "iwanang walang laman",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Dapat na .xlsx ang output na naglalaman ng mga HALAGA",
+    "помилок бути не повинно": "hindi dapat may mga error",
+    "Кожна колонка покрита": "Saklaw ang bawat column",
+    "рядків-прикладів ": "mga halimbawang hilera: ",
+    "калькулятор пропускає": "nilalaktawan ng calculator",
+    "Кожен рядок позначено рівнем": "May antas ang bawat hilera",
+    "писати саме так": "gamitin ang format na ito",
+    "приймається": "tinatanggap",
+    "калькулятор лише повідомляє": "iniuulat ng calculator",
+    "калькулятор видає повідомлення": "naglalabas ng mensahe ang calculator",
+    "у розрахунок не потрапляє": "hindi kasama sa kalkulasyon",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Walang laman ang template na mga hilerang tatanggihan ng calculator",
+    "попереджень ": "mga babala: ",
+    "інформаційних ": "mga mensaheng impormasyon: ",
+    "Список повідомлень": "Tingnan ang mga mensahe",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "ipinapakita kung paano binasa ng calculator ang bawat hilera",
+    "Формул у шаблоні немає": "Walang mga formula ang template",
+    "Довідник кольорів фольги": "Diksiyonaryo ng kulay ng foil",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Hindi nakadepende ang template sa kasalukuyang mga setting ng kalkulasyon",
+    "стандартними параметрами": "mga default na setting",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Naglalaman ang template ng IBA'T IBANG halimbawa, hindi totoong order",
+    "це очікувано": "inaasahan ito",
+    "Вимоги до файлу": "Mga kinakailangan sa workbook",
+    "тимчасові файли": "mga pansamantalang file",
+    "рядок заголовків": "hilera ng header",
+    "помилка": "error",
+    "Заголовки колонок унікальні": "Dapat natatangi ang mga header ng column",
+    "Порядок колонок довільний": "Maaaring nasa anumang pagkakasunod-sunod ang mga column",
+    "Обов’язкові колонки": "Mga kinakailangang column",
+    "Необов’язкові": "Opsyonal",
+    "Повністю порожні рядки пропускаються": "Nilalaktawan ang mga hilerang ganap na walang laman",
+    "Калькулятор вхідний файл не змінює": "Hindi binabago ng calculator ang input na workbook",
+    "Правила значень": "Mga panuntunan sa pagpasok ng data",
+    "Порожньо =": "Ang walang laman ay nangangahulugang",
+    "Порожньо —": "Ang walang laman ay nangangahulugang",
+    "зайві/нерозривні стискаються до одного": "pinagsasama ang labis na espasyo at non-breaking na espasyo",
+    "Регістр і кириличні/латинські двійники": "Laki ng titik at magkakamukhang titik na Cyrillic/Latin",
+    "не роблять назви": "ay hindi nagpapaiba sa mga pangalan",
+    "різними": "magkaiba",
+    "Лице / зворот": "Harap / likod",
+    "до першого «+» — лице": "ang bago ang unang “+” ay ang harap",
+    "після нього — зворот": "ang lahat ng pagkatapos nito ay ang likod",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Palaging porsiyento ang mga halaga ng toleransiya",
+    "По колонках": "Ayon sa column",
+    "Порожня назва": "Walang lamang pangalan",
+    "попередження": "babala",
+    "Ліміт кліше": "Limitasyon ng foil die",
+    "НЕ приймає": "HINDI tumatanggap ng",
+    "Що приймається з попередженням": "Tinatanggap na may babala",
+    "Небезпечні записи": "Malalabong entry",
+    "калькулятор прочитає": "babasahin ng calculator",
+    "Повідомлення калькулятора": "Mga mensahe ng calculator",
+    "Порядок роботи": "Daloy ng trabaho",
+    "Зберегти .xlsx зі значеннями": "I-save bilang .xlsx na workbook na naglalaman ng mga halaga",
+    "Рядки: ": "Mga hilera: ",
+    "Деталь:": "Bahagi:",
+    "Фарби:": "Mga tinta:",
+    "Фольга:": "Foil:",
+    "Лаки:": "Mga barnis:"
+  },
+  "parameter_values": {
+    "yes": "Oo",
+    "no": "Hindi",
+    "allow": "Pinapayagan",
+    "forbid": "Ipinagbabawal",
+    "emb_same": "Homogeneous na sheet lamang",
+    "deb_same": "Homogeneous na sheet lamang",
+    "emb_one": "Isang elemento na walang emboss",
+    "emb_any": "Anumang halo",
+    "deb_mix": "Maaaring isama sa mga bahaging walang deboss",
+    "fc_one": "Isang elemento lamang bawat lane",
+    "fc_plain": "Isang elemento at mga bahaging walang foil",
+    "fc_mixed": "Magkakaibang elemento ng foil na walang karaniwang bahagi",
+    "fc_any": "Magkakaibang elemento ng foil at karaniwang bahagi",
+    "calc_light": "Magaan",
+    "calc_medium": "Katamtaman",
+    "calc_heavy": "Mabigat",
+    "calc_manual": "Manwal"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Magaan",
+    "Середній": "Katamtaman",
+    "Важкий": "Mabigat",
+    "Ручний": "Manwal",
+    "Ядер процесора: ": "Mga CPU core: ",
+    "до ~": "hanggang humigit-kumulang",
+    "; варіанти — до ~": "; mga variant — hanggang humigit-kumulang",
+    " на групу у сценарії": " bawat grupo sa bawat senaryo",
+    "Типів аркушів: ": "Mga uri ng layout: ",
+    " (нижня межа ": " (pinakamababang hangganan ",
+    " типів, ": " layout, ",
+    "Час: ": "Oras: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · mga tawag sa CP-SAT: ",
+    ", ліміт вичерпано: ": ", naabot ang limitasyon sa oras: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "PC na mababa ang specs (hanggang 4 na core, 8 GB RAM): mas maiikling limitasyon at 4 na worker. Parallel pa ring tumatakbo ang mga variant. Naka-enable ang pool ng mga layout at ang pagpino, kaya kadalasang pareho sa Katamtaman ang bilang ng mga uri ng layout; maaaring bahagyang mas marami ang bilang ng sheet.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Karaniwang PC sa opisina (4–8 core): balanseng mga setting. Default.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "PC na mataas ang performance (8+ core, 16+ GB): mas mahahabang limitasyon, 16 na worker, mas maraming pagpino, 3 alternatibo, at mas maraming pares ng switch para sa mas magagandang resulta at mas maraming opsyon; ilang beses na mas matagal ang kalkulasyon.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Pinakamahuhusay na alternatibong walang paglabag (tingnan ang sheet na “Mga variant ng kalkulasyon”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Para ilapat ang mga setting ng isang alternatibo, gamitin ang “Ilapat ang alternatibo…”.",
+    "так": "oo",
+    "ні": "hindi",
+    "Не вдалося підготувати оновлення:\n\n": "Hindi mahanda ang update:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Hindi mahanda ang installer:\n\n",
+    " — рекомендовано: «": " — inirerekomenda: “",
+    "». ": "”. ",
+    "Задає режим «": "Itinakda ng mode na “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Para baguhin ito, piliin ang “Manwal”.",
+    "стандартно ": "default ",
+    "наприклад ": "halimbawa ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " s bawat grupo ng bahagi + pagpino ",
+    "Від ": "Mula ",
+    " до ": " to ",
+    " секунд. Стандартно ": " segundo. Default ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (wala sa input na workbook)",
+    "«Деталі на склад» = Ні": "“Mga bahaging nasa stock” = Hindi",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Konstante ng makina (settings.json → machine): pinakamaraming lane ng foil (insert) = ",
+    "мінімум доведено: ": "napatunayang pinakamababa: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Hindi masuri ang shared na folder ng update:\n\n",
+    "Не вдалося запустити установник:\n\n": "Hindi mapatakbo ang installer:\n\n",
+    "Не знайдено компонент установлення:\n": "Hindi nahanap ang bahagi ng installer:\n",
+    "чистих аркушів: ": "netong sheet: ",
+    "порушень: ": "mga paglabag: ",
+    " чистих аркушів": " netong sheet"
+  },
+  "schema_abbreviations": {
+    "foil": "Foil:",
+    "emboss": "Emb.:",
+    "deboss": "Deb.:",
+    "aqueous_1": "WB 1:",
+    "aqueous_2": "WB 2:",
+    "uv": "UV:",
+    "back": "LIKOD:",
+    "back_aqueous_1": "LIKOD WB 1:",
+    "back_aqueous_2": "LIKOD WB 2:",
+    "back_uv": "LIKOD UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Rose gold",
+    "silver": "Pilak",
+    "gold": "Ginto",
+    "copper": "Tanso",
+    "bronze": "Bronse",
+    "white": "Puti",
+    "black": "Itim",
+    "burgundy": "Burgundy",
+    "red": "Pula",
+    "raspberry": "Raspberry",
+    "pink": "Rosas",
+    "orange": "Kahel",
+    "yellow": "Dilaw",
+    "amber": "Amber",
+    "green": "Berde",
+    "turquoise": "Turkesa",
+    "light_blue": "Mapusyaw na asul",
+    "blue": "Asul",
+    "violet": "Lila",
+    "gray": "Abo",
+    "brown": "Kayumanggi",
+    "beige": "Beige",
+    "pearl": "Perlas",
+    "transparent": "Transparent",
+    "unknown": "Hindi nakilalang kulay"
+  },
+  "ui": {
+    "language": "Wika",
+    "theme": "Tema",
+    "scale": "Sukat ng interface"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "walang tinta",
+    "потоки = стовпці ↓": "pagpapakain sa mga column ↓",
+    "потоки = ряди →": "pagpapakain sa mga hilera →",
+    "чистих аркушів": "netong sheet",
+    "НЕПОВНИЙ": "BAHAGYA",
+    "порожніх позицій": "walang lamang posisyon",
+    "фарб": "mga tinta",
+    "немає": "wala",
+    "Синя рамка": "Asul na hangganan",
+    "суцільна": "tuloy-tuloy",
+    "пунктирна": "putol-putol",
+    "подвійна": "doble",
+    "лише звороту": "likod lamang",
+    "обох сторін": "magkabilang panig",
+    "позиції незмінні протягом тиражу": "hindi nagbabago ang mga posisyon sa buong print run",
+    "Ф: ": "Foil: ",
+    "УФ: ": "UV: ",
+    "К: ": "Emb.: ",
+    "Деб: ": "Deb.: ",
+    "ВД 1: ": "WB 1: ",
+    "ВД 2: ": "WB 2: ",
+    "Зв: ": "Likod: ",
+    "Зв ВД 1: ": "LIKOD WB 1: ",
+    "Зв ВД 2: ": "LIKOD WB 2: ",
+    "Зв УФ: ": "LIKOD UV: ",
+    "зворот:": "likod:",
+    "лак ВД 1-го прогону:": "water-based na barnis, unang pasada:",
+    "лак ВД 2-го прогону:": "water-based na barnis, ikalawang pasada:",
+    "УФ-лак:": "UV na barnis:",
+    "лице:": "harap:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "walang lamang posisyon",
+    "не допомагає (доведено)": "hindi nakatutulong (napatunayan)",
+    "прибирає 1 тип": "nag-aalis ng 1 layout",
+    "Пошук:": "Paghahanap:",
+    "Вхідний файл не знайдено: ": "Hindi nahanap ang input na workbook: ",
+    "у допуску: ": "sa loob ng toleransiya: ",
+    "у допуску, але понад ": "sa loob ng toleransiya, ngunit lampas sa ",
+    "тип., чистих аркушів ": "mga layout, netong sheet ",
+    "типів аркушів ": "mga uri ng layout ",
+    "Фаза B": "Phase B",
+    "інформаційне повідомлення": "mensaheng impormasyon",
+    "\"Так\"": "\"Oo\"",
+    "\"Ні\"": "\"Hindi\"",
+    "\"Дозволено\"": "\"Pinapayagan\"",
+    "\"Заборонено\"": "\"Ipinagbabawal\"",
+    "\"Тільки однорідний аркуш\"": "\"Homogeneous na sheet lamang\"",
+    "\"Один елемент + без конгреву\"": "\"Isang elemento na walang emboss\"",
+    "\"Будь-який мікс\"": "\"Anumang halo\"",
+    "\"Разом із деталями без Debossing\"": "\"Maaaring isama sa mga bahaging walang Debossing\"",
+    "\"У стовпці лише один елемент\"": "\"Isang elemento lamang bawat lane\"",
+    "\"Один елемент і деталі без фольги\"": "\"Isang elemento at mga bahaging walang foil\"",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "\"Magkakaibang elemento ng foil na walang karaniwang bahagi\"",
+    "\"Різні елементи фольги + елементи без фольги\"": "\"Magkakaibang elemento ng foil at karaniwang bahagi\"",
+    "\"Легкий\"": "\"Magaan\"",
+    "\"Середній\"": "\"Katamtaman\"",
+    "\"Важкий\"": "\"Mabigat\"",
+    "\"Ручний\"": "\"Manwal\"",
+    " дет.": " mga bahagi",
+    "чистих аркушів ": "netong sheet ",
+    "порожніх позицій ": "walang lamang posisyon "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Resulta: ",
+    "Метод: ": "Paraan: ",
+    "вибрано: ": "napili: ",
+    "Вхідний файл не знайдено: ": "Hindi nahanap ang input na workbook: ",
+    "Звіт: ": "Ulat: ",
+    "Самоперевірка: ПОМИЛКА (": "Sariling pagsusuri: ERROR (",
+    ") — див. лист «Самоперевірка»": ") — tingnan ang sheet na “Sariling pagsusuri”",
+    "Самоперевірка OK (": "Sariling pagsusuri OK (",
+    "Статус: ": "Katayuan: ",
+    " · самоперевірка OK (": " · sariling pagsusuri OK (",
+    "Готово: ": "Tapos na: ",
+    " типів, чистих ": " layout, bilang ng netong sheet: ",
+    " аркушів, статус: ": " sheet, katayuan: ",
+    ", самоперевірка: ": ", sariling pagsusuri: ",
+    "Шаблон вхідного файлу: помилка — ": "Pumalya ang template ng input: ",
+    "Опис умов: ": "Gabay sa mga kondisyon: ",
+    "Кеш розв’язків очищено (файлів: ": "Na-clear ang cache ng solver (mga file: ",
+    " (не діє: ": " (hindi aktibo: ",
+    "Перевірка вхідного файла: ": "Pagsusuri sa input na workbook: ",
+    "Помилка: ": "error: ",
+    "Шаблон вхідного файлу: ": "Template ng input na file: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Ang isang sheet ay naglalaman ng {L} lane × {S} posisyon bawat lane = {POS}. Ang lane ay isang linya sa direksyon ng pagpapakain: {SPOS}. Kapag walang foil, ang grid ay {PLAIN}; kapag may foil, ito ay {FOILG} (ang lane ay tumatakbo pababa sa isang column sa mas malapad na gilid ng sheet). Ipinapakain ang sheet nang unang ang malapad na gilid at hindi ito iniikot. Pareho ang bahaging nananatili sa bawat posisyon sa buong pagpapatakbo. Tinutukoy ng iskema at PDF ang bawat posisyon at ipinapakita ang foil, emboss, water-based/UV na barnis, CMYK/Pantone na tinta, at mga proseso sa likod na bahagi. Ipinapakita ng mga hangganan ng cell kung aling panig ang may UV na barnis; ipinapakita ng punô ng foil ang aktwal na materyal ng foil (puti ay walang foil; lila ay hindi kilala).",
+    "rule.sides": "Sa Colors, sa parehong column ng water-based na barnis, at sa Lacquer_UF, inilalarawan ng teksto bago ang “+” ang harap at ng teksto pagkatapos nito ang likod. Hiwalay na tinutukoy ng dalawang column ng water-based na barnis ang una at ikalawang pasada. Hindi hinahati ang foil ayon sa panig. Hiwalay na sinusuri para sa bawat panig ang limitasyon sa tinta, pagkakatugma ng CMYK/Pantone, at mga panuntunan sa barnis; nalalapat lamang sa mga bahaging may print sa likod ang mga panuntunan sa likod. Ginagamit ng paghahanda ng makina ang bilang ng tinta ng panig na mas marami. Ipinapakita ng mga resulta at iskema ang dalawang pasada ng water-based na barnis, UV na barnis, at tinta ayon sa panig. Naka-on bilang default ang switch na kumokontrol kung maaaring ihalo ang mga bahaging may print sa likod sa mga bahaging sa harap lamang.",
+    "rule.colors": "Pinagsasama sa buong sheet ang mga kulay mula sa input na column at hiwalay na sinusuri para sa harap at likod. Ang tuldok-kuwit ang karaniwang panghati; tinatanggap ang kuwit na may babala. Ang CMYK ay Cyan, Magenta, Yellow, at Black. Hindi maaaring lumampas ang bawat panig sa naka-configure na limitasyon sa tinta at hindi kailanman lalampas sa pitong tinta. Hindi mailalagay ang isang bahaging nag-iisang lumalampas sa limitasyon. Pinapantay ang mga pangalan ng tinta sa laki ng titik, mga espasyo, at karaniwang magkakamukhang titik na Cyrillic/Latin. Ang slash, ampersand, “and,” o ang katumbas nito sa Ukrainian sa pagitan ng mga pangalan ay hindi itinuturing na panghati at nagti-trigger ng babala.",
+    "rule.cmyk_pantone": "Kapag pinapayagan, maaaring makihati ng sheet ang bahaging CMYK lamang ang tinta sa bahaging gumagamit ng Pantone. Kapag ipinagbabawal, dapat silang i-print sa magkahiwalay na sheet. Palaging nalalapat ang limitasyon sa bilang ng tinta.",
+    "rule.vd_lacquer": "Inilalagay ang water-based na barnis sa magkahiwalay na column ng unang pasada at ikalawang pasada; hiwalay na pinaghahati ng “+” ang harap at likod sa bawat column. Sa bawat panig, ang mga bahagi ay dapat gumamit ng parehong barnis sa unang pasada (o wala). Hindi kailanman maaaring magbahagi ng sheet ang magkakaibang pinangalanang barnis sa column ng ikalawang pasada. Bilang default, hindi maaaring ihalo ang mga bahaging nangangailangan ng ikalawang pasada sa mga hindi nangangailangan; pinapayagan ng pag-on ng switch ang paghahalong may/walang ganoon kapag magkapareho ang pangalan ng barnis sa ikalawang pasada. Pinapantay ang mga pangalan sa laki ng titik, labis na espasyo, at karaniwang magkakamukhang titik na Cyrillic/Latin.",
+    "rule.uf_lacquer": "Kapag pinapayagan, maaaring makihati ng sheet ang mga bahaging may UV na barnis sa mga bahaging walang UV na barnis. Kapag ipinagbabawal, dapat maglaman ang sheet ng iisang karaniwang uri ng UV na barnis o ng mga bahaging walang barnis lamang. Hindi kailanman maaaring magbahagi ng sheet ang dalawang magkaibang uri ng UV na barnis.",
+    "rule.foil_none_mix": "May foil ang isang bahagi kapag may laman ang column na Kulay ng foil (o ang lumang column na Foil). Kapag pinapayagan, maaaring magbahagi ng sheet ang mga bahaging may foil at walang foil. Kapag ipinagbabawal, dapat maglaman ang sheet ng mga bahaging may foil lamang o mga bahaging walang foil lamang.",
+    "rule.foil_material_mix": "Binabasa ang materyal ng foil mula sa Kulay ng foil at ginagawang pamantayan gamit ang diksiyonaryo ng materyal ng foil; halimbawa, ang “Silver” at “silver foil” ay kinikilalang pilak. Kinikilala lamang ang isang halaga kapag ang buong cell ay pumapangalan sa isang materyal ng diksiyonaryo; ang mga dagdag na salita ay lumilikha ng hiwalay, hindi kilalang materyal at isang babala. Pinapamantayan ang mga lumang halaga ng Foil ayon sa pangalan ng kulay, habang nananatiling magkakaiba ang mga hindi kilalang pangalan. Hindi nakaaapekto sa pagkakakilanlan ng materyal ang mga salita ng posisyon. Isang materyal ng foil lamang ang pinapayagan sa iisang lane. Maaaring gumamit ng magkaibang materyal ang magkakaibang lane kapag naka-enable lamang ang switch na ito; kung hindi, limitado sa isang materyal ang buong sheet. Sinusuportahan lamang ng naaangkop na mga mode ng elemento ng foil ang mga lane ng foil na bahagyang walang laman.",
+    "rule.foil_cliche_mix": "Ang lane ay isang column na tumatakbo pababa sa mas malapad na gilid ng sheet. Ang elemento ng foil ay ang pinamantayang materyal kasama ang halaga ng Mga elemento ng foil stamping; ang walang lamang pattern ay nangangahulugang ang materyal lamang ang elemento. Sa lumang format ng Foil, maaaring tumukoy ng magkakaibang elemento ang magkakaibang paglalarawan ng posisyon. Hindi kailanman maaaring paghaluin ng isang lane ang mga materyal ng foil. Kinokontrol ng apat na mode kung maaaring maglaman ang isang lane ng isa o ilang elemento ng foil at kung maaaring makihati rito ang mga bahaging walang foil. Sa mga mode na nangangailangan ng buong lane ng foil, kapag kulang ang mga die, kailangang bumili ng karagdagang die o i-enable ang bahagyang natirang sheet; kung hindi, hindi mailalagay ang bahagi. Itinatapat ang mga lumang halaga ng switch sa katumbas na kasalukuyang mode.",
+    "rule.emboss": "Tinutukoy ng may lamang cell ng Embossing ang isang emboss na die. Ang “Homogeneous na sheet lamang” ay nangangailangan na iisang elemento ng emboss ang gamit ng lahat ng bahagi sa sheet o wala. Ang “Isang elemento na walang emboss” ay nagpapahintulot ng isang elemento kasama ang mga bahaging walang emboss. Ang “Anumang halo” ay nagpapahintulot ng magkakaibang elemento at mga bahaging walang emboss. Kino-convert ang mga lumang setting ng EmbossNoneMix sa katumbas na kasalukuyang mode na may paunawa.",
+    "rule.deboss": "Tinutukoy ng column na Debossing ang proseso ng deboss. Sa default na homogeneous na mode, ang sheet ay naglalaman ng iisang karaniwang halaga ng Debossing o ng mga bahaging walang Debossing lamang. Pinapayagan ng pinaghalong mode ang isang halaga ng Debossing kasama ang mga bahaging walang Debossing. Hindi kailanman maaaring magbahagi ng sheet ang magkakaibang halaga ng Debossing.",
+    "rule.foil_positions": "Ang Mga posisyon ng foil die ay ang pinakamaraming posisyon ng bahaging ito sa isang uri ng sheet. Pinagsasama ang mga halagang gaya ng “10+10”; binabawasan ang mga decimal pababa. Ang walang laman o zero pagkatapos ng pagbabawas ay nangangahulugang walang limitasyon, na may paunawa para sa positibong decimal na naging zero. Hindi pinapansin ang limitasyon para sa mga bahaging walang foil.",
+    "rule.foil_die_purchase": "Kapag naka-disable ang pagbili ng karagdagang foil die (default), nililimitahan ng input na Mga posisyon ng foil die kung ilang posisyon ng isang bahagi ang maaaring lumitaw sa isang uri ng sheet. Kapag naka-enable, inaalis ang limitasyong iyon; iniuulat ng buod ng bahagi ang pinakamaraming posisyon at ang karagdagang die na bibilhin. Nalalapat lamang ang limitasyon ng input sa mga bahaging may halaga ng Kulay ng foil (o lumang Foil).",
+    "rule.partial_sheet": "Bilang default, ang bawat posisyon sa sheet ay dapat may bahagi. Kung nag-iiwan ng mga hindi napunang posisyon ang limitasyon sa foil die, maaari itong punan ng magkatugmang bahagi ayon sa mga panuntunan sa toleransiya at stock. Kapag pinapayagan ang bahagyang natirang sheet, maaaring mag-iwan ng walang lamang posisyon ang eksaktong CP-SAT na modelo sa hindi hihigit sa isang uri ng sheet bawat grupo ng pagkakatugma, at kapag kailangan lamang para bawasan ang bilang ng uri o iwasan ang paglabag sa toleransiya; pinapaliit ang mga walang lamang posisyon. Gumagamit lamang ang heuristic ng bahagyang sheet kapag hindi mailalagay ang bahagi sa ibang paraan. Minamarkahan sa mga iskema ang mga walang lamang posisyon at binibilang sa ulat ng mga uri ng sheet. Hindi bumubuo ng bahagyang sheet ang mga panghalili na solver na PuLP/HiGHS/CBC.",
+    "rule.stock": "Kapag naka-enable ang stock mode, ang mga napiling bahagi ay maaaring i-print nang higit sa kanilang inorder na dami nang walang pang-itaas na limitasyon sa toleransiya; ang sobra ay stock at hindi umuubos sa pinagsasaluhang alokasyon para sa mga bahaging naka-print sa loob ng toleransiya. Binibilang pa rin sa alokasyong iyon ang kulang na produksyon. Makakatulong ang mga bahaging nasa stock na punan ang sheet kapag hindi ito mapupunan ng ibang bahagi nang mag-isa. Hindi pinapansin, na may paunawa, ang mga napiling pangalan na wala sa input.",
+    "rule.foil_flows": "Hindi maaaring lumampas ang bilang ng mga lane ng foil sa {L} lane ng layout o sa limitasyon ng foil station ng makina na {MF}. Ang epektibong limitasyon para sa pagpapatakbong ito ay {FF}. Hindi mababago ng mga user ang konstante ng makinang ito. Sinusuportahan ng mga iskema, alamat, at PDF ang anumang naka-configure na bilang ng lane.",
+    "rule.tolerance": "Palaging porsiyento ang mga toleransiya sa sobra at kulang na print. Maaaring nasa labas ng toleransiya ang isang bahagi kapag kabilang lamang ito sa hindi hihigit sa N bahaging pinapayagang gumamit ng toleransiya; ang lahat ng iba pang bahagi ay dapat eksaktong tumugma sa inorder na dami. Ang solver ang pipili kung aling mga bahagi ang gagamit ng alokasyon. Sinusuri ang toleransiya sa mga netong sheet, walang bahaging maaaring may zero na output, at iniuulat ang mga paglabag kasama ang sanhi. Minamarkahan ng buod ng bahagi bilang OK ang eksaktong dami at hiwalay ang mga bahaging gumagamit ng toleransiya.",
+    "rule.sheet_quantity": "Awtomatikong pinipili ng programa ang dami ng print para sa bawat uri ng sheet. Hindi maaaring mas mababa ang dami ng isang uri sa naka-configure na pinakamababang bilang ng netong sheet.",
+    "rule.max_sheet_types_per_part": "Ang isang bahagi ay maaaring lumitaw sa hindi hihigit sa N magkakaibang uri ng sheet. Pinananatili ng N = 1 ang buong print run nito sa isang layout; ang N = 0 ay walang limitasyon, at ang default ay 2. Nalalapat ang limitasyong ito sa buong pagpaplano, eksaktong paglutas, pagsusuri ng gastos, payo, at mga variant ng kalkulasyon. Ipinapakita ng buod ng bahagi ang aktwal na bilang at mga pangalan ng mga uri; bine-verify ng independiyenteng sariling pagsusuri ang limitasyon. Maaaring magpataas ng bilang ng uri, sobra, o mga paglabag sa toleransiya ang mas mababang limitasyon.",
+    "rule.makeready": "Kinakalkula ang paghahanda ng makina bilang porsiyento ng mga netong sheet ng isang uri ng sheet gamit ang templates/makeready_norms.xlsx. Pinipili ang naaangkop na saklaw ayon sa dami ng sheet; ang grupo ng makina ay ang pinakamaliit na sinusuportahang bilang ng tinta na hindi bababa sa bilang ng tinta ng sheet, at ginagamit ang pinakamataas na aktibong pamantayan sa grupong iyon. Nagbibigay ng babala ang kawalan ng pamantayan ng makina. Pinapaliit ng eksaktong CP-SAT na modelo ang mga netong sheet kasama ang paghahanda ng makina, ngunit netong sheet lamang ang iniuulat ng naihatid na Excel, mga iskema, at PDF.",
+    "rule.optimization_order": "Iisang pagkakasunod-sunod ng prayoridad ang ginagamit ng eksaktong modelo, pool ng mga layout, pagpino, at huling plano: huwag kailanman lalabag sa mahigpit na panuntunan sa pagkakatugma o sa makina; una, paliitin ang mga bahaging nasa labas ng toleransiya at ang laki ng bawat paglihis; pagkatapos ay paliitin ang mga bahaging lumalampas sa pinagsasaluhang alokasyong N; pagkatapos ay paliitin ang mga uri ng sheet; kapag naka-enable ang bahagyang sheet, paliitin ang mga walang lamang posisyon; pagkatapos ay paliitin ang bilang ng mga bahaging gumagamit ng toleransiya, kabuuang netong sheet kasama ang paghahanda ng makina, at panghuli ang pagkakalat ng mga dami ng print. Pinagsasaluhan ng buong order ang N, kaya sinusuri ng solver ang mga kombinasyon sa mga grupo ng pagkakatugma sa halip na ubusin ang alokasyon ayon sa pagkakasunod-sunod ng pagproseso. Una ang heuristic, pagkatapos ay nilulutas ang magkatugmang bahagi grupo-grupo. Sinusubukan ang mga solver nang may pagkakasunod-sunod: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, pagkatapos ay ang heuristic. Sinusuportahan ng CP-SAT ang anumang dami ng sheet at kayang patunayan ang pandaigdigang pinakamababa; gumagamit ng mga kandidatong dami ang mga panghalili na solver. Kung pinipigilan ng limitasyon sa oras ang pagpapatunay ng pinakamababa, sinusubok din ng eksaktong solver kung posible ang isang uring mas kaunti. Tinatanggap lamang ang resulta kapag mas mahusay ito sa heuristic, pagkatapos ay pinipino ang mga dobleng layout at dami at independiyenteng sinusuri ang output.",
+    "rule.solver_time_limits": "Itinatakda ang mga limitasyon sa oras ng solver sa app o sa settings.json. May magkakahiwalay na limitasyon para sa pangunahing paglutas bawat grupo ng pagkakatugma, tagapayo bawat mungkahi, mga variant ng kalkulasyon bawat grupo, pagpino ng bilang ng sheet, at pagsusuri ng gastos ng uri bawat kandidatong bilang ng uri. Maaaring pagbutihin ng mas mataas na limitasyon ang resulta ngunit mas matagal; maaaring gamitin ng paghahanap ng bilang ng sheet na may limitasyon sa oras ang buong alokasyon. Itinitigil ang pagproseso ng mga hindi valid o labas-sa-saklaw na halaga na may nagpapaliwanag na error.",
+    "rule.type_reserve_advisor": "Ipinapakita ng ulat na Reserba ng mga uri ang mga bahagi, dami, bilang ng uri ayon sa heuristic at huling resulta, garantisadong pinakamababang hangganan, napatunayang pinakamababa, reserba, at mga mungkahi ng tagapayo ng bawat grupo ng pagkakatugma. Sinusubok ng mga mungkahi ang pinakamaliliit na indibidwal na konsesyon sa toleransiya o pagbabago ng switch na maaaring mag-alis ng isang uri, pagkatapos ay sinusuri sa Mga variant ng kalkulasyon. Gumagamit ang CP-SAT ng deterministic na limitasyon sa oras kung available; pinagkakaiba ng mga resulta ang nahanap, napatunayang imposible, at hindi natiyak sa loob ng limitasyon. Iniuulat ang mga diagnostic ng layunin, pinakamababang hangganan, at agwat ng Phase B kung available.",
+    "rule.group_blocking": "Ipinapaliwanag ng ulat na Pagharang sa mga grupo kung aling panuntunan ang pumipigil sa bawat pares ng mga grupo ng pagkakatugma na magbahagi ng sheet—halimbawa, limitasyon sa tinta, CMYK/Pantone, barnis, foil, o emboss—at kung maaaring alisin ng isang switch ang salungatan.",
+    "rule.type_cost": "Sinusubok ng pagsusuri ng gastos ng uri ang kabuuang bilang ng uri mula sa garantisadong pinakamababang hangganan hanggang dalawa sa itaas ng resulta. Para sa bawat kandidato, iniuulat nito ang mga netong sheet para sa pinakamahusay na plano, kasama ang paghahanda ng makina sa layunin, at ang sobra. Tinutukoy ng flag na Pareto ang mga hilerang hindi natatalo nang sabay-sabay sa bilang ng uri, sheet, at sobra. Pinagkakaiba ng katayuan ang napatunayang pinakamababa mula sa pinakamahusay na resultang nahanap sa loob ng limitasyon sa oras.",
+    "rule.layout_pool": "Kinokolekta sa isang pool ang mga posibleng layout na nahanap ng heuristic, eksaktong solver, cache, o pagbuo. Isang hiwalay na CP-SAT na modelo ang pumipili ng kombinasyon ng mga layout sa pool at mga dami ng print gamit ang parehong panuntunan sa toleransiya, pinagsasaluhang N, uri bawat bahagi, at paghahanda ng makina. Tinatanggap lamang ang resulta ng pool kapag napapabuti nito ang kasalukuyang plano; ipinapakita ang laki nito sa ulat na Reserba ng mga uri.",
+    "rule.lower_bound_sheet_types": "Ang garantisadong pinakamababang hangganan para sa isang grupo ng pagkakatugma ay ang pinakamalaki sa tatlo: ang pinakamalaking subset na magkakapares na hindi magkatugma, ang pinakamababang bilang ng uri na kailangan para magkasya ang lahat ng bahagi, at ang pinakamababang bilang ng uri na hinihingi ng mga limitasyon sa lane ng foil. Ipinapaliwanag ng ulat na Reserba ng mga uri kung aling limitasyon ang tumutukoy sa hangganan. Pagkatapos ay sinusubukan ng eksaktong modelo na patunayang imposible ang mas kaunting uri.",
+    "rule.reproducibility_cache": "Kapag naka-enable ang maaaring ulitin na mode, pareho ang resulta ng parehong input, mga setting, at bersyon ng solver sa iba't ibang computer; maaaring mas matagal ang mas mabagal na computer. Maaaring ihinto ng opsyonal na proteksyon sa aktwal na oras ang pagpapatakbo at itinatala ito sa Oras ng bawat yugto. Maaaring muling gamitin ng cache ng solusyon ang mga valid na layout mula sa mga naunang pagpapatakbo, kaya i-disable ito sa parehong computer kapag naghahambing ng mga resulta. Inilalathala lamang ang mga output file pagkatapos ng sariling pagsusuri; ang pagkansela ng pagpapatakbo ay nag-aalis lamang ng mga file ng pagpapatakbong iyon.",
+    "rule.layout_refinement": "Pagkatapos ng eksaktong paglutas at pagpili sa pool, inaayos ng lokal na pagpino ang karamihan ng mga layout at nilulutas muli ang mga bahagi sa mga napiling grupo ng dalawa o tatlong layout. Tinatanggap lamang nito ang pagbabago kapag bumuti ang buong layunin, at inuulit hanggang maabot ang limitasyon ng pagpino. Maaaring mapabuti ng pagpino ang plano ngunit hindi nito pinatutunayan ang pinakamababang bilang ng uri. Ipinapakita sa ulat na Reserba ng mga uri ang progreso at mga natamo.",
+    "rule.calculation_modes": "Itinatakda ng mga mode na Magaan, Katamtaman, at Mabigat ang mga limitasyon sa oras ng solver, mga CP-SAT worker, pagsisikap sa pagpino, mga alternatibo, at pagsubok sa pares ng switch; ang Manwal na mode ay iniiwan ang mga setting na ito sa user. Hindi nakadepende ang napiling mode sa bilang ng core ng computer. Sa maaaring ulitin na mode, pareho ang resulta ng parehong mode, bagaman maaaring mas matagal ang mas mabagal na computer. May rekomendasyon sa mode sa mga setting ng Solver at oras.",
+    "rule.conflicting_switches": "Dini-disable o binabalaan ng app ang mga setting na sumasalungat sa ibang pagpili. Halimbawa, kapag ipinagbawal ang paghahalo ng foil/karaniwan, hindi magiging available ang mga mode na nangangailangan ng karaniwang bahagi sa lane ng foil. Dini-disable ng limitasyong zero sa mga bahaging may toleransiya ang mga field ng toleransiya; dini-disable ng zero na toleransiya sa sobra at kulang ang limitasyong N; dini-disable ng hindi paghiling ng mga alternatibo ang alokasyon nila sa bilang ng sheet. Itinutuwid na may paunawa ang mga lumang sumasalungat na setting.",
+    "rule.alternative_layouts": "Para sa pinakamalalaking karapat-dapat na grupo, makakahanap ang solver ng karagdagang plano na pareho ang bilang ng uri, walang paglabag, at ang kabuuang sheet (kasama ang paghahanda ng makina) ay nasa loob ng naka-configure na porsiyento ng pangunahing plano. Naiiba ang bawat alternatibo sa kahit isang pares ng bahaging nagbabahagi ng sheet. Dumadaan ang mga alternatibo sa parehong independiyenteng pagsusuri ng pagiging posible gaya ng pangunahing plano.",
+    "rule.blockers": "Para sa mga grupong nasa itaas ng kanilang pinakamababang hangganan, sinusubok ng tagapayo ang bawat bahagi sa pamamagitan ng pag-alis ng pang-itaas na limitasyon nito sa toleransiya at ng pag-alis sa bahagi, gamit ang maiikling eksaktong paglutas. Iniuulat nito kung napatutunayan nito na posible ang pagbabawas ng isang uri, napatutunayang imposible, o hindi matiyak ang alinman sa loob ng limitasyon sa oras. Maaaring tukuyin ng CP-SAT ang isang core na hanay ng mga bahaging sanhi ng kawalan ng solusyon at iwasan ang mga di-kinakailangang pagsusuri. Naglilista ang hiwalay na ulat ng mga pagbabago sa panuntunan na maaaring mag-alis ng isang uri; hindi kailanman ipinapakitang imposible ang mga resultang hindi napatunayan.",
+    "rule.part_tolerance": "Itinatakda ng opsyonal na mga column na PartTolPlusPct at PartTolMinusPct ang toleransiya sa sobra at kulang ng indibidwal na bahagi bilang porsiyento (halimbawa, ang 15 ay 15%). Ginagamit ng mga walang lamang cell ang pandaigdigang toleransiya. Nalalapat din sa mga bahaging ito ang pinagsasaluhang limitasyon sa bilang ng mga bahaging gumagamit ng toleransiya.",
+    "rule.stage_timing": "Itinatala ng bawat pagpapatakbo ang lumipas na oras at oras ng CPU para sa pagbasa ng input, heuristic, eksaktong paglutas, tagapayo, pagsusuri ng gastos ng uri, mga alternatibo, pagsusuri ng mga hadlang, mga variant, Excel, PDF, at sariling pagsusuri. Kasama sa ulat ang mga tawag sa solver, pag-abot sa limitasyon sa oras, mga napatunayang optimum, deterministic na oras, at ang tinatayang gastos nitong partikular sa makina. Hindi nakaaapekto sa pagpaplano ang mga sukat ng oras. Minsan lamang kinakalkula at muling ginagamit ang magkakatumbas na maaaring ulitin na senaryo.",
+    "rule.selfcheck": "Pagkatapos magplano, independiyenteng bine-validate ng app ang workbook, mga iskema, at PDF. Sumasaklaw ang mga pagsusuri sa mga toleransiya at pinagsasaluhang N, dami at paghahanda ng makina, tinta at barnis ayon sa panig, foil at emboss, kapasidad ng sheet, mga grupo, reserba, dobleng layout, integridad ng input na file, mga resulta ng variant at tagapayo, limitasyon sa uri ng bahagi, at pagkakapare-pareho ng ulat. Lumalabas ang mga resulta sa sheet na Sariling pagsusuri; ang anumang bigong pagsusuri ay nagmamarka sa pangkalahatang katayuan bilang error.",
+    "rule.variants": "Inihahambing ng mga variant ng kalkulasyon ang pangunahing plano sa karaniwang mga setting, planong heuristic lamang, mga indibidwal na pagbabago ng parametro, mga kombinasyon ng switch, mga setting ng toleransiya, pinakamababang dami ng sheet, at mga napiling kombinasyon. Iniuulat nang walang muling kalkulasyon ang mga setting na hindi makaaapekto sa order. Makakahanap ang mga binary search ng pinakamaliit na N o toleransiya na nag-aalis ng mga paglabag o ng isang uri. Ipinapakita ng ulat ang mga pagbabago, pagkakaiba sa netong sheet, kung napatunayan ang pinakamababa, mga rekomendasyon, at kalidad ng Pareto; inilalagay ng tsart ang mga uri laban sa netong sheet. Maaaring tumakbo nang parallel ang mga senaryo, at maaaring ilapat sa app ang napiling variant.",
+    "rule.input_values": "Dapat natatangi ang mga pangalan ng bahagi; ang magkaparehong pangalan ay error sa input at dapat pagsamahin. Dapat buong numero ang mga dami na mas malaki o katumbas ng zero; nilalaktawan ang mga hilerang zero ang dami. Ang walang lamang cell at gitling ay nangangahulugang walang halaga. Hindi pinapayagan ang negatibong dami, toleransiya, at pinakamababang bilang ng sheet. Hindi pinapansin ang mga espasyo sa mga numerong gaya ng “10 000”. Hindi muling kinakalkula ang mga formula, pinananatili ng mga code ang mga zero sa unahan, at hindi kailanman binabago ang input na workbook; isinusulat ang mga resulta sa bagong file.",
+    "rule.app_settings_only": "Lahat ng setting sa pagpaplano ay kino-configure sa app at sine-save sa settings.json. Hindi kailangan ang sheet na Parameters sa input na workbook at hindi ito pinapansin na may paunawa. Kino-configure sa settings.json ang pangalan ng input na sheet, header row, at mga pangalan ng column. Kung walang sheet na Parts ang workbook at isang sheet lamang ang laman nito, gagamitin ang sheet na iyon. Gamitin ang command na template ng input para sa workbook na may mga sinusuportahang halaga at paliwanag.",
+    "rule.emboss_positions": "Ang Mga posisyon ng emboss die ay ang pinakamaraming posisyon ng bahaging ito sa isang uri ng sheet (ilan ang emboss die na mayroon). Kapareho ang format ng mga posisyon ng foil die: “10+10” = 20; ibinababa ang decimal; ang blangko o zero ay walang limitasyon. Para lamang sa mga bahaging may halaga sa Embossing. Sa bahaging may foil at emboss, ang mas maliit sa dalawang limitasyon ang ginagamit.",
+    "rule.emboss_die_purchase": "Kapag naka-off ang pagbili ng karagdagang emboss die (default), nililimitahan ng input na Mga posisyon ng emboss die kung ilang posisyon ng bahagi ang maaaring nasa isang uri ng sheet. Kapag naka-on, inaalis ang limitasyon; ipinapakita ng buod ng mga bahagi ang mga emboss die sa input at ang mga bibilhin (= pinakamaraming posisyon sa isang layout − mga emboss die sa input). Hindi inaalis ng pagbili ng emboss die ang limitasyon ng foil die, at gayundin ang kabaligtaran."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "oo",
+      "Teksto (binabasa rin bilang teksto ang mga numerong cell). Dapat natatangi; mahalaga ang laki ng titik at pinagsasama ang labis na espasyo.",
+      "Ang walang lamang pangalan sa hilerang may laman o ang magkaparehong pangalan ay ERROR; pagsamahin ang mga hilera para sa parehong bahagi."
+    ],
+    "RequiredQty": [
+      "oo",
+      "Buong numero >= 0: numerong cell, tekstong gaya ng \"10 000\", o \"5000,0\" na zero ang bahaging decimal. Nilalaktawan ng zero ang hilera.",
+      "Ang walang laman, tekstong hindi numero, decimal na dami, negatibong halaga, o formula na walang naka-cache na halaga ay ERROR."
+    ],
+    "Colors": [
+      "oo (maaaring walang laman)",
+      "Paghiwalayin ang mga tinta gamit ang tuldok-kuwit; tinatanggap ang kuwit na may babala. Ang CMYK ay Cyan, Magenta, Yellow, at Black. Gamitin ang \"+\" para paghiwalayin ang harap at likod. Limitado ang bawat panig sa naka-configure na maximum (hindi kailanman lalampas sa 7).",
+      "Ang paglampas sa limitasyon sa tinta ay ERROR. Tinatanggap na may babala ang kuwit sa halip na tuldok-kuwit at ang labis na plus."
+    ],
+    "Lacquer_VD": [
+      "oo (maaaring walang laman)",
+      "Water-based na barnis sa unang pasada. Gamitin ang \"+\" para paghiwalayin ang harap at likod.",
+      "Ang halagang walang keyword ng barnis ({keywords}) ay nagti-trigger ng babala dahil maaaring tala lamang ito."
+    ],
+    "Lacquer_VD2": [
+      "oo (maaaring walang laman)",
+      "Water-based na barnis sa ikalawang pasada. Gamitin ang \"+\" para paghiwalayin ang harap at likod. Magkahiwalay ang dalawang pasada.",
+      "Ang halagang walang keyword ng barnis ({keywords}) ay nagti-trigger ng babala dahil maaaring tala lamang ito."
+    ],
+    "Lacquer_UF": [
+      "oo (maaaring walang laman)",
+      "Pangalan ng UV na barnis; gamitin ang \"+\" para paghiwalayin ang harap at likod.",
+      "Parehong pagsusuri ng keyword ng barnis gaya ng sa water-based na barnis; kasama sa mga tinatanggap na keyword ang {keywords}."
+    ],
+    "Embossing": [
+      "oo (maaaring walang laman)",
+      "Pangalan ng emboss na die. Ang walang laman ay nangangahulugang walang emboss.",
+      "—"
+    ],
+    "FoilColor": [
+      "hindi (ang walang laman ay nangangahulugang walang foil)",
+      "Materyal ng foil lamang ang ilagay, halimbawa Pilak o Ginto. Pinapamantayan ang materyal gamit ang diksiyonaryo sa seksyon 5.",
+      "Tinatanggap na may babala bilang hiwalay na materyal ang mga hindi kilalang kulay o dagdag na salita."
+    ],
+    "FoilElement": [
+      "hindi",
+      "Pattern o elemento ng foil die, halimbawa \"__/__\" o \"Leaf\". Ang die ay ang materyal kasama ang pattern; ang walang lamang pattern ay nangangahulugang ang materyal lamang.",
+      "Ang elementong walang kulay ng foil ay ERROR. Nagti-trigger ng babala ang mga tala o petsa sa elemento."
+    ],
+    "FoilLegacy": [
+      "hindi",
+      "Lumang format na ginamit bago ang bersyon 3.7.0, na nasa iisang halaga ang materyal at elemento (halimbawa, \"Silver __/__\"). Tinatanggap pa rin, ngunit hindi ginagamit sa template na ito.",
+      "Ang pagpuno rito kasabay ng bagong mga column ng kulay o elemento ng foil sa iisang hilera ay ERROR."
+    ],
+    "Debossing": [
+      "hindi",
+      "Proseso ng deboss o pangalan ng die. Ang walang laman ay nangangahulugang wala.",
+      "—"
+    ],
+    "FoilMax": [
+      "hindi",
+      "Pinakamaraming posisyon para sa bahaging ito sa isang sheet. Buong numero, decimal na binabawasan pababa, o kabuuang gaya ng \"10+10\". Ang walang laman o zero ay walang limitasyon; nalalapat lamang sa mga bahaging may foil.",
+      "Ang di-wastong teksto o negatibong halaga ay ERROR. Hindi pinapansin, na may mensaheng impormasyon, ang halaga para sa bahaging walang foil."
+    ],
+    "Code": [
+      "hindi",
+      "Teksto; pinananatili ang mga zero sa unahan (halimbawa, \"00123456\"). Binabasa ang numerong cell ayon sa mga digit nito; tingnan ang seksyon 8 para sa mga paalala sa format ng numero.",
+      "—"
+    ],
+    "NewItem": [
+      "hindi",
+      "Teksto o numero. Ipinapakita sa tabi ng bahagi sa resulta.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "hindi",
+      "Toleransiya sa sobrang print na partikular sa bahagi, sa porsiyento. Ang walang laman ay gumagamit ng pandaigdigang toleransiya ng aplikasyon.",
+      "Ang mga negatibong halaga, tekstong hindi numero, o halagang lampas sa 999,999,999 ay ERROR."
+    ],
+    "PartTolMinusPct": [
+      "hindi",
+      "Toleransiya sa kulang na print na partikular sa bahagi, sa porsiyento. Ang walang laman ay gumagamit ng pandaigdigang toleransiya ng aplikasyon.",
+      "Kapareho ng toleransiya sa sobrang print."
+    ],
+    "EmbossMax": [
+      "hindi",
+      "Pinakamaraming posisyon ng bahaging ito sa isang sheet (ilan ang emboss die na mayroon). Integer, decimal na ibinababa, o kabuuan tulad ng \"10+10\". Ang blangko o zero ay walang limitasyon; para lamang sa mga bahaging may emboss.",
+      "Ang di-wastong teksto o negatibong halaga ay ERROR. Ang halaga sa bahaging walang emboss ay binabalewala kasama ng mensaheng pang-impormasyon."
+    ]
+  },
+  "template_values": {
+    "так": "oo",
+    "ні": "hindi",
+    "Рекомендовано": "Inirerekomenda",
+    "Приймається, інформаційне повідомлення": "Tinatanggap; mensaheng impormasyon",
+    "Приймається з попередженням": "Tinatanggap na may babala",
+    "Рядок пропускається": "Nilaktawan ang hilera",
+    "Конгрев CCR": "Emboss CCR",
+    "Конгрев A": "Emboss A",
+    "Конгрев B signature": "Emboss B lagda",
+    "Конгрев": "Emboss",
+    "Лак матовий": "Matte na barnis",
+    "ВД лак матовий": "Water-based na matte",
+    "ВД лак глянцевий": "Water-based na makintab",
+    "УФ лак глянцевий": "UV na makintab",
+    "Листок": "Dahon",
+    "Квітка": "Bulaklak",
+    "Логотип": "Logo",
+    "Низ Листок": "Ibabang dahon",
+    "Листок верх": "Itaas na dahon"
+  },
+  "variant_text": {
+    "без порушень": "walang paglabag",
+    "гірше за всіма показниками": "mas masama sa lahat ng sukatan",
+    "краще за всіма показниками": "mas mahusay sa lahat ng sukatan",
+    "найкращий (Парето)": "pinakamahusay (Pareto)",
+    "розкладка та сама": "parehong layout",
+    "є порушення допуску — без поступок не застосовувати": "mga paglabag sa toleransiya — huwag ilapat nang walang konsesyon",
+    "не є параметром програми": "hindi parametro ng aplikasyon",
+    "немає значень для застосування": "walang mga halagang ilalapat",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "itinatakda ang toleransiyang partikular sa bahagi sa mga input na column na PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "pangunahing plano",
+    "без змін": "walang pagbabago",
+    "допуск: ": "toleransiya: ",
+    "точно в кількість: ": "eksaktong dami: ",
+    "нові пари на аркуші: ": "mga bagong pares sa sheet: ",
+    "розділено пар: ": "mga nahating pares: ",
+    "гірший за №": "mas masama kaysa #",
+    "тип. за +": "mga layout para sa +",
+    " чистих аркушів (": " netong sheet (",
+    " аркушів на тип)": " sheet bawat layout)",
+    "та сама кількість типів, −": "parehong bilang ng layout, −",
+    "та сама кількість типів, +": "parehong bilang ng layout, +",
+    " чистих аркушів — гірше": " netong sheet — mas masama",
+    "тип. за −": "mga layout para sa −",
+    "−1 типу": "isang layout na mas kaunti",
+    "мінімальне N деталей з допуском без порушень": "pinakamaliit na N ng mga bahaging pinapayagang magkaroon ng toleransiya na walang paglabag",
+    "найменше достатнє N деталей з допуском": "pinakamaliit na sapat na N ng mga bahaging pinapayagang magkaroon ng toleransiya",
+    "мінімальний допуск угору": "pinakamababang toleransiya sa sobrang print",
+    "мінімальний допуск униз": "pinakamababang toleransiya sa kulang na print",
+    "Пошук:": "Paghahanap:",
+    "Закуповувати додаткові кліше конгреву": "Payagan ang pagbili ng karagdagang emboss die"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} posisyon",
+      "other": "{count} posisyon"
+    },
+    "column": {
+      "one": "{count} column",
+      "other": "{count} column"
+    },
+    "row": {
+      "one": "{count} hilera",
+      "other": "{count} hilera"
+    },
+    "flow": {
+      "one": "{count} lane ng foil",
+      "other": "{count} lane ng foil"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nSheet: {sheet}\nMga input na column: {columns}\n{description}",
+    "active_settings": "\nMga aktibong setting: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heuristic na paghahanap: variant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Eksaktong modelo: grupo {0}/{1} ({2} bahagi)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Tapos na: {0} layout, {1} netong sheet, katayuan: {2}, sariling pagsusuri: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "punô: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — kabaligtaran"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= default)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Oo"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Hindi"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "ERROR: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "ERROR {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Pinagsasaluhang N: grupo {0} — variant na “eksaktong dami”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Mga alternatibong layout: grupo {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Ano ang humahadlang sa pagpapabuti: grupo {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Gastos ng layout: grupo {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} layout"
+    ],
+    [
+      "{0} типи",
+      "{0} layout"
+    ],
+    [
+      "{0} типів",
+      "{0} layout"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Pagpino: hakbang {0} (mga layout {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Mga variant: {0}/{1} (mga proseso: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Mga variant: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Mga pares at paghahanap: {0}/{1} (mga proseso: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Mga pares at paghahanap: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Resulta: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Paraan: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Paghahambing: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Error: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Ulat: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Kinansela ng user. Inalis ang mga hindi kumpletong file: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Katayuan: {0} · sariling pagsusuri OK ({1}/{2}) · mga layout: {3} (pinakamababang hangganan {4}) · netong sheet: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Sariling pagsusuri: ERROR ({0}) — tingnan ang sheet na “Sariling pagsusuri”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Hindi pumasa ang resulta sa sariling pagsusuri: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Mga layout: {0} (pinakamababang hangganan {1}; napatunayang pinakamababa: {2}) · netong sheet: {3} · mga paglabag: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. #{1} {2} — {3} layout, {4} netong sheet"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Oras: {0} · mga tawag sa CP-SAT: {1}, naabot ang limitasyon sa oras: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Babala: {0} tawag sa solver ang itinigil ng aktwal na oras at hindi ng deterministic na limitasyon — maaaring magkaiba sa ibang PC ang bahaging ito ng resulta (sheet na “Oras ng bawat yugto”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC na panghalili (kung walang CP-SAT lamang): dagdagan ang limitasyon sa oras ng tagapayo."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Pagsusuri sa input na workbook: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Inilapat ang variant #{0} “{1}”: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "File: {0}. Pumili ng hilera at i-click ang “Ilapat ang napili”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Calculator ng layout • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Na-clear ang cache ng solver (mga file: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "napili: {0} (hindi aktibo: “Mga bahaging nasa stock” = Hindi)"
+    ],
+    [
+      "вибрано: {0}",
+      "napili: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Template ng input: error — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "May error ang mga parametro: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Hindi nahanap ang file: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "File ng mga setting: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "Sira ang settings.json ({0}) — inilapat ang mga default na setting. Hindi binago ang file."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "Sira ang user_settings.json ({0}) — inilapat ang mga default na setting."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "May error ang aking mga setting (user_settings.json): {0} — inilapat ang mga default."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, default {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Mula {0} hanggang {1} segundo. Default {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Itinakda ng mode na “{0}” ({1}). Para baguhin ito, piliin ang mode na “Manwal”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Mga CPU core: {0} — inirerekomenda: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "hanggang humigit-kumulang {0} {1} bawat grupo ng bahagi + pagpino {2}; mga variant — hanggang humigit-kumulang {3} bawat grupo sa bawat senaryo"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Konstante ng makina (settings.json → machine lamang): pinakamaraming lane ng foil (insert) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: ang “{1}” ay hindi posible sa kasalukuyang mga setting — napili ang “{2}”."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Pinadilim na “{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Hindi aktibong “{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Nasa CHANGELOG.md ang buong talaan ng mga pagbabago."
+    ],
+    [
+      "версія {0}",
+      "bersyon {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Template ng input: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Gabay sa mga kondisyon: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Mga halimbawang hilera: {0}; mga mensahe ng calculator para sa template: mga error {1}, mga babala {2} (sinadya — tingnan ang sheet na “Gabay sa mga hilera”)."
+    ],
+    [
+      "Папка: {0}",
+      "Folder: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (wala sa input na workbook)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Hindi napunan: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Eksaktong modelo (OR-Tools CP-SAT) ayon sa grupo (heuristic: {0} → {1} layout)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Eksaktong modelo ({0}) ayon sa grupo (heuristic: {1} → {2} layout)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristic (panghalili lamang)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: hindi nai-load ang highspy: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Mga layout bago/pagkatapos: {0} → {1}; labas sa toleransiya: {2}; lampas sa N na may toleransiya: {3}; netong sheet: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "WB pasada 1: {0}; WB pasada 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "harap — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "likod — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: {0} pang bahaging may toleransiya kaysa sa pinapayagan — dagdagan ang “{1}” o payagan ang mga halo"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "Ipinamahagi ang pinagsasaluhang N sa mga grupo (kulang para sa lahat): grupo — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "naabot ang pinakamababang hangganan ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Para makuha ang {0} sa halip na {1}: Opsyon A — sobra lamang: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Opsyon B — kulang lamang: {0}. Toleransiyang partikular sa bahagi — mga column na PartTolPlusPct / PartTolMinusPct, o ang mode na “pinakamababang layout”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Opsyon B — kulang lamang: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "imposible kahit may konsesyon hanggang {0} % ng dami (napatunayan)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "imposible kahit may konsesyon hanggang {0} % ng dami (hindi natiyak sa loob ng limitasyon sa oras)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = Pinapayagan: +{1} pares sa grupo, +{2} pares sa ibang mga grupo (tingnan ang “Mga variant ng kalkulasyon” at “Pagharang sa mga grupo”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Imposible ang mas mababa sa {0}: ganoon karaming bahagi ng grupo ang magkakapares na hindi magkatugma (tinta, barnis, foil, emboss)."
+    ],
+    [
+      "зворот: {0}",
+      "likod: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "Kabuuang tinta {0} > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Inalis ng switch: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr.{0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "na may parehong bilang ng layout, walang paglabag, at hindi hihigit sa +{0} % na sheet — hindi nahanap sa loob ng limitasyon sa oras ng tagapayo; hindi isinasaalang-alang ang mga grupong may paglabag sa toleransiya o bahagyang sheet"
+    ],
+    [
+      "так: −{0} тип",
+      "oo: −{0} layout"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} layout, netong sheet {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Sa loob ng toleransiya, ngunit higit sa {0} bahagi: na-print {1}, pinapayagan {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Sa loob ng toleransiya, ngunit higit sa {0} bahagi"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Nasa loob ng toleransiya ang dami, ngunit mas maraming bahagi kaysa sa pinapayagan ang naiiba sa inorder na dami ({0}) — dagdagan ang N o payagan ang mga halo"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Inilagay ang foil sa lumang format na “Foil” (kulay at elemento sa iisang pangalan; mga hilera: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Walang mga pamantayan sa paghahanda ng makina para sa {0} tinta — ginamit ang grupong may {1} tinta"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: na-print {1}, pinapayagan {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Mga bahagi: {0}, dami: {1} piraso, magkatugmang grupo: {2}, mga layout na hindi bababa sa: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Mga error: {0}, mga babala: {1}. Maaaring kalkulahin ang workbook."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Mga error: {0}, mga babala: {1}. Itama ang mga error sa input na workbook bago kalkulahin."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Mga elemento ng hot foil stamping” = “{0}”: naglalaman ng tala / petsa na “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Mga posisyon ng foil die” = {0} → 0 pagkatapos ibaba — walang limitasyon"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Mga posisyon ng foil die” = {0}, ngunit walang tinukoy na foil — hindi pinapansin ang numero at hindi nito nililimitahan ang paglalagay"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Kulay ng foil” = “{0}”: hindi nakilala ang kulay"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Kulay ng foil” = “{0}”: mukhang “{1}”, ngunit may mga dagdag na salita na “{2}” — tinatanggap bilang hiwalay na materyal (rolyo ng foil) na “{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Kulay ng foil” = “{0}”: mukhang “{1}”, ngunit may mga dagdag na salita na “{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Higit sa isang “+” sa mga tinta / barnis (mga hilera: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Mga elemento ng hot foil stamping: pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Kulay ng foil (ayon sa file): pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Emboss: pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Pinagsama ang magkaparehong tinta na magkaiba ang baybay: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: pinagsama ang magkaparehong pangalan na magkaiba ang baybay: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Kulay lamang ang itira sa column; ang pattern / die ay ilagay sa “Mga elemento ng hot foil stamping”. Kung hindi, magiging hiwalay na materyal ito na “{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: ang “{1}” ay hindi mukhang pangalan ng barnis"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Mga tinta na pinaghihiwalay ng kuwit — binabasa bilang magkakahiwalay na tinta (mga hilera: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Foil na “{0}”: hindi nakilala ang materyal — tinatanggap bilang hiwalay na materyal na “{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Foil na “{0}”: naglalaman ang pangalan ng tala / petsa na “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Hindi nahanap ang input na workbook: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "mga layout {0}, netong sheet {1}, sobra {2} piraso"
+    ],
+    [
+      "гірший за №{0}",
+      "mas masama kaysa #{0}"
+    ],
+    [
+      "допуск: {0}",
+      "toleransiya: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "eksaktong dami: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "mga bagong pares sa sheet: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "mga nahating pares: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} layout kapalit ng +{1} netong sheet ({2} sheet bawat layout)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} layout kapalit ng −{1} netong sheet"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "parehong bilang ng layout, −{0} netong sheet"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "parehong bilang ng layout, +{0} netong sheet — mas masama"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ pinakakapaki-pakinabang na pagbabawas ng layout: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Emboss sa sheet: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Mga elemento ng foil sa isang lane: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Deboss sa sheet: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Toleransiya sa sobra {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Toleransiya sa kulang {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Pinakamababang sheet bawat layout {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Toleransiya para sa {0} bahagi"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Isang bahagi sa hindi hihigit sa {0} layout"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Pinapayagan ang halo ng CMYK at Pantone + toleransiya sa sobra {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Pinapayagan ang halo ng CMYK at Pantone + toleransiya para sa {0} bahagi"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Pares: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Paghahanap: pinakamababang toleransiya sa sobra {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Paghahanap: pinakamababang toleransiya sa kulang {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (kasalukuyang {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "mga halagang sinuri: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "katayuan: hindi natiyak — hindi nahanap sa loob ng {0} sa maikling limitasyon sa oras"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Payo sa grupo {0}, opsyon {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "#{0} sobra ng {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "#{0} kulang ng {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Hindi mga setting ng programa: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "bahagya: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "pinakamababa {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "input {0}, buod {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Nasa loob ng toleransiya ang bawat bahagi (+{0} % / −{1} %, mga toleransiyang partikular sa bahagi)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Nasa loob ng toleransiya ang bawat bahagi (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Mga tinta sa bawat panig ≤ {0} at “Bilang ng tinta” = ang panig na mas marami"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Iskema: isang materyal ng foil bawat lane{0}; limitasyon ng lane ng foil"
+    ],
+    [
+      "статус {0}",
+      "katayuan {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "mga grupo {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplicate"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Mga bahaging may dami na ≠ inorder ≤ N ({0}); ang “Sa loob ng toleransiya” sa “Buod ng mga bahagi” = independiyenteng bilang"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "may toleransiya: {0}, pinapayagan: {1}, “Sa loob ng toleransiya”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "mga pahina {0}, mga layout {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "mga payong nasuri: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "grid {0} col., alamat mula sa {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Mga panuntunan”: heometriya ng sheet = mga parametro ng pagpapatakbo ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Bawat bahagi sa hindi hihigit sa “Pinakamaraming uri ng layout bawat bahagi” ({0}) layout; mga column ng “Buod ng mga bahagi” = independiyenteng bilang"
+    ],
+    [
+      "найбільше: {0}",
+      "pinakamarami: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "maiikling elemento: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Grupo {0} ({1} bahagi)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Grupo {0} ({1} bahagi) — “eksaktong dami” (pinagsasaluhang N)"
+    ],
+    [
+      "типів: {0}",
+      "mga layout: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "mga tinanggap na hakbang: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "grupo {0}: core ng kawalan ng solusyon, mga kalkulasyon {1}, sa core {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "grupo {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "mga proseso: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "mga senaryong muling kinalkula: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "magkapareho ayon sa mga parametro (kinuha ang resulta mula sa una): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "kabuuang oras ng mga worker na proseso {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "“Mga posisyon ng emboss die” = {0} → 0 matapos ibaba — walang limitasyon"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "“Mga posisyon ng emboss die” = {0}, pero walang tinukoy na emboss — binabalewala ang numero at hindi nito nililimitahan ang paglalagay"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Walang kailangang gawin; kung may emboss ang bahagi, punan ang “{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "“Payagan ang pagbili ng karagdagang emboss die” = {0}: hindi ginagamit ang limitasyong “Mga posisyon ng emboss die”"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Hanggang {0} posisyon lamang ang maaaring sakupin ng bahagi sa sheet (“Mga posisyon ng emboss die”), at walang katugmang bahagi para punan ang natitirang {1} posisyon: i-on ang “Payagan ang pagbili ng karagdagang emboss die”, baguhin ang “Emboss sa isang sheet”, o taasan ang halaga sa column"
+    ]
+  ]
+}

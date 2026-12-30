@@ -1,0 +1,267 @@
+!name=Kiswahili
+!fallback=en
+!lacquer_keywords=vanishi,ng’aa,ng'aa,isiyong,maji,uv,lulu,glita,umbile,mchanga,metali,kianzio
+001 Aina za karatasi
+002 Michoro
+003 Jedwali la usambazaji
+004 Muhtasari wa sehemu
+005 Ukaguzi
+006 Ukaguzi wa ndani
+007 Njia mbadala za hesabu
+008 Matatizo
+009 Sehemu
+010 Kanuni
+011 Akiba ya aina
+012 Kuzuia vikundi
+013 Gharama ya aina
+014 Mipangilio mbadala
+015 Vikwazo
+016 Muda wa kila hatua
+017 Chati ya njia mbadala
+018 Sehemu
+019 Idadi inayohitajika
+020 Rangi za upande wa mbele
+021 Vanishi ya maji, mzunguko wa 1
+022 Vanishi ya maji, mzunguko wa 2
+023 Vanishi ya UV upande wa mbele
+024 Foili
+025 Embossing
+026 Debossing
+027 Nafasi za kalibu ya foili
+028 Msimbo
+029 Nambari mpya ya bidhaa
+030 Rangi ya foili
+031 Vipengele vya kugonga foili
+032 Ustahimilivu wa ziada wa sehemu, %
+033 Ustahimilivu wa upungufu wa sehemu, %
+034 Na.
+035 Iliyoagizwa, vipande
+036 Iliyochapishwa, vipande
+037 Hali
+038 Sehemu kwenye karatasi (na. jina:nafasi)
+039 Karatasi halisi
+040 Ndiyo
+041 Hapana
+042 Inaruhusiwa
+043 Imekatazwa
+044 Karatasi sawa tu
+045 Kipengele kimoja bila embossing
+046 Mchanganyiko wowote
+047 Pamoja na sehemu zisizo na debossing
+048 Kipengele kimoja tu kwa kila njia
+049 Kipengele kimoja na sehemu zisizo na foili
+050 Vipengele tofauti vya foili bila sehemu za kawaida
+051 Vipengele tofauti vya foili na sehemu za kawaida
+052 Nyepesi
+053 Wastani
+054 Nzito
+055 Mwongozo
+056 Ingizo na viwango
+057 Heuristiki
+058 Modeli kamili kwa vikundi
+059 Mshauri wa kupunguza aina
+060 Gharama ya aina ya mpangilio
+061 Matokeo ya Excel
+062 Michoro ya PDF
+063 Foili:
+064 Emb.:
+065 Deb.:
+066 VM 1:
+067 VM 2:
+068 UV:
+069 NYUMA:
+070 NYUMA VM 1:
+071 NYUMA VM 2:
+072 NYUMA UV:
+073 PMS:
+074 Hologramu
+075 Dhahabu ya waridi
+076 Fedha
+077 Dhahabu
+078 Shaba nyekundu
+079 Shaba
+080 Nyeupe
+081 Nyeusi
+082 Zambarau iliyokolea
+083 Nyekundu
+084 Raspberi
+085 Waridi
+086 Machungwa
+087 Njano
+088 Kaharabu
+089 Kijani
+090 Samawati-kijani
+091 Samawati hafifu
+092 Samawati
+093 Zambarau
+094 Kijivu
+095 Kahawia
+096 Beige
+097 Lulu
+098 Angavu
+099 Rangi isiyotambulika
+100 Karatasi
+101 Aina ya karatasi
+102 Mpangilio
+103 Nafasi
+104 Malighafi ya foili
+105 Kalibu ya foili
+106 Njia ya foili
+107 Vanishi ya maji
+108 Vanishi ya UV
+109 Upande wa nyuma
+110 Maandalizi ya mashine
+111 Sehemu za akiba
+112 Pantone
+113 Jiometri ya karatasi
+114 Mbele na nyuma
+115 Idadi na majina ya rangi
+116 Mchanganyiko wa CMYK na Pantone kwenye karatasi moja
+117 Vanishi ya UV iliyochanganywa na sehemu zisizo na UV
+118 Foili na sehemu zisizo na foili kwenye karatasi moja
+119 Malighafi tofauti za foili kwenye karatasi moja
+120 Vipengele vya foili katika njia moja
+121 Embossing kwenye karatasi
+122 Debossing kwenye karatasi
+123 Karatasi ya mabaki ya sehemu
+124 Ustahimilivu wa idadi ya uchapishaji
+125 Viwango vya maandalizi ya mashine
+126 Nafasi za foili kwa kila sehemu kwenye karatasi
+127 Ununuzi wa kalibu za foili
+128 Njia za foili (kikomo cha mashine)
+129 Idadi ya karatasi (kiotomatiki)
+130 Idadi ya juu ya aina za mpangilio kwa kila sehemu
+131 Mpangilio wa uboreshaji na vitatuzi
+132 Vikomo vya muda vya kitatuzi
+133 Akiba ya aina na mshauri
+134 Gharama ya mpangilio
+135 Hazina ya mipangilio
+136 Kikomo cha chini cha aina za mpangilio
+137 Uwezo wa kurudiwa na akiba ya muda
+138 Kuboresha mipangilio miwili au mitatu
+139 Hali za hesabu
+140 Swichi zinazokinzana
+141 Kinachozuia uboreshaji
+142 Ustahimilivu mahususi wa sehemu
+143 Idadi, vanishi na thamani tupu
+144 Vigezo vinavyowekwa kwenye programu pekee
+145 Lugha
+146 Mandhari
+147 Kipimo cha kiolesura
+148 Michoro ya karatasi
+149 nafasi tupu
+150 Foili: kugonga foili kwa joto; Emb.: embossing; Deb.: debossing; VM 1 / VM 2: vanishi za maji kwa kila mzunguko; UV: vanishi ya UV; NYUMA: upande wa nyuma; PMS: rangi za Pantone. Nafasi hazibadiliki katika uchapishaji wote.
+151 rangi isiyotambulika
+152 bila foili
+153 Nyuma
+154 Mbele
+155 bila wino
+156 ulishaji kwa safu wima ↓
+157 ulishaji kwa safu mlalo →
+158 karatasi halisi
+159 SEHEMU
+160 nafasi tupu
+161 wino
+162 Nafasi
+163 Foili (rangi)
+164 Embossing / Debossing
+165 Vanishi ya maji, mzunguko wa 1 (mbele)
+166 Vanishi ya maji, mzunguko wa 2 (mbele)
+167 Vanishi ya UV (mbele)
+168 CMYK
+169 Nyuma: wino; VM 1; VM 2; UV
+170 Karatasi:
+171 Safu wima za ingizo:
+172 Mipangilio inayotumika:
+173 Angalia masasisho
+174 Mfumo
+175 Giza
+176 Hesabu
+177 Vigezo
+178 Mapya
+179 Kikokotoo cha kupanga uchapishaji
+180 Toleo
+181 Kitabu cha kazi cha ingizo
+182 Faili ya viwango vya maandalizi ya mashine
+183 Folda ya matokeo
+184 Vinjari
+185 Tengeneza mpango wa uchapishaji
+186 Ghairi hesabu
+187 Inasimamisha…
+188 Muhtasari wa hesabu ya mwisho
+189 Kagua kitabu cha kazi cha ingizo
+190 Tumia mbadala…
+191 Linganisha matokeo…
+192 Kiolezo cha faili ya ingizo…
+193 Kanuni za uchakataji
+194 Fungua matokeo
+195 Fungua PDF ya michoro
+196 Fungua folda ya matokeo
+197 Fungua kumbukumbu
+198 Faili ya mipangilio
+199 Kumbukumbu
+200 Wino na vanishi
+201 Foili na embossing
+202 Idadi, ustahimilivu, maandalizi ya mashine
+203 Kitatuzi na muda
+204 Hali ya hesabu
+205 Makadirio
+206 Ghairi
+207 Kumbuka mipangilio yangu
+208 Rejesha mipangilio chaguomsingi
+209 Futa akiba ya kitatuzi
+210 Funga
+211 Tumia vilivyochaguliwa
+212 Hali dhahania
+213 Mipangilio
+214 Ukiukaji
+215 Alama
+216 Kiwango
+217 Safu mlalo
+218 Ujumbe
+219 Hatua
+220 Njia kwa kila karatasi (upande mrefu)
+221 Sehemu kwa kila njia (upande mfupi)
+222 Karatasi halisi za chini kabisa kwa kila aina ya mpangilio
+223 Changanya CMYK na Pantone kwenye karatasi moja
+224 Changanya sehemu zenye na zisizo na vanishi ya UV
+225 Debossing kwenye karatasi moja
+226 Embossing kwenye karatasi moja
+227 Ustahimilivu wa ziada, %
+228 Ustahimilivu wa upungufu, %
+229 Tumia ustahimilivu kwa sehemu zisizozidi N
+230 Tumia viwango vya maandalizi ya mashine
+231 Ruhusu ununuzi wa kalibu za ziada za foili
+232 Karatasi ya mabaki ya sehemu (nafasi tupu)
+233 Sehemu za akiba: bila kikomo cha ustahimilivu wa ziada
+234 Sehemu za akiba (orodha)
+235 Akiba ya kitatuzi
+236 Inaweza kuchanganywa na sehemu zisizo na debossing
+237 Kipengele kimoja cha foili kwa kila njia
+238 Kipengele kimoja cha foili na sehemu zisizo na foili
+239 Vipengele tofauti vya foili na sehemu zisizo na foili
+240 Inasoma na kukagua data
+241 Ukaguzi wa ndani wa matokeo
+242 Imeghairiwa na mtumiaji.
+243 Hesabu imeghairiwa
+244 Inasimamisha hesabu…
+245 Kuna ukiukaji
+246 HITILAFU
+247 Hitilafu
+248 Onyo
+249 Utafutaji wa heuristiki: njia mbadala {0}/{1}
+250 Modeli kamili: kikundi {0}/{1} (sehemu {2})
+251 Imekamilika: mipangilio {0}, karatasi halisi {1}, hali: {2}, ukaguzi wa ndani: {3}
+252 hakuna
+253 Ukingo wa samawati
+254 endelevu
+255 uliokatika
+256 maradufu
+257 nyuma pekee
+258 pande zote mbili
+259 nafasi hazibadiliki katika uchapishaji wote
+260 ujazo: {0}
+@position one={count} nafasi | other={count} nafasi
+@column one={count} safu wima | other={count} safu wima
+@row one={count} safu mlalo | other={count} safu mlalo
+@flow one={count} njia ya foili | other={count} njia za foili

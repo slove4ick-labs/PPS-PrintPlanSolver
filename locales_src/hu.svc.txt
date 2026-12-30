@@ -1,0 +1,389 @@
+263 Nyomtatástervező kalkulátor\n3.8.0 verzió
+276 Aktuális eredmény
+277 Fő eredmény
+278 Változatok: párhuzamos folyamatok (0 = automatikus)
+279 Változatok: kapcsolópárok legnagyobb száma
+280 Alternatív elrendezések csoportonként
+281 Alternatívák: legfeljebb további ívek, %
+282 Számítási változatok: időkorlát csoportonként, mp
+283 „Mi akadályozza?”: időkorlát ellenőrzésenként, mp
+284 Elrendezéskészlet és fő kiválasztási modell
+285 „Mi akadályozza?” elemzés
+286 Processzormagok: 
+288 1 és 7 között
+289 Az időértékeket másodpercben adja meg
+290 Például
+297 Nem érhető el
+298 A sáv egy oszlop
+305 A fájl nem található: 
+313 settings.json mentése
+315 A számológép beolvasta
+322 Az alternatíva beállításainak alkalmazása
+323 Fájl: 
+327 Két fájl jött létre:\n
+328 \nMappa: 
+332 az aktuális beállításokkal nem lehetséges — 
+333 kiválasztva: 
+335 legfeljebb kb. 
+336 alkatrészcsoportonként + finomítás 
+337 ; változatok — legfeljebb kb. 
+338 csoportonként minden forgatókönyvben
+339 Elrendezéstípusok: 
+340  (alsó korlát 
+341 ; igazolt minimum: 
+342 ) · nettó ívek: 
+343  · szabálysértések: 
+344  elrendezés, 
+348  mp (
+350  · CP-SAT-hívások: 
+351 , időkorlát elérve: 
+353 Nem találtunk problémát
+354 Nem található
+358 NEM TELJES
+367 Ívsémák: az alkatrészek pozíciói a teljes példányszám alatt változatlanok maradnak. #sz. = az alkatrész száma (jelmagyarázat jobbra).
+368 Fól.: — forró fóliázás (kitöltés — a fólia színe, magyarázat minden ív fejlécében és a jelmagyarázatban; fehér — fólia nélkül, lila — fel nem ismert szín). Domb.: — dombornyomás (klisé). VL 1: / VL 2: — előoldali vizes lakk 1. / 2. menet. UV: — előoldali UV-lakk. Kék keret: folytonos — UV az előoldalon, szaggatott — UV csak a hátoldalon, dupla — UV mindkét oldalon. CMYK: — az alkatrész CMYK festékei (hiányzó betű — nincs festék). P: — Pantone. HÁTOLDAL: — hátoldali festékek; HÁTOLDAL VL 1: / HÁTOLDAL VL 2: / HÁTOLDAL UV: — hátoldali lakkok. Mindkét oldal lakkjai az ív fejlécében is megjelennek.
+369 A program verziója
+370 Az elrendezéstípusok száma
+371 Számítási módszer
+372 Elérhető megoldók
+373 Nem elérhető megoldók
+374 Processzormagok
+375 Reprodukálható eredmény (determinisztikus mód)
+376 CP-SAT munkaszálak
+377 Gyorsítótárból indított csoportok
+378 A megoldók verziói
+379 Gépek közötti összehasonlítás
+380 Elrendezések a készletben (minden csoport)
+381 Összeférhető alkatrészcsoportok
+382 Az elrendezéstípusok garantált alsó korlátja
+383 Eltérés az alsó korláttól, típusok
+384 A típusok globális minimuma igazolva
+385 A heurisztika típusainak száma
+386 A szabálysértések száma
+387 A megrendeltől eltérő példányszámú alkatrészek (tűrésen belül)
+388 Az eltérhető alkatrészek legnagyobb száma (N)
+389 Egy alkatrész legnagyobb elrendezésszáma (tényleges)
+390 Raktárba kerülő többletű alkatrészek
+391 Többlet raktárba, db
+392 Részleges elrendezések (üres pozíciók)
+393 Üres pozíciók összesen
+394 Megvásárlandó fóliaklisék összesen
+395 Többlet összesen, db
+396 Hiány összesen, db
+397 A mennyiségek újraelosztása az összevonás után
+398 Feldolgozott alkatrészek
+399 A bemeneti munkafüzet ellenőrző összege (SHA-256)
+400 A számítás ideje, mp
+401 Tájolás
+402 Code:pozíciók
+403 New Item number:pozíciók
+404 Festékek száma
+406 Lakkok
+407 Vizes lakk, 1. menet: alkatrészek
+408 Vizes lakk, 2. menet: alkatrészek
+409 UV-lakk: pozíciók
+410 UV-lakk: típusok
+411 UV-lakk: alkatrészek
+412 Fólia: pozíciók
+413 Fólia: anyagok
+414 Fólia: típusok
+415 Fólia: alkatrészek
+416 Fóliasávok
+417 Dombornyomás: pozíciók
+418 Dombornyomás: típusok
+419 Dombornyomás: alkatrészek
+420 Hátoldal: pozíciók
+421 Hátoldal: alkatrészek
+422 Mélynyomás: pozíciók
+423 Mélynyomás: alkatrészek
+425 Minimum a tűrésen belül, db
+426 Maximum a tűrésen belül, db
+427 Különbség, db
+428 Különbség, %
+429 Az alkatrész tűrése, %
+430 Az alkatrészt tartalmazó elrendezések
+431 Elrendezéseken
+432 Fóliaklisék (bemenet)
+433 Legnagyobb pozíciószám egy elrendezésen
+434 Megvásárlandó klisék
+435 Csoport
+436 Példányszám, db
+437 Alkatrészek (sz.)
+438 Elrendezések (heurisztika)
+439 Elrendezések (eredmény)
+440 Alsó korlát (garantált)
+441 A csoport minimuma (pontos modell)
+442 Igazolt minimum
+443 Tartalék az alsó korlát fölött, elrendezések
+444 Az alsó korlát magyarázata
+445 Elrendezések a készletben
+446 A számítás állapota
+447 Mi szüntethetne meg egy elrendezést (tanácsadó)
+448 CP-SAT B fázis: cél
+449 CP-SAT B fázis: alsó korlát
+450 CP-SAT B fázis: hézag
+451 A csoport
+452 B csoport
+453 A alkatrészek
+454 B alkatrészek
+455 Alkatrészpárok
+456 Blokkoló tényező (pár: szabály)
+457 A blokkolást megszüntethető kapcsolók
+458 Következtetés
+459 Többlet, db
+460 Eltérés a fő eredménytől, ívek
+461 Ívek eltávolított elrendezésenként
+462 Elrendezések csoportonként
+463 Pareto (a talált megoldások között)
+464 Állapot (v3.3.0)
+465 Alternatíva
+466 Összehasonlítás a fő eredménnyel
+467 Elrendezések a csoportban
+468 Alkatrész / szabály
+469 Nincs többlettűrési korlát (raktár)
+470 Enélkül az alkatrész nélkül
+471 Ok / javasolt változtatás
+472 Mutató
+473 Érték
+474 Szabály
+476 Leírás
+477 A futtatás paraméterei (belső kulcsok)
+478 Lépés
+479 Kezdés, mp
+480 Időtartam, mp
+481 Processzoridő, mp
+482 Processzor / időtartam
+483 CP-SAT-hívások
+484 PuLP-hívások (HiGHS / CBC)
+485 Időkorlát elérve
+486 Optimum igazolva
+487 CP-SAT: determinisztikus idő
+488 CP-SAT: valós idő, mp
+489 Másodperc determinisztikus időegységenként
+490 A valós idejű védelem működésbe lépett
+491 Darabszám
+492 Megjegyzés
+493 Módosítva
+495 Eltérés a fő eredménytől
+496 Mi változott
+497 Elrendezéstípusok ↔ nettó ívek (zöld = legjobb, Pareto)
+498 Legjobb (Pareto)
+499 Egyéb
+500 Elrendezéstípusok ↔ nettó ívek
+501 „Akadályok” lap
+502 Raktár
+503 Tűrésen belül
+504 Tűrésen túli hiány
+505 Tűrésen túli többlet
+506 Nem lett elhelyezve (lásd „Problémák”)
+507 korlátlan
+508 Nincsenek gépbeállítási normák ennyi festékre: 
+509  festék; használt csoport: 
+511  (egyéni)
+512  · raktár: korlátlan többlet
+515  · RÉSZLEGES: üres pozíciók 
+516 , adagolás oszlopok mentén ↓
+517 , adagolás sorok mentén →
+518 a pozíciók a teljes példányszám alatt változatlanok maradnak
+519 Szabály:
+836  (különböző elemek és fólia nélküli alkatrészek engedélyezettek)
+837  (különböző elemek, fólia nélküli alkatrészek nélkül)
+838  és egy fóliaelem (fólia nélküli alkatrészek engedélyezettek)
+839  és egy fóliaelem fólia nélküli alkatrészek nélkül
+841 1 A bemenet és a normák beolvasása
+842 10 Excel-eredmény
+843 11 PDF-sémák
+844 12 Önellenőrzés V01–V54
+845 2 Heurisztika
+846 3 Pontos modell csoportonként
+847 4 Tanácsadó „mi szüntet meg egy elrendezést”
+848 5 Csoportok blokkolása
+849 6 Az elrendezés költsége
+850 7 Alternatív elrendezések
+851 8 Mi akadályozza a javítást
+852 9 Számítási változatok
+853 CMYK és Pantone
+854 CP-SAT: először a legkevesebb elrendezés, utána az ívek
+855 Mélynyomás és anélkül
+856 OR-Tools CP-SAT: a minimum globálisan igazolva
+857 A PDF-sémák léteznek, oldalak = elrendezések
+858 „Alternatív elrendezések” (teljes ellenőrzés v3.3.0): minden elrendezés teljes; festékek, lakkok, CMYK/Pantone, dombornyomás, mélynyomás, összeférhetőség, klisék, fóliasávok; alkatrészenkénti elrendezéskorlát; a csoport minden alkatrésze lefedve; tűrés és közös N; a gépbeállítással együtt számolt ívek legfeljebb +% a fő eredményhez képest
+859 „Megvásárlandó klisék” = legnagyobb pozíciószám egy elrendezésen − a bemenet klisei; vásárlás nélkül — 0
+860 „Fóliaklisé pozíciók”: az alkatrész pozíciói az elrendezésen nem haladják meg
+861 A „Típustartalék” jelen van
+862 „Típustartalék”: az elrendezések összege = eredmény; korlát ≤ elrendezések; a korlátok összege = „Ellenőrzés”; csoportok = független számlálás
+863 „Ívtípusok”: Code és New Item number — ugyanazok az alkatrészek, sorrend és pozíciók, mint az „Alkatrészek az íven” lapon; mindegyik új sorban
+864 „Ívtípusok”: mindkét vizes lakk menet / UV-lakk / fólia / dombornyomás — pozíciók az íven; „Lakkok” — oldalanként; „…: alkatrészek” — az egyes alkatrészek „#sz.:pozíciók” adata
+865 „Típusköltség”: „Pareto = igen” csak a nem dominált soroknál; a fő eredmény sora = az eredmény
+866 Alkatrészspecifikus tűrések: „Az alkatrész tűrése, %” = bemeneti értékek
+867 Info
+868 Tájékoztatás — nincs teendő
+869 Tájékoztatás — a kis- és nagybetű, a felesleges szóközök és a cirill/latin hasonmás betűk nem teszik mássá a lakkot vagy a fóliát
+870 Tájékoztatás: 0 vagy üres = az alkatrész pozícióinak száma az íven nem korlátozott
+871 Tájékoztatás: a 3.6.7-hez hasonlóan számolva. Ajánlott a „Fólia színe” és a „Forró fóliázás elemei” oszlop (átalakítás: tools/convert_foil_columns.py)
+872 Tájékoztatás; adja meg a példányszámot, ha az alkatrészre szükség van
+873 Nem találtunk más elrendezést
+876 Gépbeállítási normák nélkül
+877 Pontos modell nélkül (csak heurisztika)
+878 Vizes lakk, 1. menet (hátoldal)
+879 2. menetű vizes lakk és anélkül
+880 Vizes lakk, 2. menet (hátoldal)
+881 Változatok: „Nettó ívek különbsége” = nettó − a fő eredmény nettója; „legjobb (Pareto)” = nem dominált; a következtetés a nettó ívek alapján
+882 Változatok: az „alapértelmezett beállítások” ugyanazzal a módszerrel számolva, mint a fő eredmény
+883 Változatok: az alapértelmezett sor módszere
+884 Változatok: az első sor = a fő eredmény
+885 Változatok: a nettó ívek különbsége, Pareto, következtetés
+886 Nem találtunk a fő eredménynél jobb, szabálysértésmentes változatot.
+888 A bemeneti munkafüzet változatlan (SHA-256 előtte = utána)
+889 A különbség és a különbség % helyesen van kiszámítva
+890 Egy alkatrész tetszőleges számú elrendezésen
+891 Az íven elhelyezett alkatrésznél nincs „nem helyezhető el” üzenet; az a fóliaelem, amelynek klisei nem töltik ki a sávot, csak klisévásárlással vagy részleges ívvel helyezhető el (a sávban csak ő és üres pozíciók vannak)
+892 Raktári alkatrészek: csak a kiválasztott alkatrészeknek nincs többletkorlátja; a többlet nem számít bele az N-be; állapot: „Raktár”
+893 Két oldalon nyomtatott és csak előoldalon nyomtatott alkatrészek együtt
+894 Hátoldallal és hátoldal nélküli alkatrészek — a kapcsoló szerint
+895 Különböző összeférhetőségi csoportok alkatrészei soha nem osztoznak íven
+896 Az első „+” előtt az előoldal, utána minden a hátoldal. Ellenőrizze az „Alkatrészek” lapot
+897 Adjon kulcsszót a settings.json → foil_materials részhez, vagy javítsa a színt (ezüst / arany …)
+898 Adjon kulcsszót a settings.json → foil_materials részhez, vagy javítsa a nevet (ezüst / arany …)
+899 Alkatrész többlet-tűrése, %
+900 Alkatrész hiány-tűrése, %
+901 2–3 elrendezés finomítása
+902 Nincs teendő; ha az alkatrész fóliás, töltse ki a „Fólia színe” mezőt
+903 Heurisztika (a pontos megoldók ki vannak kapcsolva vagy nincsenek telepítve)
+904 Fóliaelemek egy sávban
+905 Egyetlen alkatrész sem 0 db (kivéve a független módon megerősített „nem helyezhető el” eseteket, indoklással a „Problémák” lapon)
+906 Gépbeállítási normákkal
+907 Egy változat beállításainak alkalmazásához használja a „Változat alkalmazása…” parancsot.
+908 Elrendezésszámoló
+909 Minden elrendezés: alkatrészpozíciók + üres = az ív pozíciói; üres csak akkor, ha részleges ív megengedett
+910 Az eredményben nincs „Gépbeállítás” / „Kiadandó ívek” oszlop vagy sor; nincsenek rejtett oszlopok
+911 Fólia színe (ahogy a fájlban van)
+912 Legnagyobb pozíciószám egy íven (fólia)
+913 Elosztási mátrix = pozíciók × ívek
+914 CMYK és Pantone keverése
+915 Fólia és fólia nélküli alkatrészek egy íven
+916 2. menetű vizes lakkos és anélküli alkatrészek
+917 Nyomtatott = az elrendezések összege
+918 A legjobb szabálysértésmentes változatok („Számítási változatok” lap):
+925 Hiány, db
+926 Nincs két azonos elrendezés (összevonásra kerültek volna)
+927 Nincsenek alkatrészek
+928 Nincs nullánál nagyobb példányszámú alkatrész
+929 Nincs normafájl
+930 Kiválasztva
+931 Az eltérő megjegyzésű azonos elemek különböző klisének számítanak — ha ugyanaz a klisé, törölje a megjegyzést
+932 Becslés az aktuális beállításokkal; a pontos minimum a számítás után derül ki
+933 Kapcsolópárok és N / tűrés keresése
+934 Ellenőrizze az értéket — lehet, hogy megjegyzés, nem lakk (a különböző „lakkú” alkatrészek nem kerülnek egy ívre)
+935 Ellenőrizze a festékek számát az „Alkatrészek” lapon; a szabványos elválasztó a „;”
+936 Adja át mindkét fájlt az MI-nek: a sablon a formátumot, a leírás a feltételeket mutatja.
+937 Tanácsadó: az alkalmazott tanács megszüntet egy elrendezést
+938 Tanácsadó: az alkalmazott tanács valóban megszüntet egy elrendezést
+939 Tűrésszabálysértések
+940 Keresés: a tűrést használó alkatrészek legkisebb N-je szabálysértés nélkül
+941 Keresés: a tűrést használó alkatrészek legkisebb elegendő N-je
+942 A vizes lakk 1. és 2. menetének szabályai oldalanként
+943 CMYK / Pantone szabály (elő- és hátoldal külön)
+944 A különböző fóliaanyagok szabálya
+945 Szabály: fólia és fólia nélküli alkatrészek egy íven
+946 Kihagyva: példányszám = 0
+947 Elrendezéskészlet: fő modell
+948 Elrendezéskészlet: gyűjtés
+949 Az „Ellenőrzés” összegei = az elrendezések összegei
+950 Összegzés
+952 Nettó ívek különbsége
+953 Különböző fóliaanyagok
+954 Egyetlen alkatrész vagy szabály sem szüntetett meg elrendezést
+955 Alapértelmezett beállítások (ugyanaz a módszer, rövid időkorlát)
+956 Az állapot megfelel a szabálysértéseknek
+957 Két fájl jött létre:
+958 Minden elrendezéshez van séma
+959 Séma: a fejlécben a festékek száma = „Ívtípusok”
+960 Séma: a Fól. / Domb. / Mély. / VL 1 / VL 2 / UV / CMYK / P / Hátoldal jelölések megfelelnek az alkatrésznek (elő- és hátoldal)
+961 Séma: egy fóliaanyag sávonként; a fóliasávok korlátja
+962 Séma: minden cella, az alkatrészszámok = az elrendezés pozíciói
+963 Sémák (Excel) „kiadandó … ív” nélkül; a sémák fejlécei csak nettó íveket mutatnak
+964 Sémák: a jelmagyarázatban a Code, a New Item number és a „Fólia (szín)” = a bemeneti munkafüzet
+965 Sémák: a jelmagyarázat a rács jobb oldalán, egy üres oszlop után van, és nem fedi át a sémát
+966 Egyparaméteres forgatókönyvek
+967 Igen — globálisan
+968 A „Nettó ívek” kifejezés az egész eredményben használatos (a régi kifejezés hiányzik)
+969 Elrendezések ↔ nettó ívek (zöld — legjobb, Pareto)
+970 Példányszám = 0 — a sor ki lesz hagyva
+971 Minden elrendezés példányszáma ≥ minimum
+972 UV és UV nélkül
+973 UV-lakk (hátoldal)
+974 UV-lakk: oldalanként legfeljebb egy típus; keverési szabály
+975 UV-lakk: az „Ívtípusok” pozíciói = az UV-s alkatrészek pozíciói
+976 Figyelem
+977 A bemenet minden alkatrésze szerepel az összegzésben, a példányszámok egyeznek
+978 Az eredmény minden lapja jelen van
+979 Minden keverés engedélyezett
+980 Minden keverés tiltott
+981 A .variants.json fájl („Változat alkalmazása” gomb) = a „Számítási változatok” lap
+982 A .variants.json fájl = a „Számítási változatok” lap
+983 Festékek (hátoldal)
+984 Festékek (előoldal)
+985 Fólia (klisé-elem)
+986 Fólia és dombornyomás: az „Ívtípusok” pozíciói = alkatrészek
+987 Ez a változat nem alkalmazható a program beállításaiként
+988 Az elrendezés költsége (elrendezések ↔ ívek)
+989 Részben kapcsolóval; a többi párt a festékek / lakkok blokkolják (rögzített szabályok)
+990 Teendő
+991 Ha ugyanaz a szín, hagyja az oszlopban csak a színt, a mintát / kliséet pedig vigye át a „Forró fóliázás elemei” oszlopba; ha más fólia (kivitel, márka), adja hozzá a settings.json → foil_materials részhez
+993 nincs változás
+994 szabálysértések nélkül
+996 kékesszürke
+999 orgona
+1002 fehér — fólia nélkül
+1004 a változatok ki vannak kapcsolva
+1005 kikapcsolva
+1006 minden mutatóban rosszabb
+1007 −1 elrendezéshez
+1008 heurisztika (csak tartalék)
+1010 klisévásárlás: nem
+1011 klisévásárlás: igen
+1012 megegyezik az aktuális beállításokkal
+1014 hátoldallal és anélkül
+1015 fel nem ismert szín
+1016 dombornyomás és anélkül
+1018 minden mutatóban jobb
+1019 halványkék
+1020 citromsárga
+1022 a minimális ívszám igazolva
+1023 az időkorláton belül talált legjobb (nem igazolt)
+1024 legjobb (Pareto)
+1025 nincs hatással erre a megrendelésre: egyetlen alkatrészpár összeférhetősége sem változik
+1026 nem megállapított (időkorlát)
+1027 nem megállapított — növelje a „Mi akadályozza a javítást” korlátot, és számolja újra
+1028 nem segít (igazolva)
+1029 nem akadály: eggyel kevesebb elrendezésű terv engedmények nélkül is létezik
+1030 nem lett újraszámolva
+1031 nincs ellenőrizendő érték
+1032 összeférhetetlen alkatrészek
+1033 nem (igazolva)
+1034 nem (lehet kevesebb)
+1035 azonos eredmény csak akkor garantált, ha mindkét gépen ugyanaz a bemeneti munkafüzet, beállításfájl, megoldóverzió, és a „A megoldó gyorsítótára” = Nem (vagy törölt gyorsítótár)
+1036 narancsbarna
+1037 fő eredmény
+1040 fóliasávok
+1041 keresés eredmény nélkül
+1042 szabály
+1043 megszüntet 1 elrendezést
+1045 ugyanaz az elrendezés
+1046 különböző mélynyomások
+1047 különböző UV-lakkok
+1048 különböző dombornyomó klisék
+1049 különböző vizes lakkok
+1050 különböző 2. menetű vizes lakkok
+1051 különböző fóliaanyagok
+1052 világos rózsaszín
+1053 világosszürke
+1054 középszürke
+1056 régi formátumú külön menet normál vizes lakkal
+1057 állapot: az időkorláton belül megtalálva — kisebb érték a rövid időkorláton belül nem működött, de a lehetetlenség nincs igazolva
+1059 sötétszürke
+1060 fólia és fólia nélkül
+1062 ez NEM bizonyítja, hogy ez a tűrés nem elegendő (növelje a változatok korlátját)
+1064 tűrésszabálysértések — engedmények nélkül ne alkalmazza
+1065 az ív kapacitása

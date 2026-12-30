@@ -1,0 +1,286 @@
+521 Jangan hantar untuk dicetak — lihat helaian “Semakan kendiri”
+523 Muat turun dan pasang kemas kini sekarang? Aplikasi akan dimulakan semula; tetapan, templat, data input/output dan log akan dikekalkan.
+524 Tunggu sehingga pengiraan selesai sebelum memasang kemas kini.
+525 Pemasangan hanya tersedia dalam binaan EXE mudah alih untuk Windows.
+526 EXE aplikasi yang perlu dimulakan semula tidak dapat dikenal pasti.
+527 Anda perlu mengekstrak semula keseluruhan pakej aplikasi.
+528 Tetapkan semula kepada 100% (Ctrl + 0). Gunakan Ctrl + roda tetikus untuk zum.\nSkala dan tema disimpan apabila “Ingat tetapan saya” dihidupkan.
+529 Menghentikan pengiraan pada mana-mana peringkat. Fail yang ditulis separa dalam larian ini akan dipadamkan.
+530 Bilangan susun atur, pelanggaran dan alternatif terbaik akan dipaparkan di sini selepas pengiraan.
+531 Semakan pantas tanpa menjalankan pengiraan: nama pendua, kuantiti kosong, varnis atau kerajang yang mencurigakan, dan terlalu banyak warna.
+532 Pilih satu baris daripada helaian “Varian pengiraan” untuk menyalin tetapannya ke tab Parameter.
+533 Pilih dua fail PrintPlan_*.xlsx untuk membandingkan jenis susun atur, kuantiti dan penempatan komponen.
+534 Elemen kerajang berbeza; tiada komponen tanpa kerajang
+535 Bilangan dakwat maksimum bagi setiap helaian (tidak termasuk varnis berasaskan air; maks. 7)
+536 Campurkan komponen cetakan hadapan-belakang dengan komponen hadapan sahaja
+537 Campurkan komponen dengan dan tanpa varnis berasaskan air laluan ke-2
+538 Varnis berasaskan air laluan ke-2. Dilarang (lalai): setiap komponen pada helaian mesti menggunakan varnis laluan ke-2 yang sama atau tidak menggunakannya langsung. Dibenarkan: hanya sebahagian komponen yang memerlukan laluan ke-2, tetapi dua varnis laluan ke-2 yang berbeza tetap tidak serasi.
+539 Dalam Colors, kedua-dua lajur varnis berasaskan air dan Lacquer_UF, teks selepas “+” menerangkan bahagian belakang. Dibenarkan secara lalai: komponen yang dicetak di bahagian belakang boleh berkongsi helaian dengan komponen hadapan sahaja.
+540 Campurkan komponen berkerajang dan tanpa kerajang pada satu helaian
+541 Bahan kerajang berbeza (perak + emas) pada satu helaian
+542 Elemen kerajang (klise) dalam satu lorong (lajur)
+543 Bilangan maksimum jenis susun atur bagi setiap komponen (0 = tanpa had)
+544 Pekerja CP-SAT (ditetapkan dalam mod deterministik)
+545 Pengiraan utama: had masa bagi setiap kumpulan komponen, saat
+546 Penasihat “Keluarkan satu jenis susun atur”: had masa bagi setiap pilihan, saat
+547 Varian: penambahbaikan bilangan helaian selepas meminimumkan jenis susun atur, saat
+548 “Kos jenis susun atur”: had masa bagi setiap bilangan susun atur, saat
+549 Penambahbaikan 2–3 jenis susun atur: had masa bagi setiap kumpulan, saat (0 = mati)
+550 PC spesifikasi rendah (sehingga 4 teras, RAM 8 GB): had lebih pendek dan 4 pekerja. Varian masih berjalan secara selari. Kumpulan susun atur dan penambahbaikan dihidupkan, jadi bilangan jenis susun atur biasanya sama seperti mod Sederhana; bilangan helaian mungkin sedikit lebih tinggi.
+551 PC pejabat biasa (4–8 teras): tetapan seimbang. Lalai.
+552 PC prestasi tinggi (8+ teras, RAM 16+ GB): had lebih panjang, 16 pekerja, lebih banyak penambahbaikan, 3 alternatif dan lebih banyak pasangan suis untuk keputusan yang lebih baik dan lebih banyak pilihan; pengiraan mengambil masa beberapa kali ganda lebih lama.
+553 Tetapkan semua had dan bilangan secara manual (medan di bawah menjadi boleh diedit).
+554 Pratetap Ringan / Sederhana / Berat menetapkan had masa, pekerja CP-SAT, alternatif dan pasangan suis (medan di bawah adalah baca sahaja). Dalam mod Manual, edit medan di bawah.\nMod ini tidak bergantung pada bilangan teras CPU, jadi mod yang sama memberikan keputusan yang sama pada mana-mana PC; PC yang lebih perlahan mengambil masa lebih lama. Cadangan berdasarkan bilangan teras dipaparkan di sebelah kanan.
+555 Had masa bagi penyelesai tepat. Had yang lebih tinggi boleh memperbaik keputusan (lebih sedikit helaian untuk dikeluarkan),\ntetapi mengambil masa lebih lama. Bilangan jenis susun atur biasanya dibuktikan dalam beberapa saat.
+556 Komponen stok (tandakan komponen daripada buku kerja input):
+557 Pilih komponen stok yang boleh dicetak melebihi kuantiti tempahan tanpa had toleransi lebihan (lebihan masuk ke stok). Terpakai apabila “Komponen stok” ditetapkan kepada Ya.
+558 Mencari N minimum serta toleransi lebihan/kekurangan minimum yang menghapuskan pelanggaran atau satu jenis susun atur.
+559 Dalam buku kerja input, “+” dalam Colors / varnis berasaskan air laluan ke-1 / varnis berasaskan air laluan ke-2 / Lacquer_UF memisahkan bahagian hadapan (sebelum “+”) dan belakang (selepas “+”).\nHad dakwat, CMYK/Pantone, setiap laluan varnis berasaskan air dan varnis UV disemak secara berasingan bagi setiap bahagian.
+560 Ya (lalai): input dan tetapan yang sama menghasilkan keputusan yang sama pada mana-mana PC, menggunakan bilangan pekerja CP-SAT yang tetap dan had masa deterministik. Tidak: lebih pantas pada PC berbilang teras, tetapi keputusan boleh berbeza sedikit antara larian.
+561 Lalai: Tidak (v3.6.3). Keputusan hanya bergantung pada buku kerja input dan tetapan. Ya: susun atur terbaik disimpan dalam folder cache di sebelah aplikasi dan digunakan sebagai titik permulaan bagi pengiraan seterusnya untuk tempahan yang sama (walaupun selepas tetapan berubah, jika susun atur masih sah).
+562 Ya: semua susun atur yang ditemui oleh heuristik, model tepat, cache, larian satu komponen dan pasangan dikumpulkan; model berasingan memilih gabungan jenis susun atur dan kuantiti yang terbaik.
+563 Ya: tambah helaian “Penyekat” yang menunjukkan komponen atau peraturan yang menghalang pengeluaran satu jenis susun atur.
+564 Daripada 1 hingga 7. Satu helaian tidak boleh mengandungi lebih daripada 7 dakwat (varnis berasaskan air mempunyai bahagian tersendiri).
+565 Sentiasa masukkan peratusan: 15 atau 15% bermaksud 15%; 0.5 bermaksud 0.5%. Sehingga 999,999,999% (hampir tanpa had).
+566 Sentiasa masukkan peratusan. 0 melarang kekurangan cetakan; 100 atau lebih membenarkan pencetakan serendah 1 salinan (komponen tidak boleh berkuantiti sifar).
+567 Toleransi terpakai untuk paling banyak N komponen (program memilihnya); semua komponen lain dicetak tepat mengikut kuantiti tempahan.\nLihat helaian “Rizab jenis”, “Penyekatan kumpulan” dan “Kos jenis” untuk cadangan.
+568 Menyusun komponen pada helaian. Buku kerja input tidak diubah suai; keputusan disimpan dalam fail berasingan.
+570 Ya: komponen stok yang dipilih boleh dicetak melebihi kuantiti tempahan tanpa had toleransi lebihan; lebihan masuk ke stok dan tidak dikira dalam N.\nTidak (lalai): toleransi biasa terpakai untuk semua komponen lain.
+571 Tidak (lalai): lajur “Kedudukan klise kerajang” mengehadkan bilangan kedudukan yang boleh diduduki oleh sesuatu komponen pada helaian kepada bilangan klise.\nYa menyahaktifkan had ini dan membenarkan pembelian klise tambahan; bilangan yang perlu dibeli dipaparkan dalam lajur “Klise kerajang untuk dibeli” pada helaian “Ringkasan komponen”.\nLajur ini hanya terpakai untuk komponen berkerajang (lajur “Warna kerajang” atau lajur Foil lama).
+572 Sesuatu alternatif boleh menggunakan helaian sehingga peratusan ini lebih banyak (termasuk penyediaan mesin) daripada keputusan utama.
+573 Dalam buku kerja input, “+” dalam Colors, lajur varnis berasaskan air laluan ke-1 dan ke-2, serta Lacquer_UF memisahkan bahagian hadapan (sebelum “+”) daripada bahagian belakang (selepas “+”).\nSetiap laluan varnis berasaskan air, had dakwat, CMYK/Pantone dan varnis UV disemak secara berasingan bagi setiap bahagian.
+574 Dihidupkan: tetapan, had masa, skala dan tema anda disimpan dalam user_settings.json dan diutamakan berbanding nilai lalai (settings.json) pada kali berikutnya.\nDimatikan: aplikasi bermula dengan tetapan lalai setiap kali.
+575 Memulihkan semua medan kepada nilai lalainya (settings.json). Pengesahan diperlukan.
+576 Memadamkan susun atur tersimpan daripada folder cache. Pengiraan seterusnya bermula dari awal.
+577 Mencipta templat buku kerja input dengan contoh nilai yang sah dalam setiap lajur, serta panduan syarat (.md), dalam folder yang dipilih. Fail ini boleh diberikan kepada AI untuk menukar hamparan pengurus kepada format kalkulator.
+578 Membuka folder aplikasi dan memilih fail tetapan (user_settings.json atau settings.json) supaya boleh dikongsi dengan pengguna lain untuk membandingkan keputusan.
+579 Lajur “Warna kerajang” (atau lajur Foil lama). Peringkat HELAIAN: Dibenarkan membolehkan komponen berkerajang dan tanpa kerajang berkongsi helaian; Dilarang memerlukan helaian mengandungi sama ada komponen berkerajang sahaja atau komponen tanpa kerajang sahaja.\nSama ada komponen tanpa kerajang boleh berkongsi lorong dikawal oleh “Elemen kerajang dalam satu lorong”.
+580 Bahan kerajang diambil daripada lajur “Warna kerajang” dan dinormalkan menggunakan kamus bahan (contohnya Perak). Satu lorong sentiasa menggunakan satu bahan.
+581 Lorong ialah lajur di sepanjang sisi helaian yang lebih panjang. Warna kerajang yang berbeza tidak boleh berkongsi satu lorong.\n“Satu elemen kerajang setiap lorong” hanya membenarkan elemen yang sama.\n“Satu elemen kerajang dan komponen tanpa kerajang” membenarkan satu elemen dan komponen tanpa kerajang.\n“Elemen kerajang berbeza tanpa komponen biasa” membenarkan elemen berbeza tetapi tiada komponen tanpa kerajang.\n“Elemen kerajang berbeza dengan komponen biasa” (lalai) membenarkan kesemuanya bersama.\nJika klise tidak mencukupi untuk memenuhi satu lorong (mod pertama dan ketiga), beli klise tambahan atau benarkan helaian separa.
+582 Membenarkan komponen yang hanya menggunakan dakwat CMYK berkongsi helaian dengan komponen Pantone.
+583 Lajur Lacquer_UF. Dua varnis UV yang berbeza tidak boleh digunakan pada helaian yang sama.
+584 Lajur Embossing. Homogen: semua komponen menggunakan klise yang sama atau tiada yang menggunakannya. Satu elemen tanpa timbul: satu klise boleh digabungkan dengan komponen tanpa timbul. Sebarang campuran (lalai): klise berbeza dan komponen tanpa timbul boleh berkongsi helaian.
+585 Lajur Debossing. Homogen (lalai): semua komponen menggunakan nilai Debossing yang sama atau tiada yang menggunakannya. Mod campuran membenarkan satu nilai Debossing bersama komponen tanpa Debossing.
+586 Norma penyediaan mesin daripada buku kerja norma: peratusan daripada kuantiti susun atur, berdasarkan gandaan kuantiti dan bilangan warna.
+587 Toleransi lebihan/kekurangan terpakai untuk paling banyak bilangan komponen ini dalam tempahan. Semua komponen lain dicetak tepat mengikut kuantiti tempahan. Aplikasi memilih komponen yang menerima toleransi.
+588 Bilangan maksimum jenis susun atur yang berbeza (T1, T2, …) tempat komponen yang sama boleh muncul. 1 bermaksud setiap komponen muncul pada satu jenis susun atur; 0 bermaksud tanpa had; nilai lalai ialah 2. Kekangan ini terpakai untuk heuristik, model tepat, varian dan semakan kendiri (V49).
+589 Untuk helaian BAKI sahaja: gunakan apabila komponen tidak dapat memenuhi helaian sendirian (contohnya kerana hanya mempunyai dua klise kerajang) dan helaian penuh memerlukan jenis susun atur tambahan atau melanggar toleransi.\nYa membenarkan satu jenis susun atur separa bagi setiap kumpulan komponen yang serasi; kedudukan kosong diminimumkan (dipaparkan sebagai “○ kedudukan kosong” dalam skema).\nTidak (lalai): komponen yang serasi mengisi kedudukan yang berbaki mengikut peraturan toleransi (N komponen bertoleransi dan “Komponen stok”).
+590 “Helaian baki separa” hanya terpakai untuk komponen baki yang tidak dapat memenuhi helaian sendirian (lihat tip alat medan).
+591 “Bilangan maksimum jenis susun atur bagi setiap komponen” mengehadkan berapa banyak jenis susun atur berbeza yang boleh mengandungi komponen yang sama (0 bermaksud tanpa had).
+592 Hentikan pengiraan? Keputusan larian ini tidak akan disimpan.
+593 Keputusan ini tidak mempunyai varian (pengiraan dijalankan tanpa varian).
+594 Pilih lokasi untuk menyimpan templat input dan panduan syarat
+595 “Komponen stok” ialah Ya, tetapi tiada komponen dipilih (lihat tab “Kuantiti, toleransi, penyediaan mesin”).
+596 Tetapan saya telah disimpan (user_settings.json).
+597 Ingat tetapan saya dimatikan; nilai lalai akan digunakan pada kali berikutnya.
+598 Pulihkan semua parameter, had masa dan struktur data kepada nilai lalainya?
+599 Pilih buku kerja Excel yang sedia ada (bukan fail sementara ~$…).
+600 Tetapan telah digunakan pada tab Parameter.\nJalankan “Bina pelan cetakan” untuk menjana keputusan lengkap dengan tetapan ini.
+601 Peraturan bagi buku kerja yang dipilih dan tetapan semasa
+602 Pengiraan masih berjalan. Batalkan dan keluar daripada aplikasi?
+603 Tetapan semasa berbeza daripada nilai lalai (settings.json).\n\nSimpan ke user_settings.json dan paparkan fail itu? “Ingat tetapan saya” akan dihidupkan.\nTidak — paparkan settings.json lalai (TIDAK sepadan dengan tetapan semasa).
+604 \nBerikan kedua-dua fail kepada AI: templat menunjukkan format, dan panduan menerangkan peraturan.
+605 settings.json tidak ditemui; tetapan lalai telah digunakan. Simpan dengan butang “Simpan settings.json”.
+606 settings.json: pengepala lajur kosong bagi
+607 settings.json: dua lajur mempunyai pengepala yang sama
+608 settings.json: nama helaian komponen (sheets → parts) tidak boleh kosong
+609 unit masa deterministik (≈ saat pada PC 8 teras; lebih lama pada PC yang lebih perlahan)
+610 Alternatif terbaik tanpa pelanggaran (lihat helaian “Varian pengiraan”):
+611 Untuk menggunakan tetapan sesuatu alternatif, gunakan “Guna alternatif…”.
+612 Tiada alternatif tanpa pelanggaran yang lebih baik daripada keputusan utama ditemui.
+613 panggilan penyelesai dihentikan pada had masa sebenar dan bukannya had deterministik; bahagian keputusan ini mungkin berbeza pada PC lain (lihat helaian “Masa setiap peringkat”). Untuk CP-SAT, tetapkan settings.json → solver → det_wall_cap_sec = 0; untuk sandaran PuLP/HiGHS/CBC (tanpa CP-SAT), tingkatkan had masa penasihat.
+614 Satu helaian memuatkan {L} lorong × {S} kedudukan setiap lorong = {POS}. Lorong ialah garisan di sepanjang arah suapan: {SPOS}. Tanpa kerajang, grid ialah {PLAIN}; dengan kerajang, grid ialah {FOILG} (lorong berjalan menurun pada lajur di sepanjang sisi helaian yang lebih lebar). Helaian disuap dengan tepi lebar dahulu dan tidak diputar. Setiap kedudukan mengekalkan komponen yang sama sepanjang larian. Skema dan PDF mengenal pasti setiap kedudukan serta menunjukkan kerajang, timbul, varnis berasaskan air/UV, dakwat CMYK/Pantone dan proses bahagian belakang. Sempadan sel menunjukkan bahagian mana yang bervarnis UV; isian kerajang menunjukkan bahan kerajang sebenar (putih bermaksud tanpa kerajang; ungu bermaksud tidak diketahui).
+615 Dalam Colors, kedua-dua lajur varnis berasaskan air dan Lacquer_UF, teks sebelum “+” menerangkan bahagian hadapan dan teks selepasnya menerangkan bahagian belakang. Kedua-dua lajur varnis berasaskan air menentukan laluan ke-1 dan ke-2 secara bebas. Kerajang tidak dibahagikan mengikut bahagian. Had dakwat, keserasian CMYK/Pantone dan peraturan varnis disemak secara berasingan bagi setiap bahagian; peraturan bahagian belakang hanya terpakai untuk komponen yang dicetak di bahagian belakang. Penyediaan mesin menggunakan bilangan dakwat bahagian yang lebih banyak. Keputusan dan skema menunjukkan kedua-dua laluan varnis berasaskan air, varnis UV dan dakwat mengikut bahagian. Suis yang mengawal sama ada komponen cetakan belakang boleh dicampur dengan komponen hadapan sahaja dihidupkan secara lalai.
+616 Warna daripada lajur input digabungkan merentas helaian dan disemak secara berasingan bagi bahagian hadapan dan belakang. Koma bertitik ialah pemisah piawai; koma diterima dengan amaran. CMYK bermaksud Cyan, Magenta, Yellow dan Black. Setiap bahagian tidak boleh menggunakan dakwat melebihi had yang ditetapkan dan tidak sekali-kali lebih daripada tujuh dakwat. Komponen yang sendirian melebihi had tidak dapat diletakkan. Nama dakwat dinormalkan terhadap huruf besar/kecil, ruang dan aksara Cyrillic/Latin yang serupa. Garis condong, ampersand, “and”, atau padanannya dalam bahasa Ukraine di antara nama tidak dianggap sebagai pemisah dan mencetuskan amaran.
+617 Apabila dibenarkan, komponen yang hanya menggunakan dakwat CMYK boleh berkongsi helaian dengan komponen yang menggunakan dakwat Pantone. Apabila dilarang, kedua-duanya mesti dicetak pada helaian berasingan. Had bilangan dakwat sentiasa terpakai.
+618 Varnis berasaskan air dimasukkan dalam lajur laluan ke-1 dan laluan ke-2 yang berasingan; “+” memisahkan bahagian hadapan dan belakang secara bebas dalam setiap lajur. Pada setiap bahagian, komponen mesti menggunakan varnis laluan ke-1 yang sama (atau semuanya tidak menggunakannya). Varnis bernama berbeza dalam lajur laluan ke-2 tidak boleh berkongsi helaian. Secara lalai, komponen yang memerlukan laluan ke-2 tidak boleh dicampur dengan komponen yang tidak memerlukannya; menghidupkan suis membenarkan campuran ada/tiada itu apabila varnis laluan ke-2 bernama sama. Nama dinormalkan terhadap huruf besar/kecil, ruang berlebihan dan aksara Cyrillic/Latin yang serupa.
+619 Apabila dibenarkan, komponen bervarnis UV boleh berkongsi helaian dengan komponen tanpa varnis UV. Apabila dilarang, helaian mesti mengandungi satu jenis varnis UV yang dikongsi atau komponen tanpa varnis sahaja. Dua jenis varnis UV yang berbeza tidak boleh berkongsi helaian.
+620 Komponen dianggap berkerajang apabila lajur Warna kerajang (atau lajur Foil lama) diisi. Apabila dibenarkan, komponen berkerajang dan tanpa kerajang boleh berkongsi helaian. Apabila dilarang, helaian mesti mengandungi komponen berkerajang sahaja atau komponen tanpa kerajang sahaja.
+621 Bahan kerajang dibaca daripada Warna kerajang dan dinormalkan menggunakan kamus bahan kerajang; contohnya, “Silver” dan “silver foil” dikenali sebagai perak. Nilai dikenali hanya apabila keseluruhan sel menamakan tepat satu bahan dalam kamus; perkataan tambahan mencipta bahan berasingan yang tidak dikenali dan amaran. Nilai Foil lama dinormalkan mengikut nama warna, manakala nama yang tidak diketahui kekal berbeza. Perkataan kedudukan tidak menjejaskan identiti bahan. Satu bahan kerajang dibenarkan dalam satu lorong. Lorong berbeza boleh menggunakan bahan berbeza hanya apabila suis ini dihidupkan; jika tidak, keseluruhan helaian dihadkan kepada satu bahan. Lorong kerajang yang separa kosong hanya disokong oleh mod elemen kerajang yang berkenaan.
+622 Lorong ialah lajur yang berjalan menurun di sepanjang sisi helaian yang lebih lebar. Elemen kerajang ialah bahan yang dinormalkan ditambah nilai Elemen cap kerajang; corak kosong bermaksud elemen itu ialah bahan itu sendiri. Dalam format Foil lama, penerang kedudukan yang berbeza boleh menentukan elemen yang berbeza. Satu lorong tidak boleh mencampurkan bahan kerajang. Keempat-empat mod mengawal sama ada satu lorong boleh mengandungi satu atau beberapa elemen kerajang dan sama ada komponen tanpa kerajang boleh berkongsinya. Dalam mod yang memerlukan lorong kerajang penuh, klise yang tidak mencukupi memerlukan pembelian klise tambahan atau menghidupkan helaian baki separa; jika tidak, komponen tidak dapat diletakkan. Nilai suis lama dipetakan kepada mod semasa yang sepadan.
+623 Sel Embossing yang diisi mengenal pasti klise timbul. “Helaian homogen sahaja” memerlukan semua komponen pada helaian mempunyai elemen timbul yang sama atau semuanya tanpa timbul. “Satu elemen tanpa timbul” membenarkan satu elemen bersama komponen tanpa timbul. “Sebarang campuran” membenarkan elemen berbeza dan komponen tanpa timbul. Tetapan EmbossNoneMix yang lama ditukar kepada mod semasa yang setara dengan notis.
+624 Lajur Debossing mengenal pasti proses timbul dalam. Dalam mod homogen lalai, helaian mengandungi satu nilai Debossing yang dikongsi atau komponen tanpa Debossing sahaja. Mod campuran membenarkan satu nilai Debossing bersama komponen tanpa Debossing. Nilai Debossing yang berbeza tidak boleh berkongsi helaian.
+625 Kedudukan klise kerajang ialah bilangan kedudukan maksimum bagi komponen ini pada satu jenis helaian. Nilai seperti “10+10” dijumlahkan; nilai pecahan dibundarkan ke bawah. Kosong atau sifar selepas pembundaran bermaksud tanpa had, dengan notis bagi pecahan positif yang dibundarkan kepada sifar. Had ini diabaikan bagi komponen tanpa kerajang.
+626 Apabila pembelian klise kerajang tambahan dilumpuhkan (lalai), input Kedudukan klise kerajang mengehadkan bilangan kedudukan komponen yang boleh muncul pada satu jenis helaian. Apabila dihidupkan, had itu ditarik balik; ringkasan komponen melaporkan kedudukan maksimum dan klise tambahan untuk dibeli. Had input hanya terpakai untuk komponen yang mempunyai nilai Warna kerajang (atau Foil lama).
+627 Secara lalai, setiap kedudukan helaian mesti mengandungi komponen. Jika had klise kerajang menyebabkan kedudukan tidak terisi, komponen yang serasi boleh mengisinya mengikut peraturan toleransi dan stok. Apabila helaian baki separa dibenarkan, model CP-SAT tepat boleh membiarkan kedudukan kosong pada paling banyak satu jenis helaian bagi setiap kumpulan keserasian, dan hanya apabila perlu untuk mengurangkan bilangan jenis atau mengelakkan pelanggaran toleransi; kedudukan kosong diminimumkan. Heuristik menggunakan helaian separa hanya apabila komponen tidak dapat diletakkan dengan cara lain. Kedudukan kosong ditandakan dalam skema dan dikira dalam laporan jenis helaian. Penyelesai sandaran PuLP/HiGHS/CBC tidak membina helaian separa.
+628 Apabila mod stok dihidupkan, komponen yang dipilih boleh dicetak melebihi kuantiti tempahan tanpa had toleransi atas; lebihan ialah stok dan tidak menggunakan peruntukan bersama bagi komponen yang dicetak dalam toleransi. Pengeluaran kurang masih dikira terhadap peruntukan itu. Komponen stok boleh membantu memenuhi helaian apabila komponen lain tidak dapat memenuhinya sendirian. Nama terpilih yang tiada dalam input diabaikan dengan notis.
+629 Bilangan lorong kerajang tidak boleh melebihi {L} lorong susun atur atau had stesen kerajang mesin iaitu {MF}. Had berkesan bagi larian ini ialah {FF}. Pengguna tidak boleh mengubah pemalar mesin ini. Skema, legenda dan PDF menyokong sebarang bilangan lorong yang ditetapkan.
+630 Toleransi lebihan dan kekurangan cetakan sentiasa dalam peratusan. Sesuatu komponen boleh berada di luar toleransi hanya apabila ia termasuk dalam paling banyak N komponen yang dibenarkan menggunakan toleransi; semua komponen lain mesti sepadan tepat dengan kuantiti tempahan. Penyelesai memilih komponen yang menggunakan peruntukan itu. Toleransi disemak pada helaian bersih, tiada komponen boleh mempunyai output sifar, dan pelanggaran dilaporkan bersama puncanya. Ringkasan komponen menandakan kuantiti tepat sebagai OK dan komponen yang menggunakan toleransi secara berasingan.
+631 Program memilih kuantiti cetakan bagi setiap jenis helaian secara automatik. Kuantiti sesuatu jenis tidak boleh lebih rendah daripada bilangan minimum helaian bersih yang ditetapkan.
+632 Sesuatu komponen boleh muncul pada paling banyak N jenis helaian yang berbeza. N = 1 mengekalkan keseluruhan larian pada satu susun atur; N = 0 bermaksud tanpa had, dan nilai lalai ialah 2. Had ini terpakai sepanjang perancangan, penyelesaian tepat, analisis kos, nasihat dan varian pengiraan. Ringkasan komponen menunjukkan bilangan dan nama jenis sebenar; semakan kendiri bebas mengesahkan had itu. Had yang lebih rendah boleh menambah bilangan jenis, lebihan cetakan atau pelanggaran toleransi.
+633 Penyediaan mesin dikira sebagai peratusan helaian bersih sesuatu jenis helaian menggunakan templates/makeready_norms.xlsx. Julat yang berkenaan dipilih mengikut kuantiti helaian; kumpulan mesin ialah bilangan dakwat disokong terkecil yang sekurang-kurangnya sama dengan bilangan dakwat helaian, dan norma aktif tertinggi dalam kumpulan itu digunakan. Norma mesin yang tiada menghasilkan amaran. Model CP-SAT tepat meminimumkan helaian bersih bersama penyediaan mesin, tetapi Excel, skema dan PDF yang dihantar hanya melaporkan helaian bersih.
+634 Tertib keutamaan yang sama digunakan oleh model tepat, kumpulan susun atur, penambahbaikan dan pelan akhir: jangan sekali-kali melanggar peraturan keserasian atau mesin yang tegar; pertama minimumkan komponen di luar toleransi dan saiz setiap sisihan; kemudian minimumkan komponen yang melebihi peruntukan N bersama; kemudian minimumkan jenis helaian; apabila helaian separa dihidupkan, minimumkan kedudukan kosong; kemudian minimumkan bilangan komponen yang menggunakan toleransi, jumlah helaian bersih serta penyediaan mesin, dan akhirnya serakan kuantiti cetakan. N dikongsi merentas seluruh tempahan, jadi penyelesai menilai gabungan merentas kumpulan keserasian dan bukannya menghabiskan peruntukan mengikut tertib pemprosesan. Heuristik dijalankan dahulu, kemudian komponen yang serasi diselesaikan kumpulan demi kumpulan. Penyelesai dicuba mengikut tertib: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, kemudian heuristik. CP-SAT menyokong sebarang kuantiti helaian dan boleh membuktikan minimum global; penyelesai sandaran menggunakan kuantiti calon. Jika had masa menghalang pembuktian minimum, penyelesai tepat turut menguji sama ada satu jenis yang lebih sedikit boleh dilaksanakan. Keputusan diterima hanya apabila ia memperbaik heuristik, kemudian susun atur dan kuantiti pendua ditambah baik dan output disemak secara bebas.
+635 Had masa penyelesai ditetapkan dalam aplikasi atau settings.json. Had berasingan terpakai untuk penyelesaian utama bagi setiap kumpulan keserasian, penasihat bagi setiap cadangan, varian pengiraan bagi setiap kumpulan, penambahbaikan kuantiti helaian dan analisis kos jenis bagi setiap bilangan jenis calon. Had yang lebih tinggi boleh memperbaik keputusan tetapi mengambil masa lebih lama; carian kuantiti helaian yang dihadkan masa boleh menggunakan keseluruhan peruntukan. Nilai yang tidak sah atau di luar julat menghentikan pemprosesan dengan ralat yang menerangkan.
+636 Laporan Rizab jenis menunjukkan komponen, kuantiti, bilangan jenis heuristik dan akhir, had bawah terjamin, minimum terbukti, rizab dan cadangan penasihat bagi setiap kumpulan keserasian. Cadangan menguji konsesi toleransi individu atau perubahan suis terkecil yang boleh menghapuskan satu jenis, kemudian disemak dalam Varian pengiraan. CP-SAT menggunakan had masa deterministik apabila tersedia; keputusan membezakan ditemui, terbukti mustahil dan tidak dapat ditentukan dalam had. Diagnostik sasaran, had bawah dan jurang Fasa B dilaporkan apabila tersedia.
+637 Laporan Penyekatan kumpulan menerangkan peraturan mana yang menghalang setiap pasangan kumpulan keserasian daripada berkongsi helaian—contohnya had dakwat, CMYK/Pantone, varnis, kerajang atau timbul—dan sama ada suis boleh menghapuskan konflik itu.
+638 Analisis kos jenis menguji jumlah bilangan jenis daripada had bawah terjamin hingga dua melebihi keputusan. Bagi setiap calon, ia melaporkan helaian bersih untuk pelan terbaik, dengan penyediaan mesin dimasukkan dalam objektif, serta lebihan cetakan. Bendera Pareto mengenal pasti baris yang tidak didominasi serentak pada bilangan jenis, helaian dan lebihan cetakan. Status membezakan minimum terbukti daripada keputusan terbaik yang ditemui dalam had masa.
+639 Susun atur boleh laksana yang ditemui oleh heuristik, penyelesai tepat, cache atau penjanaan dikumpulkan dalam satu kumpulan. Model CP-SAT berasingan memilih gabungan susun atur dalam kumpulan dan kuantiti cetakan menggunakan peraturan toleransi, N bersama, jenis bagi setiap komponen dan penyediaan mesin yang sama. Keputusan kumpulan diterima hanya jika ia memperbaik pelan semasa; saiznya dipaparkan dalam laporan Rizab jenis.
+640 Had bawah terjamin bagi kumpulan keserasian ialah nilai maksimum bagi subset terbesar yang tidak serasi secara berpasangan, bilangan jenis minimum yang diperlukan untuk memuatkan semua komponen, dan bilangan jenis minimum yang diperlukan oleh had lorong kerajang. Laporan Rizab jenis menerangkan kekangan yang menentukan had itu. Model tepat kemudian cuba membuktikan bahawa jenis yang lebih sedikit adalah mustahil.
+641 Dengan mod boleh diulang dihidupkan, input, tetapan dan versi penyelesai yang sama menghasilkan keputusan yang sama merentas komputer; komputer yang lebih perlahan mungkin mengambil masa lebih lama. Had keselamatan masa nyata pilihan boleh menghentikan larian dan direkodkan dalam Masa setiap peringkat. Cache penyelesaian boleh menggunakan semula susun atur sah daripada larian terdahulu, jadi matikannya pada kedua-dua komputer apabila membandingkan keputusan. Fail output hanya diterbitkan selepas semakan kendiri; membatalkan larian hanya memadamkan fail larian itu.
+642 Selepas penyelesaian tepat dan pemilihan kumpulan, penambahbaikan setempat mengunci kebanyakan susun atur dan menyelesaikan semula komponen pada kumpulan terpilih yang terdiri daripada dua atau tiga susun atur. Ia menerima perubahan hanya apabila objektif penuh bertambah baik, dan berulang sehingga had penambahbaikan dicapai. Penambahbaikan boleh memperbaik pelan tetapi tidak membuktikan bilangan jenis minimum. Kemajuan dan peningkatan dipaparkan dalam laporan Rizab jenis.
+643 Mod Ringan, Sederhana dan Berat menetapkan had masa penyelesai, pekerja CP-SAT, usaha penambahbaikan, alternatif dan ujian pasangan suis; mod Manual menyerahkan tetapan ini kepada pengguna. Mod yang dipilih tidak bergantung pada bilangan teras komputer. Dalam mod boleh diulang, mod yang sama menghasilkan keputusan yang sama, walaupun komputer yang lebih perlahan mungkin mengambil masa lebih lama. Cadangan mod tersedia dalam tetapan Penyelesai dan masa.
+644 Aplikasi melumpuhkan atau memberi amaran tentang tetapan yang bercanggah dengan pilihan lain. Sebagai contoh, melarang percampuran kerajang/biasa menjadikan mod yang memerlukan komponen biasa dalam lorong kerajang tidak tersedia. Had komponen bertoleransi sifar melumpuhkan medan toleransi; toleransi lebihan dan kekurangan sifar melumpuhkan had N; tidak meminta alternatif melumpuhkan peruntukan bilangan helaian alternatif. Tetapan lama yang bercanggah dibetulkan dengan notis.
+645 Bagi kumpulan terbesar yang layak, penyelesai boleh mencari pelan tambahan dengan bilangan jenis yang sama, tanpa pelanggaran, dan jumlah helaian (termasuk penyediaan mesin) dalam peratusan yang ditetapkan daripada pelan utama. Setiap alternatif berbeza sekurang-kurangnya pada satu pasangan komponen yang berkongsi helaian. Alternatif menjalani semakan kebolehlaksanaan bebas yang sama seperti pelan utama.
+646 Bagi kumpulan yang melebihi had bawahnya, penasihat menguji setiap komponen dengan membuang had toleransi atasnya dan dengan membuang komponen itu, menggunakan penyelesaian tepat yang singkat. Ia melaporkan sama ada ini membuktikan pengurangan satu jenis adalah mungkin, membuktikannya mustahil, atau tidak dapat menentukan kedua-duanya dalam had masa. CP-SAT boleh mengenal pasti set teras komponen yang menyebabkan ketidakbolehlaksanaan dan mengelakkan semakan berlebihan. Laporan berasingan menyenaraikan perubahan peraturan yang boleh menghapuskan satu jenis; keputusan yang belum dibuktikan tidak sekali-kali dipaparkan sebagai mustahil.
+647 Lajur pilihan PartTolPlusPct dan PartTolMinusPct menetapkan toleransi lebihan dan kekurangan cetakan bagi komponen individu dalam peratusan (contohnya, 15 bermaksud 15%). Sel kosong menggunakan toleransi global. Had bersama bilangan komponen yang menggunakan toleransi turut terpakai untuk komponen ini.
+648 Setiap larian merekodkan masa berlalu dan masa CPU bagi pembacaan input, heuristik, penyelesaian tepat, penasihat, analisis kos jenis, alternatif, analisis penyekat, varian, Excel, PDF dan semakan kendiri. Laporan merangkumi panggilan penyelesai, pencapaian had masa, optimum terbukti, masa deterministik dan anggaran kosnya yang khusus mesin. Pemasaan tidak menjejaskan perancangan. Senario boleh diulang yang setara dikira sekali dan digunakan semula.
+649 Selepas perancangan, aplikasi mengesahkan buku kerja, skema dan PDF secara bebas. Semakan merangkumi toleransi dan N bersama, kuantiti dan penyediaan mesin, dakwat dan varnis mengikut bahagian, kerajang dan timbul, kapasiti helaian, kumpulan, rizab, susun atur pendua, integriti fail input, hasil varian dan penasihat, had jenis komponen, dan ketekalan laporan. Keputusan dipaparkan pada helaian Semakan kendiri; sebarang semakan yang gagal menandakan status keseluruhan sebagai ralat.
+650 Varian pengiraan membandingkan pelan utama dengan tetapan piawai, pelan heuristik sahaja, perubahan parameter individu, gabungan suis, tetapan toleransi, kuantiti helaian minimum dan gabungan terpilih. Tetapan yang tidak dapat menjejaskan tempahan dilaporkan tanpa pengiraan semula. Carian binari boleh mencari N atau toleransi terkecil yang menghapuskan pelanggaran atau satu jenis. Laporan menunjukkan perubahan, perbezaan helaian bersih, sama ada minimum terbukti, cadangan dan kualiti Pareto; carta memplot jenis berbanding helaian bersih. Senario boleh berjalan secara selari, dan varian yang dipilih boleh digunakan dalam aplikasi.
+651 Nama komponen mesti unik; nama pendua ialah ralat input dan perlu digabungkan. Kuantiti mestilah nombor bulat yang lebih besar daripada atau sama dengan sifar; baris berkuantiti sifar dilangkau. Sel kosong dan sengkang bermaksud tiada nilai. Kuantiti, toleransi dan bilangan helaian minimum yang negatif tidak dibenarkan. Ruang dalam nombor seperti “10 000” diabaikan. Formula tidak dikira semula, kod mengekalkan sifar di hadapan, dan buku kerja input tidak sekali-kali diubah suai; keputusan ditulis ke fail baharu.
+652 Semua tetapan perancangan ditetapkan dalam aplikasi dan disimpan dalam settings.json. Helaian Parameters dalam buku kerja input tidak diperlukan dan diabaikan dengan notis. Nama helaian input, baris pengepala dan nama lajur ditetapkan dalam settings.json. Jika buku kerja tiada helaian Parts dan hanya mengandungi satu helaian, helaian itu digunakan. Gunakan perintah templat input untuk mendapatkan buku kerja dengan nilai yang disokong beserta penerangan.
+653 ya
+654 Teks (sel berangka juga dibaca sebagai teks). Mesti unik; huruf besar/kecil dibezakan dan ruang berlebihan digabungkan.
+655 Nama kosong dalam baris yang tidak kosong atau nama pendua ialah RALAT; gabungkan baris bagi komponen yang sama.
+656 Nombor bulat >= 0: sel berangka, teks seperti "10 000", atau "5000,0" dengan bahagian pecahan sifar. Sifar melangkau baris.
+657 Kosong, teks bukan angka, kuantiti pecahan, nilai negatif, atau formula tanpa nilai cache ialah RALAT.
+658 ya (boleh dibiarkan kosong)
+659 Asingkan dakwat dengan koma bertitik; koma diterima dengan amaran. CMYK bermaksud Cyan, Magenta, Yellow dan Black. Gunakan "+" untuk memisahkan bahagian hadapan dan belakang. Setiap bahagian dihadkan kepada maksimum yang ditetapkan (tidak sekali-kali melebihi 7).
+660 Melebihi had dakwat ialah RALAT. Koma sebagai ganti koma bertitik dan tanda tambah berlebihan diterima dengan amaran.
+661 Varnis berasaskan air laluan ke-1. Gunakan "+" untuk memisahkan bahagian hadapan dan belakang.
+662 Nilai tanpa kata kunci varnis ({keywords}) mencetuskan amaran kerana ia mungkin hanya nota.
+663 Varnis berasaskan air laluan ke-2. Gunakan "+" untuk memisahkan bahagian hadapan dan belakang. Kedua-dua laluan adalah bebas.
+664 Nama varnis UV; gunakan "+" untuk memisahkan bahagian hadapan dan belakang.
+665 Semakan kata kunci varnis yang sama seperti bagi varnis berasaskan air; kata kunci yang diterima termasuk {keywords}.
+666 tidak (kosong bermaksud tanpa kerajang)
+667 Masukkan bahan kerajang sahaja, contohnya Perak atau Emas. Bahan dinormalkan menggunakan kamus dalam bahagian 5.
+668 Warna yang tidak diketahui atau perkataan tambahan diterima sebagai bahan berasingan dengan amaran.
+669 tidak
+670 Corak atau elemen klise kerajang, contohnya "__/__" atau "Leaf". Klise ialah bahan ditambah corak; corak kosong bermaksud bahan itu sendiri.
+671 Elemen tanpa warna kerajang ialah RALAT. Nota atau tarikh dalam elemen mencetuskan amaran.
+672 Format lama yang digunakan sebelum versi 3.7.0, dengan bahan dan elemen dalam satu nilai (contohnya, "Silver __/__"). Masih diterima, tetapi tidak digunakan dalam templat ini.
+673 Mengisi ini bersama lajur warna atau elemen kerajang yang baharu dalam satu baris ialah RALAT.
+674 Nama klise timbul. Kosong bermaksud tanpa timbul.
+676 Nama proses atau klise timbul dalam. Kosong bermaksud tiada.
+677 Kedudukan maksimum bagi komponen ini pada satu helaian. Integer, perpuluhan yang dibundarkan ke bawah, atau jumlah seperti "10+10". Kosong atau sifar bermaksud tanpa had; hanya terpakai untuk komponen berkerajang.
+678 Teks yang tidak sah atau nilai negatif ialah RALAT. Nilai bagi komponen tanpa kerajang diabaikan dengan mesej maklumat.
+679 Teks; sifar di hadapan dikekalkan (contohnya, "00123456"). Sel berangka dibaca sebagai digitnya; lihat bahagian 8 untuk perhatian tentang format nombor.
+680 Teks atau nombor. Dipaparkan di sebelah komponen dalam keputusan.
+681 Toleransi lebihan cetakan khusus komponen, dalam peratus. Kosong bermaksud menggunakan toleransi global aplikasi.
+682 Nilai negatif, teks bukan angka, atau nilai melebihi 999,999,999 ialah RALAT.
+683 Toleransi kekurangan cetakan khusus komponen, dalam peratus. Kosong bermaksud menggunakan toleransi global aplikasi.
+684 Sama seperti toleransi lebihan cetakan.
+685 Kunci dalaman
+686 Pengepala buku kerja
+687 Wajib
+688 Baris Excel
+689 Perkara yang ditunjukkan oleh contoh ini
+690 Mesej kalkulator
+691 Kuantiti yang dibaca
+692 Dakwat bahagian hadapan
+693 Dakwat bahagian belakang
+694 Varnis berasaskan air bahagian hadapan
+695 Varnis berasaskan air bahagian belakang
+696 Varnis berasaskan air laluan ke-1, bahagian hadapan
+697 Varnis berasaskan air laluan ke-1, bahagian belakang
+698 Varnis berasaskan air laluan ke-2, bahagian hadapan
+699 Varnis berasaskan air laluan ke-2, bahagian belakang
+700 Varnis UV bahagian belakang
+701 Warna kerajang (seperti dimasukkan)
+702 Warna kerajang (dinormalkan)
+703 Elemen cap kerajang panas
+704 Klise kerajang (warna + corak)
+705 Kedudukan maksimum (klise)
+706 Lajur
+707 Perkara yang perlu dimasukkan
+708 Apa yang berlaku jika tidak sah
+709 Warna
+710 Kata kunci (awal perkataan; UK / EN)
+711 Isian sel
+712 Cara kalkulator membacanya
+713 Format yang betul
+714 Templat input Print Plan Solver 
+715  — panduan format dan pemprosesan
+716 1. Tugas untuk penukar AI
+717 2. Cara templat ini dibina
+718 3. Keperluan buku kerja
+719 4. Peraturan kemasukan data
+720 4.1. Am
+721 4.2. Rujukan lajur
+722 4.3. Kesan setiap lajur terhadap pelan
+723 5. Kamus warna kerajang (penormalan bagi “
+724 6. Input yang ditolak (ralat)
+725 7. Diterima dengan amaran (betulkan pada sumber jika boleh)
+726 8. Isian yang kabur: diterima, tetapi tidak ditafsirkan seperti yang dimaksudkan
+727 9. Mesej kalkulator yang dipaparkan bagi templat ini
+728 10. Aliran kerja penukaran AI
+729 Baris minimum
+730 Kuantiti sebagai integer
+731 Kuantiti sebagai teks dengan pemisah ribu
+732 Kuantiti dengan ruang tidak terputus
+733 Kuantiti sebagai teks tanpa pemisah
+734 Kuantiti dengan bahagian perpuluhan sifar
+735 Kuantiti kecil
+736 Kuantiti sangat besar
+737 Kuantiti sifar
+738 Singkatan CMYK
+739 CMYK penuh
+740 Satu dakwat
+741 CMYK ditambah satu Pantone
+742 Nama penuh Pantone
+743 Tujuh dakwat bahagian hadapan
+744 Pantone sahaja, tanpa CMYK
+745 Huruf besar-kecil bercampur dan ruang berlebihan
+746 Pantone yang sama dengan C Latin
+747 Dakwat diasingkan dengan koma
+748 Pantone dimasukkan sebagai nombor
+749 Tiada dakwat, varnis sahaja
+750 CMYK pada bahagian hadapan dan belakang
+751 Bahagian belakang dengan Pantone
+752 Bahagian belakang hitam sahaja
+753 Bahagian belakang sahaja
+754 Tujuh dakwat bahagian belakang
+755 Tanda tambah berlebihan
+756 Varnis berasaskan air matt
+757 Varnis berasaskan air berkilat
+758 Nama varnis tanpa perkataan “berasaskan air”
+759 Varnis berasaskan air pada kedua-dua laluan
+760 Varnis berasaskan air pada bahagian hadapan dan belakang
+761 Varnis berasaskan air pada bahagian belakang sahaja
+762 Varnis berasaskan air laluan ke-2 pada bahagian belakang sahaja
+763 Varnis yang sama dengan ejaan berbeza
+764 Varnis UV: Berkilat
+765 Varnis UV: Matt
+766 Varnis UV dimasukkan dalam bahasa Ukraine
+767 Varnis UV pada bahagian hadapan dan belakang
+768 Varnis UV pada bahagian belakang sahaja
+769 Varnis UV dengan nama khas
+770 Varnis berasaskan air dan varnis UV serentak
+771 Timbul sahaja
+772 Timbul dalam sahaja
+773 Timbul dan timbul dalam serentak
+774 Timbul dengan ejaan berbeza
+775 Had klise kerajang tanpa kerajang
+776 Kod sebagai teks dengan sifar di hadapan
+777 Kod alfanumerik
+778 Kod sebagai nombor tanpa format
+779 Kod dan Nombor item baharu kosong
+780 Toleransi sebagai nombor
+781 Toleransi sebagai teks dengan tanda peratus
+782 Toleransi dengan koma perpuluhan
+783 Toleransi sifar
+784 Toleransi lebihan sahaja
+785 Toleransi lebihan yang sangat besar
+786 Semua lajur: hadapan, belakang, varnis, kerajang perak
+787 Kerajang emas, Pantone dan laluan varnis berasingan
+788 Kerajang hijau, tujuh dakwat, varnis UV pada bahagian belakang sahaja
+789 Bahagian belakang sahaja, dengan varnis dan timbul dalam
+790 Kerajang hologram dan timbul, tanpa Pantone
+791 Komponen stok: kuantiti besar, tanpa toleransi
+792 Tiada alternatif tersedia untuk keputusan ini (pengiraan dijalankan tanpa alternatif).
+793 Disyorkan
+794 Diterima; mesej maklumat
+795 Diterima dengan amaran
+796 Baris dilangkau
+801 Timbul CCR
+802 Timbul A
+803 Timbul B tandatangan
+804 Timbul
+805 Varnis matt
+806 Berasaskan air matt
+807 Berasaskan air berkilat
+808 UV berkilat
+809 Daun
+810 Bunga
+811 Logo
+812 Daun bawah
+813 Daun atas

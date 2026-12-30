@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Klichépositioner til prægning
+1440 Positioner for et præget emne på arket
+1441 Køb af prægeklichéer
+1442 Tillad køb af ekstra prægeklichéer
+1443 Prægeklichéer (input)
+1444 Prægeklichéer, der skal købes
+1445 Prægeklichéer, der skal købes, i alt
+1446 Nej (standard): kolonnen “Klichépositioner til prægning” begrænser et emnes positioner på arket til antallet af prægeklichéer.\nJa fjerner grænsen og tillader køb; antallet, der skal købes, vises i kolonnen “Prægeklichéer, der skal købes” på arket “Oversigt over emner”.\nKolonnen gælder kun emner med prægning (Embossing).
+1447 Klichépositioner til prægning er det højeste antal positioner for emnet på én arktype (så mange prægeklichéer findes). Samme format som for folieklichéer: “10+10” = 20; decimaler rundes ned; tom eller nul betyder ubegrænset. Gælder kun emner med en Embossing-værdi. For et emne med folie og prægning gælder den mindste af de to grænser.
+1448 Når køb af ekstra prægeklichéer er slået fra (standard), begrænser input Klichépositioner til prægning, hvor mange positioner et emne må have på én arktype. Når det er slået til, ophæves grænsen; oversigten over emner viser indtastede prægeklichéer og prægeklichéer, der skal købes (= maks. positioner på én opstilling − indtastede prægeklichéer). Køb af prægeklichéer ophæver ikke grænsen for folieklichéer og omvendt.
+1449 Højeste antal positioner for emnet på ét ark (så mange prægeklichéer findes). Heltal, decimal rundet ned eller en sum som "10+10". Tom eller nul betyder ubegrænset; gælder kun emner med prægning.
+1450 Ugyldig tekst eller en negativ værdi er en FEJL. En værdi for et emne uden prægning ignoreres med en informationsmeddelelse.
+1451 Prægning med klichégrænse
+1452 Grænse for prægeklichéer uden prægning
+1453 Kolonnen “Klichépositioner til prægning”: hvor mange positioner af emnet der kan være på ét ark (så mange prægeklichéer findes).
+1454 Tallet i kolonnen “Klichépositioner til prægning” gælder kun emner med prægning; her er Embossing tom, så tallet ignoreres (informationsmeddelelse).
+1455 Maks. positioner (prægeklichéer)
+1456 Klichépositioner til prægning: hvor mange positioner af et præget emne der er mulige på én arktype.
+1457 Maks. positioner på arket (prægning)
+1458 Hvor mange prægeklichéer der skal købes: se kolonnen “Prægeklichéer, der skal købes” på arket “Oversigt over emner”
+1459 “Klichépositioner til prægning”: emnets positioner på en opstilling overstiger den ikke
+1460 “Prægeklichéer, der skal købes” = maks. positioner på én opstilling − indtastede prægeklichéer; uden køb — 0
+1461 køb af prægeklichéer: ja
+1462 køb af prægeklichéer: nej
+1463 ingen kolonner “Prægeklichéer, der skal købes”
+1464 “Klichépositioner til prægning” = {0} → 0 efter nedrunding — ingen grænse
+1465 “Klichépositioner til prægning” = {0}, men der er ikke angivet prægning — tallet ignoreres og begrænser ikke placeringen
+1466 Ingen handling nødvendig; hvis emnet har prægning, så udfyld “{0}”
+1467 “Tillad køb af ekstra prægeklichéer” = {0}: grænsen “Klichépositioner til prægning” gælder ikke
+1468 Emnet må højst optage {0} positioner på arket (“Klichépositioner til prægning”), og der er ingen kompatible emner til de resterende {1} positioner: slå “Tillad køb af ekstra prægeklichéer” til, skift “Prægning på ét ark”, eller øg værdien i kolonnen

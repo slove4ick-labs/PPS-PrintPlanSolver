@@ -1,0 +1,286 @@
+521 No lo envíes a imprimir — consulta la hoja «Autocomprobación»
+523 ¿Descargar e instalar la actualización ahora? La aplicación se reiniciará; se conservarán los ajustes, las plantillas, los datos de entrada y salida y los registros.
+524 Espera a que termine el cálculo antes de instalar la actualización.
+525 La instalación solo está disponible en la versión EXE portátil para Windows.
+526 No se pudo determinar el archivo EXE de la aplicación que hay que reiniciar.
+527 Debes volver a extraer el paquete completo de la aplicación.
+528 Restablecer al 100 % (Ctrl + 0). Usa Ctrl + rueda del ratón para ajustar el zoom.\nLa escala y el tema se guardan cuando «Recordar mis ajustes» está activado.
+529 Detiene el cálculo en cualquier etapa. Los archivos escritos parcialmente en esta ejecución se eliminan.
+530 Tras el cálculo, aquí aparecerán el número de tipos de distribución, las infracciones y las mejores alternativas.
+531 Comprobación rápida sin ejecutar el cálculo: nombres duplicados, cantidades vacías, barnices o foil sospechosos y exceso de colores.
+532 Selecciona una fila de la hoja «Variantes de cálculo» para copiar sus ajustes a la pestaña Parámetros.
+533 Selecciona dos archivos PrintPlan_*.xlsx para comparar los tipos de distribución, las cantidades y la colocación de las piezas.
+534 Elementos de foil distintos; sin piezas sin foil
+535 Máximo de tintas por hoja (sin contar el barniz acuoso; máx. 7)
+536 Mezclar piezas impresas por ambas caras con piezas impresas solo por el anverso
+537 Mezclar piezas con y sin 2.ª pasada de barniz acuoso
+538 Barniz acuoso, 2.ª pasada. Prohibido (predeterminado): todas las piezas de una hoja deben usar el mismo barniz en la 2.ª pasada o ninguna. Permitido: solo algunas piezas pueden requerir la 2.ª pasada, pero dos barnices distintos en la 2.ª pasada siguen siendo incompatibles.
+539 En Colors, las dos columnas de barniz acuoso y Lacquer_UF, el texto posterior a «+» describe el reverso. Permitido de forma predeterminada: las piezas impresas por el reverso pueden compartir hoja con las piezas impresas solo por el anverso.
+540 Mezclar en una hoja piezas con estampado de foil y sin foil
+541 Materiales de foil distintos (plata + oro) en una misma hoja
+542 Elementos de foil (clichés) en una misma pista (columna)
+543 Máximo de tipos de distribución por pieza (0 = sin límite)
+544 Hilos de CP-SAT (fijos en modo determinista)
+545 Cálculo principal: límite de tiempo por grupo de piezas, s
+546 Asesor «Eliminar un tipo de distribución»: límite de tiempo por opción, s
+547 Variantes: refinar el número de hojas tras minimizar los tipos de distribución, s
+548 «Coste del tipo de distribución»: límite de tiempo por número de tipos, s
+549 Refinar 2–3 tipos de distribución: límite de tiempo por grupo, s (0 = desactivado)
+550 Equipo modesto (hasta 4 núcleos y 8 GB de RAM): límites más cortos y 4 hilos. Las variantes siguen ejecutándose en paralelo. El banco de distribuciones y el refinamiento están activados, por lo que el número de tipos suele ser el mismo que en el modo Medio; el número de hojas puede ser algo mayor.
+551 Equipo de oficina típico (4–8 núcleos): ajustes equilibrados. Predeterminado.
+552 Equipo de alto rendimiento (8 o más núcleos, 16 GB o más): límites más largos, 16 hilos, más refinamiento, 3 alternativas y más pares de interruptores para obtener mejores resultados y más opciones; el cálculo tarda varias veces más.
+553 Establece manualmente todos los límites y cantidades (los campos de abajo pasan a ser editables).
+554 Los ajustes preestablecidos Ligero / Medio / Pesado fijan los límites de tiempo, los hilos de CP-SAT, las alternativas y los pares de interruptores (los campos de abajo son de solo lectura). En modo Manual, edita los campos de abajo.\nEl modo no depende del número de núcleos del procesador, por lo que el mismo modo da el mismo resultado en cualquier equipo; un equipo más lento tarda más. La recomendación según los núcleos se muestra a la derecha.
+555 Límites de tiempo de los solucionadores exactos. Un límite mayor puede mejorar el resultado (menos hojas que emitir),\npero tarda más. El número de tipos de distribución suele demostrarse en pocos segundos.
+556 Piezas de stock (marca las piezas del libro de entrada):
+557 Selecciona las piezas de stock que pueden imprimirse por encima de la cantidad pedida sin límite de tolerancia de exceso (el sobrante va a stock). Se aplica cuando «Piezas de stock» = Sí.
+558 Busca la N mínima y la tolerancia mínima de exceso/defecto que eliminan las infracciones o un tipo de distribución.
+559 En el libro de entrada, «+» en Colors / barniz acuoso 1.ª pasada / barniz acuoso 2.ª pasada / Lacquer_UF separa el anverso (antes de «+») del reverso (después de «+»).\nLos límites de tintas, CMYK/Pantone, cada pasada de barniz acuoso y el barniz UV se comprueban por separado para cada cara.
+560 Sí (predeterminado): la misma entrada y los mismos ajustes producen el mismo resultado en cualquier equipo, con un número fijo de hilos de CP-SAT y límites de tiempo deterministas. No: más rápido en equipos multinúcleo, pero los resultados pueden variar ligeramente entre ejecuciones.
+561 Predeterminado: No (v3.6.3). Los resultados dependen solo del libro de entrada y de los ajustes. Sí: las mejores distribuciones se guardan en la carpeta cache junto a la aplicación y sirven de punto de partida para el siguiente cálculo del mismo pedido (incluso tras cambiar los ajustes, si la distribución sigue siendo válida).
+562 Sí: todas las distribuciones encontradas por la heurística, el modelo exacto, la caché y los cálculos de piezas sueltas y de pares se reúnen en un banco; un modelo aparte elige la mejor combinación de tipos de distribución y cantidades.
+563 Sí: añade una hoja «Bloqueos» que indica qué pieza o regla impide eliminar un tipo de distribución.
+564 De 1 a 7. Una hoja no puede tener más de 7 tintas (el barniz acuoso tiene su propia sección).
+565 Introduce siempre porcentajes: 15 o 15 % significa 15 %; 0,5 significa 0,5 %. Hasta 999 999 999 % (prácticamente sin límite).
+566 Introduce siempre un porcentaje. 0 prohíbe el defecto; 100 o más permite imprimir hasta 1 ejemplar (una pieza no puede tener cantidad cero).
+567 La tolerancia se aplica como máximo a N piezas (el programa elige cuáles); todas las demás piezas se imprimen exactamente en la cantidad pedida.\nConsulta las hojas «Reserva de tipos», «Bloqueo de grupos» y «Coste de tipos» para ver sugerencias.
+568 Distribuye las piezas en hojas. El libro de entrada no se modifica: el resultado se guarda en un archivo aparte.
+570 Sí: las piezas de stock seleccionadas pueden imprimirse por encima de la cantidad pedida sin límite de tolerancia de exceso; el sobrante va a stock y no cuenta para N.\nNo (predeterminado): a las demás piezas se les aplica la tolerancia normal.
+571 No (predeterminado): la columna «Posiciones de cliché de foil» limita el número de posiciones que una pieza puede ocupar en una hoja al número de clichés.\nSí elimina ese límite y permite comprar clichés adicionales; el número que hay que comprar aparece en la columna «Compra de clichés de foil» de la hoja «Resumen de piezas».\nEsta columna solo se aplica a las piezas con foil (columna «Color del foil» o la antigua columna Foil).
+572 Una alternativa puede usar hasta este porcentaje más de hojas (incluida la puesta a punto) que el resultado principal.
+573 En el libro de entrada, «+» en Colors, en las columnas de barniz acuoso de 1.ª y 2.ª pasada y en Lacquer_UF separa el anverso (antes de «+») del reverso (después de «+»).\nCada pasada de barniz acuoso, el límite de tintas, CMYK/Pantone y el barniz UV se comprueban por separado para cada cara.
+574 Activado: tus ajustes, límites de tiempo, escala y tema se guardan en user_settings.json y, la próxima vez, tienen prioridad sobre los predeterminados (settings.json).\nDesactivado: la aplicación se inicia siempre con los ajustes predeterminados.
+575 Restablece todos los campos a sus valores predeterminados (settings.json). Requiere confirmación.
+576 Elimina las distribuciones guardadas de la carpeta cache. El siguiente cálculo empezará desde cero.
+577 Crea en la carpeta seleccionada una plantilla de libro de entrada con ejemplos de valores válidos en cada columna y una guía de condiciones (.md). Estos archivos se pueden dar a una IA para convertir las hojas de cálculo de los responsables al formato de la calculadora.
+578 Abre la carpeta de la aplicación y selecciona el archivo de ajustes (user_settings.json o settings.json) para que puedas compartirlo con otro usuario y comparar resultados.
+579 La columna «Color del foil» (o la antigua columna Foil). Nivel de HOJA: Permitido deja que las piezas con foil y sin foil compartan hoja; Prohibido exige que la hoja contenga solo piezas con foil o solo piezas sin foil.\nQue las piezas sin foil puedan compartir pista lo controla «Elementos de foil en una pista».
+580 El material del foil procede de la columna «Color del foil» y se normaliza con el diccionario de materiales (por ejemplo, plata). Una pista siempre usa un solo material.
+581 Una pista es una columna a lo largo del lado más largo de la hoja. Foils de distintos colores nunca pueden compartir pista.\n«Un elemento de foil por pista» solo admite el mismo elemento.\n«Un elemento de foil y piezas sin foil» admite un elemento y piezas sin foil.\n«Elementos de foil distintos; sin piezas sin foil» admite elementos distintos, pero no piezas sin foil.\n«Elementos de foil distintos y piezas sin foil» (predeterminado) admite todo a la vez.\nSi no hay clichés suficientes para llenar una pista (primer y tercer modo), compra más clichés o permite una hoja parcial.
+582 Permite que las piezas que solo usan tintas CMYK compartan hoja con piezas con Pantone.
+583 La columna Lacquer_UF. Dos barnices UV distintos nunca pueden usarse en la misma hoja.
+584 La columna Embossing. Homogéneo: todas las piezas usan el mismo cliché o ninguna lo usa. Un elemento y sin relieve: un cliché puede combinarse con piezas sin relieve. Cualquier mezcla (predeterminado): clichés distintos y piezas sin relieve pueden compartir hoja.
+585 La columna Debossing. Homogéneo (predeterminado): todas las piezas tienen el mismo valor de Debossing o ninguna lo tiene. El modo mixto permite un valor de Debossing junto con piezas sin Debossing.
+586 Normas de puesta a punto del archivo de normas: porcentaje de la cantidad de la distribución, según el escalón de cantidad y el número de colores.
+587 La tolerancia de exceso/defecto se aplica como máximo a este número de piezas del pedido. Todas las demás piezas se imprimen exactamente en la cantidad pedida. La aplicación elige qué piezas reciben la tolerancia.
+588 Número máximo de tipos de distribución distintos (T1, T2, …) en los que puede aparecer una misma pieza. 1 significa que cada pieza aparece en un solo tipo de distribución; 0 significa sin límite; el valor predeterminado es 2. Esta restricción se aplica a la heurística, al modelo exacto, a las variantes y a la autocomprobación (V49).
+589 Solo para una hoja RESIDUAL: úsalo cuando una pieza no pueda llenar una hoja por sí sola (por ejemplo, porque solo tiene dos clichés de foil) y una hoja completa requeriría un tipo de distribución adicional o incumpliría la tolerancia.\nSí permite un tipo de distribución parcial por grupo de piezas compatibles; las posiciones vacías se minimizan (se muestran como «○ posición vacía» en el esquema).\nNo (predeterminado): las piezas compatibles llenan las posiciones restantes según las reglas de tolerancia (N piezas con tolerancia y «Piezas de stock»).
+590 «Hoja residual parcial» solo se aplica a una pieza sobrante que no puede llenar una hoja por sí sola (consulta la ayuda del campo).
+591 «Máximo de tipos de distribución por pieza» limita en cuántos tipos de distribución distintos puede estar la misma pieza (0 significa sin límite).
+592 ¿Detener el cálculo? El resultado de esta ejecución no se guardará.
+593 Este resultado no tiene variantes (el cálculo se ejecutó sin variantes).
+594 Elige dónde guardar la plantilla de entrada y la guía de condiciones
+595 «Piezas de stock» está en Sí, pero no hay piezas seleccionadas (consulta la pestaña «Cantidad, tolerancia, puesta a punto»).
+596 Mis ajustes se han guardado (user_settings.json).
+597 «Recordar mis ajustes» está desactivado; la próxima vez se usarán los ajustes predeterminados.
+598 ¿Restablecer todos los parámetros, límites de tiempo y la estructura de datos a sus valores predeterminados?
+599 Selecciona un libro de Excel existente (no un archivo temporal ~$…).
+600 Los ajustes se han aplicado en la pestaña Parámetros.\nEjecuta «Generar plan de impresión» para obtener un resultado completo con estos ajustes.
+601 Reglas del libro seleccionado y de los ajustes actuales
+602 El cálculo sigue en curso. ¿Cancelarlo y salir de la aplicación?
+603 Los ajustes actuales difieren de los predeterminados (settings.json).\n\n¿Guardarlos en user_settings.json y mostrar ese archivo? Se activará «Recordar mis ajustes».\nNo — mostrar el settings.json predeterminado (NO coincide con los ajustes actuales).
+604 \nEntrega ambos archivos a la IA: la plantilla muestra el formato y la guía explica las reglas.
+605 No se encontró settings.json; se aplicaron los ajustes predeterminados. Guárdalos con el botón «Guardar settings.json».
+606 settings.json: encabezado de columna vacío para 
+607 settings.json: dos columnas tienen el mismo encabezado
+608 settings.json: el nombre de la hoja de piezas (sheets → parts) no puede estar vacío
+609 unidades de tiempo deterministas (≈ segundos en un equipo de 8 núcleos; más en uno más lento)
+610 Mejores alternativas sin infracciones (consulta la hoja «Variantes de cálculo»):
+611 Para aplicar los ajustes de una alternativa, usa «Aplicar alternativa…».
+612 No se encontraron alternativas sin infracciones mejores que el resultado principal.
+613 llamadas al solucionador se detuvieron en el límite de tiempo real y no en el determinista; esta parte del resultado puede diferir en otro equipo (consulta la hoja «Tiempos por etapa»). Para CP-SAT, establece settings.json → solver → det_wall_cap_sec = 0; para el solucionador de respaldo PuLP/HiGHS/CBC (sin CP-SAT), aumenta el límite de tiempo del asesor.
+614 Una hoja contiene {L} pistas × {S} posiciones por pista = {POS}. Una pista es una línea en el sentido de alimentación: {SPOS}. Sin foil, la cuadrícula es {PLAIN}; con foil, es {FOILG} (una pista baja por una columna a lo largo del lado más ancho de la hoja). La hoja se alimenta por el borde ancho y no se gira. Cada posición conserva la misma pieza durante toda la tirada. El esquema y el PDF identifican cada posición y muestran el foil, el relieve, el barniz acuoso/UV, las tintas CMYK/Pantone y los procesos del reverso. Los bordes de las celdas indican qué cara lleva barniz UV; los rellenos de foil muestran el material real (blanco significa sin foil; violeta significa desconocido).
+615 En Colors, en las dos columnas de barniz acuoso y en Lacquer_UF, el texto anterior a «+» describe el anverso y el posterior describe el reverso. Las dos columnas de barniz acuoso especifican la 1.ª y la 2.ª pasada de forma independiente. El foil no se divide por caras. Los límites de tintas, la compatibilidad CMYK/Pantone y las reglas de barnizado se comprueban por separado para cada cara; las reglas del reverso solo se aplican a las piezas con impresión por el reverso. La puesta a punto usa el número de tintas de la cara mayor. Los resultados y esquemas muestran las dos pasadas de barniz acuoso, el barniz UV y las tintas por cara. El interruptor que controla si las piezas impresas por el reverso pueden mezclarse con las impresas solo por el anverso está activado de forma predeterminada.
+616 Los colores de la columna de entrada se combinan en toda la hoja y se comprueban por separado para el anverso y el reverso. El separador estándar es el punto y coma; las comas se aceptan con una advertencia. CMYK significa Cyan, Magenta, Yellow y Black. Cada cara puede usar como máximo el límite de tintas configurado y nunca más de siete. Una pieza que por sí sola supere el límite no puede colocarse. Los nombres de las tintas se normalizan en cuanto a mayúsculas, espacios y letras cirílicas/latinas de aspecto idéntico. Una barra, un «&», «and» o su equivalente ucraniano entre nombres no se trata como separador y genera una advertencia.
+617 Cuando está permitido, una pieza que solo usa tintas CMYK puede compartir hoja con una pieza que usa Pantone. Cuando está prohibido, deben imprimirse en hojas distintas. El límite de número de tintas se aplica siempre.
+618 El barniz acuoso se introduce en columnas separadas de 1.ª y 2.ª pasada; «+» separa el anverso y el reverso de forma independiente en cada columna. En cada cara, las piezas deben usar el mismo barniz en la 1.ª pasada (o todas omitirlo). Barnices con nombres distintos en la columna de 2.ª pasada nunca pueden compartir hoja. De forma predeterminada, las piezas que requieren 2.ª pasada no pueden mezclarse con las que no la requieren; activar el interruptor permite esa mezcla de presencia/ausencia cuando el barniz de 2.ª pasada con nombre es, por lo demás, el mismo. Los nombres se normalizan en cuanto a mayúsculas, espacios sobrantes y letras cirílicas/latinas de aspecto idéntico.
+619 Cuando está permitido, las piezas con barniz UV pueden compartir hoja con piezas sin barniz UV. Cuando está prohibido, una hoja debe contener un único tipo de barniz UV compartido o solo piezas sin barnizar. Dos tipos distintos de barniz UV nunca pueden compartir hoja.
+620 Una pieza lleva estampado de foil cuando su columna Color del foil (o la antigua columna Foil) está rellena. Cuando está permitido, las piezas con foil y sin foil pueden compartir hoja. Cuando está prohibido, una hoja debe contener solo piezas con foil o solo piezas sin foil.
+621 El material del foil se lee de Color del foil y se normaliza con el diccionario de materiales de foil; por ejemplo, «Silver» y «foil plata» se resuelven como plata. Un valor solo se reconoce cuando toda la celda nombra un único material del diccionario; las palabras adicionales crean un material distinto, no reconocido, y una advertencia. Los valores antiguos de Foil se normalizan por nombre de color y los nombres desconocidos siguen siendo distintos. Las palabras de posición no afectan a la identidad del material. En una misma pista se permite un solo material de foil. Pistas distintas pueden usar materiales distintos solo cuando este interruptor está activado; en caso contrario, toda la hoja se limita a un único material. Las pistas de foil parcialmente vacías solo se admiten en los modos de elementos de foil aplicables.
+622 Una pista es una columna que baja por el lado más ancho de la hoja. Un elemento de foil es el material normalizado más el valor de Elementos de estampado de foil; un patrón vacío significa que el elemento es solo el material. En el formato antiguo Foil, distintos descriptores de posición pueden definir elementos distintos. Una pista nunca puede mezclar materiales de foil. Los cuatro modos controlan si una pista puede contener uno o varios elementos de foil y si pueden compartirla piezas sin foil. En los modos que exigen una pista de foil completa, si faltan clichés hay que comprar más o activar la hoja residual parcial; de lo contrario, la pieza no se puede colocar. Los valores antiguos de los interruptores se asignan a los modos actuales correspondientes.
+623 Una celda Embossing rellena identifica un cliché de relieve. «Solo hoja homogénea» exige que todas las piezas de una hoja tengan el mismo elemento de relieve o ninguna lo tenga. «Un elemento y sin relieve» permite un elemento junto con piezas sin relieve. «Cualquier mezcla» permite elementos distintos y piezas sin relieve. Los ajustes antiguos de EmbossNoneMix se convierten al modo actual equivalente con un aviso.
+624 La columna Debossing identifica el proceso de bajorrelieve. En el modo homogéneo predeterminado, una hoja contiene un único valor de Debossing compartido o solo piezas sin Debossing. El modo mixto permite un valor de Debossing junto con piezas que no lo tienen. Valores de Debossing distintos nunca pueden compartir hoja.
+625 Posiciones de cliché de foil es el número máximo de posiciones de esta pieza en un tipo de hoja. Valores como «10+10» se suman; los valores fraccionarios se redondean hacia abajo. En blanco, o cero tras el redondeo, significa sin límite, con un aviso para una fracción positiva que se redondea a cero. El límite se ignora en las piezas sin foil.
+626 Cuando la compra de clichés de foil adicionales está desactivada (predeterminado), el dato de entrada Posiciones de cliché de foil limita cuántas posiciones de una pieza pueden aparecer en un tipo de hoja. Cuando está activada, ese límite se elimina; el resumen de piezas indica el máximo de posiciones y los clichés adicionales que hay que comprar. El límite de entrada solo se aplica a las piezas con un valor de Color del foil (o Foil antiguo).
+627 De forma predeterminada, cada posición de la hoja debe contener una pieza. Si un límite de clichés deja posiciones sin llenar, las piezas compatibles pueden llenarlas según las reglas de tolerancia y stock. Cuando se permiten hojas residuales parciales, el modelo exacto de CP-SAT puede dejar posiciones vacías en como máximo un tipo de hoja por grupo de compatibilidad, y solo cuando sea necesario para reducir el número de tipos o evitar infracciones de tolerancia; las posiciones vacías se minimizan. La heurística usa hojas parciales solo cuando una pieza no puede colocarse de otro modo. Las posiciones vacías se marcan en los esquemas y se cuentan en el informe de tipos de hoja. Los solucionadores de respaldo PuLP/HiGHS/CBC no construyen hojas parciales.
+628 Cuando el modo stock está activado, las piezas seleccionadas pueden imprimirse por encima de su cantidad pedida sin límite superior de tolerancia; el sobrante es stock y no consume la asignación compartida de las piezas impresas dentro de la tolerancia. El defecto sigue contando contra esa asignación. Las piezas de stock pueden ayudar a llenar una hoja cuando otra pieza no puede llenarla sola. Los nombres seleccionados que no figuren en la entrada se ignoran con un aviso.
+629 El número de pistas de foil no puede superar las {L} pistas de la distribución ni el límite de {MF} estaciones de foil de la máquina. El límite efectivo de esta ejecución es {FF}. Los usuarios no pueden cambiar esta constante de la máquina. Los esquemas, leyendas y PDF admiten cualquier número de pistas configurado.
+630 Las tolerancias de exceso y defecto son siempre porcentajes. Una pieza solo puede quedar fuera de la tolerancia si está entre las N piezas como máximo autorizadas a usarla; todas las demás deben coincidir exactamente con la cantidad pedida. El solucionador elige qué piezas usan la asignación. La tolerancia se comprueba sobre hojas netas, ninguna pieza puede tener producción cero y las infracciones se informan con su causa. El resumen de piezas marca las cantidades exactas como OK y las piezas que usan tolerancia por separado.
+631 El programa elige automáticamente la cantidad de impresión de cada tipo de hoja. La cantidad de un tipo no puede ser inferior al número mínimo de hojas netas configurado.
+632 Una pieza puede aparecer como máximo en N tipos de hoja distintos. N = 1 mantiene toda su tirada en una sola distribución; N = 0 significa sin límite y el valor predeterminado es 2. Este límite se aplica en toda la planificación, la resolución exacta, el análisis de costes, los consejos y las variantes de cálculo. El resumen de piezas muestra el número real y los nombres de los tipos; la autocomprobación independiente verifica el límite. Un límite menor puede aumentar el número de tipos, el sobrante o las infracciones de tolerancia.
+633 La puesta a punto se calcula como porcentaje de las hojas netas de un tipo de hoja usando templates/makeready_norms.xlsx. El rango aplicable se elige según la cantidad de hojas; el grupo de máquina es el menor número de tintas admitido que sea al menos el de la hoja, y se usa la norma activa más alta de ese grupo. La falta de normas de máquina genera una advertencia. El modelo exacto de CP-SAT minimiza las hojas netas junto con la puesta a punto, pero el Excel, los esquemas y el PDF entregados solo informan de las hojas netas.
+634 El modelo exacto, el banco de distribuciones, el refinamiento y el plan final usan el mismo orden de prioridad: nunca incumplir las reglas estrictas de compatibilidad ni de la máquina; primero minimizar las piezas fuera de tolerancia y el tamaño de cada desviación; después las piezas que superan la asignación común N; después los tipos de hoja; con las hojas parciales activadas, minimizar las posiciones vacías; después el número de piezas que usan tolerancia, el total de hojas netas más la puesta a punto y, por último, la dispersión de las cantidades de impresión. N es común a todo el pedido, por lo que el solucionador evalúa combinaciones entre grupos de compatibilidad en lugar de gastar la asignación en el orden de procesamiento. Primero se ejecuta la heurística y luego se resuelven las piezas compatibles grupo por grupo. Los solucionadores se prueban por orden: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC y, por último, la heurística. CP-SAT admite cantidades de hoja arbitrarias y puede demostrar un mínimo global; los solucionadores de respaldo usan cantidades candidatas. Si un límite de tiempo impide demostrar el mínimo, el solucionador exacto también comprueba si es viable un tipo menos. El resultado solo se acepta si mejora la heurística; después se refinan las distribuciones duplicadas y las cantidades, y la salida se comprueba de forma independiente.
+635 Los límites de tiempo de los solucionadores se configuran en la aplicación o en settings.json. Hay límites distintos para la resolución principal por grupo de compatibilidad, para el asesor por sugerencia, para las variantes de cálculo por grupo, para el refinamiento de cantidades de hojas y para el análisis del coste de tipos por número de tipos candidato. Límites más altos pueden mejorar el resultado, pero tardan más; una búsqueda de cantidades de hojas limitada en el tiempo puede usar toda la asignación. Los valores no válidos o fuera de rango detienen el procesamiento con un error explicativo.
+636 El informe Reserva de tipos muestra, para cada grupo de compatibilidad, las piezas, las cantidades, los números de tipos de la heurística y finales, la cota inferior garantizada, el mínimo demostrado, la reserva y las sugerencias del asesor. Las sugerencias prueban las menores concesiones individuales de tolerancia o cambios de interruptores que podrían eliminar un tipo y luego se verifican en Variantes de cálculo. CP-SAT usa un límite de tiempo determinista cuando está disponible; los resultados distinguen: encontrado, demostrado imposible y no determinado dentro del límite. Los diagnósticos del objetivo, la cota inferior y la brecha de la fase B se informan cuando están disponibles.
+637 El informe Bloqueo de grupos explica qué regla impide que cada par de grupos de compatibilidad comparta hoja —por ejemplo, límites de tintas, CMYK/Pantone, barniz, foil o relieve— y si un interruptor podría eliminar el conflicto.
+638 El análisis del coste de tipos prueba los números totales de tipos desde la cota inferior garantizada hasta dos por encima del resultado. Para cada candidato informa de las hojas netas del mejor plan, con la puesta a punto incluida en el objetivo, y del sobrante. El indicador de Pareto identifica las filas no dominadas simultáneamente en número de tipos, hojas y sobrante. El estado distingue un mínimo demostrado del mejor resultado hallado dentro del límite de tiempo.
+639 Las distribuciones viables halladas por la heurística, el solucionador exacto, la caché o la generación se reúnen en un banco. Un modelo CP-SAT aparte elige una combinación de distribuciones del banco y cantidades de impresión con las mismas reglas de tolerancia, N común, tipos por pieza y puesta a punto. El resultado del banco solo se acepta si mejora el plan actual; su tamaño se muestra en el informe Reserva de tipos.
+640 La cota inferior garantizada de un grupo de compatibilidad es el máximo de: su mayor subconjunto de piezas incompatibles dos a dos, el mínimo de tipos necesarios para alojar todas las piezas y el mínimo de tipos que exigen los límites de pistas de foil. El informe Reserva de tipos explica qué restricción determina la cota. Después, el modelo exacto intenta demostrar que un número menor de tipos es imposible.
+641 Con el modo reproducible activado, la misma entrada, los mismos ajustes y las mismas versiones de solucionadores producen el mismo resultado en distintos equipos; un equipo más lento puede tardar más. Un límite de seguridad opcional en tiempo real puede detener una ejecución y queda registrado en Tiempos por etapa. La caché de soluciones puede reutilizar distribuciones válidas de ejecuciones anteriores, así que desactívala en ambos equipos al comparar resultados. Los archivos de salida solo se publican tras la autocomprobación; cancelar una ejecución elimina únicamente los archivos de esa ejecución.
+642 Tras la resolución exacta y la selección del banco, el refinamiento local fija la mayoría de las distribuciones y vuelve a resolver las piezas en grupos seleccionados de dos o tres distribuciones. Solo acepta un cambio cuando mejora todo el objetivo y se repite hasta alcanzar el límite de refinamiento. El refinamiento puede mejorar un plan, pero no demuestra el número mínimo de tipos. El progreso y las mejoras se muestran en el informe Reserva de tipos.
+643 Los modos Ligero, Medio y Pesado fijan los límites de tiempo del solucionador, los hilos de CP-SAT, el esfuerzo de refinamiento, las alternativas y las pruebas de pares de interruptores; el modo Manual deja estos ajustes al usuario. El modo seleccionado es independiente del número de núcleos del equipo. En modo reproducible, el mismo modo da el mismo resultado, aunque un equipo más lento puede tardar más. En los ajustes Solucionador y tiempo hay una recomendación de modo.
+644 La aplicación desactiva o avisa de los ajustes que entran en conflicto con otras opciones. Por ejemplo, prohibir mezclar piezas con foil y sin foil hace que no estén disponibles los modos que requieren piezas sin foil en una pista de foil. Un límite de piezas con tolerancia igual a cero desactiva los campos de tolerancia; tolerancias de exceso y defecto iguales a cero desactivan el límite N; no solicitar alternativas desactiva su asignación de hojas. Los ajustes antiguos en conflicto se corrigen con un aviso.
+645 Para los mayores grupos elegibles, el solucionador puede encontrar planes adicionales con el mismo número de tipos, sin infracciones y con un total de hojas (incluida la puesta a punto) dentro del porcentaje configurado del plan principal. Cada alternativa se diferencia en al menos un par de piezas que comparten hoja. Las alternativas pasan las mismas comprobaciones independientes de viabilidad que el plan principal.
+646 Para los grupos por encima de su cota inferior, el asesor prueba cada pieza quitándole su límite superior de tolerancia y quitando la propia pieza, mediante resoluciones exactas breves. Informa de si eso demuestra que es posible reducir un tipo, demuestra que es imposible o no permite establecer ninguna de las dos cosas dentro del límite de tiempo. CP-SAT puede identificar un núcleo de piezas responsables de la inviabilidad y evitar comprobaciones redundantes. Un informe aparte enumera los cambios de reglas que podrían eliminar un tipo; los resultados no demostrados nunca se presentan como imposibles.
+647 Las columnas opcionales PartTolPlusPct y PartTolMinusPct establecen las tolerancias individuales de exceso y defecto de una pieza como porcentajes (por ejemplo, 15 significa 15 %). Las celdas vacías usan la tolerancia global. El límite común del número de piezas que usan tolerancia también se aplica a estas piezas.
+648 Cada ejecución registra el tiempo transcurrido y el tiempo de CPU de la lectura de la entrada, la heurística, la resolución exacta, el asesor, el análisis del coste de tipos, las alternativas, el análisis de bloqueos, las variantes, el Excel, el PDF y la autocomprobación. El informe incluye las llamadas al solucionador, los límites de tiempo alcanzados, los óptimos demostrados, el tiempo determinista y su coste aproximado específico de la máquina. Los tiempos no afectan a la planificación. Los escenarios reproducibles equivalentes se calculan una sola vez y se reutilizan.
+649 Tras la planificación, la aplicación valida de forma independiente el libro, los esquemas y el PDF. Las comprobaciones abarcan las tolerancias y la N común, las cantidades y la puesta a punto, las tintas y barnices por cara, el foil y el relieve, las capacidades de hoja, los grupos, las reservas, las distribuciones duplicadas, la integridad del archivo de entrada, los resultados de variantes y del asesor, los límites de tipos por pieza y la coherencia de los informes. Los resultados aparecen en la hoja Autocomprobación; cualquier comprobación fallida marca el estado general como error.
+650 Las variantes de cálculo comparan el plan principal con los ajustes estándar, un plan solo heurístico, cambios de parámetros individuales, combinaciones de interruptores, ajustes de tolerancia, cantidades mínimas de hojas y combinaciones seleccionadas. Los ajustes que no pueden afectar al pedido se informan sin recalcular. Las búsquedas binarias pueden hallar la N o la tolerancia más pequeñas que eliminan las infracciones o un tipo. El informe muestra los cambios, las diferencias de hojas netas, si el mínimo está demostrado, las recomendaciones y la calidad de Pareto; el gráfico representa los tipos frente a las hojas netas. Los escenarios pueden ejecutarse en paralelo y una variante seleccionada puede aplicarse en la aplicación.
+651 Los nombres de pieza deben ser únicos; los nombres duplicados son un error de entrada y deben combinarse. Las cantidades deben ser números enteros mayores o iguales que cero; las filas con cantidad cero se omiten. Las celdas vacías y el guion significan ausencia de valor. No se permiten cantidades, tolerancias ni números mínimos de hojas negativos. Los espacios en números como «10 000» se ignoran. Las fórmulas no se recalculan, los códigos conservan los ceros iniciales y el libro de entrada nunca se modifica; los resultados se escriben en un archivo nuevo.
+652 Todos los ajustes de planificación se configuran en la aplicación y se guardan en settings.json. Una hoja Parámetros en el libro de entrada es innecesaria y se ignora con un aviso. El nombre de la hoja de entrada, la fila de encabezados y los nombres de las columnas se configuran en settings.json. Si el libro no tiene una hoja Piezas y contiene una sola hoja, se usa esa hoja. Usa el comando de plantilla de entrada para obtener un libro con valores admitidos y explicaciones.
+653 sí
+654 Texto (las celdas numéricas también se leen como texto). Debe ser único; se distinguen mayúsculas y minúsculas y los espacios sobrantes se unifican.
+655 Un nombre vacío en una fila no vacía o un nombre duplicado es un ERROR; combina las filas de la misma pieza.
+656 Entero >= 0: una celda numérica, un texto como «10 000» o «5000,0» con parte fraccionaria cero. Cero omite la fila.
+657 Un valor en blanco, un texto no numérico, una cantidad fraccionaria, un valor negativo o una fórmula sin valor en caché es un ERROR.
+658 sí (puede estar en blanco)
+659 Separa las tintas con punto y coma; las comas se aceptan con una advertencia. CMYK significa Cyan, Magenta, Yellow y Black. Usa «+» para separar el anverso y el reverso. Cada cara está limitada al máximo configurado (nunca más de 7).
+660 Superar el límite de tintas es un ERROR. Las comas en lugar de puntos y comas y los signos más sobrantes se aceptan con una advertencia.
+661 Barniz acuoso, 1.ª pasada. Usa «+» para separar el anverso y el reverso.
+662 Un valor sin palabra clave de barniz ({keywords}) genera una advertencia porque puede ser una nota.
+663 Barniz acuoso, 2.ª pasada. Usa «+» para separar el anverso y el reverso. Las dos pasadas son independientes.
+664 Nombre del barniz UV; usa «+» para separar el anverso y el reverso.
+665 La misma comprobación de palabras clave de barniz que para el barniz acuoso; entre las palabras clave aceptadas figuran {keywords}.
+666 no (en blanco significa sin foil)
+667 Introduce solo el material del foil, por ejemplo Silver o Gold. El material se normaliza con el diccionario de la sección 5.
+668 Los colores desconocidos o las palabras adicionales se aceptan como un material distinto con una advertencia.
+669 no
+670 Patrón o elemento del cliché de foil, por ejemplo «__/__» o «Leaf». El cliché es el material más el patrón; un patrón vacío significa solo el material.
+671 Un elemento sin color de foil es un ERROR. Las notas o fechas en el elemento generan una advertencia.
+672 Formato antiguo usado antes de la versión 3.7.0, con el material y el elemento en un solo valor (por ejemplo, «Silver __/__»). Todavía se acepta, pero esta plantilla no lo usa.
+673 Rellenar esta columna junto con las nuevas columnas de color o elemento de foil en una misma fila es un ERROR.
+674 Nombre del cliché de relieve. En blanco significa sin relieve.
+676 Nombre del proceso o cliché de bajorrelieve. En blanco significa ninguno.
+677 Número máximo de posiciones de esta pieza en una hoja. Entero, decimal redondeado hacia abajo o suma como «10+10». En blanco o cero significa sin límite; solo se aplica a piezas con foil.
+678 Un texto no válido o un valor negativo es un ERROR. Un valor indicado para una pieza sin foil se ignora con un mensaje informativo.
+679 Texto; se conservan los ceros iniciales (por ejemplo, «00123456»). Una celda numérica se lee como sus dígitos; consulta la sección 8 para las salvedades sobre formatos de número.
+680 Texto o número. Se muestra junto a la pieza en el resultado.
+681 Tolerancia de exceso específica de la pieza, en porcentaje. En blanco se usa la tolerancia global de la aplicación.
+682 Los valores negativos, el texto no numérico o los valores superiores a 999 999 999 son un ERROR.
+683 Tolerancia de defecto específica de la pieza, en porcentaje. En blanco se usa la tolerancia global de la aplicación.
+684 Igual que la tolerancia de exceso.
+685 Clave interna
+686 Encabezado del libro
+687 Obligatoria
+688 Fila de Excel
+689 Qué demuestra este ejemplo
+690 Mensaje de la calculadora
+691 Cantidad leída
+692 Tintas del anverso
+693 Tintas del reverso
+694 Barniz acuoso del anverso
+695 Barniz acuoso del reverso
+696 Barniz acuoso 1.ª pasada, anverso
+697 Barniz acuoso 1.ª pasada, reverso
+698 Barniz acuoso 2.ª pasada, anverso
+699 Barniz acuoso 2.ª pasada, reverso
+700 Barniz UV del reverso
+701 Color del foil (tal como se introdujo)
+702 Color del foil (normalizado)
+703 Elementos de estampado en caliente
+704 Cliché de foil (color + patrón)
+705 Máx. de posiciones (clichés)
+706 Columna
+707 Qué introducir
+708 Qué ocurre si no es válido
+709 Color
+710 Palabras clave (inicios de palabra; UK / EN)
+711 Entrada de la celda
+712 Cómo la lee la calculadora
+713 Formato correcto
+714 Plantilla de entrada de Print Plan Solver 
+715  — guía de formato y procesamiento
+716 1. Tarea para el conversor de IA
+717 2. Cómo se construyó esta plantilla
+718 3. Requisitos del libro
+719 4. Reglas de introducción de datos
+720 4.1. Generales
+721 4.2. Referencia de columnas
+722 4.3. Cómo afecta cada columna al plan
+723 5. Diccionario de colores de foil (normalización de «
+724 6. Entradas rechazadas (errores)
+725 7. Aceptadas con advertencias (corrígelas en el origen si es posible)
+726 8. Entradas ambiguas: aceptadas, pero no interpretadas como se pretendía
+727 9. Mensajes de la calculadora mostrados para esta plantilla
+728 10. Flujo de conversión con IA
+729 Fila mínima
+730 Cantidad como entero
+731 Cantidad como texto con separador de miles
+732 Cantidad con espacio de no separación
+733 Cantidad como texto sin separadores
+734 Cantidad con parte decimal cero
+735 Cantidad pequeña
+736 Cantidad muy grande
+737 Cantidad cero
+738 Abreviatura CMYK
+739 CMYK desarrollado
+740 Una sola tinta
+741 CMYK más un Pantone
+742 Nombres completos de Pantone
+743 Siete tintas en el anverso
+744 Solo Pantone, sin CMYK
+745 Mayúsculas y minúsculas mezcladas y espacios sobrantes
+746 El mismo Pantone con C latina
+747 Tintas separadas por comas
+748 Pantone introducido como número
+749 Sin tintas, solo barniz
+750 CMYK en anverso y reverso
+751 Reverso con Pantone
+752 Reverso solo en negro
+753 Solo reverso
+754 Siete tintas en el reverso
+755 Signo más sobrante
+756 Barniz acuoso mate
+757 Barniz acuoso brillante
+758 Nombre de barniz sin «acuoso»
+759 Barniz acuoso en ambas pasadas
+760 Barniz acuoso en anverso y reverso
+761 Barniz acuoso solo en el reverso
+762 Barniz acuoso de 2.ª pasada solo en el reverso
+763 El mismo barniz con otra ortografía
+764 Barniz UV: brillante
+765 Barniz UV: mate
+766 Barniz UV introducido en ucraniano
+767 Barniz UV en anverso y reverso
+768 Barniz UV solo en el reverso
+769 Barniz UV con nombre personalizado
+770 Barniz acuoso y UV juntos
+771 Solo relieve
+772 Solo bajorrelieve
+773 Relieve y bajorrelieve juntos
+774 Relieve con otra ortografía
+775 Límite de clichés de foil sin foil
+776 Código como texto con ceros iniciales
+777 Código alfanumérico
+778 Código como número sin formato
+779 Code y New Item en blanco
+780 Tolerancia como números
+781 Tolerancia como texto con signos de porcentaje
+782 Tolerancia con coma decimal
+783 Tolerancia cero
+784 Solo tolerancia de exceso
+785 Tolerancia de exceso muy grande
+786 Todas las columnas: anverso, reverso, barnices, foil plata
+787 Foil oro, Pantone y pasada de barniz separada
+788 Foil verde, siete tintas, barniz UV solo en el reverso
+789 Solo reverso, con barniz y bajorrelieve
+790 Foil holográfico y relieve, sin Pantone
+791 Pieza de stock: cantidad grande, sin tolerancia
+792 No hay alternativas para este resultado (el cálculo se ejecutó sin alternativas).
+793 Recomendado
+794 Aceptado; mensaje informativo
+795 Aceptado con advertencia
+796 Fila omitida
+801 Relieve CCR
+802 Relieve A
+803 Relieve B firma
+804 Relieve
+805 Barniz mate
+806 Acuoso mate
+807 Acuoso brillante
+808 UV brillante
+809 Hoja
+810 Flor
+811 Logotipo
+812 Hoja inferior
+813 Hoja superior

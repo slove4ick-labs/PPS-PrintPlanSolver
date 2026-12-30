@@ -1,0 +1,343 @@
+1067 alkatrészspecifikus tűrés — a PartTolPlusPct / PartTolMinusPct oszlopok a bemeneti munkafüzetben
+1068 nincs lap
+1069 nem alkalmazásparaméter
+1070 nincs alkalmazható érték
+1071 az alkatrészspecifikus tűrést a PartTolPlusPct / PartTolMinusPct bemeneti oszlopok adják meg
+1072 fő terv
+1073 nincs változás
+1074 tűrés: 
+1075 pontos mennyiség: 
+1076 új párok az íven: 
+1077 szétválasztott párok: 
+1078 rosszabb, mint #
+1079 elrendezés ennyiért: +
+1080  nettó ív (
+1081  ív elrendezésenként)
+1082 ugyanannyi elrendezés, −
+1083 ugyanannyi elrendezés, +
+1084  nettó ív — rosszabb
+1085 elrendezés ennyiért: −
+1086 eggyel kevesebb elrendezés
+1087 a tűrést használható alkatrészek legkisebb N-je szabálysértés nélkül
+1088 a tűrést használható alkatrészek legkisebb elegendő N-je
+1089 legkisebb többlettűrés
+1090 legkisebb hiánytűrés
+1091 Keresés:
+1092 Oszlopleírás
+1093 Példaleírás
+1094 Beolvasott példák
+1095 Feltételek
+1096 A bemeneti munkafüzet nem található: 
+1097 tűrésen belül: 
+1098 tűrésen belül, de fölötte 
+1101 elrendezés, nettó ív 
+1102 elrendezéstípus 
+1104 B fázis
+1105 tájékoztató üzenet
+1106 „Igen”
+1107 „Nem”
+1108 „Engedélyezett”
+1109 „Tiltott”
+1110 „Csak egységes ív”
+1111 „Egy elem dombornyomás nélkül”
+1112 „Bármilyen keverék”
+1113 „Mélynyomás nélküli alkatrészekkel együtt”
+1114 „Csak egy elem egy sávban”
+1115 „Egy elem és fólia nélküli alkatrészek”
+1116 „Különböző fóliaelemek sima alkatrészek nélkül”
+1117 „Különböző fóliaelemek és sima alkatrészek”
+1118 „Könnyű”
+1119 „Közepes”
+1120 „Nehéz”
+1121 „Kézi”
+1124 Jelentés: 
+1125 Önellenőrzés: HIBA (
+1126 ) — lásd az „Önellenőrzés” lapot
+1127 Önellenőrzés rendben (
+1128 Állapot: 
+1129  · önellenőrzés rendben (
+1130 Kész: 
+1131  elrendezés, nettó 
+1132  ív, állapot: 
+1133 , önellenőrzés: 
+1134 A bemeneti sablon nem ment át az ellenőrzésen: 
+1136 Feltételleírás: 
+1137 A megoldó gyorsítótára törölve (fájlok: 
+1138  (inaktív: 
+1139  — ajánlott: „
+1140 ”. 
+1141 A(z) „
+1142 ” mód állítja be (
+1143 ). A módosításhoz válassza a „Kézi” módot.
+1144 alapértelmezés 
+1145 például 
+1146  vagy 
+1147  mp alkatrészcsoportonként + finomítás 
+1148 
+1149 –
+1150  másodperc. Alapértelmezés 
+1151  mp.
+1152  (nincs a bemeneti munkafüzetben)
+1153 „Raktári alkatrészek” = Nem
+1154 Gépállandó (csak settings.json → machine): a fóliasávok (betétek) legnagyobb száma = 
+1155 igazolt minimum: 
+1158 A frissítési megosztás nem ellenőrizhető:\n\n
+1159 A telepítő nem indítható el:\n\n
+1160 A telepítő összetevője nem található:\n
+1161 Fól.: 
+1166 UV: 
+1176 feltételleírás
+1177 formátum- és feldolgozási útmutató
+1178 Létrehozva: 
+1179 példasorok
+1180 „
+1181 minden sor bemutatja
+1182 a megadás egy támogatott módját
+1183 Ez nem valódi megrendelés
+1184 szintetikus
+1185 Feladat
+1186 Gyártási táblázatok átalakítása
+1187 A számológép csak ezt a lapot olvassa
+1188 az üres cella jelentése
+1189 Soronként egy alkatrész
+1190 egyedinek kell lennie a munkafüzetben
+1191 Példányszám
+1192 egész darabszám
+1193 rögzítse ezt az átalakítási jelentésben
+1194 hagyja üresen
+1195 A kimenet VALUES értékeket tartalmazó .xlsx legyen
+1196 nem lehetnek hibák
+1197 Minden oszlop le van fedve
+1198 példasorok: 
+1199 a számológép kihagyja
+1200 Minden sornak van szintje
+1201 használja ezt a formátumot
+1202 elfogadott
+1203 a számológép jelenti
+1204 a számológép üzenetet ad
+1205 kizárva a számításból
+1206 A sablon nem tartalmaz olyan sort, amelyet a számológép elutasítana
+1207 figyelmeztetések: 
+1208 tájékoztató üzenetek: 
+1209 Lásd az üzeneteket
+1210 megmutatja, hogyan értelmezte a számológép az egyes sorokat
+1211 A sablon nem tartalmaz képleteket
+1212 Fóliaszín-szótár
+1213 A sablon független az aktuális számítási beállításoktól
+1214 alapértelmezett beállítások
+1215 A sablon VÁLTOZATOS példákat tartalmaz, nem valódi megrendelést
+1216 ez várt viselkedés
+1217 A munkafüzet követelményei
+1218 ideiglenes fájlok
+1219 fejlécsor
+1220 hiba
+1221 Az oszlopfejléceknek egyedinek kell lenniük
+1222 Az oszlopok tetszőleges sorrendben szerepelhetnek
+1223 Kötelező oszlopok
+1224 Opcionális
+1225 A teljesen üres sorokat kihagyja
+1226 A számológép nem módosítja a bemeneti munkafüzetet
+1227 Az adatbevitel szabályai
+1228 Az üres jelentése
+1229 a felesleges és nem törhető szóközöket összevonja
+1230 A kis- és nagybetű, valamint a cirill/latin hasonmás betűk
+1231 nem teszik a neveket
+1232 különbözővé
+1233 Előoldal / hátoldal
+1234 az első „+” előtt az előoldal
+1235 minden, ami utána van, a hátoldal
+1236 A tűrésértékek MINDIG százalékok
+1237 Oszloponként
+1238 Üres név
+1239 figyelmeztetés
+1240 Klisékorlát
+1241 NEM fogadja el
+1242 Figyelmeztetéssel elfogadott
+1243 Félreérthető bejegyzések
+1244 a számológép így olvassa
+1245 Számológép-üzenetek
+1246 Munkafolyamat
+1247 Mentsen el egy értékeket tartalmazó .xlsx munkafüzetet
+1248 Sorok: 
+1249 Alkatrész:
+1250 Festékek:
+1251 Fólia:
+1252 Lakkok:
+1258 {0} — ellenkezője
+1259 {0} (= alapértelmezett)
+1260 {0}: Igen
+1261 {0}: Nem
+1262 HIBA: {0}
+1263 HIBA {0}
+1264 Közös N: {0}. csoport — „pontos mennyiség” változat
+1265 Alternatív elrendezések: {0}. csoport
+1266 Mi akadályozza a javítást: {0}. csoport
+1267 Az elrendezés költsége: {0}. csoport, {1}
+1268 {0} elrendezés
+1269 {0} elrendezés
+1270 Finomítás: {0}. lépés ({1} elrendezés)
+1271 Változatok: {0}/{1} (folyamatok: {2})
+1272 Változatok: {0}/{1}
+1273 Párok és keresés: {0}/{1} (folyamatok: {2})
+1274 Párok és keresés: {0}/{1}
+1276 Eredmény: {0}
+1277 Módszer: {0}
+1278 Összehasonlítás: {0}
+1279 Hiba: {0}
+1280 Jelentés: {0}
+1281 A felhasználó megszakította. A befejezetlen fájlok törölve: {0}
+1282 Állapot: {0} · önellenőrzés rendben ({1}/{2}) · elrendezések: {3} (alsó korlát {4}) · nettó ívek: {5} · {6} mp
+1283 Önellenőrzés: HIBA ({0}) — lásd az „Önellenőrzés” lapot
+1284 Az eredmény nem felelt meg az önellenőrzésnek: {0}
+1285 Elrendezések: {0} (alsó korlát {1}; igazolt minimum: {2}) · nettó ívek: {3} · szabálysértések: {4}
+1286   {0}. #{1} {2} — {3} elrendezés, {4} nettó ív
+1287 Idő: {0} · CP-SAT-hívások: {1}, időkorlát elérve: {2}
+1288 {0} — {1} mp ({2} %)
+1289 Figyelem: {0} megoldóhívás állt le a valós idejű, nem a determinisztikus korlátnál — az eredménynek ez a része eltérhet egy másik gépen (lásd a „Lépések időtartama” lapot). CP-SAT esetén állítsa be: settings.json → solver → det_wall_cap_sec = 0; a PuLP/HiGHS/CBC tartalékmegoldóhoz (CP-SAT nélkül) növelje a tanácsadó időkorlátját.
+1290 A bemeneti munkafüzet ellenőrzése: {0}
+1291 Alkalmazott változat: #{0} „{1}”: {2}
+1292 Fájl: {0}. Válasszon egy sort, és kattintson a „Kijelöltek alkalmazása” gombra.
+1293 Elrendezésszámoló • Print Plan Solver {0}
+1294 A megoldó gyorsítótára törölve (fájlok: {0}).
+1295 kiválasztva: {0} (inaktív: „Raktári alkatrészek” = Nem)
+1296 kiválasztva: {0}
+1297 Bemeneti sablon: hiba — {0}
+1298 A paraméterek hibát tartalmaznak: {0}
+1299 A fájl nem található: {0}
+1300 Beállításfájl: {0}
+1301 A settings.json sérült ({0}) — az alapértelmezett beállítások lettek alkalmazva. A fájl nem módosult.
+1302 A user_settings.json sérült ({0}) — az alapértelmezett beállítások lettek alkalmazva.
+1303 A beállításaim (user_settings.json) hibát tartalmaznak: {0} — az alapértelmezettek lettek alkalmazva.
+1304 {0}–{1}, alapértelmezés {2}
+1305 {0} és {1} másodperc között. Alapértelmezés {2} mp.
+1306 A(z) „{0}” mód állítja be ({1}). A módosításhoz válassza a „Kézi” módot.
+1307 Processzormagok: {0} — ajánlott: „{1}”. {2}
+1308 legfeljebb kb. {0} {1} alkatrészcsoportonként + finomítás {2}; változatok — legfeljebb kb. {3} csoportonként minden forgatókönyvben
+1309 Gépállandó (csak settings.json → machine): a fóliasávok (betétek) legnagyobb száma = {0}.
+1310 „{0}”: a(z) „{1}” az aktuális beállításokkal nem lehetséges — „{2}” lett kiválasztva.
+1311 Elhalványított „{0}”: {1}.
+1312 Inaktív „{0}”: {1}.
+1313 Print Plan Solver {0}. A teljes változásnapló a CHANGELOG.md fájlban található.
+1314 {0}. verzió
+1315 Bemeneti sablon: {0}
+1316 Feltételleírás: {0}
+1317 Példasorok: {0}; számológép-üzenetek a sablonra: hibák {1}, figyelmeztetések {2} (szándékos — lásd a „Példaleírás” lapot).
+1318 Mappa: {0}
+1319 #{0}: {1}
+1320 {0} (nincs a bemeneti munkafüzetben)
+1321 Nincs kitöltve: {0}
+1322 Pontos modell (OR-Tools CP-SAT) csoportonként (heurisztika: {0} → {1} elrendezés)
+1323 Pontos modell ({0}) csoportonként (heurisztika: {1} → {2} elrendezés)
+1324 {0} → heurisztika (csak tartalék)
+1325 PuLP/HiGHS: a highspy nem töltődött be: {0}
+1326 Elrendezések előtte/utána: {0} → {1}; tűrésen kívül: {2}; N fölött tűréssel: {3}; nettó ívek: {4}
+1327 Rendben ({0}/{1})
+1328 VL 1: {0}; VL 2: {1}; UV: {2}
+1329 előoldal — {0}
+1330 hátoldal — {0}
+1331 {0} — {1}
+1332 OR-Tools CP-SAT: a tűrést használó alkatrészek száma {0}-val több a megengedettnél — növelje a(z) „{1}” értékét, vagy engedélyezze a keverést
+1333 a közös N a csoportok között lett elosztva (nem volt elég mindenkinek): csoport — {0}
+1334 az alsó korlát elérve ({0})
+1335 {0} elérése {1} helyett: A változat — csak többlet: {2}
+1336 B változat — csak hiány: {0}. Alkatrészspecifikus tűrés — PartTolPlusPct / PartTolMinusPct oszlopok, vagy a „legkevesebb elrendezés” mód.
+1337 B változat — csak hiány: {0}
+1338 a példányszám {0} %-áig tartó engedményekkel is lehetetlen (igazolva)
+1339 a példányszám {0} %-áig tartó engedményekkel is lehetetlen (az időkorláton belül nem megállapított)
+1340 „{0}” = Engedélyezett: +{1} pár a csoportban, +{2} pár más csoportokkal (lásd a „Számítási változatok” és a „Csoportok blokkolása” lapot)
+1341 {0}-nél kevesebb lehetetlen: a csoport ennyi alkatrésze páronként összeférhetetlen (festékek, lakkok, fólia, dombornyomás).
+1342 hátoldal: {0}
+1343 összesen {0} festék > {1}
+1344 {0}: {1}
+1345 Kapcsolóval megszüntethető: {0}
+1346 cs.{0}: {1}
+1347 ugyanannyi elrendezéssel, szabálysértés nélkül és legfeljebb +{0} % ívvel — a tanácsadó időkorlátján belül nem található; a tűrésszabálysértéssel vagy részleges ívvel rendelkező csoportokat nem vizsgálja
+1348 igen: −{0} elrendezés
+1349 {0} elrendezés, nettó ívek {1}
+1350 Tűrésen belül, de {0} alkatrész felett: nyomtatott {1}, megengedett {2}
+1351 Tűrésen belül, de {0} alkatrész felett
+1352 A példányszám a tűrésen belül van, de a megengedettnél ({0}) több alkatrész tér el a megrendelt mennyiségtől — növelje az N-t, vagy engedélyezze a keverést
+1353 A fólia a régi „Foil” formátumban van megadva (szín és elem egy névben; sorok: {0})
+1354 Nincsenek gépbeállítási normák {0} festékre — a(z) {1} festékes csoport lett használva
+1355 {0}: nyomtatott {1}, megengedett {2}
+1356 Alkatrészek: {0}, példányszám: {1} db, összeférhető csoportok: {2}, elrendezések legalább: {3}
+1357 Hibák: {0}, figyelmeztetések: {1}. A munkafüzet kiszámolható.
+1358 Hibák: {0}, figyelmeztetések: {1}. A számítás előtt javítsa a bemeneti munkafüzet hibáit.
+1359 „Forró fóliázás elemei” = „{0}”: megjegyzést / dátumot tartalmaz: „{1}”
+1360 „Fóliaklisé pozíciók” = {0} → lefelé kerekítve 0 — nincs korlát
+1361 „Fóliaklisé pozíciók” = {0}, de nincs megadva fólia — a szám figyelmen kívül marad, és nem korlátozza az elhelyezést
+1362 „Fólia színe” = „{0}”: fel nem ismert szín
+1363 „Fólia színe” = „{0}”: hasonlít a(z) „{1}” színre, de további szavakat tartalmaz: „{2}” — külön anyagként (fóliatekercsként) elfogadva: „{3}”
+1364 „Fólia színe” = „{0}”: hasonlít a(z) „{1}” színre, de további szavakat tartalmaz: „{2}”
+1365 Egynél több „+” a festékekben / lakkokban (sorok: {0})
+1366 Forró fóliázás elemei: az eltérő írásmódú azonos nevek összevonva: {0}
+1367 Fólia színe (ahogy a fájlban van): az eltérő írásmódú azonos nevek összevonva: {0}
+1368 Dombornyomás: az eltérő írásmódú azonos nevek összevonva: {0}
+1369 Az eltérő írásmódú azonos festékek összevonva: {0}
+1370 {0}: az eltérő írásmódú azonos nevek összevonva: {1}
+1371 Az oszlopban csak a szín maradjon; a minta / klisé a „Forró fóliázás elemei” oszlopba kerüljön. Egyébként külön anyag: „{0}”
+1372 {0}: a(z) „{1}” nem tűnik lakknévnek
+1373 A festékek vesszővel vannak elválasztva — külön festékekként olvasva (sorok: {0})
+1374 „{0}” fólia: az anyag nem ismerhető fel — külön anyagként elfogadva: „{1}”
+1375 „{0}” fólia: a név megjegyzést / dátumot tartalmaz: „{1}”
+1376 A bemeneti munkafüzet nem található: {0}
+1377 elrendezések {0}, nettó ívek {1}, többlet {2} db
+1378 rosszabb, mint #{0}
+1379 tűrés: {0}
+1380 pontos mennyiség: {0}
+1381 új párok az íven: {0}
+1382 szétválasztott párok: {0}
+1383 −{0} elrendezés +{1} nettó ívért ({2} ív elrendezésenként)
+1384 +{0} elrendezés −{1} nettó ívért
+1385 ugyanannyi elrendezés, −{0} nettó ív
+1386 ugyanannyi elrendezés, +{0} nettó ív — rosszabb
+1387 ★ a legkifizetődőbb elrendezéscsökkentés: {0}
+1388 Dombornyomás az íven: {0}
+1389 Fóliaelemek egy sávban: {0}
+1390 Mélynyomás az íven: {0}
+1391 Többlettűrés {0} %
+1392 Hiánytűrés {0} %
+1393 Minimum ívek elrendezésenként {0}
+1394 Tűrés {0} alkatrészre
+1395 Egy alkatrész legfeljebb {0} elrendezésen
+1396 CMYK és Pantone keverése engedélyezett + többlettűrés {0} %
+1397 CMYK és Pantone keverése engedélyezett + tűrés {0} alkatrészre
+1398 Pár: {0} + {1}
+1399 Keresés: legkisebb többlettűrés {0}
+1400 Keresés: legkisebb hiánytűrés {0}
+1401 {0} = {1} (jelenleg {2})
+1402 ellenőrzött értékek: {0}
+1403 állapot: nem megállapított — {0} tartományban a rövid időkorláton belül nem található
+1404 {0}. csoport tanácsa, {1}. lehetőség: {2}
+1405 #{0} többlet {1} %
+1406 #{0} hiány {1} %
+1407 Nem programbeállítások: {0}
+1408 részleges: {0}
+1409 minimum {0}
+1410 bemenet {0}, összegzés {1}
+1411 Minden alkatrész a tűrésen belül (+{0} % / −{1} %, alkatrészspecifikus tűrések)
+1412 Minden alkatrész a tűrésen belül (+{0} % / −{1} %)
+1413 Festékek minden oldalon ≤ {0}, és a „Festékek száma” = a nagyobb oldal
+1414 Séma: egy fóliaanyag sávonként{0}; a fóliasávok korlátja
+1415 állapot {0}
+1416 csoportok {0} / {1}
+1417 {0} duplikátum
+1418 Alkatrészek, amelyek példányszáma ≠ megrendelt, ≤ N ({0}); az „Alkatrészek összesítése” lap „Tűrésen belül” oszlopa = független számlálás
+1419 tűréssel: {0}, megengedett: {1}, „Tűrésen belül”: {2}
+1420 oldalak {0}, elrendezések {1}
+1421 ellenőrzött tanácsok: {0}
+1422 rács {0} oszlop, jelmagyarázat innen: {1}
+1423 „Szabályok”: ívgeometria = futtatási paraméterek ({0} × {1} = {2})
+1424 Minden alkatrész legfeljebb az „Alkatrészenkénti elrendezéstípusok maximális száma” ({0}) elrendezésen; az „Alkatrészek összesítése” oszlopai = független számlálás
+1425 legfeljebb: {0}
+1426 kevés klisé: {0}
+1427 {0}. csoport ({1} alkatrész)
+1428 {0}. csoport ({1} alkatrész) — „pontos mennyiség” (közös N)
+1429 elrendezések: {0}
+1430 elfogadott lépések: {0}
+1431 {0}. csoport: a lehetetlenség magja, számítások {1}, a magban {2}
+1432 {0}. csoport: {1}
+1433 folyamatok: {0}
+1434 újraszámolt forgatókönyvek: {0}
+1435 paraméterekben azonosak (az eredmény az elsőből átvéve): {0}
+1436 a munkafolyamatok teljes ideje {0} mp

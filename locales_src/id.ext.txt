@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Posisi klise emboss
+1440 Posisi komponen emboss pada lembar
+1441 Pembelian klise emboss
+1442 Izinkan pembelian klise emboss tambahan
+1443 Klise emboss (input)
+1444 Klise emboss yang harus dibeli
+1445 Klise emboss yang harus dibeli, total
+1446 Tidak (bawaan): kolom “Posisi klise emboss” membatasi jumlah posisi komponen pada lembar sesuai jumlah klise emboss.\nYa menghapus batas ini dan mengizinkan pembelian klise; jumlah yang dibeli tampil di kolom “Klise emboss yang harus dibeli” pada lembar “Ringkasan komponen”.\nKolom ini hanya berlaku untuk komponen dengan emboss (Embossing).
+1447 Posisi klise emboss adalah jumlah posisi maksimum komponen ini pada satu jenis lembar (jumlah klise emboss yang tersedia). Formatnya sama dengan posisi klise foil: “10+10” = 20; desimal dibulatkan ke bawah; kosong atau nol berarti tanpa batas. Hanya berlaku untuk komponen yang memiliki nilai Embossing. Untuk komponen dengan foil dan emboss, berlaku batas yang lebih kecil.
+1448 Jika pembelian klise emboss tambahan dinonaktifkan (bawaan), input Posisi klise emboss membatasi jumlah posisi komponen pada satu jenis lembar. Jika diaktifkan, batas dihapus; ringkasan komponen menampilkan klise emboss input dan yang harus dibeli (= posisi maksimum pada satu tata letak − klise emboss input). Membeli klise emboss tidak menghapus batas klise foil, dan sebaliknya.
+1449 Jumlah posisi maksimum komponen ini pada satu lembar (jumlah klise emboss yang tersedia). Bilangan bulat, desimal dibulatkan ke bawah, atau jumlah seperti "10+10". Kosong atau nol berarti tanpa batas; hanya untuk komponen dengan emboss.
+1450 Teks tidak valid atau nilai negatif adalah KESALAHAN. Nilai untuk komponen tanpa emboss diabaikan dengan pesan informasi.
+1451 Emboss dengan batas klise
+1452 Batas klise emboss tanpa emboss
+1453 Kolom “Posisi klise emboss”: berapa posisi komponen yang dapat ditempatkan pada satu lembar (jumlah klise emboss yang tersedia).
+1454 Angka di kolom “Posisi klise emboss” hanya berlaku untuk komponen dengan emboss; di sini Embossing kosong, jadi angka diabaikan (pesan informasi).
+1455 Posisi maks. (klise emboss)
+1456 Posisi klise emboss: berapa posisi komponen emboss yang mungkin pada satu jenis lembar.
+1457 Posisi maks. pada lembar (emboss)
+1458 Berapa klise emboss yang harus dibeli: lihat kolom “Klise emboss yang harus dibeli” pada lembar “Ringkasan komponen”
+1459 “Posisi klise emboss”: posisi komponen pada tata letak tidak melebihinya
+1460 “Klise emboss yang harus dibeli” = posisi maksimum pada satu tata letak − klise emboss input; tanpa pembelian — 0
+1461 pembelian klise emboss: ya
+1462 pembelian klise emboss: tidak
+1463 tidak ada kolom “Klise emboss yang harus dibeli”
+1464 “Posisi klise emboss” = {0} → 0 setelah dibulatkan ke bawah — tanpa batas
+1465 “Posisi klise emboss” = {0}, tetapi emboss tidak ditentukan — angka diabaikan dan tidak membatasi penempatan
+1466 Tidak perlu tindakan; jika komponen memiliki emboss, isi “{0}”
+1467 “Izinkan pembelian klise emboss tambahan” = {0}: batas “Posisi klise emboss” tidak berlaku
+1468 Komponen dapat menempati paling banyak {0} posisi pada lembar (“Posisi klise emboss”), dan tidak ada komponen yang kompatibel untuk mengisi {1} posisi sisanya: aktifkan “Izinkan pembelian klise emboss tambahan”, ubah “Emboss pada satu lembar”, atau naikkan nilai di kolom

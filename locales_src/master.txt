@@ -1,0 +1,1439 @@
+001	Sheet types
+002	Schemes
+003	Distribution matrix
+004	Part summary
+005	Check
+006	Self-check
+007	Calculation variants
+008	Problems
+009	Parts
+010	Rules
+011	Type reserve
+012	Group blocking
+013	Type cost
+014	Alternative layouts
+015	Blockers
+016	Stage timing
+017	Variant chart
+018	Part
+019	Required qty
+020	Front colors
+021	Aqueous coating, 1st pass
+022	Aqueous coating, 2nd pass
+023	Front UV coating
+024	Foil
+025	Embossing
+026	Debossing
+027	Foil die positions
+028	Code
+029	New Item number
+030	Foil color
+031	Foil stamping elements
+032	Part overs tolerance, %
+033	Part unders tolerance, %
+034	#
+035	Ordered, pcs
+036	Printed, pcs
+037	Status
+038	Parts on sheet (# name:positions)
+039	Net sheets
+040	Yes
+041	No
+042	Allowed
+043	Forbidden
+044	Homogeneous sheet only
+045	One element plus no embossing
+046	Any mix
+047	Combined with parts without Debossing
+048	Only one element in a flow
+049	One element and parts without foil
+050	Different foil elements without plain parts
+051	Different foil elements plus plain parts
+052	Light
+053	Medium
+054	Heavy
+055	Manual
+056	Input and norms
+057	Heuristic
+058	Exact model by groups
+059	Type-removal advisor
+060	Layout type cost
+061	Excel result
+062	PDF schemes
+063	HF:
+064	EMB:
+065	DEB:
+066	AQ pass 1:
+067	AQ pass 2:
+068	UV:
+069	BACK:
+070	BACK AQ pass 1:
+071	BACK AQ pass 2:
+072	BACK UV:
+073	PMS:
+074	Hologram
+075	Rose gold
+076	Silver
+077	Gold
+078	Copper
+079	Bronze
+080	White
+081	Black
+082	Burgundy
+083	Red
+084	Raspberry
+085	Pink
+086	Orange
+087	Yellow
+088	Amber
+089	Green
+090	Turquoise
+091	Light blue
+092	Blue
+093	Violet
+094	Gray
+095	Brown
+096	Beige
+097	Pearlescent
+098	Transparent
+099	Unrecognized color
+100	Sheet
+101	Sheet type
+102	Layout
+103	Position
+104	Foil material
+105	Foil die
+106	Foil lane
+107	Aqueous coating
+108	UV coating
+109	Reverse side
+110	Makeready
+111	Stock parts
+112	Pantone
+113	Sheet geometry
+114	Face and reverse
+115	Color count and color names
+116	CMYK and Pantone mix on one sheet
+117	UV coating mixed with non-UV parts
+118	Foil and plain parts on one sheet
+119	Different foil materials on one sheet
+120	Foil elements in one flow
+121	Embossing on the sheet
+122	Debossing on the sheet
+123	Partial residual sheet
+124	Print quantity tolerance
+125	Makeready norms
+126	Foil positions per part on a sheet
+127	Purchasing foil dies
+128	Foil feeds (machine limit)
+129	Sheet quantity (automatic)
+130	Maximum layout types per part
+131	Optimization order and solvers
+132	Solver time limits
+133	Layout reserve and advisor
+134	Layout cost
+135	Layout pool
+136	Lower bound on layout types
+137	Reproducibility and cache
+138	Refining two or three layouts
+139	Calculation modes
+140	Conflicting switches
+141	What prevents improvement
+142	Part-specific tolerance
+143	Quantity, coatings, and empty values
+144	Parameters configured in the app only
+145	Language
+146	Theme
+147	Interface scale
+148	Sheet schemes
+149	empty position
+150	HF: hot foil stamping; EMB: embossing; DEB: debossing; AQ pass 1 / AQ pass 2: aqueous coatings by pass; UV: UV coating; BACK: reverse side; PMS: Pantone colors. Positions remain unchanged throughout the print run.
+151	unrecognized colour
+152	no foil
+153	Back
+154	Front
+155	no inks
+156	feeds along columns ↓
+157	feeds along rows →
+158	net sheets
+159	PARTIAL
+160	empty positions
+161	inks
+162	Positions
+163	Foil (colour)
+164	Embossing / Debossing
+165	Aqueous coating, 1st pass (front)
+166	Aqueous coating, 2nd pass (front)
+167	UV coating (front)
+168	CMYK
+169	Back: inks; AQ pass 1; AQ pass 2; UV
+170	Sheet:
+171	Input columns:
+172	Active settings:
+173	Check for updates
+174	System
+175	Dark
+176	Calculation
+177	Parameters
+178	What's new
+179	Print planning calculator
+180	Version
+181	Input workbook
+182	Makeready norms file
+183	Output folder
+184	Browse
+185	Build print plan
+186	Cancel calculation
+187	Stopping…
+188	Latest calculation summary
+189	Check input workbook
+190	Apply alternative…
+191	Compare results…
+192	Input template…
+193	Processing rules
+194	Open result
+195	Open scheme PDF
+196	Open output folder
+197	Open logs
+198	Settings file
+199	Log
+200	Inks and coatings
+201	Foil and embossing
+202	Quantity, tolerance, makeready
+203	Solver and time
+204	Calculation mode
+205	Estimate
+206	Cancel
+207	Remember my settings
+208	Restore default settings
+209	Clear solver cache
+210	Close
+211	Apply selected
+212	Scenario
+213	Layouts
+214	Violations
+215	Score
+216	Level
+217	Row
+218	Message
+219	Action
+220	Lanes per sheet (long side)
+221	Parts per lane (short side)
+222	Minimum net sheets per layout type
+223	Mix CMYK and Pantone on one sheet
+224	Mix UV-coated parts with parts without UV
+225	Debossing on a sheet
+226	Embossing on a sheet
+227	Overs tolerance, %
+228	Unders tolerance, %
+229	Apply tolerance to at most N parts
+230	Use makeready norms
+231	Allow purchase of additional foil dies
+232	Partial residual sheet (empty positions)
+233	Stock parts: no overs-tolerance limit
+234	Stock parts (list)
+235	Solver cache
+236	May be mixed with parts without debossing
+237	One foil element per lane
+238	One foil element plus parts without foil
+239	Different foil elements plus parts without foil
+240	Reading and checking data
+241	Result self-check
+242	Cancelled by user.
+243	Calculation cancelled
+244	Stopping the calculation…
+245	Has violations
+246	ERROR
+247	Error
+248	Warning
+249	Heuristic search: variant {0}/{1}
+250	Exact model: group {0}/{1} ({2} parts)
+251	Done: {0} layouts, {1} net sheets, status: {2}, self-check: {3}
+252	none
+253	Blue border
+254	solid
+255	dashed
+256	double
+257	back only
+258	both sides
+259	positions remain fixed throughout the print run
+260	fill: {0}
+261	The result failed the self-check:
+262	The result failed the self-check
+263	Print planning calculator\nVersion 3.8.0
+264	Update available
+265	Automatic updates
+266	You have the latest version.
+267	Automatic updates are available in the portable EXE build.
+268	A new version is available.
+269	Current version:
+270	Changes:
+271	Zoom out (Ctrl + −)
+272	Zoom in (Ctrl + +)
+273	Default limits
+274	Refresh list from input workbook
+275	Changes to apply
+276	Current result
+277	Main result
+278	Variants: parallel processes (0 = automatic)
+279	Variants: maximum switch pairs
+280	Alternative layouts per group
+281	Alternatives: maximum additional sheets, %
+282	Calculation variants: time limit per group, s
+283	“What prevents this?”: time limit per check, s
+284	Layout pool and master selection model
+285	“What prevents this?” analysis
+286	CPU cores: 
+287	Different foil colours in the same lane are not allowed.
+288	From 1 to 7
+289	Enter time values in seconds
+290	For example
+291	0 = unlimited
+292	“Calculation variants”:
+293	Variants: search for minimum N / tolerance
+294	s
+295	for example, 15 or 0.5
+296	Unavailable: “Alternative layouts” is set to 0
+297	Unavailable
+298	A lane is a column
+299	For example, 15 or 0.5
+300	Select a row.
+301	Select exactly two files (Ctrl+click).
+302	Check the input data. See the logs and report for details.\n\n
+303	The PDF has not been created yet. Run a calculation first.
+304	Could not save user_settings.json
+305	File not found: 
+306	Select a file
+307	Result workbook
+308	Select TWO result workbooks
+309	Input template
+310	Scheme PDF
+311	Processing stopped
+312	My settings
+313	Save settings.json
+314	Input workbook check
+315	The calculator parsed
+316	Default settings restored.
+317	Stopping calculation…
+318	Result: 
+319	Method: 
+320	Comparison: 
+321	Select an output folder.
+322	Apply the alternative settings
+323	File: 
+324	Compare results
+325	Rules for the latest run
+326	Calculation in progress
+327	Two files were created:\n
+328	\nFolder: 
+329	settings.json: header_row must be an integer greater than or equal to 1
+330	Required values are missing: 
+331	Enter a number
+332	is not possible with the current settings — 
+333	selected: 
+334	 (inactive: “Stock parts” = No)
+335	up to ~
+336	 per part group + refinement 
+337	; variants — up to ~
+338	 per group in each scenario
+339	Layout types: 
+340	 (lower bound 
+341	; minimum proven: 
+342	) · net sheets: 
+343	 · violations: 
+344	 layouts, 
+345	 net sheets
+346	Timing: 
+347	 — 
+348	 s (
+349	 %)
+350	 · CP-SAT calls: 
+351	, time limit reached: 
+352	Warning: 
+353	No problems found
+354	Not found
+355	None
+356	lanes = columns ↓
+357	lanes = rows →
+358	INCOMPLETE
+359	back
+360	AQ pass 1
+361	AQ pass 2
+362	partial
+363	Back:
+364	Back AQ pass 1:
+365	Back AQ pass 2:
+366	Back UV:
+367	Sheet layouts: part positions remain fixed throughout the print run. # = part number (see the legend on the right).
+368	HF: — hot foil stamping (fill — foil colour, key in each sheet header and in the legend; white — no foil, violet — colour not recognized). EMB: — embossing (die). AQ 1: / AQ 2: — aqueous coatings for the first / second face-side passes. UV: — face UV coating. Blue border: solid thick — face UV, dashed — back UV only, double — UV on both sides. CMYK: — process colours of the part (a missing letter — no such colour). P: — Pantone. Back: — back colours; Back AQ 1: / Back AQ 2: / Back UV: — back coatings. Both-side coatings are also shown in the sheet header.
+369	Application version
+370	Number of layout types
+371	Calculation method
+372	Available solvers
+373	Unavailable solvers
+374	CPU cores
+375	Reproducible result (deterministic mode)
+376	CP-SAT workers
+377	Groups started from cache
+378	Solver versions
+379	Cross-PC comparison
+380	Layouts in pool (all groups)
+381	Compatible part groups
+382	Guaranteed lower bound on layout types
+383	Gap to lower bound, layouts
+384	Global minimum layout count proven
+385	Heuristic layout count
+386	Number of violations
+387	Parts with printed quantity different from order (within tolerance)
+388	Maximum parts allowed to vary (N)
+389	Maximum layouts for one part (actual)
+390	Parts with excess sent to stock
+391	Excess to stock, pcs
+392	Partial layouts (empty positions)
+393	Total empty positions
+394	Foil dies to purchase, total
+395	Total overrun, pcs
+396	Total underrun, pcs
+397	Quantity repacking after merge
+398	Parts processed
+399	Input workbook checksum (SHA-256)
+400	Calculation time, s
+401	Orientation
+402	Code:positions
+403	New Item number:positions
+404	Ink count
+405	Inks
+406	Coatings
+407	Aqueous coating, 1st pass: parts
+408	Aqueous coating, 2nd pass: parts
+409	UV coating: positions
+410	UV coating: types
+411	UV coating: parts
+412	Foil: positions
+413	Foil: materials
+414	Foil: types
+415	Foil: parts
+416	Foil lanes
+417	Embossing: positions
+418	Embossing: types
+419	Embossing: parts
+420	Back-side: positions
+421	Back-side: parts
+422	Debossing: positions
+423	Debossing: parts
+424	Empty positions
+425	Minimum within tolerance, pcs
+426	Maximum within tolerance, pcs
+427	Difference, pcs
+428	Difference, %
+429	Part tolerance, %
+430	Layouts containing part
+431	On layouts
+432	Foil dies (input)
+433	Max positions on one layout
+434	Dies to purchase
+435	Group
+436	Quantity, pcs
+437	Parts (#)
+438	Layouts (heuristic)
+439	Layouts (result)
+440	Lower bound (guaranteed)
+441	Group minimum (exact model)
+442	Minimum proven
+443	Reserve above lower bound, layouts
+444	Lower-bound explanation
+445	Layouts in pool
+446	Calculation status
+447	What could remove a layout (advisor)
+448	CP-SAT Phase B: objective
+449	CP-SAT Phase B: lower bound
+450	CP-SAT Phase B: gap
+451	Group A
+452	Group B
+453	Parts A
+454	Parts B
+455	Part pairs
+456	Blocking factor (pair: rule)
+457	Settings that may remove the block
+458	Conclusion
+459	Overrun, pcs
+460	Difference from main, sheets
+461	Sheets per removed layout
+462	Layouts by group
+463	Pareto (among found)
+464	Status (v3.3.0)
+465	Alternative
+466	Compared with main
+467	Layouts in group
+468	Part / rule
+469	No overs-tolerance limit (stock)
+470	Without this part
+471	Reason / suggested change
+472	Metric
+473	Value
+474	Rule
+475	Input columns
+476	Description
+477	Run parameters (internal keys)
+478	Stage
+479	Start, s
+480	Duration, s
+481	CPU time, s
+482	CPU / duration
+483	CP-SAT calls
+484	PuLP calls (HiGHS / CBC)
+485	Time limit reached
+486	Optimum proven
+487	CP-SAT: deterministic time
+488	CP-SAT: wall time, s
+489	Seconds per deterministic-time unit
+490	Wall-clock safeguard triggered
+491	Count
+492	Note
+493	Changed
+494	Method
+495	Difference from main
+496	What changed
+497	Layout types ↔ net sheets (green = best, Pareto)
+498	Best (Pareto)
+499	Other
+500	Layout types ↔ net sheets
+501	“Blockers” sheet
+502	Stock
+503	Within tolerance
+504	Underrun beyond tolerance
+505	Overrun beyond tolerance
+506	Not placed (see “Problems”)
+507	unlimited
+508	No makeready norms for 
+509	 inks; using the 
+510	 inks
+511	 (individual)
+512	 · stock: unlimited overs
+513	back: 
+514	front: 
+515	 · PARTIAL: empty positions 
+516	, feeds along columns ↓
+517	, feeds along rows →
+518	positions stay fixed for the entire print run
+519	Rule:
+520	Parameters:
+521	Do not send it to print — see the “Self-check” sheet
+522	Print planning calculator • Print Plan Solver 3.8.0
+523	Download and install the update now? The app will restart; settings, templates, input/output data, and logs will be preserved.
+524	Wait for the calculation to finish before installing the update.
+525	Installation is available only in the Windows portable EXE build.
+526	Could not determine the application EXE to restart.
+527	You need to extract the complete application package again.
+528	Reset to 100% (Ctrl + 0). Use Ctrl + mouse wheel to zoom.\nScale and theme are saved when “Remember my settings” is enabled.
+529	Stops the calculation at any stage. Partially written files from this run are removed.
+530	The number of layouts, violations, and best alternatives will appear here after calculation.
+531	Quick check without running a calculation: duplicate names, empty quantities, suspicious coatings or foil, and too many colors.
+532	Select a row from the “Calculation variants” sheet to copy its settings to the Parameters tab.
+533	Select two PrintPlan_*.xlsx files to compare layout types, quantities, and part placement.
+534	Different foil elements; no parts without foil
+535	Maximum inks per sheet (excluding aqueous coating; max 7)
+536	Mix front-and-back parts with front-only parts
+537	Mix parts with and without a second-pass aqueous coating
+538	Second-pass aqueous coating. Forbidden (default): every part on a sheet must use the same second-pass coating or none. Allowed: only some parts may require the second pass, but two different second-pass coatings remain incompatible.
+539	In Colors, both aqueous-coating columns, and Lacquer_UF, text after “+” describes the reverse side. Allowed by default: reverse-printed parts may share a sheet with front-only parts.
+540	Mix foil-stamped and non-foil parts on a sheet
+541	Different foil materials (silver + gold) on one sheet
+542	Foil elements (dies) in one lane (column)
+543	Maximum layout types per part (0 = unlimited)
+544	CP-SAT workers (fixed in deterministic mode)
+545	Main calculation: time limit per part group, s
+546	“Remove a layout type” advisor: time limit per option, s
+547	Variants: refine sheet counts after minimizing layout types, s
+548	“Layout type cost”: time limit per layout count, s
+549	Refine 2–3 layout types: time limit per group, s (0 = off)
+550	Low-end PC (up to 4 cores, 8 GB RAM): shorter limits and 4 workers. Variants still run in parallel. The layout pool and refinement are enabled, so the number of layout types is usually the same as in Medium; the sheet count may be slightly higher.
+551	Typical office PC (4–8 cores): balanced settings. Default.
+552	High-performance PC (8+ cores, 16+ GB): longer limits, 16 workers, more refinement, 3 alternatives, and more switch pairs for better results and more options; calculations take several times longer.
+553	Set all limits and counts manually (the fields below become editable).
+554	Light / Medium / Heavy presets set the time limits, CP-SAT workers, alternatives, and switch pairs (fields below are read-only). In Manual mode, edit the fields below.\nThe mode is independent of CPU core count, so the same mode gives the same result on any PC; slower PCs take longer. The core-based recommendation is shown on the right.
+555	Time limits for exact solvers. A higher limit may improve the result (fewer sheets to issue),\nbut takes longer. The layout-type count is usually proven within seconds.
+556	Stock parts (check the parts from the input workbook):
+557	Select stock parts that may be printed above the ordered quantity without an overs-tolerance limit (the excess goes to stock). Applies when “Stock parts” is set to Yes.
+558	Search for the minimum N and minimum overs/unders tolerance that remove violations or a layout type.
+559	In the input workbook, “+” in Colors / aqueous coating 1st pass / aqueous coating 2nd pass / Lacquer_UF separates front (before “+”) and back (after “+”).\nInk limits, CMYK/Pantone, each aqueous-coating pass, and UV coating are checked separately for each side.
+560	Yes (default): the same input and settings produce the same result on any PC, using a fixed number of CP-SAT workers and deterministic time limits. No: faster on multi-core PCs, but results may vary slightly between runs.
+561	Default: No (v3.6.3). Results depend only on the input workbook and settings. Yes: the best layouts are stored in the cache folder beside the app and used as a starting point for the next calculation of the same order (even after settings change, if the layout remains valid).
+562	Yes: all layouts found by the heuristic, exact model, cache, single-part runs, and pairs are pooled; a separate model selects the best combination of layout types and quantities.
+563	Yes: add a “Blockers” sheet showing which part or rule prevents removing a layout type.
+564	From 1 to 7. A sheet cannot contain more than 7 inks (aqueous coating has a separate section).
+565	Always enter percentages: 15 or 15% means 15%; 0.5 means 0.5%. Up to 999,999,999% (effectively unlimited).
+566	Always enter a percentage. 0 disallows unders; 100 or more allows printing down to 1 copy (a part cannot have a quantity of zero).
+567	Tolerance applies to at most N parts (the program chooses which); all other parts are printed at the exact ordered quantity.\nSee “Type reserve”, “Group blocking”, and “Type cost” sheets for suggestions.
+568	Arrange parts on sheets. The input workbook is not modified; results are saved to a separate file.
+569	Print Plan Solver 3.8.0. See CHANGELOG.md for the full release history.
+570	Yes: selected stock parts may be printed above the ordered quantity without an overs-tolerance limit; the excess goes to stock and does not count toward N.\nNo (default): normal tolerance applies to all other parts.
+571	No (default): the “Foil die positions” column limits the number of positions a part may occupy on a sheet to the number of dies.\nYes disables this limit and allows additional dies to be purchased; the number to buy appears in the “Foil dies to purchase” column on the “Part summary” sheet.\nThis column applies only to parts with foil (the “Foil color” or legacy Foil column).
+572	An alternative may use up to this percentage more sheets (including makeready) than the main result.
+573	In the input workbook, “+” in Colors, the first- and second-pass aqueous-coating columns, and Lacquer_UF separates the front (before “+”) from the back (after “+”).\nEach aqueous-coating pass, the ink limit, CMYK/Pantone, and UV coating are checked separately for each side.
+574	Enabled: your settings, time limits, scale, and theme are saved in user_settings.json and take precedence over defaults (settings.json) next time.\nDisabled: the app starts with default settings each time.
+575	Restores all fields to their default values (settings.json). Confirmation is required.
+576	Deletes saved layouts from the cache folder. The next calculation starts from scratch.
+577	Creates an input workbook template with examples of valid values in each column, plus a conditions guide (.md), in the selected folder. These files can be given to an AI to convert managers’ spreadsheets to the calculator format.
+578	Opens the app folder and selects the settings file (user_settings.json or settings.json) so you can share it with another user to compare results.
+579	The “Foil color” column (or legacy Foil column). SHEET level: Allowed lets foil and non-foil parts share a sheet; Forbidden requires the sheet to contain either only foil parts or only non-foil parts.\nWhether non-foil parts may share a lane is controlled by “Foil elements in one lane”.
+580	Foil material comes from the “Foil color” column and is normalized using the material dictionary (for example, Silver). A lane always uses one material.
+581	A lane is a column along the sheet’s longer side. Different foil colors can never share a lane.\n“One foil element per lane” allows only the same element.\n“One foil element plus parts without foil” allows one element and non-foil parts.\n“Different foil elements; no parts without foil” allows different elements but no non-foil parts.\n“Different foil elements plus parts without foil” (default) allows all of them together.\nIf there are not enough dies to fill a lane (the first and third modes), purchase more dies or allow a partial sheet.
+582	Allows parts using only CMYK inks to share a sheet with Pantone parts.
+583	The Lacquer_UF column. Two different UV coatings can never be used on the same sheet.
+584	The Embossing column. Homogeneous: all parts use the same die or none do. One element plus no embossing: one die may be combined with parts without embossing. Any mix (default): different dies and parts without embossing may share a sheet.
+585	The Debossing column. Homogeneous (default): all parts use the same Debossing value or none do. The mixed mode allows one Debossing value together with parts without Debossing.
+586	Makeready norms from the norms workbook: a percentage of the layout quantity, based on the quantity increment and number of colors.
+587	Overs/unders tolerance applies to at most this many parts in the order. All other parts are printed at exactly the ordered quantity. The app chooses which parts receive the tolerance.
+588	The maximum number of different layout types (T1, T2, …) on which the same part may appear. 1 means each part appears on one layout type; 0 means unlimited; the default is 2. This constraint applies to the heuristic, exact model, variants, and self-check (V49).
+589	For a RESIDUAL sheet only: use when a part cannot fill a sheet by itself (for example, because it has only two foil dies) and a full sheet would require an extra layout type or violate tolerance.\nYes allows one partial layout type per compatible part group; empty positions are minimized (shown as “○ empty position” in the scheme).\nNo (default): compatible parts fill the remaining positions under the tolerance rules (N parts with tolerance and “Stock parts”).
+590	“Partial residual sheet” applies only to a leftover part that cannot fill a sheet by itself (see the field tooltip).
+591	“Maximum layout types per part” limits how many different layout types may contain the same part (0 means unlimited).
+592	Stop the calculation? This run's result will not be saved.
+593	This result has no variants (the calculation was run without variants).
+594	Choose where to save the input template and conditions guide
+595	“Stock parts” is Yes, but no parts are selected (see the “Quantity, tolerance, makeready” tab).
+596	My settings saved (user_settings.json).
+597	Remember my settings is off; defaults will be used next time.
+598	Restore all parameters, time limits, and data structure to their default values?
+599	Select an existing Excel workbook (not a temporary ~$… file).
+600	The settings have been applied on the Parameters tab.\nRun “Build print plan” to generate a complete result with these settings.
+601	Rules for the selected workbook and current settings
+602	The calculation is still running. Cancel it and exit the application?
+603	The current settings differ from the defaults (settings.json).\n\nSave them to user_settings.json and show that file? “Remember my settings” will be enabled.\nNo — show the default settings.json (it does NOT match the current settings).
+604	\nGive both files to the AI: the template shows the format, and the guide explains the rules.
+605	settings.json was not found; default settings were applied. Save them with the “Save settings.json” button.
+606	settings.json: empty column header for 
+607	settings.json: two columns have the same header
+608	settings.json: the parts sheet name (sheets → parts) cannot be empty
+609	deterministic time units (≈ seconds on an 8-core PC; longer on a slower PC)
+610	Best violation-free alternatives (see the “Calculation variants” sheet):
+611	To apply an alternative’s settings, use “Apply alternative…”.
+612	No violation-free alternatives better than the main result were found.
+613	 solver calls stopped at the wall-clock limit rather than the deterministic limit; this part of the result may differ on another PC (see the “Stage timing” sheet). For CP-SAT, set settings.json → solver → det_wall_cap_sec = 0; for the PuLP/HiGHS/CBC fallback (without CP-SAT), increase the advisor time limit.
+614	A sheet holds {L} flows × {S} positions per flow = {POS}. A flow is a line along the feed direction: {SPOS}. Without foil, the grid is {PLAIN}; with foil, it is {FOILG} (a flow runs down a column along the sheet's wider side). The sheet is fed wide-edge first and is not rotated. Each position keeps the same part throughout the run. The scheme and PDF identify each position and show foil, embossing, aqueous/UV coating, CMYK/Pantone inks, and reverse-side processes. Cell borders indicate which side has UV coating; foil fills show the actual foil material (white means no foil; purple means unknown).
+615	In Colors, both aqueous-coating columns, and Lacquer_UF, text before “+” describes the front and text after it describes the reverse. The two aqueous-coating columns specify the first and second passes independently. Foil is not split by side. Ink limits, CMYK/Pantone compatibility, and coating rules are checked separately for each side; reverse-side rules apply only to parts with reverse printing. Makeready uses the larger side's ink count. Results and schemes show both aqueous passes, UV coating, and inks by side. The switch controlling whether reverse-printed parts may mix with front-only parts is on by default.
+616	Colors from the input column are combined across the sheet and checked separately for front and reverse. Semicolons are the standard separator; commas are accepted with a warning. CMYK means Cyan, Magenta, Yellow, and Black. Each side may use no more than the configured ink limit and never more than seven inks. A part that alone exceeds the limit cannot be placed. Ink names are normalized for case, spaces, and common Cyrillic/Latin lookalikes. A slash, ampersand, “and,” or its Ukrainian equivalent between names is not treated as a separator and triggers a warning.
+617	When allowed, a part using only CMYK inks may share a sheet with a part that uses Pantone inks. When forbidden, they must be printed on separate sheets. The ink-count limit always applies.
+618	Aqueous coating is entered in separate first-pass and second-pass columns; “+” splits front and reverse independently in each column. On each side, parts must use the same first-pass coating (or all omit it). Different named coatings in the second-pass column can never share a sheet. By default, parts requiring a second pass cannot mix with parts that do not; enabling the switch allows that presence/absence mix when the named second-pass coating is otherwise the same. Names are normalized for case, extra spaces, and common Cyrillic/Latin lookalikes.
+619	When allowed, UV-coated parts may share a sheet with parts without UV coating. When forbidden, a sheet must contain either one shared UV-coating type or only uncoated parts. Two different UV-coating types may never share a sheet.
+620	A part is foil-stamped when its Foil color column (or legacy Foil column) is filled. When allowed, foil-stamped and non-foil parts may share a sheet. When forbidden, a sheet must contain either only foil-stamped parts or only parts without foil.
+621	Foil material is read from Foil color and normalized using the foil-material dictionary; for example, “Silver” and “silver foil” resolve to silver. A value is recognized only when the whole cell names one dictionary material; extra words create a separate, unrecognized material and a warning. Legacy Foil values are normalized by color name, while unknown names remain distinct. Position words do not affect material identity. One foil material is allowed within a single flow. Different flows may use different materials only when this switch is enabled; otherwise the whole sheet is limited to one material. Partly empty foil flows are supported only by the applicable foil-element modes.
+622	A flow is a column running down the sheet's wider side. A foil element is the normalized material plus the Foil stamping elements value; a blank pattern means the element is the material alone. In the legacy Foil format, different position descriptors can define different elements. A flow may never mix foil materials. The four modes control whether a flow may contain one or several foil elements and whether non-foil parts may share it. In the modes requiring a full foil flow, insufficient dies require purchasing more dies or enabling a partial residual sheet; otherwise the part cannot be placed. Legacy switch values are mapped to the corresponding current modes.
+623	A filled Embossing cell identifies an embossing die. “Homogeneous sheet only” requires all parts on a sheet to have the same embossing element or all to have none. “One element plus no embossing” allows one element together with unembossed parts. “Any mix” allows different elements and unembossed parts. Older EmbossNoneMix settings are converted to the equivalent current mode with a notice.
+624	The Debossing column identifies the debossing process. In the default homogeneous mode, a sheet contains either one shared Debossing value or only parts without Debossing. The mixed mode permits one Debossing value together with parts without it. Different Debossing values can never share a sheet.
+625	Foil die positions is the maximum number of positions for this part on one sheet type. Values such as “10+10” are added; fractional values are rounded down. Blank or zero after rounding means unlimited, with a notice for a positive fraction that rounds to zero. The limit is ignored for parts without foil.
+626	When purchasing additional foil dies is disabled (the default), the Foil die positions input limits how many positions of a part may appear on one sheet type. When enabled, that limit is lifted; the part summary reports the maximum positions and additional dies to purchase. The input limit applies only to parts with a Foil color (or legacy Foil) value.
+627	By default, every sheet position must contain a part. If a foil-die limit leaves positions unfilled, compatible parts may fill them under the tolerance and stock rules. When partial residual sheets are allowed, the exact CP-SAT model may leave positions empty on at most one sheet type per compatibility group, and only when needed to reduce the number of types or avoid tolerance violations; empty positions are minimized. The heuristic uses partial sheets only when a part otherwise cannot be placed. Empty positions are marked in schemes and counted in the sheet-types report. Backup PuLP/HiGHS/CBC solvers do not build partial sheets.
+628	When stock mode is enabled, selected parts may be printed above their order quantity without an upper tolerance limit; the excess is stock and does not consume the shared allowance for parts printed within tolerance. Underproduction still counts against that allowance. Stock parts can help fill a sheet when another part cannot fill it alone. Selected names missing from the input are ignored with a notice.
+629	The number of foil flows cannot exceed the layout's {L} flows or the machine's {MF} foil-station limit. The effective limit for this run is {FF}. Users cannot change this machine constant. Schemes, legends, and PDFs support any configured flow count.
+630	Over- and under-run tolerances are always percentages. A part may be outside tolerance only when it is among the at most N parts allowed to use tolerance; all other parts must match the ordered quantity exactly. The solver chooses which parts use the allowance. Tolerance is checked on net sheets, no part may have a zero output, and violations are reported with their cause. The part summary marks exact quantities as OK and parts using tolerance separately.
+631	The program selects the print quantity for each sheet type automatically. A type's quantity cannot be lower than the configured minimum number of net sheets.
+632	A part may appear on no more than N different sheet types. N = 1 keeps its entire run on one layout; N = 0 means unlimited, and the default is 2. This limit applies throughout planning, exact solving, cost analysis, advice, and calculation variants. The part summary shows the actual number and names of types; the independent self-check verifies the limit. A lower limit may increase the number of types, overrun, or tolerance violations.
+633	Makeready is calculated as a percentage of a sheet type's net sheets using templates/makeready_norms.xlsx. The applicable range is selected by the sheet quantity; the machine group is the smallest supported ink count that is at least the sheet's ink count, and the highest active norm in that group is used. Missing machine norms produce a warning. The exact CP-SAT model minimizes net sheets together with makeready, but the delivered Excel, schemes, and PDF report net sheets only.
+634	The same priority order is used by the exact model, layout pool, refinement, and final plan: never violate hard compatibility or machine rules; first minimize parts outside tolerance and the size of each deviation; then minimize parts exceeding the shared N allowance; then minimize sheet types; with partial sheets enabled, minimize empty positions; then minimize the number of parts using tolerance, total net sheets plus makeready, and finally the spread of print quantities. N is shared across the entire order, so the solver evaluates combinations across compatibility groups rather than spending the allowance in processing order. The heuristic runs first, then compatible parts are solved group by group. Solvers are tried in order: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, then the heuristic. CP-SAT supports arbitrary sheet quantities and can prove a global minimum; backup solvers use candidate quantities. If a time limit prevents proving the minimum, the exact solver also tests whether one fewer type is feasible. The result is accepted only when it improves on the heuristic, then duplicate layouts and quantities are refined and the output is independently checked.
+635	Solver time limits are configured in the app or settings.json. Separate limits apply to the main solve per compatibility group, the advisor per suggestion, calculation variants per group, sheet-quantity refinement, and type-cost analysis per candidate type count. Higher limits may improve the result but take longer; a time-limited sheet-quantity search can use the full allowance. Invalid or out-of-range values stop processing with an explanatory error.
+636	The Type reserve report shows each compatibility group's parts, quantities, heuristic and final type counts, guaranteed lower bound, proven minimum, reserve, and advisor suggestions. Suggestions test the smallest individual tolerance concessions or switch changes that could remove a type, then are checked in Calculation variants. CP-SAT uses a deterministic time limit when available; results distinguish found, proven impossible, and not established within the limit. Phase B target, lower-bound, and gap diagnostics are reported when available.
+637	The Group blocking report explains which rule prevents each pair of compatibility groups from sharing a sheet—for example, ink limits, CMYK/Pantone, coating, foil, or embossing—and whether a switch could remove the conflict.
+638	Type cost analysis tests total type counts from the guaranteed lower bound through two above the result. For each candidate it reports net sheets for the best plan, including makeready in the objective, and overrun. The Pareto flag identifies rows not dominated simultaneously on type count, sheets, and overrun. Status distinguishes a proven minimum from the best result found within the time limit.
+639	Feasible layouts found by the heuristic, exact solver, cache, or generation are collected in a pool. A separate CP-SAT model selects a combination of pooled layouts and print quantities using the same tolerance, shared-N, per-part type, and makeready rules. The pool result is accepted only if it improves the current plan; its size is shown in the Type reserve report.
+640	The guaranteed lower bound for a compatibility group is the maximum of its largest pairwise-incompatible subset, the minimum types needed to fit all parts, and the minimum types required by foil-flow limits. The Type reserve report explains which constraint determines the bound. The exact model then attempts to prove that fewer types are impossible.
+641	With reproducible mode enabled, the same input, settings, and solver versions produce the same result across computers; a slower computer may take longer. An optional real-time safety cap can stop a run and is recorded in Stage timing. The solution cache can reuse valid layouts from earlier runs, so disable it on both computers when comparing results. Output files are published only after self-check; cancelling a run removes only that run's files.
+642	After exact solving and pool selection, local refinement fixes most layouts and re-solves parts on selected groups of two or three layouts. It accepts a change only when the full objective improves, and repeats until the refinement limit is reached. Refinement can improve a plan but does not prove the minimum number of types. Progress and gains are shown in the Type reserve report.
+643	Light, Medium, and Heavy modes set solver time limits, CP-SAT workers, refinement effort, alternatives, and switch-pair tests; Manual mode leaves these settings to the user. The selected mode is independent of the computer's core count. In reproducible mode, the same mode yields the same result, although a slower computer may take longer. A mode recommendation is available in Solver and time settings.
+644	The app disables or warns about settings that conflict with other choices. For example, forbidding foil/plain mixing makes modes that require plain parts in a foil flow unavailable. A tolerance-part limit of zero disables tolerance fields; zero over- and under-tolerance disables the N limit; requesting no alternatives disables their sheet-count allowance. Legacy conflicting settings are corrected with a notice.
+645	For the largest eligible groups, the solver can find additional plans with the same number of types, no violations, and total sheets (including makeready) within the configured percentage of the main plan. Each alternative differs by at least one pair of parts sharing a sheet. Alternatives undergo the same independent feasibility checks as the primary plan.
+646	For groups above their lower bound, the advisor tests each part by removing its upper-tolerance limit and by removing the part, using short exact solves. It reports whether this proves a one-type reduction possible, proves it impossible, or cannot establish either within the time limit. CP-SAT may identify a core set of parts responsible for infeasibility and avoid redundant checks. A separate report lists rule changes that could remove a type; unproven results are never presented as impossible.
+647	Optional PartTolPlusPct and PartTolMinusPct columns set an individual part's over- and under-run tolerances as percentages (for example, 15 means 15%). Blank cells use the global tolerance. The shared limit on the number of parts using tolerance applies to these parts too.
+648	Each run records elapsed and CPU time for input reading, heuristic, exact solving, advisor, type-cost analysis, alternatives, blocker analysis, variants, Excel, PDF, and self-check. The report includes solver calls, time-limit hits, proven optima, deterministic time, and its approximate machine-specific cost. Timings do not affect planning. Equivalent reproducible scenarios are computed once and reused.
+649	After planning, the app independently validates the workbook, schemes, and PDF. Checks cover tolerances and shared N, quantities and makeready, inks and coatings by side, foil and embossing, sheet capacities, groups, reserves, duplicate layouts, input-file integrity, variants and advisor results, part type limits, and report consistency. Results appear on the Self-check sheet; any failed check marks the overall status as an error.
+650	Calculation variants compare the main plan with standard settings, a heuristic-only plan, individual parameter changes, switch combinations, tolerance settings, minimum sheet quantities, and selected combinations. Settings that cannot affect the order are reported without recalculation. Binary searches can find the smallest N or tolerance that removes violations or one type. The report shows changes, net-sheet differences, whether the minimum is proven, recommendations, and Pareto quality; the chart plots types against net sheets. Scenarios may run in parallel, and a selected variant can be applied in the app.
+651	Part names must be unique; duplicate names are an input error and should be combined. Quantities must be whole numbers greater than or equal to zero; zero-quantity rows are skipped. Blank cells and a dash mean no value. Negative quantities, tolerances, and minimum sheet counts are not allowed. Spaces in numbers such as “10 000” are ignored. Formulas are not recalculated, codes retain leading zeroes, and the input workbook is never modified; results are written to a new file.
+652	All planning settings are configured in the app and saved in settings.json. A Parameters sheet in the input workbook is unnecessary and ignored with a notice. The input sheet name, header row, and column names are configured in settings.json. If the workbook has no Parts sheet and contains only one sheet, that sheet is used. Use the input-template command for a workbook with supported values and explanations.
+653	yes
+654	Text (numeric cells are also read as text). Must be unique; case is significant and extra spaces are collapsed.
+655	A blank name in a non-empty row or a duplicate name is an ERROR; combine rows for the same part.
+656	Whole number >= 0: a numeric cell, text such as "10 000", or "5000,0" with a zero fractional part. Zero skips the row.
+657	Blank, non-numeric text, a fractional quantity, a negative value, or a formula without a cached value is an ERROR.
+658	yes (may be blank)
+659	Separate inks with semicolons; commas are accepted with a warning. CMYK means Cyan, Magenta, Yellow, and Black. Use "+" to separate front and back. Each side is limited to the configured maximum (never above 7).
+660	Exceeding the ink limit is an ERROR. Commas instead of semicolons and extra plus signs are accepted with a warning.
+661	First-pass aqueous coating. Use "+" to separate front and back.
+662	A value without a coating keyword ({keywords}) triggers a warning because it may be a note.
+663	Second-pass aqueous coating. Use "+" to separate front and back. The two passes are independent.
+664	UV-coating name; use "+" to separate front and back.
+665	Same coating-keyword check as for aqueous coating; accepted keywords include {keywords}.
+666	no (blank means no foil)
+667	Enter only the foil material, for example Silver or Gold. The material is normalized using the dictionary in section 5.
+668	Unknown colors or extra words are accepted as a separate material with a warning.
+669	no
+670	Foil die pattern or element, for example "__/__" or "Leaf". The die is the material plus the pattern; a blank pattern means the material alone.
+671	An element without a foil color is an ERROR. Notes or dates in the element trigger a warning.
+672	Legacy format used before version 3.7.0, with material and element in one value (for example, "Silver __/__"). Still accepted, but not used in this template.
+673	Filling this together with the new foil color or element columns in one row is an ERROR.
+674	Embossing die name. Blank means no embossing.
+675	—
+676	Debossing process or die name. Blank means none.
+677	Maximum positions for this part on one sheet. Integer, decimal rounded down, or a sum such as "10+10". Blank or zero means unlimited; applies only to foil parts.
+678	Invalid text or a negative value is an ERROR. A value for a part without foil is ignored with an informational message.
+679	Text; leading zeroes are preserved (for example, "00123456"). A numeric cell is read as its digits; see section 8 for number-format caveats.
+680	Text or number. Shown next to the part in the result.
+681	Part-specific overrun tolerance, in percent. Blank uses the application's global tolerance.
+682	Negative values, non-numeric text, or values above 999,999,999 are an ERROR.
+683	Part-specific underrun tolerance, in percent. Blank uses the application's global tolerance.
+684	Same as the overrun tolerance.
+685	Internal key
+686	Workbook header
+687	Required
+688	Excel row
+689	What this example demonstrates
+690	Calculator message
+691	Quantity parsed
+692	Front inks
+693	Back inks
+694	Front aqueous coating
+695	Back aqueous coating
+696	1st-pass aqueous coating, front
+697	1st-pass aqueous coating, back
+698	2nd-pass aqueous coating, front
+699	2nd-pass aqueous coating, back
+700	Back UV coating
+701	Foil color (as entered)
+702	Foil color (normalized)
+703	Hot foil stamping elements
+704	Foil die (color + pattern)
+705	Max positions (dies)
+706	Column
+707	What to enter
+708	What happens if invalid
+709	Color
+710	Keywords (word beginnings; UK / EN)
+711	Cell entry
+712	How the calculator reads it
+713	Correct format
+714	Print Plan Solver input template 
+715	 — format and processing guide
+716	1. Task for the AI converter
+717	2. How this template was built
+718	3. Workbook requirements
+719	4. Data-entry rules
+720	4.1. General
+721	4.2. Column reference
+722	4.3. How each column affects the plan
+723	5. Foil color dictionary (normalization for “
+724	6. Rejected input (errors)
+725	7. Accepted with warnings (fix in the source where possible)
+726	8. Ambiguous entries: accepted, but not interpreted as intended
+727	9. Calculator messages shown for this template
+728	10. AI conversion workflow
+729	Minimum row
+730	Quantity as an integer
+731	Quantity as text with a thousands separator
+732	Quantity with a non-breaking space
+733	Quantity as text without separators
+734	Quantity with a zero decimal part
+735	Small quantity
+736	Very large quantity
+737	Zero quantity
+738	CMYK shorthand
+739	CMYK expanded
+740	Single ink
+741	CMYK plus one Pantone
+742	Pantone full names
+743	Seven front inks
+744	Pantone only, no CMYK
+745	Mixed case and extra spaces
+746	Same Pantone with Latin C
+747	Inks separated by commas
+748	Pantone entered as a number
+749	No inks, coating only
+750	CMYK on front and back
+751	Back side with Pantone
+752	Black-only back side
+753	Back side only
+754	Seven back-side inks
+755	Extra plus sign
+756	Matte aqueous coating
+757	Gloss aqueous coating
+758	Coating name without “aqueous”
+759	Aqueous coating on both passes
+760	Aqueous coating on front and back
+761	Aqueous coating on back only
+762	2nd-pass aqueous coating on back only
+763	Same coating with different spelling
+764	UV coating: Glossy
+765	UV coating: Matt
+766	UV coating entered in Ukrainian
+767	UV coating on front and back
+768	UV coating on back only
+769	UV coating with a custom name
+770	Aqueous and UV coatings together
+771	Embossing only
+772	Debossing only
+773	Embossing and debossing together
+774	Embossing with different spelling
+775	Foil-die limit without foil
+776	Code as text with leading zeros
+777	Alphanumeric code
+778	Code as a number without formatting
+779	Code and New Item blank
+780	Tolerance as numbers
+781	Tolerance as text with percent signs
+782	Tolerance with a decimal comma
+783	Zero tolerance
+784	Overs tolerance only
+785	Very large overs tolerance
+786	All columns: front, back, coatings, silver foil
+787	Gold foil, Pantone, and separate coating pass
+788	Green foil, seven inks, UV coating on back only
+789	Back side only, with coating and debossing
+790	Holographic foil and embossing, no Pantone
+791	Stock part: large quantity, no tolerance
+792	No alternatives are available for this result (the calculation was run without alternatives).
+793	Recommended
+794	Accepted; informational message
+795	Accepted with warning
+796	Row skipped
+797	Holographic
+798	White foil
+799	Amber foil
+800	Grey
+801	Emboss CCR
+802	Emboss A
+803	Emboss B signature
+804	Emboss
+805	Matte coating
+806	Aqueous matte
+807	Aqueous gloss
+808	UV gloss
+809	Leaf
+810	Flower
+811	Logo
+812	Bottom leaf
+813	Top leaf
+814	Gold foil
+815	for example 3
+816	Apply variant
+817	enter seconds as numbers
+818	Automatic update error
+819	a JSON object was expected
+820	Could not start the installer:\n\n
+821	Could not prepare the update:\n\n
+822	Could not prepare the installer:\n\n
+823	The installation component was not found:\n
+824	The result failed the self-check: 
+825	Could not remove the temporary updater
+826	Could not write the update log
+827	Could not check the network update folder:\n\n
+828	\nDo not send it to print — see the “Self-check” sheet.
+829	\nYour saved settings will be overwritten with the defaults.
+830	Pairs of the switches that changed the result most; 0 = do not calculate.
+831	0 = auto: up to 4 processes, one per 2 CPU cores; 1 = sequential.
+832	CP-SAT workers. In deterministic mode this number (not the PC cores) determines the result.
+833	  (for another user: place it next to the program — it takes precedence over settings.json)
+834	How many other layouts with the same number of layout types to show (“Alternative layouts” sheet); 0 = do not search.
+835	For comparison with another PC: “Solver cache” = Yes — the calculation start depends on previous runs on this PC. For identical results on both PCs set “Solver cache” = No (“Solver and time” tab) and recalculate.
+836	 (different elements and non-foil parts allowed)
+837	 (different elements, no non-foil parts)
+838	 and one foil element (non-foil parts allowed)
+839	 and one foil element without non-foil parts
+840	(for another user: place it next to the program — it takes precedence over settings.json)
+841	1 Reading input and norms
+842	10 Excel result
+843	11 Scheme PDF
+844	12 Self-check V01–V54
+845	2 Heuristic
+846	3 Exact model by group
+847	4 Advisor “what removes a layout”
+848	5 Group blocking
+849	6 Layout cost
+850	7 Alternative layouts
+851	8 What prevents improvement
+852	9 Calculation variants
+853	CMYK and Pantone
+854	CP-SAT: minimum layouts, then sheets
+855	Debossing and none
+856	OR-Tools CP-SAT: minimum proven globally
+857	Scheme PDF exists, pages = layouts
+858	“Alternative layouts” (full check v3.3.0): each layout full; inks, coatings, CMYK/Pantone, embossing, Debossing, compatibility, dies, foil lanes; layout limit per part; all parts of the group covered; tolerance and shared N; sheets incl. makeready at most +% of the main result
+859	“Dies to purchase” = max positions on one layout − input dies; without purchase — 0
+860	“Foil die positions”: part positions on a layout do not exceed it
+861	“Layout reserve” is present
+862	“Layout reserve”: sum of layouts = result; bound ≤ layouts; sum of bounds = “Check”; groups = independent count
+863	“Sheet types”: Code and New Item number — same parts, order and positions as in “Parts on sheet”; each on a new line
+864	“Sheet types”: both aqueous-coating passes / UV coating / Foil / Embossing — positions on the sheet; “Coatings” — by side; “…: parts” — “#No:positions” of each part
+865	“Layout cost”: “Pareto = yes” only for non-dominated rows; the main result row = the result
+866	Part-specific tolerances: “Part tolerance, %” = input values
+867	Info
+868	Informational — no action needed
+869	Informational — case, extra spaces and Cyrillic/Latin lookalikes do not make a coating or foil different
+870	Informational: 0 or blank = the number of positions of the part on a sheet is not limited
+871	Informational: calculated as in 3.6.7. The “Foil colour” and “Hot foil stamping elements” columns are recommended (conversion: tools/convert_foil_columns.py)
+872	Informational; enter a quantity if the part is needed
+873	No other layouts found
+874	A
+875	B
+876	Without makeready norms
+877	Without the exact model (heuristic only)
+878	Aqueous coating, 1st pass (back)
+879	2nd-pass aqueous coating and none
+880	Aqueous coating, 2nd pass (back)
+881	Variants: “Net sheet difference” = net − net of the main result; “best (Pareto)” = not dominated; conclusion by net sheets
+882	Variants: “default settings” calculated with the same method as the main result
+883	Variants: method of the default row
+884	Variants: first row = main result
+885	Variants: net sheet difference, Pareto, conclusion
+886	No violation-free variants better than the main result were found.
+887	Your saved settings will be overwritten with the defaults.
+888	Input workbook unchanged (SHA-256 before = after)
+889	Difference and % difference are calculated correctly
+890	A part on any number of layouts
+891	A part placed on a sheet has no “cannot be placed” message; a foil element whose dies do not fill a lane is placed only with die purchase or a partial sheet (the lane holds only it and empty positions)
+892	Stock parts: only the selected parts have no overrun limit; excess does not count towards N; status “Stock”
+893	Parts with front and back together with front-only parts
+894	Parts with and without back side — according to the switch
+895	Parts of different compatibility groups never share a sheet
+896	Before the first “+” is the front, everything after is the back. Check the “Parts” sheet
+897	Add a keyword to settings.json → foil_materials or correct the colour (silver / gold …)
+898	Add a keyword to settings.json → foil_materials or correct the name (silver / gold …)
+899	Part overrun tolerance, %
+900	Part underrun tolerance, %
+901	Refining 2–3 layouts
+902	No action needed; if the part has foil, fill in “Foil colour”
+903	Heuristic (exact solvers disabled or not installed)
+904	Foil elements in one lane
+905	No part has 0 pcs (except independently confirmed “cannot be placed” with a reason in “Problems”)
+906	With makeready norms
+907	To apply a variant’s settings, use “Apply variant…”.
+908	Layout calculator
+909	Each layout: part positions + empty = sheet positions; empty only if a partial sheet is allowed
+910	No “Makeready” / “Sheets to issue” columns or rows in the result; no hidden columns
+911	Foil colour (as in the file)
+912	Max positions on a sheet (foil)
+913	Distribution matrix = positions × sheets
+914	CMYK and Pantone mix
+915	Foil and non-foil parts on one sheet
+916	Parts with and without 2nd-pass aqueous coating
+917	Printed = sum over layouts
+918	Best variants without violations (“Calculation variants” sheet):
+919	Could not start the installer:
+920	Could not check the network update folder:
+921	Could not prepare the update:
+922	Could not prepare the installer:
+923	The installation component was not found:
+924	Do not send it to print — see the “Self-check” sheet.
+925	Underrun, pcs
+926	No two identical layouts (they would have been merged)
+927	There are no parts
+928	There is no part with a quantity greater than zero
+929	No norms file
+930	Selected
+931	Identical elements with different notes count as different dies — remove the note if it is the same die
+932	Estimate with the current settings; the exact minimum is known after the calculation
+933	Switch pairs and N / tolerance search
+934	Check the value — it may be a note rather than a coating (parts with different “coatings” will not share a sheet)
+935	Check the number of inks on the “Parts” sheet; the standard separator is “;”
+936	Give both files to the AI: the template shows the format, the guide the conditions.
+937	Advisor: an applied piece of advice removes a layout
+938	Advisor: an applied piece of advice really removes a layout
+939	Tolerance violations
+940	Search: minimum N of parts with tolerance without violations
+941	Search: smallest sufficient N of parts with tolerance
+942	Rules for the first and second aqueous-coating passes on each side
+943	CMYK / Pantone rule (front and back separately)
+944	Rule for different foil materials
+945	Rule: foil and non-foil parts on one sheet
+946	Skipped: quantity = 0
+947	Layout pool: main model
+948	Layout pool: collection
+949	“Check” totals = sums over layouts
+950	Summary
+951	Result
+952	Net sheet difference
+953	Different foil materials
+954	No single part or rule could remove a layout
+955	Default settings (same method, short time limit)
+956	Status matches the violations
+957	Two files were created:
+958	There is a scheme for each layout
+959	Scheme: ink count in the header = “Sheet types”
+960	Scheme: labels HF / EMB / DEB / AQ 1 / AQ 2 / UV / CMYK / P / Back match the part (front and back)
+961	Scheme: one foil material per lane; foil lane limit
+962	Scheme: all cells, part numbers = layout positions
+963	Schemes (Excel) without “issue … sheets”; scheme headers show net sheets only
+964	Schemes: Code, New Item number and “Foil (colour)” in the legend = input workbook
+965	Schemes: the legend is to the right of the grid after an empty column and does not overlap the scheme
+966	One-parameter scenarios
+967	Yes — globally
+968	The term “Net sheets” is used throughout the result (old term absent)
+969	Layouts ↔ net sheets (green — best, Pareto)
+970	Quantity = 0 — the row will be skipped
+971	Quantity of each layout ≥ minimum
+972	UV and no UV
+973	UV coating (back)
+974	UV coating: at most one type per side; mix rule
+975	UV coating: positions in “Sheet types” = positions of UV parts
+976	Attention
+977	All input parts are in the summary, quantities match
+978	All result sheets are present
+979	All mixes allowed
+980	All mixes forbidden
+981	The .variants.json file (“Apply variant” button) = the “Calculation variants” sheet
+982	The .variants.json file = the “Calculation variants” sheet
+983	Inks (back)
+984	Inks (front)
+985	Foil (die element)
+986	Foil and embossing: positions in “Sheet types” = parts
+987	This variant cannot be applied as program settings
+988	Layout cost (layouts ↔ sheets)
+989	Partly by a switch; the remaining pairs are blocked by inks / coatings (fixed rules)
+990	What to do
+991	If it is the same colour, keep only the colour in the column and move the pattern / die to “Hot foil stamping elements”; if it is a different foil (finish, brand), add it to settings.json → foil_materials
+992	beige
+993	no change
+994	without violations
+995	light blue
+996	blue-grey
+997	burgundy
+998	bronze
+999	lilac
+1000	amber
+1001	white
+1002	white — no foil
+1003	turquoise
+1004	variants disabled
+1005	disabled
+1006	worse on all measures
+1007	for −1 layout
+1008	heuristic (fallback only)
+1009	yellow
+1010	die purchase: no
+1011	die purchase: yes
+1012	same as the current settings
+1013	green
+1014	with and without back side
+1015	colour not recognized
+1016	embossing and no embossing
+1017	brown
+1018	better on all measures
+1019	pale blue
+1020	lemon
+1021	raspberry
+1022	minimum sheets proven
+1023	best found within the time limit (not proven)
+1024	best (Pareto)
+1025	has no effect on this order: no pair of parts changes compatibility
+1026	not established (time limit)
+1027	not established — increase the “What prevents improvement” limit and recalculate
+1028	does not help (proven)
+1029	not a blocker: a plan with 1 layout fewer exists even without concessions
+1030	not recalculated
+1031	no values to check
+1032	incompatible parts
+1033	no (proven)
+1034	no (may be fewer)
+1035	an identical result is guaranteed only with the same input workbook, settings file, solver versions and “Solver cache” = No (or a cleared cache) on both PCs
+1036	orange-brown
+1037	main result
+1038	pearlescent
+1039	orange
+1040	foil lanes
+1041	search without result
+1042	rule
+1043	removes 1 layout
+1044	pink
+1045	same layout
+1046	different Debossing
+1047	different UV coatings
+1048	different embossing dies
+1049	different aqueous coatings
+1050	different 2nd-pass aqueous coatings
+1051	different foil materials
+1052	light pink
+1053	light grey
+1054	medium grey
+1055	blue
+1056	legacy separate-pass format with regular aqueous coating
+1057	status: found within the limit — a smaller value did not work within the short time limit, but impossibility is not proven
+1058	grey
+1059	dark grey
+1060	foil and no foil
+1061	violet
+1062	this does NOT prove that such a tolerance is insufficient (increase the variants limit)
+1063	red
+1064	tolerance violations — do not apply without concessions
+1065	sheet capacity
+1066	part-specific tolerance
+1067	part-specific tolerance — PartTolPlusPct / PartTolMinusPct columns in the input workbook
+1068	no sheet
+1069	not an application parameter
+1070	no values to apply
+1071	part-specific tolerance is set in the PartTolPlusPct / PartTolMinusPct input columns
+1072	main plan
+1073	no changes
+1074	tolerance: 
+1075	exact quantity: 
+1076	new pairs on sheet: 
+1077	pairs split: 
+1078	worse than #
+1079	layouts for +
+1080	 net sheets (
+1081	 sheets per layout)
+1082	same number of layouts, −
+1083	same number of layouts, +
+1084	 net sheets — worse
+1085	layouts for −
+1086	one fewer layout
+1087	the smallest N of parts allowed tolerance without violations
+1088	the smallest sufficient N of parts allowed tolerance
+1089	minimum overrun tolerance
+1090	minimum underrun tolerance
+1091	Search:
+1092	Column guide
+1093	Example guide
+1094	Parsed examples
+1095	Conditions
+1096	Input workbook not found: 
+1097	within tolerance: 
+1098	within tolerance, but above 
+1099	 parts
+1100	net sheets 
+1101	layouts, net sheets 
+1102	layout types 
+1103	empty positions 
+1104	Phase B
+1105	informational message
+1106	"Yes"
+1107	"No"
+1108	"Allowed"
+1109	"Forbidden"
+1110	"Homogeneous sheet only"
+1111	"One element plus no embossing"
+1112	"Any mix"
+1113	"Combined with parts without Debossing"
+1114	"Only one element in a flow"
+1115	"One element and parts without foil"
+1116	"Different foil elements without plain parts"
+1117	"Different foil elements plus plain parts"
+1118	"Light"
+1119	"Medium"
+1120	"Heavy"
+1121	"Manual"
+1122	Input workbook check: 
+1123	Error: 
+1124	Report: 
+1125	Self-check: ERROR (
+1126	) — see the “Self-check” sheet
+1127	Self-check OK (
+1128	Status: 
+1129	 · self-check OK (
+1130	Done: 
+1131	 layouts, net 
+1132	 sheets, status: 
+1133	, self-check: 
+1134	Input template failed: 
+1135	Input template: 
+1136	Conditions guide: 
+1137	Solver cache cleared (files: 
+1138	 (inactive: 
+1139	 — recommended: “
+1140	”. 
+1141	Set by mode “
+1142	” (
+1143	). To change it, select “Manual”.
+1144	default 
+1145	for example 
+1146	or 
+1147	 s per part group + refinement 
+1148	From 
+1149	 to 
+1150	 seconds. Default 
+1151	 s.
+1152	 (not in the input workbook)
+1153	“Stock parts” = No
+1154	Machine constant (settings.json → machine): maximum foil flows (inserts) = 
+1155	minimum proven: 
+1156	net sheets: 
+1157	violations: 
+1158	Could not check the update share:\n\n
+1159	Could not launch the installer:\n\n
+1160	The installer component was not found:\n
+1161	HF: 
+1162	EMB: 
+1163	DEB: 
+1164	AQ pass 1: 
+1165	AQ pass 2: 
+1166	UV: 
+1167	Back: 
+1168	Back AQ pass 1: 
+1169	Back AQ pass 2: 
+1170	Back UV: 
+1171	back:
+1172	aqueous coating, 1st pass:
+1173	aqueous coating, 2nd pass:
+1174	UV coating:
+1175	front:
+1176	conditions guide
+1177	format and processing guide
+1178	Generated 
+1179	example rows
+1180	sheet “
+1181	each row demonstrates
+1182	a supported way to enter
+1183	This is not a real order
+1184	synthetic
+1185	Task
+1186	Convert production spreadsheets
+1187	The calculator reads only this sheet
+1188	a blank cell means
+1189	One part per row
+1190	must be unique in the workbook
+1191	Quantity
+1192	a whole number of pieces
+1193	record this in the conversion report
+1194	leave blank
+1195	Output must be an .xlsx containing VALUES
+1196	there should be no errors
+1197	Every column is covered
+1198	example rows: 
+1199	the calculator skips
+1200	Each row has a level
+1201	use this format
+1202	accepted
+1203	the calculator reports
+1204	the calculator issues a message
+1205	excluded from calculation
+1206	The template contains no rows that the calculator would reject
+1207	warnings: 
+1208	informational messages: 
+1209	See the messages
+1210	shows how the calculator parsed each row
+1211	The template contains no formulas
+1212	Foil color dictionary
+1213	The template is independent of the current calculation settings
+1214	default settings
+1215	The template contains DIVERSE examples, not a real order
+1216	this is expected
+1217	Workbook requirements
+1218	temporary files
+1219	header row
+1220	error
+1221	Column headers must be unique
+1222	Columns may appear in any order
+1223	Required columns
+1224	Optional
+1225	Fully blank rows are skipped
+1226	The calculator does not modify the input workbook
+1227	Data-entry rules
+1228	Blank means
+1229	extra and non-breaking spaces are collapsed
+1230	Case and Cyrillic/Latin lookalike letters
+1231	do not make names
+1232	different
+1233	Front / back
+1234	before the first “+” is the front
+1235	everything after it is the back
+1236	Tolerance values are ALWAYS percentages
+1237	By column
+1238	A blank name
+1239	warning
+1240	Foil-die limit
+1241	does NOT accept
+1242	Accepted with a warning
+1243	Ambiguous entries
+1244	the calculator will read
+1245	Calculator messages
+1246	Workflow
+1247	Save an .xlsx workbook containing values
+1248	Rows: 
+1249	Part:
+1250	Inks:
+1251	Foil:
+1252	Coatings:
+1253	{0} | {1}
+1254	{0}; {1}
+1255	{0} · {1}
+1256	{0} || {1}
+1257	{0} / {1}
+1258	{0} — opposite
+1259	{0} (= default)
+1260	{0}: Yes
+1261	{0}: No
+1262	ERROR: {0}
+1263	ERROR {0}
+1264	Shared N: group {0} — “exact quantity” variant
+1265	Alternative layouts: group {0}
+1266	What prevents improvement: group {0}
+1267	Layout cost: group {0}, {1}
+1268	{0} layout
+1269	{0} layouts
+1270	Refinement: step {0} (layouts {1})
+1271	Variants: {0}/{1} (processes: {2})
+1272	Variants: {0}/{1}
+1273	Pairs and search: {0}/{1} (processes: {2})
+1274	Pairs and search: {0}/{1}
+1275	{0} % · {1}
+1276	Result: {0}
+1277	Method: {0}
+1278	Comparison: {0}
+1279	Error: {0}
+1280	Report: {0}
+1281	Cancelled by user. Incomplete files removed: {0}
+1282	Status: {0} · self-check OK ({1}/{2}) · layouts: {3} (lower bound {4}) · net sheets: {5} · {6} s
+1283	Self-check: ERROR ({0}) — see the “Self-check” sheet
+1284	The result failed the self-check: {0}
+1285	Layouts: {0} (lower bound {1}; minimum proven: {2}) · net sheets: {3} · violations: {4}
+1286	  {0}. #{1} {2} — {3} layouts, {4} net sheets
+1287	Time: {0} · CP-SAT calls: {1}, time limit reached: {2}
+1288	{0} — {1} s ({2} %)
+1289	Warning: {0} solver calls were stopped by wall-clock time rather than the deterministic limit — this part of the result may differ on another PC (“Stage timing” sheet). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC fallback (only without CP-SAT): increase the advisor time limit.
+1290	Input workbook check: {0}
+1291	Applied variant #{0} “{1}”: {2}
+1292	File: {0}. Select a row and click “Apply selected”.
+1293	Layout calculator • Print Plan Solver {0}
+1294	Solver cache cleared (files: {0}).
+1295	selected: {0} (inactive: “Stock parts” = No)
+1296	selected: {0}
+1297	Input template: error — {0}
+1298	The parameters contain an error: {0}
+1299	File not found: {0}
+1300	Settings file: {0}
+1301	settings.json is damaged ({0}) — default settings were applied. The file was not changed.
+1302	user_settings.json is damaged ({0}) — default settings were applied.
+1303	My settings (user_settings.json) contain an error: {0} — defaults were applied.
+1304	{0}–{1}, default {2}
+1305	From {0} to {1} seconds. Default {2} s.
+1306	Set by the “{0}” mode ({1}). To change it, select the “Manual” mode.
+1307	CPU cores: {0} — recommended: “{1}”. {2}
+1308	up to ~{0} {1} per part group + refinement {2}; variants — up to ~{3} per group in each scenario
+1309	Machine constant (settings.json → machine only): maximum foil lanes (inserts) = {0}.
+1310	“{0}”: “{1}” is not possible with the current settings — “{2}” selected.
+1311	Dimmed “{0}”: {1}.
+1312	Inactive “{0}”: {1}.
+1313	Print Plan Solver {0}. The full change log is in CHANGELOG.md.
+1314	version {0}
+1315	Input template: {0}
+1316	Conditions guide: {0}
+1317	Example rows: {0}; calculator messages for the template: errors {1}, warnings {2} (intended — see the “Row guide” sheet).
+1318	Folder: {0}
+1319	#{0}: {1}
+1320	{0} (not in the input workbook)
+1321	Not filled in: {0}
+1322	Exact model (OR-Tools CP-SAT) by group (heuristic: {0} → {1} layouts)
+1323	Exact model ({0}) by group (heuristic: {1} → {2} layouts)
+1324	{0} → heuristic (fallback only)
+1325	PuLP/HiGHS: highspy failed to load: {0}
+1326	Layouts before/after: {0} → {1}; out of tolerance: {2}; above N with tolerance: {3}; net sheets: {4}
+1327	OK ({0}/{1})
+1328	AQ pass 1: {0}; AQ pass 2: {1}; UV: {2}
+1329	front — {0}
+1330	back — {0}
+1331	{0} — {1}
+1332	OR-Tools CP-SAT: {0} more parts with tolerance than allowed — increase “{1}” or allow mixes
+1333	shared N distributed between groups (not enough for all): group — {0}
+1334	lower bound reached ({0})
+1335	To get {0} instead of {1}: Option A — overrun only: {2}
+1336	Option B — underrun only: {0}. Part-specific tolerance — PartTolPlusPct / PartTolMinusPct columns, or the “minimum layouts” mode.
+1337	Option B — underrun only: {0}
+1338	impossible even with concessions up to {0} % of the quantity (proven)
+1339	impossible even with concessions up to {0} % of the quantity (not established within the time limit)
+1340	“{0}” = Allowed: +{1} pairs in the group, +{2} pairs with other groups (see “Calculation variants” and “Group blocking”)
+1341	Fewer than {0} is impossible: that many parts of the group are pairwise incompatible (inks, coatings, foil, embossing).
+1342	back: {0}
+1343	{0} inks together > {1}
+1344	{0}: {1}
+1345	Removed by the switch: {0}
+1346	gr.{0}: {1}
+1347	with the same number of layouts, without violations and with at most +{0} % sheets — not found within the advisor time limit; groups with tolerance violations or a partial sheet are not considered
+1348	yes: −{0} layout
+1349	{0} layouts, net sheets {1}
+1350	Within tolerance, but above {0} parts: printed {1}, allowed {2}
+1351	Within tolerance, but above {0} parts
+1352	The quantity is within tolerance, but more parts than allowed differ from the ordered quantity ({0}) — increase N or allow mixes
+1353	Foil is entered in the legacy “Foil” format (colour and element in one name; rows: {0})
+1354	No makeready norms for {0} inks — the {1}-ink group was used
+1355	{0}: printed {1}, allowed {2}
+1356	Parts: {0}, quantity: {1} pcs, compatible groups: {2}, layouts at least: {3}
+1357	Errors: {0}, warnings: {1}. The workbook can be calculated.
+1358	Errors: {0}, warnings: {1}. Fix the errors in the input workbook before calculating.
+1359	“Hot foil stamping elements” = “{0}”: contains a note / date “{1}”
+1360	“Foil die positions” = {0} → 0 after rounding down — no limit
+1361	“Foil die positions” = {0}, but no foil is specified — the number is ignored and does not limit placement
+1362	“Foil colour” = “{0}”: colour not recognized
+1363	“Foil colour” = “{0}”: looks like “{1}”, but has extra words “{2}” — accepted as a separate material (foil roll) “{3}”
+1364	“Foil colour” = “{0}”: looks like “{1}”, but has extra words “{2}”
+1365	More than one “+” in inks / coatings (rows: {0})
+1366	Hot foil stamping elements: identical names with different spelling merged: {0}
+1367	Foil colour (as in the file): identical names with different spelling merged: {0}
+1368	Embossing: identical names with different spelling merged: {0}
+1369	Identical inks with different spelling merged: {0}
+1370	{0}: identical names with different spelling merged: {1}
+1371	Keep only the colour in the column; the pattern / die goes into “Hot foil stamping elements”. Otherwise it is a separate material “{0}”
+1372	{0}: “{1}” does not look like a coating name
+1373	Inks separated by commas — read as separate inks (rows: {0})
+1374	Foil “{0}”: material not recognized — accepted as a separate material “{1}”
+1375	Foil “{0}”: the name contains a note / date “{1}”
+1376	Input workbook not found: {0}
+1377	layouts {0}, net sheets {1}, overrun {2} pcs
+1378	worse than #{0}
+1379	tolerance: {0}
+1380	exact quantity: {0}
+1381	new pairs on a sheet: {0}
+1382	pairs split: {0}
+1383	−{0} layouts for +{1} net sheets ({2} sheets per layout)
+1384	+{0} layouts for −{1} net sheets
+1385	same number of layouts, −{0} net sheets
+1386	same number of layouts, +{0} net sheets — worse
+1387	★ most profitable layout reduction: {0}
+1388	Embossing on the sheet: {0}
+1389	Foil elements in one lane: {0}
+1390	Debossing on the sheet: {0}
+1391	Overrun tolerance {0} %
+1392	Underrun tolerance {0} %
+1393	Minimum sheets per layout {0}
+1394	Tolerance for {0} parts
+1395	A part on at most {0} layouts
+1396	CMYK and Pantone mix allowed + overrun tolerance {0} %
+1397	CMYK and Pantone mix allowed + tolerance for {0} parts
+1398	Pair: {0} + {1}
+1399	Search: minimum overrun tolerance {0}
+1400	Search: minimum underrun tolerance {0}
+1401	{0} = {1} (currently {2})
+1402	values checked: {0}
+1403	status: not established — not found within {0} in the short time limit
+1404	Group {0} advice, option {1}: {2}
+1405	#{0} over {1} %
+1406	#{0} under {1} %
+1407	Not program settings: {0}
+1408	partial: {0}
+1409	minimum {0}
+1410	input {0}, summary {1}
+1411	Each part within tolerance (+{0} % / −{1} %, part-specific tolerances)
+1412	Each part within tolerance (+{0} % / −{1} %)
+1413	Inks on each side ≤ {0} and “Ink count” = the larger side
+1414	Scheme: one foil material per lane{0}; foil lane limit
+1415	status {0}
+1416	groups {0} / {1}
+1417	{0} duplicates
+1418	Parts with quantity ≠ ordered ≤ N ({0}); “Within tolerance” in “Part summary” = independent count
+1419	with tolerance: {0}, allowed: {1}, “Within tolerance”: {2}
+1420	pages {0}, layouts {1}
+1421	advice checked: {0}
+1422	grid {0} col., legend from {1}
+1423	“Rules”: sheet geometry = run parameters ({0} × {1} = {2})
+1424	Each part on at most “Maximum layouts per part” ({0}) layouts; “Part summary” columns = independent count
+1425	maximum: {0}
+1426	short elements: {0}
+1427	Group {0} ({1} parts)
+1428	Group {0} ({1} parts) — “exact quantity” (shared N)
+1429	layouts: {0}
+1430	steps accepted: {0}
+1431	group {0}: infeasibility core, calculations {1}, in the core {2}
+1432	group {0}: {1}
+1433	processes: {0}
+1434	scenarios recalculated: {0}
+1435	identical by parameters (result taken from the first): {0}
+1436	total worker-process time {0} s
+1437	{0}, {1}
+1438	{0} = {1}
+# рівень 2 починається з 261, рівень 3 — з 521

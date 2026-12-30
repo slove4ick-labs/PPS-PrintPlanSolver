@@ -1,0 +1,2428 @@
+{
+  "locale": "vi",
+  "name": "Tiếng Việt",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "dầu bóng",
+      "bóng",
+      "mờ",
+      "gốc nước",
+      "uv",
+      "ngọc trai",
+      "kim tuyến",
+      "nhám",
+      "ánh kim",
+      "lớp lót"
+    ]
+  },
+  "sheets": {
+    "types": "Loại tờ in",
+    "schemes": "Sơ đồ",
+    "matrix": "Ma trận phân bổ",
+    "summary": "Tóm tắt chi tiết",
+    "check": "Kiểm tra",
+    "selfcheck": "Tự kiểm tra",
+    "variants": "Phương án tính toán",
+    "problems": "Vấn đề",
+    "parts": "Chi tiết",
+    "rules": "Quy tắc",
+    "reserve": "Dự phòng loại",
+    "blocking": "Chặn nhóm",
+    "price": "Chi phí loại",
+    "alts": "Cách sắp xếp thay thế",
+    "blockers": "Trở ngại",
+    "timing": "Thời gian các bước",
+    "variant_chart": "Biểu đồ phương án"
+  },
+  "common_text": {
+    "Перевірка": "Kiểm tra",
+    "Деталі": "Chi tiết",
+    "ВД лак 1-ий прогін": "Dầu bóng gốc nước, lượt 1",
+    "ВД-лак 2-ий прогін": "Dầu bóng gốc nước, lượt 2",
+    "Конгрев": "Dập nổi",
+    "Код": "Mã",
+    "Чистих аркушів": "Tờ in thực",
+    "Так": "Có",
+    "Ні": "Không",
+    "Дозволено": "Cho phép",
+    "Заборонено": "Cấm",
+    "Тільки однорідний аркуш": "Chỉ tờ đồng nhất",
+    "Один елемент + без конгреву": "Một phần tử, không dập nổi",
+    "Будь-який мікс": "Trộn tùy ý",
+    "Разом із деталями без Debossing": "Kết hợp với chi tiết không dập chìm",
+    "У стовпці лише один елемент": "Chỉ một phần tử trên mỗi dải",
+    "Один елемент і деталі без фольги": "Một phần tử và chi tiết không ép kim",
+    "Різні елементи фольги, крім деталей без фольги": "Các phần tử ép kim khác nhau, không có chi tiết thường",
+    "Різні елементи фольги + елементи без фольги": "Các phần tử ép kim khác nhau và chi tiết thường",
+    "Легкий": "Nhẹ",
+    "Середній": "Trung bình",
+    "Важкий": "Nặng",
+    "Ручний": "Thủ công",
+    "Матеріал фольги": "Vật liệu ép kim",
+    "Мікс УФ-лаку з деталями без УФ": "Dầu bóng UV trộn với chi tiết không UV",
+    "Конгрев на аркуші": "Dập nổi trên tờ",
+    "Debossing на аркуші": "Dập chìm trên tờ",
+    "Резерв типів і порадник": "Dự phòng loại và cố vấn",
+    "УФ-лак (лице)": "Dầu bóng UV (trước)",
+    "Вхідний файл": "Sổ làm việc đầu vào",
+    "Скасувати розрахунок": "Hủy tính toán",
+    "Зупинка…": "Đang dừng…",
+    "Файл налаштуваннь": "Tệp cài đặt",
+    "Застосувати вибраний": "Áp dụng mục đã chọn",
+    "Типів аркушів": "Cách sắp xếp",
+    "Рівень": "Mức",
+    "Рядок": "Dòng",
+    "Повідомлення": "Thông báo",
+    "Читання та перевірка даних": "Đang đọc và kiểm tra dữ liệu",
+    "Самоперевірка результату": "Tự kiểm tra kết quả",
+    "Скасовано користувачем.": "Đã bị người dùng hủy.",
+    "Розрахунок скасовано": "Đã hủy tính toán",
+    "Зупинка розрахунку…": "Đang dừng tính toán…",
+    "Є порушення": "Có vi phạm",
+    "ПОМИЛКА": "LỖI",
+    "Помилка": "Lỗi",
+    "Попередження": "Cảnh báo",
+    "Основний результат": "Kết quả chính",
+    "Проблем не виявлено": "Không phát hiện vấn đề",
+    "Етап": "Giai đoạn",
+    "Старт, с": "Bắt đầu, giây",
+    "Тривалість, с": "Thời lượng, giây",
+    "Час процесора, с": "Thời gian CPU, giây",
+    "Процесор / тривалість": "CPU / thời lượng",
+    "Викликів CP-SAT": "Số lần gọi CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Số lần gọi PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Đạt giới hạn thời gian",
+    "Оптимум доведено": "Đã chứng minh tối ưu",
+    "Кількість": "Số lượng",
+    "Примітка": "Ghi chú",
+    "Найкращі (Парето)": "Tốt nhất (Pareto)",
+    "Інші": "Khác",
+    "так": "có",
+    "ні": "không",
+    "Елементи тиснення фольгою": "Phần tử ép kim nóng",
+    "Застосувати варіант": "Áp dụng phương án",
+    "введіть числа секунд": "nhập số giây bằng chữ số",
+    "Помилка автооновлення": "Lỗi cập nhật tự động",
+    "очікувався JSON-об’єкт": "cần một đối tượng JSON",
+    "Не вдалося прибрати тимчасовий updater": "Không thể xóa trình cập nhật tạm thời",
+    "Не вдалося записати журнал автооновлення": "Không thể ghi nhật ký cập nhật",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Các cặp công tắc làm thay đổi kết quả nhiều nhất; 0 = không tính.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = tự động: tối đa 4 tiến trình, mỗi tiến trình ứng với 2 lõi CPU; 1 = tuần tự.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Tiến trình CP-SAT. Ở chế độ xác định, con số này (chứ không phải số lõi của máy) quyết định kết quả.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hiển thị bao nhiêu cách sắp xếp khác có cùng số loại sắp xếp (trang tính “Cách sắp xếp thay thế”); 0 = không tìm.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Để so sánh với máy khác: “Bộ nhớ đệm của bộ giải” = Có — điểm bắt đầu tính toán phụ thuộc vào các lần chạy trước trên máy này. Để có kết quả giống hệt trên cả hai máy, hãy đặt “Bộ nhớ đệm của bộ giải” = Không (tab “Bộ giải và thời gian”) rồi tính lại.",
+    " (різні елементи і деталі без фольги дозволені)": " (cho phép các phần tử khác nhau và chi tiết không ép kim)",
+    " (різні елементи, без деталей без фольги)": " (các phần tử khác nhau, không có chi tiết không ép kim)",
+    " і один елемент фольги (деталі без фольги дозволені)": " và một phần tử ép kim (cho phép chi tiết không ép kim)",
+    " і один елемент фольги без деталей без фольги": " và một phần tử ép kim, không có chi tiết không ép kim",
+    "1 Читання входу і норм": "1 Đọc dữ liệu đầu vào và định mức",
+    "10 Excel-результат": "10 Kết quả Excel",
+    "11 PDF схем": "11 PDF sơ đồ",
+    "12 Самоперевірка V01–V54": "12 Tự kiểm tra V01–V54",
+    "2 Евристика": "2 Heuristic",
+    "3 Точна модель по групах": "3 Mô hình chính xác theo nhóm",
+    "4 Порадник «що прибере тип»": "4 Cố vấn “điều gì loại bỏ một cách sắp xếp”",
+    "5 Блокування груп": "5 Chặn nhóm",
+    "6 Ціна типів": "6 Chi phí sắp xếp",
+    "7 Альтернативні розкладки": "7 Cách sắp xếp thay thế",
+    "8 Що заважає": "8 Điều gì cản trở cải thiện",
+    "9 Варіанти розрахунку": "9 Phương án tính toán",
+    "CMYK і Pantone": "CMYK và Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: số cách sắp xếp tối thiểu, sau đó đến số tờ",
+    "Debossing і без": "Dập chìm và không có",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: đã chứng minh mức tối thiểu toàn cục",
+    "PDF схем існує, сторінок = типів": "Có PDF sơ đồ, số trang = số cách sắp xếp",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Cách sắp xếp thay thế” (kiểm tra đầy đủ v3.3.0): mỗi cách sắp xếp đều đầy; mực, dầu bóng, CMYK/Pantone, dập nổi, Debossing, tính tương thích, khuôn, dải ép kim; giới hạn số cách sắp xếp cho mỗi chi tiết; mọi chi tiết của nhóm đều được bao phủ; dung sai và N chung; số tờ gồm cả chuẩn bị máy nhiều hơn kết quả chính tối đa +%",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Khuôn cần mua” = số vị trí tối đa trên một cách sắp xếp − số khuôn đầu vào; nếu không mua — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Vị trí khuôn ép kim”: số vị trí chi tiết trên một cách sắp xếp không vượt quá giá trị này",
+    "«Резерв типів» присутній": "Có “Dự phòng loại”",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Dự phòng loại”: tổng số cách sắp xếp = kết quả; cận dưới ≤ số cách sắp xếp; tổng các cận dưới = “Kiểm tra”; số nhóm = số lượng độc lập",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Loại tờ in”: Mã và Mã hàng mới — cùng chi tiết, thứ tự và vị trí như trong “Chi tiết trên tờ”; mỗi mục trên một dòng mới",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Loại tờ in”: cả hai lượt dầu bóng gốc nước / dầu bóng UV / Ép kim / Dập nổi — vị trí trên tờ; “Dầu bóng” — theo từng mặt; “…: chi tiết” — “#STT:vị trí” của từng chi tiết",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Chi phí sắp xếp”: “Pareto = có” chỉ dành cho các dòng không bị vượt trội; dòng kết quả chính = kết quả",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Dung sai riêng của chi tiết: “Dung sai của chi tiết, %” = giá trị đầu vào",
+    "Інфо": "Thông tin",
+    "Інформаційно — дій не потрібно": "Thông tin — không cần hành động",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Thông tin — chữ hoa/thường, khoảng trắng thừa và các chữ Cyrillic/Latin giống nhau không làm cho dầu bóng hay ép kim khác đi",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Thông tin: 0 hoặc để trống = số vị trí của chi tiết trên một tờ không bị giới hạn",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Thông tin: được tính như trong 3.6.7. Nên dùng các cột “Màu kim loại ép” và “Phần tử ép kim nóng” (chuyển đổi: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Thông tin; hãy nhập số lượng nếu cần chi tiết này",
+    "Інших розкладок не знайдено": "Không tìm thấy cách sắp xếp nào khác",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Không có định mức chuẩn bị máy",
+    "Без точної моделі (лише евристика)": "Không có mô hình chính xác (chỉ heuristic)",
+    "ВД лак 1-ий прогін (зворот)": "Dầu bóng gốc nước, lượt 1 (sau)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Dầu bóng gốc nước lượt 2 và không có",
+    "ВД-лак 2-ий прогін (зворот)": "Dầu bóng gốc nước, lượt 2 (sau)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Phương án: “Chênh lệch số tờ in thực” = số tờ in thực − số tờ in thực của kết quả chính; “tốt nhất (Pareto)” = không bị vượt trội; kết luận dựa trên số tờ in thực",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Phương án: “cài đặt mặc định” được tính bằng cùng phương pháp với kết quả chính",
+    "Варіанти: метод стандартного рядка": "Phương án: phương pháp của dòng mặc định",
+    "Варіанти: перший рядок = основний результат": "Phương án: dòng đầu tiên = kết quả chính",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Phương án: chênh lệch số tờ in thực, Pareto, kết luận",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Không tìm thấy phương án nào không vi phạm mà tốt hơn kết quả chính.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Sổ làm việc đầu vào không thay đổi (SHA-256 trước = sau)",
+    "Відхилення і % відхилення пораховані правильно": "Chênh lệch và chênh lệch % được tính đúng",
+    "Деталь на будь-якій кількості типів аркушів": "Một chi tiết trên số cách sắp xếp bất kỳ",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Chi tiết đã xếp lên tờ không có thông báo “không thể xếp”; phần tử ép kim có khuôn không đủ lấp đầy một dải chỉ được xếp khi mua thêm khuôn hoặc dùng tờ một phần (dải chỉ chứa phần tử đó và các vị trí trống)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Chi tiết tồn kho: chỉ các chi tiết đã chọn không bị giới hạn số dư; phần dư không tính vào N; trạng thái “Tồn kho”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Chi tiết in hai mặt cùng chi tiết chỉ in mặt trước",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Chi tiết có và không có mặt sau — theo công tắc",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Chi tiết thuộc các nhóm tương thích khác nhau không bao giờ dùng chung tờ",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Phần trước dấu “+” đầu tiên là mặt trước, mọi thứ sau đó là mặt sau. Hãy kiểm tra trang tính “Chi tiết”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Hãy thêm từ khóa vào settings.json → foil_materials hoặc sửa màu (bạc / vàng …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Hãy thêm từ khóa vào settings.json → foil_materials hoặc sửa tên (bạc / vàng …)",
+    "Допуск угору деталі, %": "Dung sai in dư của chi tiết, %",
+    "Допуск униз деталі, %": "Dung sai in thiếu của chi tiết, %",
+    "Доуточнення 2–3 типів": "Tinh chỉnh 2–3 cách sắp xếp",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Không cần hành động; nếu chi tiết có ép kim, hãy điền “Màu kim loại ép”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristic (các bộ giải chính xác bị tắt hoặc chưa được cài)",
+    "Елементи фольги в одному потоці": "Phần tử ép kim trong một dải",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Không có chi tiết nào có 0 cái (trừ trường hợp “không thể xếp” đã được xác nhận độc lập, có lý do trong “Vấn đề”)",
+    "З нормами приладки": "Có định mức chuẩn bị máy",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Để áp dụng cài đặt của một phương án, hãy dùng “Áp dụng phương án…”.",
+    "Калькулятор розкладки": "Công cụ tính cách sắp xếp",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Mỗi cách sắp xếp: vị trí chi tiết + vị trí trống = vị trí trên tờ; chỉ có vị trí trống khi cho phép tờ một phần",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Không có cột hoặc dòng “Chuẩn bị máy” / “Số tờ cần xuất” trong kết quả; không có cột ẩn",
+    "Колір фольги (як у файлі)": "Màu ép kim (như trong tệp)",
+    "Макс. позицій на аркуші (фольга)": "Số vị trí tối đa trên một tờ (ép kim)",
+    "Матриця розподілу = позицій × аркушів": "Ma trận phân bổ = vị trí × tờ",
+    "Мікс CMYK і Pantone": "Trộn CMYK và Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Chi tiết ép kim và không ép kim trên một tờ",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Chi tiết có và không có dầu bóng gốc nước lượt 2",
+    "Надруковано = сума по типах": "Đã in = tổng trên các cách sắp xếp",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Các phương án tốt nhất không vi phạm (trang tính “Phương án tính toán”):",
+    "Недодрук, шт": "Thiếu, cái",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Không có hai cách sắp xếp giống hệt nhau (nếu có thì đã được gộp)",
+    "Немає жодної деталі": "Không có chi tiết nào",
+    "Немає жодної деталі з тиражем більше нуля": "Không có chi tiết nào có số lượng lớn hơn không",
+    "Немає файла норм": "Không có tệp định mức",
+    "Обрано": "Đã chọn",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Các phần tử giống nhau nhưng có ghi chú khác nhau được tính là các khuôn khác nhau — hãy xóa ghi chú nếu đó là cùng một khuôn",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Ước tính với cài đặt hiện tại; mức tối thiểu chính xác chỉ biết sau khi tính toán",
+    "Пари перемикачів і пошук N / допуску": "Các cặp công tắc và tìm N / dung sai",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Hãy kiểm tra giá trị — có thể đó là ghi chú chứ không phải dầu bóng (các chi tiết có “dầu bóng” khác nhau sẽ không dùng chung tờ)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Hãy kiểm tra số lượng mực trên trang tính “Chi tiết”; dấu phân cách chuẩn là “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Hãy đưa cả hai tệp cho AI: mẫu cho biết định dạng, tài liệu hướng dẫn cho biết các điều kiện.",
+    "Порадник: застосована порада прибирає тип": "Cố vấn: lời khuyên đã áp dụng loại bỏ một cách sắp xếp",
+    "Порадник: застосована порада справді прибирає тип": "Cố vấn: lời khuyên đã áp dụng thực sự loại bỏ một cách sắp xếp",
+    "Порушень допуску": "Vi phạm dung sai",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Tìm kiếm: số chi tiết có dung sai N tối thiểu mà không vi phạm",
+    "Пошук: найменше достатнє N деталей з допуском": "Tìm kiếm: số chi tiết có dung sai N nhỏ nhất đủ dùng",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Quy tắc cho lượt 1 và lượt 2 của dầu bóng gốc nước ở mỗi mặt",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Quy tắc CMYK / Pantone (mặt trước và mặt sau riêng biệt)",
+    "Правило різних матеріалів фольги": "Quy tắc cho các vật liệu ép kim khác nhau",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Quy tắc: chi tiết ép kim và không ép kim trên một tờ",
+    "Пропущено: тираж = 0": "Bỏ qua: số lượng = 0",
+    "Пул розкладок: головна модель": "Kho các cách sắp xếp: mô hình chính",
+    "Пул розкладок: збір": "Kho các cách sắp xếp: thu thập",
+    "Підсумки «Перевірки» = сумам по типах": "Tổng “Kiểm tra” = tổng trên các cách sắp xếp",
+    "Підсумок": "Tóm tắt",
+    "Різниця чистих аркушів": "Chênh lệch số tờ in thực",
+    "Різні матеріали фольги": "Các vật liệu ép kim khác nhau",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Không có chi tiết hay quy tắc đơn lẻ nào có thể loại bỏ một cách sắp xếp",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Cài đặt mặc định (cùng phương pháp, giới hạn thời gian ngắn)",
+    "Статус відповідає порушенням": "Trạng thái khớp với các vi phạm",
+    "Створено два файли:": "Đã tạo hai tệp:",
+    "Схема є для кожного типу": "Có sơ đồ cho từng cách sắp xếp",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Sơ đồ: số mực trong đầu tờ = “Loại tờ in”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Sơ đồ: các nhãn ÉK / DN / DC / DB1 / DB2 / UV / CMYK / P / SAU khớp với chi tiết (mặt trước và mặt sau)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Sơ đồ: một vật liệu ép kim cho mỗi dải; giới hạn dải ép kim",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Sơ đồ: mọi ô, số thứ tự chi tiết = vị trí trong cách sắp xếp",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Sơ đồ (Excel) không có “xuất … tờ”; đầu sơ đồ chỉ hiển thị số tờ in thực",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Sơ đồ: Mã, Mã hàng mới và “Ép kim (màu)” trong chú giải = sổ làm việc đầu vào",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Sơ đồ: chú giải nằm bên phải lưới sau một cột trống và không chồng lên sơ đồ",
+    "Сценарії по одному параметру": "Các kịch bản một tham số",
+    "Так — глобально": "Có — trên toàn cục",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Thuật ngữ “Tờ in thực” được dùng xuyên suốt kết quả (không còn thuật ngữ cũ)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Cách sắp xếp ↔ tờ in thực (xanh lục — tốt nhất, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Số lượng = 0 — dòng sẽ bị bỏ qua",
+    "Тираж кожного типу ≥ мінімуму": "Số lượng của mỗi cách sắp xếp ≥ mức tối thiểu",
+    "УФ і без УФ": "UV và không UV",
+    "УФ-лак (зворот)": "Dầu bóng UV (sau)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "Dầu bóng UV: tối đa một loại cho mỗi mặt; quy tắc trộn",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "Dầu bóng UV: vị trí trong “Loại tờ in” = vị trí của các chi tiết UV",
+    "Увага": "Chú ý",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Mọi chi tiết đầu vào đều có trong bảng tóm tắt, số lượng khớp nhau",
+    "Усі листи результату присутні": "Có đủ tất cả các trang tính kết quả",
+    "Усі мікси дозволені": "Cho phép mọi kiểu trộn",
+    "Усі мікси заборонені": "Cấm mọi kiểu trộn",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Tệp .variants.json (nút “Áp dụng phương án”) = trang tính “Phương án tính toán”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Tệp .variants.json = trang tính “Phương án tính toán”",
+    "Фарби (зворот)": "Mực (sau)",
+    "Фарби (лице)": "Mực (trước)",
+    "Фольга (елемент-кліше)": "Ép kim (phần tử khuôn)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Ép kim và dập nổi: vị trí trong “Loại tờ in” = chi tiết",
+    "Цей варіант не можна застосувати як параметри програми": "Không thể áp dụng phương án này làm cài đặt của chương trình",
+    "Ціна типів (типи ↔ аркуші)": "Chi phí sắp xếp (cách sắp xếp ↔ tờ)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Một phần nhờ công tắc; các cặp còn lại bị chặn bởi mực / dầu bóng (quy tắc cố định)",
+    "Що зробити": "Cần làm gì",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Nếu là cùng một màu, hãy chỉ giữ màu trong cột và chuyển mẫu / khuôn sang “Phần tử ép kim nóng”; nếu là loại ép kim khác (lớp hoàn thiện, nhãn hiệu), hãy thêm vào settings.json → foil_materials",
+    "без змін": "không thay đổi",
+    "без порушень": "không vi phạm",
+    "блакитно-сірий": "xanh xám",
+    "бузковий": "tím hoa cà",
+    "варіанти вимкнено": "phương án bị tắt",
+    "вимкнено": "đã tắt",
+    "гірше за всіма показниками": "kém hơn về mọi mặt",
+    "для −1 типу": "cho −1 cách sắp xếp",
+    "евристика (лише резерв)": "heuristic (chỉ dự phòng)",
+    "закупівля кліше: ні": "mua khuôn: không",
+    "закупівля кліше: так": "mua khuôn: có",
+    "збігається з поточними параметрами": "giống cài đặt hiện tại",
+    "зі зворотом і без звороту": "có và không có mặt sau",
+    "колір не розпізнано": "không nhận dạng được màu",
+    "конгрев і без конгреву": "dập nổi và không dập nổi",
+    "краще за всіма показниками": "tốt hơn về mọi mặt",
+    "ледь блакитний": "xanh lam nhạt",
+    "лимонний": "vàng chanh",
+    "мінімум аркушів доведено": "đã chứng minh số tờ tối thiểu",
+    "найкраще знайдене за ліміт часу (не доведено)": "tốt nhất tìm được trong giới hạn thời gian (chưa chứng minh)",
+    "найкращий (Парето)": "tốt nhất (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "không ảnh hưởng đến đơn hàng này: không có cặp chi tiết nào thay đổi tính tương thích",
+    "не встановлено (ліміт часу)": "chưa xác định được (giới hạn thời gian)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "chưa xác định được — hãy tăng giới hạn “Điều gì cản trở cải thiện” rồi tính lại",
+    "не допомагає (доведено)": "không giúp ích (đã chứng minh)",
+    "не заважає: план на 1 тип менше існує і без поступок": "không phải trở ngại: đã có kế hoạch ít hơn 1 cách sắp xếp ngay cả khi không nhượng bộ",
+    "не перераховувався": "không tính lại",
+    "немає значень для перевірки": "không có giá trị để kiểm tra",
+    "несумісні деталі": "các chi tiết không tương thích",
+    "ні (доведено)": "không (đã chứng minh)",
+    "ні (може бути менше)": "không (có thể ít hơn)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "chỉ đảm bảo có kết quả giống hệt khi cùng sổ làm việc đầu vào, tệp cài đặt, phiên bản bộ giải và “Bộ nhớ đệm của bộ giải” = Không (hoặc đã xóa bộ nhớ đệm) trên cả hai máy",
+    "оранжево-коричневий": "nâu cam",
+    "основний результат": "kết quả chính",
+    "потоки фольги": "dải ép kim",
+    "пошук без результату": "tìm kiếm không có kết quả",
+    "правило": "quy tắc",
+    "прибирає 1 тип": "loại bỏ 1 cách sắp xếp",
+    "розкладка та сама": "cùng một cách sắp xếp",
+    "різні Debossing": "Debossing khác nhau",
+    "різні УФ-лаки": "dầu bóng UV khác nhau",
+    "різні кліше конгреву": "khuôn dập nổi khác nhau",
+    "різні лаки ВД": "dầu bóng gốc nước khác nhau",
+    "різні лаки ВД 2-го прогону": "dầu bóng gốc nước lượt 2 khác nhau",
+    "різні матеріали фольги": "vật liệu ép kim khác nhau",
+    "світло-рожевий": "hồng nhạt",
+    "світло-сірий": "xám nhạt",
+    "середньо-сірий": "xám trung bình",
+    "старий формат окремого прогону зі звичайним лаком ВД": "định dạng lượt riêng cũ với dầu bóng gốc nước thông thường",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "trạng thái: tìm thấy trong giới hạn — giá trị nhỏ hơn không đạt được trong giới hạn thời gian ngắn nhưng chưa chứng minh được là không thể",
+    "темно-сірий": "xám đậm",
+    "фольга і без фольги": "ép kim và không ép kim",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "điều này KHÔNG chứng minh rằng dung sai như vậy là không đủ (hãy tăng giới hạn của các phương án)",
+    "є порушення допуску — без поступок не застосовувати": "vi phạm dung sai — không áp dụng nếu không có nhượng bộ",
+    "ємність аркуша": "sức chứa của tờ",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "dung sai riêng của chi tiết — các cột PartTolPlusPct / PartTolMinusPct trong sổ làm việc đầu vào",
+    "немає листа": "không có tờ",
+    "Закуповувати додаткові кліше конгреву": "Cho phép mua thêm khuôn dập nổi",
+    "Макс. позицій на аркуші (конгрев)": "Vị trí tối đa trên tờ (dập nổi)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Cần mua bao nhiêu khuôn dập nổi: xem cột “Khuôn dập nổi cần mua” trên trang “Tóm tắt chi tiết”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "“Vị trí khuôn dập nổi”: số vị trí của chi tiết trên một cách sắp xếp không vượt quá giá trị này",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "“Khuôn dập nổi cần mua” = số vị trí tối đa trên một cách sắp xếp − khuôn dập nổi đầu vào; không mua — 0",
+    "закупівля кліше конгреву: так": "mua khuôn dập nổi: có",
+    "закупівля кліше конгреву: ні": "mua khuôn dập nổi: không",
+    "немає колонок «Докупити кліше конгреву»": "không có cột “Khuôn dập nổi cần mua”",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "(dành cho người dùng khác: đặt cạnh chương trình — tệp này được ưu tiên hơn settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nCài đặt đã lưu của bạn sẽ bị ghi đè bằng giá trị mặc định.",
+    "Не вдалося запустити установник:": "Không thể khởi động trình cài đặt:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Không thể kiểm tra thư mục cập nhật trên mạng:\n\n:",
+    "Не вдалося підготувати оновлення:": "Không thể chuẩn bị bản cập nhật:\n\n:",
+    "Не вдалося підготувати установник:": "Không thể chuẩn bị trình cài đặt:\n\n:",
+    "Не знайдено компонент установлення:": "Không tìm thấy thành phần cài đặt:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nKhông gửi đi in — xem trang tính “Tự kiểm tra”.",
+    "Результат": "Kết quả",
+    "бежевий": "be",
+    "блакитний": "xanh nhạt",
+    "бордовий": "đỏ rượu vang",
+    "бронзовий": "đồng thau",
+    "бурштиновий": "hổ phách",
+    "білий": "trắng",
+    "білий — без фольги": "trắng — không ép kim",
+    "бірюзовий": "xanh ngọc",
+    "жовтий": "vàng chanh",
+    "зелений": "xanh lá",
+    "коричневий": "nâu",
+    "малиновий": "đỏ mâm xôi",
+    "перламутровий": "ánh ngọc trai",
+    "помаранчевий": "cam",
+    "рожевий": "hồng",
+    "синій": "xanh dương",
+    "сірий": "xám",
+    "фіолетовий": "tím",
+    "червоний": "đỏ",
+    "індивідуальний допуск": "dung sai riêng của chi tiết"
+  },
+  "timing_stages": {
+    "selfcheck": "Tự kiểm tra",
+    "calculation_variants": "Phương án tính toán",
+    "group_blocking": "Chặn nhóm",
+    "alternative_layouts": "Cách sắp xếp thay thế",
+    "blockers": "Trở ngại",
+    "input_and_norms": "Dữ liệu đầu vào và định mức",
+    "heuristic": "Heuristic",
+    "exact_model": "Mô hình chính xác theo nhóm",
+    "type_removal_advisor": "Cố vấn giảm số loại",
+    "type_cost": "Chi phí loại sắp xếp",
+    "excel_result": "Kết quả Excel",
+    "pdf_export": "Sơ đồ PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Tự kiểm tra",
+    "rule.variants": "Phương án tính toán",
+    "rule.group_blocking": "Chặn nhóm",
+    "rule.alternative_layouts": "Cách sắp xếp thay thế",
+    "rule.stage_timing": "Thời gian các bước",
+    "rule.vd_lacquer": "Dầu bóng gốc nước",
+    "rule.stock": "Chi tiết tồn kho",
+    "rule.sheet_geometry": "Hình học tờ in",
+    "rule.sides": "Mặt trước và mặt sau",
+    "rule.colors": "Số lượng và tên màu",
+    "rule.cmyk_pantone": "Trộn CMYK và Pantone trên một tờ",
+    "rule.uf_lacquer": "Dầu bóng UV trộn với chi tiết không UV",
+    "rule.foil_none_mix": "Ép kim và chi tiết không ép kim trên một tờ",
+    "rule.foil_material_mix": "Các vật liệu ép kim khác nhau trên một tờ",
+    "rule.foil_cliche_mix": "Phần tử ép kim trong một dải",
+    "rule.emboss": "Dập nổi trên tờ",
+    "rule.deboss": "Dập chìm trên tờ",
+    "rule.partial_sheet": "Tờ dư một phần",
+    "rule.tolerance": "Dung sai số lượng in",
+    "rule.makeready": "Định mức chuẩn bị máy",
+    "rule.foil_positions": "Vị trí ép kim cho mỗi chi tiết trên một tờ",
+    "rule.foil_die_purchase": "Mua khuôn ép kim",
+    "rule.foil_flows": "Dải ép kim (giới hạn của máy)",
+    "rule.sheet_quantity": "Số lượng tờ (tự động)",
+    "rule.max_sheet_types_per_part": "Số loại sắp xếp tối đa cho mỗi chi tiết",
+    "rule.optimization_order": "Thứ tự tối ưu hóa và bộ giải",
+    "rule.solver_time_limits": "Giới hạn thời gian của bộ giải",
+    "rule.type_reserve_advisor": "Dự phòng loại và cố vấn",
+    "rule.type_cost": "Chi phí sắp xếp",
+    "rule.layout_pool": "Kho các cách sắp xếp",
+    "rule.lower_bound_sheet_types": "Cận dưới của số loại sắp xếp",
+    "rule.reproducibility_cache": "Khả năng tái lập và bộ nhớ đệm",
+    "rule.layout_refinement": "Tinh chỉnh hai hoặc ba cách sắp xếp",
+    "rule.calculation_modes": "Chế độ tính toán",
+    "rule.conflicting_switches": "Công tắc xung đột",
+    "rule.blockers": "Điều gì cản trở cải thiện",
+    "rule.part_tolerance": "Dung sai riêng của chi tiết",
+    "rule.input_values": "Số lượng, dầu bóng và giá trị trống",
+    "rule.app_settings_only": "Tham số chỉ đặt trong ứng dụng",
+    "rule.emboss_positions": "Vị trí của chi tiết dập nổi trên tờ",
+    "rule.emboss_die_purchase": "Mua khuôn dập nổi"
+  },
+  "ui_text": {
+    "Самоперевірка": "Tự kiểm tra",
+    "Деталь": "Chi tiết",
+    "№": "STT",
+    "Чистих аркушів": "Tờ in thực",
+    "Так": "Có",
+    "Ні": "Không",
+    "Дозволено": "Cho phép",
+    "Заборонено": "Cấm",
+    "Тільки однорідний аркуш": "Chỉ tờ đồng nhất",
+    "Один елемент + без конгреву": "Một phần tử, không dập nổi",
+    "Будь-який мікс": "Trộn tùy ý",
+    "Світла": "Nhẹ",
+    "Легкий": "Nhẹ",
+    "Середній": "Trung bình",
+    "Важкий": "Nặng",
+    "Ручний": "Thủ công",
+    "Аркуш": "Tờ in",
+    "Мова": "Ngôn ngữ",
+    "Тема": "Giao diện",
+    "Масштаб інтерфейсу": "Tỷ lệ giao diện",
+    "Перевірити оновлення": "Kiểm tra cập nhật",
+    "Перевірка оновлень": "Kiểm tra cập nhật",
+    "Як у системі": "Hệ thống",
+    "Темна": "Tối",
+    "Розрахунок": "Tính toán",
+    "Параметри": "Tham số",
+    "Що змінено": "Có gì mới",
+    "Калькулятор розкладки": "Công cụ tính kế hoạch in",
+    "версія": "Phiên bản",
+    "Вхідний Excel": "Sổ làm việc đầu vào",
+    "Вхідний файл": "Sổ làm việc đầu vào",
+    "Файл норм приладки": "Tệp định mức chuẩn bị máy",
+    "Папка результату": "Thư mục kết quả",
+    "Вибрати": "Duyệt",
+    "Побудувати план друку": "Tạo kế hoạch in",
+    "Скасувати розрахунок": "Hủy tính toán",
+    "Зупинка…": "Đang dừng…",
+    "Підсумок останнього розрахунку": "Tóm tắt lần tính toán gần nhất",
+    "Перевірити вхідний файл": "Kiểm tra sổ làm việc đầu vào",
+    "Застосувати варіант…": "Áp dụng phương án thay thế…",
+    "Порівняти результати…": "So sánh kết quả…",
+    "Шаблон вхідного файлу…": "Mẫu tệp đầu vào…",
+    "Опис умов обробки": "Quy tắc xử lý",
+    "Відкрити результат": "Mở kết quả",
+    "Відкрити PDF схем": "Mở PDF sơ đồ",
+    "Відкрити output": "Mở thư mục kết quả",
+    "Відкрити logs": "Mở nhật ký",
+    "Файл налаштувань": "Tệp cài đặt",
+    "Журнал": "Nhật ký",
+    "Фарби і лаки": "Mực và dầu bóng",
+    "Фольга і тиснення": "Ép kim và dập nổi",
+    "Тираж, допуск, приладка": "Số lượng, dung sai, chuẩn bị máy",
+    "Розв’язувач і час": "Bộ giải và thời gian",
+    "Режим розрахунку": "Chế độ tính toán",
+    "Орієнтовно": "Ước tính",
+    "Скасувати": "Hủy",
+    "Зберігати мої налаштування": "Ghi nhớ cài đặt của tôi",
+    "Відновити налаштування за замовчуванням": "Khôi phục cài đặt mặc định",
+    "Очистити кеш розв’язків": "Xóa bộ nhớ đệm của bộ giải",
+    "Закрити": "Đóng",
+    "Застосувати вибраний": "Áp dụng mục đã chọn",
+    "Сценарій": "Kịch bản",
+    "Типів": "Cách sắp xếp",
+    "Порушень": "Vi phạm",
+    "Оцінка": "Điểm",
+    "Рівень": "Mức",
+    "Рядок": "Dòng",
+    "Повідомлення": "Thông báo",
+    "Що зробити": "Hành động",
+    "Потоків на аркуші (довга сторона)": "Số dải trên mỗi tờ (cạnh dài)",
+    "Деталей у потоці (коротка сторона)": "Số chi tiết trên mỗi dải (cạnh ngắn)",
+    "Мінімум чистих аркушів одного типу": "Số tờ in thực tối thiểu cho mỗi loại sắp xếp",
+    "Мікс CMYK і Pantone на одному аркуші": "Trộn CMYK và Pantone trên một tờ",
+    "Мікс УФ-лаку з деталями без УФ": "Trộn chi tiết có và không có dầu bóng UV",
+    "Debossing на аркуші": "Dập chìm trên một tờ",
+    "Конгрев на аркуші": "Dập nổi trên một tờ",
+    "Допуск угору, %": "Dung sai dư, %",
+    "Допуск униз, %": "Dung sai thiếu, %",
+    "Допуск діє не більше ніж для N деталей": "Áp dụng dung sai cho tối đa N chi tiết",
+    "Враховувати норми приладки": "Dùng định mức chuẩn bị máy",
+    "Закуповувати додаткові кліше тиснення фольгою": "Cho phép mua thêm khuôn ép kim",
+    "Неповний залишковий аркуш (порожні позиції)": "Tờ dư một phần (vị trí trống)",
+    "Деталі на склад: без ліміту допуску вгору": "Chi tiết tồn kho: không giới hạn dung sai dư",
+    "Деталі на склад (перелік)": "Chi tiết tồn kho (danh sách)",
+    "Кеш розв’язків": "Bộ nhớ đệm của bộ giải",
+    "Разом із деталями без Debossing": "Có thể trộn với chi tiết không dập chìm",
+    "У стовпці лише один елемент": "Một phần tử ép kim trên mỗi dải",
+    "Один елемент і деталі без фольги": "Một phần tử ép kim và chi tiết không ép kim",
+    "Різні елементи фольги + елементи без фольги": "Các phần tử ép kim khác nhau và chi tiết không ép kim",
+    "Скасовано користувачем.": "Đã bị người dùng hủy.",
+    "Розрахунок скасовано": "Đã hủy tính toán",
+    "Помилка": "Lỗi",
+    "Калькулятор розкладки\nверсія 3.8.0": "Công cụ tính kế hoạch in\nPhiên bản 3.8.0",
+    "Доступне оновлення": "Có bản cập nhật",
+    "Автооновлення": "Cập nhật tự động",
+    "У вас установлена актуальна версія.": "Bạn đang dùng phiên bản mới nhất.",
+    "Автооновлення доступне у portable EXE-збірці.": "Cập nhật tự động có trong bản EXE di động.",
+    "Доступна нова версія програми.": "Đã có phiên bản mới.",
+    "Поточна версія:": "Phiên bản hiện tại:",
+    "Зміни:": "Thay đổi:",
+    "Зменшити масштаб (Ctrl + −)": "Thu nhỏ (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Phóng to (Ctrl + +)",
+    "Стандартні ліміти": "Giới hạn mặc định",
+    "Оновити перелік з вхідного файла": "Làm mới danh sách từ sổ làm việc đầu vào",
+    "Що буде застосовано": "Các thay đổi sẽ áp dụng",
+    "Поточний результат": "Kết quả hiện tại",
+    "Основний результат": "Kết quả chính",
+    "Варіанти: паралельних процесів (0 = авто)": "Phương án: số tiến trình song song (0 = tự động)",
+    "Варіанти: пар перемикачів, не більше": "Phương án: số cặp công tắc tối đa",
+    "Альтернативних розкладок (на групу)": "Số cách sắp xếp thay thế cho mỗi nhóm",
+    "Альтернативи: аркушів не більше ніж +%": "Phương án thay thế: số tờ in thêm tối đa, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Phương án tính toán: giới hạn thời gian cho mỗi nhóm, giây",
+    "«Що заважає»: ліміт на одну перевірку, с": "“Điều gì cản trở?”: giới hạn thời gian cho mỗi lần kiểm tra, giây",
+    "Пул розкладок і головна модель вибору": "Kho các cách sắp xếp và mô hình chọn chính",
+    "Аналіз «Що заважає»": "Phân tích “Điều gì cản trở?”",
+    "Ядер процесора: ": "Lõi CPU: ",
+    "Різні кольори в одному потоці — заборонено.": "Không được dùng các màu ép kim khác nhau trên cùng một dải.",
+    "Від 1 до 7": "Từ 1 đến 7",
+    "Введіть числа секунд": "Nhập giá trị thời gian bằng giây",
+    "Наприклад": "Ví dụ",
+    "0 = без обмеження": "0 = không giới hạn",
+    "«Варіанти розрахунку»:": "“Phương án tính toán”:",
+    "Варіанти: пошук мінімального N / допуску": "Phương án: tìm N / dung sai tối thiểu",
+    "с": "giây",
+    "наприклад 15 або 0,5": "ví dụ 15 hoặc 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Không khả dụng: “Cách sắp xếp thay thế” được đặt là 0",
+    "Тьмяне": "Không khả dụng",
+    "Потік = стовпець": "Dải là một cột",
+    "Виберіть рядок.": "Hãy chọn một dòng.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Hãy chọn đúng hai tệp (Ctrl+nhấp).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Hãy kiểm tra dữ liệu đầu vào. Xem chi tiết trong nhật ký và báo cáo.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "Chưa tạo PDF. Hãy chạy tính toán trước.",
+    "Не вдалося записати user_settings.json": "Không thể lưu user_settings.json",
+    "Файл не знайдено: ": "Không tìm thấy tệp: ",
+    "Вибір файла": "Chọn tệp",
+    "Файл результату": "Sổ làm việc kết quả",
+    "Виберіть ДВА файли результату": "Chọn HAI sổ làm việc kết quả",
+    "Шаблон вхідного файлу": "Mẫu tệp đầu vào",
+    "PDF схем": "PDF sơ đồ",
+    "Обробку зупинено": "Đã dừng xử lý",
+    "Мої налаштування": "Cài đặt của tôi",
+    "Зберегти settings.json": "Lưu settings.json",
+    "Перевірка вхідного файла": "Kiểm tra sổ làm việc đầu vào",
+    "Калькулятор прочитав": "Công cụ đã đọc",
+    "Відновлено налаштування за замовчуванням.": "Đã khôi phục cài đặt mặc định.",
+    "Зупинка розрахунку…": "Đang dừng tính toán…",
+    "Результат: ": "Kết quả: ",
+    "Метод: ": "Phương pháp: ",
+    "Порівняння: ": "So sánh: ",
+    "Виберіть папку результату.": "Hãy chọn thư mục kết quả.",
+    "Застосуйте параметри варіанта": "Áp dụng cài đặt của phương án thay thế",
+    "Файл: ": "Tệp: ",
+    "Порівняти результати": "So sánh kết quả",
+    "Правила останнього запуску": "Quy tắc của lần chạy gần nhất",
+    "Розрахунок триває": "Đang tính toán",
+    "Створено два файли:\n": "Đã tạo hai tệp:\n",
+    "\nПапка: ": "\nThư mục: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row phải là số nguyên lớn hơn hoặc bằng 1",
+    "Не заповнено: ": "Thiếu các giá trị bắt buộc: ",
+    "Введіть число": "Hãy nhập một số",
+    "неможливе за поточних параметрів — ": "không thể thực hiện với cài đặt hiện tại — ",
+    "вибрано: ": "đã chọn: ",
+    " (не діє: «Деталі на склад» = Ні)": " (không hoạt động: “Chi tiết tồn kho” = Không)",
+    "до ~": "tối đa khoảng",
+    " на кожну групу деталей + доуточнення ": " cho mỗi nhóm chi tiết + tinh chỉnh ",
+    "; варіанти — до ~": "; phương án — tối đa khoảng",
+    " на групу у сценарії": " cho mỗi nhóm trong từng kịch bản",
+    "Типів аркушів: ": "Số loại sắp xếp: ",
+    " (нижня межа ": " (cận dưới ",
+    "; мінімум доведено: ": "; mức tối thiểu đã chứng minh: ",
+    ") · чистих аркушів: ": ") · tờ in thực: ",
+    " · порушень: ": " · vi phạm: ",
+    " типів, ": " cách sắp xếp, ",
+    "Час: ": "Thời gian: ",
+    " — ": " — ",
+    " с (": " giây (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · số lần gọi CP-SAT: ",
+    ", ліміт вичерпано: ": ", đạt giới hạn thời gian: ",
+    "Відтворюваний результат (детермінований режим)": "Kết quả có thể tái lập (chế độ xác định)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Không gửi đi in — xem trang tính “Tự kiểm tra”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Tải xuống và cài đặt bản cập nhật ngay bây giờ? Ứng dụng sẽ khởi động lại; cài đặt, mẫu, dữ liệu đầu vào/đầu ra và nhật ký sẽ được giữ nguyên.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Hãy đợi tính toán hoàn tất trước khi cài đặt bản cập nhật.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Chỉ có thể cài đặt trong bản EXE di động dành cho Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Không xác định được tệp EXE của ứng dụng cần khởi động lại.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Bạn cần giải nén lại toàn bộ gói ứng dụng.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Đặt lại về 100% (Ctrl + 0). Dùng Ctrl + con lăn chuột để thu phóng.\nTỷ lệ và giao diện được lưu khi bật “Ghi nhớ cài đặt của tôi”.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Dừng tính toán ở bất kỳ giai đoạn nào. Các tệp mới ghi một phần trong lần chạy này sẽ bị xóa.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Số cách sắp xếp, số vi phạm và các phương án thay thế tốt nhất sẽ hiển thị ở đây sau khi tính toán.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Kiểm tra nhanh mà không chạy tính toán: tên trùng, số lượng trống, dầu bóng hoặc ép kim đáng ngờ, và quá nhiều màu.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Chọn một dòng trong trang tính “Phương án tính toán” để sao chép cài đặt của dòng đó sang tab Tham số.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Chọn hai tệp PrintPlan_*.xlsx để so sánh các loại sắp xếp, số lượng và cách bố trí chi tiết.",
+    "Різні елементи фольги, крім деталей без фольги": "Các phần tử ép kim khác nhau; không có chi tiết không ép kim",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Số mực tối đa trên mỗi tờ (không tính dầu bóng gốc nước; tối đa 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Trộn chi tiết in hai mặt với chi tiết chỉ in mặt trước",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Trộn chi tiết có và không có dầu bóng gốc nước lượt 2",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Dầu bóng gốc nước lượt 2. Cấm (mặc định): mọi chi tiết trên một tờ phải dùng cùng một loại dầu bóng lượt 2 hoặc đều không dùng. Cho phép: chỉ một số chi tiết cần lượt 2, nhưng hai loại dầu bóng lượt 2 khác nhau vẫn không tương thích.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Trong Colors, cả hai cột dầu bóng gốc nước và Lacquer_UF, phần sau dấu “+” mô tả mặt sau. Mặc định là cho phép: chi tiết in mặt sau có thể dùng chung tờ với chi tiết chỉ in mặt trước.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Trộn chi tiết có ép kim và không ép kim trên một tờ",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Các vật liệu ép kim khác nhau (bạc + vàng) trên một tờ",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Các phần tử ép kim (khuôn) trong một dải (cột)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Số loại sắp xếp tối đa cho mỗi chi tiết (0 = không giới hạn)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Tiến trình CP-SAT (cố định ở chế độ xác định)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Tính toán chính: giới hạn thời gian cho mỗi nhóm chi tiết, giây",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Cố vấn “Loại bỏ một loại sắp xếp”: giới hạn thời gian cho mỗi lựa chọn, giây",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Phương án: tinh chỉnh số tờ sau khi giảm tối đa số loại sắp xếp, giây",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Chi phí loại sắp xếp”: giới hạn thời gian cho mỗi số lượng cách sắp xếp, giây",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Tinh chỉnh 2–3 loại sắp xếp: giới hạn thời gian cho mỗi nhóm, giây (0 = tắt)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Máy cấu hình thấp (tối đa 4 lõi, RAM 8 GB): giới hạn ngắn hơn và 4 tiến trình. Các phương án vẫn chạy song song. Kho các cách sắp xếp và tinh chỉnh được bật nên số loại sắp xếp thường bằng chế độ Trung bình; số tờ có thể nhỉnh hơn một chút.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Máy văn phòng thông thường (4–8 lõi): cài đặt cân bằng. Mặc định.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Máy hiệu năng cao (từ 8 lõi, từ 16 GB RAM): giới hạn dài hơn, 16 tiến trình, tinh chỉnh nhiều hơn, 3 phương án thay thế và nhiều cặp công tắc hơn để có kết quả tốt hơn và nhiều lựa chọn hơn; tính toán lâu hơn vài lần.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Đặt thủ công mọi giới hạn và số lượng (các trường bên dưới có thể chỉnh sửa).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Các mức cài sẵn Nhẹ / Trung bình / Nặng đặt giới hạn thời gian, tiến trình CP-SAT, phương án thay thế và cặp công tắc (các trường bên dưới chỉ đọc). Ở chế độ Thủ công, hãy chỉnh các trường bên dưới.\nChế độ không phụ thuộc vào số lõi CPU nên cùng một chế độ cho cùng kết quả trên mọi máy; máy chậm hơn sẽ mất nhiều thời gian hơn. Đề xuất theo số lõi hiển thị ở bên phải.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Giới hạn thời gian của các bộ giải chính xác. Giới hạn cao hơn có thể cải thiện kết quả (ít tờ phải xuất hơn),\nnhưng mất nhiều thời gian hơn. Số loại sắp xếp thường được chứng minh trong vài giây.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Chi tiết tồn kho (đánh dấu các chi tiết từ sổ làm việc đầu vào):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Chọn các chi tiết tồn kho được phép in vượt số lượng đặt hàng mà không bị giới hạn dung sai dư (phần dư chuyển vào kho). Áp dụng khi “Chi tiết tồn kho” được đặt là Có.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Tìm N tối thiểu và dung sai dư/thiếu tối thiểu giúp loại bỏ vi phạm hoặc một loại sắp xếp.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Trong sổ làm việc đầu vào, dấu “+” trong Colors / dầu bóng gốc nước lượt 1 / dầu bóng gốc nước lượt 2 / Lacquer_UF phân tách mặt trước (trước “+”) và mặt sau (sau “+”).\nGiới hạn mực, CMYK/Pantone, từng lượt dầu bóng gốc nước và dầu bóng UV được kiểm tra riêng cho từng mặt.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Có (mặc định): cùng dữ liệu đầu vào và cài đặt cho cùng kết quả trên mọi máy, nhờ số tiến trình CP-SAT cố định và giới hạn thời gian xác định. Không: nhanh hơn trên máy nhiều lõi, nhưng kết quả có thể khác đôi chút giữa các lần chạy.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Mặc định: Không (v3.6.3). Kết quả chỉ phụ thuộc vào sổ làm việc đầu vào và cài đặt. Có: các cách sắp xếp tốt nhất được lưu trong thư mục bộ nhớ đệm cạnh ứng dụng và dùng làm điểm xuất phát cho lần tính tiếp theo của cùng đơn hàng (kể cả khi cài đặt đã đổi, nếu cách sắp xếp vẫn hợp lệ).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Có: mọi cách sắp xếp do heuristic, mô hình chính xác, bộ nhớ đệm, các lần chạy từng chi tiết và từng cặp tìm được sẽ được gom vào kho; một mô hình riêng chọn tổ hợp loại sắp xếp và số lượng tốt nhất.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Có: thêm trang tính “Trở ngại” cho biết chi tiết hoặc quy tắc nào ngăn việc loại bỏ một loại sắp xếp.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Từ 1 đến 7. Một tờ không được chứa quá 7 màu mực (dầu bóng gốc nước có mục riêng).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Luôn nhập theo phần trăm: 15 hoặc 15% nghĩa là 15%; 0,5 nghĩa là 0,5%. Tối đa 999.999.999% (thực tế là không giới hạn).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Luôn nhập theo phần trăm. 0 không cho phép in thiếu; 100 trở lên cho phép in giảm xuống còn 1 bản (số lượng của chi tiết không thể bằng 0).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Dung sai chỉ áp dụng cho tối đa N chi tiết (do chương trình chọn); mọi chi tiết khác được in đúng số lượng đặt hàng.\nXem các trang tính “Dự phòng loại”, “Chặn nhóm” và “Chi phí loại” để biết các đề xuất.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Sắp xếp các chi tiết lên tờ in. Sổ làm việc đầu vào không bị sửa đổi; kết quả được lưu vào tệp riêng.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Có: các chi tiết tồn kho đã chọn được phép in vượt số lượng đặt hàng mà không bị giới hạn dung sai dư; phần dư chuyển vào kho và không tính vào N.\nKhông (mặc định): dung sai thông thường áp dụng cho mọi chi tiết khác.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Không (mặc định): cột “Vị trí khuôn ép kim” giới hạn số vị trí mà một chi tiết có thể chiếm trên tờ bằng số khuôn.\nCó sẽ bỏ giới hạn này và cho phép mua thêm khuôn; số lượng cần mua hiển thị trong cột “Khuôn ép kim cần mua” của trang tính “Tóm tắt chi tiết”.\nCột này chỉ áp dụng cho chi tiết có ép kim (cột “Màu kim loại ép” hoặc cột Foil cũ).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Một phương án thay thế có thể dùng nhiều tờ hơn kết quả chính (gồm cả chuẩn bị máy) tối đa theo tỷ lệ phần trăm này.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Trong sổ làm việc đầu vào, dấu “+” trong Colors, các cột dầu bóng gốc nước lượt 1 và lượt 2, và Lacquer_UF phân tách mặt trước (trước “+”) với mặt sau (sau “+”).\nTừng lượt dầu bóng gốc nước, giới hạn mực, CMYK/Pantone và dầu bóng UV được kiểm tra riêng cho từng mặt.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Bật: cài đặt, giới hạn thời gian, tỷ lệ và giao diện của bạn được lưu trong user_settings.json và được ưu tiên hơn mặc định (settings.json) ở lần sau.\nTắt: ứng dụng khởi động với cài đặt mặc định mỗi lần.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Khôi phục mọi trường về giá trị mặc định (settings.json). Cần xác nhận.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Xóa các cách sắp xếp đã lưu khỏi thư mục bộ nhớ đệm. Lần tính tiếp theo bắt đầu lại từ đầu.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Tạo mẫu sổ làm việc đầu vào có ví dụ về giá trị hợp lệ ở mỗi cột, cùng tài liệu hướng dẫn điều kiện (.md), trong thư mục đã chọn. Có thể đưa các tệp này cho AI để chuyển bảng tính của người quản lý sang định dạng của công cụ.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Mở thư mục ứng dụng và chọn tệp cài đặt (user_settings.json hoặc settings.json) để bạn gửi cho người dùng khác nhằm so sánh kết quả.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Cột “Màu kim loại ép” (hoặc cột Foil cũ). Cấp TỜ: Cho phép thì chi tiết có ép kim và không ép kim có thể dùng chung tờ; Cấm thì tờ chỉ được chứa toàn chi tiết ép kim hoặc toàn chi tiết không ép kim.\nViệc chi tiết không ép kim có được dùng chung dải hay không do “Phần tử ép kim trong một dải” quyết định.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Vật liệu ép kim lấy từ cột “Màu kim loại ép” và được chuẩn hóa theo từ điển vật liệu (ví dụ Bạc). Một dải luôn dùng một vật liệu.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Dải là một cột chạy dọc theo cạnh dài của tờ. Các màu ép kim khác nhau không bao giờ được dùng chung một dải.\n“Một phần tử ép kim trên mỗi dải” chỉ cho phép cùng một phần tử.\n“Một phần tử ép kim và chi tiết không ép kim” cho phép một phần tử cùng chi tiết không ép kim.\n“Các phần tử ép kim khác nhau, không có chi tiết thường” cho phép các phần tử khác nhau nhưng không có chi tiết không ép kim.\n“Các phần tử ép kim khác nhau và chi tiết thường” (mặc định) cho phép tất cả cùng nhau.\nNếu không đủ khuôn để lấp đầy một dải (chế độ thứ nhất và thứ ba), hãy mua thêm khuôn hoặc cho phép tờ một phần.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Cho phép chi tiết chỉ dùng mực CMYK dùng chung tờ với chi tiết Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Cột Lacquer_UF. Hai loại dầu bóng UV khác nhau không bao giờ được dùng trên cùng một tờ.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Cột Embossing. Đồng nhất: mọi chi tiết dùng cùng một khuôn hoặc đều không dùng. Một phần tử, không dập nổi: một khuôn có thể kết hợp với chi tiết không dập nổi. Trộn tùy ý (mặc định): các khuôn khác nhau và chi tiết không dập nổi có thể dùng chung tờ.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Cột Debossing. Đồng nhất (mặc định): mọi chi tiết dùng cùng một giá trị Debossing hoặc đều không dùng. Chế độ trộn cho phép một giá trị Debossing cùng chi tiết không có Debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Định mức chuẩn bị máy từ sổ làm việc định mức: tỷ lệ phần trăm của số lượng sắp xếp, dựa trên bước số lượng và số màu.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Dung sai dư/thiếu áp dụng cho tối đa chừng này chi tiết trong đơn hàng. Mọi chi tiết khác được in đúng số lượng đặt hàng. Ứng dụng chọn chi tiết nào được hưởng dung sai.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Số loại sắp xếp khác nhau tối đa (T1, T2, …) mà cùng một chi tiết có thể xuất hiện. 1 nghĩa là mỗi chi tiết chỉ xuất hiện trong một loại sắp xếp; 0 là không giới hạn; mặc định là 2. Ràng buộc này áp dụng cho heuristic, mô hình chính xác, các phương án và bước tự kiểm tra (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Chỉ dành cho tờ DƯ: dùng khi một chi tiết không thể tự lấp đầy một tờ (ví dụ vì chỉ có hai khuôn ép kim) và một tờ đầy đủ sẽ cần thêm một loại sắp xếp hoặc vi phạm dung sai.\nCó cho phép một loại sắp xếp một phần cho mỗi nhóm chi tiết tương thích; số vị trí trống được giảm tối thiểu (hiển thị là “○ vị trí trống” trong sơ đồ).\nKhông (mặc định): các chi tiết tương thích lấp các vị trí còn lại theo quy tắc dung sai (N chi tiết có dung sai và “Chi tiết tồn kho”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "“Tờ dư một phần” chỉ áp dụng cho chi tiết còn dư không thể tự lấp đầy một tờ (xem chú giải của trường).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "“Số loại sắp xếp tối đa cho mỗi chi tiết” giới hạn số loại sắp xếp khác nhau có thể chứa cùng một chi tiết (0 nghĩa là không giới hạn).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Dừng tính toán? Kết quả của lần chạy này sẽ không được lưu.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Kết quả này không có phương án (phép tính được chạy mà không có phương án).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Chọn nơi lưu mẫu tệp đầu vào và tài liệu hướng dẫn điều kiện",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Chi tiết tồn kho” là Có nhưng chưa chọn chi tiết nào (xem tab “Số lượng, dung sai, chuẩn bị máy”).",
+    "Мої налаштування збережено (user_settings.json).": "Đã lưu cài đặt của tôi (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "Đang tắt ghi nhớ cài đặt; lần sau sẽ dùng mặc định.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Khôi phục mọi tham số, giới hạn thời gian và cấu trúc dữ liệu về giá trị mặc định?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Chọn một sổ làm việc Excel có sẵn (không phải tệp tạm ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Đã áp dụng cài đặt vào tab Tham số.\nHãy chạy “Tạo kế hoạch in” để tạo kết quả đầy đủ với các cài đặt này.",
+    "Правила для вибраного файла і поточних параметрів": "Quy tắc cho sổ làm việc đã chọn và cài đặt hiện tại",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Phép tính vẫn đang chạy. Hủy và thoát ứng dụng?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Cài đặt hiện tại khác với mặc định (settings.json).\n\nLưu chúng vào user_settings.json và hiển thị tệp đó? “Ghi nhớ cài đặt của tôi” sẽ được bật.\nKhông — hiển thị settings.json mặc định (KHÔNG khớp với cài đặt hiện tại).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nHãy đưa cả hai tệp cho AI: mẫu cho biết định dạng, tài liệu hướng dẫn giải thích các quy tắc.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "Không tìm thấy settings.json; đã áp dụng cài đặt mặc định. Hãy lưu bằng nút “Lưu settings.json”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: tiêu đề cột trống cho ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: hai cột có cùng tiêu đề",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: tên trang tính chi tiết (sheets → parts) không được để trống",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "đơn vị thời gian xác định (≈ giây trên máy 8 lõi; lâu hơn trên máy chậm hơn)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Các phương án thay thế tốt nhất không vi phạm (xem trang tính “Phương án tính toán”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Để áp dụng cài đặt của một phương án thay thế, hãy dùng “Áp dụng phương án thay thế…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Không tìm thấy phương án thay thế nào không vi phạm mà tốt hơn kết quả chính.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " số lần gọi bộ giải bị dừng ở giới hạn thời gian thực chứ không phải giới hạn xác định; phần này của kết quả có thể khác trên máy khác (xem trang tính “Thời gian các bước”). Với CP-SAT, đặt settings.json → solver → det_wall_cap_sec = 0; với phương án dự phòng PuLP/HiGHS/CBC (không có CP-SAT), hãy tăng giới hạn thời gian của cố vấn.",
+    "так": "có",
+    "ні": "không",
+    "наприклад 3": "ví dụ 3",
+    "Застосувати варіант": "Áp dụng phương án",
+    "введіть числа секунд": "nhập số giây bằng chữ số",
+    "Помилка автооновлення": "Lỗi cập nhật tự động",
+    "очікувався JSON-об’єкт": "cần một đối tượng JSON",
+    "Не вдалося запустити установник:\n\n": "Không thể khởi động trình cài đặt:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Không thể chuẩn bị bản cập nhật:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Không thể chuẩn bị trình cài đặt:\n\n",
+    "Не знайдено компонент установлення:\n": "Không tìm thấy thành phần cài đặt:\n",
+    "Результат не пройшов самоперевірку: ": "Kết quả không vượt qua bước tự kiểm tra: ",
+    "Не вдалося прибрати тимчасовий updater": "Không thể xóa trình cập nhật tạm thời",
+    "Не вдалося записати журнал автооновлення": "Không thể ghi nhật ký cập nhật",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Không thể kiểm tra thư mục cập nhật trên mạng:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nKhông gửi đi in — xem trang tính “Tự kiểm tra”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nCài đặt đã lưu của bạn sẽ bị ghi đè bằng giá trị mặc định.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Các cặp công tắc làm thay đổi kết quả nhiều nhất; 0 = không tính.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = tự động: tối đa 4 tiến trình, mỗi tiến trình ứng với 2 lõi CPU; 1 = tuần tự.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Tiến trình CP-SAT. Ở chế độ xác định, con số này (chứ không phải số lõi của máy) quyết định kết quả.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (dành cho người dùng khác: đặt cạnh chương trình — tệp này được ưu tiên hơn settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hiển thị bao nhiêu cách sắp xếp khác có cùng số loại sắp xếp (trang tính “Cách sắp xếp thay thế”); 0 = không tìm.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Để so sánh với máy khác: “Bộ nhớ đệm của bộ giải” = Có — điểm bắt đầu tính toán phụ thuộc vào các lần chạy trước trên máy này. Để có kết quả giống hệt trên cả hai máy, hãy đặt “Bộ nhớ đệm của bộ giải” = Không (tab “Bộ giải và thời gian”) rồi tính lại.",
+    "Закуповувати додаткові кліше конгреву": "Cho phép mua thêm khuôn dập nổi",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Không (mặc định): cột “Vị trí khuôn dập nổi” giới hạn số vị trí của chi tiết trên tờ bằng số khuôn dập nổi.\nCó: bỏ giới hạn này và cho phép mua thêm khuôn; số cần mua hiển thị ở cột “Khuôn dập nổi cần mua” trên trang “Tóm tắt chi tiết”.\nCột này chỉ áp dụng cho chi tiết có dập nổi (Embossing).",
+    "Результат не пройшов самоперевірку:": "Kết quả không vượt qua bước tự kiểm tra:",
+    "Результат не пройшов самоперевірку": "Kết quả không vượt qua bước tự kiểm tra",
+    "Наприклад 15 або 0,5": "ví dụ 15 hoặc 0,5",
+    " чистих аркушів": " tờ in thực",
+    "Увага: ": "cảnh báo: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Tự kiểm tra",
+    "Деталей": "Chi tiết",
+    "Деталь": "Chi tiết",
+    "Лак ВД 1-ий прогін": "Dầu bóng gốc nước, lượt 1",
+    "Лак ВД 2-ий прогін": "Dầu bóng gốc nước, lượt 2",
+    "№": "STT",
+    "Замовлено, шт": "Đặt hàng, cái",
+    "Надруковано, шт": "Đã in, cái",
+    "Статус": "Trạng thái",
+    "Деталі на аркуші (№ назва:позицій)": "Chi tiết trên tờ (STT tên:vị trí)",
+    "Чистих аркушів": "Tờ in thực",
+    "Так": "Có",
+    "Ні": "Không",
+    "Дозволено": "Cho phép",
+    "Заборонено": "Cấm",
+    "Ф:": "ÉK:",
+    "К:": "DN:",
+    "Деб:": "DC:",
+    "ВД 1:": "DB1:",
+    "ВД 2:": "DB2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Cách sắp xếp",
+    "Тип": "Cách sắp xếp",
+    "УФ-лак": "Dầu bóng UV",
+    "порожня позиція": "vị trí trống",
+    "без фольги": "không ép kim",
+    "без фарб": "không mực",
+    "чистих аркушів": "tờ in thực",
+    "порожніх позицій": "vị trí trống",
+    "фарб": "mực",
+    "Сценарій": "Kịch bản",
+    "Типів аркушів": "Cách sắp xếp",
+    "Оцінка": "Điểm",
+    "Рівень": "Mức",
+    "Рядок": "Dòng",
+    "Повідомлення": "Thông báo",
+    "Деталі на склад (перелік)": "Chi tiết tồn kho (danh sách)",
+    "Кеш розв’язків": "Bộ nhớ đệm của bộ giải",
+    "Є порушення": "Có vi phạm",
+    "ПОМИЛКА": "LỖI",
+    "Помилка": "Lỗi",
+    "немає": "không có",
+    "Проблем не виявлено": "Không phát hiện vấn đề",
+    "Не знайдено": "Không tìm thấy",
+    "НЕПОВНИЙ": "CHƯA ĐẦY ĐỦ",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Sơ đồ sắp xếp trên tờ: vị trí các chi tiết được giữ cố định trong suốt quá trình in. # = số thứ tự chi tiết (xem chú giải bên phải).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "ÉK: — ép kim nóng (màu tô — màu ép kim, khóa nằm trong đầu mỗi tờ và trong chú giải; màu trắng — không ép kim, màu tím — không nhận dạng được màu). DN: — dập nổi (khuôn). DB1: / DB2: — dầu bóng gốc nước ở lượt 1 / lượt 2 của mặt trước. UV: — dầu bóng UV mặt trước. Viền xanh: nét liền đậm — UV mặt trước, nét đứt — chỉ UV mặt sau, nét đôi — UV cả hai mặt. CMYK: — các màu in chồng của chi tiết (thiếu chữ cái nghĩa là không có màu đó). P: — Pantone. SAU: — màu mặt sau; SAU DB1: / SAU DB2: / SAU UV: — dầu bóng mặt sau. Dầu bóng cả hai mặt cũng được hiển thị trong đầu tờ.",
+    "Версія програми": "Phiên bản ứng dụng",
+    "Кількість типів аркушів": "Số loại sắp xếp",
+    "Метод розрахунку": "Phương pháp tính toán",
+    "Розв’язувачі (доступні)": "Bộ giải khả dụng",
+    "Розв’язувачі (недоступні)": "Bộ giải không khả dụng",
+    "Ядер процесора": "Lõi CPU",
+    "Відтворюваний результат (детермінований режим)": "Kết quả có thể tái lập (chế độ xác định)",
+    "Потоків CP-SAT": "Tiến trình CP-SAT",
+    "Груп зі стартом із кешу": "Số nhóm khởi động từ bộ nhớ đệm",
+    "Версії розв’язувачів": "Phiên bản bộ giải",
+    "Звірка з іншим ПК": "So sánh giữa các máy tính",
+    "Розкладок у пулі (усі групи)": "Số cách sắp xếp trong kho (mọi nhóm)",
+    "Груп сумісних деталей": "Các nhóm chi tiết tương thích",
+    "Нижня межа кількості типів (гарантована)": "Cận dưới đảm bảo của số loại sắp xếp",
+    "Розрив до нижньої межі, типів": "Chênh lệch so với cận dưới, số cách sắp xếp",
+    "Мінімум типів доведено глобально": "Đã chứng minh số cách sắp xếp tối thiểu toàn cục",
+    "Типів у евристиці": "Số cách sắp xếp theo heuristic",
+    "Кількість порушень": "Số vi phạm",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Số chi tiết có số lượng in khác với đơn hàng (trong dung sai)",
+    "Дозволено таких деталей (N)": "Số chi tiết tối đa được phép chênh lệch (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Số cách sắp xếp tối đa cho một chi tiết (thực tế)",
+    "Деталей з надлишком на склад": "Số chi tiết có phần dư chuyển vào kho",
+    "Надлишок на склад, шт": "Phần dư chuyển vào kho, cái",
+    "Неповних типів аркушів (порожні позиції)": "Cách sắp xếp một phần (có vị trí trống)",
+    "Порожніх позицій усього": "Tổng số vị trí trống",
+    "Докупити кліше фольги усього, шт": "Tổng số khuôn ép kim cần mua",
+    "Надтираж усього, шт": "Tổng số dư, cái",
+    "Недодрук усього, шт": "Tổng số thiếu, cái",
+    "Перепідбір тиражів після злиття": "Phân bổ lại số lượng sau khi gộp",
+    "Оброблено деталей": "Số chi tiết đã xử lý",
+    "Контрольна сума вхідного файла (SHA-256)": "Mã kiểm tra sổ làm việc đầu vào (SHA-256)",
+    "Час розрахунку, с": "Thời gian tính toán, giây",
+    "Орієнтація": "Hướng",
+    "Code:позицій": "Mã:vị trí",
+    "New Item number:позицій": "Mã hàng mới:vị trí",
+    "К-сть фарб": "Số lượng mực",
+    "Лаки": "Dầu bóng",
+    "Лак ВД 1-ий прогін: деталі": "Dầu bóng gốc nước, lượt 1: chi tiết",
+    "Лак ВД 2-ий прогін: деталі": "Dầu bóng gốc nước, lượt 2: chi tiết",
+    "УФ-лак: позицій": "Dầu bóng UV: vị trí",
+    "УФ-лак: типи": "Dầu bóng UV: loại",
+    "УФ-лак: деталі": "Dầu bóng UV: chi tiết",
+    "Фольга: позицій": "Ép kim: vị trí",
+    "Фольга: матеріали": "Ép kim: vật liệu",
+    "Фольга: типи": "Ép kim: loại",
+    "Фольга: деталі": "Ép kim: chi tiết",
+    "Потоків з фольгою": "Dải ép kim",
+    "Конгрев: позицій": "Dập nổi: vị trí",
+    "Конгрев: типи": "Dập nổi: loại",
+    "Конгрев: деталі": "Dập nổi: chi tiết",
+    "Зі зворотом: позицій": "Mặt sau: vị trí",
+    "Зворот: деталі": "Mặt sau: chi tiết",
+    "Debossing: позицій": "Dập chìm: vị trí",
+    "Debossing: деталі": "Dập chìm: chi tiết",
+    "Мінімум за допуском, шт": "Tối thiểu trong dung sai, cái",
+    "Максимум за допуском, шт": "Tối đa trong dung sai, cái",
+    "Відхилення, шт": "Chênh lệch, cái",
+    "Відхилення, %": "Chênh lệch, %",
+    "Допуск деталі, %": "Dung sai của chi tiết, %",
+    "Типів аркушів з деталлю": "Các cách sắp xếp chứa chi tiết",
+    "На типах аркушів": "Trên các cách sắp xếp",
+    "Кліше фольги (вхід)": "Khuôn ép kim (đầu vào)",
+    "Макс. позицій на одному типі": "Số vị trí tối đa trên một cách sắp xếp",
+    "Докупити кліше": "Khuôn cần mua",
+    "Група": "Nhóm",
+    "Тираж, шт": "Số lượng, cái",
+    "Деталі (№)": "Chi tiết (STT)",
+    "Типів (евристика)": "Cách sắp xếp (heuristic)",
+    "Типів (результат)": "Cách sắp xếp (kết quả)",
+    "Нижня межа (гарантована)": "Cận dưới (đảm bảo)",
+    "Мінімум групи (точна модель)": "Mức tối thiểu của nhóm (mô hình chính xác)",
+    "Мінімум доведено": "Mức tối thiểu đã chứng minh",
+    "Резерв до нижньої межі, типів": "Phần dự phòng trên cận dưới, số cách sắp xếp",
+    "Що визначає нижню межу": "Giải thích cận dưới",
+    "Розкладок у пулі": "Số cách sắp xếp trong kho",
+    "Стан розрахунку": "Trạng thái tính toán",
+    "Що прибере тип (порадник)": "Điều có thể loại bỏ một cách sắp xếp (cố vấn)",
+    "Фаза B CP-SAT: ціль": "CP-SAT giai đoạn B: hàm mục tiêu",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT giai đoạn B: cận dưới",
+    "Фаза B CP-SAT: розрив": "CP-SAT giai đoạn B: khoảng cách",
+    "Група A": "Nhóm A",
+    "Група B": "Nhóm B",
+    "Деталі A": "Chi tiết A",
+    "Деталі B": "Chi tiết B",
+    "Пар деталей": "Cặp chi tiết",
+    "Що блокує (пар: правило)": "Yếu tố chặn (cặp: quy tắc)",
+    "Перемикачі, що можуть зняти блокування": "Cài đặt có thể gỡ bỏ rào cản",
+    "Висновок": "Kết luận",
+    "Надтираж, шт": "Số dư, cái",
+    "Різниця від основного, аркушів": "Chênh lệch so với kết quả chính, tờ",
+    "Аркушів за кожен прибраний тип": "Số tờ cho mỗi cách sắp xếp bị loại bỏ",
+    "Розподіл типів по групах": "Số cách sắp xếp theo nhóm",
+    "Парето (серед знайдених)": "Pareto (trong số đã tìm thấy)",
+    "Статус (v3.3.0)": "Trạng thái (v3.3.0)",
+    "Альтернатива": "Phương án thay thế",
+    "Порівняно з основним": "So với kết quả chính",
+    "Типів у групі": "Số cách sắp xếp trong nhóm",
+    "Деталь / правило": "Chi tiết / quy tắc",
+    "Без ліміту допуску вгору (на склад)": "Không giới hạn dung sai dư (tồn kho)",
+    "Без цієї деталі": "Không có chi tiết này",
+    "Причина / що змінити": "Lý do / thay đổi đề xuất",
+    "Показник": "Chỉ số",
+    "Значення": "Giá trị",
+    "Правило": "Quy tắc",
+    "Опис": "Mô tả",
+    "Параметри запуску (внутрішні ключі)": "Tham số lần chạy (khóa nội bộ)",
+    "Етап": "Giai đoạn",
+    "Старт, с": "Bắt đầu, giây",
+    "Тривалість, с": "Thời lượng, giây",
+    "Час процесора, с": "Thời gian CPU, giây",
+    "Процесор / тривалість": "CPU / thời lượng",
+    "Викликів CP-SAT": "Số lần gọi CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Số lần gọi PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Đạt giới hạn thời gian",
+    "Оптимум доведено": "Đã chứng minh tối ưu",
+    "CP-SAT: детермінований час": "CP-SAT: thời gian xác định",
+    "CP-SAT: реальний час, с": "CP-SAT: thời gian thực, giây",
+    "Секунд на одиницю детермінованого часу": "Số giây trên mỗi đơn vị thời gian xác định",
+    "Спрацював запобіжник реального часу": "Cơ chế bảo vệ theo thời gian thực đã kích hoạt",
+    "Кількість": "Số lượng",
+    "Примітка": "Ghi chú",
+    "Змінено": "Đã thay đổi",
+    "Різниця від основного": "Chênh lệch so với kết quả chính",
+    "Що змінилось": "Điều gì đã thay đổi",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Loại sắp xếp ↔ tờ in thực (xanh lục = tốt nhất, Pareto)",
+    "Найкращі (Парето)": "Tốt nhất (Pareto)",
+    "Інші": "Khác",
+    "Типи аркушів ↔ чисті аркуші": "Loại sắp xếp ↔ tờ in thực",
+    "Лист «Що заважає»": "Trang tính “Trở ngại”",
+    "На склад": "Tồn kho",
+    "У допуску": "Trong dung sai",
+    "Недодрук понад допуск": "Thiếu vượt dung sai",
+    "Надтираж понад допуск": "Dư vượt dung sai",
+    "Не розміщено (див. «Проблеми»)": "Chưa được xếp (xem “Vấn đề”)",
+    "без обмеження": "không giới hạn",
+    "Немає норм приладки для ": "Không có định mức chuẩn bị máy cho ",
+    " фарб — взято групу ": " mực; dùng nhóm ",
+    " (індивідуальний)": " (riêng)",
+    " · на склад: угору без обмеження": " · tồn kho: dư không giới hạn",
+    " · НЕПОВНИЙ: порожніх позицій ": " · MỘT PHẦN: vị trí trống ",
+    ", потоки = стовпці ↓": ", cấp giấy theo cột ↓",
+    ", потоки = ряди →": ", cấp giấy theo hàng →",
+    "позиції незмінні протягом тиражу": "các vị trí được giữ cố định trong suốt quá trình in",
+    "Правило:": "Quy tắc:",
+    "Закуповувати додаткові кліше конгреву": "Cho phép mua thêm khuôn dập nổi",
+    "Кліше конгреву (вхід)": "Khuôn dập nổi (đầu vào)",
+    "Докупити кліше конгреву": "Khuôn dập nổi cần mua",
+    "Докупити кліше конгреву усього, шт": "Khuôn dập nổi cần mua, tổng",
+    "Немає": "không có",
+    "потоки = стовпці ↓": "cấp giấy theo cột ↓",
+    "потоки = ряди →": "cấp giấy theo hàng →",
+    "зворот": "sau",
+    "ВД 1-го прогону": "DB1",
+    "ВД 2-го прогону": "DB2",
+    "неповний": "MỘT PHẦN",
+    "Зв:": "Sau:",
+    "Зв ВД 1:": "SAU DB1:",
+    "Зв ВД 2:": "SAU DB2:",
+    "Зв УФ:": "SAU UV:",
+    "Фарби": "Mực",
+    "Порожніх позицій": "vị trí trống",
+    "Колонки вхідного файла": "Cột đầu vào",
+    "Метод": "Phương pháp",
+    " фарб": " mực",
+    "зворот: ": "sau: ",
+    "лице: ": "trước: ",
+    "Параметри:": "Tham số:"
+  },
+  "template": {
+    "parts_sheet": "Chi tiết",
+    "columns_sheet": "Hướng dẫn cột",
+    "rows_sheet": "Hướng dẫn ví dụ",
+    "parsed_sheet": "Ví dụ đã được phân tích",
+    "rules_sheet": "Điều kiện"
+  },
+  "columns": {
+    "PartName": "Chi tiết",
+    "SummaryPart": "Chi tiết",
+    "RequiredQty": "Số lượng yêu cầu",
+    "Colors": "Màu mặt trước",
+    "Lacquer_VD": "Dầu bóng gốc nước, lượt 1",
+    "Lacquer_VD2": "Dầu bóng gốc nước, lượt 2",
+    "Lacquer_UF": "Dầu bóng UV mặt trước",
+    "Foil": "Ép kim",
+    "Embossing": "Dập nổi",
+    "Debossing": "Dập chìm",
+    "FoilMax": "Vị trí khuôn ép kim",
+    "Code": "Mã",
+    "NewItem": "Mã hàng mới",
+    "FoilColor": "Màu kim loại ép",
+    "FoilElement": "Phần tử ép kim",
+    "PartTolPlusPct": "Dung sai dư của chi tiết, %",
+    "PartTolMinusPct": "Dung sai thiếu của chi tiết, %",
+    "SummaryNo": "STT",
+    "SummaryRequiredQty": "Đặt hàng, cái",
+    "SummaryPrintedQty": "Đã in, cái",
+    "SummaryStatus": "Trạng thái",
+    "TypeParts": "Chi tiết trên tờ (STT tên:vị trí)",
+    "TypeNetSheets": "Tờ in thực",
+    "EmbossMax": "Vị trí khuôn dập nổi"
+  },
+  "glossary": {
+    "part": "Chi tiết",
+    "foil": "Ép kim",
+    "embossing": "Dập nổi",
+    "debossing": "Dập chìm",
+    "net_sheets": "Tờ in thực",
+    "sheet": "Tờ in",
+    "sheet_type": "Loại tờ in",
+    "layout": "Cách sắp xếp",
+    "position": "Vị trí",
+    "foil_material": "Vật liệu ép kim",
+    "foil_die": "Khuôn ép kim",
+    "foil_lane": "Dải ép kim",
+    "aqueous_coating": "Dầu bóng gốc nước",
+    "uv_coating": "Dầu bóng UV",
+    "back_side": "Mặt sau",
+    "makeready": "Chuẩn bị máy",
+    "stock_parts": "Chi tiết tồn kho",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "STT",
+      "Chi tiết",
+      "Mã",
+      "Mã hàng mới",
+      "Vị trí",
+      "Ép kim (màu)",
+      "Dập nổi / Dập chìm",
+      "Dầu bóng gốc nước, lượt 1 (trước)",
+      "Dầu bóng gốc nước, lượt 2 (trước)",
+      "Dầu bóng UV (trước)",
+      "CMYK",
+      "Pantone",
+      "Sau: mực; DB1; DB2; UV"
+    ],
+    "aqueous": "Dầu bóng gốc nước",
+    "uv": "Dầu bóng UV",
+    "title": "Sơ đồ tờ in",
+    "empty": "vị trí trống",
+    "note": "ÉK: ép kim nóng; DN: dập nổi; DC: dập chìm; DB1 / DB2: dầu bóng gốc nước theo lượt; UV: dầu bóng UV; SAU: mặt sau; PMS: màu Pantone. Các vị trí không đổi trong suốt quá trình in.",
+    "unknown_colour": "màu không nhận dạng được",
+    "no_foil": "không ép kim",
+    "back": "Sau",
+    "front": "Trước",
+    "no_inks": "không mực",
+    "flows_columns": "cấp giấy theo cột ↓",
+    "flows_rows": "cấp giấy theo hàng →",
+    "net_sheets": "tờ in thực",
+    "partial": "MỘT PHẦN",
+    "empty_positions": "vị trí trống",
+    "colors": "mực"
+  },
+  "template_text": {
+    "Деталь": "Chi tiết",
+    "ВД лак 1-ий прогін": "Dầu bóng gốc nước, lượt 1",
+    "ВД-лак 2-ий прогін": "Dầu bóng gốc nước, lượt 2",
+    "УФ лице": "Dầu bóng UV mặt trước",
+    "Конгрев": "Dập nổi",
+    "№": "STT",
+    "Рівень": "Mức",
+    "Рядок": "Dòng",
+    "Повідомлення": "Thông báo",
+    "Допуск + %": "Dung sai dư, %",
+    "Допуск − %": "Dung sai thiếu, %",
+    "ПОМИЛКА": "LỖI",
+    "немає": "không có",
+    "Виберіть рядок.": "Hãy chọn một dòng.",
+    "так": "có",
+    "ні": "không",
+    "Внутрішній ключ": "Khóa nội bộ",
+    "Заголовок у файлі": "Tiêu đề trong sổ làm việc",
+    "Обов’язкова": "Bắt buộc",
+    "Рядок Excel": "Dòng Excel",
+    "Що показує рядок": "Ví dụ này minh họa điều gì",
+    "Повідомлення калькулятора": "Thông báo của công cụ",
+    "Тираж прочитано": "Số lượng đã đọc",
+    "Фарби лице": "Mực mặt trước",
+    "Фарби зворот": "Mực mặt sau",
+    "Лак ВД лице": "Dầu bóng gốc nước mặt trước",
+    "Лак ВД зворот": "Dầu bóng gốc nước mặt sau",
+    "ВД лак 1-ий прогін лице": "Dầu bóng gốc nước lượt 1, mặt trước",
+    "ВД лак 1-ий прогін зворот": "Dầu bóng gốc nước lượt 1, mặt sau",
+    "ВД-лак 2-ий прогін лице": "Dầu bóng gốc nước lượt 2, mặt trước",
+    "ВД-лак 2-ий прогін зворот": "Dầu bóng gốc nước lượt 2, mặt sau",
+    "УФ зворот": "Dầu bóng UV mặt sau",
+    "Колір фольги (у файлі)": "Màu ép kim (như đã nhập)",
+    "Колір фольги (нормалізовано)": "Màu ép kim (đã chuẩn hóa)",
+    "Елементи тиснення фольгою": "Phần tử ép kim nóng",
+    "Фольга: елемент-кліше (колір + візерунок)": "Khuôn ép kim (màu + mẫu)",
+    "Макс. позицій (кліше)": "Số vị trí tối đa (khuôn)",
+    "Колонка": "Cột",
+    "Що писати": "Cần nhập gì",
+    "Що буде при порушенні": "Điều gì xảy ra nếu không hợp lệ",
+    "Колір": "Màu",
+    "Ключові слова (початок слова; UA / EN)": "Từ khóa (phần đầu từ; UK / EN)",
+    "Запис у клітинці": "Nội dung ô",
+    "Як калькулятор прочитає": "Công cụ đọc như thế nào",
+    "Як писати правильно": "Định dạng đúng",
+    "Шаблон вхідного файлу Print Plan Solver ": "Mẫu tệp đầu vào Print Plan Solver ",
+    " — опис умов формування": " — hướng dẫn định dạng và xử lý",
+    "1. Завдання (для ШІ-конвертера)": "1. Nhiệm vụ cho bộ chuyển đổi AI",
+    "2. Як сформовано цей шаблон": "2. Mẫu này được tạo như thế nào",
+    "3. Вимоги до файлу": "3. Yêu cầu đối với sổ làm việc",
+    "4. Правила значень": "4. Quy tắc nhập dữ liệu",
+    "4.1. Загальні": "4.1. Chung",
+    "4.2. По колонках": "4.2. Tham chiếu cột",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Mỗi cột ảnh hưởng đến kế hoạch như thế nào",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Từ điển màu ép kim (chuẩn hóa cho “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Dữ liệu bị từ chối (lỗi)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Được chấp nhận kèm cảnh báo (nên sửa ở nguồn nếu có thể)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Mục nhập mơ hồ: được chấp nhận nhưng không được hiểu theo ý định",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Thông báo của công cụ hiển thị cho mẫu này",
+    "10. Порядок роботи ШІ-конвертера": "10. Quy trình chuyển đổi bằng AI",
+    "Мінімальний рядок": "Dòng tối thiểu",
+    "Тираж цілим числом": "Số lượng dạng số nguyên",
+    "Тираж текстом із пробілом тисяч": "Số lượng dạng văn bản có dấu phân cách hàng nghìn",
+    "Тираж з нерозривним пробілом": "Số lượng có khoảng trắng không ngắt",
+    "Тираж текстом без пробілів": "Số lượng dạng văn bản không có dấu phân cách",
+    "Тираж із нульовою дробовою частиною": "Số lượng có phần thập phân bằng không",
+    "Малий тираж": "Số lượng nhỏ",
+    "Дуже великий тираж": "Số lượng rất lớn",
+    "Тираж нуль": "Số lượng bằng 0",
+    "CMYK скорочено": "CMYK viết tắt",
+    "CMYK розгорнуто": "CMYK viết đầy đủ",
+    "Одна фарба": "Một màu mực",
+    "CMYK і один Pantone": "CMYK cộng một màu Pantone",
+    "Pantone з повною назвою": "Tên đầy đủ của Pantone",
+    "Сім фарб на лиці": "Bảy màu mực mặt trước",
+    "Лише Pantone без CMYK": "Chỉ Pantone, không có CMYK",
+    "Довільний регістр і пробіли": "Chữ hoa chữ thường lẫn lộn và khoảng trắng thừa",
+    "Те саме Pantone латиницею": "Cùng Pantone với chữ C Latin",
+    "Фарби через кому": "Các màu mực phân tách bằng dấu phẩy",
+    "Pantone числом у клітинці": "Pantone nhập dưới dạng số",
+    "Без фарб, лише лак": "Không mực, chỉ dầu bóng",
+    "Зворот CMYK": "CMYK mặt trước và mặt sau",
+    "Зворот з Pantone": "Mặt sau có Pantone",
+    "Зворот лише чорний": "Mặt sau chỉ mực đen",
+    "Лише зворот": "Chỉ mặt sau",
+    "Зворот на сім фарб": "Bảy màu mực mặt sau",
+    "Зайвий плюс": "Thừa dấu cộng",
+    "Лак ВД матовий": "Dầu bóng gốc nước mờ",
+    "Лак ВД глянцевий": "Dầu bóng gốc nước bóng",
+    "Лак без «ВД»": "Tên dầu bóng không có từ “gốc nước”",
+    "ВД лак обидва прогони": "Dầu bóng gốc nước ở cả hai lượt",
+    "Лак ВД на лиці і на звороті": "Dầu bóng gốc nước ở mặt trước và mặt sau",
+    "Лак ВД лише на звороті": "Dầu bóng gốc nước chỉ ở mặt sau",
+    "ВД-лак 2-ий прогін лише на звороті": "Dầu bóng gốc nước lượt 2 chỉ ở mặt sau",
+    "Те саме лак з іншим написанням": "Cùng một loại dầu bóng nhưng viết khác nhau",
+    "УФ-лак Glossy": "Dầu bóng UV: Bóng",
+    "УФ-лак Matt": "Dầu bóng UV: Mờ",
+    "УФ-лак українською": "Dầu bóng UV nhập bằng tiếng Ukraina",
+    "УФ-лак лице і зворот": "Dầu bóng UV ở mặt trước và mặt sau",
+    "УФ-лак лише на звороті": "Dầu bóng UV chỉ ở mặt sau",
+    "УФ-лак з довільною назвою": "Dầu bóng UV có tên tùy chỉnh",
+    "Лак ВД і УФ-лак разом": "Dầu bóng gốc nước và UV cùng lúc",
+    "Лише конгрев": "Chỉ dập nổi",
+    "Лише Debossing": "Chỉ dập chìm",
+    "Конгрев і Debossing разом": "Dập nổi và dập chìm cùng lúc",
+    "Конгрев з іншим написанням": "Dập nổi viết theo cách khác",
+    "Ліміт кліше без фольги": "Giới hạn khuôn ép kim khi không ép kim",
+    "Code текстом із нулями": "Mã dạng văn bản có số 0 đứng đầu",
+    "Code буквено-цифровий": "Mã chữ và số",
+    "Code числом без формату": "Mã dạng số không định dạng",
+    "Code і New Item порожні": "Mã và Mã hàng mới để trống",
+    "Допуск числами": "Dung sai dạng số",
+    "Допуск текстом із %": "Dung sai dạng văn bản có dấu phần trăm",
+    "Допуск з комою": "Dung sai có dấu phẩy thập phân",
+    "Допуск нуль": "Dung sai bằng 0",
+    "Лише допуск угору": "Chỉ dung sai dư",
+    "Дуже великий допуск угору": "Dung sai dư rất lớn",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Tất cả các cột: mặt trước, mặt sau, dầu bóng, ép kim bạc",
+    "Золота фольга + Pantone + лак окремий прогін": "Ép kim vàng, Pantone và lượt dầu bóng riêng",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Ép kim xanh lục, bảy màu mực, dầu bóng UV chỉ ở mặt sau",
+    "Лише зворот із лаком і Debossing": "Chỉ mặt sau, có dầu bóng và dập chìm",
+    "Голограма і конгрев без Pantone": "Ép kim ánh ngũ sắc và dập nổi, không có Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Chi tiết tồn kho: số lượng lớn, không dung sai",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Không có phương án thay thế nào cho kết quả này (phép tính được chạy mà không có phương án thay thế).",
+    "Конгрев з лімітом кліше": "Dập nổi có giới hạn khuôn",
+    "Ліміт кліше конгреву без конгреву": "Giới hạn khuôn dập nổi khi không có dập nổi",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Cột “Vị trí khuôn dập nổi”: có thể đặt bao nhiêu vị trí của chi tiết trên một tờ (số khuôn dập nổi hiện có).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Số trong cột “Vị trí khuôn dập nổi” chỉ áp dụng cho chi tiết có dập nổi; ở đây Embossing trống nên số bị bỏ qua (thông báo).",
+    "Макс. позицій (кліше конгреву)": "Vị trí tối đa (khuôn dập nổi)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Vị trí khuôn dập nổi: chi tiết dập nổi có thể có bao nhiêu vị trí trên một loại tờ."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Dập nổi",
+    "Колір фольги": "Màu kim loại ép",
+    "Зворот": "Sau",
+    "немає": "không có",
+    "Шаблон вхідного файлу": "Mẫu tệp đầu vào",
+    "так (може бути порожньою)": "có (có thể để trống)",
+    "Як калькулятор прочитає": "Công cụ đọc như thế nào",
+    "інформаційне повідомлення": "thông báo mang tính thông tin",
+    "опис умов": "tài liệu hướng dẫn điều kiện",
+    "опис умов формування": "hướng dẫn định dạng và xử lý",
+    "Створено ": "Được tạo lúc ",
+    "рядків-прикладів": "các dòng ví dụ",
+    "лист «": "trang tính “",
+    "кожен рядок показує": "mỗi dòng minh họa",
+    "допустимий варіант запису": "một cách nhập được hỗ trợ",
+    "Це не реальне замовлення": "Đây không phải đơn hàng thật",
+    "вигадані": "dữ liệu tổng hợp",
+    "Завдання": "Nhiệm vụ",
+    "Перетворити таблиці менеджерів": "Chuyển đổi bảng tính sản xuất",
+    "Калькулятор читає лише цей лист": "Công cụ chỉ đọc trang tính này",
+    "порожня клітинка означає": "ô trống nghĩa là",
+    "Одна деталь = один рядок": "Mỗi dòng một chi tiết",
+    "унікальна в межах файла": "phải là duy nhất trong sổ làm việc",
+    "Тираж": "Số lượng",
+    "ціле число штук": "số nguyên các cái",
+    "зазначте це у звіті конвертації": "hãy ghi điều này vào báo cáo chuyển đổi",
+    "лишайте порожнім": "để trống",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Đầu ra phải là tệp .xlsx chứa GIÁ TRỊ",
+    "помилок бути не повинно": "không được có lỗi",
+    "Кожна колонка покрита": "Mọi cột đều được bao quát",
+    "рядків-прикладів ": "các dòng ví dụ: ",
+    "калькулятор пропускає": "công cụ bỏ qua",
+    "Кожен рядок позначено рівнем": "Mỗi dòng có một mức",
+    "писати саме так": "hãy dùng định dạng này",
+    "приймається": "được chấp nhận",
+    "калькулятор лише повідомляє": "công cụ báo cáo",
+    "калькулятор видає повідомлення": "công cụ đưa ra thông báo",
+    "у розрахунок не потрапляє": "bị loại khỏi tính toán",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Mẫu không chứa dòng nào mà công cụ sẽ từ chối",
+    "попереджень ": "cảnh báo: ",
+    "інформаційних ": "thông báo thông tin: ",
+    "Список повідомлень": "Xem các thông báo",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "cho biết công cụ đã phân tích từng dòng như thế nào",
+    "Формул у шаблоні немає": "Mẫu không chứa công thức",
+    "Довідник кольорів фольги": "Từ điển màu ép kim",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Mẫu độc lập với cài đặt tính toán hiện tại",
+    "стандартними параметрами": "cài đặt mặc định",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Mẫu chứa các ví dụ ĐA DẠNG, không phải đơn hàng thật",
+    "це очікувано": "điều này là bình thường",
+    "Вимоги до файлу": "Yêu cầu đối với sổ làm việc",
+    "тимчасові файли": "tệp tạm",
+    "рядок заголовків": "dòng tiêu đề",
+    "помилка": "lỗi",
+    "Заголовки колонок унікальні": "Tiêu đề cột phải là duy nhất",
+    "Порядок колонок довільний": "Các cột có thể theo thứ tự bất kỳ",
+    "Обов’язкові колонки": "Các cột bắt buộc",
+    "Необов’язкові": "Tùy chọn",
+    "Повністю порожні рядки пропускаються": "Các dòng hoàn toàn trống bị bỏ qua",
+    "Калькулятор вхідний файл не змінює": "Công cụ không sửa đổi sổ làm việc đầu vào",
+    "Правила значень": "Quy tắc nhập dữ liệu",
+    "Порожньо =": "Trống nghĩa là",
+    "Порожньо —": "Trống nghĩa là",
+    "зайві/нерозривні стискаються до одного": "khoảng trắng thừa và khoảng trắng không ngắt được gộp lại",
+    "Регістр і кириличні/латинські двійники": "Chữ hoa/thường và các chữ Cyrillic/Latin giống nhau",
+    "не роблять назви": "không làm cho các tên",
+    "різними": "khác nhau",
+    "Лице / зворот": "Trước / sau",
+    "до першого «+» — лице": "phần trước dấu “+” đầu tiên là mặt trước",
+    "після нього — зворот": "mọi thứ sau đó là mặt sau",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Giá trị dung sai LUÔN là phần trăm",
+    "По колонках": "Theo cột",
+    "Порожня назва": "Tên trống",
+    "попередження": "cảnh báo",
+    "Ліміт кліше": "Giới hạn khuôn ép kim",
+    "НЕ приймає": "KHÔNG chấp nhận",
+    "Що приймається з попередженням": "Được chấp nhận kèm cảnh báo",
+    "Небезпечні записи": "Các mục nhập mơ hồ",
+    "калькулятор прочитає": "công cụ sẽ đọc",
+    "Повідомлення калькулятора": "Thông báo của công cụ",
+    "Порядок роботи": "Quy trình",
+    "Зберегти .xlsx зі значеннями": "Lưu thành sổ làm việc .xlsx chứa giá trị",
+    "Рядки: ": "Dòng: ",
+    "Деталь:": "Chi tiết:",
+    "Фарби:": "Mực:",
+    "Фольга:": "Ép kim:",
+    "Лаки:": "Dầu bóng:"
+  },
+  "parameter_values": {
+    "yes": "Có",
+    "no": "Không",
+    "allow": "Cho phép",
+    "forbid": "Cấm",
+    "emb_same": "Chỉ tờ đồng nhất",
+    "deb_same": "Chỉ tờ đồng nhất",
+    "emb_one": "Một phần tử, không dập nổi",
+    "emb_any": "Trộn tùy ý",
+    "deb_mix": "Kết hợp với chi tiết không dập chìm",
+    "fc_one": "Chỉ một phần tử trên mỗi dải",
+    "fc_plain": "Một phần tử và chi tiết không ép kim",
+    "fc_mixed": "Các phần tử ép kim khác nhau, không có chi tiết thường",
+    "fc_any": "Các phần tử ép kim khác nhau và chi tiết thường",
+    "calc_light": "Nhẹ",
+    "calc_medium": "Trung bình",
+    "calc_heavy": "Nặng",
+    "calc_manual": "Thủ công"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Nhẹ",
+    "Середній": "Trung bình",
+    "Важкий": "Nặng",
+    "Ручний": "Thủ công",
+    "Ядер процесора: ": "Lõi CPU: ",
+    "до ~": "tối đa khoảng",
+    "; варіанти — до ~": "; phương án — tối đa khoảng",
+    " на групу у сценарії": " cho mỗi nhóm trong từng kịch bản",
+    "Типів аркушів: ": "Số loại sắp xếp: ",
+    " (нижня межа ": " (cận dưới ",
+    " типів, ": " cách sắp xếp, ",
+    "Час: ": "Thời gian: ",
+    " с (": " giây (",
+    " · CP-SAT викликів: ": " · số lần gọi CP-SAT: ",
+    ", ліміт вичерпано: ": ", đạt giới hạn thời gian: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Máy cấu hình thấp (tối đa 4 lõi, RAM 8 GB): giới hạn ngắn hơn và 4 tiến trình. Các phương án vẫn chạy song song. Kho các cách sắp xếp và tinh chỉnh được bật nên số loại sắp xếp thường bằng chế độ Trung bình; số tờ có thể nhỉnh hơn một chút.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Máy văn phòng thông thường (4–8 lõi): cài đặt cân bằng. Mặc định.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Máy hiệu năng cao (từ 8 lõi, từ 16 GB RAM): giới hạn dài hơn, 16 tiến trình, tinh chỉnh nhiều hơn, 3 phương án thay thế và nhiều cặp công tắc hơn để có kết quả tốt hơn và nhiều lựa chọn hơn; tính toán lâu hơn vài lần.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Các phương án thay thế tốt nhất không vi phạm (xem trang tính “Phương án tính toán”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Để áp dụng cài đặt của một phương án thay thế, hãy dùng “Áp dụng phương án thay thế…”.",
+    "так": "có",
+    "ні": "không",
+    "Не вдалося підготувати оновлення:\n\n": "Không thể chuẩn bị bản cập nhật:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Không thể chuẩn bị trình cài đặt:\n\n",
+    " — рекомендовано: «": " — khuyến nghị: “",
+    "». ": "”. ",
+    "Задає режим «": "Do chế độ “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": ") đặt. Để thay đổi, hãy chọn “Thủ công”.",
+    "стандартно ": "mặc định ",
+    "наприклад ": "ví dụ ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " giây cho mỗi nhóm chi tiết + tinh chỉnh ",
+    "Від ": "Từ ",
+    " до ": " to ",
+    " секунд. Стандартно ": " giây. Mặc định ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (không có trong sổ làm việc đầu vào)",
+    "«Деталі на склад» = Ні": "“Chi tiết tồn kho” = Không",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Hằng số máy (settings.json → machine): số dải ép kim (phần chèn) tối đa = ",
+    "мінімум доведено: ": "mức tối thiểu đã chứng minh: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Không thể kiểm tra thư mục chia sẻ cập nhật:\n\n",
+    "Не вдалося запустити установник:\n\n": "Không thể chạy trình cài đặt:\n\n",
+    "Не знайдено компонент установлення:\n": "Không tìm thấy thành phần trình cài đặt:\n",
+    "чистих аркушів: ": "tờ in thực: ",
+    "порушень: ": "vi phạm: ",
+    " чистих аркушів": " tờ in thực"
+  },
+  "schema_abbreviations": {
+    "foil": "ÉK:",
+    "emboss": "DN:",
+    "deboss": "DC:",
+    "aqueous_1": "DB1:",
+    "aqueous_2": "DB2:",
+    "uv": "UV:",
+    "back": "SAU:",
+    "back_aqueous_1": "SAU DB1:",
+    "back_aqueous_2": "SAU DB2:",
+    "back_uv": "SAU UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Vàng hồng",
+    "silver": "Bạc",
+    "gold": "Vàng",
+    "copper": "Đồng đỏ",
+    "bronze": "Đồng thau",
+    "white": "Trắng",
+    "black": "Đen",
+    "burgundy": "Đỏ rượu vang",
+    "red": "Đỏ",
+    "raspberry": "Đỏ mâm xôi",
+    "pink": "Hồng",
+    "orange": "Cam",
+    "yellow": "Vàng chanh",
+    "amber": "Hổ phách",
+    "green": "Xanh lá",
+    "turquoise": "Xanh ngọc",
+    "light_blue": "Xanh nhạt",
+    "blue": "Xanh dương",
+    "violet": "Tím",
+    "gray": "Xám",
+    "brown": "Nâu",
+    "beige": "Be",
+    "pearl": "Ánh ngọc trai",
+    "transparent": "Trong suốt",
+    "unknown": "Màu không nhận dạng được"
+  },
+  "ui": {
+    "language": "Ngôn ngữ",
+    "theme": "Giao diện",
+    "scale": "Tỷ lệ giao diện"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "không mực",
+    "потоки = стовпці ↓": "cấp giấy theo cột ↓",
+    "потоки = ряди →": "cấp giấy theo hàng →",
+    "чистих аркушів": "tờ in thực",
+    "НЕПОВНИЙ": "MỘT PHẦN",
+    "порожніх позицій": "vị trí trống",
+    "фарб": "mực",
+    "немає": "không có",
+    "Синя рамка": "Viền xanh",
+    "суцільна": "liền",
+    "пунктирна": "nét đứt",
+    "подвійна": "đôi",
+    "лише звороту": "chỉ mặt sau",
+    "обох сторін": "cả hai mặt",
+    "позиції незмінні протягом тиражу": "các vị trí không đổi trong suốt quá trình in",
+    "Ф: ": "ÉK: ",
+    "УФ: ": "UV: ",
+    "К: ": "DN: ",
+    "Деб: ": "DC: ",
+    "ВД 1: ": "DB1: ",
+    "ВД 2: ": "DB2: ",
+    "Зв: ": "Sau: ",
+    "Зв ВД 1: ": "SAU DB1: ",
+    "Зв ВД 2: ": "SAU DB2: ",
+    "Зв УФ: ": "SAU UV: ",
+    "зворот:": "sau:",
+    "лак ВД 1-го прогону:": "dầu bóng gốc nước, lượt 1:",
+    "лак ВД 2-го прогону:": "dầu bóng gốc nước, lượt 2:",
+    "УФ-лак:": "Dầu bóng UV:",
+    "лице:": "trước:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "vị trí trống",
+    "не допомагає (доведено)": "không giúp ích (đã chứng minh)",
+    "прибирає 1 тип": "loại bỏ 1 cách sắp xếp",
+    "Пошук:": "Tìm kiếm:",
+    "Вхідний файл не знайдено: ": "Không tìm thấy sổ làm việc đầu vào: ",
+    "у допуску: ": "trong dung sai: ",
+    "у допуску, але понад ": "trong dung sai nhưng vượt quá ",
+    "тип., чистих аркушів ": "cách sắp xếp, tờ in thực ",
+    "типів аркушів ": "loại sắp xếp ",
+    "Фаза B": "Giai đoạn B",
+    "інформаційне повідомлення": "thông báo mang tính thông tin",
+    "\"Так\"": "\"Có\"",
+    "\"Ні\"": "\"Không\"",
+    "\"Дозволено\"": "\"Cho phép\"",
+    "\"Заборонено\"": "\"Cấm\"",
+    "\"Тільки однорідний аркуш\"": "\"Chỉ tờ đồng nhất\"",
+    "\"Один елемент + без конгреву\"": "\"Một phần tử, không dập nổi\"",
+    "\"Будь-який мікс\"": "\"Trộn tùy ý\"",
+    "\"Разом із деталями без Debossing\"": "\"Kết hợp với chi tiết không dập chìm\"",
+    "\"У стовпці лише один елемент\"": "\"Chỉ một phần tử trên mỗi dải\"",
+    "\"Один елемент і деталі без фольги\"": "\"Một phần tử và chi tiết không ép kim\"",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "\"Các phần tử ép kim khác nhau, không có chi tiết thường\"",
+    "\"Різні елементи фольги + елементи без фольги\"": "\"Các phần tử ép kim khác nhau và chi tiết thường\"",
+    "\"Легкий\"": "\"Nhẹ\"",
+    "\"Середній\"": "\"Trung bình\"",
+    "\"Важкий\"": "\"Nặng\"",
+    "\"Ручний\"": "\"Thủ công\"",
+    " дет.": " chi tiết",
+    "чистих аркушів ": "tờ in thực ",
+    "порожніх позицій ": "vị trí trống "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Kết quả: ",
+    "Метод: ": "Phương pháp: ",
+    "вибрано: ": "đã chọn: ",
+    "Вхідний файл не знайдено: ": "Không tìm thấy sổ làm việc đầu vào: ",
+    "Звіт: ": "Báo cáo: ",
+    "Самоперевірка: ПОМИЛКА (": "Tự kiểm tra: LỖI (",
+    ") — див. лист «Самоперевірка»": ") — xem trang tính “Tự kiểm tra”",
+    "Самоперевірка OK (": "Tự kiểm tra đạt (",
+    "Статус: ": "Trạng thái: ",
+    " · самоперевірка OK (": " · tự kiểm tra đạt (",
+    "Готово: ": "Xong: ",
+    " типів, чистих ": " cách sắp xếp, số tờ in thực: ",
+    " аркушів, статус: ": " tờ, trạng thái: ",
+    ", самоперевірка: ": ", tự kiểm tra: ",
+    "Шаблон вхідного файлу: помилка — ": "Tạo mẫu tệp đầu vào thất bại: ",
+    "Опис умов: ": "Tài liệu hướng dẫn điều kiện: ",
+    "Кеш розв’язків очищено (файлів: ": "Đã xóa bộ nhớ đệm của bộ giải (số tệp: ",
+    " (не діє: ": " (không hoạt động: ",
+    "Перевірка вхідного файла: ": "Kiểm tra sổ làm việc đầu vào: ",
+    "Помилка: ": "lỗi: ",
+    "Шаблон вхідного файлу: ": "Mẫu tệp đầu vào: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Một tờ chứa {L} dải × {S} vị trí mỗi dải = {POS}. Dải là một hàng chạy theo hướng cấp giấy: {SPOS}. Khi không ép kim, lưới là {PLAIN}; khi có ép kim, lưới là {FOILG} (một dải chạy dọc theo cột ở cạnh rộng của tờ). Tờ được cấp cạnh rộng trước và không bị xoay. Mỗi vị trí giữ nguyên cùng một chi tiết trong suốt quá trình in. Sơ đồ và PDF nhận dạng từng vị trí và hiển thị ép kim, dập nổi, dầu bóng gốc nước/UV, mực CMYK/Pantone và các công đoạn mặt sau. Viền ô cho biết mặt nào có dầu bóng UV; màu tô ép kim thể hiện vật liệu ép kim thực tế (trắng nghĩa là không ép kim; tím nghĩa là không xác định).",
+    "rule.sides": "Trong Colors, cả hai cột dầu bóng gốc nước và Lacquer_UF, phần trước dấu “+” mô tả mặt trước còn phần sau mô tả mặt sau. Hai cột dầu bóng gốc nước xác định lượt 1 và lượt 2 một cách độc lập. Ép kim không chia theo mặt. Giới hạn mực, tính tương thích CMYK/Pantone và quy tắc dầu bóng được kiểm tra riêng cho từng mặt; quy tắc mặt sau chỉ áp dụng cho chi tiết có in mặt sau. Chuẩn bị máy dùng số mực của mặt nhiều hơn. Kết quả và sơ đồ hiển thị cả hai lượt dầu bóng gốc nước, dầu bóng UV và mực theo từng mặt. Công tắc quy định việc chi tiết in mặt sau có được trộn với chi tiết chỉ in mặt trước được bật theo mặc định.",
+    "rule.colors": "Các màu từ cột đầu vào được gộp trên cả tờ và kiểm tra riêng cho mặt trước và mặt sau. Dấu chấm phẩy là dấu phân cách chuẩn; dấu phẩy được chấp nhận kèm cảnh báo. CMYK là Cyan, Magenta, Yellow và Black. Mỗi mặt không được dùng quá giới hạn mực đã cấu hình và không bao giờ quá bảy màu mực. Chi tiết đơn lẻ đã vượt giới hạn thì không thể xếp được. Tên mực được chuẩn hóa theo chữ hoa/thường, khoảng trắng và các chữ Cyrillic/Latin giống nhau. Dấu gạch chéo, dấu &, chữ “and” hoặc từ tương đương trong tiếng Ukraina giữa các tên không được coi là dấu phân cách và sẽ gây ra cảnh báo.",
+    "rule.cmyk_pantone": "Khi được phép, chi tiết chỉ dùng mực CMYK có thể dùng chung tờ với chi tiết dùng mực Pantone. Khi bị cấm, chúng phải được in trên các tờ riêng. Giới hạn số mực luôn được áp dụng.",
+    "rule.vd_lacquer": "Dầu bóng gốc nước được nhập ở các cột lượt 1 và lượt 2 riêng biệt; dấu “+” tách mặt trước và mặt sau một cách độc lập trong từng cột. Ở mỗi mặt, các chi tiết phải dùng cùng một loại dầu bóng lượt 1 (hoặc đều không dùng). Các loại dầu bóng có tên khác nhau trong cột lượt 2 không bao giờ được dùng chung tờ. Theo mặc định, chi tiết cần lượt 2 không được trộn với chi tiết không cần; bật công tắc sẽ cho phép trộn có/không có như vậy khi loại dầu bóng lượt 2 có cùng tên. Tên được chuẩn hóa theo chữ hoa/thường, khoảng trắng thừa và các chữ Cyrillic/Latin giống nhau.",
+    "rule.uf_lacquer": "Khi được phép, chi tiết có dầu bóng UV có thể dùng chung tờ với chi tiết không có dầu bóng UV. Khi bị cấm, một tờ phải chứa một loại dầu bóng UV chung hoặc chỉ chứa chi tiết không phủ. Hai loại dầu bóng UV khác nhau không bao giờ được dùng chung tờ.",
+    "rule.foil_none_mix": "Một chi tiết được coi là có ép kim khi cột Màu kim loại ép (hoặc cột Foil cũ) được điền. Khi được phép, chi tiết có ép kim và không ép kim có thể dùng chung tờ. Khi bị cấm, một tờ phải chỉ chứa chi tiết có ép kim hoặc chỉ chứa chi tiết không ép kim.",
+    "rule.foil_material_mix": "Vật liệu ép kim được đọc từ Màu kim loại ép và chuẩn hóa theo từ điển vật liệu ép kim; ví dụ “Silver” và “silver foil” đều được nhận là bạc. Một giá trị chỉ được nhận dạng khi toàn bộ ô nêu đúng một vật liệu trong từ điển; từ thừa sẽ tạo thành một vật liệu riêng không nhận dạng được và kèm cảnh báo. Giá trị Foil cũ được chuẩn hóa theo tên màu, còn tên không rõ vẫn được coi là khác nhau. Các từ chỉ vị trí không ảnh hưởng đến danh tính vật liệu. Trong một dải chỉ cho phép một vật liệu ép kim. Các dải khác nhau chỉ được dùng vật liệu khác nhau khi bật công tắc này; nếu không, cả tờ bị giới hạn ở một vật liệu. Dải ép kim trống một phần chỉ được hỗ trợ bởi các chế độ phần tử ép kim phù hợp.",
+    "rule.foil_cliche_mix": "Dải là một cột chạy dọc theo cạnh rộng của tờ. Phần tử ép kim là vật liệu đã chuẩn hóa cộng với giá trị Phần tử ép kim; mẫu trống nghĩa là phần tử chỉ là vật liệu. Trong định dạng Foil cũ, các mô tả vị trí khác nhau có thể xác định các phần tử khác nhau. Một dải không bao giờ được trộn các vật liệu ép kim. Bốn chế độ quy định một dải có thể chứa một hay nhiều phần tử ép kim và chi tiết không ép kim có được dùng chung hay không. Ở các chế độ yêu cầu dải ép kim đầy, nếu thiếu khuôn thì phải mua thêm khuôn hoặc bật tờ dư một phần; nếu không, chi tiết không thể được xếp. Các giá trị công tắc cũ được ánh xạ sang chế độ hiện hành tương ứng.",
+    "rule.emboss": "Ô Embossing đã điền xác định một khuôn dập nổi. “Chỉ tờ đồng nhất” yêu cầu mọi chi tiết trên tờ có cùng một phần tử dập nổi hoặc đều không có. “Một phần tử, không dập nổi” cho phép một phần tử cùng chi tiết không dập nổi. “Trộn tùy ý” cho phép các phần tử khác nhau và chi tiết không dập nổi. Các cài đặt EmbossNoneMix cũ được chuyển sang chế độ hiện hành tương đương kèm thông báo.",
+    "rule.deboss": "Cột Debossing xác định công đoạn dập chìm. Ở chế độ đồng nhất mặc định, một tờ chứa một giá trị Debossing chung hoặc chỉ chứa chi tiết không có Debossing. Chế độ trộn cho phép một giá trị Debossing cùng chi tiết không có Debossing. Các giá trị Debossing khác nhau không bao giờ được dùng chung tờ.",
+    "rule.foil_positions": "Vị trí khuôn ép kim là số vị trí tối đa của chi tiết này trên một loại tờ. Các giá trị như “10+10” được cộng lại; số thập phân được làm tròn xuống. Để trống hoặc bằng 0 sau khi làm tròn nghĩa là không giới hạn, kèm thông báo nếu phân số dương bị làm tròn về 0. Giới hạn bị bỏ qua đối với chi tiết không ép kim.",
+    "rule.foil_die_purchase": "Khi tắt việc mua thêm khuôn ép kim (mặc định), dữ liệu Vị trí khuôn ép kim giới hạn số vị trí của một chi tiết có thể xuất hiện trên một loại tờ. Khi bật, giới hạn đó được bỏ; bảng tóm tắt chi tiết báo cáo số vị trí tối đa và số khuôn bổ sung cần mua. Giới hạn đầu vào chỉ áp dụng cho chi tiết có giá trị Màu kim loại ép (hoặc Foil cũ).",
+    "rule.partial_sheet": "Theo mặc định, mọi vị trí trên tờ phải có một chi tiết. Nếu giới hạn khuôn ép kim khiến một số vị trí chưa được lấp, các chi tiết tương thích có thể lấp chúng theo quy tắc dung sai và tồn kho. Khi cho phép tờ dư một phần, mô hình CP-SAT chính xác có thể để trống vị trí trên tối đa một loại tờ cho mỗi nhóm tương thích, và chỉ khi cần để giảm số loại hoặc tránh vi phạm dung sai; số vị trí trống được giảm tối thiểu. Heuristic chỉ dùng tờ một phần khi chi tiết không thể xếp theo cách khác. Vị trí trống được đánh dấu trong sơ đồ và được tính trong báo cáo loại tờ. Các bộ giải dự phòng PuLP/HiGHS/CBC không tạo tờ một phần.",
+    "rule.stock": "Khi bật chế độ tồn kho, các chi tiết đã chọn có thể được in vượt số lượng đặt hàng mà không có giới hạn dung sai trên; phần dư là hàng tồn kho và không tiêu hao hạn mức chung dành cho các chi tiết in trong dung sai. In thiếu vẫn được tính vào hạn mức đó. Chi tiết tồn kho có thể giúp lấp đầy tờ khi chi tiết khác không thể tự lấp. Các tên đã chọn không có trong dữ liệu đầu vào sẽ bị bỏ qua kèm thông báo.",
+    "rule.foil_flows": "Số dải ép kim không được vượt quá {L} dải của cách sắp xếp hay giới hạn trạm ép kim của máy là {MF}. Giới hạn hiệu lực cho lần chạy này là {FF}. Người dùng không thể thay đổi hằng số máy này. Sơ đồ, chú giải và PDF hỗ trợ mọi số dải đã cấu hình.",
+    "rule.tolerance": "Dung sai in dư và in thiếu luôn tính theo phần trăm. Một chi tiết chỉ được nằm ngoài dung sai khi thuộc nhóm tối đa N chi tiết được phép dùng dung sai; mọi chi tiết khác phải khớp chính xác số lượng đặt hàng. Bộ giải chọn chi tiết nào dùng hạn mức này. Dung sai được kiểm tra trên số tờ in thực, không chi tiết nào được có sản lượng bằng 0, và các vi phạm được báo cáo kèm nguyên nhân. Bảng tóm tắt chi tiết đánh dấu số lượng chính xác là OK và các chi tiết dùng dung sai riêng biệt.",
+    "rule.sheet_quantity": "Chương trình tự động chọn số lượng in cho từng loại tờ. Số lượng của một loại không được thấp hơn số tờ in thực tối thiểu đã cấu hình.",
+    "rule.max_sheet_types_per_part": "Một chi tiết chỉ được xuất hiện trong tối đa N loại tờ khác nhau. N = 1 giữ toàn bộ số lượng in của chi tiết trong một cách sắp xếp; N = 0 nghĩa là không giới hạn, mặc định là 2. Giới hạn này áp dụng trong toàn bộ quá trình lập kế hoạch, giải chính xác, phân tích chi phí, tư vấn và các phương án tính toán. Bảng tóm tắt chi tiết hiển thị số lượng và tên thực tế của các loại; bước tự kiểm tra độc lập xác minh giới hạn này. Giới hạn thấp hơn có thể làm tăng số loại, số dư hoặc vi phạm dung sai.",
+    "rule.makeready": "Chuẩn bị máy được tính theo tỷ lệ phần trăm số tờ in thực của một loại tờ, dùng templates/makeready_norms.xlsx. Khoảng áp dụng được chọn theo số lượng tờ; nhóm máy là số mực được hỗ trợ nhỏ nhất mà không nhỏ hơn số mực của tờ, và dùng định mức đang hoạt động cao nhất trong nhóm đó. Thiếu định mức máy sẽ gây ra cảnh báo. Mô hình CP-SAT chính xác giảm tối thiểu số tờ in thực cùng với chuẩn bị máy, nhưng Excel, sơ đồ và PDF được giao chỉ báo cáo số tờ in thực.",
+    "rule.optimization_order": "Mô hình chính xác, kho các cách sắp xếp, tinh chỉnh và kế hoạch cuối cùng dùng chung một thứ tự ưu tiên: không bao giờ vi phạm các quy tắc cứng về tương thích hoặc máy móc; trước hết giảm tối thiểu số chi tiết nằm ngoài dung sai và mức độ lệch của từng chi tiết; sau đó giảm tối thiểu số chi tiết vượt hạn mức N chung; rồi giảm tối thiểu số loại tờ; khi bật tờ một phần thì giảm tối thiểu vị trí trống; tiếp theo giảm tối thiểu số chi tiết dùng dung sai, tổng số tờ in thực cộng chuẩn bị máy, và cuối cùng là độ phân tán của số lượng in. N được dùng chung cho toàn bộ đơn hàng, nên bộ giải đánh giá các tổ hợp trên các nhóm tương thích thay vì tiêu hao hạn mức theo thứ tự xử lý. Heuristic chạy trước, sau đó các chi tiết tương thích được giải theo từng nhóm. Các bộ giải được thử theo thứ tự: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, rồi heuristic. CP-SAT hỗ trợ số lượng tờ tùy ý và có thể chứng minh mức tối thiểu toàn cục; các bộ giải dự phòng dùng các số lượng ứng viên. Nếu giới hạn thời gian ngăn việc chứng minh mức tối thiểu, bộ giải chính xác cũng thử xem có khả thi với ít hơn một loại hay không. Kết quả chỉ được chấp nhận khi tốt hơn heuristic, sau đó các cách sắp xếp và số lượng trùng lặp được tinh chỉnh và đầu ra được kiểm tra độc lập.",
+    "rule.solver_time_limits": "Giới hạn thời gian của bộ giải được cấu hình trong ứng dụng hoặc settings.json. Có các giới hạn riêng cho lời giải chính theo từng nhóm tương thích, cố vấn theo từng đề xuất, phương án tính toán theo từng nhóm, tinh chỉnh số lượng tờ và phân tích chi phí loại theo từng số loại ứng viên. Giới hạn cao hơn có thể cải thiện kết quả nhưng mất nhiều thời gian hơn; việc tìm số lượng tờ có giới hạn thời gian có thể dùng hết toàn bộ hạn mức. Giá trị không hợp lệ hoặc nằm ngoài phạm vi sẽ dừng xử lý kèm thông báo lỗi giải thích.",
+    "rule.type_reserve_advisor": "Báo cáo Dự phòng loại hiển thị chi tiết, số lượng, số loại theo heuristic và kết quả cuối, cận dưới đảm bảo, mức tối thiểu đã chứng minh, phần dự phòng và đề xuất của cố vấn cho từng nhóm tương thích. Các đề xuất thử những nhượng bộ dung sai riêng lẻ hoặc thay đổi công tắc nhỏ nhất có thể loại bỏ một loại, sau đó được kiểm tra trong Phương án tính toán. CP-SAT dùng giới hạn thời gian xác định khi có thể; kết quả phân biệt đã tìm thấy, đã chứng minh là không thể và chưa xác định được trong giới hạn. Các chẩn đoán mục tiêu, cận dưới và khoảng cách của giai đoạn B được báo cáo khi có.",
+    "rule.group_blocking": "Báo cáo Chặn nhóm giải thích quy tắc nào ngăn từng cặp nhóm tương thích dùng chung tờ — ví dụ giới hạn mực, CMYK/Pantone, dầu bóng, ép kim hoặc dập nổi — và liệu có công tắc nào gỡ được xung đột đó hay không.",
+    "rule.type_cost": "Phân tích chi phí loại thử tổng số loại từ cận dưới đảm bảo đến lớn hơn kết quả hai đơn vị. Với mỗi ứng viên, báo cáo số tờ in thực của kế hoạch tốt nhất, trong đó chuẩn bị máy được tính vào hàm mục tiêu, cùng số dư. Cờ Pareto xác định các dòng không bị vượt trội đồng thời về số loại, số tờ và số dư. Trạng thái phân biệt mức tối thiểu đã chứng minh với kết quả tốt nhất tìm được trong giới hạn thời gian.",
+    "rule.layout_pool": "Các cách sắp xếp khả thi do heuristic, bộ giải chính xác, bộ nhớ đệm hoặc quá trình sinh ra được gom vào một kho. Một mô hình CP-SAT riêng chọn tổ hợp các cách sắp xếp trong kho và số lượng in theo cùng các quy tắc dung sai, N chung, số loại cho mỗi chi tiết và chuẩn bị máy. Kết quả từ kho chỉ được chấp nhận nếu cải thiện kế hoạch hiện tại; kích thước kho được hiển thị trong báo cáo Dự phòng loại.",
+    "rule.lower_bound_sheet_types": "Cận dưới đảm bảo của một nhóm tương thích là giá trị lớn nhất trong ba đại lượng: tập con lớn nhất gồm các chi tiết đôi một không tương thích, số loại tối thiểu cần để chứa tất cả chi tiết, và số loại tối thiểu do giới hạn dải ép kim yêu cầu. Báo cáo Dự phòng loại giải thích ràng buộc nào quyết định cận dưới. Sau đó mô hình chính xác cố gắng chứng minh rằng ít loại hơn là không thể.",
+    "rule.reproducibility_cache": "Khi bật chế độ tái lập, cùng dữ liệu đầu vào, cài đặt và phiên bản bộ giải cho cùng kết quả trên các máy tính khác nhau; máy chậm hơn có thể mất nhiều thời gian hơn. Một giới hạn an toàn theo thời gian thực (tùy chọn) có thể dừng lần chạy và được ghi trong Thời gian các bước. Bộ nhớ đệm lời giải có thể dùng lại các cách sắp xếp hợp lệ từ các lần chạy trước, vì vậy hãy tắt nó trên cả hai máy khi so sánh kết quả. Các tệp đầu ra chỉ được công bố sau bước tự kiểm tra; hủy một lần chạy chỉ xóa các tệp của lần chạy đó.",
+    "rule.layout_refinement": "Sau lời giải chính xác và bước chọn từ kho, tinh chỉnh cục bộ cố định phần lớn các cách sắp xếp và giải lại các chi tiết trên những nhóm hai hoặc ba cách sắp xếp được chọn. Chỉ chấp nhận thay đổi khi toàn bộ hàm mục tiêu được cải thiện, và lặp lại cho đến khi đạt giới hạn tinh chỉnh. Tinh chỉnh có thể cải thiện kế hoạch nhưng không chứng minh số loại tối thiểu. Tiến độ và mức cải thiện được hiển thị trong báo cáo Dự phòng loại.",
+    "rule.calculation_modes": "Các chế độ Nhẹ, Trung bình và Nặng đặt giới hạn thời gian của bộ giải, tiến trình CP-SAT, mức độ tinh chỉnh, phương án thay thế và số cặp công tắc được thử; chế độ Thủ công để người dùng tự đặt các cài đặt này. Chế độ được chọn không phụ thuộc vào số lõi của máy tính. Ở chế độ tái lập, cùng một chế độ cho cùng một kết quả, dù máy chậm hơn có thể mất nhiều thời gian hơn. Đề xuất chế độ có trong cài đặt Bộ giải và thời gian.",
+    "rule.conflicting_switches": "Ứng dụng vô hiệu hóa hoặc cảnh báo các cài đặt mâu thuẫn với lựa chọn khác. Ví dụ, cấm trộn chi tiết ép kim với chi tiết thường sẽ khiến các chế độ yêu cầu chi tiết thường trong dải ép kim không khả dụng. Giới hạn số chi tiết có dung sai bằng 0 sẽ vô hiệu hóa các trường dung sai; dung sai dư và thiếu cùng bằng 0 sẽ vô hiệu hóa giới hạn N; không yêu cầu phương án thay thế sẽ vô hiệu hóa hạn mức số tờ của chúng. Các cài đặt cũ mâu thuẫn sẽ được sửa kèm thông báo.",
+    "rule.alternative_layouts": "Với các nhóm đủ điều kiện lớn nhất, bộ giải có thể tìm thêm các kế hoạch có cùng số loại, không vi phạm và tổng số tờ (gồm chuẩn bị máy) nằm trong tỷ lệ phần trăm đã cấu hình so với kế hoạch chính. Mỗi phương án khác ít nhất ở một cặp chi tiết dùng chung tờ. Các phương án thay thế trải qua cùng các kiểm tra khả thi độc lập như kế hoạch chính.",
+    "rule.blockers": "Với các nhóm vượt cận dưới, cố vấn thử từng chi tiết bằng cách bỏ giới hạn dung sai trên của chi tiết đó và bằng cách loại bỏ chi tiết, dùng các lời giải chính xác ngắn. Cố vấn báo cáo liệu cách này chứng minh được việc giảm một loại là khả thi, chứng minh là không thể, hay không xác định được trong giới hạn thời gian. CP-SAT có thể xác định một tập hạt nhân gồm các chi tiết gây ra vô nghiệm và tránh các kiểm tra thừa. Một báo cáo riêng liệt kê các thay đổi quy tắc có thể loại bỏ một loại; kết quả chưa được chứng minh sẽ không bao giờ được trình bày là không thể.",
+    "rule.part_tolerance": "Các cột tùy chọn PartTolPlusPct và PartTolMinusPct đặt dung sai in dư và in thiếu của từng chi tiết theo phần trăm (ví dụ 15 nghĩa là 15%). Ô trống dùng dung sai chung. Giới hạn chung về số chi tiết dùng dung sai cũng áp dụng cho các chi tiết này.",
+    "rule.stage_timing": "Mỗi lần chạy ghi lại thời gian trôi qua và thời gian CPU cho việc đọc dữ liệu đầu vào, heuristic, giải chính xác, cố vấn, phân tích chi phí loại, phương án thay thế, phân tích trở ngại, các phương án, Excel, PDF và tự kiểm tra. Báo cáo gồm số lần gọi bộ giải, số lần đạt giới hạn thời gian, các tối ưu đã chứng minh, thời gian xác định và chi phí xấp xỉ riêng của từng máy. Các số đo thời gian không ảnh hưởng đến việc lập kế hoạch. Các kịch bản tái lập tương đương chỉ được tính một lần và được dùng lại.",
+    "rule.selfcheck": "Sau khi lập kế hoạch, ứng dụng kiểm tra độc lập sổ làm việc, sơ đồ và PDF. Các kiểm tra bao gồm dung sai và N chung, số lượng và chuẩn bị máy, mực và dầu bóng theo từng mặt, ép kim và dập nổi, sức chứa của tờ, các nhóm, phần dự phòng, cách sắp xếp trùng lặp, tính toàn vẹn của tệp đầu vào, kết quả phương án và cố vấn, giới hạn số loại cho mỗi chi tiết và tính nhất quán của báo cáo. Kết quả hiển thị trên trang tính Tự kiểm tra; bất kỳ kiểm tra nào thất bại sẽ đánh dấu trạng thái chung là lỗi.",
+    "rule.variants": "Các phương án tính toán so sánh kế hoạch chính với cài đặt chuẩn, kế hoạch chỉ dùng heuristic, từng thay đổi tham số riêng lẻ, các tổ hợp công tắc, cài đặt dung sai, số tờ tối thiểu và các tổ hợp được chọn. Các cài đặt không thể ảnh hưởng đến đơn hàng được báo cáo mà không cần tính lại. Tìm kiếm nhị phân có thể tìm N hoặc dung sai nhỏ nhất giúp loại bỏ vi phạm hoặc một loại. Báo cáo hiển thị các thay đổi, chênh lệch số tờ in thực, việc mức tối thiểu đã được chứng minh hay chưa, các khuyến nghị và chất lượng Pareto; biểu đồ thể hiện số loại so với số tờ in thực. Các kịch bản có thể chạy song song, và có thể áp dụng một phương án đã chọn trong ứng dụng.",
+    "rule.input_values": "Tên chi tiết phải là duy nhất; tên trùng là lỗi dữ liệu đầu vào và cần được gộp lại. Số lượng phải là số nguyên lớn hơn hoặc bằng 0; các dòng có số lượng 0 sẽ bị bỏ qua. Ô trống và dấu gạch ngang nghĩa là không có giá trị. Không cho phép số lượng, dung sai và số tờ tối thiểu âm. Khoảng trắng trong các số như “10 000” được bỏ qua. Công thức không được tính lại, mã giữ nguyên các số 0 đứng đầu và sổ làm việc đầu vào không bao giờ bị sửa đổi; kết quả được ghi vào một tệp mới.",
+    "rule.app_settings_only": "Mọi cài đặt lập kế hoạch được cấu hình trong ứng dụng và lưu trong settings.json. Trang tính Parameters trong sổ làm việc đầu vào là không cần thiết và bị bỏ qua kèm thông báo. Tên trang tính đầu vào, dòng tiêu đề và tên các cột được cấu hình trong settings.json. Nếu sổ làm việc không có trang tính Parts và chỉ chứa một trang tính, trang tính đó sẽ được dùng. Hãy dùng lệnh tạo mẫu tệp đầu vào để có sổ làm việc với các giá trị được hỗ trợ kèm giải thích.",
+    "rule.emboss_positions": "Vị trí khuôn dập nổi là số vị trí tối đa của chi tiết này trên một loại tờ (số khuôn dập nổi hiện có). Định dạng giống vị trí khuôn ép kim: “10+10” = 20; số thập phân được làm tròn xuống; trống hoặc 0 nghĩa là không giới hạn. Chỉ áp dụng cho chi tiết có giá trị Embossing. Với chi tiết vừa ép kim vừa dập nổi, áp dụng giới hạn nhỏ hơn.",
+    "rule.emboss_die_purchase": "Khi tắt mua thêm khuôn dập nổi (mặc định), dữ liệu Vị trí khuôn dập nổi giới hạn số vị trí của chi tiết trên một loại tờ. Khi bật, giới hạn được bỏ; bảng tóm tắt chi tiết hiển thị khuôn dập nổi đầu vào và khuôn cần mua (= số vị trí tối đa trên một cách sắp xếp − khuôn dập nổi đầu vào). Mua khuôn dập nổi không bỏ giới hạn khuôn ép kim và ngược lại."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "có",
+      "Văn bản (ô số cũng được đọc như văn bản). Phải là duy nhất; phân biệt chữ hoa/thường và khoảng trắng thừa được gộp lại.",
+      "Tên trống trong một dòng không trống hoặc tên trùng là LỖI; hãy gộp các dòng của cùng một chi tiết."
+    ],
+    "RequiredQty": [
+      "có",
+      "Số nguyên >= 0: ô số, văn bản như \"10 000\", hoặc \"5000,0\" có phần thập phân bằng không. Số 0 sẽ bỏ qua dòng.",
+      "Ô trống, văn bản không phải số, số lượng có phần thập phân, giá trị âm hoặc công thức không có giá trị lưu đệm là LỖI."
+    ],
+    "Colors": [
+      "có (có thể để trống)",
+      "Phân tách các màu mực bằng dấu chấm phẩy; dấu phẩy được chấp nhận kèm cảnh báo. CMYK là Cyan, Magenta, Yellow và Black. Dùng \"+\" để tách mặt trước và mặt sau. Mỗi mặt bị giới hạn ở mức tối đa đã cấu hình (không bao giờ quá 7).",
+      "Vượt giới hạn mực là LỖI. Dùng dấu phẩy thay cho dấu chấm phẩy và thừa dấu cộng được chấp nhận kèm cảnh báo."
+    ],
+    "Lacquer_VD": [
+      "có (có thể để trống)",
+      "Dầu bóng gốc nước lượt 1. Dùng \"+\" để tách mặt trước và mặt sau.",
+      "Giá trị không có từ khóa dầu bóng ({keywords}) sẽ gây cảnh báo vì có thể chỉ là ghi chú."
+    ],
+    "Lacquer_VD2": [
+      "có (có thể để trống)",
+      "Dầu bóng gốc nước lượt 2. Dùng \"+\" để tách mặt trước và mặt sau. Hai lượt là độc lập.",
+      "Giá trị không có từ khóa dầu bóng ({keywords}) sẽ gây cảnh báo vì có thể chỉ là ghi chú."
+    ],
+    "Lacquer_UF": [
+      "có (có thể để trống)",
+      "Tên dầu bóng UV; dùng \"+\" để tách mặt trước và mặt sau.",
+      "Kiểm tra từ khóa dầu bóng giống như với dầu bóng gốc nước; các từ khóa được chấp nhận gồm {keywords}."
+    ],
+    "Embossing": [
+      "có (có thể để trống)",
+      "Tên khuôn dập nổi. Để trống nghĩa là không dập nổi.",
+      "—"
+    ],
+    "FoilColor": [
+      "không (để trống nghĩa là không ép kim)",
+      "Chỉ nhập vật liệu ép kim, ví dụ Bạc hoặc Vàng. Vật liệu được chuẩn hóa theo từ điển ở mục 5.",
+      "Màu không xác định hoặc từ thừa được chấp nhận như một vật liệu riêng kèm cảnh báo."
+    ],
+    "FoilElement": [
+      "không",
+      "Mẫu hoặc phần tử khuôn ép kim, ví dụ \"__/__\" hoặc \"Leaf\". Khuôn là vật liệu cộng với mẫu; mẫu trống nghĩa là chỉ có vật liệu.",
+      "Phần tử không có màu ép kim là LỖI. Ghi chú hoặc ngày tháng trong phần tử sẽ gây cảnh báo."
+    ],
+    "FoilLegacy": [
+      "không",
+      "Định dạng cũ dùng trước phiên bản 3.7.0, trong đó vật liệu và phần tử nằm trong một giá trị (ví dụ \"Silver __/__\"). Vẫn được chấp nhận nhưng không dùng trong mẫu này.",
+      "Điền cột này cùng các cột màu hoặc phần tử ép kim mới trong cùng một dòng là LỖI."
+    ],
+    "Debossing": [
+      "không",
+      "Tên công đoạn hoặc khuôn dập chìm. Để trống nghĩa là không có.",
+      "—"
+    ],
+    "FoilMax": [
+      "không",
+      "Số vị trí tối đa của chi tiết này trên một tờ. Số nguyên, số thập phân được làm tròn xuống, hoặc tổng như \"10+10\". Để trống hoặc 0 nghĩa là không giới hạn; chỉ áp dụng cho chi tiết ép kim.",
+      "Văn bản không hợp lệ hoặc giá trị âm là LỖI. Giá trị cho chi tiết không ép kim bị bỏ qua kèm thông báo."
+    ],
+    "Code": [
+      "không",
+      "Văn bản; các số 0 đứng đầu được giữ nguyên (ví dụ \"00123456\"). Ô số được đọc theo các chữ số của nó; xem mục 8 về lưu ý định dạng số.",
+      "—"
+    ],
+    "NewItem": [
+      "không",
+      "Văn bản hoặc số. Hiển thị bên cạnh chi tiết trong kết quả.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "không",
+      "Dung sai in dư riêng của chi tiết, tính theo phần trăm. Để trống thì dùng dung sai chung của ứng dụng.",
+      "Giá trị âm, văn bản không phải số hoặc giá trị trên 999.999.999 là LỖI."
+    ],
+    "PartTolMinusPct": [
+      "không",
+      "Dung sai in thiếu riêng của chi tiết, tính theo phần trăm. Để trống thì dùng dung sai chung của ứng dụng.",
+      "Giống dung sai in dư."
+    ],
+    "EmbossMax": [
+      "không",
+      "Số vị trí tối đa của chi tiết này trên một tờ (số khuôn dập nổi hiện có). Số nguyên, số thập phân làm tròn xuống hoặc tổng như \"10+10\". Trống hoặc 0 nghĩa là không giới hạn; chỉ áp dụng cho chi tiết có dập nổi.",
+      "Văn bản không hợp lệ hoặc giá trị âm là LỖI. Giá trị của chi tiết không dập nổi bị bỏ qua kèm thông báo."
+    ]
+  },
+  "template_values": {
+    "так": "có",
+    "ні": "không",
+    "Рекомендовано": "Khuyến nghị",
+    "Приймається, інформаційне повідомлення": "Được chấp nhận; thông báo mang tính thông tin",
+    "Приймається з попередженням": "Được chấp nhận kèm cảnh báo",
+    "Рядок пропускається": "Dòng bị bỏ qua",
+    "Конгрев CCR": "Dập nổi CCR",
+    "Конгрев A": "Dập nổi A",
+    "Конгрев B signature": "Dập nổi B chữ ký",
+    "Конгрев": "Dập nổi",
+    "Лак матовий": "Dầu bóng mờ",
+    "ВД лак матовий": "Gốc nước mờ",
+    "ВД лак глянцевий": "Gốc nước bóng",
+    "УФ лак глянцевий": "UV bóng",
+    "Листок": "Lá",
+    "Квітка": "Hoa",
+    "Логотип": "Logo",
+    "Низ Листок": "Lá dưới",
+    "Листок верх": "Lá trên"
+  },
+  "variant_text": {
+    "без порушень": "không vi phạm",
+    "гірше за всіма показниками": "kém hơn về mọi mặt",
+    "краще за всіма показниками": "tốt hơn về mọi mặt",
+    "найкращий (Парето)": "tốt nhất (Pareto)",
+    "розкладка та сама": "cùng một cách sắp xếp",
+    "є порушення допуску — без поступок не застосовувати": "vi phạm dung sai — không áp dụng nếu không có nhượng bộ",
+    "не є параметром програми": "không phải tham số của ứng dụng",
+    "немає значень для застосування": "không có giá trị để áp dụng",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "dung sai riêng của chi tiết được đặt trong các cột đầu vào PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "kế hoạch chính",
+    "без змін": "không có thay đổi",
+    "допуск: ": "dung sai: ",
+    "точно в кількість: ": "số lượng chính xác: ",
+    "нові пари на аркуші: ": "các cặp mới trên tờ: ",
+    "розділено пар: ": "các cặp bị tách: ",
+    "гірший за №": "kém hơn #",
+    "тип. за +": "cách sắp xếp cho +",
+    " чистих аркушів (": " tờ in thực (",
+    " аркушів на тип)": " tờ cho mỗi cách sắp xếp)",
+    "та сама кількість типів, −": "cùng số cách sắp xếp, −",
+    "та сама кількість типів, +": "cùng số cách sắp xếp, +",
+    " чистих аркушів — гірше": " tờ in thực — kém hơn",
+    "тип. за −": "cách sắp xếp cho −",
+    "−1 типу": "ít hơn một cách sắp xếp",
+    "мінімальне N деталей з допуском без порушень": "số chi tiết N nhỏ nhất được phép dùng dung sai mà không vi phạm",
+    "найменше достатнє N деталей з допуском": "số chi tiết N nhỏ nhất đủ dùng được phép dùng dung sai",
+    "мінімальний допуск угору": "dung sai in dư tối thiểu",
+    "мінімальний допуск униз": "dung sai in thiếu tối thiểu",
+    "Пошук:": "Tìm kiếm:",
+    "Закуповувати додаткові кліше конгреву": "Cho phép mua thêm khuôn dập nổi"
+  },
+  "plural_forms": {
+    "position": {
+      "other": "{count} vị trí"
+    },
+    "column": {
+      "other": "{count} cột"
+    },
+    "row": {
+      "other": "{count} hàng"
+    },
+    "flow": {
+      "other": "{count} dải ép kim"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nTờ: {sheet}\nCột đầu vào: {columns}\n{description}",
+    "active_settings": "\nCài đặt đang dùng: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Tìm kiếm heuristic: phương án {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Mô hình chính xác: nhóm {0}/{1} ({2} chi tiết)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Xong: {0} cách sắp xếp, {1} tờ in thực, trạng thái: {2}, tự kiểm tra: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "tô màu: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — ngược lại"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= mặc định)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Có"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Không"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "LỖI: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "LỖI {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "N chung: nhóm {0} — phương án “số lượng chính xác”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Cách sắp xếp thay thế: nhóm {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Điều gì cản trở cải thiện: nhóm {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Chi phí sắp xếp: nhóm {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} cách sắp xếp"
+    ],
+    [
+      "{0} типи",
+      "{0} cách sắp xếp"
+    ],
+    [
+      "{0} типів",
+      "{0} cách sắp xếp"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Tinh chỉnh: bước {0} (cách sắp xếp {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Phương án: {0}/{1} (tiến trình: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Phương án: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Các cặp và tìm kiếm: {0}/{1} (tiến trình: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Các cặp và tìm kiếm: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Kết quả: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Phương pháp: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "So sánh: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Lỗi: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Báo cáo: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Đã bị người dùng hủy. Các tệp chưa hoàn chỉnh đã bị xóa: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Trạng thái: {0} · tự kiểm tra đạt ({1}/{2}) · cách sắp xếp: {3} (cận dưới {4}) · tờ in thực: {5} · {6} giây"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Tự kiểm tra: LỖI ({0}) — xem trang tính “Tự kiểm tra”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Kết quả không vượt qua bước tự kiểm tra: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Cách sắp xếp: {0} (cận dưới {1}; mức tối thiểu đã chứng minh: {2}) · tờ in thực: {3} · vi phạm: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. #{1} {2} — {3} cách sắp xếp, {4} tờ in thực"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Thời gian: {0} · số lần gọi CP-SAT: {1}, đạt giới hạn thời gian: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} giây ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Cảnh báo: {0} lần gọi bộ giải bị dừng theo thời gian thực chứ không theo giới hạn xác định — phần này của kết quả có thể khác trên máy khác (trang tính “Thời gian các bước”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; phương án dự phòng PuLP/HiGHS/CBC (chỉ khi không có CP-SAT): hãy tăng giới hạn thời gian của cố vấn."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Kiểm tra sổ làm việc đầu vào: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Đã áp dụng phương án #{0} “{1}”: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Tệp: {0}. Hãy chọn một dòng và nhấp “Áp dụng mục đã chọn”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Công cụ tính cách sắp xếp • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Đã xóa bộ nhớ đệm của bộ giải (số tệp: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "đã chọn: {0} (không hoạt động: “Chi tiết tồn kho” = Không)"
+    ],
+    [
+      "вибрано: {0}",
+      "đã chọn: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Mẫu tệp đầu vào: lỗi — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Các tham số có lỗi: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Không tìm thấy tệp: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Tệp cài đặt: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json bị hỏng ({0}) — đã áp dụng cài đặt mặc định. Tệp không bị thay đổi."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json bị hỏng ({0}) — đã áp dụng cài đặt mặc định."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Cài đặt của tôi (user_settings.json) có lỗi: {0} — đã áp dụng mặc định."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, mặc định {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Từ {0} đến {1} giây. Mặc định {2} giây."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Do chế độ “{0}” ({1}) đặt. Để thay đổi, hãy chọn chế độ “Thủ công”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Lõi CPU: {0} — khuyến nghị: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "tối đa khoảng {0} {1} cho mỗi nhóm chi tiết + tinh chỉnh {2}; phương án — tối đa khoảng {3} cho mỗi nhóm trong từng kịch bản"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Hằng số máy (chỉ trong settings.json → machine): số dải ép kim (phần chèn) tối đa = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” không thể thực hiện với cài đặt hiện tại — đã chọn “{2}”."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "“{0}” bị làm mờ: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "“{0}” không hoạt động: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Nhật ký thay đổi đầy đủ nằm trong CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "phiên bản {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Mẫu tệp đầu vào: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Tài liệu hướng dẫn điều kiện: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Các dòng ví dụ: {0}; thông báo của công cụ cho mẫu: lỗi {1}, cảnh báo {2} (có chủ đích — xem trang tính “Hướng dẫn dòng”)."
+    ],
+    [
+      "Папка: {0}",
+      "Thư mục: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (không có trong sổ làm việc đầu vào)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Chưa điền: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Mô hình chính xác (OR-Tools CP-SAT) theo nhóm (heuristic: {0} → {1} cách sắp xếp)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Mô hình chính xác ({0}) theo nhóm (heuristic: {1} → {2} cách sắp xếp)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristic (chỉ dự phòng)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: không tải được highspy: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Cách sắp xếp trước/sau: {0} → {1}; ngoài dung sai: {2}; vượt N có dung sai: {3}; tờ in thực: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "Đạt ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "DB lượt 1: {0}; DB lượt 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "trước — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "sau — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: có thêm {0} chi tiết có dung sai so với mức cho phép — hãy tăng “{1}” hoặc cho phép trộn"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "N chung được phân bổ giữa các nhóm (không đủ cho tất cả): nhóm — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "đã đạt cận dưới ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Để có {0} thay vì {1}: Lựa chọn A — chỉ in dư: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Lựa chọn B — chỉ in thiếu: {0}. Dung sai riêng của chi tiết — các cột PartTolPlusPct / PartTolMinusPct, hoặc chế độ “số cách sắp xếp tối thiểu”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Lựa chọn B — chỉ in thiếu: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "không thể ngay cả khi nhượng bộ đến {0} % số lượng (đã chứng minh)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "không thể ngay cả khi nhượng bộ đến {0} % số lượng (chưa xác định được trong giới hạn thời gian)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = Cho phép: thêm {1} cặp trong nhóm, thêm {2} cặp với các nhóm khác (xem “Phương án tính toán” và “Chặn nhóm”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Không thể ít hơn {0}: có chừng đó chi tiết trong nhóm đôi một không tương thích (mực, dầu bóng, ép kim, dập nổi)."
+    ],
+    [
+      "зворот: {0}",
+      "sau: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "Tổng số mực {0} > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Đã được công tắc gỡ bỏ: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "nhóm {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "với cùng số cách sắp xếp, không vi phạm và số tờ nhiều hơn tối đa +{0} % — không tìm thấy trong giới hạn thời gian của cố vấn; các nhóm có vi phạm dung sai hoặc có tờ một phần không được xem xét"
+    ],
+    [
+      "так: −{0} тип",
+      "có: −{0} cách sắp xếp"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} cách sắp xếp, tờ in thực {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Trong dung sai, nhưng vượt quá {0} chi tiết: đã in {1}, cho phép {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Trong dung sai, nhưng vượt quá {0} chi tiết"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Số lượng nằm trong dung sai, nhưng có nhiều chi tiết hơn mức cho phép khác với số lượng đặt hàng ({0}) — hãy tăng N hoặc cho phép trộn"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Ép kim được nhập theo định dạng “Foil” cũ (màu và phần tử trong một tên; dòng: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Không có định mức chuẩn bị máy cho {0} mực — đã dùng nhóm {1} mực"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: đã in {1}, cho phép {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Chi tiết: {0}, số lượng: {1} cái, nhóm tương thích: {2}, số cách sắp xếp tối thiểu: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Lỗi: {0}, cảnh báo: {1}. Có thể tính toán sổ làm việc."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Lỗi: {0}, cảnh báo: {1}. Hãy sửa lỗi trong sổ làm việc đầu vào trước khi tính toán."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Phần tử ép kim nóng” = “{0}”: chứa ghi chú / ngày tháng “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Vị trí khuôn ép kim” = {0} → 0 sau khi làm tròn xuống — không giới hạn"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Vị trí khuôn ép kim” = {0}, nhưng không chỉ định ép kim — con số bị bỏ qua và không giới hạn việc xếp"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Màu kim loại ép” = “{0}”: không nhận dạng được màu"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Màu kim loại ép” = “{0}”: trông giống “{1}” nhưng có thêm từ “{2}” — được chấp nhận như một vật liệu riêng (cuộn ép kim) “{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Màu kim loại ép” = “{0}”: trông giống “{1}” nhưng có thêm từ “{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Có nhiều hơn một dấu “+” trong mực / dầu bóng (dòng: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Phần tử ép kim nóng: các tên giống nhau nhưng viết khác nhau đã được gộp: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Màu ép kim (như trong tệp): các tên giống nhau nhưng viết khác nhau đã được gộp: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Dập nổi: các tên giống nhau nhưng viết khác nhau đã được gộp: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Các màu mực giống nhau nhưng viết khác nhau đã được gộp: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: các tên giống nhau nhưng viết khác nhau đã được gộp: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Chỉ giữ màu trong cột; mẫu / khuôn đưa vào “Phần tử ép kim nóng”. Nếu không, đó sẽ là một vật liệu riêng “{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: “{1}” không giống tên của dầu bóng"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Các màu mực phân tách bằng dấu phẩy — được đọc như các màu mực riêng (dòng: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Ép kim “{0}”: không nhận dạng được vật liệu — được chấp nhận như một vật liệu riêng “{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Ép kim “{0}”: tên chứa ghi chú / ngày tháng “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Không tìm thấy sổ làm việc đầu vào: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "cách sắp xếp {0}, tờ in thực {1}, số dư {2} cái"
+    ],
+    [
+      "гірший за №{0}",
+      "kém hơn #{0}"
+    ],
+    [
+      "допуск: {0}",
+      "dung sai: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "số lượng chính xác: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "các cặp mới trên tờ: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "các cặp bị tách: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} cách sắp xếp đổi lấy +{1} tờ in thực ({2} tờ cho mỗi cách sắp xếp)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} cách sắp xếp đổi lấy −{1} tờ in thực"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "cùng số cách sắp xếp, −{0} tờ in thực"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "cùng số cách sắp xếp, +{0} tờ in thực — kém hơn"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ cách giảm số cách sắp xếp có lợi nhất: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Dập nổi trên tờ: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Phần tử ép kim trong một dải: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Dập chìm trên tờ: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Dung sai in dư {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Dung sai in thiếu {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Số tờ tối thiểu cho mỗi cách sắp xếp {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Dung sai cho {0} chi tiết"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Một chi tiết trên tối đa {0} cách sắp xếp"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Cho phép trộn CMYK và Pantone + dung sai in dư {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Cho phép trộn CMYK và Pantone + dung sai cho {0} chi tiết"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Cặp: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Tìm kiếm: dung sai in dư tối thiểu {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Tìm kiếm: dung sai in thiếu tối thiểu {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (hiện tại {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "các giá trị đã kiểm tra: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "trạng thái: chưa xác định được — không tìm thấy trong {0} với giới hạn thời gian ngắn"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Đề xuất cho nhóm {0}, lựa chọn {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "#{0} dư {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "#{0} thiếu {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Không phải cài đặt của chương trình: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "một phần: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "tối thiểu {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "đầu vào {0}, tóm tắt {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Mỗi chi tiết nằm trong dung sai (+{0} % / −{1} %, dung sai riêng của chi tiết)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Mỗi chi tiết nằm trong dung sai (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Số mực trên mỗi mặt ≤ {0} và “Số lượng mực” = mặt nhiều hơn"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Sơ đồ: một vật liệu ép kim cho mỗi dải{0}; giới hạn dải ép kim"
+    ],
+    [
+      "статус {0}",
+      "trạng thái {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "nhóm {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} bản trùng lặp"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Chi tiết có số lượng ≠ đặt hàng ≤ N ({0}); “Trong dung sai” trong “Tóm tắt chi tiết” = số đếm độc lập"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "có dung sai: {0}, cho phép: {1}, “Trong dung sai”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "số trang {0}, cách sắp xếp {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "lời khuyên đã kiểm tra: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "lưới {0} cột, chú giải bắt đầu từ {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Quy tắc”: hình học tờ = tham số lần chạy ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Mỗi chi tiết nằm trên tối đa “Số loại sắp xếp tối đa cho mỗi chi tiết” ({0}) cách sắp xếp; các cột “Tóm tắt chi tiết” = số đếm độc lập"
+    ],
+    [
+      "найбільше: {0}",
+      "tối đa: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "các phần tử ngắn: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Nhóm {0} ({1} chi tiết)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Nhóm {0} ({1} chi tiết) — “số lượng chính xác” (N chung)"
+    ],
+    [
+      "типів: {0}",
+      "cách sắp xếp: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "các bước được chấp nhận: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "nhóm {0}: hạt nhân vô nghiệm, số phép tính {1}, trong hạt nhân {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "nhóm {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "tiến trình: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "các kịch bản được tính lại: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "giống hệt theo tham số (kết quả lấy từ kịch bản đầu tiên): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "tổng thời gian của các tiến trình xử lý {0} giây"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "“Vị trí khuôn dập nổi” = {0} → 0 sau khi làm tròn xuống — không giới hạn"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "“Vị trí khuôn dập nổi” = {0}, nhưng không có dập nổi — số bị bỏ qua và không giới hạn việc xếp"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Không cần thao tác; nếu chi tiết có dập nổi, hãy điền “{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "“Cho phép mua thêm khuôn dập nổi” = {0}: không áp dụng giới hạn “Vị trí khuôn dập nổi”"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Chi tiết chỉ chiếm tối đa {0} vị trí trên tờ (“Vị trí khuôn dập nổi”) và không có chi tiết tương thích để lấp {1} vị trí còn lại: bật “Cho phép mua thêm khuôn dập nổi”, đổi “Dập nổi trên một tờ” hoặc tăng giá trị trong cột"
+    ]
+  ]
+}

@@ -1,0 +1,67 @@
+264 Actualizare disponibilă
+265 Actualizări automate
+266 Aveți cea mai recentă versiune.
+267 Actualizările automate sunt disponibile în versiunea portabilă EXE.
+268 Este disponibilă o versiune nouă.
+269 Versiunea curentă:
+270 Modificări:
+271 Micșorare (Ctrl + −)
+272 Mărire (Ctrl + +)
+273 Limite implicite
+274 Reîmprospătează lista din registrul de intrare
+275 Modificări de aplicat
+287 Elementele de folie de culori diferite pe aceeași bandă nu sunt permise.
+291 0 = nelimitat
+292 „Variante de calcul”:
+293 Variante: căutarea minimului N / toleranței
+294 s
+295 de exemplu 15 sau 0,5
+296 Indisponibil: „Dispuneri alternative” este setat la 0
+300 Selectați un rând.
+301 Selectați exact două fișiere (Ctrl+clic).
+302 Verificați datele de intrare. Detalii găsiți în jurnale și în raport.\n\n
+303 PDF-ul nu a fost încă creat. Efectuați mai întâi un calcul.
+304 Nu s-a putut salva user_settings.json
+306 Selectați un fișier
+307 Registrul cu rezultate
+308 Selectați DOUĂ registre cu rezultate
+309 Șablon de intrare
+310 PDF cu scheme
+311 Procesare oprită
+312 Setările mele
+314 Verificarea registrului de intrare
+316 Setările implicite au fost restabilite.
+317 Se oprește calculul…
+318 Rezultat: 
+319 Metodă: 
+320 Comparație: 
+321 Selectați un dosar de ieșire.
+324 Compară rezultatele
+325 Regulile ultimei rulări
+326 Calcul în curs
+329 settings.json: header_row trebuie să fie un număr întreg mai mare sau egal cu 1
+330 Lipsesc valori obligatorii: 
+331 Introduceți un număr
+334  (inactiv: „Piese de stoc” = Nu)
+346 Durate: 
+815 de exemplu 3
+816 Aplică varianta
+817 introduceți secundele ca numere
+818 Eroare la actualizarea automată
+819 se aștepta un obiect JSON
+820 Nu s-a putut porni programul de instalare:\n\n
+821 Nu s-a putut pregăti actualizarea:\n\n
+822 Nu s-a putut pregăti programul de instalare:\n\n
+823 Componenta de instalare nu a fost găsită:\n
+824 Rezultatul nu a trecut autoverificarea: 
+825 Nu s-a putut șterge programul temporar de actualizare
+826 Nu s-a putut scrie jurnalul actualizării
+827 Nu s-a putut verifica dosarul de rețea cu actualizări:\n\n
+828 \nNu trimiteți la tipar — vedeți foaia „Autoverificare”.
+829 \nSetările dvs. salvate vor fi suprascrise cu cele implicite.
+830 Perechi de comutatoare care au schimbat cel mai mult rezultatul; 0 = nu se calculează.
+831 0 = automat: până la 4 procese, câte unul la 2 nuclee de CPU; 1 = secvențial.
+832 Procese de lucru CP-SAT. În modul determinist, acest număr (nu nucleele PC-ului) determină rezultatul.
+833   (pentru alt utilizator: puneți-l lângă program — are prioritate față de settings.json)
+834 Câte alte dispuneri cu același număr de tipuri de dispunere se afișează (foaia „Dispuneri alternative”); 0 = nu se caută.
+835 Pentru comparația cu alt PC: „Cache-ul solverului” = Da — pornirea calculului depinde de rulările anterioare de pe acest PC. Pentru rezultate identice pe ambele PC-uri setați „Cache-ul solverului” = Nu (fila „Solver și timp”) și recalculați.

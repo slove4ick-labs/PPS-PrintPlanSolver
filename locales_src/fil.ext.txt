@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Mga posisyon ng emboss die
+1440 Mga posisyon ng bahaging may emboss sa sheet
+1441 Pagbili ng emboss die
+1442 Payagan ang pagbili ng karagdagang emboss die
+1443 Mga emboss die (input)
+1444 Mga emboss die na bibilhin
+1445 Mga emboss die na bibilhin, kabuuan
+1446 Hindi (default): nililimitahan ng column na “Mga posisyon ng emboss die” ang bilang ng posisyon ng bahagi sa sheet ayon sa bilang ng emboss die.\nOo: inaalis ang limitasyong ito at pinapayagan ang pagbili ng die; ang bilang na bibilhin ay nasa column na “Mga emboss die na bibilhin” sa sheet na “Buod ng mga bahagi”.\nPara lamang ang column na ito sa mga bahaging may emboss (Embossing).
+1447 Ang Mga posisyon ng emboss die ay ang pinakamaraming posisyon ng bahaging ito sa isang uri ng sheet (ilan ang emboss die na mayroon). Kapareho ang format ng mga posisyon ng foil die: “10+10” = 20; ibinababa ang decimal; ang blangko o zero ay walang limitasyon. Para lamang sa mga bahaging may halaga sa Embossing. Sa bahaging may foil at emboss, ang mas maliit sa dalawang limitasyon ang ginagamit.
+1448 Kapag naka-off ang pagbili ng karagdagang emboss die (default), nililimitahan ng input na Mga posisyon ng emboss die kung ilang posisyon ng bahagi ang maaaring nasa isang uri ng sheet. Kapag naka-on, inaalis ang limitasyon; ipinapakita ng buod ng mga bahagi ang mga emboss die sa input at ang mga bibilhin (= pinakamaraming posisyon sa isang layout − mga emboss die sa input). Hindi inaalis ng pagbili ng emboss die ang limitasyon ng foil die, at gayundin ang kabaligtaran.
+1449 Pinakamaraming posisyon ng bahaging ito sa isang sheet (ilan ang emboss die na mayroon). Integer, decimal na ibinababa, o kabuuan tulad ng "10+10". Ang blangko o zero ay walang limitasyon; para lamang sa mga bahaging may emboss.
+1450 Ang di-wastong teksto o negatibong halaga ay ERROR. Ang halaga sa bahaging walang emboss ay binabalewala kasama ng mensaheng pang-impormasyon.
+1451 Emboss na may limitasyon ng die
+1452 Limitasyon ng emboss die nang walang emboss
+1453 Column na “Mga posisyon ng emboss die”: ilang posisyon ng bahagi ang maaaring ilagay sa isang sheet (ilan ang emboss die na mayroon).
+1454 Ang numero sa column na “Mga posisyon ng emboss die” ay para lamang sa mga bahaging may emboss; blangko rito ang Embossing, kaya binabalewala ang numero (mensaheng pang-impormasyon).
+1455 Pinakamaraming posisyon (emboss die)
+1456 Mga posisyon ng emboss die: ilang posisyon ng bahaging may emboss ang posible sa isang uri ng sheet.
+1457 Pinakamaraming posisyon sa sheet (emboss)
+1458 Ilang emboss die ang bibilhin: tingnan ang column na “Mga emboss die na bibilhin” sa sheet na “Buod ng mga bahagi”
+1459 “Mga posisyon ng emboss die”: hindi ito nilalampasan ng mga posisyon ng bahagi sa isang layout
+1460 “Mga emboss die na bibilhin” = pinakamaraming posisyon sa isang layout − mga emboss die sa input; kung walang pagbili — 0
+1461 pagbili ng emboss die: oo
+1462 pagbili ng emboss die: hindi
+1463 walang column na “Mga emboss die na bibilhin”
+1464 “Mga posisyon ng emboss die” = {0} → 0 matapos ibaba — walang limitasyon
+1465 “Mga posisyon ng emboss die” = {0}, pero walang tinukoy na emboss — binabalewala ang numero at hindi nito nililimitahan ang paglalagay
+1466 Walang kailangang gawin; kung may emboss ang bahagi, punan ang “{0}”
+1467 “Payagan ang pagbili ng karagdagang emboss die” = {0}: hindi ginagamit ang limitasyong “Mga posisyon ng emboss die”
+1468 Hanggang {0} posisyon lamang ang maaaring sakupin ng bahagi sa sheet (“Mga posisyon ng emboss die”), at walang katugmang bahagi para punan ang natitirang {1} posisyon: i-on ang “Payagan ang pagbili ng karagdagang emboss die”, baguhin ang “Emboss sa isang sheet”, o taasan ang halaga sa column

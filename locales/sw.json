@@ -1,0 +1,2434 @@
+{
+  "locale": "sw",
+  "name": "Kiswahili",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "vanishi",
+      "ng’aa",
+      "ng'aa",
+      "isiyong",
+      "maji",
+      "uv",
+      "lulu",
+      "glita",
+      "umbile",
+      "mchanga",
+      "metali",
+      "kianzio"
+    ]
+  },
+  "sheets": {
+    "types": "Aina za karatasi",
+    "schemes": "Michoro",
+    "matrix": "Jedwali la usambazaji",
+    "summary": "Muhtasari wa sehemu",
+    "check": "Ukaguzi",
+    "selfcheck": "Ukaguzi wa ndani",
+    "variants": "Njia mbadala za hesabu",
+    "problems": "Matatizo",
+    "parts": "Sehemu",
+    "rules": "Kanuni",
+    "reserve": "Akiba ya aina",
+    "blocking": "Kuzuia vikundi",
+    "price": "Gharama ya aina",
+    "alts": "Mipangilio mbadala",
+    "blockers": "Vikwazo",
+    "timing": "Muda wa kila hatua",
+    "variant_chart": "Chati ya njia mbadala"
+  },
+  "common_text": {
+    "Перевірка": "Ukaguzi",
+    "Деталі": "Sehemu",
+    "ВД лак 1-ий прогін": "Vanishi ya maji, mzunguko wa 1",
+    "ВД-лак 2-ий прогін": "Vanishi ya maji, mzunguko wa 2",
+    "Конгрев": "Embossing",
+    "Код": "Msimbo",
+    "Чистих аркушів": "Karatasi halisi",
+    "Так": "Ndiyo",
+    "Ні": "Hapana",
+    "Дозволено": "Inaruhusiwa",
+    "Заборонено": "Imekatazwa",
+    "Тільки однорідний аркуш": "Karatasi sawa tu",
+    "Один елемент + без конгреву": "Kipengele kimoja bila embossing",
+    "Будь-який мікс": "Mchanganyiko wowote",
+    "Разом із деталями без Debossing": "Pamoja na sehemu zisizo na debossing",
+    "У стовпці лише один елемент": "Kipengele kimoja tu kwa kila njia",
+    "Один елемент і деталі без фольги": "Kipengele kimoja na sehemu zisizo na foili",
+    "Різні елементи фольги, крім деталей без фольги": "Vipengele tofauti vya foili bila sehemu za kawaida",
+    "Різні елементи фольги + елементи без фольги": "Vipengele tofauti vya foili na sehemu za kawaida",
+    "Легкий": "Nyepesi",
+    "Середній": "Wastani",
+    "Важкий": "Nzito",
+    "Ручний": "Mwongozo",
+    "Матеріал фольги": "Malighafi ya foili",
+    "Мікс УФ-лаку з деталями без УФ": "Vanishi ya UV iliyochanganywa na sehemu zisizo na UV",
+    "Конгрев на аркуші": "Embossing kwenye karatasi",
+    "Debossing на аркуші": "Debossing kwenye karatasi",
+    "Резерв типів і порадник": "Akiba ya aina na mshauri",
+    "УФ-лак (лице)": "Vanishi ya UV (mbele)",
+    "Вхідний файл": "Kitabu cha kazi cha ingizo",
+    "Скасувати розрахунок": "Ghairi hesabu",
+    "Зупинка…": "Inasimamisha…",
+    "Файл налаштуваннь": "Faili ya mipangilio",
+    "Застосувати вибраний": "Tumia vilivyochaguliwa",
+    "Типів аркушів": "Mipangilio",
+    "Рівень": "Kiwango",
+    "Рядок": "Safu mlalo",
+    "Повідомлення": "Ujumbe",
+    "Читання та перевірка даних": "Inasoma na kukagua data",
+    "Самоперевірка результату": "Ukaguzi wa ndani wa matokeo",
+    "Скасовано користувачем.": "Imeghairiwa na mtumiaji.",
+    "Розрахунок скасовано": "Hesabu imeghairiwa",
+    "Зупинка розрахунку…": "Inasimamisha hesabu…",
+    "Є порушення": "Kuna ukiukaji",
+    "ПОМИЛКА": "HITILAFU",
+    "Помилка": "Hitilafu",
+    "Попередження": "Onyo",
+    "Основний результат": "Matokeo kuu",
+    "Проблем не виявлено": "Hakuna matatizo yaliyopatikana",
+    "Етап": "Hatua",
+    "Старт, с": "Mwanzo, sek",
+    "Тривалість, с": "Muda, sek",
+    "Час процесора, с": "Muda wa CPU, sek",
+    "Процесор / тривалість": "CPU / muda",
+    "Викликів CP-SAT": "Miito ya CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Miito ya PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Kikomo cha muda kimefikiwa",
+    "Оптимум доведено": "Ubora umethibitishwa",
+    "Кількість": "Idadi",
+    "Примітка": "Dokezo",
+    "Найкращі (Парето)": "Bora (Pareto)",
+    "Інші": "Nyingine",
+    "так": "ndiyo",
+    "ні": "hapana",
+    "Елементи тиснення фольгою": "Vipengele vya kugonga foili moto",
+    "Застосувати варіант": "Tumia njia mbadala",
+    "введіть числа секунд": "weka sekunde kama nambari",
+    "Помилка автооновлення": "Hitilafu ya sasisho la kiotomatiki",
+    "очікувався JSON-об’єкт": "kitu cha JSON kilitarajiwa",
+    "Не вдалося прибрати тимчасовий updater": "Imeshindwa kuondoa kisasishi cha muda",
+    "Не вдалося записати журнал автооновлення": "Imeshindwa kuandika kumbukumbu ya sasisho",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Jozi za swichi zilizobadilisha matokeo zaidi; 0 = usihesabu.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = kiotomatiki: hadi michakato 4, mmoja kwa kila kori 2 za CPU; 1 = kwa mfuatano.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Wafanyakazi wa CP-SAT. Katika hali ya kuamua mapema, nambari hii (si kori za kompyuta) ndiyo huamua matokeo.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Mipangilio mingine mingapi yenye idadi sawa ya aina za mpangilio ionyeshwe (ukurasa wa “Mipangilio mbadala”); 0 = usitafute.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Kwa ulinganisho na kompyuta nyingine: “Akiba ya kitatuzi” = Ndiyo — mwanzo wa hesabu unategemea utekelezaji wa awali kwenye kompyuta hii. Kwa matokeo yanayofanana kwenye kompyuta zote mbili weka “Akiba ya kitatuzi” = Hapana (kichupo cha “Kitatuzi na muda”) kisha hesabu tena.",
+    " (різні елементи і деталі без фольги дозволені)": " (vipengele tofauti na sehemu zisizo na foili zinaruhusiwa)",
+    " (різні елементи, без деталей без фольги)": " (vipengele tofauti, hakuna sehemu zisizo na foili)",
+    " і один елемент фольги (деталі без фольги дозволені)": " na kipengele kimoja cha foili (sehemu zisizo na foili zinaruhusiwa)",
+    " і один елемент фольги без деталей без фольги": " na kipengele kimoja cha foili bila sehemu zisizo na foili",
+    "1 Читання входу і норм": "1 Kusoma ingizo na viwango",
+    "10 Excel-результат": "10 Matokeo ya Excel",
+    "11 PDF схем": "11 PDF ya michoro",
+    "12 Самоперевірка V01–V54": "12 Ukaguzi wa ndani V01–V54",
+    "2 Евристика": "2 Heuristiki",
+    "3 Точна модель по групах": "3 Modeli kamili kwa kila kikundi",
+    "4 Порадник «що прибере тип»": "4 Mshauri “nini kinaondoa mpangilio”",
+    "5 Блокування груп": "5 Kuzuia vikundi",
+    "6 Ціна типів": "6 Gharama ya mipangilio",
+    "7 Альтернативні розкладки": "7 Mipangilio mbadala",
+    "8 Що заважає": "8 Nini kinazuia uboreshaji",
+    "9 Варіанти розрахунку": "9 Njia mbadala za hesabu",
+    "CMYK і Pantone": "CMYK na Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: mipangilio ya chini kabisa, kisha karatasi",
+    "Debossing і без": "Debossing na hakuna",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: kiwango cha chini kimethibitishwa kwa jumla",
+    "PDF схем існує, сторінок = типів": "PDF ya michoro ipo, kurasa = mipangilio",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Mipangilio mbadala” (ukaguzi kamili v3.3.0): kila mpangilio kamili; wino, vanishi, CMYK/Pantone, embossing, debossing, uendanaji, kalibu, njia za foili; kikomo cha mipangilio kwa kila sehemu; sehemu zote za kikundi zimefunikwa; ustahimilivu na N iliyoshirikiwa; karatasi pamoja na maandalizi ya mashine zisizozidi +% ya matokeo kuu",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Kalibu za kununua” = nafasi za juu katika mpangilio mmoja − kalibu za ingizo; bila ununuzi — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Nafasi za kalibu ya foili”: nafasi za sehemu katika mpangilio hazizidi kiwango hicho",
+    "«Резерв типів» присутній": "“Akiba ya aina” ipo",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Akiba ya aina”: jumla ya mipangilio = matokeo; kikomo ≤ mipangilio; jumla ya mipaka = “Ukaguzi”; vikundi = idadi huru",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Aina za karatasi”: Msimbo na Kipengee kipya — sehemu, mpangilio na nafasi zilezile kama katika “Sehemu kwenye karatasi”; kila moja kwenye mstari mpya",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Aina za karatasi”: mizunguko yote miwili ya vanishi ya maji / vanishi ya UV / Foili / Embossing — nafasi kwenye karatasi; “Vanishi” — kwa kila upande; “…: sehemu” — “#Na.:nafasi” ya kila sehemu",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Gharama ya mipangilio”: “Pareto = ndiyo” kwa safu mlalo zisizoshindwa tu; safu mlalo ya matokeo kuu = matokeo",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Ustahimilivu mahususi wa sehemu: “Ustahimilivu wa sehemu, %” = thamani za ingizo",
+    "Інфо": "Taarifa",
+    "Інформаційно — дій не потрібно": "Taarifa — hakuna hatua inayohitajika",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Taarifa — herufi kubwa/ndogo, nafasi za ziada na herufi za Kisirilliki/Kilatini zinazofanana kwa sura hazifanyi vanishi au foili kuwa tofauti",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Taarifa: 0 au tupu = idadi ya nafasi za sehemu kwenye karatasi haina kikomo",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Taarifa: imehesabiwa kama katika 3.6.7. Safu za “Rangi ya foili” na “Vipengele vya kugonga foili moto” zinapendekezwa (ubadilishaji: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Taarifa; weka idadi ikiwa sehemu inahitajika",
+    "Інших розкладок не знайдено": "Hakuna mipangilio mingine iliyopatikana",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Bila viwango vya maandalizi ya mashine",
+    "Без точної моделі (лише евристика)": "Bila modeli kamili (heuristiki pekee)",
+    "ВД лак 1-ий прогін (зворот)": "Vanishi ya maji, mzunguko wa 1 (nyuma)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Vanishi ya maji ya mzunguko wa 2 na hakuna",
+    "ВД-лак 2-ий прогін (зворот)": "Vanishi ya maji, mzunguko wa 2 (nyuma)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Njia mbadala: “Tofauti ya karatasi halisi” = halisi − halisi ya matokeo kuu; “bora (Pareto)” = haishindwi; hitimisho kwa karatasi halisi",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Njia mbadala: “mipangilio chaguomsingi” huhesabiwa kwa njia ileile kama matokeo kuu",
+    "Варіанти: метод стандартного рядка": "Njia mbadala: njia ya safu mlalo chaguomsingi",
+    "Варіанти: перший рядок = основний результат": "Njia mbadala: safu mlalo ya kwanza = matokeo kuu",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Njia mbadala: tofauti ya karatasi halisi, Pareto, hitimisho",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Hakuna njia mbadala zisizo na ukiukaji zilizo bora kuliko matokeo kuu zilizopatikana.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Kitabu cha kazi cha ingizo hakijabadilika (SHA-256 kabla = baada)",
+    "Відхилення і % відхилення пораховані правильно": "Tofauti na tofauti ya % zimehesabiwa kwa usahihi",
+    "Деталь на будь-якій кількості типів аркушів": "Sehemu katika idadi yoyote ya mipangilio",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Sehemu iliyowekwa kwenye karatasi haina ujumbe “haiwezi kuwekwa”; kipengele cha foili ambacho kalibu zake hazijazi njia huwekwa tu kwa ununuzi wa kalibu au karatasi ya sehemu (njia ina kipengele hicho na nafasi tupu pekee)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Sehemu za akiba: sehemu zilizochaguliwa tu hazina kikomo cha ziada; ziada haihesabiwi katika N; hali “Akiba”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Sehemu zenye mbele na nyuma pamoja na sehemu za mbele tu",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Sehemu zenye na zisizo na upande wa nyuma — kulingana na swichi",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Sehemu za vikundi tofauti vya uendanaji hazishiriki kamwe karatasi",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Kabla ya “+” ya kwanza ni mbele, kila kitu baada yake ni nyuma. Kagua ukurasa wa “Sehemu”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Ongeza neno kuu katika settings.json → foil_materials au sahihisha rangi (fedha / dhahabu …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Ongeza neno kuu katika settings.json → foil_materials au sahihisha jina (fedha / dhahabu …)",
+    "Допуск угору деталі, %": "Ustahimilivu wa ziada wa sehemu, %",
+    "Допуск униз деталі, %": "Ustahimilivu wa upungufu wa sehemu, %",
+    "Доуточнення 2–3 типів": "Kuboresha mipangilio 2–3",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Hakuna hatua inayohitajika; ikiwa sehemu ina foili, jaza “Rangi ya foili”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristiki (vitatuzi kamili vimezimwa au havijasakinishwa)",
+    "Елементи фольги в одному потоці": "Vipengele vya foili katika njia moja",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Hakuna sehemu yenye vipande 0 (isipokuwa “haiwezi kuwekwa” iliyothibitishwa kwa kujitegemea yenye sababu katika “Matatizo”)",
+    "З нормами приладки": "Pamoja na viwango vya maandalizi ya mashine",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Ili kutumia mipangilio ya njia mbadala, tumia “Tumia njia mbadala…”.",
+    "Калькулятор розкладки": "Kikokotoo cha mipangilio",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Kila mpangilio: nafasi za sehemu + tupu = nafasi za karatasi; tupu tu ikiwa karatasi ya sehemu inaruhusiwa",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Hakuna safu wima au safu mlalo za “Maandalizi ya mashine” / “Karatasi za kutoa” katika matokeo; hakuna safu zilizofichwa",
+    "Колір фольги (як у файлі)": "Rangi ya foili (kama ilivyo kwenye faili)",
+    "Макс. позицій на аркуші (фольга)": "Nafasi za juu kwenye karatasi (foili)",
+    "Матриця розподілу = позицій × аркушів": "Jedwali la usambazaji = nafasi × karatasi",
+    "Мікс CMYK і Pantone": "Mchanganyiko wa CMYK na Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Sehemu zenye na zisizo na foili kwenye karatasi moja",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Sehemu zenye na zisizo na vanishi ya maji ya mzunguko wa 2",
+    "Надруковано = сума по типах": "Zilizochapishwa = jumla katika mipangilio",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Njia mbadala bora zisizo na ukiukaji (ukurasa wa “Njia mbadala za hesabu”):",
+    "Недодрук, шт": "Upungufu, vipande",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Hakuna mipangilio miwili inayofanana (ingeunganishwa)",
+    "Немає жодної деталі": "Hakuna sehemu",
+    "Немає жодної деталі з тиражем більше нуля": "Hakuna sehemu yenye idadi kubwa kuliko sifuri",
+    "Немає файла норм": "Hakuna faili ya viwango",
+    "Обрано": "Imechaguliwa",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Vipengele vinavyofanana vyenye maelezo tofauti huhesabiwa kama kalibu tofauti — ondoa maelezo ikiwa ni kalibu ileile",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Makadirio kwa mipangilio ya sasa; kiwango cha chini kamili kinajulikana baada ya hesabu",
+    "Пари перемикачів і пошук N / допуску": "Jozi za swichi na utafutaji wa N / ustahimilivu",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Kagua thamani — inaweza kuwa dokezo si vanishi (sehemu zenye “vanishi” tofauti hazitashiriki karatasi)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Kagua idadi ya wino katika ukurasa wa “Sehemu”; kitenganishi cha kawaida ni “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Pa AI faili zote mbili: kiolezo kinaonyesha muundo, mwongozo unaeleza masharti.",
+    "Порадник: застосована порада прибирає тип": "Mshauri: ushauri uliotumika huondoa mpangilio",
+    "Порадник: застосована порада справді прибирає тип": "Mshauri: ushauri uliotumika kweli huondoa mpangilio",
+    "Порушень допуску": "Ukiukaji wa ustahimilivu",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Utafutaji: N ya chini kabisa ya sehemu zenye ustahimilivu bila ukiukaji",
+    "Пошук: найменше достатнє N деталей з допуском": "Utafutaji: N ndogo zaidi inayotosha ya sehemu zenye ustahimilivu",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Kanuni za mzunguko wa kwanza na wa pili wa vanishi ya maji kwa kila upande",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Kanuni ya CMYK / Pantone (mbele na nyuma kando)",
+    "Правило різних матеріалів фольги": "Kanuni ya malighafi tofauti za foili",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Kanuni: sehemu zenye na zisizo na foili kwenye karatasi moja",
+    "Пропущено: тираж = 0": "Imerukwa: idadi = 0",
+    "Пул розкладок: головна модель": "Hazina ya mipangilio: modeli kuu",
+    "Пул розкладок: збір": "Hazina ya mipangilio: ukusanyaji",
+    "Підсумки «Перевірки» = сумам по типах": "Jumla za “Ukaguzi” = jumla katika mipangilio",
+    "Підсумок": "Muhtasari",
+    "Різниця чистих аркушів": "Tofauti ya karatasi halisi",
+    "Різні матеріали фольги": "Malighafi tofauti za foili",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Hakuna sehemu au kanuni moja iliyoweza kuondoa mpangilio",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Mipangilio chaguomsingi (njia ileile, kikomo kifupi cha muda)",
+    "Статус відповідає порушенням": "Hali inalingana na ukiukaji",
+    "Створено два файли:": "Faili mbili zimeundwa:",
+    "Схема є для кожного типу": "Kuna mchoro kwa kila mpangilio",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Mchoro: idadi ya wino katika kichwa = “Aina za karatasi”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Mchoro: lebo Foili / Emb. / Deb. / VM 1 / VM 2 / UV / CMYK / P / Nyuma zinalingana na sehemu (mbele na nyuma)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Mchoro: malighafi moja ya foili kwa kila njia; kikomo cha njia za foili",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Mchoro: seli zote, nambari za sehemu = nafasi za mpangilio",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Michoro (Excel) bila “utoaji wa … karatasi”; vichwa vya michoro vinaonyesha karatasi halisi pekee",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Michoro: Msimbo, Kipengee kipya na “Foili (rangi)” katika maelezo ya alama = kitabu cha kazi cha ingizo",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Michoro: maelezo ya alama yako kulia kwa gridi baada ya safu tupu na hayapishani na mchoro",
+    "Сценарії по одному параметру": "Matukio ya kigezo kimoja",
+    "Так — глобально": "Ndiyo — kwa jumla",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Neno “Karatasi halisi” linatumika katika matokeo yote (neno la zamani halipo)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Mipangilio ↔ karatasi halisi (kijani — bora, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Idadi = 0 — safu mlalo itarukwa",
+    "Тираж кожного типу ≥ мінімуму": "Idadi ya kila mpangilio ≥ kiwango cha chini",
+    "УФ і без УФ": "UV na bila UV",
+    "УФ-лак (зворот)": "Vanishi ya UV (nyuma)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "Vanishi ya UV: aina moja tu kwa kila upande; kanuni ya mchanganyiko",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "Vanishi ya UV: nafasi katika “Aina za karatasi” = nafasi za sehemu za UV",
+    "Увага": "Makini",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Sehemu zote za ingizo ziko katika muhtasari, idadi zinalingana",
+    "Усі листи результату присутні": "Kurasa zote za matokeo zipo",
+    "Усі мікси дозволені": "Michanganyiko yote inaruhusiwa",
+    "Усі мікси заборонені": "Michanganyiko yote imekatazwa",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Faili ya .variants.json (kitufe cha “Tumia njia mbadala”) = ukurasa wa “Njia mbadala za hesabu”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Faili ya .variants.json = ukurasa wa “Njia mbadala za hesabu”",
+    "Фарби (зворот)": "Wino (nyuma)",
+    "Фарби (лице)": "Wino (mbele)",
+    "Фольга (елемент-кліше)": "Foili (kipengele cha kalibu)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Foili na embossing: nafasi katika “Aina za karatasi” = sehemu",
+    "Цей варіант не можна застосувати як параметри програми": "Njia hii mbadala haiwezi kutumika kama mpangilio wa programu",
+    "Ціна типів (типи ↔ аркуші)": "Gharama ya mipangilio (mipangilio ↔ karatasi)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Kwa sehemu kupitia swichi; jozi zilizobaki zimezuiwa na wino / vanishi (kanuni zisizobadilika)",
+    "Що зробити": "Cha kufanya",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Ikiwa ni rangi ileile, acha rangi pekee kwenye safu na hamishia muundo / kalibu kwenye “Vipengele vya kugonga foili moto”; ikiwa ni foili tofauti (umaliziaji, chapa), iongeze kwenye settings.json → foil_materials",
+    "без змін": "hakuna badiliko",
+    "без порушень": "bila ukiukaji",
+    "блакитно-сірий": "kijivu-buluu",
+    "бузковий": "lilaki",
+    "варіанти вимкнено": "njia mbadala zimezimwa",
+    "вимкнено": "imezimwa",
+    "гірше за всіма показниками": "mbaya zaidi kwa vipimo vyote",
+    "для −1 типу": "kwa mpangilio −1",
+    "евристика (лише резерв)": "heuristiki (mbadala pekee)",
+    "закупівля кліше: ні": "ununuzi wa kalibu: hapana",
+    "закупівля кліше: так": "ununuzi wa kalibu: ndiyo",
+    "збігається з поточними параметрами": "sawa na mipangilio ya sasa",
+    "зі зворотом і без звороту": "na bila upande wa nyuma",
+    "колір не розпізнано": "rangi haijatambuliwa",
+    "конгрев і без конгреву": "embossing na bila embossing",
+    "краще за всіма показниками": "bora zaidi kwa vipimo vyote",
+    "ледь блакитний": "buluu hafifu",
+    "лимонний": "ndimu",
+    "мінімум аркушів доведено": "idadi ya chini ya karatasi imethibitishwa",
+    "найкраще знайдене за ліміт часу (не доведено)": "bora iliyopatikana ndani ya kikomo cha muda (haijathibitishwa)",
+    "найкращий (Парето)": "bora (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "haina athari kwa agizo hili: hakuna jozi ya sehemu inayobadilisha uendanaji",
+    "не встановлено (ліміт часу)": "haijathibitishwa (kikomo cha muda)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "haijathibitishwa — ongeza kikomo cha “Nini kinazuia uboreshaji” na uhesabu upya",
+    "не допомагає (доведено)": "haisaidii (imethibitishwa)",
+    "не заважає: план на 1 тип менше існує і без поступок": "si kizuizi: mpango wenye mpangilio 1 pungufu upo hata bila makubaliano",
+    "не перераховувався": "haikuhesabiwa upya",
+    "немає значень для перевірки": "hakuna thamani za kukagua",
+    "несумісні деталі": "sehemu zisizoendana",
+    "ні (доведено)": "hapana (imethibitishwa)",
+    "ні (може бути менше)": "hapana (zinaweza kuwa chache zaidi)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "matokeo yanayofanana yanahakikishwa tu kwa kitabu cha kazi cha ingizo kilekile, faili ya mipangilio ileile, matoleo ya vitatuzi yaleyale na “Akiba ya kitatuzi” = Hapana (au akiba iliyofutwa) kwenye kompyuta zote mbili",
+    "оранжево-коричневий": "rangi ya machungwa-kahawia",
+    "основний результат": "matokeo kuu",
+    "потоки фольги": "njia za foili",
+    "пошук без результату": "utafutaji bila matokeo",
+    "правило": "kanuni",
+    "прибирає 1 тип": "huondoa mpangilio 1",
+    "розкладка та сама": "mpangilio uleule",
+    "різні Debossing": "debossing tofauti",
+    "різні УФ-лаки": "vanishi tofauti za UV",
+    "різні кліше конгреву": "kalibu tofauti za embossing",
+    "різні лаки ВД": "vanishi tofauti za maji",
+    "різні лаки ВД 2-го прогону": "vanishi tofauti za maji za mzunguko wa 2",
+    "різні матеріали фольги": "malighafi tofauti za foili",
+    "світло-рожевий": "waridi hafifu",
+    "світло-сірий": "kijivu hafifu",
+    "середньо-сірий": "kijivu cha kati",
+    "старий формат окремого прогону зі звичайним лаком ВД": "muundo wa zamani wa mizunguko tofauti wenye vanishi ya kawaida ya maji",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "hali: imepatikana ndani ya kikomo — thamani ndogo zaidi haikufaulu ndani ya kikomo kifupi cha muda, lakini kutowezekana hakujathibitishwa",
+    "темно-сірий": "kijivu iliyokolea",
+    "фольга і без фольги": "foili na bila foili",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "hii HAITHIBITISHI kwamba ustahimilivu kama huo hautoshi (ongeza kikomo cha njia mbadala)",
+    "є порушення допуску — без поступок не застосовувати": "ukiukaji wa ustahimilivu — usitumie bila makubaliano",
+    "ємність аркуша": "uwezo wa karatasi",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "ustahimilivu mahususi wa sehemu — safu za PartTolPlusPct / PartTolMinusPct katika kitabu cha kazi cha ingizo",
+    "немає листа": "hakuna karatasi",
+    "Закуповувати додаткові кліше конгреву": "Ruhusu ununuzi wa kalibu za ziada za embossing",
+    "Макс. позицій на аркуші (конгрев)": "Nafasi za juu kwenye karatasi (embossing)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Kalibu ngapi za embossing za kununua: tazama safu “Kalibu za embossing za kununua” kwenye karatasi “Muhtasari wa sehemu”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "“Nafasi za kalibu ya embossing”: nafasi za sehemu katika mpangilio hazizidi kiasi hiki",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "“Kalibu za embossing za kununua” = nafasi za juu katika mpangilio mmoja − kalibu za embossing za ingizo; bila ununuzi — 0",
+    "закупівля кліше конгреву: так": "ununuzi wa kalibu za embossing: ndiyo",
+    "закупівля кліше конгреву: ні": "ununuzi wa kalibu za embossing: hapana",
+    "немає колонок «Докупити кліше конгреву»": "hakuna safu “Kalibu za embossing za kununua”",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (kwa mtumiaji mwingine: iweke karibu na programu — ina kipaumbele juu ya settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nMipangilio yako iliyohifadhiwa itabadilishwa na mipangilio chaguomsingi.",
+    "Не вдалося запустити установник:": "Imeshindwa kuanzisha kisakinishi:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Imeshindwa kukagua folda ya masasisho ya mtandao:\n\n:",
+    "Не вдалося підготувати оновлення:": "Imeshindwa kuandaa sasisho:\n\n:",
+    "Не вдалося підготувати установник:": "Imeshindwa kuandaa kisakinishi:\n\n:",
+    "Не знайдено компонент установлення:": "Sehemu ya usakinishaji haikupatikana:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nUsitume kuchapishwa — tazama ukurasa wa “Ukaguzi wa ndani”.",
+    "Результат": "Matokeo: ",
+    "бежевий": "beige",
+    "блакитний": "samawati hafifu",
+    "бордовий": "zambarau iliyokolea",
+    "бронзовий": "shaba",
+    "бурштиновий": "kaharabu",
+    "білий": "nyeupe",
+    "білий — без фольги": "nyeupe — bila foili",
+    "бірюзовий": "samawati-kijani",
+    "жовтий": "njano",
+    "зелений": "kijani",
+    "коричневий": "kahawia",
+    "малиновий": "raspberi",
+    "перламутровий": "lulu",
+    "помаранчевий": "machungwa",
+    "рожевий": "waridi",
+    "синій": "samawati",
+    "сірий": "kijivu",
+    "фіолетовий": "zambarau",
+    "червоний": "nyekundu",
+    "індивідуальний допуск": "ustahimilivu mahususi wa sehemu"
+  },
+  "timing_stages": {
+    "selfcheck": "Ukaguzi wa ndani",
+    "calculation_variants": "Njia mbadala za hesabu",
+    "group_blocking": "Kuzuia vikundi",
+    "alternative_layouts": "Mipangilio mbadala",
+    "blockers": "Vikwazo",
+    "input_and_norms": "Ingizo na viwango",
+    "heuristic": "Heuristiki",
+    "exact_model": "Modeli kamili kwa vikundi",
+    "type_removal_advisor": "Mshauri wa kupunguza aina",
+    "type_cost": "Gharama ya aina ya mpangilio",
+    "excel_result": "Matokeo ya Excel",
+    "pdf_export": "Michoro ya PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Ukaguzi wa ndani",
+    "rule.variants": "Njia mbadala za hesabu",
+    "rule.group_blocking": "Kuzuia vikundi",
+    "rule.alternative_layouts": "Mipangilio mbadala",
+    "rule.stage_timing": "Muda wa kila hatua",
+    "rule.vd_lacquer": "Vanishi ya maji",
+    "rule.stock": "Sehemu za akiba",
+    "rule.sheet_geometry": "Jiometri ya karatasi",
+    "rule.sides": "Mbele na nyuma",
+    "rule.colors": "Idadi na majina ya rangi",
+    "rule.cmyk_pantone": "Mchanganyiko wa CMYK na Pantone kwenye karatasi moja",
+    "rule.uf_lacquer": "Vanishi ya UV iliyochanganywa na sehemu zisizo na UV",
+    "rule.foil_none_mix": "Foili na sehemu zisizo na foili kwenye karatasi moja",
+    "rule.foil_material_mix": "Malighafi tofauti za foili kwenye karatasi moja",
+    "rule.foil_cliche_mix": "Vipengele vya foili katika njia moja",
+    "rule.emboss": "Embossing kwenye karatasi",
+    "rule.deboss": "Debossing kwenye karatasi",
+    "rule.partial_sheet": "Karatasi ya mabaki ya sehemu",
+    "rule.tolerance": "Ustahimilivu wa idadi ya uchapishaji",
+    "rule.makeready": "Viwango vya maandalizi ya mashine",
+    "rule.foil_positions": "Nafasi za foili kwa kila sehemu kwenye karatasi",
+    "rule.foil_die_purchase": "Ununuzi wa kalibu za foili",
+    "rule.foil_flows": "Njia za foili (kikomo cha mashine)",
+    "rule.sheet_quantity": "Idadi ya karatasi (kiotomatiki)",
+    "rule.max_sheet_types_per_part": "Idadi ya juu ya aina za mpangilio kwa kila sehemu",
+    "rule.optimization_order": "Mpangilio wa uboreshaji na vitatuzi",
+    "rule.solver_time_limits": "Vikomo vya muda vya kitatuzi",
+    "rule.type_reserve_advisor": "Akiba ya aina na mshauri",
+    "rule.type_cost": "Gharama ya mpangilio",
+    "rule.layout_pool": "Hazina ya mipangilio",
+    "rule.lower_bound_sheet_types": "Kikomo cha chini cha aina za mpangilio",
+    "rule.reproducibility_cache": "Uwezo wa kurudiwa na akiba ya muda",
+    "rule.layout_refinement": "Kuboresha mipangilio miwili au mitatu",
+    "rule.calculation_modes": "Hali za hesabu",
+    "rule.conflicting_switches": "Swichi zinazokinzana",
+    "rule.blockers": "Kinachozuia uboreshaji",
+    "rule.part_tolerance": "Ustahimilivu mahususi wa sehemu",
+    "rule.input_values": "Idadi, vanishi na thamani tupu",
+    "rule.app_settings_only": "Vigezo vinavyowekwa kwenye programu pekee",
+    "rule.emboss_positions": "Nafasi za sehemu yenye embossing kwenye karatasi",
+    "rule.emboss_die_purchase": "Ununuzi wa kalibu za embossing"
+  },
+  "ui_text": {
+    "Самоперевірка": "Ukaguzi wa ndani",
+    "Деталь": "Sehemu",
+    "№": "Na.",
+    "Чистих аркушів": "Karatasi halisi",
+    "Так": "Ndiyo",
+    "Ні": "Hapana",
+    "Дозволено": "Inaruhusiwa",
+    "Заборонено": "Imekatazwa",
+    "Тільки однорідний аркуш": "Karatasi sawa tu",
+    "Один елемент + без конгреву": "Kipengele kimoja bila embossing",
+    "Будь-який мікс": "Mchanganyiko wowote",
+    "Світла": "Nyepesi",
+    "Легкий": "Nyepesi",
+    "Середній": "Wastani",
+    "Важкий": "Nzito",
+    "Ручний": "Mwongozo",
+    "Аркуш": "Karatasi",
+    "Мова": "Lugha",
+    "Тема": "Mandhari",
+    "Масштаб інтерфейсу": "Kipimo cha kiolesura",
+    "Перевірити оновлення": "Angalia masasisho",
+    "Перевірка оновлень": "Angalia masasisho",
+    "Як у системі": "Mfumo",
+    "Темна": "Giza",
+    "Розрахунок": "Hesabu",
+    "Параметри": "Vigezo",
+    "Що змінено": "Mapya",
+    "Калькулятор розкладки": "Kikokotoo cha kupanga uchapishaji",
+    "версія": "Toleo",
+    "Вхідний Excel": "Kitabu cha kazi cha ingizo",
+    "Вхідний файл": "Kitabu cha kazi cha ingizo",
+    "Файл норм приладки": "Faili ya viwango vya maandalizi ya mashine",
+    "Папка результату": "Folda ya matokeo",
+    "Вибрати": "Vinjari",
+    "Побудувати план друку": "Tengeneza mpango wa uchapishaji",
+    "Скасувати розрахунок": "Ghairi hesabu",
+    "Зупинка…": "Inasimamisha…",
+    "Підсумок останнього розрахунку": "Muhtasari wa hesabu ya mwisho",
+    "Перевірити вхідний файл": "Kagua kitabu cha kazi cha ingizo",
+    "Застосувати варіант…": "Tumia mbadala…",
+    "Порівняти результати…": "Linganisha matokeo…",
+    "Шаблон вхідного файлу…": "Kiolezo cha faili ya ingizo…",
+    "Опис умов обробки": "Kanuni za uchakataji",
+    "Відкрити результат": "Fungua matokeo",
+    "Відкрити PDF схем": "Fungua PDF ya michoro",
+    "Відкрити output": "Fungua folda ya matokeo",
+    "Відкрити logs": "Fungua kumbukumbu",
+    "Файл налаштувань": "Faili ya mipangilio",
+    "Журнал": "Kumbukumbu",
+    "Фарби і лаки": "Wino na vanishi",
+    "Фольга і тиснення": "Foili na embossing",
+    "Тираж, допуск, приладка": "Idadi, ustahimilivu, maandalizi ya mashine",
+    "Розв’язувач і час": "Kitatuzi na muda",
+    "Режим розрахунку": "Hali ya hesabu",
+    "Орієнтовно": "Makadirio",
+    "Скасувати": "Ghairi",
+    "Зберігати мої налаштування": "Kumbuka mipangilio yangu",
+    "Відновити налаштування за замовчуванням": "Rejesha mipangilio chaguomsingi",
+    "Очистити кеш розв’язків": "Futa akiba ya kitatuzi",
+    "Закрити": "Funga",
+    "Застосувати вибраний": "Tumia vilivyochaguliwa",
+    "Сценарій": "Hali dhahania",
+    "Типів": "Mipangilio",
+    "Порушень": "Ukiukaji",
+    "Оцінка": "Alama",
+    "Рівень": "Kiwango",
+    "Рядок": "Safu mlalo",
+    "Повідомлення": "Ujumbe",
+    "Що зробити": "Hatua",
+    "Потоків на аркуші (довга сторона)": "Njia kwa kila karatasi (upande mrefu)",
+    "Деталей у потоці (коротка сторона)": "Sehemu kwa kila njia (upande mfupi)",
+    "Мінімум чистих аркушів одного типу": "Karatasi halisi za chini kabisa kwa kila aina ya mpangilio",
+    "Мікс CMYK і Pantone на одному аркуші": "Changanya CMYK na Pantone kwenye karatasi moja",
+    "Мікс УФ-лаку з деталями без УФ": "Changanya sehemu zenye na zisizo na vanishi ya UV",
+    "Debossing на аркуші": "Debossing kwenye karatasi moja",
+    "Конгрев на аркуші": "Embossing kwenye karatasi moja",
+    "Допуск угору, %": "Ustahimilivu wa ziada, %",
+    "Допуск униз, %": "Ustahimilivu wa upungufu, %",
+    "Допуск діє не більше ніж для N деталей": "Tumia ustahimilivu kwa sehemu zisizozidi N",
+    "Враховувати норми приладки": "Tumia viwango vya maandalizi ya mashine",
+    "Закуповувати додаткові кліше тиснення фольгою": "Ruhusu ununuzi wa kalibu za ziada za foili",
+    "Неповний залишковий аркуш (порожні позиції)": "Karatasi ya mabaki ya sehemu (nafasi tupu)",
+    "Деталі на склад: без ліміту допуску вгору": "Sehemu za akiba: bila kikomo cha ustahimilivu wa ziada",
+    "Деталі на склад (перелік)": "Sehemu za akiba (orodha)",
+    "Кеш розв’язків": "Akiba ya kitatuzi",
+    "Разом із деталями без Debossing": "Inaweza kuchanganywa na sehemu zisizo na debossing",
+    "У стовпці лише один елемент": "Kipengele kimoja cha foili kwa kila njia",
+    "Один елемент і деталі без фольги": "Kipengele kimoja cha foili na sehemu zisizo na foili",
+    "Різні елементи фольги + елементи без фольги": "Vipengele tofauti vya foili na sehemu zisizo na foili",
+    "Скасовано користувачем.": "Imeghairiwa na mtumiaji.",
+    "Розрахунок скасовано": "Hesabu imeghairiwa",
+    "Помилка": "Hitilafu",
+    "Калькулятор розкладки\nверсія 3.8.0": "Kikokotoo cha kupanga uchapishaji\nToleo 3.8.0",
+    "Доступне оновлення": "Sasisho linapatikana",
+    "Автооновлення": "Masasisho ya kiotomatiki",
+    "У вас установлена актуальна версія.": "Una toleo la hivi karibuni.",
+    "Автооновлення доступне у portable EXE-збірці.": "Masasisho ya kiotomatiki yanapatikana katika toleo la EXE linalobebeka.",
+    "Доступна нова версія програми.": "Toleo jipya linapatikana.",
+    "Поточна версія:": "Toleo la sasa:",
+    "Зміни:": "Mabadiliko:",
+    "Зменшити масштаб (Ctrl + −)": "Punguza ukubwa (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Kuza (Ctrl + +)",
+    "Стандартні ліміти": "Mipaka chaguomsingi",
+    "Оновити перелік з вхідного файла": "Onyesha upya orodha kutoka kitabu cha kazi cha ingizo",
+    "Що буде застосовано": "Mabadiliko yatakayotumika",
+    "Поточний результат": "Matokeo ya sasa",
+    "Основний результат": "Matokeo kuu",
+    "Варіанти: паралельних процесів (0 = авто)": "Njia mbadala: michakato sambamba (0 = kiotomatiki)",
+    "Варіанти: пар перемикачів, не більше": "Njia mbadala: idadi ya juu ya jozi za swichi",
+    "Альтернативних розкладок (на групу)": "Mipangilio mbadala kwa kila kikundi",
+    "Альтернативи: аркушів не більше ніж +%": "Njia mbadala: karatasi za ziada za juu kabisa, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Njia mbadala za hesabu: kikomo cha muda kwa kila kikundi, sek",
+    "«Що заважає»: ліміт на одну перевірку, с": "“Nini kinazuia hili?”: kikomo cha muda kwa kila ukaguzi, sek",
+    "Пул розкладок і головна модель вибору": "Hazina ya mipangilio na modeli kuu ya uteuzi",
+    "Аналіз «Що заважає»": "Uchambuzi wa “Nini kinazuia hili?”",
+    "Ядер процесора: ": "Kori za CPU: ",
+    "Різні кольори в одному потоці — заборонено.": "Rangi tofauti za foili katika njia moja haziruhusiwi.",
+    "Від 1 до 7": "Kuanzia 1 hadi 7",
+    "Введіть числа секунд": "Weka thamani za muda kwa sekunde",
+    "Наприклад": "Kwa mfano",
+    "0 = без обмеження": "0 = bila kikomo",
+    "«Варіанти розрахунку»:": "“Njia mbadala za hesabu”:",
+    "Варіанти: пошук мінімального N / допуску": "Njia mbadala: kutafuta N ya chini kabisa / ustahimilivu",
+    "с": "sek",
+    "наприклад 15 або 0,5": "kwa mfano 15 au 0.5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Haipatikani: “Mipangilio mbadala” imewekwa kuwa 0",
+    "Тьмяне": "Haipatikani",
+    "Потік = стовпець": "Njia ni safu wima",
+    "Виберіть рядок.": "Chagua safu mlalo.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Chagua faili mbili hasa (Ctrl+bofya).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Kagua data ya ingizo. Tazama kumbukumbu na ripoti kwa maelezo.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF bado haijaundwa. Fanya hesabu kwanza.",
+    "Не вдалося записати user_settings.json": "Imeshindwa kuhifadhi user_settings.json",
+    "Файл не знайдено: ": "Faili haikupatikana: ",
+    "Вибір файла": "Chagua faili",
+    "Файл результату": "Kitabu cha kazi cha matokeo",
+    "Виберіть ДВА файли результату": "Chagua vitabu viwili vya kazi vya matokeo",
+    "Шаблон вхідного файлу": "Kiolezo cha ingizo",
+    "PDF схем": "PDF ya michoro",
+    "Обробку зупинено": "Uchakataji umesimamishwa",
+    "Мої налаштування": "Mipangilio yangu",
+    "Зберегти settings.json": "Hifadhi settings.json",
+    "Перевірка вхідного файла": "Ukaguzi wa kitabu cha kazi cha ingizo",
+    "Калькулятор прочитав": "Kikokotoo kilisoma",
+    "Відновлено налаштування за замовчуванням.": "Mipangilio chaguomsingi imerejeshwa.",
+    "Зупинка розрахунку…": "Inasimamisha hesabu…",
+    "Результат: ": "Matokeo: ",
+    "Метод: ": "Njia: ",
+    "Порівняння: ": "Ulinganisho: ",
+    "Виберіть папку результату.": "Chagua folda ya matokeo.",
+    "Застосуйте параметри варіанта": "Tumia mipangilio ya njia mbadala",
+    "Файл: ": "Faili: ",
+    "Порівняти результати": "Linganisha matokeo",
+    "Правила останнього запуску": "Kanuni za utekelezaji wa mwisho",
+    "Розрахунок триває": "Hesabu inaendelea",
+    "Створено два файли:\n": "Faili mbili zimeundwa:\n",
+    "\nПапка: ": "\nFolda: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row lazima iwe nambari kamili isiyopungua 1",
+    "Не заповнено: ": "Thamani zinazohitajika hazipo: ",
+    "Введіть число": "Weka nambari",
+    "неможливе за поточних параметрів — ": "haiwezekani kwa mipangilio ya sasa — ",
+    "вибрано: ": "imechaguliwa: ",
+    " (не діє: «Деталі на склад» = Ні)": " (haitumiki: “Sehemu za akiba” = Hapana)",
+    "до ~": "hadi ~",
+    " на кожну групу деталей + доуточнення ": " kwa kila kikundi cha sehemu + uboreshaji ",
+    "; варіанти — до ~": "; njia mbadala — hadi ~",
+    " на групу у сценарії": " kwa kila kikundi katika kila tukio",
+    "Типів аркушів: ": "Aina za mpangilio: ",
+    " (нижня межа ": " (kikomo cha chini ",
+    "; мінімум доведено: ": "; kiwango cha chini kilichothibitishwa: ",
+    ") · чистих аркушів: ": ") · karatasi halisi: ",
+    " · порушень: ": " · ukiukaji: ",
+    " типів, ": " mipangilio, ",
+    "Час: ": "Nyakati: ",
+    " — ": " — ",
+    " с (": " sek (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · miito ya CP-SAT: ",
+    ", ліміт вичерпано: ": ", kikomo cha muda kimefikiwa: ",
+    "Відтворюваний результат (детермінований режим)": "Matokeo yanayoweza kurudiwa (hali ya kuamua mapema)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Usitume kuchapishwa — tazama ukurasa wa “Ukaguzi wa ndani”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Pakua na usakinishe sasisho sasa? Programu itaanza upya; mipangilio, violezo, data ya ingizo/matokeo na kumbukumbu zitahifadhiwa.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Subiri hesabu ikamilike kabla ya kusakinisha sasisho.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Usakinishaji unapatikana tu katika toleo la EXE linalobebeka la Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Imeshindwa kubaini faili ya EXE ya programu itakayoanzishwa upya.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Unahitaji kufungua upya kifurushi chote cha programu.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Rejesha 100% (Ctrl + 0). Tumia Ctrl + gurudumu la kipanya kukuza.\nKipimo na mandhari huhifadhiwa wakati “Kumbuka mipangilio yangu” imewashwa.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Husimamisha hesabu katika hatua yoyote. Faili zilizoandikwa kwa sehemu katika utekelezaji huu huondolewa.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Idadi ya mipangilio, ukiukaji na njia mbadala bora zitaonekana hapa baada ya hesabu.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Ukaguzi wa haraka bila kufanya hesabu: majina yanayojirudia, idadi tupu, vanishi au foili zinazotiliwa shaka, na rangi nyingi mno.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Chagua safu mlalo kutoka ukurasa wa “Njia mbadala za hesabu” ili kunakili mipangilio yake kwenye kichupo cha Vigezo.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Chagua faili mbili za PrintPlan_*.xlsx kulinganisha aina za mpangilio, idadi na uwekaji wa sehemu.",
+    "Різні елементи фольги, крім деталей без фольги": "Vipengele tofauti vya foili; hakuna sehemu zisizo na foili",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Idadi ya juu ya wino kwa kila karatasi (bila vanishi ya maji; juu kabisa 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Changanya sehemu za mbele-na-nyuma na sehemu za mbele tu",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Changanya sehemu zenye na zisizo na vanishi ya maji katika mzunguko wa pili",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Vanishi ya maji ya mzunguko wa pili. Imekatazwa (chaguomsingi): kila sehemu kwenye karatasi lazima itumie vanishi ileile ya mzunguko wa pili au isitumie yoyote. Inaruhusiwa: baadhi tu ya sehemu zinaweza kuhitaji mzunguko wa pili, lakini vanishi mbili tofauti za mzunguko wa pili bado haziendani.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Katika Colors, safu zote mbili za vanishi ya maji na Lacquer_UF, maandishi baada ya “+” yanaeleza upande wa nyuma. Inaruhusiwa kwa chaguomsingi: sehemu zilizochapishwa upande wa nyuma zinaweza kushiriki karatasi na sehemu za mbele tu.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Changanya sehemu zenye na zisizo na ugongaji wa foili moto kwenye karatasi moja",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Malighafi tofauti za foili (fedha + dhahabu) kwenye karatasi moja",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Vipengele vya foili (kalibu) katika njia moja (safu wima)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Idadi ya juu ya aina za mpangilio kwa kila sehemu (0 = bila kikomo)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Wafanyakazi wa CP-SAT (wamefungwa katika hali ya kuamua mapema)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Hesabu kuu: kikomo cha muda kwa kila kikundi cha sehemu, sek",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Mshauri “Ondoa aina ya mpangilio”: kikomo cha muda kwa kila chaguo, sek",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Njia mbadala: boresha idadi ya karatasi baada ya kupunguza aina za mpangilio, sek",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Gharama ya aina ya mpangilio”: kikomo cha muda kwa kila idadi ya mipangilio, sek",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Boresha aina 2–3 za mpangilio: kikomo cha muda kwa kila kikundi, sek (0 = imezimwa)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Kompyuta dhaifu (hadi kori 4, RAM ya GB 8): mipaka mifupi zaidi na wafanyakazi 4. Njia mbadala bado zinaendeshwa sambamba. Hazina ya mipangilio na uboreshaji vimewashwa, kwa hivyo idadi ya aina za mpangilio kwa kawaida ni ileile kama katika hali ya Wastani; idadi ya karatasi inaweza kuwa juu kidogo.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Kompyuta ya kawaida ya ofisi (kori 4–8): mipangilio iliyosawazishwa. Chaguomsingi.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Kompyuta yenye nguvu (kori 8+, GB 16+): mipaka mirefu zaidi, wafanyakazi 16, uboreshaji zaidi, njia mbadala 3 na jozi nyingi zaidi za swichi kwa matokeo bora na chaguo zaidi; hesabu huchukua muda mrefu mara kadhaa.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Weka mipaka na idadi zote kwa mkono (sehemu zilizo hapa chini zinakuwa za kuhaririwa).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Mipangilio ya awali Nyepesi / Wastani / Nzito huweka mipaka ya muda, wafanyakazi wa CP-SAT, njia mbadala na jozi za swichi (sehemu zilizo hapa chini ni za kusoma tu). Katika hali ya Mwongozo, hariri sehemu zilizo hapa chini.\nHali haitegemei idadi ya kori za CPU, kwa hivyo hali ileile hutoa matokeo yaleyale kwenye kompyuta yoyote; kompyuta polepole huchukua muda zaidi. Pendekezo linalotegemea kori linaonyeshwa upande wa kulia.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Mipaka ya muda kwa vitatuzi kamili. Kikomo cha juu zaidi kinaweza kuboresha matokeo (karatasi chache za kutoa),\nlakini huchukua muda zaidi. Idadi ya aina za mpangilio kwa kawaida huthibitishwa ndani ya sekunde chache.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Sehemu za akiba (weka alama kwenye sehemu kutoka kitabu cha kazi cha ingizo):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Chagua sehemu za akiba zinazoweza kuchapishwa zaidi ya idadi iliyoagizwa bila kikomo cha ustahimilivu wa ziada (ziada huenda akibani). Inatumika wakati “Sehemu za akiba” ni Ndiyo.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Hutafuta N ya chini kabisa na ustahimilivu wa chini kabisa wa ziada/upungufu unaoondoa ukiukaji au aina moja ya mpangilio.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Katika kitabu cha kazi cha ingizo, “+” katika Colors / vanishi ya maji mzunguko wa 1 / vanishi ya maji mzunguko wa 2 / Lacquer_UF hutenganisha mbele (kabla ya “+”) na nyuma (baada ya “+”).\nMipaka ya wino, CMYK/Pantone, kila mzunguko wa vanishi ya maji na vanishi ya UV hukaguliwa kando kwa kila upande.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Ndiyo (chaguomsingi): ingizo na mipangilio ileile hutoa matokeo yaleyale kwenye kompyuta yoyote, kwa idadi isiyobadilika ya wafanyakazi wa CP-SAT na mipaka ya muda ya kuamua mapema. Hapana: haraka zaidi kwenye kompyuta zenye kori nyingi, lakini matokeo yanaweza kutofautiana kidogo kati ya utekelezaji.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Chaguomsingi: Hapana (v3.6.3). Matokeo yanategemea tu kitabu cha kazi cha ingizo na mipangilio. Ndiyo: mipangilio bora huhifadhiwa katika folda ya akiba karibu na programu na hutumika kama mahali pa kuanzia kwa hesabu inayofuata ya agizo lilelile (hata baada ya mipangilio kubadilika, ikiwa mpangilio bado ni halali).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Ndiyo: mipangilio yote iliyopatikana na heuristiki, modeli kamili, akiba, utekelezaji wa sehemu moja moja na jozi hukusanywa katika hazina; modeli tofauti huchagua mchanganyiko bora wa aina za mpangilio na idadi.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Ndiyo: huongeza ukurasa wa “Vikwazo” unaoonyesha ni sehemu au kanuni gani inayozuia kuondolewa kwa aina ya mpangilio.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Kuanzia 1 hadi 7. Karatasi haiwezi kuwa na zaidi ya wino 7 (vanishi ya maji ina sehemu yake tofauti).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Weka asilimia kila wakati: 15 au 15% inamaanisha 15%; 0.5 inamaanisha 0.5%. Hadi 999,999,999% (kwa vitendo bila kikomo).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Weka asilimia kila wakati. 0 hukataza upungufu; 100 au zaidi huruhusu kuchapisha hadi nakala 1 (sehemu haiwezi kuwa na idadi sifuri).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Ustahimilivu unatumika kwa sehemu zisizozidi N (programu huchagua zipi); sehemu nyingine zote huchapishwa kwa idadi kamili iliyoagizwa.\nTazama kurasa za “Akiba ya aina”, “Kuzuia vikundi” na “Gharama ya aina” kwa mapendekezo.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Hupanga sehemu kwenye karatasi. Kitabu cha kazi cha ingizo hakibadilishwi; matokeo huhifadhiwa kwenye faili tofauti.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Ndiyo: sehemu za akiba zilizochaguliwa zinaweza kuchapishwa zaidi ya idadi iliyoagizwa bila kikomo cha ustahimilivu wa ziada; ziada huenda akibani na haihesabiwi katika N.\nHapana (chaguomsingi): ustahimilivu wa kawaida unatumika kwa sehemu nyingine zote.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Hapana (chaguomsingi): safu ya “Nafasi za kalibu ya foili” hupunguza idadi ya nafasi ambazo sehemu inaweza kuchukua kwenye karatasi hadi idadi ya kalibu.\nNdiyo huondoa kikomo hiki na kuruhusu kununua kalibu za ziada; idadi ya kununua inaonekana katika safu ya “Kalibu za foili za kununua” kwenye ukurasa wa “Muhtasari wa sehemu”.\nSafu hii inatumika tu kwa sehemu zenye foili (safu ya “Rangi ya foili” au safu ya zamani ya Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Njia mbadala inaweza kutumia hadi asilimia hii ya karatasi zaidi (pamoja na maandalizi ya mashine) kuliko matokeo kuu.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Katika kitabu cha kazi cha ingizo, “+” katika Colors, safu za vanishi ya maji za mzunguko wa kwanza na wa pili, na Lacquer_UF hutenganisha mbele (kabla ya “+”) na nyuma (baada ya “+”).\nKila mzunguko wa vanishi ya maji, kikomo cha wino, CMYK/Pantone na vanishi ya UV hukaguliwa kando kwa kila upande.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Imewashwa: mipangilio yako, mipaka ya muda, kipimo na mandhari huhifadhiwa katika user_settings.json na huwa na kipaumbele juu ya chaguomsingi (settings.json) wakati ujao.\nImezimwa: programu huanza kila mara kwa mipangilio chaguomsingi.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Hurejesha sehemu zote kwenye thamani zake chaguomsingi (settings.json). Uthibitisho unahitajika.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Hufuta mipangilio iliyohifadhiwa kutoka folda ya akiba. Hesabu inayofuata huanza upya kabisa.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Huunda kiolezo cha kitabu cha kazi cha ingizo chenye mifano ya thamani halali katika kila safu, pamoja na mwongozo wa masharti (.md), katika folda iliyochaguliwa. Faili hizi zinaweza kupewa AI ili kubadilisha lahajedwali za wasimamizi kuwa muundo wa kikokotoo.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Hufungua folda ya programu na kuchagua faili ya mipangilio (user_settings.json au settings.json) ili uweze kuishiriki na mtumiaji mwingine kulinganisha matokeo.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Safu ya “Rangi ya foili” (au safu ya zamani ya Foil). Kiwango cha KARATASI: Inaruhusiwa huruhusu sehemu zenye na zisizo na foili kushiriki karatasi; Imekatazwa inahitaji karatasi iwe na sehemu zenye foili pekee au sehemu zisizo na foili pekee.\nIkiwa sehemu zisizo na foili zinaweza kushiriki njia hudhibitiwa na “Vipengele vya foili katika njia moja”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Malighafi ya foili hutoka safu ya “Rangi ya foili” na husanifishwa kwa kamusi ya malighafi (kwa mfano Fedha). Njia moja hutumia malighafi moja kila wakati.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Njia ni safu wima kando ya upande mrefu wa karatasi. Rangi tofauti za foili haziwezi kamwe kushiriki njia.\n“Kipengele kimoja cha foili kwa kila njia” huruhusu kipengele kilekile tu.\n“Kipengele kimoja cha foili na sehemu zisizo na foili” huruhusu kipengele kimoja na sehemu zisizo na foili.\n“Vipengele tofauti vya foili; hakuna sehemu zisizo na foili” huruhusu vipengele tofauti lakini si sehemu zisizo na foili.\n“Vipengele tofauti vya foili na sehemu zisizo na foili” (chaguomsingi) huruhusu vyote pamoja.\nKama kalibu hazitoshi kujaza njia (hali ya kwanza na ya tatu), nunua kalibu zaidi au ruhusu karatasi ya sehemu.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Huruhusu sehemu zinazotumia wino za CMYK pekee kushiriki karatasi na sehemu za Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Safu ya Lacquer_UF. Vanishi mbili tofauti za UV haziwezi kamwe kutumika kwenye karatasi moja.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Safu ya Embossing. Sawa: sehemu zote hutumia kalibu ileile au hakuna anayetumia. Kipengele kimoja bila embossing: kalibu moja inaweza kuunganishwa na sehemu zisizo na embossing. Mchanganyiko wowote (chaguomsingi): kalibu tofauti na sehemu zisizo na embossing zinaweza kushiriki karatasi.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Safu ya Debossing. Sawa (chaguomsingi): sehemu zote hutumia thamani ileile ya debossing au hakuna anayetumia. Hali iliyochanganywa huruhusu thamani moja ya debossing pamoja na sehemu zisizo na debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Viwango vya maandalizi ya mashine kutoka kitabu cha kazi cha viwango: asilimia ya idadi ya mpangilio, kulingana na hatua ya idadi na idadi ya rangi.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Ustahimilivu wa ziada/upungufu unatumika kwa sehemu zisizozidi idadi hii katika agizo. Sehemu nyingine zote huchapishwa kwa idadi kamili iliyoagizwa. Programu huchagua ni sehemu zipi zipate ustahimilivu.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Idadi ya juu ya aina tofauti za mpangilio (T1, T2, …) ambazo sehemu ileile inaweza kuonekana. 1 inamaanisha kila sehemu huonekana katika aina moja ya mpangilio; 0 inamaanisha bila kikomo; chaguomsingi ni 2. Kizuizi hiki kinatumika kwa heuristiki, modeli kamili, njia mbadala na ukaguzi wa ndani (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Kwa karatasi ya MABAKI tu: tumia wakati sehemu haiwezi kujaza karatasi peke yake (kwa mfano kwa sababu ina kalibu mbili tu za foili) na karatasi kamili ingehitaji aina ya ziada ya mpangilio au ingekiuka ustahimilivu.\nNdiyo huruhusu aina moja ya mpangilio wa sehemu kwa kila kikundi cha sehemu zinazoendana; nafasi tupu hupunguzwa (huonyeshwa kama “○ nafasi tupu” kwenye mchoro).\nHapana (chaguomsingi): sehemu zinazoendana hujaza nafasi zilizobaki kwa kanuni za ustahimilivu (sehemu N zenye ustahimilivu na “Sehemu za akiba”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "“Karatasi ya mabaki ya sehemu” inatumika tu kwa sehemu iliyobaki ambayo haiwezi kujaza karatasi peke yake (tazama kidokezo cha sehemu).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "“Idadi ya juu ya aina za mpangilio kwa kila sehemu” hupunguza ni aina ngapi tofauti za mpangilio zinazoweza kuwa na sehemu ileile (0 inamaanisha bila kikomo).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Simamisha hesabu? Matokeo ya utekelezaji huu hayatahifadhiwa.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Matokeo haya hayana njia mbadala (hesabu ilifanywa bila njia mbadala).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Chagua mahali pa kuhifadhi kiolezo cha ingizo na mwongozo wa masharti",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Sehemu za akiba” ni Ndiyo, lakini hakuna sehemu zilizochaguliwa (tazama kichupo cha “Idadi, ustahimilivu, maandalizi ya mashine”).",
+    "Мої налаштування збережено (user_settings.json).": "Mipangilio yangu imehifadhiwa (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "“Kumbuka mipangilio yangu” imezimwa; chaguomsingi zitatumika wakati ujao.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Kurejesha vigezo vyote, mipaka ya muda na muundo wa data kwenye thamani chaguomsingi?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Chagua kitabu cha kazi cha Excel kilichopo (si faili ya muda ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Mipangilio imetumika kwenye kichupo cha Vigezo.\nEndesha “Tengeneza mpango wa uchapishaji” ili kutoa matokeo kamili kwa mipangilio hii.",
+    "Правила для вибраного файла і поточних параметрів": "Kanuni za kitabu cha kazi kilichochaguliwa na mipangilio ya sasa",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Hesabu bado inaendelea. Ighairi na kufunga programu?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Mipangilio ya sasa inatofautiana na chaguomsingi (settings.json).\n\nIihifadhi katika user_settings.json na kuonyesha faili hiyo? “Kumbuka mipangilio yangu” itawashwa.\nHapana — onyesha settings.json chaguomsingi (HAIENDANI na mipangilio ya sasa).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nPa AI faili zote mbili: kiolezo kinaonyesha muundo, na mwongozo unaeleza kanuni.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json haikupatikana; mipangilio chaguomsingi ilitumika. Ihifadhi kwa kitufe cha “Hifadhi settings.json”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: kichwa cha safu kimeachwa tupu kwa ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: safu mbili zina kichwa kilekile",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: jina la ukurasa wa sehemu (sheets → parts) haliwezi kuwa tupu",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "vipimo vya muda wa kuamua mapema (≈ sekunde kwenye kompyuta ya kori 8; zaidi kwenye kompyuta polepole)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Njia mbadala bora zisizo na ukiukaji (tazama ukurasa wa “Njia mbadala za hesabu”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Ili kutumia mipangilio ya njia mbadala, tumia “Tumia mbadala…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Hakuna njia mbadala zisizo na ukiukaji zilizo bora kuliko matokeo kuu zilizopatikana.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " miito ya kitatuzi ilisimamishwa na kikomo cha muda halisi badala ya kikomo cha kuamua mapema; sehemu hii ya matokeo inaweza kutofautiana kwenye kompyuta nyingine (tazama ukurasa wa “Muda wa kila hatua”). Kwa CP-SAT, weka settings.json → solver → det_wall_cap_sec = 0; kwa mbadala wa PuLP/HiGHS/CBC (bila CP-SAT), ongeza kikomo cha muda cha mshauri.",
+    "так": "ndiyo",
+    "ні": "hapana",
+    "наприклад 3": "kwa mfano 3",
+    "Застосувати варіант": "Tumia njia mbadala",
+    "введіть числа секунд": "weka sekunde kama nambari",
+    "Помилка автооновлення": "Hitilafu ya sasisho la kiotomatiki",
+    "очікувався JSON-об’єкт": "kitu cha JSON kilitarajiwa",
+    "Не вдалося запустити установник:\n\n": "Imeshindwa kuanzisha kisakinishi:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Imeshindwa kuandaa sasisho:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Imeshindwa kuandaa kisakinishi:\n\n",
+    "Не знайдено компонент установлення:\n": "Sehemu ya usakinishaji haikupatikana:\n",
+    "Результат не пройшов самоперевірку: ": "Matokeo hayakufaulu ukaguzi wa ndani: ",
+    "Не вдалося прибрати тимчасовий updater": "Imeshindwa kuondoa kisasishi cha muda",
+    "Не вдалося записати журнал автооновлення": "Imeshindwa kuandika kumbukumbu ya sasisho",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Imeshindwa kukagua folda ya masasisho ya mtandao:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nUsitume kuchapishwa — tazama ukurasa wa “Ukaguzi wa ndani”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nMipangilio yako iliyohifadhiwa itabadilishwa na mipangilio chaguomsingi.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Jozi za swichi zilizobadilisha matokeo zaidi; 0 = usihesabu.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = kiotomatiki: hadi michakato 4, mmoja kwa kila kori 2 za CPU; 1 = kwa mfuatano.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Wafanyakazi wa CP-SAT. Katika hali ya kuamua mapema, nambari hii (si kori za kompyuta) ndiyo huamua matokeo.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (kwa mtumiaji mwingine: iweke karibu na programu — ina kipaumbele juu ya settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Mipangilio mingine mingapi yenye idadi sawa ya aina za mpangilio ionyeshwe (ukurasa wa “Mipangilio mbadala”); 0 = usitafute.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Kwa ulinganisho na kompyuta nyingine: “Akiba ya kitatuzi” = Ndiyo — mwanzo wa hesabu unategemea utekelezaji wa awali kwenye kompyuta hii. Kwa matokeo yanayofanana kwenye kompyuta zote mbili weka “Akiba ya kitatuzi” = Hapana (kichupo cha “Kitatuzi na muda”) kisha hesabu tena.",
+    "Закуповувати додаткові кліше конгреву": "Ruhusu ununuzi wa kalibu za ziada za embossing",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Hapana (chaguo-msingi): safu “Nafasi za kalibu ya embossing” inapunguza nafasi za sehemu kwenye karatasi hadi idadi ya kalibu za embossing.\nNdiyo huondoa kikomo hiki na kuruhusu kununua kalibu; idadi ya kununua inaonekana kwenye safu “Kalibu za embossing za kununua” katika karatasi “Muhtasari wa sehemu”.\nSafu hii inatumika tu kwa sehemu zenye embossing (Embossing).",
+    "Результат не пройшов самоперевірку:": "Matokeo hayakufaulu ukaguzi wa ndani: :",
+    "Результат не пройшов самоперевірку": "Matokeo hayakufaulu ukaguzi wa ndani: ",
+    "Наприклад 15 або 0,5": "kwa mfano 15 au 0.5",
+    " чистих аркушів": " karatasi halisi",
+    "Увага: ": "onyo: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Ukaguzi wa ndani",
+    "Деталей": "Sehemu",
+    "Деталь": "Sehemu",
+    "Лак ВД 1-ий прогін": "Vanishi ya maji, mzunguko wa 1",
+    "Лак ВД 2-ий прогін": "Vanishi ya maji, mzunguko wa 2",
+    "№": "Na.",
+    "Замовлено, шт": "Iliyoagizwa, vipande",
+    "Надруковано, шт": "Iliyochapishwa, vipande",
+    "Статус": "Hali",
+    "Деталі на аркуші (№ назва:позицій)": "Sehemu kwenye karatasi (na. jina:nafasi)",
+    "Чистих аркушів": "Karatasi halisi",
+    "Так": "Ndiyo",
+    "Ні": "Hapana",
+    "Дозволено": "Inaruhusiwa",
+    "Заборонено": "Imekatazwa",
+    "Ф:": "Foili:",
+    "К:": "Emb.:",
+    "Деб:": "Deb.:",
+    "ВД 1:": "VM 1:",
+    "ВД 2:": "VM 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Mpangilio",
+    "Тип": "Mpangilio",
+    "УФ-лак": "Vanishi ya UV",
+    "порожня позиція": "nafasi tupu",
+    "без фольги": "bila foili",
+    "без фарб": "bila wino",
+    "чистих аркушів": "karatasi halisi",
+    "порожніх позицій": "nafasi tupu",
+    "фарб": "wino",
+    "Сценарій": "Hali dhahania",
+    "Типів аркушів": "Mipangilio",
+    "Оцінка": "Alama",
+    "Рівень": "Kiwango",
+    "Рядок": "Safu mlalo",
+    "Повідомлення": "Ujumbe",
+    "Деталі на склад (перелік)": "Sehemu za akiba (orodha)",
+    "Кеш розв’язків": "Akiba ya kitatuzi",
+    "Є порушення": "Kuna ukiukaji",
+    "ПОМИЛКА": "HITILAFU",
+    "Помилка": "Hitilafu",
+    "немає": "hakuna",
+    "Проблем не виявлено": "Hakuna matatizo yaliyopatikana",
+    "Не знайдено": "Haikupatikana",
+    "НЕПОВНИЙ": "HAIJAKAMILIKA",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Mipangilio ya karatasi: nafasi za sehemu hubaki zisizobadilika katika uchapishaji wote. # = nambari ya sehemu (tazama maelezo ya alama upande wa kulia).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Foili: — ugongaji wa foili moto (kujaza — rangi ya foili, ufunguo katika kichwa cha kila karatasi na katika maelezo ya alama; nyeupe — hakuna foili, zambarau — rangi haijatambuliwa). Emb.: — embossing (kalibu). VM 1: / VM 2: — vanishi za maji za mzunguko wa kwanza / wa pili upande wa mbele. UV: — vanishi ya UV ya mbele. Mpaka wa buluu: mnene thabiti — UV ya mbele, yenye vistari — UV ya nyuma pekee, maradufu — UV pande zote mbili. CMYK: — rangi za msingi za sehemu (herufi inayokosekana — hakuna rangi hiyo). P: — Pantone. Nyuma: — rangi za nyuma; Nyuma VM 1: / Nyuma VM 2: / Nyuma UV: — vanishi za nyuma. Vanishi za pande zote mbili pia zinaonyeshwa katika kichwa cha karatasi.",
+    "Версія програми": "Toleo la programu",
+    "Кількість типів аркушів": "Idadi ya aina za mpangilio",
+    "Метод розрахунку": "Njia ya hesabu",
+    "Розв’язувачі (доступні)": "Vitatuzi vinavyopatikana",
+    "Розв’язувачі (недоступні)": "Vitatuzi visivyopatikana",
+    "Ядер процесора": "Kori za CPU",
+    "Відтворюваний результат (детермінований режим)": "Matokeo yanayoweza kurudiwa (hali ya kuamua mapema)",
+    "Потоків CP-SAT": "Wafanyakazi wa CP-SAT",
+    "Груп зі стартом із кешу": "Vikundi vilivyoanzishwa kutoka akiba",
+    "Версії розв’язувачів": "Matoleo ya vitatuzi",
+    "Звірка з іншим ПК": "Ulinganisho kati ya kompyuta",
+    "Розкладок у пулі (усі групи)": "Mipangilio katika hazina (vikundi vyote)",
+    "Груп сумісних деталей": "Vikundi vya sehemu zinazoendana",
+    "Нижня межа кількості типів (гарантована)": "Kikomo cha chini kilichohakikishwa cha aina za mpangilio",
+    "Розрив до нижньої межі, типів": "Pengo hadi kikomo cha chini, mipangilio",
+    "Мінімум типів доведено глобально": "Idadi ya chini kabisa ya jumla ya mipangilio imethibitishwa",
+    "Типів у евристиці": "Idadi ya mipangilio ya heuristiki",
+    "Кількість порушень": "Idadi ya ukiukaji",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Sehemu zenye idadi iliyochapishwa tofauti na agizo (ndani ya ustahimilivu)",
+    "Дозволено таких деталей (N)": "Idadi ya juu ya sehemu zinazoruhusiwa kutofautiana (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Idadi ya juu ya mipangilio kwa sehemu moja (halisi)",
+    "Деталей з надлишком на склад": "Sehemu zenye ziada iliyotumwa akibani",
+    "Надлишок на склад, шт": "Ziada kwenda akibani, vipande",
+    "Неповних типів аркушів (порожні позиції)": "Mipangilio ya sehemu (nafasi tupu)",
+    "Порожніх позицій усього": "Jumla ya nafasi tupu",
+    "Докупити кліше фольги усього, шт": "Kalibu za foili za kununua, jumla",
+    "Надтираж усього, шт": "Ziada ya jumla, vipande",
+    "Недодрук усього, шт": "Upungufu wa jumla, vipande",
+    "Перепідбір тиражів після злиття": "Kupanga upya idadi baada ya kuunganisha",
+    "Оброблено деталей": "Sehemu zilizochakatwa",
+    "Контрольна сума вхідного файла (SHA-256)": "Checksum ya kitabu cha kazi cha ingizo (SHA-256)",
+    "Час розрахунку, с": "Muda wa hesabu, sek",
+    "Орієнтація": "Mwelekeo",
+    "Code:позицій": "Msimbo:nafasi",
+    "New Item number:позицій": "Kipengee kipya:nafasi",
+    "К-сть фарб": "Idadi ya wino",
+    "Лаки": "Vanishi",
+    "Лак ВД 1-ий прогін: деталі": "Vanishi ya maji, mzunguko wa 1: sehemu",
+    "Лак ВД 2-ий прогін: деталі": "Vanishi ya maji, mzunguko wa 2: sehemu",
+    "УФ-лак: позицій": "Vanishi ya UV: nafasi",
+    "УФ-лак: типи": "Vanishi ya UV: aina",
+    "УФ-лак: деталі": "Vanishi ya UV: sehemu",
+    "Фольга: позицій": "Foili: nafasi",
+    "Фольга: матеріали": "Foili: malighafi",
+    "Фольга: типи": "Foili: aina",
+    "Фольга: деталі": "Foili: sehemu",
+    "Потоків з фольгою": "Njia za foili",
+    "Конгрев: позицій": "Embossing: nafasi",
+    "Конгрев: типи": "Embossing: aina",
+    "Конгрев: деталі": "Embossing: sehemu",
+    "Зі зворотом: позицій": "Upande wa nyuma: nafasi",
+    "Зворот: деталі": "Upande wa nyuma: sehemu",
+    "Debossing: позицій": "Debossing: nafasi",
+    "Debossing: деталі": "Debossing: sehemu",
+    "Мінімум за допуском, шт": "Kiwango cha chini ndani ya ustahimilivu, vipande",
+    "Максимум за допуском, шт": "Kiwango cha juu ndani ya ustahimilivu, vipande",
+    "Відхилення, шт": "Tofauti, vipande",
+    "Відхилення, %": "Tofauti, %",
+    "Допуск деталі, %": "Ustahimilivu wa sehemu, %",
+    "Типів аркушів з деталлю": "Mipangilio yenye sehemu",
+    "На типах аркушів": "Katika mipangilio",
+    "Кліше фольги (вхід)": "Kalibu za foili (ingizo)",
+    "Макс. позицій на одному типі": "Nafasi za juu katika mpangilio mmoja",
+    "Докупити кліше": "Kalibu za kununua",
+    "Група": "Kikundi",
+    "Тираж, шт": "Idadi, vipande",
+    "Деталі (№)": "Sehemu (na.)",
+    "Типів (евристика)": "Mipangilio (heuristiki)",
+    "Типів (результат)": "Mipangilio (matokeo)",
+    "Нижня межа (гарантована)": "Kikomo cha chini (kilichohakikishwa)",
+    "Мінімум групи (точна модель)": "Kiwango cha chini cha kikundi (modeli kamili)",
+    "Мінімум доведено": "Kiwango cha chini kilichothibitishwa",
+    "Резерв до нижньої межі, типів": "Akiba juu ya kikomo cha chini, mipangilio",
+    "Що визначає нижню межу": "Maelezo ya kikomo cha chini",
+    "Розкладок у пулі": "Mipangilio katika hazina",
+    "Стан розрахунку": "Hali ya hesabu",
+    "Що прибере тип (порадник)": "Kinachoweza kuondoa mpangilio (mshauri)",
+    "Фаза B CP-SAT: ціль": "CP-SAT Awamu B: lengo",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT Awamu B: kikomo cha chini",
+    "Фаза B CP-SAT: розрив": "CP-SAT Awamu B: pengo",
+    "Група A": "Kikundi A",
+    "Група B": "Kikundi B",
+    "Деталі A": "Sehemu A",
+    "Деталі B": "Sehemu B",
+    "Пар деталей": "Jozi za sehemu",
+    "Що блокує (пар: правило)": "Kipengele cha kuzuia (jozi: kanuni)",
+    "Перемикачі, що можуть зняти блокування": "Mipangilio inayoweza kuondoa kizuizi",
+    "Висновок": "Hitimisho",
+    "Надтираж, шт": "Ziada, vipande",
+    "Різниця від основного, аркушів": "Tofauti na matokeo kuu, karatasi",
+    "Аркушів за кожен прибраний тип": "Karatasi kwa kila mpangilio ulioondolewa",
+    "Розподіл типів по групах": "Mipangilio kwa kila kikundi",
+    "Парето (серед знайдених)": "Pareto (kati ya zilizopatikana)",
+    "Статус (v3.3.0)": "Hali (v3.3.0)",
+    "Альтернатива": "Njia mbadala",
+    "Порівняно з основним": "Ikilinganishwa na matokeo kuu",
+    "Типів у групі": "Mipangilio katika kikundi",
+    "Деталь / правило": "Sehemu / kanuni",
+    "Без ліміту допуску вгору (на склад)": "Hakuna kikomo cha ustahimilivu wa ziada (akiba)",
+    "Без цієї деталі": "Bila sehemu hii",
+    "Причина / що змінити": "Sababu / badiliko lililopendekezwa",
+    "Показник": "Kipimo",
+    "Значення": "Thamani",
+    "Правило": "Kanuni",
+    "Опис": "Maelezo",
+    "Параметри запуску (внутрішні ключі)": "Vigezo vya utekelezaji (funguo za ndani)",
+    "Етап": "Hatua",
+    "Старт, с": "Mwanzo, sek",
+    "Тривалість, с": "Muda, sek",
+    "Час процесора, с": "Muda wa CPU, sek",
+    "Процесор / тривалість": "CPU / muda",
+    "Викликів CP-SAT": "Miito ya CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Miito ya PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Kikomo cha muda kimefikiwa",
+    "Оптимум доведено": "Ubora umethibitishwa",
+    "CP-SAT: детермінований час": "CP-SAT: muda wa kuamua mapema",
+    "CP-SAT: реальний час, с": "CP-SAT: muda halisi, sek",
+    "Секунд на одиницю детермінованого часу": "Sekunde kwa kila kipimo cha muda wa kuamua mapema",
+    "Спрацював запобіжник реального часу": "Kinga ya muda halisi imeanzishwa",
+    "Кількість": "Idadi",
+    "Примітка": "Dokezo",
+    "Змінено": "Imebadilishwa",
+    "Різниця від основного": "Tofauti na matokeo kuu",
+    "Що змінилось": "Nini kimebadilika",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Aina za mpangilio ↔ karatasi halisi (kijani = bora, Pareto)",
+    "Найкращі (Парето)": "Bora (Pareto)",
+    "Інші": "Nyingine",
+    "Типи аркушів ↔ чисті аркуші": "Aina za mpangilio ↔ karatasi halisi",
+    "Лист «Що заважає»": "Ukurasa wa “Vikwazo”",
+    "На склад": "Akiba",
+    "У допуску": "Ndani ya ustahimilivu",
+    "Недодрук понад допуск": "Upungufu zaidi ya ustahimilivu",
+    "Надтираж понад допуск": "Ziada zaidi ya ustahimilivu",
+    "Не розміщено (див. «Проблеми»)": "Haijawekwa (tazama “Matatizo”)",
+    "без обмеження": "bila kikomo",
+    "Немає норм приладки для ": "Hakuna viwango vya maandalizi ya mashine kwa ",
+    " фарб — взято групу ": " wino; kundi la ",
+    " (індивідуальний)": " (mmoja mmoja)",
+    " · на склад: угору без обмеження": " · akiba: ziada isiyo na kikomo",
+    " · НЕПОВНИЙ: порожніх позицій ": " · SEHEMU: nafasi tupu ",
+    ", потоки = стовпці ↓": ", ulishaji kando ya safu wima ↓",
+    ", потоки = ряди →": ", ulishaji kando ya safu mlalo →",
+    "позиції незмінні протягом тиражу": "nafasi hubaki zisizobadilika katika uchapishaji wote",
+    "Правило:": "Kanuni:",
+    "Закуповувати додаткові кліше конгреву": "Ruhusu ununuzi wa kalibu za ziada za embossing",
+    "Кліше конгреву (вхід)": "Kalibu za embossing (ingizo)",
+    "Докупити кліше конгреву": "Kalibu za embossing za kununua",
+    "Докупити кліше конгреву усього, шт": "Kalibu za embossing za kununua, jumla",
+    "Немає": "hakuna",
+    "потоки = стовпці ↓": "ulishaji kwa safu wima ↓",
+    "потоки = ряди →": "ulishaji kwa safu mlalo →",
+    "зворот": "nyuma",
+    "ВД 1-го прогону": "VM 1",
+    "ВД 2-го прогону": "VM 2",
+    "неповний": "SEHEMU",
+    "Зв:": "Nyuma:",
+    "Зв ВД 1:": "NYUMA VM 1:",
+    "Зв ВД 2:": "NYUMA VM 2:",
+    "Зв УФ:": "NYUMA UV:",
+    "Фарби": "Wino",
+    "Порожніх позицій": "nafasi tupu",
+    "Колонки вхідного файла": "Safu wima za ingizo",
+    "Метод": "Njia: ",
+    " фарб": " wino",
+    "зворот: ": "nyuma: ",
+    "лице: ": "mbele: ",
+    "Параметри:": "Vigezo:"
+  },
+  "template": {
+    "parts_sheet": "Sehemu",
+    "columns_sheet": "Mwongozo wa safu",
+    "rows_sheet": "Mwongozo wa mifano",
+    "parsed_sheet": "Mifano iliyotafsiriwa",
+    "rules_sheet": "Masharti"
+  },
+  "columns": {
+    "PartName": "Sehemu",
+    "SummaryPart": "Sehemu",
+    "RequiredQty": "Idadi inayohitajika",
+    "Colors": "Rangi za upande wa mbele",
+    "Lacquer_VD": "Vanishi ya maji, mzunguko wa 1",
+    "Lacquer_VD2": "Vanishi ya maji, mzunguko wa 2",
+    "Lacquer_UF": "Vanishi ya UV upande wa mbele",
+    "Foil": "Foili",
+    "Embossing": "Embossing",
+    "Debossing": "Debossing",
+    "FoilMax": "Nafasi za kalibu ya foili",
+    "Code": "Msimbo",
+    "NewItem": "Nambari mpya ya bidhaa",
+    "FoilColor": "Rangi ya foili",
+    "FoilElement": "Vipengele vya kugonga foili",
+    "PartTolPlusPct": "Ustahimilivu wa ziada wa sehemu, %",
+    "PartTolMinusPct": "Ustahimilivu wa upungufu wa sehemu, %",
+    "SummaryNo": "Na.",
+    "SummaryRequiredQty": "Iliyoagizwa, vipande",
+    "SummaryPrintedQty": "Iliyochapishwa, vipande",
+    "SummaryStatus": "Hali",
+    "TypeParts": "Sehemu kwenye karatasi (na. jina:nafasi)",
+    "TypeNetSheets": "Karatasi halisi",
+    "EmbossMax": "Nafasi za kalibu ya embossing"
+  },
+  "glossary": {
+    "part": "Sehemu",
+    "foil": "Foili",
+    "embossing": "Embossing",
+    "debossing": "Debossing",
+    "net_sheets": "Karatasi halisi",
+    "sheet": "Karatasi",
+    "sheet_type": "Aina ya karatasi",
+    "layout": "Mpangilio",
+    "position": "Nafasi",
+    "foil_material": "Malighafi ya foili",
+    "foil_die": "Kalibu ya foili",
+    "foil_lane": "Njia ya foili",
+    "aqueous_coating": "Vanishi ya maji",
+    "uv_coating": "Vanishi ya UV",
+    "back_side": "Upande wa nyuma",
+    "makeready": "Maandalizi ya mashine",
+    "stock_parts": "Sehemu za akiba",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Na.",
+      "Sehemu",
+      "Msimbo",
+      "Nambari mpya ya bidhaa",
+      "Nafasi",
+      "Foili (rangi)",
+      "Embossing / Debossing",
+      "Vanishi ya maji, mzunguko wa 1 (mbele)",
+      "Vanishi ya maji, mzunguko wa 2 (mbele)",
+      "Vanishi ya UV (mbele)",
+      "CMYK",
+      "Pantone",
+      "Nyuma: wino; VM 1; VM 2; UV"
+    ],
+    "aqueous": "Vanishi ya maji",
+    "uv": "Vanishi ya UV",
+    "title": "Michoro ya karatasi",
+    "empty": "nafasi tupu",
+    "note": "Foili: kugonga foili kwa joto; Emb.: embossing; Deb.: debossing; VM 1 / VM 2: vanishi za maji kwa kila mzunguko; UV: vanishi ya UV; NYUMA: upande wa nyuma; PMS: rangi za Pantone. Nafasi hazibadiliki katika uchapishaji wote.",
+    "unknown_colour": "rangi isiyotambulika",
+    "no_foil": "bila foili",
+    "back": "Nyuma",
+    "front": "Mbele",
+    "no_inks": "bila wino",
+    "flows_columns": "ulishaji kwa safu wima ↓",
+    "flows_rows": "ulishaji kwa safu mlalo →",
+    "net_sheets": "karatasi halisi",
+    "partial": "SEHEMU",
+    "empty_positions": "nafasi tupu",
+    "colors": "wino"
+  },
+  "template_text": {
+    "Деталь": "Sehemu",
+    "ВД лак 1-ий прогін": "Vanishi ya maji, mzunguko wa 1",
+    "ВД-лак 2-ий прогін": "Vanishi ya maji, mzunguko wa 2",
+    "УФ лице": "Vanishi ya UV upande wa mbele",
+    "Конгрев": "Embossing",
+    "№": "Na.",
+    "Рівень": "Kiwango",
+    "Рядок": "Safu mlalo",
+    "Повідомлення": "Ujumbe",
+    "Допуск + %": "Ustahimilivu wa ziada, %",
+    "Допуск − %": "Ustahimilivu wa upungufu, %",
+    "ПОМИЛКА": "HITILAFU",
+    "немає": "hakuna",
+    "Виберіть рядок.": "Chagua safu mlalo.",
+    "так": "ndiyo",
+    "ні": "hapana",
+    "Внутрішній ключ": "Ufunguo wa ndani",
+    "Заголовок у файлі": "Kichwa cha kitabu cha kazi",
+    "Обов’язкова": "Inahitajika",
+    "Рядок Excel": "Safu mlalo ya Excel",
+    "Що показує рядок": "Mfano huu unaonyesha nini",
+    "Повідомлення калькулятора": "Ujumbe wa kikokotoo",
+    "Тираж прочитано": "Idadi iliyosomwa",
+    "Фарби лице": "Wino za mbele",
+    "Фарби зворот": "Wino za nyuma",
+    "Лак ВД лице": "Vanishi ya maji ya mbele",
+    "Лак ВД зворот": "Vanishi ya maji ya nyuma",
+    "ВД лак 1-ий прогін лице": "Vanishi ya maji mzunguko wa 1, mbele",
+    "ВД лак 1-ий прогін зворот": "Vanishi ya maji mzunguko wa 1, nyuma",
+    "ВД-лак 2-ий прогін лице": "Vanishi ya maji mzunguko wa 2, mbele",
+    "ВД-лак 2-ий прогін зворот": "Vanishi ya maji mzunguko wa 2, nyuma",
+    "УФ зворот": "Vanishi ya UV ya nyuma",
+    "Колір фольги (у файлі)": "Rangi ya foili (kama ilivyowekwa)",
+    "Колір фольги (нормалізовано)": "Rangi ya foili (iliyosanifishwa)",
+    "Елементи тиснення фольгою": "Vipengele vya kugonga foili moto",
+    "Фольга: елемент-кліше (колір + візерунок)": "Kalibu ya foili (rangi + muundo)",
+    "Макс. позицій (кліше)": "Nafasi za juu (kalibu)",
+    "Колонка": "Safu",
+    "Що писати": "Cha kuweka",
+    "Що буде при порушенні": "Kinachotokea ikiwa ni batili",
+    "Колір": "Rangi",
+    "Ключові слова (початок слова; UA / EN)": "Maneno kuu (mwanzo wa neno; UK / EN)",
+    "Запис у клітинці": "Ingizo la seli",
+    "Як калькулятор прочитає": "Jinsi kikokotoo kinavyoisoma",
+    "Як писати правильно": "Muundo sahihi",
+    "Шаблон вхідного файлу Print Plan Solver ": "Kiolezo cha ingizo cha Print Plan Solver ",
+    " — опис умов формування": " — mwongozo wa muundo na uchakataji",
+    "1. Завдання (для ШІ-конвертера)": "1. Kazi kwa kibadilishaji cha AI",
+    "2. Як сформовано цей шаблон": "2. Jinsi kiolezo hiki kilivyojengwa",
+    "3. Вимоги до файлу": "3. Mahitaji ya kitabu cha kazi",
+    "4. Правила значень": "4. Kanuni za kuingiza data",
+    "4.1. Загальні": "4.1. Jumla",
+    "4.2. По колонках": "4.2. Marejeo ya safu",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Jinsi kila safu inavyoathiri mpango",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Kamusi ya rangi za foili (usanifishaji wa “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Ingizo lililokataliwa (hitilafu)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Lililokubaliwa kwa maonyo (rekebisha kwenye chanzo inapowezekana)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Ingizo lenye utata: linakubaliwa, lakini halitafsiriwi kama ilivyokusudiwa",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Ujumbe wa kikokotoo unaoonyeshwa kwa kiolezo hiki",
+    "10. Порядок роботи ШІ-конвертера": "10. Mtiririko wa kazi wa ubadilishaji kwa AI",
+    "Мінімальний рядок": "Safu mlalo ya chini kabisa",
+    "Тираж цілим числом": "Idadi kama nambari kamili",
+    "Тираж текстом із пробілом тисяч": "Idadi kama maandishi yenye kitenganishi cha maelfu",
+    "Тираж з нерозривним пробілом": "Idadi yenye nafasi isiyovunjika",
+    "Тираж текстом без пробілів": "Idadi kama maandishi bila vitenganishi",
+    "Тираж із нульовою дробовою частиною": "Idadi yenye sehemu ya desimali sifuri",
+    "Малий тираж": "Idadi ndogo",
+    "Дуже великий тираж": "Idadi kubwa sana",
+    "Тираж нуль": "Idadi sifuri",
+    "CMYK скорочено": "CMYK kwa ufupisho",
+    "CMYK розгорнуто": "CMYK kamili",
+    "Одна фарба": "Wino mmoja",
+    "CMYK і один Pantone": "CMYK pamoja na Pantone moja",
+    "Pantone з повною назвою": "Majina kamili ya Pantone",
+    "Сім фарб на лиці": "Wino saba za mbele",
+    "Лише Pantone без CMYK": "Pantone pekee, bila CMYK",
+    "Довільний регістр і пробіли": "Herufi kubwa/ndogo zilizochanganywa na nafasi za ziada",
+    "Те саме Pantone латиницею": "Pantone ileile yenye C ya Kilatini",
+    "Фарби через кому": "Wino zilizotenganishwa kwa koma",
+    "Pantone числом у клітинці": "Pantone iliyowekwa kama nambari",
+    "Без фарб, лише лак": "Hakuna wino, vanishi pekee",
+    "Зворот CMYK": "CMYK mbele na nyuma",
+    "Зворот з Pantone": "Upande wa nyuma wenye Pantone",
+    "Зворот лише чорний": "Upande wa nyuma mweusi pekee",
+    "Лише зворот": "Upande wa nyuma pekee",
+    "Зворот на сім фарб": "Wino saba za nyuma",
+    "Зайвий плюс": "Alama ya kujumlisha ya ziada",
+    "Лак ВД матовий": "Vanishi ya maji isiyong’aa",
+    "Лак ВД глянцевий": "Vanishi ya maji inayong’aa",
+    "Лак без «ВД»": "Jina la vanishi bila “maji”",
+    "ВД лак обидва прогони": "Vanishi ya maji katika mizunguko yote miwili",
+    "Лак ВД на лиці і на звороті": "Vanishi ya maji mbele na nyuma",
+    "Лак ВД лише на звороті": "Vanishi ya maji upande wa nyuma pekee",
+    "ВД-лак 2-ий прогін лише на звороті": "Vanishi ya maji ya mzunguko wa 2 upande wa nyuma pekee",
+    "Те саме лак з іншим написанням": "Vanishi ileile yenye tahajia tofauti",
+    "УФ-лак Glossy": "Vanishi ya UV: inayong’aa",
+    "УФ-лак Matt": "Vanishi ya UV: isiyong’aa",
+    "УФ-лак українською": "Vanishi ya UV iliyowekwa kwa Kiukreni",
+    "УФ-лак лице і зворот": "Vanishi ya UV mbele na nyuma",
+    "УФ-лак лише на звороті": "Vanishi ya UV upande wa nyuma pekee",
+    "УФ-лак з довільною назвою": "Vanishi ya UV yenye jina maalum",
+    "Лак ВД і УФ-лак разом": "Vanishi ya maji na UV pamoja",
+    "Лише конгрев": "Embossing pekee",
+    "Лише Debossing": "Debossing pekee",
+    "Конгрев і Debossing разом": "Embossing na debossing pamoja",
+    "Конгрев з іншим написанням": "Embossing yenye tahajia tofauti",
+    "Ліміт кліше без фольги": "Kikomo cha kalibu bila foili",
+    "Code текстом із нулями": "Msimbo kama maandishi yenye sifuri za mwanzo",
+    "Code буквено-цифровий": "Msimbo wa herufi na nambari",
+    "Code числом без формату": "Msimbo kama nambari bila umbizo",
+    "Code і New Item порожні": "Msimbo na Kipengee kipya tupu",
+    "Допуск числами": "Ustahimilivu kama nambari",
+    "Допуск текстом із %": "Ustahimilivu kama maandishi yenye alama za asilimia",
+    "Допуск з комою": "Ustahimilivu wenye koma ya desimali",
+    "Допуск нуль": "Ustahimilivu sifuri",
+    "Лише допуск угору": "Ustahimilivu wa ziada pekee",
+    "Дуже великий допуск угору": "Ustahimilivu mkubwa sana wa ziada",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Safu zote: mbele, nyuma, vanishi, foili ya fedha",
+    "Золота фольга + Pantone + лак окремий прогін": "Foili ya dhahabu, Pantone na mzunguko tofauti wa vanishi",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Foili ya kijani, wino saba, vanishi ya UV upande wa nyuma pekee",
+    "Лише зворот із лаком і Debossing": "Upande wa nyuma pekee, na vanishi na debossing",
+    "Голограма і конгрев без Pantone": "Foili ya holografia na embossing, bila Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Sehemu ya akiba: idadi kubwa, bila ustahimilivu",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Hakuna njia mbadala zinazopatikana kwa matokeo haya (hesabu ilifanywa bila njia mbadala).",
+    "Конгрев з лімітом кліше": "Embossing yenye kikomo cha kalibu",
+    "Ліміт кліше конгреву без конгреву": "Kikomo cha kalibu za embossing bila embossing",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Safu “Nafasi za kalibu ya embossing”: nafasi ngapi za sehemu zinaweza kuwekwa kwenye karatasi moja (idadi ya kalibu za embossing zilizopo).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Nambari katika safu “Nafasi za kalibu ya embossing” inatumika tu kwa sehemu zenye embossing; hapa Embossing ni tupu, kwa hiyo nambari hupuuzwa (ujumbe wa taarifa).",
+    "Макс. позицій (кліше конгреву)": "Nafasi za juu (kalibu za embossing)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Nafasi za kalibu ya embossing: nafasi ngapi za sehemu yenye embossing zinawezekana kwenye aina moja ya karatasi."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Embossing",
+    "Колір фольги": "Rangi ya foili",
+    "Зворот": "Nyuma",
+    "немає": "hakuna",
+    "Шаблон вхідного файлу": "Kiolezo cha ingizo",
+    "так (може бути порожньою)": "ndiyo (inaweza kuwa tupu)",
+    "Як калькулятор прочитає": "Jinsi kikokotoo kinavyoisoma",
+    "інформаційне повідомлення": "ujumbe wa taarifa",
+    "опис умов": "mwongozo wa masharti",
+    "опис умов формування": "mwongozo wa muundo na uchakataji",
+    "Створено ": "Imetengenezwa ",
+    "рядків-прикладів": "safu mlalo za mfano",
+    "лист «": "ukurasa “",
+    "кожен рядок показує": "kila safu mlalo inaonyesha",
+    "допустимий варіант запису": "njia inayoungwa mkono ya kuingiza",
+    "Це не реальне замовлення": "Hili si agizo halisi",
+    "вигадані": "bandia",
+    "Завдання": "Kazi",
+    "Перетворити таблиці менеджерів": "Badilisha lahajedwali za uzalishaji",
+    "Калькулятор читає лише цей лист": "Kikokotoo husoma ukurasa huu pekee",
+    "порожня клітинка означає": "seli tupu inamaanisha",
+    "Одна деталь = один рядок": "Sehemu moja kwa kila safu mlalo",
+    "унікальна в межах файла": "lazima iwe ya kipekee katika kitabu cha kazi",
+    "Тираж": "Idadi",
+    "ціле число штук": "idadi kamili ya vipande",
+    "зазначте це у звіті конвертації": "rekodi hili katika ripoti ya ubadilishaji",
+    "лишайте порожнім": "acha tupu",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Matokeo lazima yawe faili ya .xlsx yenye THAMANI",
+    "помилок бути не повинно": "hakuna hitilafu zinazopaswa kuwepo",
+    "Кожна колонка покрита": "Kila safu imefunikwa",
+    "рядків-прикладів ": "safu mlalo za mfano: ",
+    "калькулятор пропускає": "kikokotoo huruka",
+    "Кожен рядок позначено рівнем": "Kila safu mlalo ina kiwango",
+    "писати саме так": "tumia muundo huu",
+    "приймається": "imekubaliwa",
+    "калькулятор лише повідомляє": "kikokotoo huripoti",
+    "калькулятор видає повідомлення": "kikokotoo hutoa ujumbe",
+    "у розрахунок не потрапляє": "imeondolewa kwenye hesabu",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Kiolezo hakina safu mlalo ambazo kikokotoo kingekataa",
+    "попереджень ": "maonyo: ",
+    "інформаційних ": "jumbe za taarifa: ",
+    "Список повідомлень": "Tazama jumbe",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "inaonyesha jinsi kikokotoo kilivyosoma kila safu mlalo",
+    "Формул у шаблоні немає": "Kiolezo hakina fomula",
+    "Довідник кольорів фольги": "Kamusi ya rangi za foili",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Kiolezo hakitegemei mipangilio ya sasa ya hesabu",
+    "стандартними параметрами": "mipangilio chaguomsingi",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Kiolezo kina mifano TOFAUTI, si agizo halisi",
+    "це очікувано": "hili linatarajiwa",
+    "Вимоги до файлу": "Mahitaji ya kitabu cha kazi",
+    "тимчасові файли": "faili za muda",
+    "рядок заголовків": "safu mlalo ya vichwa",
+    "помилка": "hitilafu",
+    "Заголовки колонок унікальні": "Vichwa vya safu lazima viwe vya kipekee",
+    "Порядок колонок довільний": "Safu zinaweza kuwa kwa mpangilio wowote",
+    "Обов’язкові колонки": "Safu zinazohitajika",
+    "Необов’язкові": "Hiari",
+    "Повністю порожні рядки пропускаються": "Safu mlalo tupu kabisa huruka",
+    "Калькулятор вхідний файл не змінює": "Kikokotoo hakibadilishi kitabu cha kazi cha ingizo",
+    "Правила значень": "Kanuni za kuingiza data",
+    "Порожньо =": "Tupu inamaanisha",
+    "Порожньо —": "Tupu inamaanisha",
+    "зайві/нерозривні стискаються до одного": "nafasi za ziada na zisizovunjika hufupishwa",
+    "Регістр і кириличні/латинські двійники": "Herufi kubwa/ndogo na herufi za Kisirilliki/Kilatini zinazofanana kwa sura",
+    "не роблять назви": "hazifanyi majina",
+    "різними": "tofauti",
+    "Лице / зворот": "Mbele / nyuma",
+    "до першого «+» — лице": "kabla ya “+” ya kwanza ni mbele",
+    "після нього — зворот": "kila kitu baada yake ni nyuma",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Thamani za ustahimilivu DAIMA ni asilimia",
+    "По колонках": "Kwa kila safu",
+    "Порожня назва": "Jina tupu",
+    "попередження": "onyo",
+    "Ліміт кліше": "Kikomo cha kalibu za foili",
+    "НЕ приймає": "HAIKUBALI",
+    "Що приймається з попередженням": "Imekubaliwa kwa onyo",
+    "Небезпечні записи": "Ingizo lenye utata",
+    "калькулятор прочитає": "kikokotoo kitasoma",
+    "Повідомлення калькулятора": "Jumbe za kikokotoo",
+    "Порядок роботи": "Mtiririko wa kazi",
+    "Зберегти .xlsx зі значеннями": "Hifadhi kitabu cha kazi cha .xlsx chenye thamani",
+    "Рядки: ": "Safu mlalo: ",
+    "Деталь:": "Sehemu:",
+    "Фарби:": "Wino:",
+    "Фольга:": "Foili:",
+    "Лаки:": "Vanishi:"
+  },
+  "parameter_values": {
+    "yes": "Ndiyo",
+    "no": "Hapana",
+    "allow": "Inaruhusiwa",
+    "forbid": "Imekatazwa",
+    "emb_same": "Karatasi sawa tu",
+    "deb_same": "Karatasi sawa tu",
+    "emb_one": "Kipengele kimoja bila embossing",
+    "emb_any": "Mchanganyiko wowote",
+    "deb_mix": "Pamoja na sehemu zisizo na debossing",
+    "fc_one": "Kipengele kimoja tu kwa kila njia",
+    "fc_plain": "Kipengele kimoja na sehemu zisizo na foili",
+    "fc_mixed": "Vipengele tofauti vya foili bila sehemu za kawaida",
+    "fc_any": "Vipengele tofauti vya foili na sehemu za kawaida",
+    "calc_light": "Nyepesi",
+    "calc_medium": "Wastani",
+    "calc_heavy": "Nzito",
+    "calc_manual": "Mwongozo"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Nyepesi",
+    "Середній": "Wastani",
+    "Важкий": "Nzito",
+    "Ручний": "Mwongozo",
+    "Ядер процесора: ": "Kori za CPU: ",
+    "до ~": "hadi ~",
+    "; варіанти — до ~": "; njia mbadala — hadi ~",
+    " на групу у сценарії": " kwa kila kikundi katika kila tukio",
+    "Типів аркушів: ": "Aina za mpangilio: ",
+    " (нижня межа ": " (kikomo cha chini ",
+    " типів, ": " mipangilio, ",
+    "Час: ": "Nyakati: ",
+    " с (": " sek (",
+    " · CP-SAT викликів: ": " · miito ya CP-SAT: ",
+    ", ліміт вичерпано: ": ", kikomo cha muda kimefikiwa: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Kompyuta dhaifu (hadi kori 4, RAM ya GB 8): mipaka mifupi zaidi na wafanyakazi 4. Njia mbadala bado zinaendeshwa sambamba. Hazina ya mipangilio na uboreshaji vimewashwa, kwa hivyo idadi ya aina za mpangilio kwa kawaida ni ileile kama katika hali ya Wastani; idadi ya karatasi inaweza kuwa juu kidogo.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Kompyuta ya kawaida ya ofisi (kori 4–8): mipangilio iliyosawazishwa. Chaguomsingi.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Kompyuta yenye nguvu (kori 8+, GB 16+): mipaka mirefu zaidi, wafanyakazi 16, uboreshaji zaidi, njia mbadala 3 na jozi nyingi zaidi za swichi kwa matokeo bora na chaguo zaidi; hesabu huchukua muda mrefu mara kadhaa.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Njia mbadala bora zisizo na ukiukaji (tazama ukurasa wa “Njia mbadala za hesabu”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Ili kutumia mipangilio ya njia mbadala, tumia “Tumia mbadala…”.",
+    "так": "ndiyo",
+    "ні": "hapana",
+    "Не вдалося підготувати оновлення:\n\n": "Imeshindwa kuandaa sasisho:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Imeshindwa kuandaa kisakinishi:\n\n",
+    " — рекомендовано: «": " — inapendekezwa: “",
+    "». ": "”. ",
+    "Задає режим «": "Imewekwa na hali “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Ili kubadilisha, chagua “Mwongozo”.",
+    "стандартно ": "chaguomsingi ",
+    "наприклад ": "kwa mfano ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " sek kwa kila kikundi cha sehemu + uboreshaji ",
+    "Від ": "Kuanzia ",
+    " до ": " to ",
+    " секунд. Стандартно ": " sekunde. Chaguomsingi ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (haipo kwenye kitabu cha kazi cha ingizo)",
+    "«Деталі на склад» = Ні": "“Sehemu za akiba” = Hapana",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Kiwango cha mashine (settings.json → machine): idadi ya juu ya njia za foili (vipachiko) = ",
+    "мінімум доведено: ": "kiwango cha chini kimethibitishwa: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Imeshindwa kukagua folda ya sasisho iliyoshirikiwa:\n\n",
+    "Не вдалося запустити установник:\n\n": "Imeshindwa kuanzisha kisakinishi:\n\n",
+    "Не знайдено компонент установлення:\n": "Sehemu ya kisakinishi haikupatikana:\n",
+    "чистих аркушів: ": "karatasi halisi: ",
+    "порушень: ": "ukiukaji: ",
+    " чистих аркушів": " karatasi halisi"
+  },
+  "schema_abbreviations": {
+    "foil": "Foili:",
+    "emboss": "Emb.:",
+    "deboss": "Deb.:",
+    "aqueous_1": "VM 1:",
+    "aqueous_2": "VM 2:",
+    "uv": "UV:",
+    "back": "NYUMA:",
+    "back_aqueous_1": "NYUMA VM 1:",
+    "back_aqueous_2": "NYUMA VM 2:",
+    "back_uv": "NYUMA UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologramu",
+    "rose_gold": "Dhahabu ya waridi",
+    "silver": "Fedha",
+    "gold": "Dhahabu",
+    "copper": "Shaba nyekundu",
+    "bronze": "Shaba",
+    "white": "Nyeupe",
+    "black": "Nyeusi",
+    "burgundy": "Zambarau iliyokolea",
+    "red": "Nyekundu",
+    "raspberry": "Raspberi",
+    "pink": "Waridi",
+    "orange": "Machungwa",
+    "yellow": "Njano",
+    "amber": "Kaharabu",
+    "green": "Kijani",
+    "turquoise": "Samawati-kijani",
+    "light_blue": "Samawati hafifu",
+    "blue": "Samawati",
+    "violet": "Zambarau",
+    "gray": "Kijivu",
+    "brown": "Kahawia",
+    "beige": "Beige",
+    "pearl": "Lulu",
+    "transparent": "Angavu",
+    "unknown": "Rangi isiyotambulika"
+  },
+  "ui": {
+    "language": "Lugha",
+    "theme": "Mandhari",
+    "scale": "Kipimo cha kiolesura"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "bila wino",
+    "потоки = стовпці ↓": "ulishaji kwa safu wima ↓",
+    "потоки = ряди →": "ulishaji kwa safu mlalo →",
+    "чистих аркушів": "karatasi halisi",
+    "НЕПОВНИЙ": "SEHEMU",
+    "порожніх позицій": "nafasi tupu",
+    "фарб": "wino",
+    "немає": "hakuna",
+    "Синя рамка": "Ukingo wa samawati",
+    "суцільна": "endelevu",
+    "пунктирна": "uliokatika",
+    "подвійна": "maradufu",
+    "лише звороту": "nyuma pekee",
+    "обох сторін": "pande zote mbili",
+    "позиції незмінні протягом тиражу": "nafasi hazibadiliki katika uchapishaji wote",
+    "Ф: ": "Foili: ",
+    "УФ: ": "UV: ",
+    "К: ": "Emb.: ",
+    "Деб: ": "Deb.: ",
+    "ВД 1: ": "VM 1: ",
+    "ВД 2: ": "VM 2: ",
+    "Зв: ": "Nyuma: ",
+    "Зв ВД 1: ": "NYUMA VM 1: ",
+    "Зв ВД 2: ": "NYUMA VM 2: ",
+    "Зв УФ: ": "NYUMA UV: ",
+    "зворот:": "nyuma:",
+    "лак ВД 1-го прогону:": "vanishi ya maji, mzunguko wa 1:",
+    "лак ВД 2-го прогону:": "vanishi ya maji, mzunguko wa 2:",
+    "УФ-лак:": "Vanishi ya UV:",
+    "лице:": "mbele:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "nafasi tupu",
+    "не допомагає (доведено)": "haisaidii (imethibitishwa)",
+    "прибирає 1 тип": "huondoa mpangilio 1",
+    "Пошук:": "Utafutaji:",
+    "Вхідний файл не знайдено: ": "Kitabu cha kazi cha ingizo hakikupatikana: ",
+    "у допуску: ": "ndani ya ustahimilivu: ",
+    "у допуску, але понад ": "ndani ya ustahimilivu, lakini zaidi ya ",
+    "тип., чистих аркушів ": "mipangilio, karatasi halisi ",
+    "типів аркушів ": "aina za mpangilio ",
+    "Фаза B": "Awamu B",
+    "інформаційне повідомлення": "ujumbe wa taarifa",
+    "\"Так\"": "“Ndiyo”",
+    "\"Ні\"": "“Hapana”",
+    "\"Дозволено\"": "“Inaruhusiwa”",
+    "\"Заборонено\"": "“Imekatazwa”",
+    "\"Тільки однорідний аркуш\"": "“Karatasi sawa tu”",
+    "\"Один елемент + без конгреву\"": "“Kipengele kimoja bila embossing”",
+    "\"Будь-який мікс\"": "“Mchanganyiko wowote”",
+    "\"Разом із деталями без Debossing\"": "“Pamoja na sehemu zisizo na debossing”",
+    "\"У стовпці лише один елемент\"": "“Kipengele kimoja tu kwa kila njia”",
+    "\"Один елемент і деталі без фольги\"": "“Kipengele kimoja na sehemu zisizo na foili”",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "“Vipengele tofauti vya foili bila sehemu za kawaida”",
+    "\"Різні елементи фольги + елементи без фольги\"": "“Vipengele tofauti vya foili na sehemu za kawaida”",
+    "\"Легкий\"": "“Nyepesi”",
+    "\"Середній\"": "“Wastani”",
+    "\"Важкий\"": "“Nzito”",
+    "\"Ручний\"": "“Mwongozo”",
+    " дет.": " sehemu",
+    "чистих аркушів ": "karatasi halisi ",
+    "порожніх позицій ": "nafasi tupu "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Matokeo: ",
+    "Метод: ": "Njia: ",
+    "вибрано: ": "imechaguliwa: ",
+    "Вхідний файл не знайдено: ": "Kitabu cha kazi cha ingizo hakikupatikana: ",
+    "Звіт: ": "Ripoti: ",
+    "Самоперевірка: ПОМИЛКА (": "Ukaguzi wa ndani: HITILAFU (",
+    ") — див. лист «Самоперевірка»": ") — tazama ukurasa wa “Ukaguzi wa ndani”",
+    "Самоперевірка OK (": "Ukaguzi wa ndani SAWA (",
+    "Статус: ": "Hali: ",
+    " · самоперевірка OK (": " · ukaguzi wa ndani SAWA (",
+    "Готово: ": "Imekamilika: ",
+    " типів, чистих ": " mipangilio, halisi ",
+    " аркушів, статус: ": " karatasi, hali: ",
+    ", самоперевірка: ": ", ukaguzi wa ndani: ",
+    "Шаблон вхідного файлу: помилка — ": "Kiolezo cha ingizo kimeshindwa: ",
+    "Опис умов: ": "Mwongozo wa masharti: ",
+    "Кеш розв’язків очищено (файлів: ": "Akiba ya kitatuzi imefutwa (faili: ",
+    " (не діє: ": " (haitumiki: ",
+    "Перевірка вхідного файла: ": "Ukaguzi wa kitabu cha kazi cha ingizo: ",
+    "Помилка: ": "hitilafu: ",
+    "Шаблон вхідного файлу: ": "Kiolezo cha ingizo: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Karatasi ina njia {L} × nafasi {S} kwa kila njia = {POS}. Njia ni mstari kufuata mwelekeo wa ulishaji: {SPOS}. Bila foili, gridi ni {PLAIN}; kwa foili ni {FOILG} (njia huenda chini ya safu wima kando ya upande mpana wa karatasi). Karatasi hulishwa upande mpana ukiwa mbele na haizungushwi. Kila nafasi hubaki na sehemu ileile katika uchapishaji wote. Mchoro na PDF hutambulisha kila nafasi na kuonyesha foili, embossing, vanishi ya maji/UV, wino za CMYK/Pantone na michakato ya upande wa nyuma. Mipaka ya seli huonyesha upande upi una vanishi ya UV; rangi za kujaza foili huonyesha malighafi halisi ya foili (nyeupe inamaanisha hakuna foili; zambarau inamaanisha haijulikani).",
+    "rule.sides": "Katika Colors, safu zote mbili za vanishi ya maji na Lacquer_UF, maandishi kabla ya “+” yanaeleza mbele na maandishi baada yake yanaeleza nyuma. Safu mbili za vanishi ya maji hubainisha mzunguko wa kwanza na wa pili kwa kujitegemea. Foili haigawanywi kwa upande. Mipaka ya wino, uendanaji wa CMYK/Pantone na kanuni za vanishi hukaguliwa kando kwa kila upande; kanuni za upande wa nyuma zinatumika tu kwa sehemu zenye uchapishaji wa nyuma. Maandalizi ya mashine hutumia idadi ya wino ya upande mkubwa zaidi. Matokeo na michoro huonyesha mizunguko yote miwili ya vanishi ya maji, vanishi ya UV na wino kwa kila upande. Swichi inayodhibiti ikiwa sehemu zenye uchapishaji wa nyuma zinaweza kuchanganywa na sehemu za mbele tu imewashwa kwa chaguomsingi.",
+    "rule.colors": "Rangi kutoka safu ya ingizo huunganishwa katika karatasi nzima na kukaguliwa kando kwa mbele na nyuma. Nukta-mkato ni kitenganishi cha kawaida; koma hukubaliwa kwa onyo. CMYK inamaanisha Cyan, Magenta, Yellow na Black. Kila upande unaweza kutumia wino zisizozidi kikomo kilichowekwa na kamwe zaidi ya saba. Sehemu inayozidi kikomo peke yake haiwezi kuwekwa. Majina ya wino husanifishwa kwa herufi kubwa/ndogo, nafasi na herufi za Kisirilliki/Kilatini zinazofanana kwa sura. Mkwaju, ampasandi, “na” au kinacholingana nacho kwa Kiukreni kati ya majina hakichukuliwi kuwa kitenganishi na husababisha onyo.",
+    "rule.cmyk_pantone": "Ikiruhusiwa, sehemu inayotumia wino za CMYK pekee inaweza kushiriki karatasi na sehemu inayotumia wino za Pantone. Ikikatazwa, lazima zichapishwe kwenye karatasi tofauti. Kikomo cha idadi ya wino kinatumika kila wakati.",
+    "rule.vd_lacquer": "Vanishi ya maji huingizwa katika safu tofauti kwa mzunguko wa kwanza na wa pili; “+” hutenganisha mbele na nyuma kwa kujitegemea katika kila safu. Kwa kila upande, sehemu lazima zitumie vanishi ileile ya mzunguko wa kwanza (au zote ziiache). Vanishi tofauti zenye majina katika safu ya mzunguko wa pili haziwezi kamwe kushiriki karatasi. Kwa chaguomsingi, sehemu zinazohitaji mzunguko wa pili haziwezi kuchanganywa na zile zisizohitaji; kuwasha swichi huruhusu mchanganyiko huo wa uwepo/kutokuwepo wakati vanishi ya mzunguko wa pili iliyotajwa ni ileile. Majina husanifishwa kwa herufi kubwa/ndogo, nafasi za ziada na herufi za Kisirilliki/Kilatini zinazofanana kwa sura.",
+    "rule.uf_lacquer": "Ikiruhusiwa, sehemu zenye vanishi ya UV zinaweza kushiriki karatasi na sehemu zisizo na vanishi ya UV. Ikikatazwa, karatasi lazima iwe na aina moja ya vanishi ya UV iliyoshirikiwa au sehemu zisizo na vanishi tu. Aina mbili tofauti za vanishi ya UV haziwezi kamwe kushiriki karatasi.",
+    "rule.foil_none_mix": "Sehemu hupigwa foili wakati safu yake ya Rangi ya foili (au safu ya zamani ya Foil) imejazwa. Ikiruhusiwa, sehemu zenye foili na zisizo na foili zinaweza kushiriki karatasi. Ikikatazwa, karatasi lazima iwe na sehemu zenye foili pekee au sehemu zisizo na foili pekee.",
+    "rule.foil_material_mix": "Malighafi ya foili husomwa kutoka Rangi ya foili na husanifishwa kwa kamusi ya malighafi za foili; kwa mfano “Fedha” na “foili ya fedha” hutambuliwa kama fedha. Thamani hutambuliwa tu seli nzima inapotaja malighafi moja ya kamusi; maneno ya ziada huunda malighafi tofauti isiyotambuliwa na onyo. Thamani za zamani za Foil husanifishwa kwa jina la rangi, na majina yasiyojulikana hubaki tofauti. Maneno ya nafasi hayaathiri utambulisho wa malighafi. Malighafi moja ya foili inaruhusiwa ndani ya njia moja. Njia tofauti zinaweza kutumia malighafi tofauti tu swichi hii ikiwashwa; vinginevyo karatasi nzima inabanwa kwa malighafi moja. Njia za foili zilizo tupu kwa sehemu zinaungwa mkono tu na hali husika za vipengele vya foili.",
+    "rule.foil_cliche_mix": "Njia ni safu wima inayoenda kando ya upande mpana zaidi wa karatasi. Kipengele cha foili ni malighafi iliyosanifishwa pamoja na thamani ya Vipengele vya kugonga foili; muundo tupu unamaanisha kipengele ni malighafi pekee. Katika muundo wa zamani wa Foil, vielezi tofauti vya nafasi vinaweza kufafanua vipengele tofauti. Njia haiwezi kamwe kuchanganya malighafi za foili. Hali nne hudhibiti ikiwa njia inaweza kuwa na kipengele kimoja au vingi vya foili na ikiwa sehemu zisizo na foili zinaweza kuishiriki. Katika hali zinazohitaji njia kamili ya foili, kalibu zisizotosha zinahitaji kununua kalibu zaidi au kuwasha karatasi ya mabaki ya sehemu; vinginevyo sehemu haiwezi kuwekwa. Thamani za zamani za swichi hulinganishwa na hali za sasa zinazolingana.",
+    "rule.emboss": "Seli iliyojazwa ya Embossing hutambulisha kalibu ya embossing. “Karatasi sawa tu” inahitaji sehemu zote kwenye karatasi ziwe na kipengele kilekile cha embossing au zote zisiwe nacho. “Kipengele kimoja bila embossing” huruhusu kipengele kimoja pamoja na sehemu zisizo na embossing. “Mchanganyiko wowote” huruhusu vipengele tofauti na sehemu zisizo na embossing. Mipangilio ya zamani ya EmbossNoneMix hubadilishwa kuwa hali ya sasa inayolingana kwa arifa.",
+    "rule.deboss": "Safu ya Debossing hutambulisha mchakato wa debossing. Katika hali sawa ya chaguomsingi, karatasi ina thamani moja ya debossing iliyoshirikiwa au sehemu zisizo na debossing tu. Hali iliyochanganywa huruhusu thamani moja ya debossing pamoja na sehemu zisizo nayo. Thamani tofauti za debossing haziwezi kamwe kushiriki karatasi.",
+    "rule.foil_positions": "Nafasi za kalibu ya foili ni idadi ya juu ya nafasi za sehemu hii kwenye aina moja ya karatasi. Thamani kama “10+10” hujumlishwa; sehemu za desimali hushushwa. Tupu au sifuri baada ya kushusha inamaanisha bila kikomo, kwa arifa ya sehemu chanya inayoshushwa hadi sifuri. Kikomo hupuuzwa kwa sehemu zisizo na foili.",
+    "rule.foil_die_purchase": "Ununuzi wa kalibu za ziada za foili ukizimwa (chaguomsingi), ingizo la Nafasi za kalibu ya foili hupunguza ni nafasi ngapi za sehemu zinaweza kuonekana kwenye aina moja ya karatasi. Ukiwashwa, kikomo hicho huondolewa; muhtasari wa sehemu huripoti nafasi za juu na kalibu za ziada za kununua. Kikomo cha ingizo kinatumika tu kwa sehemu zenye thamani ya Rangi ya foili (au Foil ya zamani).",
+    "rule.partial_sheet": "Kwa chaguomsingi, kila nafasi ya karatasi lazima iwe na sehemu. Kikomo cha kalibu za foili kikiacha nafasi bila kujazwa, sehemu zinazoendana zinaweza kuzijaza kwa kanuni za ustahimilivu na akiba. Karatasi za mabaki ya sehemu zikiruhusiwa, modeli kamili ya CP-SAT inaweza kuacha nafasi tupu kwenye aina moja tu ya karatasi kwa kila kikundi cha uendanaji, na tu inapohitajika kupunguza idadi ya aina au kuepuka ukiukaji wa ustahimilivu; nafasi tupu hupunguzwa. Heuristiki hutumia karatasi za sehemu tu pale ambapo sehemu isingeweza kuwekwa vinginevyo. Nafasi tupu huwekwa alama kwenye michoro na kuhesabiwa katika ripoti ya aina za karatasi. Vitatuzi mbadala vya PuLP/HiGHS/CBC havijengi karatasi za sehemu.",
+    "rule.stock": "Hali ya akiba ikiwashwa, sehemu zilizochaguliwa zinaweza kuchapishwa zaidi ya idadi yake iliyoagizwa bila kikomo cha juu cha ustahimilivu; ziada ni akiba na haitumii mgawo ulioshirikiwa wa sehemu zinazochapishwa ndani ya ustahimilivu. Uzalishaji pungufu bado unahesabiwa katika mgawo huo. Sehemu za akiba zinaweza kusaidia kujaza karatasi pale sehemu nyingine haiwezi kuijaza peke yake. Majina yaliyochaguliwa ambayo hayapo kwenye ingizo hupuuzwa kwa arifa.",
+    "rule.foil_flows": "Idadi ya njia za foili haiwezi kuzidi njia {L} za mpangilio wala kikomo cha vituo {MF} vya foili vya mashine. Kikomo halisi kwa utekelezaji huu ni {FF}. Watumiaji hawawezi kubadilisha kiwango hiki cha mashine. Michoro, maelezo ya alama na PDF huunga mkono idadi yoyote iliyowekwa ya njia.",
+    "rule.tolerance": "Ustahimilivu wa ziada na upungufu daima ni asilimia. Sehemu inaweza kuwa nje ya ustahimilivu tu ikiwa ni kati ya sehemu zisizozidi N zinazoruhusiwa kutumia ustahimilivu; sehemu nyingine zote lazima zilingane kabisa na idadi iliyoagizwa. Kitatuzi huchagua ni sehemu zipi zitumie mgawo. Ustahimilivu hukaguliwa kwenye karatasi halisi, hakuna sehemu inayoweza kuwa na uzalishaji sifuri, na ukiukaji huripotiwa pamoja na sababu yake. Muhtasari wa sehemu huweka alama idadi kamili kuwa SAWA na sehemu zinazotumia ustahimilivu kando.",
+    "rule.sheet_quantity": "Programu huchagua kiotomatiki idadi ya uchapishaji kwa kila aina ya karatasi. Idadi ya aina haiwezi kuwa chini ya idadi ya chini iliyowekwa ya karatasi halisi.",
+    "rule.max_sheet_types_per_part": "Sehemu inaweza kuonekana katika aina zisizozidi N tofauti za karatasi. N = 1 huweka uchapishaji wake wote kwenye mpangilio mmoja; N = 0 inamaanisha bila kikomo, na chaguomsingi ni 2. Kikomo hiki kinatumika katika upangaji wote, utatuzi kamili, uchambuzi wa gharama, ushauri na njia mbadala za hesabu. Muhtasari wa sehemu huonyesha idadi halisi na majina ya aina; ukaguzi wa ndani huru huthibitisha kikomo. Kikomo cha chini kinaweza kuongeza idadi ya aina, ziada au ukiukaji wa ustahimilivu.",
+    "rule.makeready": "Maandalizi ya mashine hukokotolewa kama asilimia ya karatasi halisi za aina ya karatasi kwa kutumia templates/makeready_norms.xlsx. Masafa yanayofaa huchaguliwa kwa idadi ya karatasi; kundi la mashine ni idadi ndogo kabisa ya wino inayoungwa mkono ambayo ni angalau sawa na idadi ya wino ya karatasi, na kiwango cha juu zaidi kinachotumika katika kundi hilo hutumika. Viwango vya mashine vinavyokosekana husababisha onyo. Modeli kamili ya CP-SAT hupunguza karatasi halisi pamoja na maandalizi ya mashine, lakini Excel, michoro na PDF zinazotolewa huripoti karatasi halisi pekee.",
+    "rule.optimization_order": "Mpangilio uleule wa vipaumbele hutumika na modeli kamili, hazina ya mipangilio, uboreshaji na mpango wa mwisho: usikiuke kamwe kanuni ngumu za uendanaji au za mashine; kwanza punguza sehemu zilizo nje ya ustahimilivu na ukubwa wa kila mkengeuko; kisha punguza sehemu zinazozidi mgawo ulioshirikiwa N; kisha punguza aina za karatasi; karatasi za sehemu zikiwashwa, punguza nafasi tupu; kisha punguza idadi ya sehemu zinazotumia ustahimilivu, jumla ya karatasi halisi pamoja na maandalizi ya mashine na hatimaye mtawanyiko wa idadi za uchapishaji. N hushirikiwa katika agizo zima, kwa hivyo kitatuzi hutathmini mchanganyiko katika vikundi vya uendanaji badala ya kutumia mgawo kwa mpangilio wa uchakataji. Heuristiki huendeshwa kwanza, kisha sehemu zinazoendana hutatuliwa kikundi kwa kikundi. Vitatuzi hujaribiwa kwa mpangilio huu: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, kisha heuristiki. CP-SAT huunga mkono idadi yoyote ya karatasi na inaweza kuthibitisha kiwango cha chini kabisa cha jumla; vitatuzi mbadala hutumia idadi za wagombea. Kikomo cha muda kikizuia kuthibitisha kiwango cha chini, kitatuzi kamili hujaribu pia ikiwa aina moja pungufu inawezekana. Matokeo hukubaliwa tu yanapoboresha heuristiki; kisha mipangilio na idadi zinazojirudia huboreshwa na matokeo hukaguliwa kwa kujitegemea.",
+    "rule.solver_time_limits": "Mipaka ya muda ya vitatuzi huwekwa katika programu au settings.json. Mipaka tofauti inatumika kwa utatuzi mkuu kwa kila kikundi cha uendanaji, mshauri kwa kila pendekezo, njia mbadala za hesabu kwa kila kikundi, uboreshaji wa idadi ya karatasi na uchambuzi wa gharama ya aina kwa kila idadi ya aina ya mgombea. Mipaka ya juu zaidi inaweza kuboresha matokeo lakini huchukua muda zaidi; utafutaji wa idadi ya karatasi wenye kikomo cha muda unaweza kutumia mgawo wote. Thamani batili au zilizo nje ya masafa husimamisha uchakataji kwa hitilafu inayoeleza.",
+    "rule.type_reserve_advisor": "Ripoti ya Akiba ya aina huonyesha kwa kila kikundi cha uendanaji sehemu, idadi, idadi za aina za heuristiki na za mwisho, kikomo cha chini kilichohakikishwa, kiwango cha chini kilichothibitishwa, akiba na mapendekezo ya mshauri. Mapendekezo hujaribu makubaliano madogo zaidi ya ustahimilivu au mabadiliko ya swichi yanayoweza kuondoa aina, kisha hukaguliwa katika Njia mbadala za hesabu. CP-SAT hutumia kikomo cha muda cha kuamua mapema inapopatikana; matokeo hutofautisha kati ya kupatikana, kuthibitishwa kutowezekana na kutothibitishwa ndani ya kikomo. Lengo, kikomo cha chini na pengo la Awamu B huripotiwa vinapopatikana.",
+    "rule.group_blocking": "Ripoti ya Kuzuia vikundi inaeleza ni kanuni gani inayozuia kila jozi ya vikundi vya uendanaji kushiriki karatasi — kwa mfano mipaka ya wino, CMYK/Pantone, vanishi, foili au embossing — na ikiwa swichi inaweza kuondoa mgongano.",
+    "rule.type_cost": "Uchambuzi wa gharama ya aina hujaribu jumla ya idadi za aina kuanzia kikomo cha chini kilichohakikishwa hadi mbili juu ya matokeo. Kwa kila mgombea huripoti karatasi halisi za mpango bora, pamoja na maandalizi ya mashine katika lengo, na ziada. Alama ya Pareto hutambua safu mlalo ambazo hazishindwi wakati mmoja kwa idadi ya aina, karatasi na ziada. Hali hutofautisha kiwango cha chini kilichothibitishwa na matokeo bora yaliyopatikana ndani ya kikomo cha muda.",
+    "rule.layout_pool": "Mipangilio inayowezekana iliyopatikana na heuristiki, kitatuzi kamili, akiba au uzalishaji hukusanywa katika hazina. Modeli tofauti ya CP-SAT huchagua mchanganyiko wa mipangilio ya hazina na idadi za uchapishaji kwa kanuni zilezile za ustahimilivu, N iliyoshirikiwa, aina kwa kila sehemu na maandalizi ya mashine. Matokeo ya hazina hukubaliwa tu yakiboresha mpango wa sasa; ukubwa wake unaonyeshwa katika ripoti ya Akiba ya aina.",
+    "rule.lower_bound_sheet_types": "Kikomo cha chini kilichohakikishwa kwa kikundi cha uendanaji ndicho cha juu zaidi kati ya kikundi kidogo chake kikubwa zaidi cha sehemu zisizoendana kwa jozi, idadi ndogo ya aina inayohitajika kutoshea sehemu zote, na idadi ndogo ya aina inayohitajika na mipaka ya njia za foili. Ripoti ya Akiba ya aina inaeleza ni kizuizi gani huamua kikomo. Modeli kamili kisha hujaribu kuthibitisha kuwa aina chache zaidi haziwezekani.",
+    "rule.reproducibility_cache": "Hali ya kurudiwa ikiwashwa, ingizo, mipangilio na matoleo ya vitatuzi yaleyale hutoa matokeo yaleyale kwenye kompyuta tofauti; kompyuta polepole inaweza kuchukua muda zaidi. Kikomo cha usalama cha muda halisi cha hiari kinaweza kusimamisha utekelezaji na kinarekodiwa katika Muda wa kila hatua. Akiba ya suluhisho inaweza kutumia tena mipangilio halali kutoka utekelezaji wa awali, kwa hivyo izime kwenye kompyuta zote mbili unapolinganisha matokeo. Faili za matokeo huchapishwa tu baada ya ukaguzi wa ndani; kughairi utekelezaji huondoa faili za utekelezaji huo pekee.",
+    "rule.layout_refinement": "Baada ya utatuzi kamili na uteuzi kutoka hazina, uboreshaji wa ndani hufunga mipangilio mingi na kutatua upya sehemu kwenye vikundi vilivyochaguliwa vya mipangilio miwili au mitatu. Hukubali mabadiliko tu lengo zima linapoboreka na hujirudia hadi kikomo cha uboreshaji kifikiwe. Uboreshaji unaweza kuboresha mpango lakini haithibitishi idadi ndogo kabisa ya aina. Maendeleo na faida huonyeshwa katika ripoti ya Akiba ya aina.",
+    "rule.calculation_modes": "Hali za Nyepesi, Wastani na Nzito huweka mipaka ya muda ya vitatuzi, wafanyakazi wa CP-SAT, juhudi ya uboreshaji, njia mbadala na majaribio ya jozi za swichi; hali ya Mwongozo huacha mipangilio hii kwa mtumiaji. Hali iliyochaguliwa haitegemei idadi ya kori za kompyuta. Katika hali ya kurudiwa, hali ileile hutoa matokeo yaleyale, ingawa kompyuta polepole inaweza kuchukua muda zaidi. Pendekezo la hali linapatikana katika mipangilio ya Kitatuzi na muda.",
+    "rule.conflicting_switches": "Programu huzima au huonya kuhusu mipangilio inayogongana na chaguo nyingine. Kwa mfano, kukataza kuchanganya foili na sehemu za kawaida hufanya hali zinazohitaji sehemu za kawaida katika njia ya foili zisipatikane. Kikomo cha sifuri cha sehemu zenye ustahimilivu huzima sehemu za ustahimilivu; ustahimilivu wa ziada na upungufu wa sifuri huzima kikomo cha N; kuomba njia mbadala sifuri huzima mgawo wao wa karatasi. Mipangilio ya zamani inayogongana hurekebishwa kwa arifa.",
+    "rule.alternative_layouts": "Kwa vikundi vikubwa zaidi vinavyostahiki, kitatuzi kinaweza kupata mipango ya ziada yenye idadi ileile ya aina, bila ukiukaji, na jumla ya karatasi (pamoja na maandalizi ya mashine) ndani ya asilimia iliyowekwa ya mpango mkuu. Kila njia mbadala hutofautiana kwa angalau jozi moja ya sehemu zinazoshiriki karatasi. Njia mbadala hupitia ukaguzi huru wa uwezekano uleule kama mpango mkuu.",
+    "rule.blockers": "Kwa vikundi vilivyo juu ya kikomo chake cha chini, mshauri hujaribu kila sehemu kwa kuondoa kikomo chake cha juu cha ustahimilivu na kwa kuondoa sehemu, kwa utatuzi mfupi kamili. Huripoti ikiwa hii inathibitisha kupunguza aina moja kunawezekana, inathibitisha haiwezekani, au haiwezi kuthibitisha lolote ndani ya kikomo cha muda. CP-SAT inaweza kutambua kiini cha sehemu zinazosababisha kutowezekana na kuepuka ukaguzi usio wa lazima. Ripoti tofauti huorodhesha mabadiliko ya kanuni yanayoweza kuondoa aina; matokeo yasiyothibitishwa hayawasilishwi kamwe kama yasiyowezekana.",
+    "rule.part_tolerance": "Safu za hiari PartTolPlusPct na PartTolMinusPct huweka ustahimilivu wa ziada na upungufu wa sehemu moja kama asilimia (kwa mfano 15 inamaanisha 15%). Seli tupu hutumia ustahimilivu wa jumla. Kikomo kilichoshirikiwa cha idadi ya sehemu zinazotumia ustahimilivu kinatumika pia kwa sehemu hizi.",
+    "rule.stage_timing": "Kila utekelezaji hurekodi muda uliopita na muda wa CPU kwa kusoma ingizo, heuristiki, utatuzi kamili, mshauri, uchambuzi wa gharama ya aina, njia mbadala, uchambuzi wa vikwazo, njia mbadala za hesabu, Excel, PDF na ukaguzi wa ndani. Ripoti inajumuisha miito ya kitatuzi, mipaka ya muda iliyofikiwa, ubora uliothibitishwa, muda wa kuamua mapema na gharama yake ya takriban mahususi ya mashine. Nyakati haziathiri upangaji. Matukio sawa yanayoweza kurudiwa hukokotolewa mara moja na kutumika tena.",
+    "rule.selfcheck": "Baada ya upangaji, programu huthibitisha kwa kujitegemea kitabu cha kazi, michoro na PDF. Ukaguzi unahusu ustahimilivu na N iliyoshirikiwa, idadi na maandalizi ya mashine, wino na vanishi kwa kila upande, foili na embossing, uwezo wa karatasi, vikundi, akiba, mipangilio inayojirudia, uadilifu wa faili ya ingizo, njia mbadala na matokeo ya mshauri, mipaka ya aina kwa kila sehemu na uthabiti wa ripoti. Matokeo huonekana kwenye ukurasa wa Ukaguzi wa ndani; ukaguzi wowote ukishindwa huweka alama hali ya jumla kuwa hitilafu.",
+    "rule.variants": "Njia mbadala za hesabu hulinganisha mpango mkuu na mipangilio ya kawaida, mpango wa heuristiki pekee, mabadiliko ya vigezo mmoja mmoja, mchanganyiko wa swichi, mipangilio ya ustahimilivu, idadi za chini za karatasi na michanganyiko iliyochaguliwa. Mipangilio isiyoweza kuathiri agizo huripotiwa bila kuhesabu upya. Utafutaji wa binary unaweza kupata N ndogo zaidi au ustahimilivu mdogo zaidi unaoondoa ukiukaji au aina moja. Ripoti huonyesha mabadiliko, tofauti za karatasi halisi, ikiwa kiwango cha chini kimethibitishwa, mapendekezo na ubora wa Pareto; chati huweka aina dhidi ya karatasi halisi. Matukio yanaweza kuendeshwa sambamba na njia mbadala iliyochaguliwa inaweza kutumika katika programu.",
+    "rule.input_values": "Majina ya sehemu lazima yawe ya kipekee; majina yanayojirudia ni hitilafu ya ingizo na yanapaswa kuunganishwa. Idadi lazima ziwe nambari kamili zisizopungua sifuri; safu mlalo zenye idadi sifuri huruka. Seli tupu na kistari humaanisha hakuna thamani. Idadi hasi, ustahimilivu na idadi za chini za karatasi hazikubaliwi. Nafasi katika nambari kama “10 000” hupuuzwa. Fomula hazihesabiwi upya, misimbo huhifadhi sifuri za mwanzo, na kitabu cha kazi cha ingizo hakibadilishwi kamwe; matokeo huandikwa kwenye faili mpya.",
+    "rule.app_settings_only": "Mipangilio yote ya upangaji huwekwa katika programu na kuhifadhiwa katika settings.json. Ukurasa wa Vigezo katika kitabu cha kazi cha ingizo si wa lazima na hupuuzwa kwa arifa. Jina la ukurasa wa ingizo, safu mlalo ya vichwa na majina ya safu huwekwa katika settings.json. Kama kitabu cha kazi hakina ukurasa wa Sehemu na kina ukurasa mmoja tu, ukurasa huo hutumika. Tumia amri ya kiolezo cha ingizo kupata kitabu cha kazi chenye thamani zinazoungwa mkono na maelezo.",
+    "rule.emboss_positions": "Nafasi za kalibu ya embossing ni idadi ya juu ya nafasi za sehemu hii kwenye aina moja ya karatasi (idadi ya kalibu za embossing zilizopo). Muundo ni kama wa nafasi za kalibu ya foili: “10+10” = 20; desimali hukatwa kwenda chini; tupu au sifuri ni bila kikomo. Inatumika tu kwa sehemu zenye thamani ya Embossing. Kwa sehemu yenye foili na embossing, kikomo kidogo kati ya viwili ndicho kinatumika.",
+    "rule.emboss_die_purchase": "Ununuzi wa kalibu za ziada za embossing ukiwa umezimwa (chaguo-msingi), ingizo Nafasi za kalibu ya embossing linapunguza nafasi za sehemu kwenye aina moja ya karatasi. Ukiwashwa, kikomo kinaondolewa; muhtasari wa sehemu unaonyesha kalibu za embossing za ingizo na za kununua (= nafasi za juu katika mpangilio mmoja − kalibu za embossing za ingizo). Kununua kalibu za embossing hakuondoi kikomo cha kalibu za foili, na kinyume chake."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "ndiyo",
+      "Maandishi (seli za nambari husomwa pia kama maandishi). Lazima iwe ya kipekee; herufi kubwa/ndogo ni muhimu na nafasi za ziada hufupishwa.",
+      "Jina tupu katika safu mlalo isiyo tupu au jina linalojirudia ni HITILAFU; unganisha safu mlalo za sehemu ileile."
+    ],
+    "RequiredQty": [
+      "ndiyo",
+      "Nambari kamili >= 0: seli ya nambari, maandishi kama “10 000”, au “5000,0” yenye sehemu ya desimali sifuri. Sifuri huruka safu mlalo.",
+      "Tupu, maandishi yasiyo nambari, idadi ya desimali, thamani hasi, au fomula bila thamani iliyohifadhiwa ni HITILAFU."
+    ],
+    "Colors": [
+      "ndiyo (inaweza kuwa tupu)",
+      "Tenganisha wino kwa nukta-mkato; koma hukubaliwa kwa onyo. CMYK inamaanisha Cyan, Magenta, Yellow na Black. Tumia “+” kutenganisha mbele na nyuma. Kila upande umewekewa kikomo cha juu kilichowekwa (kamwe zaidi ya 7).",
+      "Kuzidi kikomo cha wino ni HITILAFU. Koma badala ya nukta-mkato na alama za ziada za kujumlisha hukubaliwa kwa onyo."
+    ],
+    "Lacquer_VD": [
+      "ndiyo (inaweza kuwa tupu)",
+      "Vanishi ya maji ya mzunguko wa kwanza. Tumia “+” kutenganisha mbele na nyuma.",
+      "Thamani isiyo na neno kuu la vanishi ({keywords}) husababisha onyo kwa sababu inaweza kuwa dokezo."
+    ],
+    "Lacquer_VD2": [
+      "ndiyo (inaweza kuwa tupu)",
+      "Vanishi ya maji ya mzunguko wa pili. Tumia “+” kutenganisha mbele na nyuma. Mizunguko miwili ni huru.",
+      "Thamani isiyo na neno kuu la vanishi ({keywords}) husababisha onyo kwa sababu inaweza kuwa dokezo."
+    ],
+    "Lacquer_UF": [
+      "ndiyo (inaweza kuwa tupu)",
+      "Jina la vanishi ya UV; tumia “+” kutenganisha mbele na nyuma.",
+      "Ukaguzi uleule wa maneno kuu ya vanishi kama wa vanishi ya maji; maneno kuu yanayokubaliwa ni pamoja na {keywords}."
+    ],
+    "Embossing": [
+      "ndiyo (inaweza kuwa tupu)",
+      "Jina la kalibu ya embossing. Tupu inamaanisha hakuna embossing.",
+      "—"
+    ],
+    "FoilColor": [
+      "hapana (tupu inamaanisha hakuna foili)",
+      "Weka malighafi ya foili pekee, kwa mfano Fedha au Dhahabu. Malighafi husanifishwa kwa kamusi ya sehemu ya 5.",
+      "Rangi zisizojulikana au maneno ya ziada hukubaliwa kama malighafi tofauti kwa onyo."
+    ],
+    "FoilElement": [
+      "hapana",
+      "Muundo au kipengele cha kalibu ya foili, kwa mfano “__/__” au “Jani”. Kalibu ni malighafi pamoja na muundo; muundo tupu unamaanisha malighafi pekee.",
+      "Kipengele bila rangi ya foili ni HITILAFU. Maelezo au tarehe katika kipengele husababisha onyo."
+    ],
+    "FoilLegacy": [
+      "hapana",
+      "Muundo wa zamani uliotumika kabla ya toleo 3.7.0, wenye malighafi na kipengele katika thamani moja (kwa mfano “Fedha __/__”). Bado unakubaliwa, lakini hautumiki katika kiolezo hiki.",
+      "Kujaza hii pamoja na safu mpya za rangi au kipengele cha foili katika safu mlalo ileile ni HITILAFU."
+    ],
+    "Debossing": [
+      "hapana",
+      "Mchakato au jina la kalibu ya debossing. Tupu inamaanisha hakuna.",
+      "—"
+    ],
+    "FoilMax": [
+      "hapana",
+      "Idadi ya juu ya nafasi za sehemu hii kwenye karatasi moja. Nambari kamili, desimali iliyoshushwa, au jumla kama “10+10”. Tupu au sifuri inamaanisha bila kikomo; inatumika tu kwa sehemu zenye foili.",
+      "Maandishi batili au thamani hasi ni HITILAFU. Thamani kwa sehemu isiyo na foili hupuuzwa kwa ujumbe wa taarifa."
+    ],
+    "Code": [
+      "hapana",
+      "Maandishi; sifuri za mwanzo huhifadhiwa (kwa mfano “00123456”). Seli ya nambari husomwa kama tarakimu zake; tazama sehemu ya 8 kwa tahadhari za muundo wa nambari.",
+      "—"
+    ],
+    "NewItem": [
+      "hapana",
+      "Maandishi au nambari. Huonyeshwa karibu na sehemu katika matokeo.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "hapana",
+      "Ustahimilivu wa ziada mahususi wa sehemu, kwa asilimia. Tupu hutumia ustahimilivu wa jumla wa programu.",
+      "Thamani hasi, maandishi yasiyo nambari, au thamani zinazozidi 999,999,999 ni HITILAFU."
+    ],
+    "PartTolMinusPct": [
+      "hapana",
+      "Ustahimilivu wa upungufu mahususi wa sehemu, kwa asilimia. Tupu hutumia ustahimilivu wa jumla wa programu.",
+      "Sawa na ustahimilivu wa ziada."
+    ],
+    "EmbossMax": [
+      "hapana",
+      "Idadi ya juu ya nafasi za sehemu hii kwenye karatasi moja (idadi ya kalibu za embossing zilizopo). Nambari kamili, desimali iliyokatwa chini, au jumla kama \"10+10\". Tupu au sifuri ni bila kikomo; inatumika tu kwa sehemu zenye embossing.",
+      "Maandishi batili au thamani hasi ni HITILAFU. Thamani ya sehemu isiyo na embossing hupuuzwa pamoja na ujumbe wa taarifa."
+    ]
+  },
+  "template_values": {
+    "так": "ndiyo",
+    "ні": "hapana",
+    "Рекомендовано": "Inapendekezwa",
+    "Приймається, інформаційне повідомлення": "Imekubaliwa; ujumbe wa taarifa",
+    "Приймається з попередженням": "Imekubaliwa kwa onyo",
+    "Рядок пропускається": "Safu mlalo imerukwa",
+    "Конгрев CCR": "Embossing CCR",
+    "Конгрев A": "Embossing A",
+    "Конгрев B signature": "Sahihi ya embossing B",
+    "Конгрев": "Embossing",
+    "Лак матовий": "Vanishi isiyong’aa",
+    "ВД лак матовий": "Maji isiyong’aa",
+    "ВД лак глянцевий": "Maji inayong’aa",
+    "УФ лак глянцевий": "UV inayong’aa",
+    "Листок": "Jani",
+    "Квітка": "Ua",
+    "Логотип": "Nembo",
+    "Низ Листок": "Jani la chini",
+    "Листок верх": "Jani la juu"
+  },
+  "variant_text": {
+    "без порушень": "bila ukiukaji",
+    "гірше за всіма показниками": "mbaya zaidi kwa vipimo vyote",
+    "краще за всіма показниками": "bora zaidi kwa vipimo vyote",
+    "найкращий (Парето)": "bora (Pareto)",
+    "розкладка та сама": "mpangilio uleule",
+    "є порушення допуску — без поступок не застосовувати": "ukiukaji wa ustahimilivu — usitumie bila makubaliano",
+    "не є параметром програми": "si kigezo cha programu",
+    "немає значень для застосування": "hakuna thamani za kutumia",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "ustahimilivu mahususi wa sehemu huwekwa katika safu za ingizo PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "mpango mkuu",
+    "без змін": "hakuna mabadiliko",
+    "допуск: ": "ustahimilivu: ",
+    "точно в кількість: ": "idadi kamili: ",
+    "нові пари на аркуші: ": "jozi mpya kwenye karatasi: ",
+    "розділено пар: ": "jozi zilizotenganishwa: ",
+    "гірший за №": "mbaya kuliko na.",
+    "тип. за +": "mipangilio kwa +",
+    " чистих аркушів (": " karatasi halisi (",
+    " аркушів на тип)": " karatasi kwa kila mpangilio)",
+    "та сама кількість типів, −": "idadi ileile ya mipangilio, −",
+    "та сама кількість типів, +": "idadi ileile ya mipangilio, +",
+    " чистих аркушів — гірше": " karatasi halisi — mbaya zaidi",
+    "тип. за −": "mipangilio kwa −",
+    "−1 типу": "mpangilio mmoja pungufu",
+    "мінімальне N деталей з допуском без порушень": "N ndogo zaidi ya sehemu zinazoruhusiwa ustahimilivu bila ukiukaji",
+    "найменше достатнє N деталей з допуском": "N ndogo zaidi inayotosha ya sehemu zinazoruhusiwa ustahimilivu",
+    "мінімальний допуск угору": "ustahimilivu wa chini kabisa wa ziada",
+    "мінімальний допуск униз": "ustahimilivu wa chini kabisa wa upungufu",
+    "Пошук:": "Utafutaji:",
+    "Закуповувати додаткові кліше конгреву": "Ruhusu ununuzi wa kalibu za ziada za embossing"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} nafasi",
+      "other": "{count} nafasi"
+    },
+    "column": {
+      "one": "{count} safu wima",
+      "other": "{count} safu wima"
+    },
+    "row": {
+      "one": "{count} safu mlalo",
+      "other": "{count} safu mlalo"
+    },
+    "flow": {
+      "one": "{count} njia ya foili",
+      "other": "{count} njia za foili"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nKaratasi: {sheet}\nSafu wima za ingizo: {columns}\n{description}",
+    "active_settings": "\nMipangilio inayotumika: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Utafutaji wa heuristiki: njia mbadala {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Modeli kamili: kikundi {0}/{1} (sehemu {2})"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Imekamilika: mipangilio {0}, karatasi halisi {1}, hali: {2}, ukaguzi wa ndani: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "ujazo: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — kinyume"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= chaguomsingi)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Ndiyo"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Hapana"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "HITILAFU: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "HITILAFU {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "N iliyoshirikiwa: kikundi {0} — njia mbadala ya “idadi kamili”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Mipangilio mbadala: kikundi {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Nini kinazuia uboreshaji: kikundi {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Gharama ya mipangilio: kikundi {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "mpangilio {0}"
+    ],
+    [
+      "{0} типи",
+      "mipangilio {0}"
+    ],
+    [
+      "{0} типів",
+      "mipangilio {0}"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Uboreshaji: hatua {0} (mipangilio {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Njia mbadala: {0}/{1} (michakato: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Njia mbadala: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Jozi na utafutaji: {0}/{1} (michakato: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Jozi na utafutaji: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Matokeo: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Njia: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Ulinganisho: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Hitilafu: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Ripoti: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Imeghairiwa na mtumiaji. Faili zisizokamilika zimeondolewa: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Hali: {0} · ukaguzi wa ndani SAWA ({1}/{2}) · mipangilio: {3} (kikomo cha chini {4}) · karatasi halisi: {5} · sek {6}"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Ukaguzi wa ndani: HITILAFU ({0}) — tazama ukurasa wa “Ukaguzi wa ndani”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Matokeo hayakufaulu ukaguzi wa ndani: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Mipangilio: {0} (kikomo cha chini {1}; kiwango cha chini kilichothibitishwa: {2}) · karatasi halisi: {3} · ukiukaji: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. na. {1} {2} — mipangilio {3}, karatasi halisi {4}"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Muda: {0} · miito ya CP-SAT: {1}, kikomo cha muda kimefikiwa: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — sek {1} ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Onyo: miito {0} ya kitatuzi ilisimamishwa na muda halisi na si kikomo cha kuamua mapema — sehemu hii ya matokeo inaweza kutofautiana kwenye kompyuta nyingine (ukurasa wa “Muda wa kila hatua”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; mbadala wa PuLP/HiGHS/CBC (bila CP-SAT tu): ongeza kikomo cha muda cha mshauri."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Ukaguzi wa kitabu cha kazi cha ingizo: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Njia mbadala na. {0} “{1}” imetumika: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Faili: {0}. Chagua safu mlalo na ubofye “Tumia iliyochaguliwa”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Kikokotoo cha mipangilio • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Akiba ya kitatuzi imefutwa (faili: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "imechaguliwa: {0} (haitumiki: “Sehemu za akiba” = Hapana)"
+    ],
+    [
+      "вибрано: {0}",
+      "imechaguliwa: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Kiolezo cha ingizo: hitilafu — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Vigezo vina hitilafu: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Faili haikupatikana: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Faili ya mipangilio: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json imeharibika ({0}) — mipangilio chaguomsingi imetumika. Faili haikubadilishwa."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json imeharibika ({0}) — mipangilio chaguomsingi imetumika."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Mipangilio yangu (user_settings.json) ina hitilafu: {0} — thamani chaguomsingi zimetumika."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, chaguomsingi {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Kuanzia {0} hadi {1} sekunde. Chaguomsingi {2} sek."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Imewekwa na hali ya “{0}” ({1}). Ili kubadilisha, chagua hali ya “Mwongozo”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Kori za CPU: {0} — inapendekezwa: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "hadi ~{0} {1} kwa kila kikundi cha sehemu + uboreshaji {2}; njia mbadala — hadi ~{3} kwa kila kikundi katika kila tukio"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Kiwango cha mashine (settings.json → machine pekee): idadi ya juu ya njia za foili (vipachiko) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” haiwezekani kwa mipangilio ya sasa — “{2}” imechaguliwa."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Imefifishwa “{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Haitumiki “{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Kumbukumbu kamili ya mabadiliko iko katika CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "toleo {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Kiolezo cha ingizo: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Mwongozo wa masharti: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Safu mlalo za mfano: {0}; jumbe za kikokotoo kwa kiolezo: hitilafu {1}, maonyo {2} (kwa makusudi — tazama ukurasa wa “Mwongozo wa safu mlalo”)."
+    ],
+    [
+      "Папка: {0}",
+      "Folda: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (haipo kwenye kitabu cha kazi cha ingizo)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Haijajazwa: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Modeli kamili (OR-Tools CP-SAT) kwa kila kikundi (heuristiki: {0} → mipangilio {1})"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Modeli kamili ({0}) kwa kila kikundi (heuristiki: {1} → mipangilio {2})"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristiki (mbadala pekee)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: highspy imeshindwa kupakiwa: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Mipangilio kabla/baada: {0} → {1}; nje ya ustahimilivu: {2}; juu ya N yenye ustahimilivu: {3}; karatasi halisi: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "SAWA ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "VM mzunguko 1: {0}; VM mzunguko 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "mbele — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "nyuma — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: sehemu {0} zaidi zenye ustahimilivu kuliko inavyoruhusiwa — ongeza “{1}” au ruhusu michanganyiko"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "N iliyoshirikiwa imegawanywa kati ya vikundi (haitoshi kwa vyote): kikundi — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "kikomo cha chini kimefikiwa ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Ili kupata {0} badala ya {1}: chaguo A — ziada pekee: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Chaguo B — upungufu pekee: {0}. Ustahimilivu mahususi wa sehemu — safu za PartTolPlusPct / PartTolMinusPct, au hali ya “mipangilio ya chini kabisa”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Chaguo B — upungufu pekee: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "haiwezekani hata kwa makubaliano hadi {0} % ya idadi (imethibitishwa)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "haiwezekani hata kwa makubaliano hadi {0} % ya idadi (haijathibitishwa ndani ya kikomo cha muda)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = Inaruhusiwa: jozi +{1} katika kikundi, jozi +{2} na vikundi vingine (tazama “Njia mbadala za hesabu” na “Kuzuia vikundi”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Chini ya {0} haiwezekani: sehemu nyingi hivyo za kikundi haziendani kwa jozi (wino, vanishi, foili, embossing)."
+    ],
+    [
+      "зворот: {0}",
+      "nyuma: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "wino {0} pamoja > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Imeondolewa na swichi: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "kik. {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "kwa idadi ileile ya mipangilio, bila ukiukaji na karatasi zisizozidi +{0} % — haikupatikana ndani ya kikomo cha muda cha mshauri; vikundi vyenye ukiukaji wa ustahimilivu au karatasi ya sehemu havizingatiwi"
+    ],
+    [
+      "так: −{0} тип",
+      "ndiyo: mpangilio −{0}"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "mipangilio {0}, karatasi halisi {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Ndani ya ustahimilivu, lakini zaidi ya sehemu {0}: zilizochapishwa {1}, zinazoruhusiwa {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Ndani ya ustahimilivu, lakini zaidi ya sehemu {0}"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Idadi iko ndani ya ustahimilivu, lakini sehemu nyingi kuliko zinazoruhusiwa zinatofautiana na idadi iliyoagizwa ({0}) — ongeza N au ruhusu michanganyiko"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Foili imewekwa katika muundo wa zamani wa “Foil” (rangi na kipengele katika jina moja; safu mlalo: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Hakuna viwango vya maandalizi ya mashine kwa wino {0} — kundi la wino {1} lilitumika"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: zilizochapishwa {1}, zinazoruhusiwa {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Sehemu: {0}, idadi: vipande {1}, vikundi vinavyoendana: {2}, mipangilio angalau: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Hitilafu: {0}, maonyo: {1}. Kitabu cha kazi kinaweza kuhesabiwa."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Hitilafu: {0}, maonyo: {1}. Rekebisha hitilafu katika kitabu cha kazi cha ingizo kabla ya kuhesabu."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Vipengele vya kugonga foili moto” = “{0}”: ina dokezo / tarehe “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Nafasi za kalibu ya foili” = {0} → 0 baada ya kushusha — hakuna kikomo"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Nafasi za kalibu ya foili” = {0}, lakini hakuna foili iliyobainishwa — nambari inapuuzwa na haizuii uwekaji"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Rangi ya foili” = “{0}”: rangi haijatambuliwa"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Rangi ya foili” = “{0}”: inafanana na “{1}”, lakini ina maneno ya ziada “{2}” — imekubaliwa kama malighafi tofauti (roli ya foili) “{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Rangi ya foili” = “{0}”: inafanana na “{1}”, lakini ina maneno ya ziada “{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Zaidi ya “+” moja katika wino / vanishi (safu mlalo: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Vipengele vya kugonga foili moto: majina yanayofanana yenye tahajia tofauti yameunganishwa: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Rangi ya foili (kama ilivyo kwenye faili): majina yanayofanana yenye tahajia tofauti yameunganishwa: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Embossing: majina yanayofanana yenye tahajia tofauti yameunganishwa: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Wino zinazofanana zenye tahajia tofauti zimeunganishwa: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: majina yanayofanana yenye tahajia tofauti yameunganishwa: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Acha rangi pekee kwenye safu; muundo / kalibu huenda kwenye “Vipengele vya kugonga foili moto”. Vinginevyo ni malighafi tofauti “{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: “{1}” haifanani na jina la vanishi"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Wino zilizotenganishwa kwa koma — zimesomwa kama wino tofauti (safu mlalo: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Foili “{0}”: malighafi haijatambuliwa — imekubaliwa kama malighafi tofauti “{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Foili “{0}”: jina lina dokezo / tarehe “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Kitabu cha kazi cha ingizo hakikupatikana: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "mipangilio {0}, karatasi halisi {1}, ziada vipande {2}"
+    ],
+    [
+      "гірший за №{0}",
+      "mbaya kuliko na. {0}"
+    ],
+    [
+      "допуск: {0}",
+      "ustahimilivu: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "idadi kamili: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "jozi mpya kwenye karatasi: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "jozi zilizotenganishwa: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "mipangilio −{0} kwa karatasi halisi +{1} (karatasi {2} kwa kila mpangilio)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "mipangilio +{0} kwa karatasi halisi −{1}"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "idadi ileile ya mipangilio, karatasi halisi −{0}"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "idadi ileile ya mipangilio, karatasi halisi +{0} — mbaya zaidi"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ upunguzaji wenye faida zaidi wa mipangilio: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Embossing kwenye karatasi: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Vipengele vya foili katika njia moja: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Debossing kwenye karatasi: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Ustahimilivu wa ziada {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Ustahimilivu wa upungufu {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Karatasi za chini kwa kila mpangilio {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Ustahimilivu kwa sehemu {0}"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Sehemu katika mipangilio isiyozidi {0}"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Mchanganyiko wa CMYK na Pantone umeruhusiwa + ustahimilivu wa ziada {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Mchanganyiko wa CMYK na Pantone umeruhusiwa + ustahimilivu kwa sehemu {0}"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Jozi: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Utafutaji: ustahimilivu wa chini kabisa wa ziada {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Utafutaji: ustahimilivu wa chini kabisa wa upungufu {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (sasa {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "thamani zilizokaguliwa: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "hali: haijathibitishwa — haikupatikana ndani ya {0} katika kikomo kifupi cha muda"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Ushauri wa kikundi {0}, chaguo {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "na. {0} juu ya {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "na. {0} chini ya {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Si mipangilio ya programu: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "sehemu: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "kiwango cha chini {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "ingizo {0}, muhtasari {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Kila sehemu ndani ya ustahimilivu (+{0} % / −{1} %, ustahimilivu mahususi wa sehemu)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Kila sehemu ndani ya ustahimilivu (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Wino kwa kila upande ≤ {0} na “Idadi ya wino” = upande mkubwa zaidi"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Mchoro: malighafi moja ya foili kwa kila njia{0}; kikomo cha njia za foili"
+    ],
+    [
+      "статус {0}",
+      "hali {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "vikundi {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} zinazojirudia"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Sehemu zenye idadi ≠ iliyoagizwa ≤ N ({0}); “Ndani ya ustahimilivu” katika “Muhtasari wa sehemu” = hesabu huru"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "kwa ustahimilivu: {0}, zinazoruhusiwa: {1}, “Ndani ya ustahimilivu”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "kurasa {0}, mipangilio {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "ushauri uliokaguliwa: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "gridi safu {0}, maelezo ya alama kuanzia {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Kanuni”: jiometri ya karatasi = vigezo vya utekelezaji ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Kila sehemu katika mipangilio isiyozidi “Idadi ya juu ya mipangilio kwa kila sehemu” ({0}); safu za “Muhtasari wa sehemu” = hesabu huru"
+    ],
+    [
+      "найбільше: {0}",
+      "kiwango cha juu: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "vipengele vifupi: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Kikundi {0} (sehemu {1})"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Kikundi {0} (sehemu {1}) — “idadi kamili” (N iliyoshirikiwa)"
+    ],
+    [
+      "типів: {0}",
+      "mipangilio: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "hatua zilizokubaliwa: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "kikundi {0}: kiini cha kutowezekana, hesabu {1}, katika kiini {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "kikundi {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "michakato: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "matukio yaliyohesabiwa upya: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "yanayofanana kwa vigezo (matokeo yamechukuliwa kutoka la kwanza): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "jumla ya muda wa michakato ya wafanyakazi sek {0}"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "“Nafasi za kalibu ya embossing” = {0} → 0 baada ya kukata kwenda chini — bila kikomo"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "“Nafasi za kalibu ya embossing” = {0}, lakini embossing haijatajwa — nambari hupuuzwa na haipunguzi upangaji"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Hakuna hatua inayohitajika; ikiwa sehemu ina embossing, jaza “{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "“Ruhusu ununuzi wa kalibu za ziada za embossing” = {0}: kikomo cha “Nafasi za kalibu ya embossing” hakitumiki"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Sehemu inaweza kuchukua nafasi zisizozidi {0} kwenye karatasi (“Nafasi za kalibu ya embossing”), na hakuna sehemu zinazooana kujaza nafasi {1} zilizobaki: washa “Ruhusu ununuzi wa kalibu za ziada za embossing”, badilisha “Embossing kwenye karatasi moja”, au ongeza thamani katika safu"
+    ]
+  ]
+}

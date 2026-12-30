@@ -1,0 +1,286 @@
+521 Baskıya göndermeyin — “Otomatik kontrol” sayfasına bakın
+523 Güncelleme şimdi indirilip yüklensin mi? Uygulama yeniden başlatılacak; ayarlar, şablonlar, girdi/çıktı verileri ve günlükler korunacaktır.
+524 Güncellemeyi yüklemeden önce hesaplamanın bitmesini bekleyin.
+525 Yükleme yalnızca Windows için taşınabilir EXE sürümünde kullanılabilir.
+526 Yeniden başlatılacak uygulama EXE dosyası belirlenemedi.
+527 Uygulama paketinin tamamını yeniden çıkarmanız gerekiyor.
+528 %100’e sıfırla (Ctrl + 0). Yakınlaştırmak için Ctrl + fare tekerleğini kullanın.\n“Ayarlarımı hatırla” etkinken ölçek ve tema kaydedilir.
+529 Hesaplamayı herhangi bir aşamada durdurur. Bu çalıştırmada kısmen yazılmış dosyalar silinir.
+530 Dizilim sayısı, ihlaller ve en iyi alternatifler hesaplamadan sonra burada görünür.
+531 Hesaplama çalıştırmadan hızlı kontrol: yinelenen adlar, boş adetler, şüpheli vernik veya folyo ve çok fazla renk.
+532 Ayarlarını Parametreler sekmesine kopyalamak için “Hesaplama varyantları” sayfasından bir satır seçin.
+533 Dizilim türlerini, adetleri ve parça yerleşimini karşılaştırmak için iki PrintPlan_*.xlsx dosyası seçin.
+534 Farklı folyo öğeleri; folyosuz parça yok
+535 Tabaka başına en fazla mürekkep sayısı (sulu vernik hariç; en çok 7)
+536 Ön-arka baskılı parçaları yalnızca ön yüzü baskılı parçalarla karıştır
+537 İkinci geçişte sulu verniği olan ve olmayan parçaları karıştır
+538 İkinci geçiş sulu vernik. Yasak (varsayılan): bir tabakadaki her parça aynı ikinci geçiş verniğini kullanmalı ya da hiç kullanmamalıdır. İzin verilir: yalnızca bazı parçalar ikinci geçişi gerektirebilir, ancak iki farklı ikinci geçiş verniği uyumsuz kalmaya devam eder.
+539 Colors, her iki sulu vernik sütunu ve Lacquer_UF içinde “+” işaretinden sonraki metin arka yüzü tanımlar. Varsayılan olarak izin verilir: arka yüzü baskılı parçalar yalnızca ön yüzü baskılı parçalarla aynı tabakayı paylaşabilir.
+540 Bir tabakada folyo baskılı ve folyosuz parçaları karıştır
+541 Bir tabakada farklı folyo malzemeleri (gümüş + altın)
+542 Tek şeritte (sütunda) folyo öğeleri (klişeler)
+543 Parça başına en fazla dizilim türü (0 = sınırsız)
+544 CP-SAT işçileri (deterministik modda sabit)
+545 Ana hesaplama: parça grubu başına süre sınırı, sn
+546 “Bir dizilim türünü kaldır” danışmanı: seçenek başına süre sınırı, sn
+547 Varyantlar: dizilim türleri en aza indirildikten sonra tabaka sayısını iyileştir, sn
+548 “Dizilim türü maliyeti”: dizilim sayısı başına süre sınırı, sn
+549 2–3 dizilim türünü iyileştir: grup başına süre sınırı, sn (0 = kapalı)
+550 Düşük performanslı bilgisayar (en fazla 4 çekirdek, 8 GB RAM): daha kısa sınırlar ve 4 işçi. Varyantlar yine paralel çalışır. Dizilim havuzu ve iyileştirme etkindir; bu nedenle dizilim türü sayısı genellikle Orta moddakiyle aynıdır, tabaka sayısı biraz daha yüksek olabilir.
+551 Tipik ofis bilgisayarı (4–8 çekirdek): dengeli ayarlar. Varsayılan.
+552 Yüksek performanslı bilgisayar (8+ çekirdek, 16+ GB): daha uzun sınırlar, 16 işçi, daha fazla iyileştirme, 3 alternatif ve daha iyi sonuçlar ile daha fazla seçenek için daha çok anahtar çifti; hesaplamalar birkaç kat daha uzun sürer.
+553 Tüm sınırları ve sayıları elle ayarlayın (aşağıdaki alanlar düzenlenebilir hale gelir).
+554 Hafif / Orta / Ağır ön ayarları süre sınırlarını, CP-SAT işçilerini, alternatifleri ve anahtar çiftlerini belirler (aşağıdaki alanlar salt okunurdur). Manuel modda aşağıdaki alanları düzenleyin.\nMod, CPU çekirdek sayısından bağımsızdır; bu nedenle aynı mod her bilgisayarda aynı sonucu verir; yavaş bilgisayarlar daha uzun sürer. Çekirdek sayısına dayalı öneri sağda gösterilir.
+555 Kesin çözücüler için süre sınırları. Daha yüksek bir sınır sonucu iyileştirebilir (basılacak daha az tabaka),\nancak daha uzun sürer. Dizilim türü sayısı genellikle birkaç saniye içinde kanıtlanır.
+556 Stok parçalar (girdi çalışma kitabındaki parçaları işaretleyin):
+557 Fazla adet toleransı sınırı olmadan sipariş edilen adedin üzerinde basılabilecek stok parçaları seçin (fazlalık stoğa gider). “Stok parçalar” Evet olduğunda geçerlidir.
+558 İhlalleri veya bir dizilim türünü ortadan kaldıran en küçük N’yi ve en küçük fazla/eksik adet toleransını arar.
+559 Girdi çalışma kitabında Colors / sulu vernik 1. geçiş / sulu vernik 2. geçiş / Lacquer_UF içindeki “+” ön yüzü (“+” öncesi) ve arka yüzü (“+” sonrası) ayırır.\nMürekkep sınırları, CMYK/Pantone, her sulu vernik geçişi ve UV vernik her yüz için ayrı ayrı kontrol edilir.
+560 Evet (varsayılan): aynı girdi ve ayarlar, sabit sayıda CP-SAT işçisi ve deterministik süre sınırlarıyla her bilgisayarda aynı sonucu verir. Hayır: çok çekirdekli bilgisayarlarda daha hızlı, ancak sonuçlar çalıştırmalar arasında hafifçe değişebilir.
+561 Varsayılan: Hayır (v3.6.3). Sonuçlar yalnızca girdi çalışma kitabına ve ayarlara bağlıdır. Evet: en iyi dizilimler uygulamanın yanındaki önbellek klasörüne kaydedilir ve aynı siparişin bir sonraki hesaplamasında başlangıç noktası olarak kullanılır (ayarlar değişse bile, dizilim geçerli kaldığı sürece).
+562 Evet: sezgisel yöntemin, kesin modelin, önbelleğin, tek parça çalıştırmalarının ve çiftlerin bulduğu tüm dizilimler bir havuzda toplanır; ayrı bir model dizilim türlerinin ve adetlerin en iyi birleşimini seçer.
+563 Evet: bir dizilim türünün kaldırılmasını hangi parçanın veya kuralın engellediğini gösteren bir “Engeller” sayfası ekler.
+564 1 ile 7 arası. Bir tabaka 7’den fazla mürekkep içeremez (sulu verniğin ayrı bir bölümü vardır).
+565 Her zaman yüzde girin: 15 veya %15 değeri %15 anlamına gelir; 0,5 değeri %0,5 anlamına gelir. En çok %999.999.999 (fiilen sınırsız).
+566 Her zaman yüzde girin. 0 eksik basıma izin vermez; 100 veya daha fazlası 1 adede kadar basıma izin verir (bir parçanın adedi sıfır olamaz).
+567 Tolerans en fazla N parçaya uygulanır (hangilerinin olacağını program seçer); diğer tüm parçalar tam sipariş adedinde basılır.\nÖneriler için “Tür rezervi”, “Grup engelleme” ve “Tür maliyeti” sayfalarına bakın.
+568 Parçaları tabakalara yerleştirir. Girdi çalışma kitabı değiştirilmez; sonuçlar ayrı bir dosyaya kaydedilir.
+570 Evet: seçilen stok parçalar fazla adet toleransı sınırı olmadan sipariş edilen adedin üzerinde basılabilir; fazlalık stoğa gider ve N’ye sayılmaz.\nHayır (varsayılan): diğer tüm parçalar için normal tolerans geçerlidir.
+571 Hayır (varsayılan): “Folyo klişe konumları” sütunu, bir parçanın tabakada kaplayabileceği konum sayısını klişe sayısıyla sınırlar.\nEvet bu sınırı kaldırır ve ek klişe satın almaya izin verir; satın alınacak sayı “Parça özeti” sayfasındaki “Satın alınacak folyo klişeleri” sütununda görünür.\nBu sütun yalnızca folyolu parçalar için geçerlidir (“Folyo rengi” sütunu veya eski Foil sütunu).
+572 Bir alternatif, ana sonuçtan bu yüzdeye kadar daha fazla tabaka (makine hazırlığı dahil) kullanabilir.
+573 Girdi çalışma kitabında Colors, birinci ve ikinci geçiş sulu vernik sütunları ve Lacquer_UF içindeki “+” ön yüzü (“+” öncesi) ve arka yüzü (“+” sonrası) ayırır.\nHer sulu vernik geçişi, mürekkep sınırı, CMYK/Pantone ve UV vernik her yüz için ayrı ayrı kontrol edilir.
+574 Etkin: ayarlarınız, süre sınırları, ölçek ve tema user_settings.json içine kaydedilir ve bir sonraki sefer varsayılanlara (settings.json) göre önceliklidir.\nEtkin değil: uygulama her seferinde varsayılan ayarlarla başlar.
+575 Tüm alanları varsayılan değerlerine (settings.json) geri yükler. Onay gerekir.
+576 Kaydedilmiş dizilimleri önbellek klasöründen siler. Bir sonraki hesaplama sıfırdan başlar.
+577 Seçilen klasörde, her sütun için geçerli değer örnekleri içeren bir girdi çalışma kitabı şablonu ve bir koşullar kılavuzu (.md) oluşturur. Bu dosyalar, yöneticilerin elektronik tablolarını hesaplayıcının biçimine dönüştürmesi için bir yapay zekâya verilebilir.
+578 Uygulama klasörünü açar ve sonuçları karşılaştırmak üzere başka bir kullanıcıyla paylaşabilmeniz için ayar dosyasını (user_settings.json veya settings.json) seçer.
+579 “Folyo rengi” sütunu (veya eski Foil sütunu). TABAKA düzeyi: İzin verilir, folyolu ve folyosuz parçaların bir tabakayı paylaşmasına izin verir; Yasak, tabakanın yalnızca folyolu ya da yalnızca folyosuz parçalar içermesini gerektirir.\nFolyosuz parçaların bir şeridi paylaşıp paylaşamayacağını “Tek şeritte folyo öğeleri” ayarı belirler.
+580 Folyo malzemesi “Folyo rengi” sütunundan gelir ve malzeme sözlüğüyle normalleştirilir (örneğin Gümüş). Bir şerit her zaman tek malzeme kullanır.
+581 Şerit, tabakanın uzun kenarı boyunca uzanan bir sütundur. Farklı folyo renkleri hiçbir zaman bir şeridi paylaşamaz.\n“Şeritte bir folyo öğesi” yalnızca aynı öğeye izin verir.\n“Bir folyo öğesi ve folyosuz parçalar” bir öğeye ve folyosuz parçalara izin verir.\n“Farklı folyo öğeleri; folyosuz parça yok” farklı öğelere izin verir ancak folyosuz parçalara izin vermez.\n“Farklı folyo öğeleri ve folyosuz parçalar” (varsayılan) hepsine birlikte izin verir.\nBir şeridi doldurmak için yeterli klişe yoksa (birinci ve üçüncü mod), daha fazla klişe satın alın veya kısmi tabakaya izin verin.
+582 Yalnızca CMYK mürekkepleri kullanan parçaların Pantone’lu parçalarla bir tabakayı paylaşmasına izin verir.
+583 Lacquer_UF sütunu. İki farklı UV vernik aynı tabakada hiçbir zaman kullanılamaz.
+584 Embossing sütunu. Homojen: tüm parçalar aynı klişeyi kullanır veya hiçbiri kullanmaz. Bir öğe, kabartmasız: bir klişe, kabartmasız parçalarla birleştirilebilir. Herhangi bir karışım (varsayılan): farklı klişeler ve kabartmasız parçalar bir tabakayı paylaşabilir.
+585 Debossing sütunu. Homojen (varsayılan): tüm parçalar aynı çukur kabartma değerini kullanır veya hiçbiri kullanmaz. Karma mod, çukur kabartması olmayan parçalarla birlikte bir çukur kabartma değerine izin verir.
+586 Norm çalışma kitabındaki makine hazırlık normları: adet artışına ve renk sayısına bağlı olarak dizilim adedinin bir yüzdesi.
+587 Fazla/eksik adet toleransı, siparişteki en fazla bu kadar parçaya uygulanır. Diğer tüm parçalar tam sipariş adedinde basılır. Toleransı hangi parçaların alacağını uygulama seçer.
+588 Aynı parçanın yer alabileceği en fazla farklı dizilim türü sayısı (T1, T2, …). 1, her parçanın tek bir dizilim türünde yer aldığı anlamına gelir; 0 sınırsız demektir; varsayılan 2’dir. Bu kısıt sezgisel yönteme, kesin modele, varyantlara ve otomatik kontrole (V49) uygulanır.
+589 Yalnızca ARTIK tabaka için: bir parça tek başına bir tabakayı dolduramadığında (örneğin yalnızca iki folyo klişesi olduğu için) ve dolu bir tabaka fazladan bir dizilim türü gerektireceğinde veya toleransı ihlal edeceğinde kullanın.\nEvet, uyumlu parça grubu başına bir kısmi dizilim türüne izin verir; boş konumlar en aza indirilir (şemada “○ boş konum” olarak gösterilir).\nHayır (varsayılan): uyumlu parçalar kalan konumları tolerans kurallarına göre doldurur (toleranslı N parça ve “Stok parçalar”).
+590 “Kısmi artık tabaka” yalnızca tek başına bir tabakayı dolduramayan artık bir parça için geçerlidir (alan ipucuna bakın).
+591 “Parça başına en fazla dizilim türü”, aynı parçanın kaç farklı dizilim türünde yer alabileceğini sınırlar (0 sınırsız demektir).
+592 Hesaplama durdurulsun mu? Bu çalıştırmanın sonucu kaydedilmeyecek.
+593 Bu sonucun varyantı yok (hesaplama varyantlar olmadan çalıştırıldı).
+594 Girdi şablonunun ve koşullar kılavuzunun nereye kaydedileceğini seçin
+595 “Stok parçalar” Evet, ancak hiçbir parça seçilmedi (“Adet, tolerans, makine hazırlığı” sekmesine bakın).
+596 Ayarlarım kaydedildi (user_settings.json).
+597 “Ayarlarımı hatırla” kapalı; bir sonraki sefer varsayılanlar kullanılacak.
+598 Tüm parametreler, süre sınırları ve veri yapısı varsayılan değerlerine geri yüklensin mi?
+599 Mevcut bir Excel çalışma kitabı seçin (geçici bir ~$… dosyası değil).
+600 Ayarlar Parametreler sekmesine uygulandı.\nBu ayarlarla eksiksiz bir sonuç üretmek için “Baskı planı oluştur” düğmesini çalıştırın.
+601 Seçilen çalışma kitabı ve geçerli ayarlar için kurallar
+602 Hesaplama hâlâ çalışıyor. İptal edilip uygulamadan çıkılsın mı?
+603 Geçerli ayarlar varsayılanlardan (settings.json) farklı.\n\nuser_settings.json dosyasına kaydedilip o dosya gösterilsin mi? “Ayarlarımı hatırla” etkinleştirilecek.\nHayır — varsayılan settings.json gösterilir (geçerli ayarlarla EŞLEŞMEZ).
+604 \nHer iki dosyayı da yapay zekâya verin: şablon biçimi gösterir, kılavuz kuralları açıklar.
+605 settings.json bulunamadı; varsayılan ayarlar uygulandı. “settings.json’ı kaydet” düğmesiyle kaydedin.
+606 settings.json: şu için boş sütun başlığı: 
+607 settings.json: iki sütunun başlığı aynı
+608 settings.json: parça sayfası adı (sheets → parts) boş olamaz
+609 deterministik süre birimleri (8 çekirdekli bilgisayarda ≈ saniye; daha yavaş bilgisayarda daha uzun)
+610 İhlalsiz en iyi alternatifler (“Hesaplama varyantları” sayfasına bakın):
+611 Bir alternatifin ayarlarını uygulamak için “Alternatifi uygula…” seçeneğini kullanın.
+612 Ana sonuçtan daha iyi, ihlalsiz bir alternatif bulunamadı.
+613  çözücü çağrısı deterministik sınırda değil, gerçek zaman sınırında durduruldu; sonucun bu kısmı başka bir bilgisayarda farklı olabilir (“Aşama süreleri” sayfasına bakın). CP-SAT için settings.json → solver → det_wall_cap_sec = 0 yapın; PuLP/HiGHS/CBC yedeği (CP-SAT olmadan) için danışmanın süre sınırını artırın.
+614 Bir tabaka {L} şerit × şerit başına {S} konum = {POS} konum içerir. Şerit, besleme yönü boyunca bir çizgidir: {SPOS}. Folyosuz ızgara {PLAIN}; folyolu ise {FOILG} (bir şerit, tabakanın daha geniş kenarı boyunca bir sütun halinde uzanır). Tabaka geniş kenarı önde olacak şekilde beslenir ve döndürülmez. Her konum, baskı boyunca aynı parçayı korur. Şema ve PDF her konumu tanımlar; folyo, kabartma, sulu/UV vernik, CMYK/Pantone mürekkepleri ve arka yüz işlemlerini gösterir. Hücre kenarlıkları UV verniğin hangi yüzde olduğunu belirtir; folyo dolguları gerçek folyo malzemesini gösterir (beyaz folyo yok demektir; mor bilinmiyor demektir).
+615 Colors, her iki sulu vernik sütunu ve Lacquer_UF içinde “+” öncesindeki metin ön yüzü, sonrasındaki metin arka yüzü tanımlar. İki sulu vernik sütunu birinci ve ikinci geçişi birbirinden bağımsız belirtir. Folyo yüze göre bölünmez. Mürekkep sınırları, CMYK/Pantone uyumluluğu ve vernik kuralları her yüz için ayrı kontrol edilir; arka yüz kuralları yalnızca arka yüzü baskılı parçalara uygulanır. Makine hazırlığı daha büyük yüzün mürekkep sayısını kullanır. Sonuçlar ve şemalar her iki sulu vernik geçişini, UV verniği ve mürekkepleri yüze göre gösterir. Arka yüzü baskılı parçaların yalnızca ön yüzü baskılı parçalarla karıştırılıp karıştırılamayacağını belirleyen anahtar varsayılan olarak açıktır.
+616 Girdi sütunundaki renkler tabaka genelinde birleştirilir ve ön ile arka yüz için ayrı ayrı kontrol edilir. Noktalı virgül standart ayırıcıdır; virgüller uyarıyla kabul edilir. CMYK; Cyan, Magenta, Yellow ve Black anlamına gelir. Her yüz, yapılandırılan mürekkep sınırından fazlasını ve hiçbir zaman yediden fazla mürekkep kullanamaz. Tek başına sınırı aşan bir parça yerleştirilemez. Mürekkep adları büyük/küçük harf, boşluklar ve yaygın Kiril/Latin benzer harfler bakımından normalleştirilir. Adlar arasındaki eğik çizgi, “&” işareti, “ve” veya bunun Ukraynaca karşılığı ayırıcı sayılmaz ve uyarı oluşturur.
+617 İzin verildiğinde yalnızca CMYK mürekkepleri kullanan bir parça, Pantone mürekkepleri kullanan bir parçayla tabakayı paylaşabilir. Yasak olduğunda ayrı tabakalarda basılmaları gerekir. Mürekkep sayısı sınırı her zaman geçerlidir.
+618 Sulu vernik, birinci ve ikinci geçiş için ayrı sütunlara girilir; “+” her sütunda ön ve arka yüzü birbirinden bağımsız ayırır. Her yüzde parçalar aynı birinci geçiş verniğini kullanmalıdır (veya hepsi kullanmamalıdır). İkinci geçiş sütunundaki farklı adlı vernikler hiçbir zaman bir tabakayı paylaşamaz. Varsayılan olarak ikinci geçiş gerektiren parçalar gerektirmeyenlerle karıştırılamaz; anahtarı etkinleştirmek, adlandırılmış ikinci geçiş verniği diğer açılardan aynıysa bu var/yok karışımına izin verir. Adlar büyük/küçük harf, fazla boşluklar ve yaygın Kiril/Latin benzer harfler bakımından normalleştirilir.
+619 İzin verildiğinde UV vernikli parçalar, UV verniksiz parçalarla bir tabakayı paylaşabilir. Yasak olduğunda bir tabaka ya tek bir ortak UV vernik türü ya da yalnızca vernik uygulanmamış parçalar içermelidir. İki farklı UV vernik türü hiçbir zaman bir tabakayı paylaşamaz.
+620 Bir parçanın “Folyo rengi” sütunu (veya eski Foil sütunu) doluysa folyo baskılıdır. İzin verildiğinde folyo baskılı ve folyosuz parçalar bir tabakayı paylaşabilir. Yasak olduğunda bir tabaka ya yalnızca folyo baskılı parçalar ya da yalnızca folyosuz parçalar içermelidir.
+621 Folyo malzemesi “Folyo rengi” sütunundan okunur ve folyo malzemesi sözlüğüyle normalleştirilir; örneğin “Gümüş” ve “gümüş folyo” gümüşe çözümlenir. Bir değer yalnızca hücrenin tamamı sözlükteki tek bir malzemeyi adlandırdığında tanınır; fazladan sözcükler ayrı, tanınmayan bir malzeme ve bir uyarı oluşturur. Eski Foil değerleri renk adına göre normalleştirilir, bilinmeyen adlar ise ayrı kalır. Konum sözcükleri malzeme kimliğini etkilemez. Tek bir şeritte bir folyo malzemesine izin verilir. Farklı şeritler yalnızca bu anahtar etkinse farklı malzemeler kullanabilir; aksi hâlde tüm tabaka tek malzemeyle sınırlıdır. Kısmen boş folyo şeritleri yalnızca ilgili folyo öğesi modlarında desteklenir.
+622 Şerit, tabakanın daha geniş kenarı boyunca uzanan bir sütundur. Folyo öğesi, normalleştirilmiş malzeme artı Folyo baskı öğeleri değeridir; boş bir desen, öğenin yalnızca malzeme olduğu anlamına gelir. Eski Foil biçiminde farklı konum tanımlayıcıları farklı öğeler tanımlayabilir. Bir şerit hiçbir zaman folyo malzemelerini karıştıramaz. Dört mod, bir şeridin bir veya birkaç folyo öğesi içerip içeremeyeceğini ve folyosuz parçaların onu paylaşıp paylaşamayacağını belirler. Dolu folyo şeridi gerektiren modlarda yetersiz klişe, daha fazla klişe satın almayı veya kısmi artık tabakayı etkinleştirmeyi gerektirir; aksi hâlde parça yerleştirilemez. Eski anahtar değerleri karşılık gelen güncel modlara eşlenir.
+623 Dolu bir Embossing hücresi bir kabartma klişesini tanımlar. “Yalnızca homojen tabaka”, bir tabakadaki tüm parçaların aynı kabartma öğesine sahip olmasını veya hiçbirinin sahip olmamasını gerektirir. “Bir öğe, kabartmasız” bir öğeye kabartmasız parçalarla birlikte izin verir. “Herhangi bir karışım” farklı öğelere ve kabartmasız parçalara izin verir. Eski EmbossNoneMix ayarları bir bildirimle eşdeğer güncel moda dönüştürülür.
+624 Debossing sütunu çukur kabartma işlemini tanımlar. Varsayılan homojen modda bir tabaka ya tek bir ortak çukur kabartma değeri ya da yalnızca çukur kabartması olmayan parçalar içerir. Karma mod, çukur kabartması olmayan parçalarla birlikte bir çukur kabartma değerine izin verir. Farklı çukur kabartma değerleri hiçbir zaman bir tabakayı paylaşamaz.
+625 Folyo klişe konumları, bu parçanın bir tabaka türünde alabileceği en fazla konum sayısıdır. “10+10” gibi değerler toplanır; kesirli değerler aşağı yuvarlanır. Yuvarlamadan sonra boş veya sıfır, sınırsız anlamına gelir; sıfıra yuvarlanan pozitif bir kesir için bildirim verilir. Sınır, folyosuz parçalar için yok sayılır.
+626 Ek folyo klişesi satın alma kapalıyken (varsayılan), Folyo klişe konumları girdisi, bir parçanın bir tabaka türünde kaç konumda yer alabileceğini sınırlar. Açıkken bu sınır kalkar; parça özeti en fazla konum sayısını ve satın alınacak ek klişeleri bildirir. Girdi sınırı yalnızca Folyo rengi (veya eski Foil) değeri olan parçalara uygulanır.
+627 Varsayılan olarak her tabaka konumu bir parça içermelidir. Bir folyo klişesi sınırı konumları dolmamış bırakırsa uyumlu parçalar bunları tolerans ve stok kurallarına göre doldurabilir. Kısmi artık tabakalara izin verildiğinde kesin CP-SAT modeli, her uyumluluk grubunda en fazla bir tabaka türünde ve yalnızca tür sayısını azaltmak veya tolerans ihlallerinden kaçınmak için gerektiğinde konumları boş bırakabilir; boş konumlar en aza indirilir. Sezgisel yöntem kısmi tabakaları yalnızca bir parça başka türlü yerleştirilemediğinde kullanır. Boş konumlar şemalarda işaretlenir ve tabaka türleri raporunda sayılır. Yedek PuLP/HiGHS/CBC çözücüleri kısmi tabaka oluşturmaz.
+628 Stok modu etkinken seçilen parçalar, tolerans üst sınırı olmadan sipariş adetlerinin üzerinde basılabilir; fazlalık stoktur ve tolerans içinde basılan parçalar için ortak payı tüketmez. Eksik üretim ise bu paya yine de sayılır. Stok parçalar, başka bir parça tek başına dolduramadığında bir tabakanın doldurulmasına yardımcı olabilir. Girdide bulunmayan seçili adlar bir bildirimle yok sayılır.
+629 Folyo şeridi sayısı dizilimin {L} şeridini veya makinenin {MF} folyo istasyonu sınırını aşamaz. Bu çalıştırma için etkin sınır {FF}’dir. Kullanıcılar bu makine sabitini değiştiremez. Şemalar, göstergeler ve PDF’ler yapılandırılmış her şerit sayısını destekler.
+630 Fazla ve eksik adet toleransları her zaman yüzdedir. Bir parça yalnızca toleransı kullanmasına izin verilen en fazla N parça arasındaysa tolerans dışında olabilir; diğer tüm parçalar sipariş edilen adetle tam olarak eşleşmelidir. Payı hangi parçaların kullanacağını çözücü seçer. Tolerans net tabakalar üzerinden kontrol edilir, hiçbir parçanın üretimi sıfır olamaz ve ihlaller nedenleriyle birlikte bildirilir. Parça özeti, tam adetleri OK olarak ve toleransı kullanan parçaları ayrı olarak işaretler.
+631 Program her tabaka türü için baskı adedini otomatik seçer. Bir türün adedi, yapılandırılan en az net tabaka sayısından düşük olamaz.
+632 Bir parça en fazla N farklı tabaka türünde yer alabilir. N = 1, tüm baskısını tek bir dizilimde tutar; N = 0 sınırsız demektir ve varsayılan 2’dir. Bu sınır planlama, kesin çözüm, maliyet analizi, öneriler ve hesaplama varyantları boyunca geçerlidir. Parça özeti türlerin gerçek sayısını ve adlarını gösterir; bağımsız otomatik kontrol sınırı doğrular. Daha düşük bir sınır tür sayısını, fazla basımı veya tolerans ihlallerini artırabilir.
+633 Makine hazırlığı, templates/makeready_norms.xlsx kullanılarak bir tabaka türünün net tabakalarının yüzdesi olarak hesaplanır. Uygulanabilir aralık tabaka adedine göre seçilir; makine grubu, tabakanın mürekkep sayısına eşit veya ondan büyük desteklenen en küçük mürekkep sayısıdır ve o gruptaki en yüksek etkin norm kullanılır. Eksik makine normları uyarı oluşturur. Kesin CP-SAT modeli net tabakaları makine hazırlığıyla birlikte en aza indirir, ancak teslim edilen Excel, şemalar ve PDF yalnızca net tabakaları raporlar.
+634 Kesin model, dizilim havuzu, iyileştirme ve nihai plan aynı öncelik sırasını kullanır: katı uyumluluk veya makine kurallarını asla ihlal etme; önce tolerans dışındaki parçaları ve her sapmanın büyüklüğünü en aza indir; sonra ortak N payını aşan parçaları en aza indir; sonra tabaka türlerini en aza indir; kısmi tabakalar etkinse boş konumları en aza indir; sonra toleransı kullanan parça sayısını, toplam net tabaka artı makine hazırlığını ve son olarak baskı adetlerinin dağılımını en aza indir. N tüm sipariş genelinde paylaşılır; bu nedenle çözücü, payı işleme sırasına göre harcamak yerine uyumluluk grupları arasındaki birleşimleri değerlendirir. Önce sezgisel yöntem çalışır, ardından uyumlu parçalar grup grup çözülür. Çözücüler şu sırayla denenir: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, sonra sezgisel yöntem. CP-SAT rastgele tabaka adetlerini destekler ve küresel bir minimum kanıtlayabilir; yedek çözücüler aday adetler kullanır. Bir süre sınırı minimumun kanıtlanmasını engelliyorsa kesin çözücü, bir tür daha azının mümkün olup olmadığını da sınar. Sonuç yalnızca sezgisel yöntemi iyileştirdiğinde kabul edilir; ardından yinelenen dizilimler ve adetler iyileştirilir ve çıktı bağımsız olarak kontrol edilir.
+635 Çözücü süre sınırları uygulamada veya settings.json içinde yapılandırılır. Uyumluluk grubu başına ana çözüm, öneri başına danışman, grup başına hesaplama varyantları, tabaka adedi iyileştirmesi ve aday tür sayısı başına tür maliyeti analizi için ayrı sınırlar uygulanır. Daha yüksek sınırlar sonucu iyileştirebilir ancak daha uzun sürer; süre sınırlı bir tabaka adedi araması payın tamamını kullanabilir. Geçersiz veya aralık dışı değerler, açıklayıcı bir hatayla işlemi durdurur.
+636 Tür rezervi raporu, her uyumluluk grubunun parçalarını, adetlerini, sezgisel ve nihai tür sayılarını, garanti edilen alt sınırı, kanıtlanan minimumu, rezervi ve danışman önerilerini gösterir. Öneriler, bir türü kaldırabilecek en küçük bireysel tolerans tavizlerini veya anahtar değişikliklerini sınar, ardından Hesaplama varyantlarında kontrol edilir. CP-SAT, varsa deterministik bir süre sınırı kullanır; sonuçlar bulundu, imkânsızlığı kanıtlandı ve sınır içinde belirlenemedi ayrımını yapar. B aşaması hedefi, alt sınırı ve boşluk tanılamaları, varsa bildirilir.
+637 Grup engelleme raporu, her uyumluluk grubu çiftinin bir tabakayı paylaşmasını hangi kuralın engellediğini — örneğin mürekkep sınırları, CMYK/Pantone, vernik, folyo veya kabartma — ve bir anahtarın çatışmayı ortadan kaldırıp kaldıramayacağını açıklar.
+638 Tür maliyeti analizi, garanti edilen alt sınırdan sonucun iki üstüne kadar olan toplam tür sayılarını sınar. Her aday için en iyi planın net tabakalarını (makine hazırlığı amaç fonksiyonuna dahil) ve fazla basımı bildirir. Pareto işareti, tür sayısı, tabaka ve fazla basım bakımından aynı anda baskın olmayan satırları belirler. Durum, kanıtlanmış bir minimumu süre sınırı içinde bulunan en iyi sonuçtan ayırır.
+639 Sezgisel yöntemin, kesin çözücünün, önbelleğin veya üretimin bulduğu uygulanabilir dizilimler bir havuzda toplanır. Ayrı bir CP-SAT modeli, aynı tolerans, ortak N, parça başına tür ve makine hazırlığı kurallarını kullanarak havuzdaki dizilimlerin ve baskı adetlerinin bir birleşimini seçer. Havuz sonucu yalnızca mevcut planı iyileştirirse kabul edilir; boyutu Tür rezervi raporunda gösterilir.
+640 Bir uyumluluk grubu için garanti edilen alt sınır; ikili olarak uyumsuz parçaların en büyük alt kümesinin, tüm parçaları sığdırmak için gereken en az tür sayısının ve folyo şeridi sınırlarının gerektirdiği en az tür sayısının en büyüğüdür. Tür rezervi raporu, sınırı hangi kısıtın belirlediğini açıklar. Kesin model daha sonra daha az türün imkânsız olduğunu kanıtlamaya çalışır.
+641 Tekrarlanabilir mod etkinken aynı girdi, ayarlar ve çözücü sürümleri bilgisayarlar arasında aynı sonucu verir; daha yavaş bir bilgisayar daha uzun sürebilir. İsteğe bağlı bir gerçek zamanlı güvenlik sınırı bir çalıştırmayı durdurabilir ve Aşama sürelerine kaydedilir. Çözüm önbelleği önceki çalıştırmalardaki geçerli dizilimleri yeniden kullanabilir; bu nedenle sonuçları karşılaştırırken her iki bilgisayarda da kapatın. Çıktı dosyaları yalnızca otomatik kontrolden sonra yayımlanır; bir çalıştırmanın iptal edilmesi yalnızca o çalıştırmanın dosyalarını siler.
+642 Kesin çözüm ve havuzdan seçimden sonra yerel iyileştirme, dizilimlerin çoğunu sabitler ve parçaları iki veya üç dizilimden oluşan seçili gruplar üzerinde yeniden çözer. Bir değişikliği yalnızca tüm amaç fonksiyonu iyileştiğinde kabul eder ve iyileştirme sınırına ulaşılana kadar tekrarlar. İyileştirme bir planı geliştirebilir ancak en az tür sayısını kanıtlamaz. İlerleme ve kazanımlar Tür rezervi raporunda gösterilir.
+643 Hafif, Orta ve Ağır modları çözücü süre sınırlarını, CP-SAT işçilerini, iyileştirme çabasını, alternatifleri ve anahtar çifti testlerini belirler; Manuel mod bu ayarları kullanıcıya bırakır. Seçilen mod bilgisayarın çekirdek sayısından bağımsızdır. Tekrarlanabilir modda aynı mod aynı sonucu verir; ancak daha yavaş bir bilgisayar daha uzun sürebilir. Mod önerisi Çözücü ve süre ayarlarında bulunur.
+644 Uygulama, diğer seçimlerle çakışan ayarları devre dışı bırakır veya bunlar hakkında uyarır. Örneğin folyo ve düz parça karışımını yasaklamak, folyo şeridinde düz parça gerektiren modları kullanılamaz hale getirir. Toleranslı parça sınırının sıfır olması tolerans alanlarını devre dışı bırakır; fazla ve eksik adet toleransının sıfır olması N sınırını devre dışı bırakır; alternatif istenmemesi onların tabaka sayısı payını devre dışı bırakır. Eski çakışan ayarlar bir bildirimle düzeltilir.
+645 En büyük uygun gruplar için çözücü; aynı tür sayısına, ihlal içermeyen ve toplam tabakası (makine hazırlığı dahil) ana planın yapılandırılan yüzdesi içinde kalan ek planlar bulabilir. Her alternatif, bir tabakayı paylaşan en az bir parça çiftiyle farklılaşır. Alternatifler, birincil planla aynı bağımsız uygulanabilirlik kontrollerinden geçer.
+646 Alt sınırın üzerindeki gruplar için danışman, her parçayı tolerans üst sınırını kaldırarak ve parçayı kaldırarak, kısa kesin çözümlerle sınar. Bunun bir tür azaltmanın mümkün olduğunu kanıtlayıp kanıtlamadığını, imkânsız olduğunu kanıtlayıp kanıtlamadığını ya da süre sınırı içinde ikisini de belirleyip belirleyemediğini bildirir. CP-SAT, uygulanamazlıktan sorumlu bir parça çekirdeği belirleyebilir ve gereksiz kontrollerden kaçınabilir. Ayrı bir rapor, bir türü kaldırabilecek kural değişikliklerini listeler; kanıtlanmamış sonuçlar asla imkânsız olarak sunulmaz.
+647 İsteğe bağlı PartTolPlusPct ve PartTolMinusPct sütunları, tek bir parçanın fazla ve eksik adet toleranslarını yüzde olarak belirler (örneğin 15, %15 anlamına gelir). Boş hücreler genel toleransı kullanır. Toleransı kullanan parça sayısına ilişkin ortak sınır bu parçalara da uygulanır.
+648 Her çalıştırma; girdi okuma, sezgisel yöntem, kesin çözüm, danışman, tür maliyeti analizi, alternatifler, engel analizi, varyantlar, Excel, PDF ve otomatik kontrol için geçen süreyi ve CPU süresini kaydeder. Rapor; çözücü çağrılarını, ulaşılan süre sınırlarını, kanıtlanan en iyi çözümleri, deterministik süreyi ve bunun makineye özgü yaklaşık maliyetini içerir. Süreler planlamayı etkilemez. Eşdeğer tekrarlanabilir senaryolar bir kez hesaplanır ve yeniden kullanılır.
+649 Planlamadan sonra uygulama çalışma kitabını, şemaları ve PDF’yi bağımsız olarak doğrular. Kontroller toleransları ve ortak N’yi, adetleri ve makine hazırlığını, yüze göre mürekkepleri ve vernikleri, folyo ve kabartmayı, tabaka kapasitelerini, grupları, rezervleri, yinelenen dizilimleri, girdi dosyası bütünlüğünü, varyantları ve danışman sonuçlarını, parça başına tür sınırlarını ve rapor tutarlılığını kapsar. Sonuçlar Otomatik kontrol sayfasında görünür; başarısız herhangi bir kontrol genel durumu hata olarak işaretler.
+650 Hesaplama varyantları, ana planı standart ayarlarla, yalnızca sezgisel bir planla, tekil parametre değişiklikleriyle, anahtar kombinasyonlarıyla, tolerans ayarlarıyla, en az tabaka adetleriyle ve seçili kombinasyonlarla karşılaştırır. Siparişi etkileyemeyecek ayarlar yeniden hesaplanmadan bildirilir. İkili aramalar, ihlalleri veya bir türü ortadan kaldıran en küçük N’yi ya da toleransı bulabilir. Rapor değişiklikleri, net tabaka farklarını, minimumun kanıtlanıp kanıtlanmadığını, önerileri ve Pareto kalitesini gösterir; grafik türleri net tabakalara karşı çizer. Senaryolar paralel çalışabilir ve seçilen bir varyant uygulamada uygulanabilir.
+651 Parça adları benzersiz olmalıdır; yinelenen adlar bir girdi hatasıdır ve birleştirilmelidir. Adetler sıfıra eşit veya daha büyük tam sayılar olmalıdır; adedi sıfır olan satırlar atlanır. Boş hücreler ve tire, değer yok anlamına gelir. Negatif adetlere, tolerans ve en az tabaka sayılarına izin verilmez. “10 000” gibi sayılardaki boşluklar yok sayılır. Formüller yeniden hesaplanmaz, kodlar baştaki sıfırları korur ve girdi çalışma kitabı hiçbir zaman değiştirilmez; sonuçlar yeni bir dosyaya yazılır.
+652 Tüm planlama ayarları uygulamada yapılandırılır ve settings.json içine kaydedilir. Girdi çalışma kitabında Parametreler sayfasına gerek yoktur ve bildirimle yok sayılır. Girdi sayfası adı, başlık satırı ve sütun adları settings.json içinde yapılandırılır. Çalışma kitabında Parçalar sayfası yoksa ve yalnızca bir sayfa içeriyorsa o sayfa kullanılır. Desteklenen değerler ve açıklamalar içeren bir çalışma kitabı için girdi şablonu komutunu kullanın.
+653 evet
+654 Metin (sayısal hücreler de metin olarak okunur). Benzersiz olmalıdır; büyük/küçük harf önemlidir ve fazladan boşluklar tek boşluğa indirilir.
+655 Boş olmayan bir satırdaki boş ad veya yinelenen ad bir HATA’dır; aynı parçanın satırlarını birleştirin.
+656 Tam sayı >= 0: sayısal bir hücre, “10 000” gibi metin ya da kesirli kısmı sıfır olan “5000,0”. Sıfır satırı atlar.
+657 Boş, sayısal olmayan metin, kesirli adet, negatif değer veya önbellek değeri olmayan formül bir HATA’dır.
+658 evet (boş olabilir)
+659 Mürekkepleri noktalı virgülle ayırın; virgüller uyarıyla kabul edilir. CMYK; Cyan, Magenta, Yellow ve Black anlamına gelir. Ön ve arka yüzü ayırmak için “+” kullanın. Her yüz yapılandırılan üst sınırla (hiçbir zaman 7’nin üzerinde değil) sınırlıdır.
+660 Mürekkep sınırını aşmak bir HATA’dır. Noktalı virgül yerine virgül ve fazladan artı işaretleri uyarıyla kabul edilir.
+661 Birinci geçiş sulu vernik. Ön ve arka yüzü ayırmak için “+” kullanın.
+662 Vernik anahtar sözcüğü ({keywords}) içermeyen bir değer, not olabileceği için uyarı oluşturur.
+663 İkinci geçiş sulu vernik. Ön ve arka yüzü ayırmak için “+” kullanın. İki geçiş birbirinden bağımsızdır.
+664 UV vernik adı; ön ve arka yüzü ayırmak için “+” kullanın.
+665 Sulu vernikle aynı vernik anahtar sözcüğü kontrolü; kabul edilen anahtar sözcükler arasında {keywords} bulunur.
+666 hayır (boş, folyo yok demektir)
+667 Yalnızca folyo malzemesini girin, örneğin Gümüş veya Altın. Malzeme 5. bölümdeki sözlükle normalleştirilir.
+668 Bilinmeyen renkler veya fazladan sözcükler, uyarıyla ayrı bir malzeme olarak kabul edilir.
+669 hayır
+670 Folyo klişesi deseni veya öğesi, örneğin “__/__” veya “Yaprak”. Klişe, malzeme artı desendir; boş desen yalnızca malzeme anlamına gelir.
+671 Folyo rengi olmayan bir öğe bir HATA’dır. Öğedeki notlar veya tarihler uyarı oluşturur.
+672 3.7.0 sürümünden önce kullanılan, malzeme ve öğenin tek değerde olduğu eski biçim (örneğin “Gümüş __/__”). Hâlâ kabul edilir ancak bu şablonda kullanılmaz.
+673 Bunu, aynı satırda yeni folyo rengi veya öğe sütunlarıyla birlikte doldurmak bir HATA’dır.
+674 Kabartma klişesi adı. Boş, kabartma yok demektir.
+676 Çukur kabartma işlemi veya klişe adı. Boş, yok demektir.
+677 Bu parçanın bir tabakadaki en fazla konum sayısı. Tam sayı, aşağı yuvarlanan ondalık sayı veya “10+10” gibi bir toplam. Boş veya sıfır sınırsız demektir; yalnızca folyolu parçalara uygulanır.
+678 Geçersiz metin veya negatif değer bir HATA’dır. Folyosuz bir parça için girilen değer, bilgi mesajıyla yok sayılır.
+679 Metin; baştaki sıfırlar korunur (örneğin “00123456”). Sayısal bir hücre rakamları olarak okunur; sayı biçimi uyarıları için 8. bölüme bakın.
+680 Metin veya sayı. Sonuçta parçanın yanında gösterilir.
+681 Parçaya özgü fazla adet toleransı, yüzde olarak. Boş, uygulamanın genel toleransını kullanır.
+682 Negatif değerler, sayısal olmayan metin veya 999.999.999’un üzerindeki değerler bir HATA’dır.
+683 Parçaya özgü eksik adet toleransı, yüzde olarak. Boş, uygulamanın genel toleransını kullanır.
+684 Fazla adet toleransıyla aynı.
+685 Dahili anahtar
+686 Çalışma kitabı başlığı
+687 Zorunlu
+688 Excel satırı
+689 Bu örneğin gösterdiği
+690 Hesaplayıcı mesajı
+691 Okunan adet
+692 Ön yüz mürekkepleri
+693 Arka yüz mürekkepleri
+694 Ön yüz sulu vernik
+695 Arka yüz sulu vernik
+696 1. geçiş sulu vernik, ön yüz
+697 1. geçiş sulu vernik, arka yüz
+698 2. geçiş sulu vernik, ön yüz
+699 2. geçiş sulu vernik, arka yüz
+700 Arka yüz UV vernik
+701 Folyo rengi (girildiği gibi)
+702 Folyo rengi (normalleştirilmiş)
+703 Sıcak folyo baskı öğeleri
+704 Folyo klişesi (renk + desen)
+705 En fazla konum (klişe)
+706 Sütun
+707 Ne girilmeli
+708 Geçersizse ne olur
+709 Renk
+710 Anahtar sözcükler (sözcük başlangıçları; UK / EN)
+711 Hücre girdisi
+712 Hesaplayıcının nasıl okuduğu
+713 Doğru biçim
+714 Print Plan Solver girdi şablonu 
+715  — biçim ve işleme kılavuzu
+716 1. Yapay zekâ dönüştürücüsü için görev
+717 2. Bu şablon nasıl oluşturuldu
+718 3. Çalışma kitabı gereksinimleri
+719 4. Veri girişi kuralları
+720 4.1. Genel
+721 4.2. Sütun başvurusu
+722 4.3. Her sütunun planı nasıl etkilediği
+723 5. Folyo rengi sözlüğü (şunun için normalleştirme: “
+724 6. Reddedilen girdiler (hatalar)
+725 7. Uyarılarla kabul edilenler (mümkünse kaynakta düzeltin)
+726 8. Belirsiz girdiler: kabul edilir, ancak amaçlandığı gibi yorumlanmaz
+727 9. Bu şablon için gösterilen hesaplayıcı mesajları
+728 10. Yapay zekâ dönüştürme iş akışı
+729 En küçük satır
+730 Tam sayı olarak adet
+731 Binlik ayırıcılı metin olarak adet
+732 Bölünemeyen boşluklu adet
+733 Ayırıcısız metin olarak adet
+734 Ondalık kısmı sıfır olan adet
+735 Küçük adet
+736 Çok büyük adet
+737 Sıfır adet
+738 CMYK kısaltması
+739 CMYK açık yazılışı
+740 Tek mürekkep
+741 CMYK artı bir Pantone
+742 Pantone tam adları
+743 Ön yüzde yedi mürekkep
+744 Yalnızca Pantone, CMYK yok
+745 Karışık harf büyüklüğü ve fazla boşluklar
+746 Latin C ile aynı Pantone
+747 Virgülle ayrılmış mürekkepler
+748 Sayı olarak girilmiş Pantone
+749 Mürekkep yok, yalnızca vernik
+750 Ön ve arka yüzde CMYK
+751 Pantone’lu arka yüz
+752 Yalnızca siyah arka yüz
+753 Yalnızca arka yüz
+754 Arka yüzde yedi mürekkep
+755 Fazladan artı işareti
+756 Mat sulu vernik
+757 Parlak sulu vernik
+758 “Sulu” içermeyen vernik adı
+759 Her iki geçişte sulu vernik
+760 Ön ve arka yüzde sulu vernik
+761 Yalnızca arka yüzde sulu vernik
+762 2. geçiş sulu vernik yalnızca arka yüzde
+763 Farklı yazımla aynı vernik
+764 UV vernik: Parlak
+765 UV vernik: Mat
+766 Ukraynaca girilmiş UV vernik
+767 Ön ve arka yüzde UV vernik
+768 Yalnızca arka yüzde UV vernik
+769 Özel adlı UV vernik
+770 Sulu ve UV vernik birlikte
+771 Yalnızca kabartma
+772 Yalnızca çukur kabartma
+773 Kabartma ve çukur kabartma birlikte
+774 Farklı yazımla kabartma
+775 Folyosuz klişe sınırı
+776 Baştaki sıfırlı metin olarak kod
+777 Alfasayısal kod
+778 Biçimlendirmesiz sayı olarak kod
+779 Kod ve Yeni Kalem boş
+780 Sayı olarak tolerans
+781 Yüzde işaretli metin olarak tolerans
+782 Ondalık virgüllü tolerans
+783 Sıfır tolerans
+784 Yalnızca fazla adet toleransı
+785 Çok büyük fazla adet toleransı
+786 Tüm sütunlar: ön yüz, arka yüz, vernikler, gümüş folyo
+787 Altın folyo, Pantone ve ayrı vernik geçişi
+788 Yeşil folyo, yedi mürekkep, yalnızca arka yüzde UV vernik
+789 Yalnızca arka yüz, vernik ve çukur kabartmalı
+790 Holografik folyo ve kabartma, Pantone yok
+791 Stok parça: büyük adet, tolerans yok
+792 Bu sonuç için alternatif yok (hesaplama alternatifsiz çalıştırıldı).
+793 Önerilen
+794 Kabul edildi; bilgi mesajı
+795 Uyarıyla kabul edildi
+796 Satır atlandı
+801 Kabartma CCR
+802 Kabartma A
+803 Kabartma B imzası
+804 Kabartma
+805 Mat vernik
+806 Sulu mat
+807 Sulu parlak
+808 UV parlak
+809 Yaprak
+810 Çiçek
+811 Logo
+812 Alt yaprak
+813 Üst yaprak

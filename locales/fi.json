@@ -1,0 +1,2434 @@
+{
+  "locale": "fi",
+  "name": "Suomi",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lakka",
+      "matta",
+      "kiilt",
+      "vesi",
+      "uv",
+      "helmiäis",
+      "glitter",
+      "rakenne",
+      "tekstuur",
+      "hiekka",
+      "metalli",
+      "pohjuste"
+    ]
+  },
+  "sheets": {
+    "types": "Arkkityypit",
+    "schemes": "Kaaviot",
+    "matrix": "Jakaumamatriisi",
+    "summary": "Osien yhteenveto",
+    "check": "Tarkistus",
+    "selfcheck": "Itsetarkistus",
+    "variants": "Laskentavaihtoehdot",
+    "problems": "Ongelmat",
+    "parts": "Osat",
+    "rules": "Säännöt",
+    "reserve": "Tyyppivaraus",
+    "blocking": "Ryhmien esto",
+    "price": "Tyyppien kustannus",
+    "alts": "Vaihtoehtoiset asettelut",
+    "blockers": "Esteet",
+    "timing": "Vaiheiden kestot",
+    "variant_chart": "Vaihtoehtojen kaavio"
+  },
+  "common_text": {
+    "Перевірка": "Tarkistus",
+    "Деталі": "Osat",
+    "ВД лак 1-ий прогін": "Vesilakka, 1. läpimeno",
+    "ВД-лак 2-ий прогін": "Vesilakka, 2. läpimeno",
+    "Конгрев": "Kohokuviointi",
+    "Код": "Koodi",
+    "Чистих аркушів": "Nettoarkit",
+    "Так": "Kyllä",
+    "Ні": "Ei",
+    "Дозволено": "Sallittu",
+    "Заборонено": "Kielletty",
+    "Тільки однорідний аркуш": "Vain homogeeninen arkki",
+    "Один елемент + без конгреву": "Yksi elementti ilman kohokuviointia",
+    "Будь-який мікс": "Mikä tahansa yhdistelmä",
+    "Разом із деталями без Debossing": "Yhdessä osien kanssa, joissa ei ole painokuviointia",
+    "У стовпці лише один елемент": "Vain yksi elementti kaistalla",
+    "Один елемент і деталі без фольги": "Yksi elementti ja osat ilman foliota",
+    "Різні елементи фольги, крім деталей без фольги": "Eri folioelementit ilman tavallisia osia",
+    "Різні елементи фольги + елементи без фольги": "Eri folioelementit ja tavalliset osat",
+    "Легкий": "Kevyt",
+    "Середній": "Keskitaso",
+    "Важкий": "Raskas",
+    "Ручний": "Manuaalinen",
+    "Матеріал фольги": "Folion materiaali",
+    "Мікс УФ-лаку з деталями без УФ": "UV-lakka sekoitettuna osiin ilman UV:ta",
+    "Конгрев на аркуші": "Kohokuviointi arkilla",
+    "Debossing на аркуші": "Painokuviointi arkilla",
+    "Резерв типів і порадник": "Tyyppivaraus ja neuvoja",
+    "УФ-лак (лице)": "UV-lakka (etu)",
+    "Вхідний файл": "Lähtötietojen työkirja",
+    "Скасувати розрахунок": "Peruuta laskenta",
+    "Зупинка…": "Pysäytetään…",
+    "Файл налаштуваннь": "Asetustiedosto",
+    "Застосувати вибраний": "Käytä valittua",
+    "Типів аркушів": "Asettelut",
+    "Рівень": "Taso",
+    "Рядок": "Rivi",
+    "Повідомлення": "Viesti",
+    "Читання та перевірка даних": "Tietojen luku ja tarkistus",
+    "Самоперевірка результату": "Tuloksen itsetarkistus",
+    "Скасовано користувачем.": "Käyttäjä peruutti.",
+    "Розрахунок скасовано": "Laskenta peruutettu",
+    "Зупинка розрахунку…": "Pysäytetään laskentaa…",
+    "Є порушення": "Rikkomuksia on",
+    "ПОМИЛКА": "VIRHE",
+    "Помилка": "Virhe",
+    "Попередження": "Varoitus",
+    "Основний результат": "Päätulos",
+    "Проблем не виявлено": "Ongelmia ei löytynyt",
+    "Етап": "Vaihe",
+    "Старт, с": "Alku, s",
+    "Тривалість, с": "Kesto, s",
+    "Час процесора, с": "Suoritinaika, s",
+    "Процесор / тривалість": "Suoritin / kesto",
+    "Викликів CP-SAT": "CP-SAT-kutsut",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-kutsut (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Aikaraja saavutettu",
+    "Оптимум доведено": "Optimi todistettu",
+    "Кількість": "Määrä",
+    "Примітка": "Huomautus",
+    "Найкращі (Парето)": "Paras (Pareto)",
+    "Інші": "Muut",
+    "так": "kyllä",
+    "ні": "ei",
+    "Елементи тиснення фольгою": "Kuumafoliopainatuksen elementit",
+    "Застосувати варіант": "Käytä vaihtoehtoa",
+    "введіть числа секунд": "anna sekunnit lukuina",
+    "Помилка автооновлення": "Automaattisen päivityksen virhe",
+    "очікувався JSON-об’єкт": "odotettiin JSON-oliota",
+    "Не вдалося прибрати тимчасовий updater": "Väliaikaista päivitysohjelmaa ei voitu poistaa",
+    "Не вдалося записати журнал автооновлення": "Päivityslokia ei voitu kirjoittaa",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Kytkinparit, jotka muuttivat tulosta eniten; 0 = älä laske.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automaattinen: enintään 4 prosessia, yksi kutakin 2 suoritinydintä kohden; 1 = peräkkäin.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT-työntekijät. Deterministisessä tilassa tuloksen määrää tämä luku (ei tietokoneen ytimet).",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Montako muuta asettelua, joissa on yhtä monta asettelutyyppiä, näytetään (”Vaihtoehtoiset asettelut” -taulukko); 0 = älä hae.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Vertailuun toisen tietokoneen kanssa: ”Ratkaisijan välimuisti” = Kyllä — laskennan alku riippuu tämän tietokoneen aiemmista ajoista. Jos haluat identtiset tulokset molemmilla tietokoneilla, aseta ”Ratkaisijan välimuisti” = Ei (”Ratkaisija ja aika” -välilehti) ja laske uudelleen.",
+    " (різні елементи і деталі без фольги дозволені)": " (eri elementit ja osat ilman foliota sallittu)",
+    " (різні елементи, без деталей без фольги)": " (eri elementit, ei osia ilman foliota)",
+    " і один елемент фольги (деталі без фольги дозволені)": " ja yksi folioelementti (osat ilman foliota sallittu)",
+    " і один елемент фольги без деталей без фольги": " ja yksi folioelementti ilman osia ilman foliota",
+    "1 Читання входу і норм": "1 Lähtötietojen ja normien luku",
+    "10 Excel-результат": "10 Excel-tulos",
+    "11 PDF схем": "11 Kaavio-PDF",
+    "12 Самоперевірка V01–V54": "12 Itsetarkistus V01–V54",
+    "2 Евристика": "2 Heuristiikka",
+    "3 Точна модель по групах": "3 Tarkka malli ryhmittäin",
+    "4 Порадник «що прибере тип»": "4 Neuvoja ”mikä poistaa asettelun”",
+    "5 Блокування груп": "5 Ryhmien esto",
+    "6 Ціна типів": "6 Asettelujen kustannus",
+    "7 Альтернативні розкладки": "7 Vaihtoehtoiset asettelut",
+    "8 Що заважає": "8 Mikä estää parantamisen",
+    "9 Варіанти розрахунку": "9 Laskentavaihtoehdot",
+    "CMYK і Pantone": "CMYK ja Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: asettelujen vähimmäismäärä, sitten arkit",
+    "Debossing і без": "Painokuviointi ja ei mitään",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimi todistettu globaalisti",
+    "PDF схем існує, сторінок = типів": "Kaavio-PDF on olemassa, sivut = asettelut",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "”Vaihtoehtoiset asettelut” (täysi tarkistus v3.3.0): kukin asettelu täydellinen; värit, lakat, CMYK/Pantone, kohokuviointi, painokuviointi, yhteensopivuus, laatat, foliokaistat; asetteluraja osaa kohden; kaikki ryhmän osat katettu; toleranssi ja yhteinen N; arkit koneen asetus mukaan lukien enintään +% päätuloksesta",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "”Ostettavat laatat” = paikkojen enimmäismäärä yhdessä asettelussa − lähtötietojen laatat; ilman ostoa — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "”Foliolaattojen paikat”: osan paikat asettelussa eivät ylitä tätä",
+    "«Резерв типів» присутній": "”Tyyppivaraus” on olemassa",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "”Tyyppivaraus”: asettelujen summa = tulos; raja ≤ asettelut; rajojen summa = ”Tarkistus”; ryhmät = riippumaton määrä",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "”Arkkityypit”: Koodi ja Uusi nimike — samat osat, järjestys ja paikat kuin ”Osat arkilla” -taulukossa; kukin omalla rivillään",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "”Arkkityypit”: molemmat vesilakkakierrokset / UV-lakka / Folio / Kohokuviointi — paikat arkilla; ”Lakat” — puolittain; ”…: osat” — kunkin osan ”#Nro:paikat”",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "”Asettelujen kustannus”: ”Pareto = kyllä” vain dominoimattomille riveille; päätuloksen rivi = tulos",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Osakohtaiset toleranssit: ”Osan toleranssi, %” = lähtöarvot",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Tiedoksi — toimia ei tarvita",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Tiedoksi — kirjainkoko, ylimääräiset välilyönnit ja kyrilliset/latinalaiset samannäköiset merkit eivät tee lakasta tai foliosta erilaista",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Tiedoksi: 0 tai tyhjä = osan paikkojen määrää arkilla ei ole rajoitettu",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Tiedoksi: laskettu kuten versiossa 3.6.7. Sarakkeita ”Folion väri” ja ”Kuumafoliopainatuksen elementit” suositellaan (muunnos: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Tiedoksi; anna painosmäärä, jos osaa tarvitaan",
+    "Інших розкладок не знайдено": "Muita asetteluja ei löytynyt",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Ilman koneen asetusnormeja",
+    "Без точної моделі (лише евристика)": "Ilman tarkkaa mallia (vain heuristiikka)",
+    "ВД лак 1-ий прогін (зворот)": "Vesilakka, 1. kierros (takapuoli)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "2. kierroksen vesilakka ja ei mitään",
+    "ВД-лак 2-ий прогін (зворот)": "Vesilakka, 2. kierros (takapuoli)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Vaihtoehdot: ”Nettoarkkien ero” = netto − päätuloksen netto; ”paras (Pareto)” = dominoimaton; johtopäätös nettoarkkien perusteella",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Vaihtoehdot: ”oletusasetukset” lasketaan samalla menetelmällä kuin päätulos",
+    "Варіанти: метод стандартного рядка": "Vaihtoehdot: oletusrivin menetelmä",
+    "Варіанти: перший рядок = основний результат": "Vaihtoehdot: ensimmäinen rivi = päätulos",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Vaihtoehdot: nettoarkkien ero, Pareto, johtopäätös",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Päätulosta parempia rikkomuksettomia vaihtoehtoja ei löytynyt.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Lähtötietojen työkirja muuttumaton (SHA-256 ennen = jälkeen)",
+    "Відхилення і % відхилення пораховані правильно": "Ero ja %-ero on laskettu oikein",
+    "Деталь на будь-якій кількості типів аркушів": "Osa missä tahansa määrässä asetteluja",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Arkille sijoitetulla osalla ei ole viestiä ”ei voida sijoittaa”; folioelementti, jonka laatat eivät täytä kaistaa, sijoitetaan vain laattojen ostolla tai osittaisella arkilla (kaista sisältää vain sen ja tyhjiä paikkoja)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Varastoosat: vain valituilla osilla ei ole ylitysrajaa; ylijäämää ei lasketa N:ään; tila ”Varasto”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Etu- ja takapuolelta painettavat osat yhdessä vain etupuolelta painettavien osien kanssa",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Osat takapuolella ja ilman — kytkimen mukaan",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Eri yhteensopivuusryhmien osat eivät koskaan jaa arkkia",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Ennen ensimmäistä ”+”-merkkiä on etupuoli, kaikki sen jälkeen on takapuolta. Tarkista ”Osat”-taulukko",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Lisää avainsana settings.json → foil_materials tai korjaa väri (hopea / kulta …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Lisää avainsana settings.json → foil_materials tai korjaa nimi (hopea / kulta …)",
+    "Допуск угору деталі, %": "Osan ylitystoleranssi, %",
+    "Допуск униз деталі, %": "Osan alitustoleranssi, %",
+    "Доуточнення 2–3 типів": "2–3 asettelun tarkennus",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Toimia ei tarvita; jos osassa on folio, täytä ”Folion väri”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristiikka (tarkat ratkaisijat pois käytöstä tai ei asennettu)",
+    "Елементи фольги в одному потоці": "Folioelementit yhdellä kaistalla",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Minkään osan määrä ei ole 0 kpl (paitsi riippumattomasti vahvistettu ”ei voida sijoittaa” syyllä kohdassa ”Ongelmat”)",
+    "З нормами приладки": "Koneen asetusnormien kanssa",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Käytä vaihtoehdon asetuksia valitsemalla ”Käytä vaihtoehtoa…”.",
+    "Калькулятор розкладки": "Asettelulaskin",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Jokainen asettelu: osien paikat + tyhjät = arkin paikat; tyhjät vain jos osittainen arkki on sallittu",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Tuloksessa ei ole ”Koneen asetus” / ”Luovutettavat arkit” -sarakkeita tai -rivejä; ei piilotettuja sarakkeita",
+    "Колір фольги (як у файлі)": "Folion väri (kuten tiedostossa)",
+    "Макс. позицій на аркуші (фольга)": "Paikkojen enimmäismäärä arkilla (folio)",
+    "Матриця розподілу = позицій × аркушів": "Jakaumamatriisi = paikat × arkit",
+    "Мікс CMYK і Pantone": "CMYK- ja Pantone-värien sekoitus",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Foliolliset ja foliottomat osat yhdellä arkilla",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Osat, joissa on vesilakka 2. kierroksella, ja osat, joissa sitä ei ole",
+    "Надруковано = сума по типах": "Painettu = summa asetteluissa",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Parhaat vaihtoehdot ilman rikkomuksia (”Laskentavaihtoehdot”-taulukko):",
+    "Недодрук, шт": "Alitus, kpl",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Kahta samanlaista asettelua ei ole (ne olisi yhdistetty)",
+    "Немає жодної деталі": "Osia ei ole",
+    "Немає жодної деталі з тиражем більше нуля": "Osaa, jonka painosmäärä olisi nollaa suurempi, ei ole",
+    "Немає файла норм": "Ei normitiedostoa",
+    "Обрано": "Valittu",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Identtiset elementit eri huomautuksilla lasketaan eri laatoiksi — poista huomautus, jos laatta on sama",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Arvio nykyisillä asetuksilla; tarkka minimi tiedetään laskennan jälkeen",
+    "Пари перемикачів і пошук N / допуску": "Kytkinparit ja N:n / toleranssin haku",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Tarkista arvo — se voi olla muistiinpano eikä lakka (osat, joilla on eri ”lakat”, eivät jaa arkkia)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Tarkista värien määrä ”Osat”-taulukossa; oletuserotin on ”;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Anna molemmat tiedostot tekoälylle: malli näyttää muodon, opas ehdot.",
+    "Порадник: застосована порада прибирає тип": "Neuvoja: käytetty neuvo poistaa asettelun",
+    "Порадник: застосована порада справді прибирає тип": "Neuvoja: käytetty neuvo poistaa todella asettelun",
+    "Порушень допуску": "Toleranssirikkomukset",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Haku: pienin N toleranssia käyttävää osaa ilman rikkomuksia",
+    "Пошук: найменше достатнє N деталей з допуском": "Haku: pienin riittävä N toleranssia käyttävää osaa",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Säännöt ensimmäiselle ja toiselle vesilakkakierrokselle kummallakin puolella",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "CMYK-/Pantone-sääntö (etu- ja takapuoli erikseen)",
+    "Правило різних матеріалів фольги": "Sääntö eri foliomateriaaleille",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Sääntö: foliolliset ja foliottomat osat yhdellä arkilla",
+    "Пропущено: тираж = 0": "Ohitettu: painosmäärä = 0",
+    "Пул розкладок: головна модель": "Asetteluvaranto: päämalli",
+    "Пул розкладок: збір": "Asetteluvaranto: keruu",
+    "Підсумки «Перевірки» = сумам по типах": "”Tarkistus”-kohdan summat = summat asetteluissa",
+    "Підсумок": "Yhteenveto",
+    "Різниця чистих аркушів": "Nettoarkkien ero",
+    "Різні матеріали фольги": "Eri foliomateriaalit",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Mikään yksittäinen osa tai sääntö ei voinut poistaa asettelua",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Oletusasetukset (sama menetelmä, lyhyt aikaraja)",
+    "Статус відповідає порушенням": "Tila vastaa rikkomuksia",
+    "Створено два файли:": "Luotiin kaksi tiedostoa:",
+    "Схема є для кожного типу": "Jokaiselle asettelulle on kaavio",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Kaavio: värien määrä otsikossa = ”Arkkityypit”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Kaavio: tunnisteet Fol. / Koho / Paino / VL 1 / VL 2 / UV / CMYK / P / Taka vastaavat osaa (etu- ja takapuoli)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Kaavio: yksi foliomateriaali kaistaa kohden; foliokaistaraja",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Kaavio: kaikki solut, osien numerot = asettelun paikat",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Kaaviot (Excel) ilman ”luovutus … arkkia”; kaavioiden otsikot näyttävät vain nettoarkit",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Kaaviot: selitteen Koodi, Uusi nimike ja ”Folio (väri)” = lähtötietojen työkirja",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Kaaviot: selite on ruudukon oikealla puolella tyhjän sarakkeen jälkeen eikä ole päällekkäin kaavion kanssa",
+    "Сценарії по одному параметру": "Yhden parametrin skenaariot",
+    "Так — глобально": "Kyllä — globaalisti",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Termiä ”Nettoarkit” käytetään koko tuloksessa (vanha termi puuttuu)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Asettelut ↔ nettoarkit (vihreä — paras, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Painosmäärä = 0 — rivi ohitetaan",
+    "Тираж кожного типу ≥ мінімуму": "Kunkin asettelun painosmäärä ≥ minimi",
+    "УФ і без УФ": "UV ja ei UV:ta",
+    "УФ-лак (зворот)": "UV-lakka (takapuoli)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV-lakka: enintään yksi tyyppi puolta kohden; sekoitussääntö",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV-lakka: paikat ”Arkkityypit”-taulukossa = UV-osien paikat",
+    "Увага": "Huomio",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Kaikki lähtötietojen osat ovat yhteenvedossa, painosmäärät täsmäävät",
+    "Усі листи результату присутні": "Kaikki tulostaulukot ovat olemassa",
+    "Усі мікси дозволені": "Kaikki sekoitukset sallittu",
+    "Усі мікси заборонені": "Kaikki sekoitukset kielletty",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": ".variants.json-tiedosto (”Käytä vaihtoehtoa” -painike) = ”Laskentavaihtoehdot”-taulukko",
+    "Файл .variants.json = листу «Варіанти розрахунку»": ".variants.json-tiedosto = ”Laskentavaihtoehdot”-taulukko",
+    "Фарби (зворот)": "Värit (takapuoli)",
+    "Фарби (лице)": "Värit (etupuoli)",
+    "Фольга (елемент-кліше)": "Folio (laatan elementti)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Folio ja kohokuviointi: paikat ”Arkkityypit”-taulukossa = osat",
+    "Цей варіант не можна застосувати як параметри програми": "Tätä vaihtoehtoa ei voi ottaa käyttöön ohjelman asetuksena",
+    "Ціна типів (типи ↔ аркуші)": "Asettelujen kustannus (asettelut ↔ arkit)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Osittain kytkimellä; jäljellä olevat parit estävät värit / lakat (kiinteät säännöt)",
+    "Що зробити": "Mitä tehdä",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Jos väri on sama, jätä sarakkeeseen vain väri ja siirrä kuvio / laatta kohtaan ”Kuumafoliopainatuksen elementit”; jos kyseessä on eri folio (viimeistely, merkki), lisää se settings.json → foil_materials",
+    "без змін": "ei muutosta",
+    "без порушень": "ilman rikkomuksia",
+    "блакитно-сірий": "sinertävänharmaa",
+    "бузковий": "lila",
+    "варіанти вимкнено": "vaihtoehdot pois käytöstä",
+    "вимкнено": "pois käytöstä",
+    "гірше за всіма показниками": "huonompi kaikilla mittareilla",
+    "для −1 типу": "−1 asettelun hinnalla",
+    "евристика (лише резерв)": "heuristiikka (vain vararatkaisu)",
+    "закупівля кліше: ні": "laattojen osto: ei",
+    "закупівля кліше: так": "laattojen osto: kyllä",
+    "збігається з поточними параметрами": "sama kuin nykyiset asetukset",
+    "зі зворотом і без звороту": "takapuolella ja ilman",
+    "колір не розпізнано": "väriä ei tunnistettu",
+    "конгрев і без конгреву": "kohokuviointi ja ei kohokuviointia",
+    "краще за всіма показниками": "parempi kaikilla mittareilla",
+    "ледь блакитний": "vaaleansininen",
+    "лимонний": "sitruuna",
+    "мінімум аркушів доведено": "arkkien vähimmäismäärä todistettu",
+    "найкраще знайдене за ліміт часу (не доведено)": "paras aikarajan puitteissa löydetty (ei todistettu)",
+    "найкращий (Парето)": "paras (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "ei vaikuta tähän tilaukseen: minkään osaparin yhteensopivuus ei muutu",
+    "не встановлено (ліміт часу)": "ei selvitetty (aikaraja)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "ei selvitetty — kasvata ”Mikä estää parantamisen” -rajaa ja laske uudelleen",
+    "не допомагає (доведено)": "ei auta (todistettu)",
+    "не заважає: план на 1 тип менше існує і без поступок": "ei este: suunnitelma, jossa on 1 asettelu vähemmän, on olemassa ilman myönnytyksiäkin",
+    "не перераховувався": "ei laskettu uudelleen",
+    "немає значень для перевірки": "ei tarkistettavia arvoja",
+    "несумісні деталі": "yhteensopimattomat osat",
+    "ні (доведено)": "ei (todistettu)",
+    "ні (може бути менше)": "ei (voi olla vähemmän)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "identtinen tulos taataan vain samalla lähtötietojen työkirjalla, samalla asetustiedostolla, samoilla ratkaisijaversioilla ja ”Ratkaisijan välimuisti” = Ei (tai tyhjennetty välimuisti) molemmilla tietokoneilla",
+    "оранжево-коричневий": "oranssinruskea",
+    "основний результат": "päätulos",
+    "потоки фольги": "foliokaistat",
+    "пошук без результату": "haku ilman tulosta",
+    "правило": "sääntö",
+    "прибирає 1 тип": "poistaa 1 asettelun",
+    "розкладка та сама": "sama asettelu",
+    "різні Debossing": "eri painokuviointi",
+    "різні УФ-лаки": "eri UV-lakat",
+    "різні кліше конгреву": "eri kohokuviointilaatat",
+    "різні лаки ВД": "eri vesilakat",
+    "різні лаки ВД 2-го прогону": "eri 2. kierroksen vesilakat",
+    "різні матеріали фольги": "eri foliomateriaalit",
+    "світло-рожевий": "vaaleanpunainen",
+    "світло-сірий": "vaaleanharmaa",
+    "середньо-сірий": "keskiharmaa",
+    "старий формат окремого прогону зі звичайним лаком ВД": "vanha erillisten kierrosten muoto tavallisella vesilakalla",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "tila: löydetty rajan puitteissa — pienempi arvo ei toiminut lyhyen aikarajan puitteissa, mutta mahdottomuutta ei ole todistettu",
+    "темно-сірий": "tummanharmaa",
+    "фольга і без фольги": "folio ja ei foliota",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "tämä EI todista, että tällainen toleranssi on riittämätön (kasvata vaihtoehtojen rajaa)",
+    "є порушення допуску — без поступок не застосовувати": "toleranssirikkomukset — älä käytä ilman myönnytyksiä",
+    "ємність аркуша": "arkin kapasiteetti",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "osakohtainen toleranssi — lähtötietojen työkirjan sarakkeet PartTolPlusPct / PartTolMinusPct",
+    "немає листа": "ei arkkia",
+    "Закуповувати додаткові кліше конгреву": "Salli lisäkohokuviointilaattojen osto",
+    "Макс. позицій на аркуші (конгрев)": "Enimmäispaikat arkilla (kohokuviointi)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Montako kohokuviointilaattaa ostetaan: katso sarake ”Ostettavat kohokuviointilaatat” välilehdellä ”Osien yhteenveto”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "”Kohokuviointilaattojen paikat”: osan paikat asettelussa eivät ylitä sitä",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "”Ostettavat kohokuviointilaatat” = paikkojen enimmäismäärä yhdessä asettelussa − lähtötietojen kohokuviointilaatat; ilman ostoa — 0",
+    "закупівля кліше конгреву: так": "kohokuviointilaattojen osto: kyllä",
+    "закупівля кліше конгреву: ні": "kohokuviointilaattojen osto: ei",
+    "немає колонок «Докупити кліше конгреву»": "sarakkeita ”Ostettavat kohokuviointilaatat” ei ole",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (toiselle käyttäjälle: aseta se ohjelman viereen — sillä on etusija settings.json-tiedostoon nähden)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nTallennetut asetuksesi korvataan oletusasetuksilla.",
+    "Не вдалося запустити установник:": "Asennusohjelmaa ei voitu käynnistää:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Verkon päivityskansiota ei voitu tarkistaa:\n\n:",
+    "Не вдалося підготувати оновлення:": "Päivitystä ei voitu valmistella:\n\n:",
+    "Не вдалося підготувати установник:": "Asennusohjelmaa ei voitu valmistella:\n\n:",
+    "Не знайдено компонент установлення:": "Asennuskomponenttia ei löytynyt:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nÄlä lähetä painoon — katso ”Itsetarkistus”-taulukko.",
+    "Результат": "Tulos: ",
+    "бежевий": "beige",
+    "блакитний": "vaaleansininen",
+    "бордовий": "viininpunainen",
+    "бронзовий": "pronssi",
+    "бурштиновий": "meripihka",
+    "білий": "valkoinen",
+    "білий — без фольги": "valkoinen — ei foliota",
+    "бірюзовий": "turkoosi",
+    "жовтий": "keltainen",
+    "зелений": "vihreä",
+    "коричневий": "ruskea",
+    "малиновий": "vadelma",
+    "перламутровий": "helmiäinen",
+    "помаранчевий": "oranssi",
+    "рожевий": "vaaleanpunainen",
+    "синій": "sininen",
+    "сірий": "harmaa",
+    "фіолетовий": "violetti",
+    "червоний": "punainen",
+    "індивідуальний допуск": "osakohtainen toleranssi"
+  },
+  "timing_stages": {
+    "selfcheck": "Itsetarkistus",
+    "calculation_variants": "Laskentavaihtoehdot",
+    "group_blocking": "Ryhmien esto",
+    "alternative_layouts": "Vaihtoehtoiset asettelut",
+    "blockers": "Esteet",
+    "input_and_norms": "Lähtötiedot ja normit",
+    "heuristic": "Heuristiikka",
+    "exact_model": "Tarkka malli ryhmittäin",
+    "type_removal_advisor": "Tyyppien vähennysneuvoja",
+    "type_cost": "Asettelutyypin kustannus",
+    "excel_result": "Excel-tulos",
+    "pdf_export": "PDF-kaaviot"
+  },
+  "rules": {
+    "rule.selfcheck": "Itsetarkistus",
+    "rule.variants": "Laskentavaihtoehdot",
+    "rule.group_blocking": "Ryhmien esto",
+    "rule.alternative_layouts": "Vaihtoehtoiset asettelut",
+    "rule.stage_timing": "Vaiheiden kestot",
+    "rule.vd_lacquer": "Vesilakka",
+    "rule.stock": "Varastoosat",
+    "rule.sheet_geometry": "Arkin geometria",
+    "rule.sides": "Etu- ja kääntöpuoli",
+    "rule.colors": "Värien määrä ja nimet",
+    "rule.cmyk_pantone": "CMYK- ja Pantone-värien sekoitus yhdellä arkilla",
+    "rule.uf_lacquer": "UV-lakka sekoitettuna osiin ilman UV:ta",
+    "rule.foil_none_mix": "Folio ja osat ilman foliota yhdellä arkilla",
+    "rule.foil_material_mix": "Eri foliomateriaalit yhdellä arkilla",
+    "rule.foil_cliche_mix": "Folioelementit yhdellä kaistalla",
+    "rule.emboss": "Kohokuviointi arkilla",
+    "rule.deboss": "Painokuviointi arkilla",
+    "rule.partial_sheet": "Osittainen jäännösarkki",
+    "rule.tolerance": "Painosmäärän toleranssi",
+    "rule.makeready": "Koneen asetusnormit",
+    "rule.foil_positions": "Foliopaikat osaa kohti arkilla",
+    "rule.foil_die_purchase": "Foliolaattojen osto",
+    "rule.foil_flows": "Foliokaistat (koneen raja)",
+    "rule.sheet_quantity": "Arkkien määrä (automaattinen)",
+    "rule.max_sheet_types_per_part": "Asettelutyyppien enimmäismäärä osaa kohti",
+    "rule.optimization_order": "Optimointijärjestys ja ratkaisijat",
+    "rule.solver_time_limits": "Ratkaisijan aikarajat",
+    "rule.type_reserve_advisor": "Tyyppivaraus ja neuvoja",
+    "rule.type_cost": "Asettelun kustannus",
+    "rule.layout_pool": "Asetteluvaranto",
+    "rule.lower_bound_sheet_types": "Asettelutyyppien alaraja",
+    "rule.reproducibility_cache": "Toistettavuus ja välimuisti",
+    "rule.layout_refinement": "Kahden tai kolmen asettelun hienosäätö",
+    "rule.calculation_modes": "Laskentatilat",
+    "rule.conflicting_switches": "Ristiriitaiset valitsimet",
+    "rule.blockers": "Mikä estää parannuksen",
+    "rule.part_tolerance": "Osakohtainen toleranssi",
+    "rule.input_values": "Painosmäärä, lakat ja tyhjät arvot",
+    "rule.app_settings_only": "Vain sovelluksessa määritettävät parametrit",
+    "rule.emboss_positions": "Kohokuvioidun osan paikat arkilla",
+    "rule.emboss_die_purchase": "Kohokuviointilaattojen osto"
+  },
+  "ui_text": {
+    "Самоперевірка": "Itsetarkistus",
+    "Деталь": "Osa",
+    "№": "Nro",
+    "Чистих аркушів": "Nettoarkit",
+    "Так": "Kyllä",
+    "Ні": "Ei",
+    "Дозволено": "Sallittu",
+    "Заборонено": "Kielletty",
+    "Тільки однорідний аркуш": "Vain homogeeninen arkki",
+    "Один елемент + без конгреву": "Yksi elementti ilman kohokuviointia",
+    "Будь-який мікс": "Mikä tahansa yhdistelmä",
+    "Світла": "Kevyt",
+    "Легкий": "Kevyt",
+    "Середній": "Keskitaso",
+    "Важкий": "Raskas",
+    "Ручний": "Manuaalinen",
+    "Аркуш": "Arkki",
+    "Мова": "Kieli",
+    "Тема": "Teema",
+    "Масштаб інтерфейсу": "Käyttöliittymän mittakaava",
+    "Перевірити оновлення": "Tarkista päivitykset",
+    "Перевірка оновлень": "Tarkista päivitykset",
+    "Як у системі": "Järjestelmä",
+    "Темна": "Tumma",
+    "Розрахунок": "Laskenta",
+    "Параметри": "Parametrit",
+    "Що змінено": "Uutta",
+    "Калькулятор розкладки": "Painatuksen suunnittelulaskuri",
+    "версія": "Versio",
+    "Вхідний Excel": "Lähtötietojen työkirja",
+    "Вхідний файл": "Lähtötietojen työkirja",
+    "Файл норм приладки": "Koneen asetusnormien tiedosto",
+    "Папка результату": "Tuloskansio",
+    "Вибрати": "Selaa",
+    "Побудувати план друку": "Luo painosuunnitelma",
+    "Скасувати розрахунок": "Peruuta laskenta",
+    "Зупинка…": "Pysäytetään…",
+    "Підсумок останнього розрахунку": "Viimeisimmän laskennan yhteenveto",
+    "Перевірити вхідний файл": "Tarkista lähtötietojen työkirja",
+    "Застосувати варіант…": "Käytä vaihtoehtoa…",
+    "Порівняти результати…": "Vertaa tuloksia…",
+    "Шаблон вхідного файлу…": "Lähtötiedoston malli…",
+    "Опис умов обробки": "Käsittelysäännöt",
+    "Відкрити результат": "Avaa tulos",
+    "Відкрити PDF схем": "Avaa kaavioiden PDF",
+    "Відкрити output": "Avaa tuloskansio",
+    "Відкрити logs": "Avaa lokit",
+    "Файл налаштувань": "Asetustiedosto",
+    "Журнал": "Loki",
+    "Фарби і лаки": "Painovärit ja lakat",
+    "Фольга і тиснення": "Folio ja kohokuviointi",
+    "Тираж, допуск, приладка": "Painosmäärä, toleranssi, koneen asetus",
+    "Розв’язувач і час": "Ratkaisija ja aika",
+    "Режим розрахунку": "Laskentatila",
+    "Орієнтовно": "Arvio",
+    "Скасувати": "Peruuta",
+    "Зберігати мої налаштування": "Muista asetukseni",
+    "Відновити налаштування за замовчуванням": "Palauta oletusasetukset",
+    "Очистити кеш розв’язків": "Tyhjennä ratkaisijan välimuisti",
+    "Закрити": "Sulje",
+    "Застосувати вибраний": "Käytä valittua",
+    "Сценарій": "Skenaario",
+    "Типів": "Asettelut",
+    "Порушень": "Rikkomukset",
+    "Оцінка": "Pisteet",
+    "Рівень": "Taso",
+    "Рядок": "Rivi",
+    "Повідомлення": "Viesti",
+    "Що зробити": "Toimenpide",
+    "Потоків на аркуші (довга сторона)": "Kaistoja arkilla (pitkä sivu)",
+    "Деталей у потоці (коротка сторона)": "Osia kaistalla (lyhyt sivu)",
+    "Мінімум чистих аркушів одного типу": "Nettoarkkien vähimmäismäärä asettelutyyppiä kohti",
+    "Мікс CMYK і Pantone на одному аркуші": "Sekoita CMYK ja Pantone yhdellä arkilla",
+    "Мікс УФ-лаку з деталями без УФ": "Sekoita UV-lakatut ja UV-lakkaamattomat osat",
+    "Debossing на аркуші": "Painokuviointi yhdellä arkilla",
+    "Конгрев на аркуші": "Kohokuviointi yhdellä arkilla",
+    "Допуск угору, %": "Ylitystoleranssi, %",
+    "Допуск униз, %": "Alitustoleranssi, %",
+    "Допуск діє не більше ніж для N деталей": "Käytä toleranssia enintään N osaan",
+    "Враховувати норми приладки": "Käytä koneen asetusnormeja",
+    "Закуповувати додаткові кліше тиснення фольгою": "Salli lisäfoliolaattojen osto",
+    "Неповний залишковий аркуш (порожні позиції)": "Osittainen jäännösarkki (tyhjät paikat)",
+    "Деталі на склад: без ліміту допуску вгору": "Varastoosat: ei ylitystoleranssin rajaa",
+    "Деталі на склад (перелік)": "Varastoosat (luettelo)",
+    "Кеш розв’язків": "Ratkaisijan välimuisti",
+    "Разом із деталями без Debossing": "Voidaan sekoittaa osiin, joissa ei ole painokuviointia",
+    "У стовпці лише один елемент": "Yksi folioelementti kaistalla",
+    "Один елемент і деталі без фольги": "Yksi folioelementti ja osat ilman foliota",
+    "Різні елементи фольги + елементи без фольги": "Eri folioelementit ja osat ilman foliota",
+    "Скасовано користувачем.": "Käyttäjä peruutti.",
+    "Розрахунок скасовано": "Laskenta peruutettu",
+    "Помилка": "Virhe",
+    "Калькулятор розкладки\nверсія 3.8.0": "Painosuunnittelulaskin\nVersio 3.8.0",
+    "Доступне оновлення": "Päivitys saatavilla",
+    "Автооновлення": "Automaattiset päivitykset",
+    "У вас установлена актуальна версія.": "Käytössäsi on uusin versio.",
+    "Автооновлення доступне у portable EXE-збірці.": "Automaattiset päivitykset ovat käytettävissä kannettavassa EXE-versiossa.",
+    "Доступна нова версія програми.": "Uusi versio on saatavilla.",
+    "Поточна версія:": "Nykyinen versio:",
+    "Зміни:": "Muutokset:",
+    "Зменшити масштаб (Ctrl + −)": "Loitonna (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Lähennä (Ctrl + +)",
+    "Стандартні ліміти": "Oletusrajat",
+    "Оновити перелік з вхідного файла": "Päivitä luettelo lähtötietojen työkirjasta",
+    "Що буде застосовано": "Käytettävät muutokset",
+    "Поточний результат": "Nykyinen tulos",
+    "Основний результат": "Päätulos",
+    "Варіанти: паралельних процесів (0 = авто)": "Vaihtoehdot: rinnakkaiset prosessit (0 = automaattinen)",
+    "Варіанти: пар перемикачів, не більше": "Vaihtoehdot: kytkinparien enimmäismäärä",
+    "Альтернативних розкладок (на групу)": "Vaihtoehtoiset asettelut ryhmää kohden",
+    "Альтернативи: аркушів не більше ніж +%": "Vaihtoehdot: lisäarkkien enimmäismäärä, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Laskentavaihtoehdot: aikaraja ryhmää kohden, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "”Mikä estää tämän?”: aikaraja tarkistusta kohden, s",
+    "Пул розкладок і головна модель вибору": "Asetteluvaranto ja pääasiallinen valintamalli",
+    "Аналіз «Що заважає»": "”Mikä estää tämän?” -analyysi",
+    "Ядер процесора: ": "Suoritinytimet: ",
+    "Різні кольори в одному потоці — заборонено.": "Eri foliovärejä ei sallita samalla kaistalla.",
+    "Від 1 до 7": "1–7",
+    "Введіть числа секунд": "Anna aika-arvot sekunteina",
+    "Наприклад": "Esimerkiksi",
+    "0 = без обмеження": "0 = rajoittamaton",
+    "«Варіанти розрахунку»:": "”Laskentavaihtoehdot”:",
+    "Варіанти: пошук мінімального N / допуску": "Vaihtoehdot: pienimmän N:n / toleranssin haku",
+    "с": "s",
+    "наприклад 15 або 0,5": "esimerkiksi 15 tai 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Ei käytettävissä: ”Vaihtoehtoiset asettelut” on asetettu arvoon 0",
+    "Тьмяне": "Ei käytettävissä",
+    "Потік = стовпець": "Kaista on sarake",
+    "Виберіть рядок.": "Valitse rivi.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Valitse tasan kaksi tiedostoa (Ctrl+napsautus).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Tarkista lähtötiedot. Lisätietoja on lokeissa ja raportissa.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF-tiedostoa ei ole vielä luotu. Suorita ensin laskenta.",
+    "Не вдалося записати user_settings.json": "Tiedostoa user_settings.json ei voitu tallentaa",
+    "Файл не знайдено: ": "Tiedostoa ei löytynyt: ",
+    "Вибір файла": "Valitse tiedosto",
+    "Файл результату": "Tulostyökirja",
+    "Виберіть ДВА файли результату": "Valitse KAKSI tulostyökirjaa",
+    "Шаблон вхідного файлу": "Lähtötietojen malli",
+    "PDF схем": "Kaavio-PDF",
+    "Обробку зупинено": "Käsittely keskeytettiin",
+    "Мої налаштування": "Omat asetukseni",
+    "Зберегти settings.json": "Tallenna settings.json",
+    "Перевірка вхідного файла": "Lähtötietojen työkirjan tarkistus",
+    "Калькулятор прочитав": "Laskin luki",
+    "Відновлено налаштування за замовчуванням.": "Oletusasetukset palautettiin.",
+    "Зупинка розрахунку…": "Laskentaa pysäytetään…",
+    "Результат: ": "Tulos: ",
+    "Метод: ": "Menetelmä: ",
+    "Порівняння: ": "Vertailu: ",
+    "Виберіть папку результату.": "Valitse tulostekansio.",
+    "Застосуйте параметри варіанта": "Ota vaihtoehdon asetukset käyttöön",
+    "Файл: ": "Tiedosto: ",
+    "Порівняти результати": "Vertaa tuloksia",
+    "Правила останнього запуску": "Viimeisimmän ajon säännöt",
+    "Розрахунок триває": "Laskenta käynnissä",
+    "Створено два файли:\n": "Luotiin kaksi tiedostoa:\n",
+    "\nПапка: ": "\nKansio: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row on oltava kokonaisluku, joka on vähintään 1",
+    "Не заповнено: ": "Pakollisia arvoja puuttuu: ",
+    "Введіть число": "Anna luku",
+    "неможливе за поточних параметрів — ": "ei ole mahdollista nykyisillä asetuksilla — ",
+    "вибрано: ": "valittu: ",
+    " (не діє: «Деталі на склад» = Ні)": " (ei käytössä: ”Varastoosat” = Ei)",
+    "до ~": "enintään ~",
+    " на кожну групу деталей + доуточнення ": " osaryhmää kohden + tarkennus ",
+    "; варіанти — до ~": "; vaihtoehdot — enintään ~",
+    " на групу у сценарії": " ryhmää kohden kussakin skenaariossa",
+    "Типів аркушів: ": "Asettelutyypit: ",
+    " (нижня межа ": " (alaraja ",
+    "; мінімум доведено: ": "; minimi todistettu: ",
+    ") · чистих аркушів: ": ") · nettoarkit: ",
+    " · порушень: ": " · rikkomukset: ",
+    " типів, ": " asettelua, ",
+    "Час: ": "Ajat: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · CP-SAT-kutsut: ",
+    ", ліміт вичерпано: ": ", aikaraja saavutettiin: ",
+    "Відтворюваний результат (детермінований режим)": "Toistettava tulos (deterministinen tila)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Älä lähetä painoon — katso ”Itsetarkistus”-taulukko",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Ladataanko ja asennetaanko päivitys nyt? Sovellus käynnistyy uudelleen; asetukset, mallit, lähtö- ja tulostiedot sekä lokit säilyvät.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Odota, että laskenta päättyy, ennen kuin asennat päivityksen.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Asennus on käytettävissä vain Windowsin kannettavassa EXE-versiossa.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Uudelleen käynnistettävää sovelluksen EXE-tiedostoa ei voitu määrittää.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Koko sovelluspaketti on purettava uudelleen.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Palauta 100 %:iin (Ctrl + 0). Zoomaa Ctrl + hiiren rulla -yhdistelmällä.\nMittakaava ja teema tallennetaan, kun ”Muista asetukseni” on käytössä.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Pysäyttää laskennan missä tahansa vaiheessa. Tämän ajon osittain kirjoitetut tiedostot poistetaan.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Asettelujen määrä, rikkomukset ja parhaat vaihtoehdot näkyvät tässä laskennan jälkeen.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Nopea tarkistus ilman laskentaa: kaksoiskappaleet nimissä, tyhjät painosmäärät, epäilyttävät lakat tai folio ja liian monta väriä.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Valitse rivi ”Laskentavaihtoehdot”-taulukosta kopioidaksesi sen asetukset Parametrit-välilehdelle.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Valitse kaksi PrintPlan_*.xlsx-tiedostoa verrataksesi asettelutyyppejä, painosmääriä ja osien sijoittelua.",
+    "Різні елементи фольги, крім деталей без фольги": "Eri folioelementit; ei osia ilman foliota",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Värien enimmäismäärä arkkia kohden (ilman vesilakkaa; enintään 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Sekoita etu- ja takapuolelta painettavat osat vain etupuolelta painettavien osien kanssa",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Sekoita osat, joissa on vesilakka toisella kierroksella, ja osat, joissa sitä ei ole",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Vesilakka toisella kierroksella. Kielletty (oletus): kaikkien arkin osien on käytettävä samaa toisen kierroksen lakkaa tai ei mitään. Sallittu: vain jotkin osat voivat vaatia toisen kierroksen, mutta kaksi eri toisen kierroksen lakkaa ovat edelleen yhteensopimattomia.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Colors-, molemmissa vesilakkasarakkeissa ja Lacquer_UF-sarakkeessa ”+”-merkin jälkeinen teksti kuvaa takapuolta. Sallittu oletuksena: takapuolelta painetut osat voivat jakaa arkin vain etupuolelta painettavien osien kanssa.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Sekoita kuumafoliopainetut ja ilman foliota olevat osat samalle arkille",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Eri foliomateriaalit (hopea + kulta) yhdellä arkilla",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Folioelementit (laatat) yhdellä kaistalla (sarakkeessa)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Asettelutyyppien enimmäismäärä osaa kohti (0 = rajoittamaton)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "CP-SAT-työntekijät (kiinteät deterministisessä tilassa)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Päälaskenta: aikaraja osaryhmää kohti, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "”Poista asettelutyyppi” -neuvoja: aikaraja vaihtoehtoa kohti, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Vaihtoehdot: tarkenna arkkimäärää asettelutyyppien minimoinnin jälkeen, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "”Asettelutyypin kustannus”: aikaraja asettelumäärää kohti, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Tarkenna 2–3 asettelutyyppiä: aikaraja ryhmää kohti, s (0 = pois)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Heikko tietokone (enintään 4 ydintä, 8 Gt RAM-muistia): lyhyemmät rajat ja 4 työntekijää. Vaihtoehdot ajetaan edelleen rinnakkain. Asetteluvaranto ja tarkennus ovat käytössä, joten asettelutyyppien määrä on yleensä sama kuin Keskitaso-tilassa; arkkimäärä voi olla hieman suurempi.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Tavallinen toimistotietokone (4–8 ydintä): tasapainotetut asetukset. Oletus.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Tehokas tietokone (8+ ydintä, 16+ Gt): pidemmät rajat, 16 työntekijää, enemmän tarkennusta, 3 vaihtoehtoa ja enemmän kytkinpareja parempia tuloksia ja useampia vaihtoehtoja varten; laskenta kestää moninkertaisesti kauemmin.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Aseta kaikki rajat ja määrät käsin (alla olevat kentät muuttuvat muokattaviksi).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Esiasetukset Kevyt / Keskitaso / Raskas määrittävät aikarajat, CP-SAT-työntekijät, vaihtoehdot ja kytkinparit (alla olevat kentät ovat vain luku -tilassa). Manuaalinen-tilassa muokkaat alla olevia kenttiä.\nTila ei riipu suoritinytimien määrästä, joten sama tila antaa saman tuloksen millä tahansa tietokoneella; hitaammat tietokoneet kestävät kauemmin. Ytimiin perustuva suositus näkyy oikealla.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Tarkkojen ratkaisijoiden aikarajat. Korkeampi raja voi parantaa tulosta (vähemmän luovutettavia arkkeja),\nmutta vie enemmän aikaa. Asettelutyyppien määrä todistetaan yleensä muutamassa sekunnissa.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Varastoosat (merkitse osat lähtötietojen työkirjasta):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Valitse varastoosat, joita saa painaa tilattua painosmäärää enemmän ilman ylitystoleranssin rajaa (ylijäämä menee varastoon). Koskee, kun ”Varastoosat” on Kyllä.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Hakee pienimmän N:n sekä pienimmän ylitys-/alitustoleranssin, jotka poistavat rikkomukset tai yhden asettelutyypin.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Lähtötietojen työkirjassa ”+” Colors- / vesilakka 1. kierros- / vesilakka 2. kierros- / Lacquer_UF-sarakkeissa erottaa etupuolen (ennen ”+”-merkkiä) takapuolesta (”+”-merkin jälkeen).\nVärirajat, CMYK/Pantone, kukin vesilakkakierros ja UV-lakka tarkistetaan erikseen kummallekin puolelle.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Kyllä (oletus): samat lähtötiedot ja asetukset antavat saman tuloksen millä tahansa tietokoneella, kiinteällä määrällä CP-SAT-työntekijöitä ja deterministisillä aikarajoilla. Ei: nopeampi monituumaisilla tietokoneilla, mutta tulokset voivat vaihdella hieman ajojen välillä.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Oletus: Ei (v3.6.3). Tulokset riippuvat vain lähtötietojen työkirjasta ja asetuksista. Kyllä: parhaat asettelut tallennetaan sovelluksen vieressä olevaan välimuistikansioon ja niitä käytetään lähtökohtana saman tilauksen seuraavassa laskennassa (myös asetusten muuttamisen jälkeen, jos asettelu on edelleen kelvollinen).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Kyllä: kaikki heuristiikan, tarkan mallin, välimuistin, yksittäisten osien ajojen ja parien löytämät asettelut kerätään varantoon; erillinen malli valitsee parhaan asettelutyyppien ja painosmäärien yhdistelmän.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Kyllä: lisää ”Esteet”-taulukon, joka näyttää, mikä osa tai sääntö estää asettelutyypin poistamisen.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "1–7. Arkki ei voi sisältää yli 7 väriä (vesilakalla on oma osionsa).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Anna aina prosentteina: 15 tai 15 % tarkoittaa 15 %; 0,5 tarkoittaa 0,5 %. Enintään 999 999 999 % (käytännössä rajoittamaton).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Anna aina prosenttiluku. 0 estää alitukset; 100 tai enemmän sallii painamisen alas 1 kappaleeseen (osan painosmäärä ei voi olla nolla).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Toleranssi koskee enintään N osaa (ohjelma valitsee, mitkä); kaikki muut osat painetaan täsmälleen tilattuna painosmääränä.\nEhdotuksia on ”Tyyppivaraus”-, ”Ryhmien esto”- ja ”Tyyppien kustannus” -taulukoissa.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Sijoittaa osat arkeille. Lähtötietojen työkirjaa ei muuteta; tulokset tallennetaan erilliseen tiedostoon.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Kyllä: valitut varastoosat voidaan painaa tilattua painosmäärää enemmän ilman ylitystoleranssin rajaa; ylijäämä menee varastoon eikä sitä lasketa N:ään.\nEi (oletus): kaikkiin muihin osiin sovelletaan normaalia toleranssia.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Ei (oletus): ”Foliolaattojen paikat” -sarake rajoittaa osan arkilla viemien paikkojen määrän laattojen määrään.\nKyllä poistaa tämän rajan ja sallii lisälaattojen oston; ostettava määrä näkyy ”Osien yhteenveto” -taulukon sarakkeessa ”Ostettavat foliolaatat”.\nTämä sarake koskee vain osia, joissa on folio (”Folion väri” -sarake tai vanha Foil-sarake).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Vaihtoehto voi käyttää enintään tämän prosenttiosuuden verran enemmän arkkeja (koneen asetus mukaan lukien) kuin päätulos.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Lähtötietojen työkirjassa ”+” Colors-, ensimmäisen ja toisen kierroksen vesilakkasarakkeissa ja Lacquer_UF-sarakkeessa erottaa etupuolen (ennen ”+”-merkkiä) takapuolesta (”+”-merkin jälkeen).\nKukin vesilakkakierros, värieraja, CMYK/Pantone ja UV-lakka tarkistetaan erikseen kummallekin puolelle.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Käytössä: asetuksesi, aikarajat, mittakaava ja teema tallennetaan user_settings.json-tiedostoon, ja niillä on etusija oletuksiin (settings.json) nähden seuraavalla kerralla.\nEi käytössä: sovellus käynnistyy joka kerta oletusasetuksilla.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Palauttaa kaikki kentät oletusarvoihinsa (settings.json). Vahvistus vaaditaan.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Poistaa tallennetut asettelut välimuistikansiosta. Seuraava laskenta alkaa alusta.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Luo valittuun kansioon lähtötietojen työkirjan mallin, jossa on esimerkkejä kelvollisista arvoista kussakin sarakkeessa, sekä ehto-oppaan (.md). Nämä tiedostot voi antaa tekoälylle, jotta se muuntaa esimiesten taulukot laskimen muotoon.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Avaa sovelluksen kansion ja valitsee asetustiedoston (user_settings.json tai settings.json), jotta voit jakaa sen toiselle käyttäjälle tulosten vertailua varten.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "”Folion väri” -sarake (tai vanha Foil-sarake). ARKKI-taso: Sallittu antaa foliollisten ja foliottomien osien jakaa arkin; Kielletty edellyttää, että arkki sisältää vain foliollisia osia tai vain foliottomia osia.\nVoivatko foliottomat osat jakaa kaistan, määräytyy asetuksesta ”Folioelementit yhdellä kaistalla”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Foliomateriaali tulee ”Folion väri” -sarakkeesta, ja se normalisoidaan materiaalisanakirjalla (esimerkiksi Hopea). Kaista käyttää aina yhtä materiaalia.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Kaista on arkin pitemmän sivun suuntainen sarake. Eri folionvärit eivät voi koskaan jakaa kaistaa.\n”Yksi folioelementti kaistalla” sallii vain saman elementin.\n”Yksi folioelementti ja osat ilman foliota” sallii yhden elementin ja foliottomat osat.\n”Eri folioelementit; ei osia ilman foliota” sallii eri elementit mutta ei foliottomia osia.\n”Eri folioelementit ja osat ilman foliota” (oletus) sallii kaikki yhdessä.\nJos laattoja ei ole tarpeeksi kaistan täyttämiseen (ensimmäinen ja kolmas tila), osta lisää laattoja tai salli osittainen arkki.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Sallii vain CMYK-värejä käyttävien osien jakaa arkin Pantone-osien kanssa.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Lacquer_UF-sarake. Kahta eri UV-lakkaa ei voi koskaan käyttää samalla arkilla.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Embossing-sarake. Homogeeninen: kaikki osat käyttävät samaa laattaa tai mikään ei käytä. Yksi elementti ilman kohokuviointia: yksi laatta voidaan yhdistää osiin, joissa ei ole kohokuviointia. Mikä tahansa yhdistelmä (oletus): eri laatat ja kohokuvioimattomat osat voivat jakaa arkin.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Debossing-sarake. Homogeeninen (oletus): kaikki osat käyttävät samaa painokuviointiarvoa tai mikään ei käytä. Sekatila sallii yhden painokuviointiarvon osien kanssa, joissa ei ole painokuviointia.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Koneen asetusnormit normityökirjasta: prosenttiosuus asettelun painosmäärästä painosmäärän askeleen ja värien määrän mukaan.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Ylitys-/alitustoleranssi koskee enintään näin monta tilauksen osaa. Kaikki muut osat painetaan täsmälleen tilattuna painosmääränä. Sovellus valitsee, mitkä osat saavat toleranssin.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Eri asettelutyyppien (T1, T2, …) enimmäismäärä, joissa sama osa voi esiintyä. 1 tarkoittaa, että kukin osa esiintyy yhdessä asettelutyypissä; 0 tarkoittaa rajoittamatonta; oletus on 2. Tämä rajoite koskee heuristiikkaa, tarkkaa mallia, vaihtoehtoja ja itsetarkistusta (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Vain JÄÄNNÖSARKILLE: käytä, kun osa ei voi täyttää arkkia yksin (esimerkiksi koska sillä on vain kaksi foliolaattaa) ja täysi arkki vaatisi ylimääräisen asettelutyypin tai rikkoisi toleranssin.\nKyllä sallii yhden osittaisen asettelutyypin yhteensopivien osien ryhmää kohden; tyhjät paikat minimoidaan (kaaviossa ”○ tyhjä paikka”).\nEi (oletus): yhteensopivat osat täyttävät jäljellä olevat paikat toleranssisääntöjen mukaan (N osaa toleranssilla ja ”Varastoosat”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "”Osittainen jäännösarkki” koskee vain jäljelle jäänyttä osaa, joka ei voi täyttää arkkia yksin (katso kentän vihje).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "”Asettelutyyppien enimmäismäärä osaa kohti” rajoittaa, kuinka monessa eri asettelutyypissä sama osa voi esiintyä (0 tarkoittaa rajoittamatonta).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Pysäytetäänkö laskenta? Tämän ajon tulosta ei tallenneta.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Tällä tuloksella ei ole vaihtoehtoja (laskenta ajettiin ilman vaihtoehtoja).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Valitse, mihin lähtötietojen malli ja ehto-opas tallennetaan",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "”Varastoosat” on Kyllä, mutta osia ei ole valittu (katso ”Painosmäärä, toleranssi, koneen asetus” -välilehti).",
+    "Мої налаштування збережено (user_settings.json).": "Omat asetukseni on tallennettu (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "”Muista asetukseni” on pois päältä; seuraavalla kerralla käytetään oletusarvoja.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Palautetaanko kaikki parametrit, aikarajat ja tietorakenne oletusarvoihin?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Valitse olemassa oleva Excel-työkirja (ei väliaikaista ~$…-tiedostoa).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Asetukset on otettu käyttöön Parametrit-välilehdellä.\nSuorita ”Luo painosuunnitelma” saadaksesi täydellisen tuloksen näillä asetuksilla.",
+    "Правила для вибраного файла і поточних параметрів": "Valitun työkirjan säännöt ja nykyiset asetukset",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Laskenta on edelleen käynnissä. Perutaanko se ja suljetaanko sovellus?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Nykyiset asetukset poikkeavat oletuksista (settings.json).\n\nTallennetaanko ne user_settings.json-tiedostoon ja näytetäänkö kyseinen tiedosto? ”Muista asetukseni” otetaan käyttöön.\nEi — näytetään oletustiedosto settings.json (se EI vastaa nykyisiä asetuksia).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nAnna molemmat tiedostot tekoälylle: malli näyttää muodon ja opas selittää säännöt.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json-tiedostoa ei löytynyt; oletusasetukset otettiin käyttöön. Tallenna ne ”Tallenna settings.json” -painikkeella.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: tyhjä sarakeotsikko kohteelle ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: kahdella sarakkeella on sama otsikko",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: osataulukon nimi (sheets → parts) ei voi olla tyhjä",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministiset aikayksiköt (≈ sekuntia 8-ytimisellä tietokoneella; kauemmin hitaammalla)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Parhaat rikkomuksettomat vaihtoehdot (katso ”Laskentavaihtoehdot”-taulukko):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Käytä vaihtoehdon asetuksia valitsemalla ”Käytä vaihtoehtoa…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Päätulosta parempia rikkomuksettomia vaihtoehtoja ei löytynyt.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " ratkaisijakutsua pysäytti todellisen ajan raja deterministisen rajan sijaan; tämä osa tuloksesta voi poiketa toisella tietokoneella (katso ”Vaiheiden kestot” -taulukko). CP-SAT: aseta settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC-varavaihtoehdossa (ilman CP-SAT:ia) kasvata neuvojan aikarajaa.",
+    "так": "kyllä",
+    "ні": "ei",
+    "наприклад 3": "esimerkiksi 3",
+    "Застосувати варіант": "Käytä vaihtoehtoa",
+    "введіть числа секунд": "anna sekunnit lukuina",
+    "Помилка автооновлення": "Automaattisen päivityksen virhe",
+    "очікувався JSON-об’єкт": "odotettiin JSON-oliota",
+    "Не вдалося запустити установник:\n\n": "Asennusohjelmaa ei voitu käynnistää:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Päivitystä ei voitu valmistella:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Asennusohjelmaa ei voitu valmistella:\n\n",
+    "Не знайдено компонент установлення:\n": "Asennuskomponenttia ei löytynyt:\n",
+    "Результат не пройшов самоперевірку: ": "Tulos ei läpäissyt itsetarkistusta: ",
+    "Не вдалося прибрати тимчасовий updater": "Väliaikaista päivitysohjelmaa ei voitu poistaa",
+    "Не вдалося записати журнал автооновлення": "Päivityslokia ei voitu kirjoittaa",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Verkon päivityskansiota ei voitu tarkistaa:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nÄlä lähetä painoon — katso ”Itsetarkistus”-taulukko.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nTallennetut asetuksesi korvataan oletusasetuksilla.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Kytkinparit, jotka muuttivat tulosta eniten; 0 = älä laske.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automaattinen: enintään 4 prosessia, yksi kutakin 2 suoritinydintä kohden; 1 = peräkkäin.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT-työntekijät. Deterministisessä tilassa tuloksen määrää tämä luku (ei tietokoneen ytimet).",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (toiselle käyttäjälle: aseta se ohjelman viereen — sillä on etusija settings.json-tiedostoon nähden)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Montako muuta asettelua, joissa on yhtä monta asettelutyyppiä, näytetään (”Vaihtoehtoiset asettelut” -taulukko); 0 = älä hae.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Vertailuun toisen tietokoneen kanssa: ”Ratkaisijan välimuisti” = Kyllä — laskennan alku riippuu tämän tietokoneen aiemmista ajoista. Jos haluat identtiset tulokset molemmilla tietokoneilla, aseta ”Ratkaisijan välimuisti” = Ei (”Ratkaisija ja aika” -välilehti) ja laske uudelleen.",
+    "Закуповувати додаткові кліше конгреву": "Salli lisäkohokuviointilaattojen osto",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Ei (oletus): sarake ”Kohokuviointilaattojen paikat” rajoittaa osan paikat arkilla kohokuviointilaattojen määrään.\nKyllä poistaa rajoituksen ja sallii laattojen oston; ostettava määrä näkyy sarakkeessa ”Ostettavat kohokuviointilaatat” välilehdellä ”Osien yhteenveto”.\nSarake koskee vain kohokuvioituja osia (Embossing).",
+    "Результат не пройшов самоперевірку:": "Tulos ei läpäissyt itsetarkistusta: :",
+    "Результат не пройшов самоперевірку": "Tulos ei läpäissyt itsetarkistusta: ",
+    "Наприклад 15 або 0,5": "esimerkiksi 15 tai 0,5",
+    " чистих аркушів": " nettoarkkia",
+    "Увага: ": "varoitus: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Itsetarkistus",
+    "Деталей": "Osat",
+    "Деталь": "Osa",
+    "Лак ВД 1-ий прогін": "Vesilakka, 1. läpimeno",
+    "Лак ВД 2-ий прогін": "Vesilakka, 2. läpimeno",
+    "№": "Nro",
+    "Замовлено, шт": "Tilattu, kpl",
+    "Надруковано, шт": "Painettu, kpl",
+    "Статус": "Tila",
+    "Деталі на аркуші (№ назва:позицій)": "Osat arkilla (nro nimi:paikat)",
+    "Чистих аркушів": "Nettoarkit",
+    "Так": "Kyllä",
+    "Ні": "Ei",
+    "Дозволено": "Sallittu",
+    "Заборонено": "Kielletty",
+    "Ф:": "Fol.:",
+    "К:": "Koho:",
+    "Деб:": "Paino:",
+    "ВД 1:": "VL 1:",
+    "ВД 2:": "VL 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Asettelu",
+    "Тип": "Asettelu",
+    "УФ-лак": "UV-lakka",
+    "порожня позиція": "tyhjä paikka",
+    "без фольги": "ei foliota",
+    "без фарб": "ei painovärejä",
+    "чистих аркушів": "nettoarkkia",
+    "порожніх позицій": "tyhjää paikkaa",
+    "фарб": "painovärit",
+    "Сценарій": "Skenaario",
+    "Типів аркушів": "Asettelut",
+    "Оцінка": "Pisteet",
+    "Рівень": "Taso",
+    "Рядок": "Rivi",
+    "Повідомлення": "Viesti",
+    "Деталі на склад (перелік)": "Varastoosat (luettelo)",
+    "Кеш розв’язків": "Ratkaisijan välimuisti",
+    "Є порушення": "Rikkomuksia on",
+    "ПОМИЛКА": "VIRHE",
+    "Помилка": "Virhe",
+    "немає": "ei mitään",
+    "Проблем не виявлено": "Ongelmia ei löytynyt",
+    "Не знайдено": "Ei löytynyt",
+    "НЕПОВНИЙ": "KESKEN",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Arkkien asettelut: osien paikat pysyvät muuttumattomina koko painosmäärän ajan. # = osan numero (katso selite oikealla).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fol.: — kuumafoliopainatus (täyttö — folion väri, ilmoitetaan jokaisen arkin otsikossa ja selitteessä; valkoinen — ei foliota, violetti — väriä ei tunnistettu). Koho: — kohokuviointi (laatta). VL 1: / VL 2: — vesilakat etupuolen ensimmäiselle / toiselle kierrokselle. UV: — etupuolen UV-lakka. Sininen reuna: yhtenäinen paksu — etupuolen UV, katkoviiva — UV vain takapuolella, kaksoisviiva — UV molemmilla puolilla. CMYK: — osan prosessivärit (puuttuva kirjain — väriä ei ole). P: — Pantone. Taka: — takapuolen värit; Taka VL 1: / Taka VL 2: / Taka UV: — takapuolen lakat. Molempien puolten lakat näkyvät myös arkin otsikossa.",
+    "Версія програми": "Sovelluksen versio",
+    "Кількість типів аркушів": "Asettelutyyppien määrä",
+    "Метод розрахунку": "Laskentamenetelmä",
+    "Розв’язувачі (доступні)": "Käytettävissä olevat ratkaisijat",
+    "Розв’язувачі (недоступні)": "Ei käytettävissä olevat ratkaisijat",
+    "Ядер процесора": "Suoritinytimet",
+    "Відтворюваний результат (детермінований режим)": "Toistettava tulos (deterministinen tila)",
+    "Потоків CP-SAT": "CP-SAT-työntekijät",
+    "Груп зі стартом із кешу": "Välimuistista käynnistetyt ryhmät",
+    "Версії розв’язувачів": "Ratkaisijoiden versiot",
+    "Звірка з іншим ПК": "Tietokoneiden vertailu",
+    "Розкладок у пулі (усі групи)": "Asettelut varannossa (kaikki ryhmät)",
+    "Груп сумісних деталей": "Yhteensopivat osaryhmät",
+    "Нижня межа кількості типів (гарантована)": "Asettelutyyppien taattu alaraja",
+    "Розрив до нижньої межі, типів": "Etäisyys alarajaan, asettelut",
+    "Мінімум типів доведено глобально": "Asettelujen globaali minimimäärä todistettu",
+    "Типів у евристиці": "Heuristiikan asettelujen määrä",
+    "Кількість порушень": "Rikkomusten määrä",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Osat, joiden painettu määrä poikkeaa tilauksesta (toleranssin rajoissa)",
+    "Дозволено таких деталей (N)": "Enimmäismäärä osia, joiden sallitaan poiketa (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Asettelujen enimmäismäärä yhdelle osalle (todellinen)",
+    "Деталей з надлишком на склад": "Osat, joiden ylijäämä menee varastoon",
+    "Надлишок на склад, шт": "Ylijäämä varastoon, kpl",
+    "Неповних типів аркушів (порожні позиції)": "Osittaiset asettelut (tyhjät paikat)",
+    "Порожніх позицій усього": "Tyhjät paikat yhteensä",
+    "Докупити кліше фольги усього, шт": "Ostettavat foliolaatat yhteensä",
+    "Надтираж усього, шт": "Ylitys yhteensä, kpl",
+    "Недодрук усього, шт": "Alitus yhteensä, kpl",
+    "Перепідбір тиражів після злиття": "Painosmäärien uudelleenjako yhdistämisen jälkeen",
+    "Оброблено деталей": "Käsitellyt osat",
+    "Контрольна сума вхідного файла (SHA-256)": "Lähtötietojen työkirjan tarkistussumma (SHA-256)",
+    "Час розрахунку, с": "Laskenta-aika, s",
+    "Орієнтація": "Suunta",
+    "Code:позицій": "Koodi:paikat",
+    "New Item number:позицій": "Uusi nimike:paikat",
+    "К-сть фарб": "Värien määrä",
+    "Лаки": "Lakat",
+    "Лак ВД 1-ий прогін: деталі": "Vesilakka, 1. kierros: osat",
+    "Лак ВД 2-ий прогін: деталі": "Vesilakka, 2. kierros: osat",
+    "УФ-лак: позицій": "UV-lakka: paikat",
+    "УФ-лак: типи": "UV-lakka: tyypit",
+    "УФ-лак: деталі": "UV-lakka: osat",
+    "Фольга: позицій": "Folio: paikat",
+    "Фольга: матеріали": "Folio: materiaalit",
+    "Фольга: типи": "Folio: tyypit",
+    "Фольга: деталі": "Folio: osat",
+    "Потоків з фольгою": "Foliokaistat",
+    "Конгрев: позицій": "Kohokuviointi: paikat",
+    "Конгрев: типи": "Kohokuviointi: tyypit",
+    "Конгрев: деталі": "Kohokuviointi: osat",
+    "Зі зворотом: позицій": "Takapuoli: paikat",
+    "Зворот: деталі": "Takapuoli: osat",
+    "Debossing: позицій": "Painokuviointi: paikat",
+    "Debossing: деталі": "Painokuviointi: osat",
+    "Мінімум за допуском, шт": "Minimi toleranssin rajoissa, kpl",
+    "Максимум за допуском, шт": "Maksimi toleranssin rajoissa, kpl",
+    "Відхилення, шт": "Ero, kpl",
+    "Відхилення, %": "Ero, %",
+    "Допуск деталі, %": "Osan toleranssi, %",
+    "Типів аркушів з деталлю": "Asettelut, jotka sisältävät osan",
+    "На типах аркушів": "Asetteluissa",
+    "Кліше фольги (вхід)": "Foliolaatat (lähtötieto)",
+    "Макс. позицій на одному типі": "Paikkojen enimmäismäärä yhdessä asettelussa",
+    "Докупити кліше": "Ostettavat laatat",
+    "Група": "Ryhmä",
+    "Тираж, шт": "Painosmäärä, kpl",
+    "Деталі (№)": "Osat (nro)",
+    "Типів (евристика)": "Asettelut (heuristiikka)",
+    "Типів (результат)": "Asettelut (tulos)",
+    "Нижня межа (гарантована)": "Alaraja (taattu)",
+    "Мінімум групи (точна модель)": "Ryhmän minimi (tarkka malli)",
+    "Мінімум доведено": "Todistettu minimi",
+    "Резерв до нижньої межі, типів": "Varaus alarajan yläpuolella, asettelut",
+    "Що визначає нижню межу": "Alarajan selitys",
+    "Розкладок у пулі": "Asettelut varannossa",
+    "Стан розрахунку": "Laskennan tila",
+    "Що прибере тип (порадник)": "Mikä voisi poistaa asettelun (neuvoja)",
+    "Фаза B CP-SAT: ціль": "CP-SAT B-vaihe: tavoite",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT B-vaihe: alaraja",
+    "Фаза B CP-SAT: розрив": "CP-SAT B-vaihe: rako",
+    "Група A": "Ryhmä A",
+    "Група B": "Ryhmä B",
+    "Деталі A": "Osat A",
+    "Деталі B": "Osat B",
+    "Пар деталей": "Osaparit",
+    "Що блокує (пар: правило)": "Estävä tekijä (pari: sääntö)",
+    "Перемикачі, що можуть зняти блокування": "Asetukset, jotka voivat poistaa eston",
+    "Висновок": "Johtopäätös",
+    "Надтираж, шт": "Ylitys, kpl",
+    "Різниця від основного, аркушів": "Ero päätulokseen, arkit",
+    "Аркушів за кожен прибраний тип": "Arkit poistettua asettelua kohden",
+    "Розподіл типів по групах": "Asettelut ryhmittäin",
+    "Парето (серед знайдених)": "Pareto (löydetyistä)",
+    "Статус (v3.3.0)": "Tila (v3.3.0)",
+    "Альтернатива": "Vaihtoehto",
+    "Порівняно з основним": "Verrattuna päätulokseen",
+    "Типів у групі": "Asettelut ryhmässä",
+    "Деталь / правило": "Osa / sääntö",
+    "Без ліміту допуску вгору (на склад)": "Ei ylitystoleranssin rajaa (varasto)",
+    "Без цієї деталі": "Ilman tätä osaa",
+    "Причина / що змінити": "Syy / ehdotettu muutos",
+    "Показник": "Mittari",
+    "Значення": "Arvo",
+    "Правило": "Sääntö",
+    "Опис": "Kuvaus",
+    "Параметри запуску (внутрішні ключі)": "Ajon parametrit (sisäiset avaimet)",
+    "Етап": "Vaihe",
+    "Старт, с": "Alku, s",
+    "Тривалість, с": "Kesto, s",
+    "Час процесора, с": "Suoritinaika, s",
+    "Процесор / тривалість": "Suoritin / kesto",
+    "Викликів CP-SAT": "CP-SAT-kutsut",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-kutsut (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Aikaraja saavutettu",
+    "Оптимум доведено": "Optimi todistettu",
+    "CP-SAT: детермінований час": "CP-SAT: deterministinen aika",
+    "CP-SAT: реальний час, с": "CP-SAT: todellinen aika, s",
+    "Секунд на одиницю детермінованого часу": "Sekuntia deterministisen ajan yksikköä kohden",
+    "Спрацював запобіжник реального часу": "Todellisen ajan suojaus lauennut",
+    "Кількість": "Määrä",
+    "Примітка": "Huomautus",
+    "Змінено": "Muutettu",
+    "Різниця від основного": "Ero päätulokseen",
+    "Що змінилось": "Mikä muuttui",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Asettelutyypit ↔ nettoarkit (vihreä = paras, Pareto)",
+    "Найкращі (Парето)": "Paras (Pareto)",
+    "Інші": "Muut",
+    "Типи аркушів ↔ чисті аркуші": "Asettelutyypit ↔ nettoarkit",
+    "Лист «Що заважає»": "”Esteet”-taulukko",
+    "На склад": "Varasto",
+    "У допуску": "Toleranssin rajoissa",
+    "Недодрук понад допуск": "Alitus toleranssin ulkopuolella",
+    "Надтираж понад допуск": "Ylitys toleranssin ulkopuolella",
+    "Не розміщено (див. «Проблеми»)": "Ei sijoitettu (katso ”Ongelmat”)",
+    "без обмеження": "rajoittamaton",
+    "Немає норм приладки для ": "Koneen asetusnormeja ei ole värimäärälle ",
+    " фарб — взято групу ": " väriä; käytetään ryhmää, jossa on ",
+    " (індивідуальний)": " (yksittäinen)",
+    " · на склад: угору без обмеження": " · varasto: rajoittamaton ylitys",
+    " · НЕПОВНИЙ: порожніх позицій ": " · OSITTAINEN: tyhjät paikat ",
+    ", потоки = стовпці ↓": ", syöttö sarakkeiden suuntaan ↓",
+    ", потоки = ряди →": ", syöttö rivien suuntaan →",
+    "позиції незмінні протягом тиражу": "paikat pysyvät kiinteinä koko painosmäärän ajan",
+    "Правило:": "Sääntö:",
+    "Закуповувати додаткові кліше конгреву": "Salli lisäkohokuviointilaattojen osto",
+    "Кліше конгреву (вхід)": "Kohokuviointilaatat (lähtötieto)",
+    "Докупити кліше конгреву": "Ostettavat kohokuviointilaatat",
+    "Докупити кліше конгреву усього, шт": "Ostettavat kohokuviointilaatat yhteensä",
+    "Немає": "ei mitään",
+    "потоки = стовпці ↓": "syöttö sarakkeita pitkin ↓",
+    "потоки = ряди →": "syöttö rivejä pitkin →",
+    "зворот": "taka",
+    "ВД 1-го прогону": "VL 1",
+    "ВД 2-го прогону": "VL 2",
+    "неповний": "OSITTAINEN",
+    "Зв:": "Taka:",
+    "Зв ВД 1:": "TAKA VL 1:",
+    "Зв ВД 2:": "TAKA VL 2:",
+    "Зв УФ:": "TAKA UV:",
+    "Фарби": "Värit",
+    "Порожніх позицій": "tyhjää paikkaa",
+    "Колонки вхідного файла": "Lähtösarakkeet",
+    "Метод": "Menetelmä: ",
+    " фарб": " värit",
+    "зворот: ": "taka: ",
+    "лице: ": "etu: ",
+    "Параметри:": "Parametrit:"
+  },
+  "template": {
+    "parts_sheet": "Osat",
+    "columns_sheet": "Sarakeopas",
+    "rows_sheet": "Esimerkkiopas",
+    "parsed_sheet": "Luetut esimerkit",
+    "rules_sheet": "Ehdot"
+  },
+  "columns": {
+    "PartName": "Osa",
+    "SummaryPart": "Osa",
+    "RequiredQty": "Vaadittu painosmäärä",
+    "Colors": "Etupuolen värit",
+    "Lacquer_VD": "Vesilakka, 1. läpimeno",
+    "Lacquer_VD2": "Vesilakka, 2. läpimeno",
+    "Lacquer_UF": "Etupuolen UV-lakka",
+    "Foil": "Folio",
+    "Embossing": "Kohokuviointi",
+    "Debossing": "Painokuviointi",
+    "FoilMax": "Foliolaattojen paikat",
+    "Code": "Koodi",
+    "NewItem": "Uusi tuotenumero",
+    "FoilColor": "Folion väri",
+    "FoilElement": "Foliopainatuksen elementit",
+    "PartTolPlusPct": "Osan ylitystoleranssi, %",
+    "PartTolMinusPct": "Osan alitustoleranssi, %",
+    "SummaryNo": "Nro",
+    "SummaryRequiredQty": "Tilattu, kpl",
+    "SummaryPrintedQty": "Painettu, kpl",
+    "SummaryStatus": "Tila",
+    "TypeParts": "Osat arkilla (nro nimi:paikat)",
+    "TypeNetSheets": "Nettoarkit",
+    "EmbossMax": "Kohokuviointilaattojen paikat"
+  },
+  "glossary": {
+    "part": "Osa",
+    "foil": "Folio",
+    "embossing": "Kohokuviointi",
+    "debossing": "Painokuviointi",
+    "net_sheets": "Nettoarkit",
+    "sheet": "Arkki",
+    "sheet_type": "Arkkityyppi",
+    "layout": "Asettelu",
+    "position": "Paikka",
+    "foil_material": "Folion materiaali",
+    "foil_die": "Foliolaatta",
+    "foil_lane": "Foliokaista",
+    "aqueous_coating": "Vesilakka",
+    "uv_coating": "UV-lakka",
+    "back_side": "Kääntöpuoli",
+    "makeready": "Koneen asetus",
+    "stock_parts": "Varastoosat",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Nro",
+      "Osa",
+      "Koodi",
+      "Uusi tuotenumero",
+      "Paikat",
+      "Folio (väri)",
+      "Kohokuviointi / Painokuviointi",
+      "Vesilakka, 1. läpimeno (etu)",
+      "Vesilakka, 2. läpimeno (etu)",
+      "UV-lakka (etu)",
+      "CMYK",
+      "Pantone",
+      "Taka: painovärit; VL 1; VL 2; UV"
+    ],
+    "aqueous": "Vesilakka",
+    "uv": "UV-lakka",
+    "title": "Arkkikaaviot",
+    "empty": "tyhjä paikka",
+    "note": "Fol.: kuumafoliopainatus; Koho: kohokuviointi; Paino: painokuviointi; VL 1 / VL 2: vesilakat läpimenoittain; UV: UV-lakka; TAKA: kääntöpuoli; PMS: Pantone-värit. Paikat pysyvät muuttumattomina koko painoksen ajan.",
+    "unknown_colour": "tunnistamaton väri",
+    "no_foil": "ei foliota",
+    "back": "Taka",
+    "front": "Etu",
+    "no_inks": "ei painovärejä",
+    "flows_columns": "syöttö sarakkeita pitkin ↓",
+    "flows_rows": "syöttö rivejä pitkin →",
+    "net_sheets": "nettoarkkia",
+    "partial": "OSITTAINEN",
+    "empty_positions": "tyhjää paikkaa",
+    "colors": "painovärit"
+  },
+  "template_text": {
+    "Деталь": "Osa",
+    "ВД лак 1-ий прогін": "Vesilakka, 1. läpimeno",
+    "ВД-лак 2-ий прогін": "Vesilakka, 2. läpimeno",
+    "УФ лице": "Etupuolen UV-lakka",
+    "Конгрев": "Kohokuviointi",
+    "№": "Nro",
+    "Рівень": "Taso",
+    "Рядок": "Rivi",
+    "Повідомлення": "Viesti",
+    "Допуск + %": "Ylitystoleranssi, %",
+    "Допуск − %": "Alitustoleranssi, %",
+    "ПОМИЛКА": "VIRHE",
+    "немає": "ei mitään",
+    "Виберіть рядок.": "Valitse rivi.",
+    "так": "kyllä",
+    "ні": "ei",
+    "Внутрішній ключ": "Sisäinen avain",
+    "Заголовок у файлі": "Työkirjan otsikko",
+    "Обов’язкова": "Pakollinen",
+    "Рядок Excel": "Excel-rivi",
+    "Що показує рядок": "Mitä tämä esimerkki osoittaa",
+    "Повідомлення калькулятора": "Laskimen viesti",
+    "Тираж прочитано": "Luettu painosmäärä",
+    "Фарби лице": "Etupuolen värit",
+    "Фарби зворот": "Takapuolen värit",
+    "Лак ВД лице": "Etupuolen vesilakka",
+    "Лак ВД зворот": "Takapuolen vesilakka",
+    "ВД лак 1-ий прогін лице": "Vesilakka 1. kierros, etupuoli",
+    "ВД лак 1-ий прогін зворот": "Vesilakka 1. kierros, takapuoli",
+    "ВД-лак 2-ий прогін лице": "Vesilakka 2. kierros, etupuoli",
+    "ВД-лак 2-ий прогін зворот": "Vesilakka 2. kierros, takapuoli",
+    "УФ зворот": "Takapuolen UV-lakka",
+    "Колір фольги (у файлі)": "Folion väri (kuten annettu)",
+    "Колір фольги (нормалізовано)": "Folion väri (normalisoitu)",
+    "Елементи тиснення фольгою": "Kuumafoliopainatuksen elementit",
+    "Фольга: елемент-кліше (колір + візерунок)": "Foliolaatta (väri + kuvio)",
+    "Макс. позицій (кліше)": "Paikkojen enimmäismäärä (laatat)",
+    "Колонка": "Sarake",
+    "Що писати": "Mitä annetaan",
+    "Що буде при порушенні": "Mitä tapahtuu, jos arvo on virheellinen",
+    "Колір": "Väri",
+    "Ключові слова (початок слова; UA / EN)": "Avainsanat (sanojen alut; UK / EN)",
+    "Запис у клітинці": "Solun arvo",
+    "Як калькулятор прочитає": "Miten laskin lukee sen",
+    "Як писати правильно": "Oikea muoto",
+    "Шаблон вхідного файлу Print Plan Solver ": "Print Plan Solverin lähtötietojen malli ",
+    " — опис умов формування": " — muoto- ja käsittelyopas",
+    "1. Завдання (для ШІ-конвертера)": "1. Tehtävä tekoälymuuntimelle",
+    "2. Як сформовано цей шаблон": "2. Miten tämä malli on rakennettu",
+    "3. Вимоги до файлу": "3. Työkirjan vaatimukset",
+    "4. Правила значень": "4. Tietojen syöttösäännöt",
+    "4.1. Загальні": "4.1. Yleistä",
+    "4.2. По колонках": "4.2. Sarakeviite",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Miten kukin sarake vaikuttaa suunnitelmaan",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Folion värien sanakirja (normalisointi kohteelle ”",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Hylätyt lähtötiedot (virheet)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Hyväksytty varoituksin (korjaa lähteessä, kun mahdollista)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Monitulkintaiset syötteet: hyväksytty, mutta ei tulkita tarkoitetulla tavalla",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Tälle mallille näytetyt laskimen viestit",
+    "10. Порядок роботи ШІ-конвертера": "10. Tekoälymuunnoksen työnkulku",
+    "Мінімальний рядок": "Pienin rivi",
+    "Тираж цілим числом": "Painosmäärä kokonaislukuna",
+    "Тираж текстом із пробілом тисяч": "Painosmäärä tekstinä tuhaterottimella",
+    "Тираж з нерозривним пробілом": "Painosmäärä sitovalla välilyönnillä",
+    "Тираж текстом без пробілів": "Painosmäärä tekstinä ilman erottimia",
+    "Тираж із нульовою дробовою частиною": "Painosmäärä, jonka desimaaliosa on nolla",
+    "Малий тираж": "Pieni painosmäärä",
+    "Дуже великий тираж": "Erittäin suuri painosmäärä",
+    "Тираж нуль": "Painosmäärä nolla",
+    "CMYK скорочено": "CMYK lyhenteenä",
+    "CMYK розгорнуто": "CMYK kokonaan kirjoitettuna",
+    "Одна фарба": "Yksi väri",
+    "CMYK і один Pantone": "CMYK plus yksi Pantone",
+    "Pantone з повною назвою": "Pantonen täydet nimet",
+    "Сім фарб на лиці": "Seitsemän väriä etupuolella",
+    "Лише Pantone без CMYK": "Vain Pantone, ei CMYK:ta",
+    "Довільний регістр і пробіли": "Sekakirjoitus ja ylimääräiset välilyönnit",
+    "Те саме Pantone латиницею": "Sama Pantone latinalaisella C:llä",
+    "Фарби через кому": "Pilkuilla erotetut värit",
+    "Pantone числом у клітинці": "Pantone annettu lukuna",
+    "Без фарб, лише лак": "Ei värejä, vain lakka",
+    "Зворот CMYK": "CMYK etu- ja takapuolella",
+    "Зворот з Pantone": "Takapuoli Pantonella",
+    "Зворот лише чорний": "Takapuoli vain mustalla",
+    "Лише зворот": "Vain takapuoli",
+    "Зворот на сім фарб": "Seitsemän väriä takapuolella",
+    "Зайвий плюс": "Ylimääräinen plusmerkki",
+    "Лак ВД матовий": "Mattavesilakka",
+    "Лак ВД глянцевий": "Kiiltävä vesilakka",
+    "Лак без «ВД»": "Lakan nimi ilman sanaa ”vesi”",
+    "ВД лак обидва прогони": "Vesilakka molemmilla kierroksilla",
+    "Лак ВД на лиці і на звороті": "Vesilakka etu- ja takapuolella",
+    "Лак ВД лише на звороті": "Vesilakka vain takapuolella",
+    "ВД-лак 2-ий прогін лише на звороті": "2. kierroksen vesilakka vain takapuolella",
+    "Те саме лак з іншим написанням": "Sama lakka eri kirjoitusasulla",
+    "УФ-лак Glossy": "UV-lakka: kiiltävä",
+    "УФ-лак Matt": "UV-lakka: matta",
+    "УФ-лак українською": "UV-lakka annettu ukrainaksi",
+    "УФ-лак лице і зворот": "UV-lakka etu- ja takapuolella",
+    "УФ-лак лише на звороті": "UV-lakka vain takapuolella",
+    "УФ-лак з довільною назвою": "UV-lakka omalla nimellä",
+    "Лак ВД і УФ-лак разом": "Vesilakka ja UV-lakka yhdessä",
+    "Лише конгрев": "Vain kohokuviointi",
+    "Лише Debossing": "Vain painokuviointi",
+    "Конгрев і Debossing разом": "Kohokuviointi ja painokuviointi yhdessä",
+    "Конгрев з іншим написанням": "Kohokuviointi eri kirjoitusasulla",
+    "Ліміт кліше без фольги": "Foliolaattaraja ilman foliota",
+    "Code текстом із нулями": "Koodi tekstinä etunollilla",
+    "Code буквено-цифровий": "Aakkosnumeerinen koodi",
+    "Code числом без формату": "Koodi lukuna ilman muotoilua",
+    "Code і New Item порожні": "Koodi ja Uusi nimike tyhjiä",
+    "Допуск числами": "Toleranssi lukuina",
+    "Допуск текстом із %": "Toleranssi tekstinä prosenttimerkein",
+    "Допуск з комою": "Toleranssi desimaalipilkulla",
+    "Допуск нуль": "Nollatoleranssi",
+    "Лише допуск угору": "Vain ylitystoleranssi",
+    "Дуже великий допуск угору": "Erittäin suuri ylitystoleranssi",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Kaikki sarakkeet: etupuoli, takapuoli, lakat, hopeafolio",
+    "Золота фольга + Pantone + лак окремий прогін": "Kultafolio, Pantone ja erillinen lakkakierros",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Vihreä folio, seitsemän väriä, UV-lakka vain takapuolella",
+    "Лише зворот із лаком і Debossing": "Vain takapuoli, lakalla ja painokuvioinnilla",
+    "Голограма і конгрев без Pantone": "Hologrammifolio ja kohokuviointi, ei Pantonea",
+    "Ходова деталь: великий тираж, без допуску": "Varastoosa: suuri painosmäärä, ei toleranssia",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Tälle tulokselle ei ole vaihtoehtoja (laskenta ajettiin ilman vaihtoehtoja).",
+    "Конгрев з лімітом кліше": "Kohokuviointi laattarajoituksella",
+    "Ліміт кліше конгреву без конгреву": "Kohokuviointilaattojen rajoitus ilman kohokuviointia",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Sarake ”Kohokuviointilaattojen paikat”: montako osan paikkaa yhdelle arkille mahtuu (niin monta kohokuviointilaattaa on).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Sarakkeen ”Kohokuviointilaattojen paikat” luku koskee vain kohokuvioituja osia; tässä Embossing on tyhjä, joten luku ohitetaan (tiedote).",
+    "Макс. позицій (кліше конгреву)": "Enimmäispaikat (kohokuviointilaatat)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Kohokuviointilaattojen paikat: montako kohokuvioidun osan paikkaa on mahdollista yhdellä arkkityypillä."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Kohokuviointi",
+    "Колір фольги": "Folion väri",
+    "Зворот": "Taka",
+    "немає": "ei mitään",
+    "Шаблон вхідного файлу": "Lähtötietojen malli",
+    "так (може бути порожньою)": "kyllä (voi olla tyhjä)",
+    "Як калькулятор прочитає": "Miten laskin lukee sen",
+    "інформаційне повідомлення": "tiedoksiantoviesti",
+    "опис умов": "ehto-opas",
+    "опис умов формування": "muoto- ja käsittelyopas",
+    "Створено ": "Luotu ",
+    "рядків-прикладів": "esimerkkirivit",
+    "лист «": "taulukko ”",
+    "кожен рядок показує": "jokainen rivi osoittaa",
+    "допустимий варіант запису": "tuetun tavan syöttää",
+    "Це не реальне замовлення": "Tämä ei ole oikea tilaus",
+    "вигадані": "synteettinen",
+    "Завдання": "Tehtävä",
+    "Перетворити таблиці менеджерів": "Muunna tuotantotaulukot",
+    "Калькулятор читає лише цей лист": "Laskin lukee vain tämän taulukon",
+    "порожня клітинка означає": "tyhjä solu tarkoittaa",
+    "Одна деталь = один рядок": "Yksi osa riviä kohden",
+    "унікальна в межах файла": "on oltava yksilöllinen työkirjassa",
+    "Тираж": "Painosmäärä",
+    "ціле число штук": "kokonaisluku kappaleita",
+    "зазначте це у звіті конвертації": "kirjaa tämä muunnosraporttiin",
+    "лишайте порожнім": "jätä tyhjäksi",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Tulosteen on oltava .xlsx-tiedosto, joka sisältää ARVOJA",
+    "помилок бути не повинно": "virheitä ei saa olla",
+    "Кожна колонка покрита": "Jokainen sarake on katettu",
+    "рядків-прикладів ": "esimerkkirivit: ",
+    "калькулятор пропускає": "laskin ohittaa",
+    "Кожен рядок позначено рівнем": "Jokaisella rivillä on taso",
+    "писати саме так": "käytä tätä muotoa",
+    "приймається": "hyväksytty",
+    "калькулятор лише повідомляє": "laskin ilmoittaa",
+    "калькулятор видає повідомлення": "laskin antaa viestin",
+    "у розрахунок не потрапляє": "suljettu laskennan ulkopuolelle",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Malli ei sisällä rivejä, jotka laskin hylkäisi",
+    "попереджень ": "varoitukset: ",
+    "інформаційних ": "tiedoksiantoviestit: ",
+    "Список повідомлень": "Katso viestit",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "näyttää, miten laskin luki kunkin rivin",
+    "Формул у шаблоні немає": "Malli ei sisällä kaavoja",
+    "Довідник кольорів фольги": "Folion värien sanakirja",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Malli on riippumaton nykyisistä laskenta-asetuksista",
+    "стандартними параметрами": "oletusasetukset",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Malli sisältää ERILAISIA esimerkkejä, ei oikeaa tilausta",
+    "це очікувано": "tämä on odotettua",
+    "Вимоги до файлу": "Työkirjan vaatimukset",
+    "тимчасові файли": "väliaikaiset tiedostot",
+    "рядок заголовків": "otsikkorivi",
+    "помилка": "virhe",
+    "Заголовки колонок унікальні": "Sarakeotsikoiden on oltava yksilöllisiä",
+    "Порядок колонок довільний": "Sarakkeet voivat olla missä tahansa järjestyksessä",
+    "Обов’язкові колонки": "Pakolliset sarakkeet",
+    "Необов’язкові": "Valinnainen",
+    "Повністю порожні рядки пропускаються": "Täysin tyhjät rivit ohitetaan",
+    "Калькулятор вхідний файл не змінює": "Laskin ei muuta lähtötietojen työkirjaa",
+    "Правила значень": "Tietojen syöttösäännöt",
+    "Порожньо =": "Tyhjä tarkoittaa",
+    "Порожньо —": "Tyhjä tarkoittaa",
+    "зайві/нерозривні стискаються до одного": "ylimääräiset ja sitovat välilyönnit supistetaan",
+    "Регістр і кириличні/латинські двійники": "Kirjainkoko ja kyrilliset/latinalaiset samannäköiset kirjaimet",
+    "не роблять назви": "eivät tee nimistä",
+    "різними": "erilaisia",
+    "Лице / зворот": "Etupuoli / takapuoli",
+    "до першого «+» — лице": "ennen ensimmäistä ”+”-merkkiä on etupuoli",
+    "після нього — зворот": "kaikki sen jälkeen on takapuoli",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Toleranssiarvot ovat AINA prosentteja",
+    "По колонках": "Sarakkeittain",
+    "Порожня назва": "Tyhjä nimi",
+    "попередження": "varoitus",
+    "Ліміт кліше": "Foliolaattaraja",
+    "НЕ приймає": "EI hyväksy",
+    "Що приймається з попередженням": "Hyväksytty varoituksella",
+    "Небезпечні записи": "Monitulkintaiset syötteet",
+    "калькулятор прочитає": "laskin lukee",
+    "Повідомлення калькулятора": "Laskimen viestit",
+    "Порядок роботи": "Työnkulku",
+    "Зберегти .xlsx зі значеннями": "Tallenna .xlsx-työkirja, joka sisältää arvoja",
+    "Рядки: ": "Rivit: ",
+    "Деталь:": "Osa:",
+    "Фарби:": "Värit:",
+    "Фольга:": "Folio:",
+    "Лаки:": "Lakat:"
+  },
+  "parameter_values": {
+    "yes": "Kyllä",
+    "no": "Ei",
+    "allow": "Sallittu",
+    "forbid": "Kielletty",
+    "emb_same": "Vain homogeeninen arkki",
+    "deb_same": "Vain homogeeninen arkki",
+    "emb_one": "Yksi elementti ilman kohokuviointia",
+    "emb_any": "Mikä tahansa yhdistelmä",
+    "deb_mix": "Yhdessä osien kanssa, joissa ei ole painokuviointia",
+    "fc_one": "Vain yksi elementti kaistalla",
+    "fc_plain": "Yksi elementti ja osat ilman foliota",
+    "fc_mixed": "Eri folioelementit ilman tavallisia osia",
+    "fc_any": "Eri folioelementit ja tavalliset osat",
+    "calc_light": "Kevyt",
+    "calc_medium": "Keskitaso",
+    "calc_heavy": "Raskas",
+    "calc_manual": "Manuaalinen"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Kevyt",
+    "Середній": "Keskitaso",
+    "Важкий": "Raskas",
+    "Ручний": "Manuaalinen",
+    "Ядер процесора: ": "Suoritinytimet: ",
+    "до ~": "enintään ~",
+    "; варіанти — до ~": "; vaihtoehdot — enintään ~",
+    " на групу у сценарії": " ryhmää kohden kussakin skenaariossa",
+    "Типів аркушів: ": "Asettelutyypit: ",
+    " (нижня межа ": " (alaraja ",
+    " типів, ": " asettelua, ",
+    "Час: ": "Ajat: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · CP-SAT-kutsut: ",
+    ", ліміт вичерпано: ": ", aikaraja saavutettiin: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Heikko tietokone (enintään 4 ydintä, 8 Gt RAM-muistia): lyhyemmät rajat ja 4 työntekijää. Vaihtoehdot ajetaan edelleen rinnakkain. Asetteluvaranto ja tarkennus ovat käytössä, joten asettelutyyppien määrä on yleensä sama kuin Keskitaso-tilassa; arkkimäärä voi olla hieman suurempi.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Tavallinen toimistotietokone (4–8 ydintä): tasapainotetut asetukset. Oletus.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Tehokas tietokone (8+ ydintä, 16+ Gt): pidemmät rajat, 16 työntekijää, enemmän tarkennusta, 3 vaihtoehtoa ja enemmän kytkinpareja parempia tuloksia ja useampia vaihtoehtoja varten; laskenta kestää moninkertaisesti kauemmin.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Parhaat rikkomuksettomat vaihtoehdot (katso ”Laskentavaihtoehdot”-taulukko):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Käytä vaihtoehdon asetuksia valitsemalla ”Käytä vaihtoehtoa…”.",
+    "так": "kyllä",
+    "ні": "ei",
+    "Не вдалося підготувати оновлення:\n\n": "Päivitystä ei voitu valmistella:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Asennusohjelmaa ei voitu valmistella:\n\n",
+    " — рекомендовано: «": " — suositus: ”",
+    "». ": "”. ",
+    "Задає режим «": "Tilan määrittämä: ”",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Muuta valitsemalla ”Manuaalinen”.",
+    "стандартно ": "oletus ",
+    "наприклад ": "esimerkiksi ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " s osaryhmää kohden + tarkennus ",
+    "Від ": "Väli ",
+    " до ": " to ",
+    " секунд. Стандартно ": " sekuntia. Oletus ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (ei lähtötietojen työkirjassa)",
+    "«Деталі на склад» = Ні": "”Varastoosat” = Ei",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Koneen vakio (settings.json → machine): foliokaistojen (liitosten) enimmäismäärä = ",
+    "мінімум доведено: ": "minimi todistettu: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Päivitysjakoa ei voitu tarkistaa:\n\n",
+    "Не вдалося запустити установник:\n\n": "Asennusohjelmaa ei voitu käynnistää:\n\n",
+    "Не знайдено компонент установлення:\n": "Asennusohjelman komponenttia ei löytynyt:\n",
+    "чистих аркушів: ": "nettoarkkia: ",
+    "порушень: ": "rikkomukset: ",
+    " чистих аркушів": " nettoarkkia"
+  },
+  "schema_abbreviations": {
+    "foil": "Fol.:",
+    "emboss": "Koho:",
+    "deboss": "Paino:",
+    "aqueous_1": "VL 1:",
+    "aqueous_2": "VL 2:",
+    "uv": "UV:",
+    "back": "TAKA:",
+    "back_aqueous_1": "TAKA VL 1:",
+    "back_aqueous_2": "TAKA VL 2:",
+    "back_uv": "TAKA UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologrammi",
+    "rose_gold": "Ruusukulta",
+    "silver": "Hopea",
+    "gold": "Kulta",
+    "copper": "Kupari",
+    "bronze": "Pronssi",
+    "white": "Valkoinen",
+    "black": "Musta",
+    "burgundy": "Viininpunainen",
+    "red": "Punainen",
+    "raspberry": "Vadelma",
+    "pink": "Vaaleanpunainen",
+    "orange": "Oranssi",
+    "yellow": "Keltainen",
+    "amber": "Meripihka",
+    "green": "Vihreä",
+    "turquoise": "Turkoosi",
+    "light_blue": "Vaaleansininen",
+    "blue": "Sininen",
+    "violet": "Violetti",
+    "gray": "Harmaa",
+    "brown": "Ruskea",
+    "beige": "Beige",
+    "pearl": "Helmiäinen",
+    "transparent": "Läpinäkyvä",
+    "unknown": "Tunnistamaton väri"
+  },
+  "ui": {
+    "language": "Kieli",
+    "theme": "Teema",
+    "scale": "Käyttöliittymän mittakaava"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "ei painovärejä",
+    "потоки = стовпці ↓": "syöttö sarakkeita pitkin ↓",
+    "потоки = ряди →": "syöttö rivejä pitkin →",
+    "чистих аркушів": "nettoarkkia",
+    "НЕПОВНИЙ": "OSITTAINEN",
+    "порожніх позицій": "tyhjää paikkaa",
+    "фарб": "painovärit",
+    "немає": "ei mitään",
+    "Синя рамка": "Sininen kehys",
+    "суцільна": "yhtenäinen",
+    "пунктирна": "katkoviiva",
+    "подвійна": "kaksinkertainen",
+    "лише звороту": "vain taka",
+    "обох сторін": "molemmat puolet",
+    "позиції незмінні протягом тиражу": "paikat pysyvät muuttumattomina koko painoksen ajan",
+    "Ф: ": "Fol.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Koho: ",
+    "Деб: ": "Paino: ",
+    "ВД 1: ": "VL 1: ",
+    "ВД 2: ": "VL 2: ",
+    "Зв: ": "Taka: ",
+    "Зв ВД 1: ": "TAKA VL 1: ",
+    "Зв ВД 2: ": "TAKA VL 2: ",
+    "Зв УФ: ": "TAKA UV: ",
+    "зворот:": "taka:",
+    "лак ВД 1-го прогону:": "vesilakka, 1. läpimeno:",
+    "лак ВД 2-го прогону:": "vesilakka, 2. läpimeno:",
+    "УФ-лак:": "UV-lakka:",
+    "лице:": "etu:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "tyhjää paikkaa",
+    "не допомагає (доведено)": "ei auta (todistettu)",
+    "прибирає 1 тип": "poistaa 1 asettelun",
+    "Пошук:": "Haku:",
+    "Вхідний файл не знайдено: ": "Lähtötietojen työkirjaa ei löytynyt: ",
+    "у допуску: ": "toleranssin rajoissa: ",
+    "у допуску, але понад ": "toleranssin rajoissa, mutta yli ",
+    "тип., чистих аркушів ": "asettelua, nettoarkkia ",
+    "типів аркушів ": "asettelutyyppiä ",
+    "Фаза B": "B-vaihe",
+    "інформаційне повідомлення": "tiedoksiantoviesti",
+    "\"Так\"": "”Kyllä”",
+    "\"Ні\"": "”Ei”",
+    "\"Дозволено\"": "”Sallittu”",
+    "\"Заборонено\"": "”Kielletty”",
+    "\"Тільки однорідний аркуш\"": "”Vain homogeeninen arkki”",
+    "\"Один елемент + без конгреву\"": "”Yksi elementti ilman kohokuviointia”",
+    "\"Будь-який мікс\"": "”Mikä tahansa yhdistelmä”",
+    "\"Разом із деталями без Debossing\"": "”Yhdessä osien kanssa, joissa ei ole painokuviointia”",
+    "\"У стовпці лише один елемент\"": "”Vain yksi elementti kaistalla”",
+    "\"Один елемент і деталі без фольги\"": "”Yksi elementti ja osat ilman foliota”",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "”Eri folioelementit ilman tavallisia osia”",
+    "\"Різні елементи фольги + елементи без фольги\"": "”Eri folioelementit ja tavalliset osat”",
+    "\"Легкий\"": "”Kevyt”",
+    "\"Середній\"": "”Keskitaso”",
+    "\"Важкий\"": "”Raskas”",
+    "\"Ручний\"": "”Manuaalinen”",
+    " дет.": " osat",
+    "чистих аркушів ": "nettoarkkia ",
+    "порожніх позицій ": "tyhjää paikkaa "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Tulos: ",
+    "Метод: ": "Menetelmä: ",
+    "вибрано: ": "valittu: ",
+    "Вхідний файл не знайдено: ": "Lähtötietojen työkirjaa ei löytynyt: ",
+    "Звіт: ": "Raportti: ",
+    "Самоперевірка: ПОМИЛКА (": "Itsetarkistus: VIRHE (",
+    ") — див. лист «Самоперевірка»": ") — katso ”Itsetarkistus”-taulukko",
+    "Самоперевірка OK (": "Itsetarkistus OK (",
+    "Статус: ": "Tila: ",
+    " · самоперевірка OK (": " · itsetarkistus OK (",
+    "Готово: ": "Valmis: ",
+    " типів, чистих ": " asettelua, netto ",
+    " аркушів, статус: ": " arkkia, tila: ",
+    ", самоперевірка: ": ", itsetarkistus: ",
+    "Шаблон вхідного файлу: помилка — ": "Lähtötietojen malli epäonnistui: ",
+    "Опис умов: ": "Ehto-opas: ",
+    "Кеш розв’язків очищено (файлів: ": "Ratkaisijan välimuisti tyhjennetty (tiedostoja: ",
+    " (не діє: ": " (ei käytössä: ",
+    "Перевірка вхідного файла: ": "Lähtötietojen työkirjan tarkistus: ",
+    "Помилка: ": "virhe: ",
+    "Шаблон вхідного файлу: ": "Lähtötietojen malli: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Arkilla on {L} kaistaa × {S} paikkaa kaistaa kohden = {POS}. Kaista on syöttösuunnan mukainen linja: {SPOS}. Ilman foliota ruudukko on {PLAIN}; foliolla se on {FOILG} (kaista kulkee sarakkeena arkin leveämmän sivun suuntaan). Arkki syötetään leveä reuna edellä, eikä sitä käännetä. Jokainen paikka säilyttää saman osan koko painosmäärän ajan. Kaavio ja PDF tunnistavat jokaisen paikan ja näyttävät folion, kohokuvioinnin, vesi-/UV-lakan, CMYK-/Pantone-värit ja takapuolen toimenpiteet. Solujen reunat osoittavat, kummalla puolella on UV-lakka; foliotäytöt näyttävät todellisen foliomateriaalin (valkoinen tarkoittaa, ettei foliota ole; violetti tarkoittaa tuntematonta).",
+    "rule.sides": "Colors-, molemmissa vesilakkasarakkeissa ja Lacquer_UF-sarakkeessa ”+”-merkkiä edeltävä teksti kuvaa etupuolta ja sen jälkeinen teksti takapuolta. Kaksi vesilakkasaraketta määrittävät ensimmäisen ja toisen kierroksen toisistaan riippumatta. Folioa ei jaeta puolten mukaan. Värirajat, CMYK-/Pantone-yhteensopivuus ja lakkasäännöt tarkistetaan erikseen kummallekin puolelle; takapuolen säännöt koskevat vain osia, joissa on takapuolen painatus. Koneen asetus käyttää suuremman puolen värien määrää. Tulokset ja kaaviot näyttävät molemmat vesilakkakierrokset, UV-lakan ja värit puolittain. Kytkin, joka määrää, voidaanko takapuolelta painettavia osia sekoittaa vain etupuolelta painettavien osien kanssa, on oletuksena päällä.",
+    "rule.colors": "Lähtötietosarakkeen värit yhdistetään arkin yli ja tarkistetaan erikseen etu- ja takapuolelle. Puolipiste on oletuserotin; pilkut hyväksytään varoituksella. CMYK tarkoittaa Cyan, Magenta, Yellow ja Black. Kukin puoli saa käyttää enintään määritetyn värirajan verran värejä eikä koskaan yli seitsemää. Osaa, joka yksin ylittää rajan, ei voida sijoittaa. Värien nimet normalisoidaan kirjainkoon, välilyöntien ja yleisten kyrillisten/latinalaisten samannäköisten merkkien suhteen. Nimien välissä oleva kauttaviiva, et-merkki, ”ja” tai sen ukrainankielinen vastine ei ole erotin, ja se aiheuttaa varoituksen.",
+    "rule.cmyk_pantone": "Kun se on sallittu, vain CMYK-värejä käyttävä osa voi jakaa arkin Pantone-värejä käyttävän osan kanssa. Kun se on kielletty, ne on painettava erillisille arkeille. Värien määrän raja koskee aina.",
+    "rule.vd_lacquer": "Vesilakka annetaan erillisissä sarakkeissa ensimmäistä ja toista kierrosta varten; ”+” erottaa etu- ja takapuolen toisistaan riippumatta kussakin sarakkeessa. Kummallakin puolella osien on käytettävä samaa ensimmäisen kierroksen lakkaa (tai kaikkien on jätettävä se pois). Toisen kierroksen sarakkeen eri nimiset lakat eivät voi koskaan jakaa arkkia. Oletuksena toista kierrosta vaativia osia ei voi sekoittaa osiin, jotka eivät sitä vaadi; kytkimen ottaminen käyttöön sallii tämän läsnäolon/puuttumisen sekoituksen, kun nimetty toisen kierroksen lakka on muuten sama. Nimet normalisoidaan kirjainkoon, ylimääräisten välilyöntien ja yleisten kyrillisten/latinalaisten samannäköisten merkkien suhteen.",
+    "rule.uf_lacquer": "Kun se on sallittu, UV-lakatut osat voivat jakaa arkin osien kanssa, joissa ei ole UV-lakkaa. Kun se on kielletty, arkilla on oltava joko yksi yhteinen UV-lakkatyyppi tai vain lakkaamattomia osia. Kaksi eri UV-lakkatyyppiä eivät voi koskaan jakaa arkkia.",
+    "rule.foil_none_mix": "Osa on foliopainettu, kun sen ”Folion väri” -sarake (tai vanha Foil-sarake) on täytetty. Kun se on sallittu, foliopainetut ja foliottomat osat voivat jakaa arkin. Kun se on kielletty, arkilla on oltava joko vain foliopainettuja osia tai vain foliottomia osia.",
+    "rule.foil_material_mix": "Foliomateriaali luetaan Folion väristä ja normalisoidaan foliomateriaalisanakirjalla; esimerkiksi ”Hopea” ja ”hopeafolio” tunnistetaan hopeaksi. Arvo tunnistetaan vain, kun koko solu nimeää yhden sanakirjan materiaalin; ylimääräiset sanat luovat erillisen, tunnistamattoman materiaalin ja varoituksen. Vanhat Foil-arvot normalisoidaan värin nimen mukaan, ja tuntemattomat nimet pysyvät erillisinä. Paikkasanat eivät vaikuta materiaalin identiteettiin. Yhdellä kaistalla sallitaan yksi foliomateriaali. Eri kaistat voivat käyttää eri materiaaleja vain, kun tämä kytkin on käytössä; muuten koko arkki rajoittuu yhteen materiaaliin. Osittain tyhjiä foliokaistoja tukevat vain soveltuvat folioelementtitilat.",
+    "rule.foil_cliche_mix": "Kaista on sarake, joka kulkee arkin leveämmän sivun suuntaan. Folioelementti on normalisoitu materiaali sekä Foliopainatuksen elementit -arvo; tyhjä kuvio tarkoittaa, että elementti on pelkkä materiaali. Vanhassa Foil-muodossa eri paikkakuvaukset voivat määrittää eri elementtejä. Kaista ei voi koskaan sekoittaa foliomateriaaleja. Neljä tilaa määräävät, voiko kaista sisältää yhden vai useita folioelementtejä ja voivatko foliottomat osat jakaa sen. Tiloissa, jotka vaativat täyden foliokaistan, riittämättömät laatat edellyttävät lisälaattojen ostoa tai osittaisen jäännösarkin ottamista käyttöön; muuten osaa ei voida sijoittaa. Vanhat kytkinarvot kuvataan vastaaviin nykyisiin tiloihin.",
+    "rule.emboss": "Täytetty Embossing-solu tunnistaa kohokuviointilaatan. ”Vain homogeeninen arkki” edellyttää, että kaikilla arkin osilla on sama kohokuviointielementti tai ei yhtään. ”Yksi elementti ilman kohokuviointia” sallii yhden elementin yhdessä kohokuvioimattomien osien kanssa. ”Mikä tahansa yhdistelmä” sallii eri elementit ja kohokuvioimattomat osat. Vanhemmat EmbossNoneMix-asetukset muunnetaan vastaavaan nykyiseen tilaan ilmoituksen kera.",
+    "rule.deboss": "Debossing-sarake tunnistaa painokuviointiprosessin. Oletuksena homogeenisessa tilassa arkilla on joko yksi yhteinen painokuviointiarvo tai vain osia, joissa ei ole painokuviointia. Sekatila sallii yhden painokuviointiarvon yhdessä osien kanssa, joissa sitä ei ole. Eri painokuviointiarvot eivät voi koskaan jakaa arkkia.",
+    "rule.foil_positions": "Foliolaattojen paikat on tämän osan paikkojen enimmäismäärä yhdellä arkkityypillä. ”10+10”-tyyppiset arvot lasketaan yhteen; murtoluvut pyöristetään alaspäin. Tyhjä tai nolla pyöristyksen jälkeen tarkoittaa rajoittamatonta, ja nollaan pyöristyvästä positiivisesta murtoluvusta annetaan ilmoitus. Raja ohitetaan osille, joissa ei ole foliota.",
+    "rule.foil_die_purchase": "Kun lisäfoliolaattojen osto on pois käytöstä (oletus), Foliolaattojen paikat -syöte rajoittaa, kuinka monta osan paikkaa voi esiintyä yhdellä arkkityypillä. Kun se on käytössä, raja poistuu; osien yhteenveto ilmoittaa paikkojen enimmäismäärän ja ostettavat lisälaatat. Syötteen raja koskee vain osia, joilla on Folion väri (tai vanha Foil) -arvo.",
+    "rule.partial_sheet": "Oletuksena jokaisen arkin paikan on sisällettävä osa. Jos foliolaattaraja jättää paikkoja täyttämättä, yhteensopivat osat voivat täyttää ne toleranssi- ja varastosääntöjen mukaan. Kun osittaiset jäännösarkit on sallittu, tarkka CP-SAT-malli voi jättää paikkoja tyhjiksi enintään yhdellä arkkityypillä yhteensopivuusryhmää kohden ja vain silloin, kun se on tarpeen tyyppien määrän vähentämiseksi tai toleranssirikkomusten välttämiseksi; tyhjät paikat minimoidaan. Heuristiikka käyttää osittaisia arkkeja vain, kun osaa ei muuten voida sijoittaa. Tyhjät paikat merkitään kaavioihin ja lasketaan arkkityyppiraportissa. PuLP/HiGHS/CBC-vararatkaisijat eivät rakenna osittaisia arkkeja.",
+    "rule.stock": "Kun varastotila on käytössä, valittuja osia voidaan painaa tilattua painosmäärää enemmän ilman toleranssin ylärajaa; ylijäämä on varastoa eikä kuluta toleranssin rajoissa painettavien osien yhteistä kiintiötä. Alituotanto lasketaan edelleen kyseiseen kiintiöön. Varastoosat voivat auttaa täyttämään arkin, kun toinen osa ei voi täyttää sitä yksin. Valitut nimet, joita ei ole lähtötiedoissa, ohitetaan ilmoituksen kera.",
+    "rule.foil_flows": "Foliokaistojen määrä ei voi ylittää asettelun {L} kaistaa eikä koneen {MF} foliotelan rajaa. Tämän ajon voimassa oleva raja on {FF}. Käyttäjät eivät voi muuttaa tätä koneen vakiota. Kaaviot, selitteet ja PDF-tiedostot tukevat mitä tahansa määritettyä kaistojen määrää.",
+    "rule.tolerance": "Ylitys- ja alitustoleranssit ovat aina prosentteja. Osa voi olla toleranssin ulkopuolella vain, kun se on yksi enintään N osasta, joiden sallitaan käyttää toleranssia; kaikkien muiden osien on vastattava täsmälleen tilattua painosmäärää. Ratkaisija valitsee, mitkä osat käyttävät kiintiötä. Toleranssi tarkistetaan nettoarkeilla, minkään osan tuotanto ei voi olla nolla, ja rikkomukset ilmoitetaan syineen. Osien yhteenveto merkitsee täsmälliset painosmäärät OK:ksi ja toleranssia käyttävät osat erikseen.",
+    "rule.sheet_quantity": "Ohjelma valitsee painosmäärän kullekin arkkityypille automaattisesti. Tyypin painosmäärä ei voi olla pienempi kuin määritetty nettoarkkien vähimmäismäärä.",
+    "rule.max_sheet_types_per_part": "Osa voi esiintyä enintään N eri arkkityypissä. N = 1 pitää koko painosmäärän yhdessä asettelussa; N = 0 tarkoittaa rajoittamatonta, ja oletus on 2. Tämä raja koskee koko suunnittelua, tarkkaa ratkaisua, kustannusanalyysia, neuvoja ja laskentavaihtoehtoja. Osien yhteenveto näyttää tyyppien todellisen määrän ja nimet; riippumaton itsetarkistus varmistaa rajan. Matalampi raja voi lisätä tyyppien määrää, ylijäämää tai toleranssirikkomuksia.",
+    "rule.makeready": "Koneen asetus lasketaan prosenttiosuutena arkkityypin nettoarkeista käyttäen templates/makeready_norms.xlsx-tiedostoa. Sovellettava väli valitaan arkkimäärän mukaan; koneryhmä on pienin tuettu värimäärä, joka on vähintään yhtä suuri kuin arkin värimäärä, ja kyseisen ryhmän korkeinta aktiivista normia käytetään. Puuttuvat konenormit aiheuttavat varoituksen. Tarkka CP-SAT-malli minimoi nettoarkit yhdessä koneen asetuksen kanssa, mutta toimitettu Excel, kaaviot ja PDF raportoivat vain nettoarkit.",
+    "rule.optimization_order": "Tarkka malli, asetteluvaranto, tarkennus ja lopullinen suunnitelma käyttävät samaa tärkeysjärjestystä: älä koskaan riko kovia yhteensopivuus- tai konesääntöjä; minimoi ensin toleranssin ulkopuoliset osat ja kunkin poikkeaman suuruus; minimoi sitten yhteisen N-kiintiön ylittävät osat; minimoi sitten arkkityypit; kun osittaiset arkit ovat käytössä, minimoi tyhjät paikat; minimoi sitten toleranssia käyttävien osien määrä, nettoarkkien kokonaismäärä plus koneen asetus ja lopuksi painosmäärien hajonta. N on jaettu koko tilauksen yli, joten ratkaisija arvioi yhdistelmiä yhteensopivuusryhmien välillä sen sijaan, että kuluttaisi kiintiön käsittelyjärjestyksessä. Heuristiikka ajetaan ensin, minkä jälkeen yhteensopivat osat ratkaistaan ryhmä kerrallaan. Ratkaisijat kokeillaan tässä järjestyksessä: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, sitten heuristiikka. CP-SAT tukee mielivaltaisia arkkimääriä ja voi todistaa globaalin minimin; vararatkaisijat käyttävät ehdokasmääriä. Jos aikaraja estää minimin todistamisen, tarkka ratkaisija testaa myös, onko yksi tyyppi vähemmän mahdollinen. Tulos hyväksytään vain, kun se parantaa heuristiikkaa; sen jälkeen päällekkäiset asettelut ja painosmäärät tarkennetaan ja tulostus tarkistetaan riippumattomasti.",
+    "rule.solver_time_limits": "Ratkaisijoiden aikarajat määritetään sovelluksessa tai settings.json-tiedostossa. Erilliset rajat koskevat pääratkaisua yhteensopivuusryhmää kohden, neuvojaa ehdotusta kohden, laskentavaihtoehtoja ryhmää kohden, arkkimäärän tarkennusta sekä tyyppikustannusanalyysia ehdokastyyppimäärää kohden. Korkeammat rajat voivat parantaa tulosta mutta vievät enemmän aikaa; aikarajoitettu arkkimäärän haku voi käyttää koko kiintiön. Virheelliset tai alueen ulkopuoliset arvot pysäyttävät käsittelyn selittävällä virheellä.",
+    "rule.type_reserve_advisor": "Tyyppivaraus-raportti näyttää kustakin yhteensopivuusryhmästä osat, painosmäärät, heuristiikan ja lopulliset tyyppimäärät, taatun alarajan, todistetun minimin, varauksen ja neuvojan ehdotukset. Ehdotukset testaavat pienimmät yksittäiset toleranssiuhkaukset tai kytkinmuutokset, jotka voisivat poistaa tyypin, ja ne tarkistetaan sitten Laskentavaihtoehdoissa. CP-SAT käyttää determinististä aikarajaa, kun se on saatavilla; tulokset erottavat löydetyn, todistetusti mahdottoman ja rajan puitteissa selvittämättömän. B-vaiheen tavoite, alaraja ja rako ilmoitetaan, kun ne ovat saatavilla.",
+    "rule.group_blocking": "Ryhmien esto -raportti selittää, mikä sääntö estää kutakin yhteensopivuusryhmäparia jakamasta arkkia — esimerkiksi värirajat, CMYK/Pantone, lakka, folio tai kohokuviointi — ja voisiko kytkin poistaa ristiriidan.",
+    "rule.type_cost": "Tyyppikustannusanalyysi testaa tyyppien kokonaismääriä taatusta alarajasta kahteen tuloksen yläpuolelle. Kustakin ehdokkaasta se ilmoittaa parhaan suunnitelman nettoarkit (koneen asetus mukana tavoitteessa) ja ylijäämän. Pareto-lippu tunnistaa rivit, joita ei dominoi mikään samanaikaisesti tyyppimäärän, arkkien ja ylijäämän suhteen. Tila erottaa todistetun minimin aikarajan puitteissa löydetystä parhaasta tuloksesta.",
+    "rule.layout_pool": "Heuristiikan, tarkan ratkaisijan, välimuistin tai generoinnin löytämät toteuttamiskelpoiset asettelut kerätään varantoon. Erillinen CP-SAT-malli valitsee varannon asettelujen ja painosmäärien yhdistelmän samoilla toleranssi-, yhteinen N-, tyypit osaa kohti- ja koneen asetus -säännöillä. Varannon tulos hyväksytään vain, jos se parantaa nykyistä suunnitelmaa; sen koko näkyy Tyyppivaraus-raportissa.",
+    "rule.lower_bound_sheet_types": "Yhteensopivuusryhmän taattu alaraja on suurin seuraavista: sen suurin pareittain yhteensopimattomien osien osajoukko, kaikkien osien mahtumiseen tarvittava tyyppien vähimmäismäärä ja foliokaistarajojen vaatima tyyppien vähimmäismäärä. Tyyppivaraus-raportti selittää, mikä rajoite määrää alarajan. Tarkka malli yrittää sitten todistaa, että vähemmän tyyppejä on mahdotonta.",
+    "rule.reproducibility_cache": "Kun toistettava tila on käytössä, samat lähtötiedot, asetukset ja ratkaisijaversiot tuottavat saman tuloksen eri tietokoneilla; hitaampi tietokone voi kestää kauemmin. Valinnainen todellisen ajan turvaraja voi pysäyttää ajon, ja se kirjataan Vaiheiden kestot -taulukkoon. Ratkaisuvälimuisti voi käyttää uudelleen aiempien ajojen kelvollisia asetteluja, joten poista se käytöstä molemmilla tietokoneilla verrattaessa tuloksia. Tulostiedostot julkaistaan vasta itsetarkistuksen jälkeen; ajon peruuttaminen poistaa vain kyseisen ajon tiedostot.",
+    "rule.layout_refinement": "Tarkan ratkaisun ja varannosta valinnan jälkeen paikallinen tarkennus lukitsee useimmat asettelut ja ratkaisee osat uudelleen valituissa kahden tai kolmen asettelun ryhmissä. Se hyväksyy muutoksen vain, kun koko tavoite paranee, ja toistuu, kunnes tarkennusraja saavutetaan. Tarkennus voi parantaa suunnitelmaa, mutta se ei todista tyyppien vähimmäismäärää. Edistyminen ja hyödyt näkyvät Tyyppivaraus-raportissa.",
+    "rule.calculation_modes": "Tilat Kevyt, Keskitaso ja Raskas määrittävät ratkaisijoiden aikarajat, CP-SAT-työntekijät, tarkennuksen panostuksen, vaihtoehdot ja kytkinparitestit; Manuaalinen-tila jättää nämä asetukset käyttäjälle. Valittu tila ei riipu tietokoneen ytimien määrästä. Toistettavassa tilassa sama tila antaa saman tuloksen, vaikka hitaampi tietokone voi kestää kauemmin. Tilasuositus on saatavilla Ratkaisija ja aika -asetuksissa.",
+    "rule.conflicting_switches": "Sovellus poistaa käytöstä tai varoittaa asetuksista, jotka ovat ristiriidassa muiden valintojen kanssa. Esimerkiksi folion ja tavallisten osien sekoittamisen kieltäminen tekee tiloista, jotka vaativat tavallisia osia foliokaistalla, käytettävissä olemattomia. Toleranssiosien raja nolla poistaa toleranssikentät käytöstä; nolla ylitys- ja alitustoleranssi poistaa N-rajan käytöstä; vaihtoehtojen pyytämättä jättäminen poistaa niiden arkkikiintiön käytöstä. Vanhat ristiriitaiset asetukset korjataan ilmoituksen kera.",
+    "rule.alternative_layouts": "Suurimmille kelvollisille ryhmille ratkaisija voi löytää lisäsuunnitelmia, joissa on sama tyyppimäärä, ei rikkomuksia ja arkkien kokonaismäärä (koneen asetus mukaan lukien) määritetyn prosenttiosuuden sisällä päätuloksesta. Kukin vaihtoehto eroaa vähintään yhdellä osaparilla, joka jakaa arkin. Vaihtoehdot läpäisevät samat riippumattomat toteutettavuustarkistukset kuin päätulos.",
+    "rule.blockers": "Alarajansa yläpuolella oleville ryhmille neuvoja testaa jokaisen osan poistamalla sen toleranssin ylärajan ja poistamalla osan, lyhyillä tarkoilla ratkaisuilla. Se ilmoittaa, todistaako tämä yhden tyypin vähennyksen mahdolliseksi, todistaako se sen mahdottomaksi vai eikö kumpaakaan voida selvittää aikarajan puitteissa. CP-SAT voi tunnistaa mahdottomuudesta vastaavien osien ytimen ja välttää turhat tarkistukset. Erillinen raportti luettelee sääntömuutokset, jotka voisivat poistaa tyypin; todistamattomia tuloksia ei koskaan esitetä mahdottomina.",
+    "rule.part_tolerance": "Valinnaiset PartTolPlusPct- ja PartTolMinusPct-sarakkeet määrittävät yksittäisen osan ylitys- ja alitustoleranssit prosentteina (esimerkiksi 15 tarkoittaa 15 %). Tyhjät solut käyttävät yleistä toleranssia. Toleranssia käyttävien osien määrän yhteinen raja koskee myös näitä osia.",
+    "rule.stage_timing": "Jokainen ajo kirjaa kuluneen ajan ja suoritinajan lähtötietojen lukemiselle, heuristiikalle, tarkalle ratkaisulle, neuvojalle, tyyppikustannusanalyysille, vaihtoehtoisille asetteluille, esteanalyysille, laskentavaihtoehdoille, Excelille, PDF:lle ja itsetarkistukselle. Raportti sisältää ratkaisijakutsut, saavutetut aikarajat, todistetut optimit, deterministisen ajan ja sen likimääräisen konekohtaisen kustannuksen. Ajat eivät vaikuta suunnitteluun. Vastaavat toistettavat skenaariot lasketaan kerran ja käytetään uudelleen.",
+    "rule.selfcheck": "Suunnittelun jälkeen sovellus validoi työkirjan, kaaviot ja PDF:n riippumattomasti. Tarkistukset kattavat toleranssit ja yhteisen N:n, painosmäärät ja koneen asetuksen, värit ja lakat puolittain, folion ja kohokuvioinnin, arkkien kapasiteetit, ryhmät, varaukset, päällekkäiset asettelut, lähtötiedoston eheyden, vaihtoehdot ja neuvojan tulokset, tyyppirajat osaa kohti sekä raporttien johdonmukaisuuden. Tulokset näkyvät Itsetarkistus-taulukossa; mikä tahansa epäonnistunut tarkistus merkitsee kokonaistilan virheeksi.",
+    "rule.variants": "Laskentavaihtoehdot vertaavat päätulosta vakioasetuksiin, vain heuristiikkaa käyttävään suunnitelmaan, yksittäisiin parametrimuutoksiin, kytkinyhdistelmiin, toleranssiasetuksiin, arkkimäärien vähimmäismääriin ja valittuihin yhdistelmiin. Asetukset, jotka eivät voi vaikuttaa tilaukseen, ilmoitetaan ilman uudelleenlaskentaa. Binäärihaut voivat löytää pienimmän N:n tai toleranssin, joka poistaa rikkomukset tai yhden tyypin. Raportti näyttää muutokset, nettoarkkien erot, onko minimi todistettu, suositukset ja Pareto-laadun; kaavio esittää tyypit nettoarkkien funktiona. Skenaariot voivat ajautua rinnakkain, ja valittu vaihtoehto voidaan ottaa käyttöön sovelluksessa.",
+    "rule.input_values": "Osien nimien on oltava yksilöllisiä; kaksoiskappaleet ovat lähtötietovirhe ja ne on yhdistettävä. Painosmäärien on oltava kokonaislukuja, jotka ovat vähintään nolla; rivit, joiden painosmäärä on nolla, ohitetaan. Tyhjät solut ja ajatusviiva tarkoittavat, ettei arvoa ole. Negatiiviset painosmäärät, toleranssit ja arkkien vähimmäismäärät eivät ole sallittuja. Välilyönnit luvuissa kuten ”10 000” ohitetaan. Kaavoja ei lasketa uudelleen, koodit säilyttävät etunollat, eikä lähtötietojen työkirjaa koskaan muuteta; tulokset kirjoitetaan uuteen tiedostoon.",
+    "rule.app_settings_only": "Kaikki suunnitteluasetukset määritetään sovelluksessa ja tallennetaan settings.json-tiedostoon. Parametrit-taulukkoa lähtötietojen työkirjassa ei tarvita, ja se ohitetaan ilmoituksen kera. Lähtötaulukon nimi, otsikkorivi ja sarakkeiden nimet määritetään settings.json-tiedostossa. Jos työkirjassa ei ole Osat-taulukkoa ja siinä on vain yksi taulukko, käytetään sitä taulukkoa. Käytä lähtötietomallin komentoa saadaksesi työkirjan, jossa on tuetut arvot ja selitykset.",
+    "rule.emboss_positions": "Kohokuviointilaattojen paikat on osan suurin paikkamäärä yhdellä arkkityypillä (niin monta kohokuviointilaattaa on). Muoto on sama kuin foliolaattojen paikoissa: ”10+10” = 20; desimaalit pyöristetään alaspäin; tyhjä tai nolla tarkoittaa rajoittamatonta. Koskee vain osia, joilla on Embossing-arvo. Jos osassa on sekä folio että kohokuviointi, pienempi rajoitus on voimassa.",
+    "rule.emboss_die_purchase": "Kun lisäkohokuviointilaattojen osto on pois päältä (oletus), lähtötieto Kohokuviointilaattojen paikat rajoittaa osan paikkoja yhdellä arkkityypillä. Kun se on päällä, rajoitus poistuu; osien yhteenveto näyttää lähtötietojen kohokuviointilaatat ja ostettavat laatat (= paikkojen enimmäismäärä yhdessä asettelussa − lähtötietojen kohokuviointilaatat). Kohokuviointilaattojen osto ei poista foliolaattojen rajoitusta eikä päinvastoin."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "kyllä",
+      "Teksti (numeeriset solut luetaan myös tekstinä). Oltava yksilöllinen; kirjainkoolla on merkitystä ja ylimääräiset välilyönnit supistetaan.",
+      "Tyhjä nimi ei-tyhjällä rivillä tai kaksoiskappale nimestä on VIRHE; yhdistä saman osan rivit."
+    ],
+    "RequiredQty": [
+      "kyllä",
+      "Kokonaisluku >= 0: numeerinen solu, teksti kuten ”10 000” tai ”5000,0”, jonka murto-osa on nolla. Nolla ohittaa rivin.",
+      "Tyhjä, ei-numeerinen teksti, murtopainosmäärä, negatiivinen arvo tai kaava ilman välimuistissa olevaa arvoa on VIRHE."
+    ],
+    "Colors": [
+      "kyllä (voi olla tyhjä)",
+      "Erota värit puolipisteillä; pilkut hyväksytään varoituksella. CMYK tarkoittaa Cyan, Magenta, Yellow ja Black. Käytä ”+”-merkkiä etu- ja takapuolen erottamiseen. Kukin puoli on rajoitettu määritettyyn enimmäismäärään (ei koskaan yli 7).",
+      "Värirajan ylittäminen on VIRHE. Pilkut puolipisteiden sijaan ja ylimääräiset plusmerkit hyväksytään varoituksella."
+    ],
+    "Lacquer_VD": [
+      "kyllä (voi olla tyhjä)",
+      "Ensimmäisen kierroksen vesilakka. Käytä ”+”-merkkiä etu- ja takapuolen erottamiseen.",
+      "Arvo, jossa ei ole lakkan avainsanaa ({keywords}), aiheuttaa varoituksen, koska se voi olla muistiinpano."
+    ],
+    "Lacquer_VD2": [
+      "kyllä (voi olla tyhjä)",
+      "Toisen kierroksen vesilakka. Käytä ”+”-merkkiä etu- ja takapuolen erottamiseen. Kaksi kierrosta ovat toisistaan riippumattomia.",
+      "Arvo, jossa ei ole lakkan avainsanaa ({keywords}), aiheuttaa varoituksen, koska se voi olla muistiinpano."
+    ],
+    "Lacquer_UF": [
+      "kyllä (voi olla tyhjä)",
+      "UV-lakan nimi; käytä ”+”-merkkiä etu- ja takapuolen erottamiseen.",
+      "Sama lakan avainsanatarkistus kuin vesilakalle; hyväksyttyjä avainsanoja ovat muun muassa {keywords}."
+    ],
+    "Embossing": [
+      "kyllä (voi olla tyhjä)",
+      "Kohokuviointilaatan nimi. Tyhjä tarkoittaa, ettei kohokuviointia ole.",
+      "—"
+    ],
+    "FoilColor": [
+      "ei (tyhjä tarkoittaa, ettei foliota ole)",
+      "Anna vain foliomateriaali, esimerkiksi Hopea tai Kulta. Materiaali normalisoidaan osion 5 sanakirjalla.",
+      "Tuntemattomat värit tai ylimääräiset sanat hyväksytään erillisenä materiaalina varoituksella."
+    ],
+    "FoilElement": [
+      "ei",
+      "Foliolaatan kuvio tai elementti, esimerkiksi ”__/__” tai ”Lehti”. Laatta on materiaali plus kuvio; tyhjä kuvio tarkoittaa pelkkää materiaalia.",
+      "Elementti ilman folion väriä on VIRHE. Elementin muistiinpanot tai päivämäärät aiheuttavat varoituksen."
+    ],
+    "FoilLegacy": [
+      "ei",
+      "Ennen versiota 3.7.0 käytetty vanha muoto, jossa materiaali ja elementti ovat yhdessä arvossa (esimerkiksi ”Hopea __/__”). Hyväksytään edelleen, mutta sitä ei käytetä tässä mallissa.",
+      "Tämän täyttäminen yhdessä uusien folion värin tai elementin sarakkeiden kanssa samalla rivillä on VIRHE."
+    ],
+    "Debossing": [
+      "ei",
+      "Painokuviointiprosessi tai laatan nimi. Tyhjä tarkoittaa, ettei sitä ole.",
+      "—"
+    ],
+    "FoilMax": [
+      "ei",
+      "Tämän osan paikkojen enimmäismäärä yhdellä arkilla. Kokonaisluku, alaspäin pyöristetty desimaaliluku tai summa kuten ”10+10”. Tyhjä tai nolla tarkoittaa rajoittamatonta; koskee vain foliollisia osia.",
+      "Virheellinen teksti tai negatiivinen arvo on VIRHE. Arvo osalle, jossa ei ole foliota, ohitetaan tiedoksiantoviestillä."
+    ],
+    "Code": [
+      "ei",
+      "Teksti; etunollat säilytetään (esimerkiksi ”00123456”). Numeerinen solu luetaan numeroinaan; lukumuotojen varoitukset ovat osiossa 8.",
+      "—"
+    ],
+    "NewItem": [
+      "ei",
+      "Teksti tai luku. Näytetään osan vieressä tuloksessa.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "ei",
+      "Osakohtainen ylitystoleranssi prosentteina. Tyhjä käyttää sovelluksen yleistä toleranssia.",
+      "Negatiiviset arvot, ei-numeerinen teksti tai yli 999 999 999 olevat arvot ovat VIRHE."
+    ],
+    "PartTolMinusPct": [
+      "ei",
+      "Osakohtainen alitustoleranssi prosentteina. Tyhjä käyttää sovelluksen yleistä toleranssia.",
+      "Sama kuin ylitystoleranssi."
+    ],
+    "EmbossMax": [
+      "ei",
+      "Osan suurin paikkamäärä yhdellä arkilla (niin monta kohokuviointilaattaa on). Kokonaisluku, alaspäin pyöristetty desimaali tai summa kuten \"10+10\". Tyhjä tai nolla tarkoittaa rajoittamatonta; koskee vain kohokuvioituja osia.",
+      "Virheellinen teksti tai negatiivinen arvo on VIRHE. Arvo osalla, jossa ei ole kohokuviointia, ohitetaan tiedotteella."
+    ]
+  },
+  "template_values": {
+    "так": "kyllä",
+    "ні": "ei",
+    "Рекомендовано": "Suositeltu",
+    "Приймається, інформаційне повідомлення": "Hyväksytty; tiedoksiantoviesti",
+    "Приймається з попередженням": "Hyväksytty varoituksella",
+    "Рядок пропускається": "Rivi ohitettiin",
+    "Конгрев CCR": "Kohokuviointi CCR",
+    "Конгрев A": "Kohokuviointi A",
+    "Конгрев B signature": "Kohokuviointi B-allekirjoitus",
+    "Конгрев": "Kohokuviointi",
+    "Лак матовий": "Mattalakka",
+    "ВД лак матовий": "Vesilakka matta",
+    "ВД лак глянцевий": "Vesilakka kiiltävä",
+    "УФ лак глянцевий": "UV kiiltävä",
+    "Листок": "Lehti",
+    "Квітка": "Kukka",
+    "Логотип": "Logo",
+    "Низ Листок": "Alalehti",
+    "Листок верх": "Ylälehti"
+  },
+  "variant_text": {
+    "без порушень": "ilman rikkomuksia",
+    "гірше за всіма показниками": "huonompi kaikilla mittareilla",
+    "краще за всіма показниками": "parempi kaikilla mittareilla",
+    "найкращий (Парето)": "paras (Pareto)",
+    "розкладка та сама": "sama asettelu",
+    "є порушення допуску — без поступок не застосовувати": "toleranssirikkomukset — älä käytä ilman myönnytyksiä",
+    "не є параметром програми": "ei sovelluksen parametri",
+    "немає значень для застосування": "ei käytettäviä arvoja",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "osakohtainen toleranssi asetetaan lähtötietosarakkeissa PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "päävaihtoehto",
+    "без змін": "ei muutoksia",
+    "допуск: ": "toleranssi: ",
+    "точно в кількість: ": "tarkka painosmäärä: ",
+    "нові пари на аркуші: ": "uudet parit arkilla: ",
+    "розділено пар: ": "erotetut parit: ",
+    "гірший за №": "huonompi kuin nro",
+    "тип. за +": "asettelua hintaan +",
+    " чистих аркушів (": " nettoarkkia (",
+    " аркушів на тип)": " arkkia asettelua kohden)",
+    "та сама кількість типів, −": "sama määrä asetteluja, −",
+    "та сама кількість типів, +": "sama määrä asetteluja, +",
+    " чистих аркушів — гірше": " nettoarkkia — huonompi",
+    "тип. за −": "asettelua hintaan −",
+    "−1 типу": "yksi asettelu vähemmän",
+    "мінімальне N деталей з допуском без порушень": "pienin N toleranssia käyttävää osaa ilman rikkomuksia",
+    "найменше достатнє N деталей з допуском": "pienin riittävä N toleranssia käyttävää osaa",
+    "мінімальний допуск угору": "pienin ylitystoleranssi",
+    "мінімальний допуск униз": "pienin alitustoleranssi",
+    "Пошук:": "Haku:",
+    "Закуповувати додаткові кліше конгреву": "Salli lisäkohokuviointilaattojen osto"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} paikka",
+      "other": "{count} paikkaa"
+    },
+    "column": {
+      "one": "{count} sarake",
+      "other": "{count} saraketta"
+    },
+    "row": {
+      "one": "{count} rivi",
+      "other": "{count} riviä"
+    },
+    "flow": {
+      "one": "{count} foliokaista",
+      "other": "{count} foliokaistaa"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nArkki: {sheet}\nLähtösarakkeet: {columns}\n{description}",
+    "active_settings": "\nKäytössä olevat asetukset: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heuristinen haku: vaihtoehto {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Tarkka malli: ryhmä {0}/{1} ({2} osaa)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Valmis: {0} asettelua, {1} nettoarkkia, tila: {2}, itsetarkistus: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "täyttö: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — päinvastainen"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= oletus)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Kyllä"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Ei"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "VIRHE: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "VIRHE {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Yhteinen N: ryhmä {0} — ”tarkka painosmäärä” -vaihtoehto"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Vaihtoehtoiset asettelut: ryhmä {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Mikä estää parantamisen: ryhmä {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Asettelujen kustannus: ryhmä {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} asettelu"
+    ],
+    [
+      "{0} типи",
+      "{0} asettelua"
+    ],
+    [
+      "{0} типів",
+      "{0} asettelua"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Tarkennus: vaihe {0} (asettelut {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Vaihtoehdot: {0}/{1} (prosessit: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Vaihtoehdot: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Parit ja haku: {0}/{1} (prosessit: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Parit ja haku: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Tulos: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Menetelmä: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Vertailu: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Virhe: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Raportti: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Käyttäjä peruutti. Keskeneräiset tiedostot poistettu: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Tila: {0} · itsetarkistus OK ({1}/{2}) · asettelut: {3} (alaraja {4}) · nettoarkit: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Itsetarkistus: VIRHE ({0}) — katso ”Itsetarkistus”-taulukko"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Tulos ei läpäissyt itsetarkistusta: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Asettelut: {0} (alaraja {1}; minimi todistettu: {2}) · nettoarkit: {3} · rikkomukset: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. nro {1} {2} — {3} asettelua, {4} nettoarkkia"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Aika: {0} · CP-SAT-kutsut: {1}, aikaraja saavutettiin: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Varoitus: {0} ratkaisijakutsua pysäytti todellinen aika eikä deterministinen raja — tämä osa tuloksesta voi poiketa toisella tietokoneella (”Vaiheiden kestot” -taulukko). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC-varavaihtoehto (vain ilman CP-SAT:ia): kasvata neuvojan aikarajaa."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Lähtötietojen työkirjan tarkistus: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Vaihtoehto nro {0} ”{1}” otettu käyttöön: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Tiedosto: {0}. Valitse rivi ja napsauta ”Käytä valittua”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Asettelulaskin • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Ratkaisijan välimuisti tyhjennetty (tiedostoja: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "valittu: {0} (ei käytössä: ”Varastoosat” = Ei)"
+    ],
+    [
+      "вибрано: {0}",
+      "valittu: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Lähtötietojen malli: virhe — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parametrit sisältävät virheen: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Tiedostoa ei löytynyt: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Asetustiedosto: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json on vioittunut ({0}) — oletusasetukset otettiin käyttöön. Tiedostoa ei muutettu."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json on vioittunut ({0}) — oletusasetukset otettiin käyttöön."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Omat asetukseni (user_settings.json) sisältävät virheen: {0} — oletusarvot otettiin käyttöön."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, oletus {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "{0}–{1} sekuntia. Oletus {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Tilan ”{0}” määrittämä ({1}). Muuta valitsemalla tila ”Manuaalinen”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Suoritinytimet: {0} — suositus: ”{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "enintään ~{0} {1} osaryhmää kohden + tarkennus {2}; vaihtoehdot — enintään ~{3} ryhmää kohden kussakin skenaariossa"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Koneen vakio (vain settings.json → machine): foliokaistojen (liitosten) enimmäismäärä = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "”{0}”: ”{1}” ei ole mahdollista nykyisillä asetuksilla — valittiin ”{2}”."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Himmennetty ”{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Ei käytössä ”{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Täydellinen muutosloki on tiedostossa CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "versio {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Lähtötietojen malli: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Ehto-opas: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Esimerkkirivit: {0}; mallin laskinviestit: virheitä {1}, varoituksia {2} (tarkoituksellisia — katso ”Riviopas”-taulukko)."
+    ],
+    [
+      "Папка: {0}",
+      "Kansio: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (ei lähtötietojen työkirjassa)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Ei täytetty: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Tarkka malli (OR-Tools CP-SAT) ryhmittäin (heuristiikka: {0} → {1} asettelua)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Tarkka malli ({0}) ryhmittäin (heuristiikka: {1} → {2} asettelua)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristiikka (vain vararatkaisu)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: highspy:n lataus epäonnistui: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Asettelut ennen/jälkeen: {0} → {1}; toleranssin ulkopuolella: {2}; yli N toleranssilla: {3}; nettoarkit: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "VL kierros 1: {0}; VL kierros 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "etupuoli — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "takapuoli — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: {0} osaa enemmän toleranssilla kuin sallittu — kasvata ”{1}” tai salli sekoitukset"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "yhteinen N jaettu ryhmien kesken (ei riitä kaikille): ryhmä — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "alaraja saavutettu ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Saadaksesi {0} arvon {1} sijaan: vaihtoehto A — vain ylitys: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Vaihtoehto B — vain alitus: {0}. Osakohtainen toleranssi — sarakkeet PartTolPlusPct / PartTolMinusPct tai tila ”asettelujen vähimmäismäärä”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Vaihtoehto B — vain alitus: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "mahdotonta jopa myönnytyksillä, jotka ovat enintään {0} % painosmäärästä (todistettu)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "mahdotonta jopa myönnytyksillä, jotka ovat enintään {0} % painosmäärästä (ei selvitetty aikarajan puitteissa)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "”{0}” = Sallittu: +{1} paria ryhmässä, +{2} paria muiden ryhmien kanssa (katso ”Laskentavaihtoehdot” ja ”Ryhmien esto”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Alle {0} on mahdotonta: näin monta ryhmän osaa on pareittain yhteensopimattomia (värit, lakat, folio, kohokuviointi)."
+    ],
+    [
+      "зворот: {0}",
+      "takapuoli: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} väriä yhteensä > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Kytkimen poistama: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "ryhmä {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "samalla asettelumäärällä, ilman rikkomuksia ja enintään +{0} %:lla arkeista — ei löytynyt neuvojan aikarajan puitteissa; ryhmiä, joissa on toleranssirikkomuksia tai osittainen arkki, ei huomioida"
+    ],
+    [
+      "так: −{0} тип",
+      "kyllä: −{0} asettelu"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} asettelua, nettoarkit {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Toleranssin rajoissa, mutta yli {0} osan: painettu {1}, sallittu {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Toleranssin rajoissa, mutta yli {0} osan"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Painosmäärä on toleranssin rajoissa, mutta useampi osa kuin sallittu poikkeaa tilatusta painosmäärästä ({0}) — kasvata N:ää tai salli sekoitukset"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Folio on annettu vanhassa ”Foil”-muodossa (väri ja elementti yhdessä nimessä; rivit: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Koneen asetusnormeja ei ole {0} värille — käytettiin {1} värin ryhmää"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: painettu {1}, sallittu {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Osat: {0}, painosmäärä: {1} kpl, yhteensopivat ryhmät: {2}, asetteluja vähintään: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Virheet: {0}, varoitukset: {1}. Työkirja voidaan laskea."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Virheet: {0}, varoitukset: {1}. Korjaa lähtötietojen työkirjan virheet ennen laskentaa."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "”Kuumafoliopainatuksen elementit” = ”{0}”: sisältää muistiinpanon / päivämäärän ”{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "”Foliolaattojen paikat” = {0} → 0 alaspäin pyöristyksen jälkeen — ei rajaa"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "”Foliolaattojen paikat” = {0}, mutta foliota ei ole määritetty — luku ohitetaan eikä se rajoita sijoittelua"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "”Folion väri” = ”{0}”: väriä ei tunnistettu"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "”Folion väri” = ”{0}”: muistuttaa väriä ”{1}”, mutta sisältää ylimääräisiä sanoja ”{2}” — hyväksytty erillisenä materiaalina (foliorulla) ”{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "”Folion väri” = ”{0}”: muistuttaa väriä ”{1}”, mutta sisältää ylimääräisiä sanoja ”{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Useampi kuin yksi ”+” väreissä / lakoissa (rivit: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Kuumafoliopainatuksen elementit: identtiset nimet eri kirjoitusasuilla yhdistetty: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Folion väri (kuten tiedostossa): identtiset nimet eri kirjoitusasuilla yhdistetty: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Kohokuviointi: identtiset nimet eri kirjoitusasuilla yhdistetty: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Identtiset värit eri kirjoitusasuilla yhdistetty: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: identtiset nimet eri kirjoitusasuilla yhdistetty: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Jätä sarakkeeseen vain väri; kuvio / laatta kuuluu kohtaan ”Kuumafoliopainatuksen elementit”. Muuten kyseessä on erillinen materiaali ”{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: ”{1}” ei näytä lakan nimeltä"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Pilkuilla erotetut värit — luettu erillisinä väreinä (rivit: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Folio ”{0}”: materiaalia ei tunnistettu — hyväksytty erillisenä materiaalina ”{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Folio ”{0}”: nimi sisältää muistiinpanon / päivämäärän ”{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Lähtötietojen työkirjaa ei löytynyt: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "asettelut {0}, nettoarkit {1}, ylitys {2} kpl"
+    ],
+    [
+      "гірший за №{0}",
+      "huonompi kuin nro {0}"
+    ],
+    [
+      "допуск: {0}",
+      "toleranssi: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "tarkka painosmäärä: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "uudet parit arkilla: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "erotetut parit: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} asettelua hintaan +{1} nettoarkkia ({2} arkkia asettelua kohden)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} asettelua hintaan −{1} nettoarkkia"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "sama määrä asetteluja, −{0} nettoarkkia"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "sama määrä asetteluja, +{0} nettoarkkia — huonompi"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ kannattavin asettelujen vähennys: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Kohokuviointi arkilla: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Folioelementit yhdellä kaistalla: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Painokuviointi arkilla: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Ylitystoleranssi {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Alitustoleranssi {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Arkkien vähimmäismäärä asettelua kohden {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Toleranssi {0} osalle"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Osa enintään {0} asettelussa"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "CMYK- ja Pantone-sekoitus sallittu + ylitystoleranssi {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "CMYK- ja Pantone-sekoitus sallittu + toleranssi {0} osalle"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Pari: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Haku: pienin ylitystoleranssi {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Haku: pienin alitustoleranssi {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (nyt {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "tarkistetut arvot: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "tila: ei selvitetty — ei löytynyt {0} kuluessa lyhyellä aikarajalla"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Neuvo ryhmälle {0}, vaihtoehto {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "nro {0} yli {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "nro {0} alle {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Eivät ole ohjelman asetuksia: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "osittainen: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimi {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "lähtötieto {0}, yhteenveto {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Jokainen osa toleranssin rajoissa (+{0} % / −{1} %, osakohtaiset toleranssit)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Jokainen osa toleranssin rajoissa (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Värit kummallakin puolella ≤ {0} ja ”Värien määrä” = suurempi puoli"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Kaavio: yksi foliomateriaali kaistaa kohden{0}; foliokaistaraja"
+    ],
+    [
+      "статус {0}",
+      "tila {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "ryhmät {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} kaksoiskappaletta"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Osat, joiden painosmäärä ≠ tilattu ≤ N ({0}); ”Toleranssin rajoissa” kohdassa ”Osien yhteenveto” = riippumaton laskenta"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "toleranssilla: {0}, sallittu: {1}, ”Toleranssin rajoissa”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "sivut {0}, asettelut {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "tarkistetut neuvot: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "ruudukko {0} sar., selite alkaa sarakkeesta {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "”Säännöt”: arkin geometria = ajon parametrit ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Jokainen osa enintään ”Asettelutyyppien enimmäismäärä osaa kohti” ({0}) asettelussa; ”Osien yhteenveto” -sarakkeet = riippumaton laskenta"
+    ],
+    [
+      "найбільше: {0}",
+      "enimmäismäärä: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "lyhyet elementit: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Ryhmä {0} ({1} osaa)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Ryhmä {0} ({1} osaa) — ”tarkka painosmäärä” (yhteinen N)"
+    ],
+    [
+      "типів: {0}",
+      "asettelut: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "hyväksytyt vaiheet: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "ryhmä {0}: mahdottomuuden ydin, laskelmat {1}, ytimessä {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "ryhmä {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "prosessit: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "uudelleen lasketut skenaariot: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "parametreiltaan identtiset (tulos otettu ensimmäisestä): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "työprosessien kokonaisaika {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "”Kohokuviointilaattojen paikat” = {0} → 0 alaspäin pyöristyksen jälkeen — ei rajoitusta"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "”Kohokuviointilaattojen paikat” = {0}, mutta kohokuviointia ei ole annettu — luku ohitetaan eikä se rajoita sijoittelua"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Toimia ei tarvita; jos osassa on kohokuviointi, täytä ”{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "”Salli lisäkohokuviointilaattojen osto” = {0}: rajoitus ”Kohokuviointilaattojen paikat” ei ole voimassa"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Osa voi viedä enintään {0} paikkaa arkilla (”Kohokuviointilaattojen paikat”), eikä jäljellä oleviin {1} paikkaan ole yhteensopivia osia: ota käyttöön ”Salli lisäkohokuviointilaattojen osto”, muuta asetusta ”Kohokuviointi yhdellä arkilla” tai suurenna sarakkeen arvoa"
+    ]
+  ]
+}

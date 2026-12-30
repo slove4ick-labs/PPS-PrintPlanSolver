@@ -1,0 +1,286 @@
+521 Ne l’envoyez pas à l’impression — voir la feuille « Autocontrôle »
+523 Télécharger et installer la mise à jour maintenant ? L’application redémarrera ; les paramètres, modèles, données d’entrée/de sortie et journaux seront conservés.
+524 Attendez la fin du calcul avant d’installer la mise à jour.
+525 L’installation n’est disponible que dans la version EXE portable pour Windows.
+526 Impossible de déterminer le fichier EXE de l’application à redémarrer.
+527 Vous devez extraire à nouveau le paquet complet de l’application.
+528 Revenir à 100 % (Ctrl + 0). Utilisez Ctrl + molette de la souris pour zoomer.\nL’échelle et le thème sont enregistrés lorsque « Mémoriser mes paramètres » est activé.
+529 Arrête le calcul à n’importe quelle étape. Les fichiers partiellement écrits lors de cette exécution sont supprimés.
+530 Le nombre de montages, les infractions et les meilleures alternatives apparaîtront ici après le calcul.
+531 Contrôle rapide sans calcul : noms en double, quantités vides, vernis ou dorure suspects et trop de couleurs.
+532 Sélectionnez une ligne de la feuille « Variantes de calcul » pour copier ses paramètres dans l’onglet Paramètres.
+533 Sélectionnez deux fichiers PrintPlan_*.xlsx pour comparer les types de montage, les quantités et le placement des pièces.
+534 Éléments de dorure différents ; aucune pièce sans dorure
+535 Nombre maximal d’encres par feuille (hors vernis aqueux ; 7 au maximum)
+536 Mélanger les pièces recto verso et les pièces recto seul
+537 Mélanger les pièces avec et sans 2e passe de vernis aqueux
+538 Vernis aqueux, 2e passe. Interdit (par défaut) : toutes les pièces d’une feuille doivent utiliser le même vernis en 2e passe, ou aucune. Autorisé : seules certaines pièces peuvent nécessiter la 2e passe, mais deux vernis différents en 2e passe restent incompatibles.
+539 Dans Colors, les deux colonnes de vernis aqueux et Lacquer_UF, le texte après « + » décrit le verso. Autorisé par défaut : les pièces imprimées au verso peuvent partager une feuille avec des pièces imprimées au recto seul.
+540 Mélanger sur une feuille les pièces avec dorure et sans dorure
+541 Matières de dorure différentes (argent + or) sur une même feuille
+542 Éléments de dorure (clichés) sur une même piste (colonne)
+543 Nombre maximal de types de montage par pièce (0 = illimité)
+544 Threads CP-SAT (fixes en mode déterministe)
+545 Calcul principal : limite de temps par groupe de pièces, s
+546 Conseiller « Supprimer un type de montage » : limite de temps par option, s
+547 Variantes : affinage du nombre de feuilles après minimisation des types de montage, s
+548 « Coût du type de montage » : limite de temps par nombre de types, s
+549 Affinage de 2 à 3 types de montage : limite de temps par groupe, s (0 = désactivé)
+550 PC modeste (jusqu’à 4 cœurs, 8 Go de RAM) : limites plus courtes et 4 threads. Les variantes s’exécutent toujours en parallèle. Le réservoir de montages et l’affinage sont activés ; le nombre de types de montage est donc généralement le même qu’en mode Moyen, mais le nombre de feuilles peut être légèrement supérieur.
+551 PC de bureau classique (4 à 8 cœurs) : paramètres équilibrés. Par défaut.
+552 PC performant (8 cœurs et plus, 16 Go et plus) : limites plus longues, 16 threads, davantage d’affinage, 3 alternatives et plus de paires de commutateurs pour de meilleurs résultats et plus d’options ; les calculs durent plusieurs fois plus longtemps.
+553 Définir manuellement toutes les limites et tous les nombres (les champs ci-dessous deviennent modifiables).
+554 Les préréglages Léger / Moyen / Lourd définissent les limites de temps, les threads CP-SAT, les alternatives et les paires de commutateurs (les champs ci-dessous sont en lecture seule). En mode Manuel, modifiez les champs ci-dessous.\nLe mode ne dépend pas du nombre de cœurs du processeur : un même mode donne le même résultat sur n’importe quel PC ; un PC plus lent met plus de temps. La recommandation selon les cœurs s’affiche à droite.
+555 Limites de temps des solveurs exacts. Une limite plus élevée peut améliorer le résultat (moins de feuilles à délivrer),\nmais prend plus de temps. Le nombre de types de montage est généralement prouvé en quelques secondes.
+556 Pièces en stock (cochez les pièces du classeur d’entrée) :
+557 Sélectionnez les pièces en stock pouvant être imprimées au-delà de la quantité commandée sans limite de tolérance en plus (l’excédent va au stock). S’applique lorsque « Pièces en stock » = Oui.
+558 Recherche le N minimal et la tolérance en plus/en moins minimale qui suppriment les infractions ou un type de montage.
+559 Dans le classeur d’entrée, « + » dans Colors / vernis aqueux 1re passe / vernis aqueux 2e passe / Lacquer_UF sépare le recto (avant « + ») du verso (après « + »).\nLes limites d’encres, CMYK/Pantone, chaque passe de vernis aqueux et le vernis UV sont contrôlés séparément pour chaque face.
+560 Oui (par défaut) : les mêmes données et paramètres donnent le même résultat sur n’importe quel PC, grâce à un nombre fixe de threads CP-SAT et à des limites de temps déterministes. Non : plus rapide sur les PC multicœurs, mais les résultats peuvent varier légèrement d’une exécution à l’autre.
+561 Par défaut : Non (v3.6.3). Les résultats ne dépendent que du classeur d’entrée et des paramètres. Oui : les meilleurs montages sont conservés dans le dossier cache à côté de l’application et servent de point de départ au calcul suivant de la même commande (même après modification des paramètres, si le montage reste valide).
+562 Oui : tous les montages trouvés par l’heuristique, le modèle exact, le cache, les calculs sur pièce seule et sur paires sont regroupés dans un réservoir ; un modèle distinct choisit la meilleure combinaison de types de montage et de quantités.
+563 Oui : ajoute une feuille « Obstacles » indiquant quelle pièce ou quelle règle empêche de supprimer un type de montage.
+564 De 1 à 7. Une feuille ne peut pas comporter plus de 7 encres (le vernis aqueux a sa propre section).
+565 Saisissez toujours des pourcentages : 15 ou 15 % signifie 15 % ; 0,5 signifie 0,5 %. Jusqu’à 999 999 999 % (pratiquement illimité).
+566 Saisissez toujours un pourcentage. 0 interdit le déficit ; 100 ou plus autorise l’impression jusqu’à 1 exemplaire (une pièce ne peut pas avoir une quantité nulle).
+567 La tolérance s’applique à N pièces au maximum (le programme choisit lesquelles) ; toutes les autres pièces sont imprimées exactement à la quantité commandée.\nVoir les feuilles « Réserve de types », « Blocage des groupes » et « Coût des types » pour des suggestions.
+568 Dispose les pièces sur les feuilles. Le classeur d’entrée n’est pas modifié — le résultat est enregistré dans un fichier distinct.
+570 Oui : les pièces en stock sélectionnées peuvent être imprimées au-delà de la quantité commandée sans limite de tolérance en plus ; l’excédent va au stock et ne compte pas dans N.\nNon (par défaut) : la tolérance normale s’applique aux autres pièces.
+571 Non (par défaut) : la colonne « Positions de clichés de dorure » limite le nombre de positions qu’une pièce peut occuper sur une feuille au nombre de clichés.\nOui supprime cette limite et permet d’acheter des clichés supplémentaires ; le nombre à acheter apparaît dans la colonne « Achat de clichés de dorure » de la feuille « Récapitulatif des pièces ».\nCette colonne ne s’applique qu’aux pièces avec dorure (colonne « Couleur de dorure » ou ancienne colonne Foil).
+572 Une alternative peut utiliser jusqu’à ce pourcentage de feuilles en plus (calage compris) par rapport au résultat principal.
+573 Dans le classeur d’entrée, « + » dans Colors, les colonnes de vernis aqueux 1re et 2e passe et Lacquer_UF sépare le recto (avant « + ») du verso (après « + »).\nChaque passe de vernis aqueux, la limite d’encres, CMYK/Pantone et le vernis UV sont contrôlés séparément pour chaque face.
+574 Activé : vos paramètres, limites de temps, échelle et thème sont enregistrés dans user_settings.json et priment sur les valeurs par défaut (settings.json) la prochaine fois.\nDésactivé : l’application démarre à chaque fois avec les paramètres par défaut.
+575 Rétablit tous les champs à leurs valeurs par défaut (settings.json). Une confirmation est requise.
+576 Supprime les montages enregistrés du dossier cache. Le calcul suivant repart de zéro.
+577 Crée dans le dossier choisi un modèle de classeur d’entrée avec des exemples de valeurs valides pour chaque colonne, ainsi qu’un guide des conditions (.md). Ces fichiers peuvent être confiés à une IA pour convertir les tableaux des responsables au format du calculateur.
+578 Ouvre le dossier de l’application et sélectionne le fichier de paramètres (user_settings.json ou settings.json) afin de le transmettre à un autre utilisateur pour comparer les résultats.
+579 La colonne « Couleur de dorure » (ou l’ancienne colonne Foil). Niveau FEUILLE : Autorisé permet aux pièces avec et sans dorure de partager une feuille ; Interdit exige que la feuille ne contienne que des pièces avec dorure ou que des pièces sans dorure.\nLe réglage « Éléments de dorure sur une piste » détermine si des pièces sans dorure peuvent partager une piste.
+580 La matière de dorure provient de la colonne « Couleur de dorure » et est normalisée à l’aide du dictionnaire de matières (par exemple, argent). Une piste utilise toujours une seule matière.
+581 Une piste est une colonne le long du grand côté de la feuille. Des dorures de couleurs différentes ne peuvent jamais partager une piste.\n« Un élément de dorure par piste » n’autorise que le même élément.\n« Un élément de dorure et pièces sans dorure » autorise un élément et des pièces sans dorure.\n« Éléments de dorure différents ; aucune pièce sans dorure » autorise des éléments différents, mais pas de pièces sans dorure.\n« Éléments de dorure différents et pièces sans dorure » (par défaut) autorise tout ensemble.\nS’il n’y a pas assez de clichés pour remplir une piste (premier et troisième modes), achetez des clichés supplémentaires ou autorisez une feuille partielle.
+582 Autorise les pièces n’utilisant que des encres CMYK à partager une feuille avec des pièces Pantone.
+583 La colonne Lacquer_UF. Deux vernis UV différents ne peuvent jamais être utilisés sur la même feuille.
+584 La colonne Embossing. Homogène : toutes les pièces utilisent le même cliché, ou aucune. Un élément sans gaufrage : un cliché peut être associé à des pièces sans gaufrage. Mélange libre (par défaut) : des clichés différents et des pièces sans gaufrage peuvent partager une feuille.
+585 La colonne Debossing. Homogène (par défaut) : toutes les pièces ont la même valeur Debossing, ou aucune. Le mode mixte autorise une valeur Debossing avec des pièces sans Debossing.
+586 Normes de calage du fichier de normes : pourcentage de la quantité du montage, selon la tranche de quantité et le nombre de couleurs.
+587 La tolérance en plus/en moins s’applique à ce nombre de pièces au maximum dans la commande. Toutes les autres pièces sont imprimées exactement à la quantité commandée. L’application choisit les pièces qui reçoivent la tolérance.
+588 Nombre maximal de types de montage différents (T1, T2, …) sur lesquels une même pièce peut figurer. 1 signifie que chaque pièce figure sur un seul type de montage ; 0 signifie illimité ; la valeur par défaut est 2. Cette contrainte s’applique à l’heuristique, au modèle exact, aux variantes et à l’autocontrôle (V49).
+589 Uniquement pour une feuille RÉSIDUELLE : à utiliser lorsqu’une pièce ne peut pas remplir une feuille seule (par exemple parce qu’elle n’a que deux clichés de dorure) et qu’une feuille complète exigerait un type de montage supplémentaire ou violerait la tolérance.\nOui autorise un type de montage partiel par groupe de pièces compatibles ; les positions vides sont minimisées (affichées « ○ position vide » dans le schéma).\nNon (par défaut) : les pièces compatibles remplissent les positions restantes selon les règles de tolérance (N pièces avec tolérance et « Pièces en stock »).
+590 « Feuille résiduelle partielle » ne s’applique qu’à une pièce restante qui ne peut pas remplir une feuille seule (voir l’info-bulle du champ).
+591 « Nombre maximal de types de montage par pièce » limite le nombre de types de montage différents pouvant contenir la même pièce (0 signifie illimité).
+592 Arrêter le calcul ? Le résultat de cette exécution ne sera pas enregistré.
+593 Ce résultat n’a pas de variantes (le calcul a été lancé sans variantes).
+594 Choisissez où enregistrer le modèle d’entrée et le guide des conditions
+595 « Pièces en stock » est sur Oui, mais aucune pièce n’est sélectionnée (voir l’onglet « Quantité, tolérance, calage »).
+596 Mes paramètres sont enregistrés (user_settings.json).
+597 « Mémoriser mes paramètres » est désactivé ; les paramètres par défaut seront utilisés la prochaine fois.
+598 Rétablir tous les paramètres, limites de temps et la structure des données à leurs valeurs par défaut ?
+599 Sélectionnez un classeur Excel existant (pas un fichier temporaire ~$…).
+600 Les paramètres ont été appliqués dans l’onglet Paramètres.\nLancez « Générer le plan d’impression » pour obtenir un résultat complet avec ces paramètres.
+601 Règles du classeur sélectionné et des paramètres actuels
+602 Le calcul est toujours en cours. L’annuler et quitter l’application ?
+603 Les paramètres actuels diffèrent des valeurs par défaut (settings.json).\n\nLes enregistrer dans user_settings.json et afficher ce fichier ? « Mémoriser mes paramètres » sera activé.\nNon — afficher le fichier settings.json par défaut (il NE correspond PAS aux paramètres actuels).
+604 \nRemettez les deux fichiers à l’IA : le modèle montre le format, le guide explique les règles.
+605 Le fichier settings.json est introuvable ; les paramètres par défaut ont été appliqués. Enregistrez-les avec le bouton « Enregistrer settings.json ».
+606 settings.json : en-tête de colonne vide pour 
+607 settings.json : deux colonnes ont le même en-tête
+608 settings.json : le nom de la feuille des pièces (sheets → parts) ne peut pas être vide
+609 unités de temps déterministes (≈ secondes sur un PC à 8 cœurs ; plus long sur un PC plus lent)
+610 Meilleures alternatives sans infraction (voir la feuille « Variantes de calcul ») :
+611 Pour appliquer les paramètres d’une alternative, utilisez « Appliquer l’alternative… ».
+612 Aucune alternative sans infraction meilleure que le résultat principal n’a été trouvée.
+613 appels de solveur arrêtés à la limite de temps réel et non à la limite déterministe ; cette partie du résultat peut différer sur un autre PC (voir la feuille « Durée des étapes »). Pour CP-SAT, définissez settings.json → solver → det_wall_cap_sec = 0 ; pour le solveur de secours PuLP/HiGHS/CBC (sans CP-SAT), augmentez la limite de temps du conseiller.
+614 Une feuille contient {L} pistes × {S} positions par piste = {POS}. Une piste est une ligne dans le sens d’alimentation : {SPOS}. Sans dorure, la grille est {PLAIN} ; avec dorure, elle est {FOILG} (une piste descend dans une colonne le long du grand côté de la feuille). La feuille est alimentée par le grand côté en premier et n’est pas tournée. Chaque position conserve la même pièce pendant tout le tirage. Le schéma et le PDF identifient chaque position et montrent la dorure, le gaufrage, le vernis aqueux/UV, les encres CMYK/Pantone et les opérations au verso. Les bordures de cellule indiquent la face avec vernis UV ; le remplissage indique la matière de dorure réelle (blanc = sans dorure ; violet = inconnue).
+615 Dans Colors, les deux colonnes de vernis aqueux et Lacquer_UF, le texte avant « + » décrit le recto et le texte après décrit le verso. Les deux colonnes de vernis aqueux précisent la 1re et la 2e passe de façon indépendante. La dorure n’est pas séparée par face. Les limites d’encres, la compatibilité CMYK/Pantone et les règles de vernis sont contrôlées séparément pour chaque face ; les règles du verso ne s’appliquent qu’aux pièces imprimées au verso. Le calage utilise le nombre d’encres de la face la plus chargée. Les résultats et schémas montrent les deux passes de vernis aqueux, le vernis UV et les encres par face. Le commutateur qui détermine si des pièces imprimées au verso peuvent être mélangées à des pièces recto seul est activé par défaut.
+616 Les couleurs de la colonne d’entrée sont combinées sur la feuille et contrôlées séparément pour le recto et le verso. Le séparateur standard est le point-virgule ; les virgules sont acceptées avec un avertissement. CMYK signifie Cyan, Magenta, Yellow et Black. Chaque face peut utiliser au plus le nombre d’encres configuré et jamais plus de sept. Une pièce qui dépasse seule la limite ne peut pas être placée. Les noms d’encres sont normalisés (casse, espaces et lettres cyrilliques/latines d’aspect identique). Une barre oblique, une esperluette, « and » ou son équivalent ukrainien entre deux noms n’est pas traité comme un séparateur et déclenche un avertissement.
+617 Lorsque c’est autorisé, une pièce n’utilisant que des encres CMYK peut partager une feuille avec une pièce utilisant du Pantone. Lorsque c’est interdit, elles doivent être imprimées sur des feuilles distinctes. La limite du nombre d’encres s’applique toujours.
+618 Le vernis aqueux est saisi dans des colonnes distinctes de 1re et de 2e passe ; « + » sépare le recto et le verso indépendamment dans chaque colonne. Sur chaque face, les pièces doivent utiliser le même vernis en 1re passe (ou l’omettre toutes). Des vernis nommés différents dans la colonne de 2e passe ne peuvent jamais partager une feuille. Par défaut, les pièces nécessitant une 2e passe ne peuvent pas être mélangées à celles qui n’en ont pas ; activer le commutateur autorise ce mélange présence/absence lorsque le vernis nommé de 2e passe est par ailleurs identique. Les noms sont normalisés (casse, espaces superflus et lettres cyrilliques/latines d’aspect identique).
+619 Lorsque c’est autorisé, les pièces avec vernis UV peuvent partager une feuille avec des pièces sans vernis UV. Lorsque c’est interdit, une feuille doit contenir soit un seul type de vernis UV commun, soit uniquement des pièces non vernies. Deux types de vernis UV différents ne peuvent jamais partager une feuille.
+620 Une pièce est avec dorure lorsque sa colonne Couleur de dorure (ou l’ancienne colonne Foil) est renseignée. Lorsque c’est autorisé, des pièces avec et sans dorure peuvent partager une feuille. Lorsque c’est interdit, une feuille doit contenir soit uniquement des pièces avec dorure, soit uniquement des pièces sans dorure.
+621 La matière de dorure est lue dans Couleur de dorure et normalisée à l’aide du dictionnaire des matières ; par exemple, « Silver » et « dorure argent » sont ramenés à l’argent. Une valeur n’est reconnue que si la cellule entière désigne une seule matière du dictionnaire ; des mots supplémentaires créent une matière distincte non reconnue et un avertissement. Les anciennes valeurs Foil sont normalisées par nom de couleur, et les noms inconnus restent distincts. Les mots de position n’influent pas sur l’identité de la matière. Une seule matière de dorure est autorisée sur une même piste. Des pistes différentes ne peuvent utiliser des matières différentes que si ce commutateur est activé ; sinon, la feuille entière est limitée à une seule matière. Les pistes de dorure partiellement vides ne sont prises en charge que par les modes d’éléments de dorure applicables.
+622 Une piste est une colonne qui descend le long du grand côté de la feuille. Un élément de dorure est la matière normalisée plus la valeur de Éléments de dorure ; un motif vide signifie que l’élément est la matière seule. Dans l’ancien format Foil, des descripteurs de position différents peuvent définir des éléments différents. Une piste ne peut jamais mélanger des matières de dorure. Les quatre modes déterminent si une piste peut contenir un ou plusieurs éléments de dorure et si des pièces sans dorure peuvent la partager. Dans les modes exigeant une piste de dorure complète, un nombre de clichés insuffisant impose d’acheter des clichés supplémentaires ou d’activer la feuille résiduelle partielle ; sinon, la pièce ne peut pas être placée. Les anciennes valeurs de commutateur sont converties vers les modes actuels correspondants.
+623 Une cellule Embossing renseignée identifie un cliché de gaufrage. « Feuille homogène uniquement » exige que toutes les pièces d’une feuille aient le même élément de gaufrage, ou aucune. « Un élément sans gaufrage » autorise un élément avec des pièces non gaufrées. « Mélange libre » autorise des éléments différents et des pièces non gaufrées. Les anciens paramètres EmbossNoneMix sont convertis vers le mode actuel équivalent avec un avis.
+624 La colonne Debossing identifie le procédé de gaufrage en creux. Dans le mode homogène par défaut, une feuille contient soit une valeur Debossing commune, soit uniquement des pièces sans Debossing. Le mode mixte autorise une valeur Debossing avec des pièces qui n’en ont pas. Des valeurs Debossing différentes ne peuvent jamais partager une feuille.
+625 Positions de clichés de dorure est le nombre maximal de positions de cette pièce sur un type de feuille. Les valeurs comme « 10+10 » sont additionnées ; les valeurs fractionnaires sont arrondies à l’inférieur. Une valeur vide, ou nulle après arrondi, signifie illimité, avec un avis pour une fraction positive arrondie à zéro. La limite est ignorée pour les pièces sans dorure.
+626 Lorsque l’achat de clichés de dorure supplémentaires est désactivé (par défaut), la donnée d’entrée Positions de clichés de dorure limite le nombre de positions d’une pièce sur un type de feuille. Lorsqu’il est activé, cette limite est levée ; le récapitulatif des pièces indique le nombre maximal de positions et les clichés supplémentaires à acheter. La limite d’entrée ne s’applique qu’aux pièces ayant une valeur Couleur de dorure (ou Foil ancien).
+627 Par défaut, chaque position de feuille doit contenir une pièce. Si une limite de clichés laisse des positions non remplies, des pièces compatibles peuvent les remplir selon les règles de tolérance et de stock. Lorsque les feuilles résiduelles partielles sont autorisées, le modèle exact CP-SAT peut laisser des positions vides sur au plus un type de feuille par groupe de compatibilité, et seulement si cela est nécessaire pour réduire le nombre de types ou éviter des violations de tolérance ; les positions vides sont minimisées. L’heuristique n’utilise des feuilles partielles que si une pièce ne peut pas être placée autrement. Les positions vides sont signalées dans les schémas et comptées dans le rapport des types de feuilles. Les solveurs de secours PuLP/HiGHS/CBC ne construisent pas de feuilles partielles.
+628 Lorsque le mode stock est activé, les pièces sélectionnées peuvent être imprimées au-delà de leur quantité commandée sans limite de tolérance supérieure ; l’excédent est du stock et ne consomme pas l’allocation commune des pièces imprimées dans la tolérance. Le déficit compte toujours dans cette allocation. Les pièces en stock peuvent aider à remplir une feuille lorsqu’une autre pièce ne peut pas la remplir seule. Les noms sélectionnés absents de l’entrée sont ignorés avec un avis.
+629 Le nombre de pistes de dorure ne peut pas dépasser les {L} pistes du montage ni la limite de {MF} postes de dorure de la machine. La limite effective pour cette exécution est {FF}. Les utilisateurs ne peuvent pas modifier cette constante machine. Les schémas, légendes et PDF prennent en charge n’importe quel nombre de pistes configuré.
+630 Les tolérances en plus et en moins sont toujours des pourcentages. Une pièce ne peut sortir de la tolérance que si elle fait partie des N pièces au maximum autorisées à l’utiliser ; toutes les autres doivent correspondre exactement à la quantité commandée. Le solveur choisit quelles pièces utilisent l’allocation. La tolérance est contrôlée sur les feuilles nettes, aucune pièce ne peut avoir une production nulle, et les infractions sont signalées avec leur cause. Le récapitulatif des pièces marque les quantités exactes comme OK et les pièces utilisant la tolérance séparément.
+631 Le programme choisit automatiquement la quantité d’impression de chaque type de feuille. La quantité d’un type ne peut pas être inférieure au nombre minimal de feuilles nettes configuré.
+632 Une pièce peut figurer sur N types de feuille différents au maximum. N = 1 garde tout son tirage sur un seul montage ; N = 0 signifie illimité, et la valeur par défaut est 2. Cette limite s’applique à toute la planification, à la résolution exacte, à l’analyse des coûts, aux conseils et aux variantes de calcul. Le récapitulatif des pièces indique le nombre réel et les noms des types ; l’autocontrôle indépendant vérifie la limite. Une limite plus basse peut augmenter le nombre de types, le surplus ou les violations de tolérance.
+633 Le calage est calculé comme un pourcentage des feuilles nettes d’un type de feuille à l’aide de templates/makeready_norms.xlsx. La tranche applicable est choisie selon la quantité de feuilles ; le groupe machine est le plus petit nombre d’encres pris en charge qui soit au moins égal à celui de la feuille, et la norme active la plus élevée de ce groupe est utilisée. L’absence de normes machine produit un avertissement. Le modèle exact CP-SAT minimise les feuilles nettes avec le calage, mais l’Excel, les schémas et le PDF livrés ne rapportent que les feuilles nettes.
+634 Le même ordre de priorité est utilisé par le modèle exact, le réservoir de montages, l’affinage et le plan final : ne jamais violer les règles strictes de compatibilité ou de machine ; minimiser d’abord les pièces hors tolérance et l’ampleur de chaque écart ; puis les pièces dépassant l’allocation commune N ; puis les types de feuille ; avec les feuilles partielles activées, minimiser les positions vides ; puis le nombre de pièces utilisant la tolérance, le total des feuilles nettes plus le calage, et enfin la dispersion des quantités d’impression. N est partagé sur toute la commande : le solveur évalue donc des combinaisons à travers les groupes de compatibilité plutôt que de dépenser l’allocation dans l’ordre de traitement. L’heuristique s’exécute en premier, puis les pièces compatibles sont résolues groupe par groupe. Les solveurs sont essayés dans l’ordre : OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, puis l’heuristique. CP-SAT prend en charge des quantités de feuilles arbitraires et peut prouver un minimum global ; les solveurs de secours utilisent des quantités candidates. Si une limite de temps empêche de prouver le minimum, le solveur exact teste aussi si un type de moins est réalisable. Le résultat n’est accepté que s’il améliore l’heuristique ; les montages et quantités en double sont ensuite affinés et la sortie est contrôlée de façon indépendante.
+635 Les limites de temps des solveurs se configurent dans l’application ou dans settings.json. Des limites distinctes s’appliquent à la résolution principale par groupe de compatibilité, au conseiller par suggestion, aux variantes de calcul par groupe, à l’affinage des quantités de feuilles et à l’analyse du coût des types par nombre de types candidat. Des limites plus élevées peuvent améliorer le résultat mais prennent plus de temps ; une recherche de quantités de feuilles limitée dans le temps peut utiliser toute l’allocation. Des valeurs invalides ou hors plage interrompent le traitement avec un message d’erreur explicatif.
+636 Le rapport Réserve de types indique, pour chaque groupe de compatibilité, les pièces, les quantités, les nombres de types heuristique et final, la borne inférieure garantie, le minimum prouvé, la réserve et les suggestions du conseiller. Les suggestions testent les plus petites concessions individuelles de tolérance ou changements de commutateur susceptibles de supprimer un type, puis sont vérifiées dans les Variantes de calcul. CP-SAT utilise une limite de temps déterministe lorsqu’elle est disponible ; les résultats distinguent : trouvé, prouvé impossible et non établi dans la limite. Les diagnostics de l’objectif, de la borne inférieure et de l’écart de la phase B sont signalés lorsqu’ils sont disponibles.
+637 Le rapport Blocage des groupes explique quelle règle empêche chaque paire de groupes de compatibilité de partager une feuille — par exemple les limites d’encres, CMYK/Pantone, le vernis, la dorure ou le gaufrage — et si un commutateur pourrait lever le conflit.
+638 L’analyse du coût des types teste les nombres de types totaux depuis la borne inférieure garantie jusqu’à deux au-dessus du résultat. Pour chaque candidat, elle indique les feuilles nettes du meilleur plan, calage inclus dans l’objectif, et le surplus. L’indicateur Pareto identifie les lignes non dominées simultanément sur le nombre de types, les feuilles et le surplus. Le statut distingue un minimum prouvé du meilleur résultat trouvé dans la limite de temps.
+639 Les montages réalisables trouvés par l’heuristique, le solveur exact, le cache ou la génération sont rassemblés dans un réservoir. Un modèle CP-SAT distinct choisit une combinaison de montages du réservoir et de quantités d’impression selon les mêmes règles de tolérance, de N commun, de types par pièce et de calage. Le résultat du réservoir n’est accepté que s’il améliore le plan actuel ; sa taille est indiquée dans le rapport Réserve de types.
+640 La borne inférieure garantie d’un groupe de compatibilité est le maximum de : son plus grand sous-ensemble de pièces incompatibles deux à deux, le nombre minimal de types nécessaire pour placer toutes les pièces, et le nombre minimal de types exigé par les limites de pistes de dorure. Le rapport Réserve de types explique quelle contrainte détermine la borne. Le modèle exact tente ensuite de prouver qu’un nombre de types inférieur est impossible.
+641 Avec le mode reproductible activé, les mêmes données, paramètres et versions de solveurs donnent le même résultat d’un ordinateur à l’autre ; un ordinateur plus lent peut mettre plus de temps. Une limite de sécurité en temps réel facultative peut arrêter une exécution et est consignée dans Durée des étapes. Le cache de solutions peut réutiliser des montages valides d’exécutions antérieures ; désactivez-le donc sur les deux ordinateurs pour comparer des résultats. Les fichiers de sortie ne sont publiés qu’après l’autocontrôle ; annuler une exécution ne supprime que les fichiers de cette exécution.
+642 Après la résolution exacte et la sélection dans le réservoir, l’affinage local fixe la plupart des montages et résout à nouveau les pièces sur des groupes choisis de deux ou trois montages. Il n’accepte un changement que si l’objectif complet s’améliore, et se répète jusqu’à la limite d’affinage. L’affinage peut améliorer un plan mais ne prouve pas le nombre minimal de types. La progression et les gains sont indiqués dans le rapport Réserve de types.
+643 Les modes Léger, Moyen et Lourd définissent les limites de temps du solveur, les threads CP-SAT, l’effort d’affinage, les alternatives et les tests de paires de commutateurs ; le mode Manuel laisse ces paramètres à l’utilisateur. Le mode choisi est indépendant du nombre de cœurs de l’ordinateur. En mode reproductible, un même mode donne le même résultat, bien qu’un ordinateur plus lent puisse mettre plus de temps. Une recommandation de mode est disponible dans les paramètres Solveur et temps.
+644 L’application désactive ou signale les paramètres qui entrent en conflit avec d’autres choix. Par exemple, interdire le mélange pièces avec/sans dorure rend indisponibles les modes qui exigent des pièces sans dorure sur une piste de dorure. Une limite de pièces avec tolérance égale à zéro désactive les champs de tolérance ; des tolérances en plus et en moins nulles désactivent la limite N ; ne demander aucune alternative désactive leur allocation de feuilles. Les anciens paramètres en conflit sont corrigés avec un avis.
+645 Pour les plus grands groupes éligibles, le solveur peut trouver des plans supplémentaires avec le même nombre de types, sans infraction, et dont le total de feuilles (calage compris) reste dans le pourcentage configuré du plan principal. Chaque alternative diffère par au moins une paire de pièces partageant une feuille. Les alternatives subissent les mêmes contrôles indépendants de faisabilité que le plan principal.
+646 Pour les groupes au-dessus de leur borne inférieure, le conseiller teste chaque pièce en supprimant sa limite de tolérance supérieure et en supprimant la pièce elle-même, à l’aide de brèves résolutions exactes. Il indique si cela prouve qu’une réduction d’un type est possible, prouve qu’elle est impossible, ou ne permet d’établir ni l’un ni l’autre dans la limite de temps. CP-SAT peut identifier un noyau de pièces responsables de l’infaisabilité et éviter des contrôles redondants. Un rapport distinct liste les changements de règles susceptibles de supprimer un type ; les résultats non prouvés ne sont jamais présentés comme impossibles.
+647 Les colonnes facultatives PartTolPlusPct et PartTolMinusPct définissent les tolérances en plus et en moins d’une pièce en pourcentage (par exemple, 15 signifie 15 %). Les cellules vides utilisent la tolérance globale. La limite commune du nombre de pièces utilisant la tolérance s’applique aussi à ces pièces.
+648 Chaque exécution enregistre le temps écoulé et le temps processeur pour la lecture des données, l’heuristique, la résolution exacte, le conseiller, l’analyse du coût des types, les alternatives, l’analyse des obstacles, les variantes, l’Excel, le PDF et l’autocontrôle. Le rapport comprend les appels de solveur, les limites de temps atteintes, les optimums prouvés, le temps déterministe et son coût approximatif propre à la machine. Les durées n’influent pas sur la planification. Les scénarios reproductibles équivalents sont calculés une fois et réutilisés.
+649 Après la planification, l’application valide de façon indépendante le classeur, les schémas et le PDF. Les contrôles portent sur les tolérances et le N commun, les quantités et le calage, les encres et vernis par face, la dorure et le gaufrage, les capacités de feuille, les groupes, les réserves, les montages en double, l’intégrité du fichier d’entrée, les variantes et résultats du conseiller, les limites de types par pièce et la cohérence des rapports. Les résultats figurent sur la feuille Autocontrôle ; tout contrôle en échec fait passer le statut global en erreur.
+650 Les variantes de calcul comparent le plan principal aux paramètres standard, à un plan heuristique seul, aux changements de paramètres individuels, aux combinaisons de commutateurs, aux réglages de tolérance, aux quantités minimales de feuilles et à des combinaisons choisies. Les paramètres qui ne peuvent pas affecter la commande sont signalés sans recalcul. Des recherches dichotomiques peuvent trouver le plus petit N ou la plus petite tolérance qui supprime les infractions ou un type. Le rapport indique les changements, les écarts de feuilles nettes, si le minimum est prouvé, les recommandations et la qualité Pareto ; le graphique représente les types en fonction des feuilles nettes. Les scénarios peuvent s’exécuter en parallèle, et une variante choisie peut être appliquée dans l’application.
+651 Les noms de pièces doivent être uniques ; les noms en double sont une erreur d’entrée et doivent être regroupés. Les quantités doivent être des nombres entiers supérieurs ou égaux à zéro ; les lignes de quantité nulle sont ignorées. Les cellules vides et le tiret signifient aucune valeur. Les quantités, tolérances et nombres minimaux de feuilles négatifs ne sont pas autorisés. Les espaces dans des nombres comme « 10 000 » sont ignorés. Les formules ne sont pas recalculées, les codes conservent leurs zéros initiaux et le classeur d’entrée n’est jamais modifié ; les résultats sont écrits dans un nouveau fichier.
+652 Tous les paramètres de planification se configurent dans l’application et sont enregistrés dans settings.json. Une feuille Paramètres dans le classeur d’entrée est inutile et est ignorée avec un avis. Le nom de la feuille d’entrée, la ligne d’en-tête et les noms de colonnes se configurent dans settings.json. Si le classeur n’a pas de feuille Pièces et ne contient qu’une seule feuille, cette feuille est utilisée. Utilisez la commande de modèle d’entrée pour obtenir un classeur avec les valeurs prises en charge et des explications.
+653 oui
+654 Texte (les cellules numériques sont aussi lues comme du texte). Doit être unique ; la casse est significative et les espaces superflus sont fusionnés.
+655 Un nom vide dans une ligne non vide ou un nom en double est une ERREUR ; regroupez les lignes d’une même pièce.
+656 Nombre entier >= 0 : cellule numérique, texte tel que « 10 000 », ou « 5000,0 » avec une partie décimale nulle. Zéro ignore la ligne.
+657 Une cellule vide, un texte non numérique, une quantité fractionnaire, une valeur négative ou une formule sans valeur en cache est une ERREUR.
+658 oui (peut être vide)
+659 Séparez les encres par des points-virgules ; les virgules sont acceptées avec un avertissement. CMYK signifie Cyan, Magenta, Yellow et Black. Utilisez « + » pour séparer le recto et le verso. Chaque face est limitée au maximum configuré (jamais plus de 7).
+660 Dépasser la limite d’encres est une ERREUR. Des virgules à la place des points-virgules et des signes plus superflus sont acceptés avec un avertissement.
+661 Vernis aqueux, 1re passe. Utilisez « + » pour séparer le recto et le verso.
+662 Une valeur sans mot-clé de vernis ({keywords}) déclenche un avertissement car il peut s’agir d’une remarque.
+663 Vernis aqueux, 2e passe. Utilisez « + » pour séparer le recto et le verso. Les deux passes sont indépendantes.
+664 Nom du vernis UV ; utilisez « + » pour séparer le recto et le verso.
+665 Même contrôle des mots-clés de vernis que pour le vernis aqueux ; les mots-clés acceptés comprennent {keywords}.
+666 non (vide = sans dorure)
+667 Saisissez uniquement la matière de dorure, par exemple Silver ou Gold. La matière est normalisée à l’aide du dictionnaire de la section 5.
+668 Les couleurs inconnues ou les mots supplémentaires sont acceptés comme matière distincte avec un avertissement.
+669 non
+670 Motif ou élément du cliché de dorure, par exemple « __/__ » ou « Leaf ». Le cliché est la matière plus le motif ; un motif vide signifie la matière seule.
+671 Un élément sans couleur de dorure est une ERREUR. Des remarques ou des dates dans l’élément déclenchent un avertissement.
+672 Ancien format utilisé avant la version 3.7.0, avec la matière et l’élément dans une seule valeur (par exemple « Silver __/__ »). Toujours accepté, mais non utilisé dans ce modèle.
+673 Renseigner cette colonne en même temps que les nouvelles colonnes de couleur ou d’élément de dorure dans une même ligne est une ERREUR.
+674 Nom du cliché de gaufrage. Vide = pas de gaufrage.
+676 Nom du procédé ou du cliché de gaufrage en creux. Vide = aucun.
+677 Nombre maximal de positions de cette pièce sur une feuille. Entier, décimal arrondi à l’inférieur, ou somme telle que « 10+10 ». Vide ou zéro = illimité ; ne s’applique qu’aux pièces avec dorure.
+678 Un texte invalide ou une valeur négative est une ERREUR. Une valeur saisie pour une pièce sans dorure est ignorée avec un message d’information.
+679 Texte ; les zéros initiaux sont conservés (par exemple « 00123456 »). Une cellule numérique est lue comme ses chiffres ; voir la section 8 pour les précautions sur les formats de nombre.
+680 Texte ou nombre. Affiché à côté de la pièce dans le résultat.
+681 Tolérance en plus propre à la pièce, en pourcentage. Vide = tolérance globale de l’application.
+682 Les valeurs négatives, le texte non numérique ou les valeurs supérieures à 999 999 999 sont des ERREURS.
+683 Tolérance en moins propre à la pièce, en pourcentage. Vide = tolérance globale de l’application.
+684 Identique à la tolérance en plus.
+685 Clé interne
+686 En-tête du classeur
+687 Obligatoire
+688 Ligne Excel
+689 Ce que montre cet exemple
+690 Message du calculateur
+691 Quantité lue
+692 Encres recto
+693 Encres verso
+694 Vernis aqueux recto
+695 Vernis aqueux verso
+696 Vernis aqueux 1re passe, recto
+697 Vernis aqueux 1re passe, verso
+698 Vernis aqueux 2e passe, recto
+699 Vernis aqueux 2e passe, verso
+700 Vernis UV verso
+701 Couleur de dorure (telle que saisie)
+702 Couleur de dorure (normalisée)
+703 Éléments de dorure à chaud
+704 Cliché de dorure (couleur + motif)
+705 Positions maximales (clichés)
+706 Colonne
+707 Ce qu’il faut saisir
+708 Ce qui se passe si invalide
+709 Couleur
+710 Mots-clés (débuts de mots ; UK / EN)
+711 Saisie dans la cellule
+712 Comment le calculateur la lit
+713 Format correct
+714 Modèle d’entrée Print Plan Solver 
+715  — guide du format et du traitement
+716 1. Tâche pour le convertisseur IA
+717 2. Comment ce modèle a été construit
+718 3. Exigences du classeur
+719 4. Règles de saisie des données
+720 4.1. Généralités
+721 4.2. Référence des colonnes
+722 4.3. Comment chaque colonne influe sur le plan
+723 5. Dictionnaire des couleurs de dorure (normalisation pour «
+724 6. Entrées rejetées (erreurs)
+725 7. Acceptées avec avertissements (à corriger à la source si possible)
+726 8. Saisies ambiguës : acceptées, mais non interprétées comme prévu
+727 9. Messages du calculateur affichés pour ce modèle
+728 10. Procédure de conversion par IA
+729 Ligne minimale
+730 Quantité en nombre entier
+731 Quantité en texte avec séparateur de milliers
+732 Quantité avec espace insécable
+733 Quantité en texte sans séparateurs
+734 Quantité avec partie décimale nulle
+735 Petite quantité
+736 Très grande quantité
+737 Quantité nulle
+738 Abréviation CMYK
+739 CMYK développé
+740 Une seule encre
+741 CMYK plus un Pantone
+742 Noms complets Pantone
+743 Sept encres au recto
+744 Pantone seul, sans CMYK
+745 Casse mixte et espaces superflus
+746 Même Pantone avec C latin
+747 Encres séparées par des virgules
+748 Pantone saisi sous forme de nombre
+749 Sans encres, vernis seul
+750 CMYK au recto et au verso
+751 Verso avec Pantone
+752 Verso noir seulement
+753 Verso seulement
+754 Sept encres au verso
+755 Signe plus superflu
+756 Vernis aqueux mat
+757 Vernis aqueux brillant
+758 Nom de vernis sans « aqueux »
+759 Vernis aqueux aux deux passes
+760 Vernis aqueux au recto et au verso
+761 Vernis aqueux au verso seulement
+762 Vernis aqueux 2e passe au verso seulement
+763 Même vernis avec une autre orthographe
+764 Vernis UV : brillant
+765 Vernis UV : mat
+766 Vernis UV saisi en ukrainien
+767 Vernis UV au recto et au verso
+768 Vernis UV au verso seulement
+769 Vernis UV avec un nom personnalisé
+770 Vernis aqueux et UV ensemble
+771 Gaufrage seul
+772 Gaufrage en creux seul
+773 Gaufrage et gaufrage en creux ensemble
+774 Gaufrage avec une autre orthographe
+775 Limite de clichés de dorure sans dorure
+776 Code en texte avec zéros initiaux
+777 Code alphanumérique
+778 Code en nombre sans mise en forme
+779 Code et New Item vides
+780 Tolérance en nombres
+781 Tolérance en texte avec signes de pourcentage
+782 Tolérance avec virgule décimale
+783 Tolérance nulle
+784 Tolérance en plus seulement
+785 Très grande tolérance en plus
+786 Toutes les colonnes : recto, verso, vernis, dorure argent
+787 Dorure or, Pantone et passe de vernis séparée
+788 Dorure verte, sept encres, vernis UV au verso seulement
+789 Verso seulement, avec vernis et gaufrage en creux
+790 Dorure holographique et gaufrage, sans Pantone
+791 Pièce en stock : grande quantité, sans tolérance
+792 Aucune alternative n’est disponible pour ce résultat (le calcul a été lancé sans alternatives).
+793 Recommandé
+794 Accepté ; message d’information
+795 Accepté avec avertissement
+796 Ligne ignorée
+801 Gaufrage CCR
+802 Gaufrage A
+803 Gaufrage B signature
+804 Gaufrage
+805 Vernis mat
+806 Aqueux mat
+807 Aqueux brillant
+808 UV brillant
+809 Feuille
+810 Fleur
+811 Logo
+812 Feuille du bas
+813 Feuille du haut

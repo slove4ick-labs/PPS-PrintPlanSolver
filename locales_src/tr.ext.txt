@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Kabartma klişe konumları
+1440 Kabartmalı parçanın tabakadaki konumları
+1441 Kabartma klişesi satın alma
+1442 Ek kabartma klişesi satın almaya izin ver
+1443 Kabartma klişeleri (girdi)
+1444 Satın alınacak kabartma klişeleri
+1445 Satın alınacak kabartma klişeleri, toplam
+1446 Hayır (varsayılan): “Kabartma klişe konumları” sütunu bir parçanın tabakadaki konumlarını kabartma klişesi sayısıyla sınırlar.\nEvet bu sınırı kaldırır ve klişe satın almaya izin verir; satın alınacak sayı “Parça özeti” sayfasındaki “Satın alınacak kabartma klişeleri” sütununda görünür.\nBu sütun yalnızca kabartmalı (Embossing) parçalar için geçerlidir.
+1447 Kabartma klişe konumları, bu parçanın bir tabaka türündeki en fazla konum sayısıdır (eldeki kabartma klişesi sayısı). Biçim folyo klişe konumlarıyla aynıdır: “10+10” = 20; ondalıklar aşağı yuvarlanır; boş veya sıfır sınırsız demektir. Yalnızca Embossing değeri olan parçalar için geçerlidir. Hem folyolu hem kabartmalı parçada iki sınırdan küçüğü geçerlidir.
+1448 Ek kabartma klişesi satın alma kapalıyken (varsayılan), Kabartma klişe konumları girdisi bir parçanın bir tabaka türündeki konum sayısını sınırlar. Açıkken sınır kalkar; parça özeti girdideki kabartma klişelerini ve satın alınacak klişeleri gösterir (= bir dizilimdeki en fazla konum − girdideki kabartma klişeleri). Kabartma klişesi satın almak folyo klişesi sınırını kaldırmaz; tersi de geçerlidir.
+1449 Bu parçanın bir tabakadaki en fazla konum sayısı (eldeki kabartma klişesi sayısı). Tam sayı, aşağı yuvarlanan ondalık veya "10+10" gibi toplam. Boş veya sıfır sınırsız demektir; yalnızca kabartmalı parçalar için geçerlidir.
+1450 Geçersiz metin veya negatif değer HATADIR. Kabartmasız bir parçadaki değer bilgi iletisiyle yok sayılır.
+1451 Klişe sınırlı kabartma
+1452 Kabartmasız kabartma klişesi sınırı
+1453 “Kabartma klişe konumları” sütunu: parçanın bir tabakaya kaç konumu sığar (eldeki kabartma klişesi sayısı).
+1454 “Kabartma klişe konumları” sütunundaki sayı yalnızca kabartmalı parçalar için geçerlidir; burada Embossing boş olduğundan sayı yok sayılır (bilgi iletisi).
+1455 En fazla konum (kabartma klişeleri)
+1456 Kabartma klişe konumları: kabartmalı bir parçanın bir tabaka türünde kaç konumu mümkündür.
+1457 Tabakada en fazla konum (kabartma)
+1458 Kaç kabartma klişesi satın alınacak: “Parça özeti” sayfasındaki “Satın alınacak kabartma klişeleri” sütununa bakın
+1459 “Kabartma klişe konumları”: parçanın dizilimdeki konumları bunu aşmaz
+1460 “Satın alınacak kabartma klişeleri” = bir dizilimdeki en fazla konum − girdideki kabartma klişeleri; satın alma yoksa — 0
+1461 kabartma klişesi satın alma: evet
+1462 kabartma klişesi satın alma: hayır
+1463 “Satın alınacak kabartma klişeleri” sütunları yok
+1464 “Kabartma klişe konumları” = {0} → aşağı yuvarlamadan sonra 0 — sınır yok
+1465 “Kabartma klişe konumları” = {0}, ancak kabartma belirtilmemiş — sayı yok sayılır ve yerleşimi sınırlamaz
+1466 İşlem gerekmez; parçada kabartma varsa “{0}” alanını doldurun
+1467 “Ek kabartma klişesi satın almaya izin ver” = {0}: “Kabartma klişe konumları” sınırı uygulanmaz
+1468 Parça tabakada en fazla {0} konum kaplayabilir (“Kabartma klişe konumları”) ve kalan {1} konumu dolduracak uyumlu parça yok: “Ek kabartma klişesi satın almaya izin ver” seçeneğini açın, “Tabakada kabartma” ayarını değiştirin veya sütundaki değeri artırın

@@ -1,0 +1,286 @@
+521 Niet ter productie doorsturen — zie het blad “Zelfcontrole”
+523 De update nu downloaden en installeren? De app wordt opnieuw gestart; instellingen, sjablonen, invoer-/uitvoergegevens en logbestanden blijven behouden.
+524 Wacht tot de berekening klaar is voordat u de update installeert.
+525 Installatie is alleen beschikbaar in de draagbare EXE-build voor Windows.
+526 Kan het EXE-bestand van de toepassing dat opnieuw moet worden gestart niet bepalen.
+527 U moet het volledige toepassingspakket opnieuw uitpakken.
+528 Terugzetten naar 100% (Ctrl + 0). Gebruik Ctrl + muiswiel om te zoomen.\nSchaal en thema worden opgeslagen als “Mijn instellingen onthouden” is ingeschakeld.
+529 Stopt de berekening in elke fase. Gedeeltelijk geschreven bestanden van deze run worden verwijderd.
+530 Het aantal indelingen, overtredingen en de beste alternatieven verschijnt hier na de berekening.
+531 Snelle controle zonder berekening: dubbele namen, lege oplagen, verdachte lakken of folie en te veel kleuren.
+532 Selecteer een rij in het blad “Berekeningsvarianten” om de instellingen ervan naar het tabblad Parameters te kopiëren.
+533 Selecteer twee PrintPlan_*.xlsx-bestanden om indelingstypen, oplagen en de plaatsing van onderdelen te vergelijken.
+534 Verschillende folie-elementen; geen onderdelen zonder folie
+535 Maximaal aantal inkten per vel (exclusief waterlak; max. 7)
+536 Onderdelen met voor- en achterzijde mengen met onderdelen met alleen voorzijde
+537 Onderdelen met en zonder waterlak in de tweede doorgang mengen
+538 Waterlak in de tweede doorgang. Verboden (standaard): elk onderdeel op een vel moet dezelfde tweedelaagse waterlak gebruiken of geen. Toegestaan: slechts sommige onderdelen mogen de tweede doorgang vereisen, maar twee verschillende waterlakken in de tweede doorgang blijven onverenigbaar.
+539 In Colors, beide waterlakkolommen en Lacquer_UF beschrijft de tekst na “+” de achterzijde. Standaard toegestaan: onderdelen met achterzijdedruk mogen een vel delen met onderdelen met alleen voorzijde.
+540 Onderdelen met en zonder warmtefolie op één vel mengen
+541 Verschillende foliematerialen (zilver + goud) op één vel
+542 Folie-elementen (cliché’s) op één baan (kolom)
+543 Maximaal aantal indelingstypen per onderdeel (0 = onbeperkt)
+544 CP-SAT-workers (vast in deterministische modus)
+545 Hoofdberekening: tijdslimiet per onderdelengroep, s
+546 Adviseur “Een indelingstype verwijderen”: tijdslimiet per optie, s
+547 Varianten: aantal vellen verfijnen na het minimaliseren van indelingstypen, s
+548 “Kosten van het indelingstype”: tijdslimiet per aantal indelingen, s
+549 2–3 indelingstypen verfijnen: tijdslimiet per groep, s (0 = uit)
+550 Pc van de lage klasse (maximaal 4 kernen, 8 GB RAM): kortere limieten en 4 workers. Varianten draaien nog steeds parallel. De indelingspool en de verfijning zijn ingeschakeld, dus het aantal indelingstypen is meestal gelijk aan dat van Gemiddeld; het aantal vellen kan iets hoger zijn.
+551 Gewone kantoor-pc (4–8 kernen): evenwichtige instellingen. Standaard.
+552 Krachtige pc (8+ kernen, 16+ GB): langere limieten, 16 workers, meer verfijning, 3 alternatieven en meer schakelaarparen voor betere resultaten en meer opties; berekeningen duren aanzienlijk langer.
+553 Stel alle limieten en aantallen handmatig in (de onderstaande velden worden bewerkbaar).
+554 De voorinstellingen Licht / Gemiddeld / Zwaar bepalen de tijdslimieten, CP-SAT-workers, alternatieven en schakelaarparen (de onderstaande velden zijn alleen-lezen). Bewerk in de modus Handmatig de onderstaande velden.\nDe modus is onafhankelijk van het aantal CPU-kernen, dus dezelfde modus geeft op elke pc hetzelfde resultaat; tragere pc’s hebben meer tijd nodig. De op kernen gebaseerde aanbeveling staat rechts.
+555 Tijdslimieten voor exacte solvers. Een hogere limiet kan het resultaat verbeteren (minder vellen om uit te geven),\nmaar kost meer tijd. Het aantal indelingstypen wordt meestal binnen enkele seconden bewezen.
+556 Voorraadonderdelen (vink de onderdelen uit de invoerwerkmap aan):
+557 Selecteer voorraadonderdelen die boven de bestelde oplage mogen worden gedrukt zonder limiet voor de meerdruktolerantie (het teveel gaat naar voorraad). Geldt wanneer “Voorraadonderdelen” op Ja staat.
+558 Zoek naar de minimale N en de minimale meer-/minderdruktolerantie waarmee overtredingen of een indelingstype verdwijnen.
+559 In de invoerwerkmap scheidt “+” in Colors / waterlak 1e doorgang / waterlak 2e doorgang / Lacquer_UF de voorzijde (vóór “+”) van de achterzijde (na “+”).\nInktlimieten, CMYK/Pantone, elke waterlakdoorgang en UV-lak worden voor elke zijde afzonderlijk gecontroleerd.
+560 Ja (standaard): dezelfde invoer en instellingen geven op elke pc hetzelfde resultaat, met een vast aantal CP-SAT-workers en deterministische tijdslimieten. Nee: sneller op pc’s met meerdere kernen, maar resultaten kunnen per run licht verschillen.
+561 Standaard: Nee (v3.6.3). Resultaten hangen alleen af van de invoerwerkmap en de instellingen. Ja: de beste indelingen worden opgeslagen in de cachemap naast de app en gebruikt als uitgangspunt voor de volgende berekening van dezelfde opdracht (ook na het wijzigen van instellingen, als de indeling geldig blijft).
+562 Ja: alle indelingen die door de heuristiek, het exacte model, de cache, runs per enkel onderdeel en paren zijn gevonden, worden in een pool verzameld; een afzonderlijk model selecteert de beste combinatie van indelingstypen en oplagen.
+563 Ja: voegt een blad “Belemmeringen” toe dat laat zien welk onderdeel of welke regel het verwijderen van een indelingstype verhindert.
+564 Van 1 tot 7. Een vel kan niet meer dan 7 inkten bevatten (waterlak heeft een aparte sectie).
+565 Voer altijd percentages in: 15 of 15% betekent 15%; 0,5 betekent 0,5%. Tot 999.999.999% (feitelijk onbeperkt).
+566 Voer altijd een percentage in. 0 verbiedt minderdruk; 100 of meer staat drukken tot 1 exemplaar toe (een onderdeel kan geen oplage van nul hebben).
+567 De tolerantie geldt voor maximaal N onderdelen (het programma kiest welke); alle andere onderdelen worden in exact de bestelde oplage gedrukt.\nZie de bladen “Typereserve”, “Groepsblokkering” en “Typekosten” voor suggesties.
+568 Plaats onderdelen op vellen. De invoerwerkmap wordt niet gewijzigd; resultaten worden in een apart bestand opgeslagen.
+570 Ja: geselecteerde voorraadonderdelen mogen boven de bestelde oplage worden gedrukt zonder limiet voor de meerdruktolerantie; het teveel gaat naar voorraad en telt niet mee voor N.\nNee (standaard): voor alle andere onderdelen geldt de normale tolerantie.
+571 Nee (standaard): de kolom “Posities van foliecliché’s” beperkt het aantal posities dat een onderdeel op een vel mag innemen tot het aantal cliché’s.\nJa schakelt deze limiet uit en maakt de aankoop van extra cliché’s mogelijk; het aantal aan te kopen cliché’s staat in de kolom “Aan te kopen foliecliché’s” op het blad “Overzicht van onderdelen”.\nDeze kolom geldt alleen voor onderdelen met folie (de kolom “Foliekleur” of de oude kolom Foil).
+572 Een alternatief mag tot dit percentage meer vellen gebruiken (inclusief machine-instelling) dan het hoofdresultaat.
+573 In de invoerwerkmap scheidt “+” in Colors, de waterlakkolommen voor de eerste en tweede doorgang en Lacquer_UF de voorzijde (vóór “+”) van de achterzijde (na “+”).\nElke waterlakdoorgang, de inktlimiet, CMYK/Pantone en UV-lak worden voor elke zijde afzonderlijk gecontroleerd.
+574 Ingeschakeld: uw instellingen, tijdslimieten, schaal en thema worden opgeslagen in user_settings.json en hebben de volgende keer voorrang op de standaardwaarden (settings.json).\nUitgeschakeld: de app start telkens met de standaardinstellingen.
+575 Zet alle velden terug naar hun standaardwaarden (settings.json). Bevestiging is vereist.
+576 Verwijdert opgeslagen indelingen uit de cachemap. De volgende berekening begint helemaal opnieuw.
+577 Maakt in de gekozen map een invoerwerkmapsjabloon met voorbeelden van geldige waarden in elke kolom, plus een gids met voorwaarden (.md). Deze bestanden kunnen aan een AI worden gegeven om spreadsheets van managers om te zetten naar het formaat van de calculator.
+578 Opent de map van de app en selecteert het instellingenbestand (user_settings.json of settings.json) zodat u het met een andere gebruiker kunt delen om resultaten te vergelijken.
+579 De kolom “Foliekleur” (of de oude kolom Foil). VEL-niveau: Toegestaan laat onderdelen met en zonder folie een vel delen; Verboden vereist dat het vel alleen onderdelen met folie of alleen onderdelen zonder folie bevat.\nOf onderdelen zonder folie een baan mogen delen, wordt bepaald door “Folie-elementen op één baan”.
+580 Het foliemateriaal komt uit de kolom “Foliekleur” en wordt genormaliseerd met het materiaalwoordenboek (bijvoorbeeld Zilver). Een baan gebruikt altijd één materiaal.
+581 Een baan is een kolom langs de lange zijde van het vel. Verschillende foliekleuren kunnen nooit een baan delen.\n“Eén folie-element per baan” staat alleen hetzelfde element toe.\n“Eén folie-element en onderdelen zonder folie” staat één element en onderdelen zonder folie toe.\n“Verschillende folie-elementen; geen onderdelen zonder folie” staat verschillende elementen toe maar geen onderdelen zonder folie.\n“Verschillende folie-elementen plus onderdelen zonder folie” (standaard) staat alles samen toe.\nAls er te weinig cliché’s zijn om een baan te vullen (eerste en derde modus), koop dan meer cliché’s of sta een gedeeltelijk vel toe.
+582 Staat toe dat onderdelen die alleen CMYK-inkten gebruiken een vel delen met Pantone-onderdelen.
+583 De kolom Lacquer_UF. Twee verschillende UV-lakken kunnen nooit op hetzelfde vel worden gebruikt.
+584 De kolom Embossing. Homogeen: alle onderdelen gebruiken hetzelfde cliché of geen. Eén element zonder reliëf: één cliché mag worden gecombineerd met onderdelen zonder reliëf. Elke combinatie (standaard): verschillende cliché’s en onderdelen zonder reliëf mogen een vel delen.
+585 De kolom Debossing. Homogeen (standaard): alle onderdelen gebruiken dezelfde waarde voor negatief reliëf of geen. De gemengde modus staat één waarde voor negatief reliëf toe samen met onderdelen zonder negatief reliëf.
+586 Normen voor machine-instelling uit de normenwerkmap: een percentage van de oplage van de indeling, op basis van de oplagestap en het aantal kleuren.
+587 De meer-/minderdruktolerantie geldt voor maximaal dit aantal onderdelen in de opdracht. Alle andere onderdelen worden in exact de bestelde oplage gedrukt. De app kiest welke onderdelen de tolerantie krijgen.
+588 Het maximale aantal verschillende indelingstypen (T1, T2, …) waarop hetzelfde onderdeel mag voorkomen. 1 betekent dat elk onderdeel op één indelingstype voorkomt; 0 betekent onbeperkt; de standaardwaarde is 2. Deze beperking geldt voor de heuristiek, het exacte model, varianten en de zelfcontrole (V49).
+589 Alleen voor een RESTVEL: gebruik dit wanneer een onderdeel niet in zijn eentje een vel kan vullen (bijvoorbeeld omdat het maar twee foliecliché’s heeft) en een vol vel een extra indelingstype zou vereisen of de tolerantie zou schenden.\nJa staat één gedeeltelijk indelingstype per groep compatibele onderdelen toe; lege posities worden geminimaliseerd (in het schema weergegeven als “○ lege positie”).\nNee (standaard): compatibele onderdelen vullen de resterende posities volgens de toleratieregels (N onderdelen met tolerantie en “Voorraadonderdelen”).
+590 Het “Gedeeltelijk restvel” geldt alleen voor een overgebleven onderdeel dat niet in zijn eentje een vel kan vullen (zie de tooltip van het veld).
+591 “Maximum aantal indelingstypen per onderdeel” beperkt op hoeveel verschillende indelingstypen hetzelfde onderdeel mag voorkomen (0 betekent onbeperkt).
+592 De berekening stoppen? Het resultaat van deze run wordt niet opgeslagen.
+593 Dit resultaat heeft geen varianten (de berekening is zonder varianten uitgevoerd).
+594 Kies waar het invoersjabloon en de gids met voorwaarden worden opgeslagen
+595 “Voorraadonderdelen” staat op Ja, maar er zijn geen onderdelen geselecteerd (zie het tabblad “Oplage, tolerantie, machine-instelling”).
+596 Mijn instellingen zijn opgeslagen (user_settings.json).
+597 Mijn instellingen onthouden is uit; de volgende keer worden de standaardwaarden gebruikt.
+598 Alle parameters, tijdslimieten en de gegevensstructuur terugzetten naar de standaardwaarden?
+599 Selecteer een bestaande Excel-werkmap (geen tijdelijk ~$…-bestand).
+600 De instellingen zijn toegepast op het tabblad Parameters.\nVoer “Drukplan maken” uit om met deze instellingen een volledig resultaat te genereren.
+601 Regels voor de geselecteerde werkmap en de huidige instellingen
+602 De berekening loopt nog. Annuleren en de toepassing afsluiten?
+603 De huidige instellingen wijken af van de standaardinstellingen (settings.json).\n\nOpslaan in user_settings.json en dat bestand tonen? “Mijn instellingen onthouden” wordt ingeschakeld.\nNee — toon de standaard settings.json (die komt NIET overeen met de huidige instellingen).
+604 \nGeef beide bestanden aan de AI: het sjabloon toont het formaat, de gids legt de regels uit.
+605 settings.json is niet gevonden; de standaardinstellingen zijn toegepast. Sla ze op met de knop “settings.json opslaan”.
+606 settings.json: lege kolomkop voor 
+607 settings.json: twee kolommen hebben dezelfde kop
+608 settings.json: de bladnaam voor onderdelen (sheets → parts) mag niet leeg zijn
+609 deterministische tijdseenheden (≈ seconden op een pc met 8 kernen; langer op een tragere pc)
+610 Beste alternatieven zonder overtredingen (zie het blad “Berekeningsvarianten”):
+611 Gebruik “Alternatief toepassen…” om de instellingen van een alternatief toe te passen.
+612 Er zijn geen alternatieven zonder overtredingen gevonden die beter zijn dan het hoofdresultaat.
+613  solveraanroepen zijn gestopt door de kloktijdlimiet in plaats van de deterministische limiet; dit deel van het resultaat kan op een andere pc afwijken (zie het blad “Tijden per stap”). Stel voor CP-SAT settings.json → solver → det_wall_cap_sec = 0 in; verhoog voor de terugvaloptie PuLP/HiGHS/CBC (zonder CP-SAT) de tijdslimiet van de adviseur.
+614 Een vel bevat {L} banen × {S} posities per baan = {POS}. Een baan is een lijn in de invoerrichting: {SPOS}. Zonder folie is het raster {PLAIN}; met folie is het {FOILG} (een baan loopt langs een kolom aan de bredere zijde van het vel). Het vel wordt met de brede rand voorop ingevoerd en niet gedraaid. Elke positie behoudt gedurende de hele oplage hetzelfde onderdeel. Het schema en de PDF identificeren elke positie en tonen folie, reliëf, waterlak/UV-lak, CMYK-/Pantone-inkten en bewerkingen op de achterzijde. Celranden geven aan welke zijde UV-lak heeft; foliekleuren tonen het werkelijke foliemateriaal (wit betekent geen folie; paars betekent onbekend).
+615 In Colors, beide waterlakkolommen en Lacquer_UF beschrijft de tekst vóór “+” de voorzijde en de tekst erna de achterzijde. De twee waterlakkolommen geven onafhankelijk de eerste en tweede doorgang aan. Folie wordt niet per zijde gesplitst. Inktlimieten, CMYK-/Pantone-compatibiliteit en lakregels worden voor elke zijde afzonderlijk gecontroleerd; regels voor de achterzijde gelden alleen voor onderdelen met achterzijdedruk. Voor de machine-instelling wordt het aantal inkten van de grootste zijde gebruikt. Resultaten en schema’s tonen beide waterlakdoorgangen, UV-lak en inkten per zijde. De schakelaar die bepaalt of onderdelen met achterzijdedruk met onderdelen met alleen voorzijde mogen worden gemengd, staat standaard aan.
+616 Kleuren uit de invoerkolom worden over het vel gecombineerd en afzonderlijk voor voor- en achterzijde gecontroleerd. De puntkomma is het standaardscheidingsteken; komma’s worden met een waarschuwing geaccepteerd. CMYK betekent Cyan, Magenta, Yellow en Black. Elke zijde mag niet meer inkten gebruiken dan de ingestelde inktlimiet en nooit meer dan zeven. Een onderdeel dat alleen al de limiet overschrijdt, kan niet worden geplaatst. Inktnamen worden genormaliseerd op hoofdletters, spaties en veelvoorkomende Cyrillische/Latijnse look-alikes. Een schuine streep, ampersand, “en” of het Oekraïense equivalent tussen namen wordt niet als scheidingsteken beschouwd en geeft een waarschuwing.
+617 Indien toegestaan mag een onderdeel dat alleen CMYK-inkten gebruikt een vel delen met een onderdeel dat Pantone-inkten gebruikt. Indien verboden moeten ze op afzonderlijke vellen worden gedrukt. De limiet voor het aantal inkten geldt altijd.
+618 Waterlak wordt ingevoerd in afzonderlijke kolommen voor de eerste en tweede doorgang; “+” splitst voor- en achterzijde onafhankelijk in elke kolom. Op elke zijde moeten onderdelen dezelfde lak voor de eerste doorgang gebruiken (of die allemaal weglaten). Verschillende benoemde lakken in de kolom van de tweede doorgang kunnen nooit een vel delen. Standaard mogen onderdelen die een tweede doorgang vereisen niet worden gemengd met onderdelen zonder; met de schakelaar wordt dit mengen van aan- en afwezigheid toegestaan als de benoemde lak van de tweede doorgang verder gelijk is. Namen worden genormaliseerd op hoofdletters, extra spaties en veelvoorkomende Cyrillische/Latijnse look-alikes.
+619 Indien toegestaan mogen onderdelen met UV-lak een vel delen met onderdelen zonder UV-lak. Indien verboden moet een vel één gedeeld type UV-lak bevatten of alleen onderdelen zonder lak. Twee verschillende typen UV-lak mogen nooit een vel delen.
+620 Een onderdeel wordt met warmtefolie bedrukt wanneer de kolom Foliekleur (of de oude kolom Foil) is ingevuld. Indien toegestaan mogen onderdelen met en zonder folie een vel delen. Indien verboden moet een vel alleen onderdelen met folie of alleen onderdelen zonder folie bevatten.
+621 Het foliemateriaal wordt gelezen uit Foliekleur en genormaliseerd met het woordenboek van foliematerialen; bijvoorbeeld “Zilver” en “zilverfolie” worden herkend als zilver. Een waarde wordt alleen herkend als de hele cel precies één materiaal uit het woordenboek noemt; extra woorden leiden tot een afzonderlijk, niet-herkend materiaal en een waarschuwing. Oude Foil-waarden worden genormaliseerd op kleurnaam, terwijl onbekende namen afzonderlijk blijven. Positiewoorden hebben geen invloed op de identiteit van het materiaal. Binnen één baan is één foliemateriaal toegestaan. Verschillende banen mogen alleen verschillende materialen gebruiken als deze schakelaar is ingeschakeld; anders is het hele vel beperkt tot één materiaal. Gedeeltelijk lege foliebanen worden alleen ondersteund door de toepasselijke modi voor folie-elementen.
+622 Een baan is een kolom langs de bredere zijde van het vel. Een folie-element is het genormaliseerde materiaal plus de waarde van Foliestempelelementen; een leeg patroon betekent dat het element alleen het materiaal is. In het oude Foil-formaat kunnen verschillende positie-aanduidingen verschillende elementen definiëren. Een baan mag nooit foliematerialen mengen. De vier modi bepalen of een baan één of meerdere folie-elementen mag bevatten en of onderdelen zonder folie hem mogen delen. In de modi die een volle foliebaan vereisen, moeten bij onvoldoende cliché’s extra cliché’s worden gekocht of moet een gedeeltelijk restvel worden ingeschakeld; anders kan het onderdeel niet worden geplaatst. Oude schakelaarwaarden worden omgezet naar de overeenkomstige huidige modi.
+623 Een ingevulde cel Embossing identificeert een reliëfcliché. “Alleen homogeen vel” vereist dat alle onderdelen op een vel hetzelfde reliëfelement hebben of geen. “Eén element zonder reliëf” staat één element toe samen met onderdelen zonder reliëf. “Elke combinatie” staat verschillende elementen en onderdelen zonder reliëf toe. Oudere EmbossNoneMix-instellingen worden met een melding omgezet naar de equivalente huidige modus.
+624 De kolom Debossing identificeert de bewerking voor negatief reliëf. In de standaard homogene modus bevat een vel één gedeelde waarde voor negatief reliëf of alleen onderdelen zonder. De gemengde modus staat één waarde voor negatief reliëf toe samen met onderdelen zonder. Verschillende waarden voor negatief reliëf mogen nooit een vel delen.
+625 Posities van foliecliché’s is het maximale aantal posities van dit onderdeel op één veltype. Waarden zoals “10+10” worden opgeteld; breuken worden naar beneden afgerond. Leeg of nul na afronding betekent onbeperkt, met een melding voor een positieve breuk die op nul afrondt. De limiet wordt genegeerd voor onderdelen zonder folie.
+626 Als de aankoop van extra foliecliché’s is uitgeschakeld (standaard), beperkt de invoer Posities van foliecliché’s hoeveel posities van een onderdeel op één veltype mogen voorkomen. Als die is ingeschakeld, wordt die limiet opgeheven; het overzicht van onderdelen toont het maximale aantal posities en de aan te kopen extra cliché’s. De invoerlimiet geldt alleen voor onderdelen met een waarde voor Foliekleur (of oude Foil).
+627 Standaard moet elke vel-positie een onderdeel bevatten. Als een limiet voor foliecliché’s posities leeg laat, mogen compatibele onderdelen die vullen volgens de regels voor tolerantie en voorraad. Als gedeeltelijke restvellen zijn toegestaan, kan het exacte CP-SAT-model posities leeg laten op maximaal één veltype per compatibiliteitsgroep, en alleen als dat nodig is om het aantal typen te verminderen of toleratieoverschrijdingen te voorkomen; lege posities worden geminimaliseerd. De heuristiek gebruikt gedeeltelijke vellen alleen als een onderdeel anders niet kan worden geplaatst. Lege posities worden in schema’s gemarkeerd en geteld in het rapport over veltypen. De reserve-solvers PuLP/HiGHS/CBC bouwen geen gedeeltelijke vellen.
+628 Als de voorraadmodus is ingeschakeld, mogen geselecteerde onderdelen boven hun bestelde oplage worden gedrukt zonder bovengrens voor de tolerantie; het teveel is voorraad en verbruikt de gedeelde ruimte voor onderdelen binnen tolerantie niet. Minderproductie telt wel mee voor die ruimte. Voorraadonderdelen kunnen helpen een vel te vullen wanneer een ander onderdeel dat niet alleen kan. Geselecteerde namen die in de invoer ontbreken, worden met een melding genegeerd.
+629 Het aantal foliebanen mag niet meer zijn dan de {L} banen van de indeling of de limiet van {MF} foliestations van de machine. De effectieve limiet voor deze run is {FF}. Gebruikers kunnen deze machineconstante niet wijzigen. Schema’s, legenda’s en PDF’s ondersteunen elk ingesteld aantal banen.
+630 Meer- en minderdruktoleranties zijn altijd percentages. Een onderdeel mag alleen buiten de tolerantie vallen als het een van de maximaal N onderdelen is die tolerantie mogen gebruiken; alle andere onderdelen moeten exact overeenkomen met de bestelde oplage. De solver kiest welke onderdelen de ruimte gebruiken. De tolerantie wordt gecontroleerd op netto vellen, geen onderdeel mag nul opleveren en overtredingen worden met hun oorzaak gemeld. Het overzicht van onderdelen markeert exacte oplagen als OK en onderdelen die tolerantie gebruiken afzonderlijk.
+631 Het programma kiest automatisch de drukoplage voor elk veltype. De oplage van een type mag niet lager zijn dan het ingestelde minimale aantal netto vellen.
+632 Een onderdeel mag op niet meer dan N verschillende veltypen voorkomen. N = 1 houdt de hele oplage op één indeling; N = 0 betekent onbeperkt en de standaardwaarde is 2. Deze limiet geldt tijdens de hele planning, het exacte oplossen, de kostenanalyse, het advies en de berekeningsvarianten. Het overzicht van onderdelen toont het werkelijke aantal en de namen van de typen; de onafhankelijke zelfcontrole controleert de limiet. Een lagere limiet kan het aantal typen, de meerdruk of de toleratieoverschrijdingen vergroten.
+633 De machine-instelling wordt berekend als percentage van de netto vellen van een veltype met templates/makeready_norms.xlsx. Het toepasselijke bereik wordt gekozen op basis van de velhoeveelheid; de machinegroep is het kleinste ondersteunde aantal inkten dat minstens gelijk is aan dat van het vel, en de hoogste actieve norm in die groep wordt gebruikt. Ontbrekende machinenormen geven een waarschuwing. Het exacte CP-SAT-model minimaliseert netto vellen samen met de machine-instelling, maar de geleverde Excel, schema’s en PDF rapporteren alleen netto vellen.
+634 Dezelfde prioriteitsvolgorde wordt gebruikt door het exacte model, de indelingspool, de verfijning en het eindplan: schend nooit harde compatibiliteits- of machineregels; minimaliseer eerst onderdelen buiten tolerantie en de grootte van elke afwijking; minimaliseer dan onderdelen die de gedeelde ruimte N overschrijden; minimaliseer dan veltypen; met gedeeltelijke vellen ingeschakeld, minimaliseer lege posities; minimaliseer dan het aantal onderdelen dat tolerantie gebruikt, het totaal aan netto vellen plus machine-instelling en ten slotte de spreiding van de drukoplagen. N wordt gedeeld over de hele opdracht, dus de solver beoordeelt combinaties over compatibiliteitsgroepen heen in plaats van de ruimte in verwerkingsvolgorde te verbruiken. Eerst draait de heuristiek, daarna worden compatibele onderdelen groep voor groep opgelost. Solvers worden in deze volgorde geprobeerd: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, daarna de heuristiek. CP-SAT ondersteunt willekeurige velhoeveelheden en kan een globaal minimum bewijzen; reserve-solvers gebruiken kandidaathoeveelheden. Als een tijdslimiet verhindert het minimum te bewijzen, test de exacte solver ook of één type minder haalbaar is. Het resultaat wordt alleen geaccepteerd als het de heuristiek verbetert; daarna worden dubbele indelingen en oplagen verfijnd en wordt de uitvoer onafhankelijk gecontroleerd.
+635 Tijdslimieten voor solvers worden ingesteld in de app of in settings.json. Afzonderlijke limieten gelden voor de hoofdoplossing per compatibiliteitsgroep, de adviseur per suggestie, berekeningsvarianten per groep, verfijning van het aantal vellen en de analyse van typekosten per kandidaataantal typen. Hogere limieten kunnen het resultaat verbeteren maar kosten meer tijd; een in tijd beperkte zoektocht naar velhoeveelheden kan de volledige ruimte gebruiken. Ongeldige waarden of waarden buiten het bereik stoppen de verwerking met een verklarende fout.
+636 Het rapport Typereserve toont per compatibiliteitsgroep de onderdelen, oplagen, het aantal typen van de heuristiek en het eindresultaat, de gegarandeerde ondergrens, het bewezen minimum, de reserve en de suggesties van de adviseur. Suggesties testen de kleinste individuele toleratieconcessies of schakelaarwijzigingen die een type kunnen verwijderen en worden daarna gecontroleerd in Berekeningsvarianten. CP-SAT gebruikt een deterministische tijdslimiet indien beschikbaar; resultaten maken onderscheid tussen gevonden, bewezen onmogelijk en niet vastgesteld binnen de limiet. Doel, ondergrens en kloof van fase B worden gerapporteerd indien beschikbaar.
+637 Het rapport Groepsblokkering legt uit welke regel voorkomt dat elk paar compatibiliteitsgroepen een vel deelt — bijvoorbeeld inktlimieten, CMYK/Pantone, lak, folie of reliëf — en of een schakelaar het conflict kan opheffen.
+638 De analyse van typekosten test totale aantallen typen van de gegarandeerde ondergrens tot twee boven het resultaat. Voor elke kandidaat rapporteert ze de netto vellen van het beste plan, met machine-instelling in de doelfunctie, en de meerdruk. De Pareto-vlag identificeert rijen die niet tegelijkertijd op aantal typen, vellen en meerdruk worden gedomineerd. De status maakt onderscheid tussen een bewezen minimum en het beste resultaat binnen de tijdslimiet.
+639 Haalbare indelingen die door de heuristiek, de exacte solver, de cache of de generatie zijn gevonden, worden in een pool verzameld. Een afzonderlijk CP-SAT-model selecteert een combinatie van indelingen uit de pool en drukoplagen volgens dezelfde regels voor tolerantie, gedeelde N, typen per onderdeel en machine-instelling. Het poolresultaat wordt alleen geaccepteerd als het het huidige plan verbetert; de omvang ervan staat in het rapport Typereserve.
+640 De gegarandeerde ondergrens voor een compatibiliteitsgroep is het maximum van de grootste deelverzameling van onderling onverenigbare onderdelen, het minimale aantal typen dat nodig is om alle onderdelen te plaatsen en het minimale aantal typen dat de limieten voor foliebanen vereisen. Het rapport Typereserve legt uit welke beperking de ondergrens bepaalt. Het exacte model probeert vervolgens te bewijzen dat minder typen onmogelijk zijn.
+641 Met de reproduceerbare modus ingeschakeld geven dezelfde invoer, instellingen en solverversies op alle computers hetzelfde resultaat; een tragere computer kan er langer over doen. Een optionele realtime-veiligheidslimiet kan een run stoppen en wordt vastgelegd in Tijden per stap. De oplossingscache kan geldige indelingen van eerdere runs hergebruiken; schakel haar daarom op beide computers uit bij het vergelijken van resultaten. Uitvoerbestanden worden pas gepubliceerd na de zelfcontrole; het annuleren van een run verwijdert alleen de bestanden van die run.
+642 Na het exacte oplossen en de selectie uit de pool zet de lokale verfijning de meeste indelingen vast en lost ze onderdelen opnieuw op voor geselecteerde groepen van twee of drie indelingen. Een wijziging wordt alleen geaccepteerd als de volledige doelfunctie verbetert, en dit herhaalt zich tot de verfijningslimiet is bereikt. Verfijning kan een plan verbeteren maar bewijst het minimale aantal typen niet. Voortgang en winst worden getoond in het rapport Typereserve.
+643 De modi Licht, Gemiddeld en Zwaar bepalen de tijdslimieten van de solver, CP-SAT-workers, verfijningsinspanning, alternatieven en tests met schakelaarparen; de modus Handmatig laat deze instellingen aan de gebruiker. De gekozen modus is onafhankelijk van het aantal kernen van de computer. In reproduceerbare modus levert dezelfde modus hetzelfde resultaat, hoewel een tragere computer er langer over kan doen. Een moduspaanbeveling is beschikbaar in de instellingen Solver en tijd.
+644 De app schakelt instellingen uit of waarschuwt ervoor als ze botsen met andere keuzes. Bijvoorbeeld: het verbieden van het mengen van folie en gewone onderdelen maakt modi die gewone onderdelen op een foliebaan vereisen niet beschikbaar. Een limiet van nul voor onderdelen met tolerantie schakelt de toleratievelden uit; nul meer- en minderdruktolerantie schakelt de N-limiet uit; het opvragen van geen alternatieven schakelt hun velmarge uit. Oude conflicterende instellingen worden met een melding gecorrigeerd.
+645 Voor de grootste in aanmerking komende groepen kan de solver extra plannen vinden met hetzelfde aantal typen, zonder overtredingen en met totale vellen (inclusief machine-instelling) binnen het ingestelde percentage van het hoofdplan. Elk alternatief verschilt in minstens één paar onderdelen dat een vel deelt. Alternatieven ondergaan dezelfde onafhankelijke haalbaarheidscontroles als het hoofdplan.
+646 Voor groepen boven hun ondergrens test de adviseur elk onderdeel door de bovengrens van de tolerantie te verwijderen en door het onderdeel te verwijderen, met korte exacte oplossingen. Hij rapporteert of dit een vermindering met één type bewijsbaar mogelijk maakt, bewijst dat het onmogelijk is, of geen van beide binnen de tijdslimiet kan vaststellen. CP-SAT kan een kernverzameling van onderdelen identificeren die verantwoordelijk is voor de onhaalbaarheid en overbodige controles vermijden. Een afzonderlijk rapport toont regelwijzigingen die een type kunnen verwijderen; onbewezen resultaten worden nooit als onmogelijk gepresenteerd.
+647 De optionele kolommen PartTolPlusPct en PartTolMinusPct stellen de meer- en minderdruktoleranties van een afzonderlijk onderdeel in als percentages (bijvoorbeeld 15 betekent 15%). Lege cellen gebruiken de globale tolerantie. De gedeelde limiet voor het aantal onderdelen met tolerantie geldt ook voor deze onderdelen.
+648 Elke run registreert de verstreken tijd en CPU-tijd voor het lezen van de invoer, de heuristiek, het exacte oplossen, de adviseur, de typekostenanalyse, alternatieven, de analyse van belemmeringen, varianten, Excel, PDF en zelfcontrole. Het rapport bevat solveraanroepen, bereikte tijdslimieten, bewezen optima, deterministische tijd en de bij benadering machinespecifieke kosten ervan. Tijden hebben geen invloed op de planning. Gelijkwaardige reproduceerbare scenario’s worden één keer berekend en hergebruikt.
+649 Na de planning valideert de app de werkmap, de schema’s en de PDF onafhankelijk. De controles betreffen toleranties en gedeelde N, oplagen en machine-instelling, inkten en lakken per zijde, folie en reliëf, velcapaciteiten, groepen, reserves, dubbele indelingen, integriteit van het invoerbestand, varianten en adviseurresultaten, limieten voor typen per onderdeel en consistentie van de rapporten. Resultaten verschijnen op het blad Zelfcontrole; elke mislukte controle markeert de totale status als fout.
+650 Berekeningsvarianten vergelijken het hoofdplan met standaardinstellingen, een plan met alleen heuristiek, individuele parameterwijzigingen, schakelaarcombinaties, toleratie-instellingen, minimale velhoeveelheden en geselecteerde combinaties. Instellingen die de opdracht niet kunnen beïnvloeden, worden zonder herberekening gemeld. Binaire zoekopdrachten kunnen de kleinste N of tolerantie vinden die overtredingen of één type verwijdert. Het rapport toont wijzigingen, verschillen in netto vellen, of het minimum bewezen is, aanbevelingen en Pareto-kwaliteit; het diagram zet typen uit tegen netto vellen. Scenario’s kunnen parallel draaien en een geselecteerde variant kan in de app worden toegepast.
+651 Namen van onderdelen moeten uniek zijn; dubbele namen zijn een invoerfout en moeten worden samengevoegd. Oplagen moeten gehele getallen groter dan of gelijk aan nul zijn; rijen met oplage nul worden overgeslagen. Lege cellen en een streepje betekenen geen waarde. Negatieve oplagen, toleranties en minimale aantallen vellen zijn niet toegestaan. Spaties in getallen zoals “10 000” worden genegeerd. Formules worden niet opnieuw berekend, codes behouden voorloopnullen en de invoerwerkmap wordt nooit gewijzigd; resultaten worden naar een nieuw bestand geschreven.
+652 Alle planningsinstellingen worden in de app ingesteld en opgeslagen in settings.json. Een blad Parameters in de invoerwerkmap is niet nodig en wordt met een melding genegeerd. De naam van het invoerblad, de koprij en de kolomnamen worden ingesteld in settings.json. Als de werkmap geen blad Onderdelen heeft en slechts één blad bevat, wordt dat blad gebruikt. Gebruik de opdracht voor het invoersjabloon voor een werkmap met ondersteunde waarden en uitleg.
+653 ja
+654 Tekst (numerieke cellen worden ook als tekst gelezen). Moet uniek zijn; hoofdlettergevoelig en extra spaties worden samengevoegd.
+655 Een lege naam in een niet-lege rij of een dubbele naam is een FOUT; voeg rijen voor hetzelfde onderdeel samen.
+656 Geheel getal >= 0: een numerieke cel, tekst zoals “10 000”, of “5000,0” met een gebroken deel van nul. Nul slaat de rij over.
+657 Leeg, niet-numerieke tekst, een gebroken oplage, een negatieve waarde of een formule zonder gecachete waarde is een FOUT.
+658 ja (mag leeg zijn)
+659 Scheid inkten met puntkomma’s; komma’s worden met een waarschuwing geaccepteerd. CMYK betekent Cyan, Magenta, Yellow en Black. Gebruik “+” om voor- en achterzijde te scheiden. Elke zijde is beperkt tot het ingestelde maximum (nooit hoger dan 7).
+660 Het overschrijden van de inktlimiet is een FOUT. Komma’s in plaats van puntkomma’s en extra plustekens worden met een waarschuwing geaccepteerd.
+661 Waterlak in de eerste doorgang. Gebruik “+” om voor- en achterzijde te scheiden.
+662 Een waarde zonder lakkernwoord ({keywords}) geeft een waarschuwing omdat het een notitie kan zijn.
+663 Waterlak in de tweede doorgang. Gebruik “+” om voor- en achterzijde te scheiden. De twee doorgangen zijn onafhankelijk.
+664 Naam van de UV-lak; gebruik “+” om voor- en achterzijde te scheiden.
+665 Dezelfde controle op lakkernwoorden als bij waterlak; geaccepteerde kernwoorden zijn onder meer {keywords}.
+666 nee (leeg betekent geen folie)
+667 Voer alleen het foliemateriaal in, bijvoorbeeld Zilver of Goud. Het materiaal wordt genormaliseerd met het woordenboek in sectie 5.
+668 Onbekende kleuren of extra woorden worden met een waarschuwing als afzonderlijk materiaal geaccepteerd.
+669 nee
+670 Foliecliché-patroon of -element, bijvoorbeeld “__/__” of “Blad”. Het cliché is het materiaal plus het patroon; een leeg patroon betekent alleen het materiaal.
+671 Een element zonder foliekleur is een FOUT. Notities of datums in het element geven een waarschuwing.
+672 Oud formaat dat vóór versie 3.7.0 werd gebruikt, met materiaal en element in één waarde (bijvoorbeeld “Zilver __/__”). Wordt nog geaccepteerd, maar niet gebruikt in dit sjabloon.
+673 Dit samen met de nieuwe kolommen voor foliekleur of -element in dezelfde rij invullen is een FOUT.
+674 Naam van het reliëfcliché. Leeg betekent geen reliëf.
+676 Bewerking of cliché-naam voor negatief reliëf. Leeg betekent geen.
+677 Maximaal aantal posities van dit onderdeel op één vel. Geheel getal, decimaal naar beneden afgerond of een som zoals “10+10”. Leeg of nul betekent onbeperkt; geldt alleen voor onderdelen met folie.
+678 Ongeldige tekst of een negatieve waarde is een FOUT. Een waarde voor een onderdeel zonder folie wordt genegeerd met een informatief bericht.
+679 Tekst; voorloopnullen blijven behouden (bijvoorbeeld “00123456”). Een numerieke cel wordt als zijn cijfers gelezen; zie sectie 8 voor kanttekeningen bij getalnotaties.
+680 Tekst of getal. Wordt in het resultaat naast het onderdeel getoond.
+681 Meerdruktolerantie voor dit onderdeel, in procenten. Leeg gebruikt de globale tolerantie van de toepassing.
+682 Negatieve waarden, niet-numerieke tekst of waarden boven 999.999.999 zijn een FOUT.
+683 Minderdruktolerantie voor dit onderdeel, in procenten. Leeg gebruikt de globale tolerantie van de toepassing.
+684 Hetzelfde als de meerdruktolerantie.
+685 Interne sleutel
+686 Kop in de werkmap
+687 Verplicht
+688 Excel-rij
+689 Wat dit voorbeeld laat zien
+690 Bericht van de calculator
+691 Gelezen oplage
+692 Inkten voorzijde
+693 Inkten achterzijde
+694 Waterlak voorzijde
+695 Waterlak achterzijde
+696 Waterlak 1e doorgang, voorzijde
+697 Waterlak 1e doorgang, achterzijde
+698 Waterlak 2e doorgang, voorzijde
+699 Waterlak 2e doorgang, achterzijde
+700 UV-lak achterzijde
+701 Foliekleur (zoals ingevoerd)
+702 Foliekleur (genormaliseerd)
+703 Warmtefolie-stempelelementen
+704 Foliecliché (kleur + patroon)
+705 Max. posities (cliché’s)
+706 Kolom
+707 Wat in te voeren
+708 Wat er gebeurt als het ongeldig is
+709 Kleur
+710 Trefwoorden (woordbegin; UK / EN)
+711 Invoer in de cel
+712 Hoe de calculator het leest
+713 Juiste notatie
+714 Invoersjabloon van Print Plan Solver 
+715  — gids voor formaat en verwerking
+716 1. Opdracht voor de AI-converter
+717 2. Hoe dit sjabloon is opgebouwd
+718 3. Vereisten voor de werkmap
+719 4. Regels voor gegevensinvoer
+720 4.1. Algemeen
+721 4.2. Kolomoverzicht
+722 4.3. Hoe elke kolom het plan beïnvloedt
+723 5. Woordenboek van foliekleuren (normalisatie voor “
+724 6. Geweigerde invoer (fouten)
+725 7. Geaccepteerd met waarschuwingen (corrigeer indien mogelijk aan de bron)
+726 8. Dubbelzinnige invoer: geaccepteerd, maar niet zoals bedoeld geïnterpreteerd
+727 9. Berichten van de calculator voor dit sjabloon
+728 10. Werkwijze voor AI-conversie
+729 Minimale rij
+730 Oplage als geheel getal
+731 Oplage als tekst met duizendtalscheidingsteken
+732 Oplage met een niet-afbrekende spatie
+733 Oplage als tekst zonder scheidingstekens
+734 Oplage met een decimaal deel van nul
+735 Kleine oplage
+736 Zeer grote oplage
+737 Oplage nul
+738 CMYK-afkorting
+739 CMYK voluit
+740 Eén inkt
+741 CMYK plus één Pantone
+742 Volledige Pantone-namen
+743 Zeven inkten op de voorzijde
+744 Alleen Pantone, geen CMYK
+745 Gemengde hoofdletters en extra spaties
+746 Dezelfde Pantone met Latijnse C
+747 Inkten gescheiden door komma’s
+748 Pantone als getal ingevoerd
+749 Geen inkten, alleen lak
+750 CMYK op voor- en achterzijde
+751 Achterzijde met Pantone
+752 Achterzijde alleen zwart
+753 Alleen achterzijde
+754 Zeven inkten op de achterzijde
+755 Extra plusteken
+756 Matte waterlak
+757 Glanzende waterlak
+758 Laknaam zonder “water”
+759 Waterlak in beide doorgangen
+760 Waterlak op voor- en achterzijde
+761 Waterlak alleen op de achterzijde
+762 Waterlak 2e doorgang alleen op de achterzijde
+763 Dezelfde lak met andere spelling
+764 UV-lak: glanzend
+765 UV-lak: mat
+766 UV-lak ingevoerd in het Oekraïens
+767 UV-lak op voor- en achterzijde
+768 UV-lak alleen op de achterzijde
+769 UV-lak met een eigen naam
+770 Water- en UV-lak samen
+771 Alleen reliëf
+772 Alleen negatief reliëf
+773 Reliëf en negatief reliëf samen
+774 Reliëf met andere spelling
+775 Limiet voor foliecliché’s zonder folie
+776 Code als tekst met voorloopnullen
+777 Alfanumerieke code
+778 Code als getal zonder opmaak
+779 Code en Nieuw artikel leeg
+780 Tolerantie als getallen
+781 Tolerantie als tekst met procenttekens
+782 Tolerantie met decimale komma
+783 Nultolerantie
+784 Alleen meerdruktolerantie
+785 Zeer grote meerdruktolerantie
+786 Alle kolommen: voorzijde, achterzijde, lakken, zilverfolie
+787 Goudfolie, Pantone en aparte lakdoorgang
+788 Groene folie, zeven inkten, UV-lak alleen op de achterzijde
+789 Alleen achterzijde, met lak en negatief reliëf
+790 Holografische folie en reliëf, geen Pantone
+791 Voorraadonderdeel: grote oplage, geen tolerantie
+792 Voor dit resultaat zijn geen alternatieven beschikbaar (de berekening is zonder alternatieven uitgevoerd).
+793 Aanbevolen
+794 Geaccepteerd; informatief bericht
+795 Geaccepteerd met waarschuwing
+796 Rij overgeslagen
+801 Reliëf CCR
+802 Reliëf A
+803 Reliëf B-handtekening
+804 Reliëf
+805 Matte lak
+806 Waterlak mat
+807 Waterlak glans
+808 UV glans
+809 Blad
+810 Bloem
+811 Logo
+812 Onderste blad
+813 Bovenste blad

@@ -1,0 +1,723 @@
+263 Kalkylator för tryckplanering\nVersion 3.8.0
+276 Aktuellt resultat
+277 Huvudresultat
+278 Varianter: parallella processer (0 = automatiskt)
+279 Varianter: högsta antal omkopplarpar
+280 Alternativa upplägg per grupp
+281 Alternativ: högsta antal extra ark, %
+282 Beräkningsvarianter: tidsgräns per grupp, s
+283 ”Vad hindrar detta?”: tidsgräns per kontroll, s
+284 Upplägg i poolen och huvudurvalsmodell
+285 Analys ”Vad hindrar detta?”
+286 Processorkärnor: 
+288 Från 1 till 7
+289 Ange tidsvärden i sekunder
+290 Till exempel
+297 Inte tillgängligt
+298 En bana är en kolumn
+305 Filen hittades inte: 
+313 Spara settings.json
+315 Kalkylatorn tolkade
+322 Tillämpa alternativets inställningar
+323 Fil: 
+327 Två filer har skapats:\n
+328 \nMapp: 
+332 är inte möjligt med de aktuella inställningarna — 
+333 valt: 
+335 upp till ~
+336  per detaljgrupp + förfining 
+337 ; varianter — upp till ~
+338  per grupp i varje scenario
+339 Uppläggtyper: 
+340  (nedre gräns 
+341 ; minimum bevisat: 
+342 ) · nettoark: 
+343  · överträdelser: 
+344  upplägg, 
+348  s (
+350  · CP-SAT-anrop: 
+351 , tidsgränsen nåddes: 
+353 Inga problem hittades
+354 Hittades inte
+358 OFULLSTÄNDIGT
+367 Arkupplägg: detaljernas positioner är oförändrade under hela upplagan. # = detaljnummer (se förklaringen till höger).
+368 Fol.: — varmfolieprägling (fyllning — foliens färg, anges i varje arks rubrik och i förklaringen; vit — ingen folie, violett — färgen känns inte igen). Präg.: — prägling (kliché). VL 1: / VL 2: — vattenbaserade lacker för första / andra passet på framsidan. UV: — UV-lack på framsidan. Blå kant: heldragen tjock — UV på framsidan, streckad — UV endast på baksidan, dubbel — UV på båda sidor. CMYK: — detaljens processfärger (en bokstav som saknas — färgen finns inte). P: — Pantone. Baksida: — färger på baksidan; Baksida VL 1: / Baksida VL 2: / Baksida UV: — lacker på baksidan. Lacker på båda sidor visas också i arkets rubrik.
+369 Programversion
+370 Antal uppläggtyper
+371 Beräkningsmetod
+372 Tillgängliga lösare
+373 Otillgängliga lösare
+374 Processorkärnor
+375 Reproducerbart resultat (deterministiskt läge)
+376 CP-SAT-arbetare
+377 Grupper som startats från cachen
+378 Lösarversioner
+379 Jämförelse mellan datorer
+380 Upplägg i poolen (alla grupper)
+381 Kompatibla detaljgrupper
+382 Garanterad nedre gräns för uppläggtyper
+383 Avstånd till nedre gränsen, upplägg
+384 Globalt minsta antal upplägg bevisat
+385 Antal upplägg enligt heuristiken
+386 Antal överträdelser
+387 Detaljer med tryckt antal som skiljer sig från beställningen (inom toleransen)
+388 Högsta antal detaljer som får avvika (N)
+389 Högsta antal upplägg för en detalj (faktiskt)
+390 Detaljer med överskott som skickas till lager
+391 Överskott till lager, st
+392 Delvisa upplägg (tomma positioner)
+393 Totalt antal tomma positioner
+394 Foliekliché att köpa, totalt
+395 Totalt överskott, st
+396 Totalt underskott, st
+397 Omfördelning av upplagor efter sammanslagning
+398 Bearbetade detaljer
+399 Kontrollsumma för indataarbetsboken (SHA-256)
+400 Beräkningstid, s
+401 Orientering
+402 Kod:positioner
+403 Nytt artikelnummer:positioner
+404 Antal färger
+406 Lacker
+407 Vattenbaserad lack, 1:a passet: detaljer
+408 Vattenbaserad lack, 2:a passet: detaljer
+409 UV-lack: positioner
+410 UV-lack: typer
+411 UV-lack: detaljer
+412 Folie: positioner
+413 Folie: material
+414 Folie: typer
+415 Folie: detaljer
+416 Foliebanor
+417 Prägling: positioner
+418 Prägling: typer
+419 Prägling: detaljer
+420 Baksida: positioner
+421 Baksida: detaljer
+422 Fördjupad prägling: positioner
+423 Fördjupad prägling: detaljer
+425 Minimum inom tolerans, st
+426 Maximum inom tolerans, st
+427 Skillnad, st
+428 Skillnad, %
+429 Detaljens tolerans, %
+430 Upplägg som innehåller detaljen
+431 På upplägg
+432 Foliekliché (indata)
+433 Högsta antal positioner på ett upplägg
+434 Kliché att köpa
+435 Grupp
+436 Upplaga, st
+437 Detaljer (nr)
+438 Upplägg (heuristik)
+439 Upplägg (resultat)
+440 Nedre gräns (garanterad)
+441 Gruppens minimum (exakt modell)
+442 Bevisat minimum
+443 Reserv över nedre gränsen, upplägg
+444 Förklaring av nedre gränsen
+445 Upplägg i poolen
+446 Beräkningsstatus
+447 Vad som kan ta bort ett upplägg (rådgivare)
+448 CP-SAT fas B: mål
+449 CP-SAT fas B: nedre gräns
+450 CP-SAT fas B: gap
+451 Grupp A
+452 Grupp B
+453 Detaljer A
+454 Detaljer B
+455 Detaljpar
+456 Blockerande faktor (par: regel)
+457 Inställningar som kan ta bort blockeringen
+458 Slutsats
+459 Överskott, st
+460 Skillnad mot huvudresultatet, ark
+461 Ark per borttaget upplägg
+462 Upplägg per grupp
+463 Pareto (bland de funna)
+464 Status (v3.3.0)
+465 Alternativ
+466 Jämfört med huvudresultatet
+467 Upplägg i gruppen
+468 Detalj / regel
+469 Ingen gräns för överskottstolerans (lager)
+470 Utan den här detaljen
+471 Orsak / föreslagen ändring
+472 Mått
+473 Värde
+474 Regel
+476 Beskrivning
+477 Körningsparametrar (interna nycklar)
+478 Steg
+479 Start, s
+480 Varaktighet, s
+481 Processortid, s
+482 Processor / varaktighet
+483 CP-SAT-anrop
+484 PuLP-anrop (HiGHS / CBC)
+485 Tidsgränsen nåddes
+486 Optimum bevisat
+487 CP-SAT: deterministisk tid
+488 CP-SAT: verklig tid, s
+489 Sekunder per enhet deterministisk tid
+490 Säkerhetsgränsen för verklig tid utlöstes
+491 Antal
+492 Anmärkning
+493 Ändrat
+495 Skillnad mot huvudresultatet
+496 Vad som ändrats
+497 Uppläggtyper ↔ nettoark (grönt = bäst, Pareto)
+498 Bäst (Pareto)
+499 Övriga
+500 Uppläggtyper ↔ nettoark
+501 Bladet ”Hinder”
+502 Lager
+503 Inom tolerans
+504 Underskott utanför toleransen
+505 Överskott utanför toleransen
+506 Inte placerad (se ”Problem”)
+507 obegränsat
+508 Inga normer för maskininställning för 
+509  färger; gruppen med 
+511  (enskilt)
+512  · lager: obegränsat överskott
+515  · DELVIS: tomma positioner 
+516 , matning längs kolumner ↓
+517 , matning längs rader →
+518 positionerna är fasta under hela upplagan
+519 Regel:
+836  (olika element och detaljer utan folie tillåtna)
+837  (olika element, inga detaljer utan folie)
+838  och ett folieelement (detaljer utan folie tillåtna)
+839  och ett folieelement utan detaljer utan folie
+841 1 Inläsning av indata och normer
+842 10 Excel-resultat
+843 11 Schema-PDF
+844 12 Självkontroll V01–V54
+845 2 Heuristik
+846 3 Exakt modell per grupp
+847 4 Rådgivare ”vad som tar bort ett upplägg”
+848 5 Gruppblockering
+849 6 Kostnad för upplägg
+850 7 Alternativa upplägg
+851 8 Vad som hindrar förbättring
+852 9 Beräkningsvarianter
+853 CMYK och Pantone
+854 CP-SAT: minsta antal upplägg, därefter ark
+855 Fördjupad prägling och ingen
+856 OR-Tools CP-SAT: minimum bevisat globalt
+857 Schema-PDF finns, sidor = upplägg
+858 ”Alternativa upplägg” (full kontroll v3.3.0): varje upplägg fullständigt; färger, lacker, CMYK/Pantone, prägling, fördjupad prägling, kompatibilitet, klichéer, foliebanor; uppläggsgräns per detalj; alla detaljer i gruppen täckta; tolerans och gemensamt N; ark inkl. maskininställning högst +% av huvudresultatet
+859 ”Kliché att köpa” = största antal positioner på ett upplägg − indataklichéer; utan inköp — 0
+860 ”Klichépositioner för folie”: detaljens positioner på ett upplägg överstiger inte detta
+861 ”Typreserv” finns
+862 ”Typreserv”: summan av upplägg = resultatet; gräns ≤ upplägg; summan av gränserna = ”Kontroll”; grupper = oberoende antal
+863 ”Arktyper”: Kod och Nytt artikelnummer — samma detaljer, ordning och positioner som i ”Detaljer på arket”; var och en på en ny rad
+864 ”Arktyper”: båda passen med vattenbaserad lack / UV-lack / Folie / Prägling — positioner på arket; ”Lacker” — per sida; ”…: detaljer” — ”#Nr:positioner” för varje detalj
+865 ”Kostnad för upplägg”: ”Pareto = ja” endast för icke-dominerade rader; raden för huvudresultatet = resultatet
+866 Detaljspecifika toleranser: ”Detaljens tolerans, %” = indatavärdena
+867 Info
+868 Information — ingen åtgärd behövs
+869 Information — versaler/gemener, extra mellanslag och kyrilliska/latinska lookalikes gör inte en lack eller folie annorlunda
+870 Information: 0 eller tomt = antalet positioner för detaljen på ett ark är obegränsat
+871 Information: beräknat som i 3.6.7. Kolumnerna ”Folies färg” och ”Element för varmfolieprägling” rekommenderas (konvertering: tools/convert_foil_columns.py)
+872 Information; ange en upplaga om detaljen behövs
+873 Inga andra upplägg hittades
+876 Utan normer för maskininställning
+877 Utan den exakta modellen (endast heuristik)
+878 Vattenbaserad lack, 1:a passet (baksida)
+879 Vattenbaserad lack i 2:a passet och ingen
+880 Vattenbaserad lack, 2:a passet (baksida)
+881 Varianter: ”Skillnad i nettoark” = netto − huvudresultatets netto; ”bäst (Pareto)” = icke-dominerad; slutsats utifrån nettoark
+882 Varianter: ”standardinställningar” beräknas med samma metod som huvudresultatet
+883 Varianter: standardradens metod
+884 Varianter: första raden = huvudresultatet
+885 Varianter: skillnad i nettoark, Pareto, slutsats
+886 Inga varianter utan överträdelser som är bättre än huvudresultatet hittades.
+888 Indataarbetsboken oförändrad (SHA-256 före = efter)
+889 Skillnaden och skillnaden i % har beräknats korrekt
+890 En detalj på valfritt antal upplägg
+891 En detalj som placerats på ett ark har inget meddelande om att den inte kan placeras; ett folieelement vars klichéer inte fyller en bana placeras bara med inköp av klichéer eller ett delvis ark (banan innehåller endast det och tomma positioner)
+892 Lagerdetaljer: endast de valda detaljerna har ingen överskottsgräns; överskottet räknas inte mot N; status ”Lager”
+893 Detaljer med fram- och baksida tillsammans med detaljer med endast framsida
+894 Detaljer med och utan baksida — enligt omkopplaren
+895 Detaljer från olika kompatibilitetsgrupper delar aldrig ark
+896 Före det första ”+” står framsidan, allt efter det är baksidan. Kontrollera bladet ”Detaljer”
+897 Lägg till ett nyckelord i settings.json → foil_materials eller korrigera färgen (silver / guld …)
+898 Lägg till ett nyckelord i settings.json → foil_materials eller korrigera namnet (silver / guld …)
+899 Detaljens överskottstolerans, %
+900 Detaljens underskottstolerans, %
+901 Förfining av 2–3 upplägg
+902 Ingen åtgärd behövs; om detaljen har folie fyller du i ”Folies färg”
+903 Heuristik (exakta lösare avstängda eller inte installerade)
+904 Folieelement i en bana
+905 Ingen detalj har 0 st (utom oberoende bekräftat ”kan inte placeras” med en orsak i ”Problem”)
+906 Med normer för maskininställning
+907 Använd ”Tillämpa variant…” för att tillämpa en variants inställningar.
+908 Kalkylator för upplägg
+909 Varje upplägg: detaljpositioner + tomma = arkpositioner; tomma endast om ett delvis ark är tillåtet
+910 Inga kolumner eller rader för ”Maskininställning” / ”Ark att leverera” i resultatet; inga dolda kolumner
+911 Folies färg (som i filen)
+912 Högsta antal positioner på ett ark (folie)
+913 Fördelningsmatris = positioner × ark
+914 Blandning av CMYK och Pantone
+915 Detaljer med och utan folie på ett ark
+916 Detaljer med och utan vattenbaserad lack i 2:a passet
+917 Tryckt = summan över upplägg
+918 Bästa varianter utan överträdelser (bladet ”Beräkningsvarianter”):
+925 Underskott, st
+926 Inga två upplägg är identiska (de skulle ha slagits ihop)
+927 Det finns inga detaljer
+928 Det finns ingen detalj med en upplaga större än noll
+929 Ingen normfil
+930 Vald
+931 Identiska element med olika anmärkningar räknas som olika klichéer — ta bort anmärkningen om det är samma kliché
+932 Uppskattning med de aktuella inställningarna; det exakta minimum är känt efter beräkningen
+933 Omkopplarpar och sökning efter N / tolerans
+934 Kontrollera värdet — det kan vara en anteckning och inte en lack (detaljer med olika ”lacker” delar inte ark)
+935 Kontrollera antalet färger i bladet ”Detaljer”; standardavgränsaren är ”;”
+936 Ge båda filerna till AI:n: mallen visar formatet, guiden villkoren.
+937 Rådgivare: ett tillämpat råd tar bort ett upplägg
+938 Rådgivare: ett tillämpat råd tar verkligen bort ett upplägg
+939 Toleransöverträdelser
+940 Sökning: minsta N detaljer med tolerans utan överträdelser
+941 Sökning: minsta tillräckliga N detaljer med tolerans
+942 Regler för första och andra passet med vattenbaserad lack på varje sida
+943 CMYK-/Pantone-regel (framsida och baksida separat)
+944 Regel för olika foliematerial
+945 Regel: detaljer med och utan folie på ett ark
+946 Hoppades över: upplaga = 0
+947 Upplägg i poolen: huvudmodell
+948 Upplägg i poolen: insamling
+949 Summorna i ”Kontroll” = summor över upplägg
+950 Sammanfattning
+952 Skillnad i nettoark
+953 Olika foliematerial
+954 Ingen enskild detalj eller regel kunde ta bort ett upplägg
+955 Standardinställningar (samma metod, kort tidsgräns)
+956 Statusen motsvarar överträdelserna
+957 Två filer har skapats:
+958 Det finns ett schema för varje upplägg
+959 Schema: antal färger i rubriken = ”Arktyper”
+960 Schema: etiketterna Fol. / Präg. / Förd. / VL 1 / VL 2 / UV / CMYK / P / Baksida motsvarar detaljen (fram- och baksida)
+961 Schema: ett foliematerial per bana; gräns för foliebanor
+962 Schema: alla celler, detaljnummer = uppläggets positioner
+963 Scheman (Excel) utan ”leverans … ark”; schemarubriker visar bara nettoark
+964 Scheman: Kod, Nytt artikelnummer och ”Folie (färg)” i förklaringen = indataarbetsboken
+965 Scheman: förklaringen står till höger om rutnätet efter en tom kolumn och överlappar inte schemat
+966 Scenarier med en parameter
+967 Ja — globalt
+968 Termen ”Nettoark” används i hela resultatet (den gamla termen saknas)
+969 Upplägg ↔ nettoark (grönt — bäst, Pareto)
+970 Upplaga = 0 — raden hoppas över
+971 Varje uppläggs upplaga ≥ minimum
+972 UV och ingen UV
+973 UV-lack (baksida)
+974 UV-lack: högst en typ per sida; blandningsregel
+975 UV-lack: positioner i ”Arktyper” = positionerna för UV-detaljer
+976 Observera
+977 Alla indatadetaljer finns i sammanställningen, upplagorna stämmer
+978 Alla resultatblad finns
+979 Alla blandningar tillåtna
+980 Alla blandningar förbjudna
+981 Filen .variants.json (knappen ”Tillämpa variant”) = bladet ”Beräkningsvarianter”
+982 Filen .variants.json = bladet ”Beräkningsvarianter”
+983 Färger (baksida)
+984 Färger (framsida)
+985 Folie (klichéelement)
+986 Folie och prägling: positioner i ”Arktyper” = detaljer
+987 Den här varianten kan inte tillämpas som programinställning
+988 Kostnad för upplägg (upplägg ↔ ark)
+989 Delvis via en omkopplare; de återstående paren blockeras av färger / lacker (fasta regler)
+990 Vad du ska göra
+991 Om det är samma färg behåller du bara färgen i kolumnen och flyttar mönstret / klichén till ”Element för varmfolieprägling”; om det är en annan folie (ytbehandling, märke) lägger du till den i settings.json → foil_materials
+993 ingen ändring
+994 utan överträdelser
+996 blågrå
+999 lila
+1004 varianter avstängda
+1005 avstängt
+1006 sämre på alla punkter
+1007 för −1 upplägg
+1008 heuristik (endast reserv)
+1010 inköp av klichéer: nej
+1011 inköp av klichéer: ja
+1012 samma som de aktuella inställningarna
+1014 med och utan baksida
+1015 färgen känns inte igen
+1016 prägling och ingen prägling
+1018 bättre på alla punkter
+1019 ljusblå
+1020 citron
+1022 minsta antal ark bevisat
+1023 bäst funna inom tidsgränsen (inte bevisat)
+1024 bäst (Pareto)
+1025 påverkar inte den här ordern: inget detaljpar ändrar kompatibilitet
+1026 ej fastställt (tidsgräns)
+1027 ej fastställt — höj gränsen för ”Vad som hindrar förbättring” och beräkna om
+1028 hjälper inte (bevisat)
+1029 inte ett hinder: en plan med 1 upplägg färre finns även utan medgivanden
+1030 inte omberäknat
+1031 inga värden att kontrollera
+1032 oförenliga detaljer
+1033 nej (bevisat)
+1034 nej (kan vara färre)
+1035 ett identiskt resultat garanteras endast med samma indataarbetsbok, samma inställningsfil, samma lösarversioner och ”Lösarens cache” = Nej (eller tömd cache) på båda datorerna
+1036 orangebrun
+1037 huvudresultat
+1040 foliebanor
+1041 sökning utan resultat
+1042 regel
+1043 tar bort 1 upplägg
+1045 samma upplägg
+1046 annan fördjupad prägling
+1047 olika UV-lacker
+1048 olika präglingsklichéer
+1049 olika vattenbaserade lacker
+1050 olika vattenbaserade lacker i 2:a passet
+1051 olika foliematerial
+1052 ljusrosa
+1053 ljusgrå
+1054 mellangrå
+1056 äldre format med separata pass och vanlig vattenbaserad lack
+1057 status: hittat inom gränsen — ett mindre värde fungerade inte inom den korta tidsgränsen, men omöjligheten är inte bevisad
+1059 mörkgrå
+1060 folie och ingen folie
+1062 detta bevisar INTE att en sådan tolerans är otillräcklig (höj gränsen för varianter)
+1064 toleransöverträdelser — tillämpa inte utan medgivanden
+1065 arkkapacitet
+1067 detaljspecifik tolerans — kolumnerna PartTolPlusPct / PartTolMinusPct i indataarbetsboken
+1068 inget ark
+1069 inte en programparameter
+1070 inga värden att tillämpa
+1071 detaljspecifik tolerans anges i indatakolumnerna PartTolPlusPct / PartTolMinusPct
+1072 huvudplan
+1073 inga ändringar
+1074 tolerans: 
+1075 exakt upplaga: 
+1076 nya par på arket: 
+1077 delade par: 
+1078 sämre än nr
+1079 upplägg för +
+1080  nettoark (
+1081  ark per upplägg)
+1082 samma antal upplägg, −
+1083 samma antal upplägg, +
+1084  nettoark — sämre
+1085 upplägg för −
+1086 ett upplägg färre
+1087 minsta N detaljer med tolerans tillåten utan överträdelser
+1088 minsta tillräckliga N detaljer med tolerans tillåten
+1089 minsta överskottstolerans
+1090 minsta underskottstolerans
+1091 Sökning:
+1092 Kolumnguide
+1093 Exempelguide
+1094 Tolkade exempel
+1095 Villkor
+1096 Indataarbetsboken hittades inte: 
+1097 inom tolerans: 
+1098 inom tolerans, men över 
+1101 upplägg, nettoark 
+1102 uppläggtyper 
+1104 Fas B
+1105 informationsmeddelande
+1106 ”Ja”
+1107 ”Nej”
+1108 ”Tillåtet”
+1109 ”Förbjudet”
+1110 ”Endast homogent ark”
+1111 ”Ett element utan prägling”
+1112 ”Valfri blandning”
+1113 ”Tillsammans med detaljer utan fördjupad prägling”
+1114 ”Endast ett element per bana”
+1115 ”Ett element och detaljer utan folie”
+1116 ”Olika folieelement utan enkla detaljer”
+1117 ”Olika folieelement och enkla detaljer”
+1118 ”Lätt”
+1119 ”Medel”
+1120 ”Tung”
+1121 ”Manuell”
+1124 Rapport: 
+1125 Självkontroll: FEL (
+1126 ) — se bladet ”Självkontroll”
+1127 Självkontroll OK (
+1128 Status: 
+1129  · självkontroll OK (
+1130 Klart: 
+1131  upplägg, netto 
+1132  ark, status: 
+1133 , självkontroll: 
+1134 Indatamallen misslyckades: 
+1136 Villkorsguide: 
+1137 Lösarens cache har tömts (filer: 
+1138  (inaktivt: 
+1139  — rekommenderas: ”
+1141 Inställt av läget ”
+1143 ). Välj ”Manuell” för att ändra det.
+1144 standard 
+1145 till exempel 
+1147  s per detaljgrupp + förfining 
+1148 Från 
+1150  sekunder. Standard 
+1152  (inte i indataarbetsboken)
+1153 ”Lagerdetaljer” = Nej
+1154 Maskinkonstant (settings.json → machine): högsta antal foliebanor (insatser) = 
+1155 minimum bevisat: 
+1158 Det gick inte att kontrollera uppdateringsresursen:\n\n
+1159 Det gick inte att starta installationsprogrammet:\n\n
+1160 Installationsprogrammets komponent hittades inte:\n
+1161 Fol.: 
+1166 UV: 
+1176 villkorsguide
+1177 guide till format och bearbetning
+1178 Genererad 
+1179 exempelrader
+1180 bladet ”
+1181 varje rad visar
+1182 ett stött sätt att ange
+1183 Detta är inte en riktig order
+1184 syntetisk
+1185 Uppgift
+1186 Konvertera produktionskalkylblad
+1187 Kalkylatorn läser bara det här bladet
+1188 en tom cell betyder
+1189 En detalj per rad
+1190 måste vara unikt i arbetsboken
+1191 Upplaga
+1192 ett helt antal exemplar
+1193 anteckna detta i konverteringsrapporten
+1194 lämna tomt
+1195 Utdata måste vara en .xlsx-fil med VÄRDEN
+1196 det får inte finnas några fel
+1197 Varje kolumn täcks
+1198 exempelrader: 
+1199 kalkylatorn hoppar över
+1200 Varje rad har en nivå
+1201 använd det här formatet
+1202 accepterat
+1203 kalkylatorn rapporterar
+1204 kalkylatorn ger ett meddelande
+1205 undantaget från beräkningen
+1206 Mallen innehåller inga rader som kalkylatorn skulle avvisa
+1207 varningar: 
+1208 informationsmeddelanden: 
+1209 Se meddelandena
+1210 visar hur kalkylatorn tolkade varje rad
+1211 Mallen innehåller inga formler
+1212 Ordlista över foliefärger
+1213 Mallen är oberoende av de aktuella beräkningsinställningarna
+1214 standardinställningar
+1215 Mallen innehåller OLIKA exempel, inte en riktig order
+1216 detta är väntat
+1217 Krav på arbetsboken
+1218 tillfälliga filer
+1219 rubrikrad
+1220 fel
+1221 Kolumnrubriker måste vara unika
+1222 Kolumnerna får stå i valfri ordning
+1223 Obligatoriska kolumner
+1224 Valfritt
+1225 Helt tomma rader hoppas över
+1226 Kalkylatorn ändrar inte indataarbetsboken
+1227 Regler för datainmatning
+1228 Tomt betyder
+1229 extra och hårda mellanslag slås ihop
+1230 Versaler/gemener och kyrilliska/latinska lookalike-bokstäver
+1231 gör inte namn
+1232 olika
+1233 Framsida / baksida
+1234 före det första ”+” står framsidan
+1235 allt efter det är baksidan
+1236 Toleransvärden är ALLTID procent
+1237 Per kolumn
+1238 Ett tomt namn
+1239 varning
+1240 Klichégräns för folie
+1241 accepterar INTE
+1242 Accepteras med en varning
+1243 Tvetydiga poster
+1244 kalkylatorn läser
+1245 Kalkylatorns meddelanden
+1246 Arbetsflöde
+1247 Spara en .xlsx-arbetsbok med värden
+1248 Rader: 
+1249 Detalj:
+1250 Färger:
+1251 Folie:
+1252 Lacker:
+1258 {0} — motsatt
+1259 {0} (= standard)
+1260 {0}: Ja
+1261 {0}: Nej
+1262 FEL: {0}
+1263 FEL {0}
+1264 Gemensamt N: grupp {0} — varianten ”exakt upplaga”
+1265 Alternativa upplägg: grupp {0}
+1266 Vad som hindrar förbättring: grupp {0}
+1267 Kostnad för upplägg: grupp {0}, {1}
+1268 {0} upplägg
+1269 {0} upplägg
+1270 Förfining: steg {0} (upplägg {1})
+1271 Varianter: {0}/{1} (processer: {2})
+1272 Varianter: {0}/{1}
+1273 Par och sökning: {0}/{1} (processer: {2})
+1274 Par och sökning: {0}/{1}
+1276 Resultat: {0}
+1277 Metod: {0}
+1278 Jämförelse: {0}
+1279 Fel: {0}
+1280 Rapport: {0}
+1281 Avbrutet av användaren. Ofullständiga filer borttagna: {0}
+1282 Status: {0} · självkontroll OK ({1}/{2}) · upplägg: {3} (nedre gräns {4}) · nettoark: {5} · {6} s
+1283 Självkontroll: FEL ({0}) — se bladet ”Självkontroll”
+1284 Resultatet klarade inte självkontrollen: {0}
+1285 Upplägg: {0} (nedre gräns {1}; minimum bevisat: {2}) · nettoark: {3} · överträdelser: {4}
+1286   {0}. nr {1} {2} — {3} upplägg, {4} nettoark
+1287 Tid: {0} · CP-SAT-anrop: {1}, tidsgränsen nåddes: {2}
+1288 {0} — {1} s ({2} %)
+1289 Varning: {0} lösaranrop stoppades av verklig tid och inte av den deterministiska gränsen — den här delen av resultatet kan skilja sig på en annan dator (bladet ”Tid per steg”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; reserv PuLP/HiGHS/CBC (endast utan CP-SAT): höj rådgivarens tidsgräns.
+1290 Kontroll av indataarbetsboken: {0}
+1291 Variant nr {0} ”{1}” tillämpad: {2}
+1292 Fil: {0}. Välj en rad och klicka på ”Tillämpa markerad”.
+1293 Kalkylator för upplägg • Print Plan Solver {0}
+1294 Lösarens cache har tömts (filer: {0}).
+1295 valt: {0} (inaktivt: ”Lagerdetaljer” = Nej)
+1296 valt: {0}
+1297 Indatamall: fel — {0}
+1298 Parametrarna innehåller ett fel: {0}
+1299 Filen hittades inte: {0}
+1300 Inställningsfil: {0}
+1301 settings.json är skadad ({0}) — standardinställningar tillämpades. Filen ändrades inte.
+1302 user_settings.json är skadad ({0}) — standardinställningar tillämpades.
+1303 Mina inställningar (user_settings.json) innehåller ett fel: {0} — standardvärden tillämpades.
+1304 {0}–{1}, standard {2}
+1305 Från {0} till {1} sekunder. Standard {2} s.
+1306 Inställt av läget ”{0}” ({1}). Välj läget ”Manuell” för att ändra det.
+1307 Processorkärnor: {0} — rekommenderas: ”{1}”. {2}
+1308 upp till ~{0} {1} per detaljgrupp + förfining {2}; varianter — upp till ~{3} per grupp i varje scenario
+1309 Maskinkonstant (endast settings.json → machine): högsta antal foliebanor (insatser) = {0}.
+1310 ”{0}”: ”{1}” är inte möjligt med de aktuella inställningarna — ”{2}” valdes.
+1311 Nedtonat ”{0}”: {1}.
+1312 Inaktivt ”{0}”: {1}.
+1313 Print Plan Solver {0}. Hela ändringsloggen finns i CHANGELOG.md.
+1314 version {0}
+1315 Indatamall: {0}
+1316 Villkorsguide: {0}
+1317 Exempelrader: {0}; kalkylatorns meddelanden för mallen: fel {1}, varningar {2} (avsiktligt — se bladet ”Radguide”).
+1318 Mapp: {0}
+1320 {0} (inte i indataarbetsboken)
+1321 Inte ifyllt: {0}
+1322 Exakt modell (OR-Tools CP-SAT) per grupp (heuristik: {0} → {1} upplägg)
+1323 Exakt modell ({0}) per grupp (heuristik: {1} → {2} upplägg)
+1324 {0} → heuristik (endast reserv)
+1325 PuLP/HiGHS: highspy kunde inte läsas in: {0}
+1326 Upplägg före/efter: {0} → {1}; utanför tolerans: {2}; över N med tolerans: {3}; nettoark: {4}
+1327 OK ({0}/{1})
+1328 VL pass 1: {0}; VL pass 2: {1}; UV: {2}
+1329 framsida — {0}
+1330 baksida — {0}
+1332 OR-Tools CP-SAT: {0} fler detaljer med tolerans än tillåtet — höj ”{1}” eller tillåt blandningar
+1333 gemensamt N fördelat mellan grupperna (räcker inte till alla): grupp — {0}
+1334 nedre gränsen nåddes ({0})
+1335 För att få {0} i stället för {1}: alternativ A — endast överskott: {2}
+1336 Alternativ B — endast underskott: {0}. Detaljspecifik tolerans — kolumnerna PartTolPlusPct / PartTolMinusPct, eller läget ”minsta antal upplägg”.
+1337 Alternativ B — endast underskott: {0}
+1338 omöjligt även med medgivanden upp till {0} % av upplagan (bevisat)
+1339 omöjligt även med medgivanden upp till {0} % av upplagan (ej fastställt inom tidsgränsen)
+1340 ”{0}” = Tillåtet: +{1} par i gruppen, +{2} par med andra grupper (se ”Beräkningsvarianter” och ”Gruppblockering”)
+1341 Färre än {0} är omöjligt: så många detaljer i gruppen är parvis oförenliga (färger, lacker, folie, prägling).
+1342 baksida: {0}
+1343 {0} färger tillsammans > {1}
+1345 Borttaget av omkopplaren: {0}
+1346 gr. {0}: {1}
+1347 med samma antal upplägg, utan överträdelser och med högst +{0} % ark — hittades inte inom rådgivarens tidsgräns; grupper med toleransöverträdelser eller ett delvis ark beaktas inte
+1348 ja: −{0} upplägg
+1349 {0} upplägg, nettoark {1}
+1350 Inom tolerans, men över {0} detaljer: tryckt {1}, tillåtet {2}
+1351 Inom tolerans, men över {0} detaljer
+1352 Upplagan ligger inom toleransen, men fler detaljer än tillåtet avviker från den beställda upplagan ({0}) — höj N eller tillåt blandningar
+1353 Folien anges i det äldre formatet ”Foil” (färg och element i ett namn; rader: {0})
+1354 Inga normer för maskininställning för {0} färger — gruppen med {1} färger användes
+1355 {0}: tryckt {1}, tillåtet {2}
+1356 Detaljer: {0}, upplaga: {1} st, kompatibla grupper: {2}, upplägg minst: {3}
+1357 Fel: {0}, varningar: {1}. Arbetsboken kan beräknas.
+1358 Fel: {0}, varningar: {1}. Åtgärda felen i indataarbetsboken före beräkningen.
+1359 ”Element för varmfolieprägling” = ”{0}”: innehåller en anteckning / ett datum ”{1}”
+1360 ”Klichépositioner för folie” = {0} → 0 efter avrundning nedåt — ingen gräns
+1361 ”Klichépositioner för folie” = {0}, men ingen folie anges — talet ignoreras och begränsar inte placeringen
+1362 ”Folies färg” = ”{0}”: färgen känns inte igen
+1363 ”Folies färg” = ”{0}”: liknar ”{1}”, men har extra ord ”{2}” — accepterat som ett separat material (folierulle) ”{3}”
+1364 ”Folies färg” = ”{0}”: liknar ”{1}”, men har extra ord ”{2}”
+1365 Mer än ett ”+” i färger / lacker (rader: {0})
+1366 Element för varmfolieprägling: identiska namn med olika stavning har slagits ihop: {0}
+1367 Folies färg (som i filen): identiska namn med olika stavning har slagits ihop: {0}
+1368 Prägling: identiska namn med olika stavning har slagits ihop: {0}
+1369 Identiska färger med olika stavning har slagits ihop: {0}
+1370 {0}: identiska namn med olika stavning har slagits ihop: {1}
+1371 Behåll bara färgen i kolumnen; mönstret / klichén hör hemma i ”Element för varmfolieprägling”. Annars är det ett separat material ”{0}”
+1372 {0}: ”{1}” ser inte ut som ett lacknamn
+1373 Färger avgränsade med kommatecken — lästa som separata färger (rader: {0})
+1374 Folie ”{0}”: materialet känns inte igen — accepterat som ett separat material ”{1}”
+1375 Folie ”{0}”: namnet innehåller en anteckning / ett datum ”{1}”
+1376 Indataarbetsboken hittades inte: {0}
+1377 upplägg {0}, nettoark {1}, överskott {2} st
+1378 sämre än nr {0}
+1379 tolerans: {0}
+1380 exakt upplaga: {0}
+1381 nya par på ett ark: {0}
+1382 delade par: {0}
+1383 −{0} upplägg för +{1} nettoark ({2} ark per upplägg)
+1384 +{0} upplägg för −{1} nettoark
+1385 samma antal upplägg, −{0} nettoark
+1386 samma antal upplägg, +{0} nettoark — sämre
+1387 ★ mest lönsamma minskning av antalet upplägg: {0}
+1388 Prägling på arket: {0}
+1389 Folieelement i en bana: {0}
+1390 Fördjupad prägling på arket: {0}
+1391 Överskottstolerans {0} %
+1392 Underskottstolerans {0} %
+1393 Minsta antal ark per upplägg {0}
+1394 Tolerans för {0} detaljer
+1395 En detalj på högst {0} upplägg
+1396 Blandning av CMYK och Pantone tillåten + överskottstolerans {0} %
+1397 Blandning av CMYK och Pantone tillåten + tolerans för {0} detaljer
+1398 Par: {0} + {1}
+1399 Sökning: minsta överskottstolerans {0}
+1400 Sökning: minsta underskottstolerans {0}
+1401 {0} = {1} (för närvarande {2})
+1402 kontrollerade värden: {0}
+1403 status: ej fastställt — hittades inte inom {0} i den korta tidsgränsen
+1404 Råd för grupp {0}, alternativ {1}: {2}
+1405 nr {0} över {1} %
+1406 nr {0} under {1} %
+1407 Inte programinställningar: {0}
+1408 delvis: {0}
+1409 minimum {0}
+1410 indata {0}, sammanställning {1}
+1411 Varje detalj inom tolerans (+{0} % / −{1} %, detaljspecifika toleranser)
+1412 Varje detalj inom tolerans (+{0} % / −{1} %)
+1413 Färger på varje sida ≤ {0} och ”Antal färger” = den större sidan
+1414 Schema: ett foliematerial per bana{0}; gräns för foliebanor
+1415 status {0}
+1416 grupper {0} / {1}
+1417 {0} dubbletter
+1418 Detaljer med upplaga ≠ beställd ≤ N ({0}); ”Inom tolerans” i ”Sammanställning av detaljer” = oberoende räkning
+1419 med tolerans: {0}, tillåtet: {1}, ”Inom tolerans”: {2}
+1420 sidor {0}, upplägg {1}
+1421 kontrollerade råd: {0}
+1422 rutnät {0} kol., förklaring från {1}
+1423 ”Regler”: arkgeometri = körningsparametrar ({0} × {1} = {2})
+1424 Varje detalj på högst ”Högsta antal upplägg per detalj” ({0}) upplägg; kolumnerna i ”Sammanställning av detaljer” = oberoende räkning
+1425 maximum: {0}
+1426 korta element: {0}
+1427 Grupp {0} ({1} detaljer)
+1428 Grupp {0} ({1} detaljer) — ”exakt upplaga” (gemensamt N)
+1429 upplägg: {0}
+1430 godtagna steg: {0}
+1431 grupp {0}: kärna av omöjlighet, beräkningar {1}, i kärnan {2}
+1432 grupp {0}: {1}
+1433 processer: {0}
+1434 omberäknade scenarier: {0}
+1435 identiska enligt parametrar (resultatet hämtat från det första): {0}
+1436 total tid för arbetsprocesser {0} s

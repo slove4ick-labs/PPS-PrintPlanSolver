@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Pozycje klisz do tłoczenia wypukłego
+1440 Pozycje elementu z tłoczeniem wypukłym na arkuszu
+1441 Zakup klisz do tłoczenia wypukłego
+1442 Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego
+1443 Klisze do tłoczenia wypukłego (wejście)
+1444 Klisze do tłoczenia wypukłego do zakupu
+1445 Klisze do tłoczenia wypukłego do zakupu, razem
+1446 Nie (domyślnie): kolumna „Pozycje klisz do tłoczenia wypukłego” ogranicza liczbę pozycji elementu na arkuszu do liczby klisz do tłoczenia.\nTak znosi to ograniczenie i pozwala dokupić klisze; liczba do zakupu jest w kolumnie „Klisze do tłoczenia wypukłego do zakupu” na arkuszu „Podsumowanie elementów”.\nKolumna dotyczy tylko elementów z tłoczeniem wypukłym (Embossing).
+1447 Pozycje klisz do tłoczenia wypukłego to maksymalna liczba pozycji tego elementu na jednym typie arkusza (ile jest klisz do tłoczenia). Format jak dla pozycji klisz do foliowania: „10+10” = 20; ułamki zaokrągla się w dół; puste lub zero oznacza brak limitu. Dotyczy tylko elementów z wartością Embossing. Dla elementu z folią i tłoczeniem obowiązuje mniejszy z dwóch limitów.
+1448 Gdy zakup dodatkowych klisz do tłoczenia wypukłego jest wyłączony (domyślnie), dane Pozycje klisz do tłoczenia wypukłego ograniczają liczbę pozycji elementu na jednym typie arkusza. Po włączeniu limit znika; podsumowanie elementów pokazuje klisze do tłoczenia z wejścia i klisze do zakupu (= maks. pozycji na jednym rozkładzie − klisze do tłoczenia z wejścia). Zakup klisz do tłoczenia nie znosi limitu klisz do foliowania i odwrotnie.
+1449 Maksymalna liczba pozycji tego elementu na arkuszu (ile jest klisz do tłoczenia wypukłego). Liczba całkowita, ułamek zaokrąglony w dół lub suma, np. "10+10". Puste lub zero oznacza brak limitu; dotyczy tylko elementów z tłoczeniem wypukłym.
+1450 Nieprawidłowy tekst lub wartość ujemna to BŁĄD. Wartość dla elementu bez tłoczenia jest pomijana z komunikatem informacyjnym.
+1451 Tłoczenie wypukłe z limitem klisz
+1452 Limit klisz do tłoczenia bez tłoczenia
+1453 Kolumna „Pozycje klisz do tłoczenia wypukłego”: ile pozycji elementu może być na jednym arkuszu (ile jest klisz do tłoczenia).
+1454 Liczba w kolumnie „Pozycje klisz do tłoczenia wypukłego” dotyczy tylko elementów z tłoczeniem; tu Embossing jest puste, więc liczba jest pomijana (komunikat informacyjny).
+1455 Maks. pozycji (klisze do tłoczenia)
+1456 Pozycje klisz do tłoczenia wypukłego: ile pozycji elementu z tłoczeniem jest możliwych na jednym typie arkusza.
+1457 Maks. pozycji na arkuszu (tłoczenie wypukłe)
+1458 Ile klisz do tłoczenia wypukłego dokupić: zob. kolumnę „Klisze do tłoczenia wypukłego do zakupu” na arkuszu „Podsumowanie elementów”
+1459 „Pozycje klisz do tłoczenia wypukłego”: pozycje elementu na rozkładzie jej nie przekraczają
+1460 „Klisze do tłoczenia wypukłego do zakupu” = maks. pozycji na jednym rozkładzie − klisze do tłoczenia z wejścia; bez zakupu — 0
+1461 zakup klisz do tłoczenia wypukłego: tak
+1462 zakup klisz do tłoczenia wypukłego: nie
+1463 brak kolumn „Klisze do tłoczenia wypukłego do zakupu”
+1464 „Pozycje klisz do tłoczenia wypukłego” = {0} → 0 po zaokrągleniu w dół — bez limitu
+1465 „Pozycje klisz do tłoczenia wypukłego” = {0}, ale nie podano tłoczenia — liczba jest pomijana i nie ogranicza rozmieszczenia
+1466 Nie trzeba nic robić; jeśli element ma tłoczenie wypukłe, wypełnij „{0}”
+1467 „Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego” = {0}: limit „Pozycje klisz do tłoczenia wypukłego” nie obowiązuje
+1468 Element może zająć najwyżej {0} pozycji na arkuszu („Pozycje klisz do tłoczenia wypukłego”), a brak zgodnych elementów do wypełnienia pozostałych {1} pozycji: włącz „Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego”, zmień „Tłoczenie wypukłe na arkuszu” lub zwiększ wartość w kolumnie

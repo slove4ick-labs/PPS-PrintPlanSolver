@@ -1,0 +1,343 @@
+1067 tolérance propre à la pièce — colonnes PartTolPlusPct / PartTolMinusPct du classeur d’entrée
+1068 pas de feuille
+1069 n’est pas un paramètre de l’application
+1070 aucune valeur à appliquer
+1071 la tolérance propre à la pièce se définit dans les colonnes d’entrée PartTolPlusPct / PartTolMinusPct
+1072 plan principal
+1073 aucun changement
+1074 tolérance : 
+1075 quantité exacte : 
+1076 nouvelles paires sur la feuille : 
+1077 paires séparées : 
+1078 moins bon que #
+1079 montages pour +
+1080  feuilles nettes (
+1081  feuilles par montage)
+1082 même nombre de montages, −
+1083 même nombre de montages, +
+1084  feuilles nettes — moins bon
+1085 montages pour −
+1086 un montage de moins
+1087 le plus petit N de pièces autorisées à avoir une tolérance sans infraction
+1088 le plus petit N suffisant de pièces autorisées à avoir une tolérance
+1089 tolérance en plus minimale
+1090 tolérance en moins minimale
+1091 Recherche :
+1092 Guide des colonnes
+1093 Guide des exemples
+1094 Exemples analysés
+1095 Conditions
+1096 Classeur d’entrée introuvable : 
+1097 dans la tolérance : 
+1098 dans la tolérance, mais au-dessus de 
+1101 montages, feuilles nettes 
+1102 types de montage 
+1104 Phase B
+1105 message d’information
+1106 « Oui »
+1107 « Non »
+1108 « Autorisé »
+1109 « Interdit »
+1110 « Feuille homogène uniquement »
+1111 « Un élément sans gaufrage »
+1112 « Mélange libre »
+1113 « Avec des pièces sans gaufrage en creux »
+1114 « Un seul élément par piste »
+1115 « Un élément et pièces sans dorure »
+1116 « Éléments de dorure différents sans pièces simples »
+1117 « Éléments de dorure différents et pièces simples »
+1118 « Léger »
+1119 « Moyen »
+1120 « Lourd »
+1121 « Manuel »
+1124 Rapport : 
+1125 Autocontrôle : ERREUR (
+1126 ) — voir la feuille « Autocontrôle »
+1127 Autocontrôle OK (
+1128 Statut : 
+1129  · autocontrôle OK (
+1130 Terminé : 
+1131  montages, net 
+1132  feuilles, statut : 
+1133 , autocontrôle : 
+1134 Le modèle d’entrée n’a pas passé le contrôle : 
+1136 Guide des conditions : 
+1137 Cache du solveur vidé (fichiers : 
+1138  (inactif : 
+1139  — recommandé : «
+1140 ». 
+1141 Défini par le mode «
+1142 » (
+1143 ). Pour le modifier, choisissez « Manuel ».
+1144 par défaut 
+1145 par exemple 
+1146  ou 
+1147  s par groupe de pièces + affinage 
+1148 De 
+1149  à 
+1150  secondes. Par défaut 
+1151  s.
+1152  (absent du classeur d’entrée)
+1153 « Pièces en stock » = Non
+1154 Constante machine (settings.json → machine uniquement) : nombre maximal de pistes de dorure (inserts) = 
+1155 minimum prouvé : 
+1158 Impossible de vérifier le partage de mises à jour :\n\n
+1159 Impossible de lancer le programme d’installation :\n\n
+1160 Le composant du programme d’installation est introuvable :\n
+1161 Dor. : 
+1166 UV : 
+1176 guide des conditions
+1177 guide du format et du traitement
+1178 Généré le 
+1179 lignes d’exemple
+1180 feuille «
+1181 chaque ligne illustre
+1182 une façon de saisir prise en charge
+1183 Ceci n’est pas une vraie commande
+1184 synthétique
+1185 Tâche
+1186 Convertir des tableaux de production
+1187 Le calculateur ne lit que cette feuille
+1188 une cellule vide signifie
+1189 Une pièce par ligne
+1190 doit être unique dans le classeur
+1191 Quantité
+1192 un nombre entier de pièces
+1193 consignez-le dans le rapport de conversion
+1194 laissez vide
+1195 La sortie doit être un .xlsx contenant des VALEURS
+1196 il ne doit pas y avoir d’erreurs
+1197 Chaque colonne est couverte
+1198 lignes d’exemple : 
+1199 le calculateur ignore
+1200 Chaque ligne a un niveau
+1201 utilisez ce format
+1202 accepté
+1203 le calculateur signale
+1204 le calculateur émet un message
+1205 exclu du calcul
+1206 Le modèle ne contient aucune ligne que le calculateur rejetterait
+1207 avertissements : 
+1208 messages d’information : 
+1209 Voir les messages
+1210 montre comment le calculateur a analysé chaque ligne
+1211 Le modèle ne contient aucune formule
+1212 Dictionnaire des couleurs de dorure
+1213 Le modèle est indépendant des paramètres de calcul actuels
+1214 paramètres par défaut
+1215 Le modèle contient des exemples VARIÉS, pas une vraie commande
+1216 c’est normal
+1217 Exigences du classeur
+1218 fichiers temporaires
+1219 ligne d’en-tête
+1220 erreur
+1221 Les en-têtes de colonnes doivent être uniques
+1222 Les colonnes peuvent apparaître dans n’importe quel ordre
+1223 Colonnes obligatoires
+1224 Facultatif
+1225 Les lignes entièrement vides sont ignorées
+1226 Le calculateur ne modifie pas le classeur d’entrée
+1227 Règles de saisie des données
+1228 Vide signifie
+1229 les espaces superflus et insécables sont fusionnés
+1230 La casse et les lettres cyrilliques/latines d’aspect identique
+1231 ne rendent pas les noms
+1232 différents
+1233 Recto / verso
+1234 avant le premier « + » se trouve le recto
+1235 tout ce qui suit est le verso
+1236 Les valeurs de tolérance sont TOUJOURS des pourcentages
+1237 Par colonne
+1238 Un nom vide
+1239 avertissement
+1240 Limite de clichés de dorure
+1241 n’accepte PAS
+1242 Accepté avec un avertissement
+1243 Saisies ambiguës
+1244 le calculateur lira
+1245 Messages du calculateur
+1246 Procédure
+1247 Enregistrez un classeur .xlsx contenant des valeurs
+1248 Lignes : 
+1249 Pièce :
+1250 Encres :
+1251 Dorure :
+1252 Vernis :
+1258 {0} — l’inverse
+1259 {0} (= par défaut)
+1260 {0} : Oui
+1261 {0} : Non
+1262 ERREUR : {0}
+1263 ERREUR {0}
+1264 N commun : groupe {0} — variante « quantité exacte »
+1265 Montages alternatifs : groupe {0}
+1266 Ce qui empêche d’améliorer : groupe {0}
+1267 Coût du montage : groupe {0}, {1}
+1268 {0} montage
+1269 {0} montages
+1270 Affinage : étape {0} (montages {1})
+1271 Variantes : {0}/{1} (processus : {2})
+1272 Variantes : {0}/{1}
+1273 Paires et recherche : {0}/{1} (processus : {2})
+1274 Paires et recherche : {0}/{1}
+1276 Résultat : {0}
+1277 Méthode : {0}
+1278 Comparaison : {0}
+1279 Erreur : {0}
+1280 Rapport : {0}
+1281 Annulé par l’utilisateur. Fichiers incomplets supprimés : {0}
+1282 Statut : {0} · autocontrôle OK ({1}/{2}) · montages : {3} (borne inférieure {4}) · feuilles nettes : {5} · {6} s
+1283 Autocontrôle : ERREUR ({0}) — voir la feuille « Autocontrôle »
+1284 Le résultat n’a pas passé l’autocontrôle : {0}
+1285 Montages : {0} (borne inférieure {1} ; minimum prouvé : {2}) · feuilles nettes : {3} · infractions : {4}
+1286   {0}. #{1} {2} — {3} montages, {4} feuilles nettes
+1287 Durée : {0} · appels CP-SAT : {1}, limite de temps atteinte : {2}
+1288 {0} — {1} s ({2} %)
+1289 Attention : {0} appels de solveur se sont arrêtés à la limite de temps réel et non à la limite déterministe — cette partie du résultat peut différer sur un autre PC (feuille « Durée des étapes »). Pour CP-SAT, définissez settings.json → solver → det_wall_cap_sec = 0 ; pour le solveur de secours PuLP/HiGHS/CBC (sans CP-SAT), augmentez la limite de temps du conseiller.
+1290 Contrôle du classeur d’entrée : {0}
+1291 Variante #{0} « {1} » appliquée : {2}
+1292 Fichier : {0}. Sélectionnez une ligne et cliquez sur « Appliquer la sélection ».
+1293 Calculateur de montage • Print Plan Solver {0}
+1294 Cache du solveur vidé (fichiers : {0}).
+1295 sélectionné : {0} (inactif : « Pièces en stock » = Non)
+1296 sélectionné : {0}
+1297 Modèle d’entrée : erreur — {0}
+1298 Les paramètres contiennent une erreur : {0}
+1299 Fichier introuvable : {0}
+1300 Fichier de paramètres : {0}
+1301 settings.json est endommagé ({0}) — les paramètres par défaut ont été appliqués. Le fichier n’a pas été modifié.
+1302 user_settings.json est endommagé ({0}) — les paramètres par défaut ont été appliqués.
+1303 Mes paramètres (user_settings.json) contiennent une erreur : {0} — les valeurs par défaut ont été appliquées.
+1304 {0}–{1}, par défaut {2}
+1305 De {0} à {1} secondes. Par défaut {2} s.
+1306 Défini par le mode « {0} » ({1}). Pour le modifier, choisissez le mode « Manuel ».
+1307 Cœurs du processeur : {0} — recommandé : « {1} ». {2}
+1308 jusqu’à env. {0} {1} par groupe de pièces + affinage {2} ; variantes — jusqu’à env. {3} par groupe dans chaque scénario
+1309 Constante machine (settings.json → machine uniquement) : nombre maximal de pistes de dorure (inserts) = {0}.
+1310 « {0} » : « {1} » n’est pas possible avec les paramètres actuels — « {2} » sélectionné.
+1311 « {0} » grisé : {1}.
+1312 « {0} » inactif : {1}.
+1313 Print Plan Solver {0}. L’historique complet des modifications se trouve dans CHANGELOG.md.
+1314 version {0}
+1315 Modèle d’entrée : {0}
+1316 Guide des conditions : {0}
+1317 Lignes d’exemple : {0} ; messages du calculateur sur le modèle : erreurs {1}, avertissements {2} (voulu — voir la feuille « Guide des exemples »).
+1318 Dossier : {0}
+1319 #{0} : {1}
+1320 {0} (absent du classeur d’entrée)
+1321 Non renseigné : {0}
+1322 Modèle exact (OR-Tools CP-SAT) par groupe (heuristique : {0} → {1} montages)
+1323 Modèle exact ({0}) par groupe (heuristique : {1} → {2} montages)
+1324 {0} → heuristique (secours uniquement)
+1325 PuLP/HiGHS : highspy n’a pas pu être chargé : {0}
+1326 Montages avant/après : {0} → {1} ; hors tolérance : {2} ; au-delà de N avec tolérance : {3} ; feuilles nettes : {4}
+1327 OK ({0}/{1})
+1328 VA 1 : {0} ; VA 2 : {1} ; UV : {2}
+1329 recto — {0}
+1330 verso — {0}
+1331 {0} — {1}
+1332 OR-Tools CP-SAT : {0} pièces avec tolérance de plus que permis — augmentez « {1} » ou autorisez les mélanges
+1333 N commun réparti entre les groupes (insuffisant pour tous) : groupe — {0}
+1334 borne inférieure atteinte ({0})
+1335 Pour obtenir {0} au lieu de {1} : option A — surplus seul : {2}
+1336 Option B — déficit seul : {0}. Tolérance propre à la pièce — colonnes PartTolPlusPct / PartTolMinusPct, ou mode « minimum de montages ».
+1337 Option B — déficit seul : {0}
+1338 impossible même avec des concessions jusqu’à {0} % de la quantité (prouvé)
+1339 impossible même avec des concessions jusqu’à {0} % de la quantité (non établi dans la limite de temps)
+1340 « {0} » = Autorisé : +{1} paires dans le groupe, +{2} paires avec d’autres groupes (voir « Variantes de calcul » et « Blocage des groupes »)
+1341 Moins de {0} est impossible : autant de pièces du groupe sont incompatibles deux à deux (encres, vernis, dorure, gaufrage).
+1342 verso : {0}
+1343 {0} encres au total > {1}
+1344 {0} : {1}
+1345 Levé par le commutateur : {0}
+1346 gr.{0} : {1}
+1347 avec le même nombre de montages, sans infraction et avec au plus +{0} % de feuilles — introuvable dans la limite de temps du conseiller ; les groupes avec infractions de tolérance ou feuille partielle ne sont pas examinés
+1348 oui : −{0} montage
+1349 {0} montages, feuilles nettes {1}
+1350 Dans la tolérance, mais au-dessus de {0} pièces : imprimé {1}, autorisé {2}
+1351 Dans la tolérance, mais au-dessus de {0} pièces
+1352 La quantité est dans la tolérance, mais plus de pièces que permis diffèrent de la quantité commandée ({0}) — augmentez N ou autorisez les mélanges
+1353 La dorure est saisie dans l’ancien format « Foil » (couleur et élément dans un seul nom ; lignes : {0})
+1354 Pas de normes de calage pour {0} encres — le groupe de {1} encres a été utilisé
+1355 {0} : imprimé {1}, autorisé {2}
+1356 Pièces : {0}, quantité : {1} pcs, groupes compatibles : {2}, montages au moins : {3}
+1357 Erreurs : {0}, avertissements : {1}. Le classeur peut être calculé.
+1358 Erreurs : {0}, avertissements : {1}. Corrigez les erreurs du classeur d’entrée avant de calculer.
+1359 « Éléments de dorure à chaud » = « {0} » : contient une remarque / date « {1} »
+1360 « Positions de clichés de dorure » = {0} → 0 après arrondi à l’inférieur — sans limite
+1361 « Positions de clichés de dorure » = {0}, mais aucune dorure n’est indiquée — le nombre est ignoré et ne limite pas le placement
+1362 « Couleur de dorure » = « {0} » : couleur non reconnue
+1363 « Couleur de dorure » = « {0} » : ressemble à « {1} », mais contient des mots supplémentaires « {2} » — accepté comme matière distincte (bobine) « {3} »
+1364 « Couleur de dorure » = « {0} » : ressemble à « {1} », mais contient des mots supplémentaires « {2} »
+1365 Plus d’un « + » dans les encres / vernis (lignes : {0})
+1366 Éléments de dorure à chaud : noms identiques d’orthographe différente fusionnés : {0}
+1367 Couleur de dorure (telle que dans le fichier) : noms identiques d’orthographe différente fusionnés : {0}
+1368 Gaufrage : noms identiques d’orthographe différente fusionnés : {0}
+1369 Encres identiques d’orthographe différente fusionnées : {0}
+1370 {0} : noms identiques d’orthographe différente fusionnés : {1}
+1371 Ne gardez que la couleur dans la colonne ; le motif / cliché va dans « Éléments de dorure à chaud ». Sinon c’est une matière distincte « {0} »
+1372 {0} : « {1} » ne ressemble pas à un nom de vernis
+1373 Encres séparées par des virgules — lues comme encres distinctes (lignes : {0})
+1374 Dorure « {0} » : matière non reconnue — acceptée comme matière distincte « {1} »
+1375 Dorure « {0} » : le nom contient une remarque / date « {1} »
+1376 Classeur d’entrée introuvable : {0}
+1377 montages {0}, feuilles nettes {1}, surplus {2} pcs
+1378 moins bon que #{0}
+1379 tolérance : {0}
+1380 quantité exacte : {0}
+1381 nouvelles paires sur une feuille : {0}
+1382 paires séparées : {0}
+1383 −{0} montages pour +{1} feuilles nettes ({2} feuilles par montage)
+1384 +{0} montages pour −{1} feuilles nettes
+1385 même nombre de montages, −{0} feuilles nettes
+1386 même nombre de montages, +{0} feuilles nettes — moins bon
+1387 ★ réduction de montages la plus rentable : {0}
+1388 Gaufrage sur la feuille : {0}
+1389 Éléments de dorure sur une piste : {0}
+1390 Gaufrage en creux sur la feuille : {0}
+1391 Tolérance en plus {0} %
+1392 Tolérance en moins {0} %
+1393 Minimum de feuilles par montage {0}
+1394 Tolérance pour {0} pièces
+1395 Une pièce sur {0} montages au plus
+1396 Mélange CMYK et Pantone autorisé + tolérance en plus {0} %
+1397 Mélange CMYK et Pantone autorisé + tolérance pour {0} pièces
+1398 Paire : {0} + {1}
+1399 Recherche : tolérance en plus minimale {0}
+1400 Recherche : tolérance en moins minimale {0}
+1401 {0} = {1} (actuellement {2})
+1402 valeurs vérifiées : {0}
+1403 statut : non établi — introuvable dans {0} dans la limite de temps courte
+1404 Conseil du groupe {0}, option {1} : {2}
+1405 #{0} en plus {1} %
+1406 #{0} en moins {1} %
+1407 Pas des paramètres du programme : {0}
+1408 partiel : {0}
+1409 minimum {0}
+1410 entrée {0}, récapitulatif {1}
+1411 Chaque pièce dans la tolérance (+{0} % / −{1} %, tolérances propres aux pièces)
+1412 Chaque pièce dans la tolérance (+{0} % / −{1} %)
+1413 Encres sur chaque face ≤ {0} et « Nombre d’encres » = la face la plus chargée
+1414 Schéma : une seule matière de dorure par piste{0} ; limite des pistes de dorure
+1415 statut {0}
+1416 groupes {0} / {1}
+1417 {0} doublons
+1418 Pièces avec quantité ≠ commandée ≤ N ({0}) ; « Dans la tolérance » du « Récapitulatif des pièces » = décompte indépendant
+1419 avec tolérance : {0}, autorisé : {1}, « Dans la tolérance » : {2}
+1420 pages {0}, montages {1}
+1421 conseils vérifiés : {0}
+1422 grille {0} col., légende à partir de {1}
+1423 « Règles » : géométrie de la feuille = paramètres d’exécution ({0} × {1} = {2})
+1424 Chaque pièce sur au plus « Nombre maximal de types de montage par pièce » ({0}) montages ; colonnes du « Récapitulatif des pièces » = décompte indépendant
+1425 maximum : {0}
+1426 éléments à clichés insuffisants : {0}
+1427 Groupe {0} ({1} pièces)
+1428 Groupe {0} ({1} pièces) — « quantité exacte » (N commun)
+1429 montages : {0}
+1430 étapes acceptées : {0}
+1431 groupe {0} : noyau d’infaisabilité, calculs {1}, dans le noyau {2}
+1432 groupe {0} : {1}
+1433 processus : {0}
+1434 scénarios recalculés : {0}
+1435 identiques par paramètres (résultat repris du premier) : {0}
+1436 temps total des processus de travail {0} s

@@ -1,0 +1,723 @@
+263 Kalkulator perancangan cetakan\nVersi 3.8.0
+276 Keputusan semasa
+277 Keputusan utama
+278 Varian: proses selari (0 = automatik)
+279 Varian: bilangan maksimum pasangan suis
+280 Susun atur alternatif bagi setiap kumpulan
+281 Alternatif: tambahan helaian maksimum, %
+282 Varian pengiraan: had masa bagi setiap kumpulan, saat
+283 “Apa yang menghalang?”: had masa bagi setiap semakan, saat
+284 Kumpulan susun atur dan model pemilihan utama
+285 Analisis “Apa yang menghalang?”
+286 Teras CPU:
+288 Daripada 1 hingga 7
+289 Masukkan nilai masa dalam saat
+290 Sebagai contoh
+297 Tidak tersedia
+298 Lorong ialah lajur
+305 Fail tidak ditemui:
+313 Simpan settings.json
+315 Kalkulator telah membaca
+322 Gunakan tetapan alternatif
+323 Fail:
+327 Dua fail telah dicipta:\n
+328 \nFolder:
+332 tidak mungkin dengan tetapan semasa —
+333 dipilih:
+335 sehingga lebih kurang
+336 bagi setiap kumpulan komponen + penambahbaikan
+337 ; varian — sehingga lebih kurang
+338 bagi setiap kumpulan dalam setiap senario
+339 Jenis susun atur:
+340 (had bawah
+341 ; minimum terbukti:
+342 ) · helaian bersih:
+343 · pelanggaran:
+344 susun atur,
+348 s (
+350 · panggilan CP-SAT:
+351 , had masa dicapai:
+353 Tiada masalah ditemui
+354 Tidak ditemui
+358 TIDAK LENGKAP
+367 Susun atur helaian: kedudukan komponen kekal tetap sepanjang keseluruhan larian cetakan. # = nombor komponen (lihat legenda di sebelah kanan).
+368 Krj: — cap kerajang panas (isian — warna kerajang, kunci pada pengepala setiap helaian dan dalam legenda; putih — tanpa kerajang, ungu — warna tidak dikenali). Tmb: — timbul (klise). VA 1: / VA 2: — varnis berasaskan air bagi laluan ke-1 / ke-2 bahagian hadapan. UV: — varnis UV bahagian hadapan. Bingkai biru: pepejal tebal — UV hadapan, putus-putus — UV belakang sahaja, berganda — UV pada kedua-dua belah. CMYK: — warna proses komponen (huruf yang tiada bermaksud warna itu tiada). P: — Pantone. BELAKANG: — warna bahagian belakang; BELAKANG VA 1: / BELAKANG VA 2: / BELAKANG UV: — varnis bahagian belakang. Varnis pada kedua-dua belah turut dipaparkan dalam pengepala helaian.
+369 Versi aplikasi
+370 Bilangan jenis susun atur
+371 Kaedah pengiraan
+372 Penyelesai yang tersedia
+373 Penyelesai yang tidak tersedia
+374 Teras CPU
+375 Keputusan boleh diulang (mod deterministik)
+376 Pekerja CP-SAT
+377 Kumpulan yang dimulakan daripada cache
+378 Versi penyelesai
+379 Perbandingan antara PC
+380 Susun atur dalam kumpulan (semua kumpulan)
+381 Kumpulan komponen yang serasi
+382 Had bawah terjamin bagi jenis susun atur
+383 Jurang kepada had bawah, susun atur
+384 Bilangan susun atur minimum global terbukti
+385 Bilangan susun atur heuristik
+386 Bilangan pelanggaran
+387 Komponen dengan kuantiti dicetak berbeza daripada tempahan (dalam toleransi)
+388 Maksimum komponen yang dibenarkan berbeza (N)
+389 Maksimum susun atur bagi satu komponen (sebenar)
+390 Komponen dengan lebihan dihantar ke stok
+391 Lebihan ke stok, unit
+392 Susun atur separa (kedudukan kosong)
+393 Jumlah kedudukan kosong
+394 Jumlah klise kerajang untuk dibeli
+395 Jumlah lebihan cetakan, unit
+396 Jumlah kekurangan cetakan, unit
+397 Pengagihan semula kuantiti selepas penggabungan
+398 Komponen diproses
+399 Hasil semak buku kerja input (SHA-256)
+400 Masa pengiraan, saat
+401 Orientasi
+402 Kod:kedudukan
+403 Nombor item baharu:kedudukan
+404 Bilangan dakwat
+406 Varnis
+407 Varnis berasaskan air, laluan ke-1: komponen
+408 Varnis berasaskan air, laluan ke-2: komponen
+409 Varnis UV: kedudukan
+410 Varnis UV: jenis
+411 Varnis UV: komponen
+412 Kerajang: kedudukan
+413 Kerajang: bahan
+414 Kerajang: jenis
+415 Kerajang: komponen
+416 Lorong kerajang
+417 Timbul: kedudukan
+418 Timbul: jenis
+419 Timbul: komponen
+420 Bahagian belakang: kedudukan
+421 Bahagian belakang: komponen
+422 Timbul dalam: kedudukan
+423 Timbul dalam: komponen
+425 Minimum dalam toleransi, unit
+426 Maksimum dalam toleransi, unit
+427 Perbezaan, unit
+428 Perbezaan, %
+429 Toleransi komponen, %
+430 Susun atur yang mengandungi komponen
+431 Pada susun atur
+432 Klise kerajang (input)
+433 Kedudukan maksimum pada satu susun atur
+434 Klise untuk dibeli
+435 Kumpulan
+436 Kuantiti, unit
+437 Komponen (#)
+438 Susun atur (heuristik)
+439 Susun atur (keputusan)
+440 Had bawah (terjamin)
+441 Minimum kumpulan (model tepat)
+442 Minimum terbukti
+443 Rizab melebihi had bawah, susun atur
+444 Penjelasan had bawah
+445 Susun atur dalam kumpulan
+446 Status pengiraan
+447 Apa yang boleh mengurangkan satu susun atur (penasihat)
+448 CP-SAT Fasa B: objektif
+449 CP-SAT Fasa B: had bawah
+450 CP-SAT Fasa B: jurang
+451 Kumpulan A
+452 Kumpulan B
+453 Komponen A
+454 Komponen B
+455 Pasangan komponen
+456 Faktor penyekat (pasangan: peraturan)
+457 Tetapan yang boleh menghapuskan sekatan
+458 Kesimpulan
+459 Lebihan cetakan, unit
+460 Perbezaan daripada keputusan utama, helaian
+461 Helaian bagi setiap susun atur yang dikeluarkan
+462 Susun atur mengikut kumpulan
+463 Pareto (antara yang ditemui)
+464 Status (v3.3.0)
+465 Alternatif
+466 Berbanding keputusan utama
+467 Susun atur dalam kumpulan
+468 Komponen / peraturan
+469 Tiada had toleransi lebihan (stok)
+470 Tanpa komponen ini
+471 Sebab / perubahan yang dicadangkan
+472 Metrik
+473 Nilai
+474 Peraturan
+476 Penerangan
+477 Parameter larian (kunci dalaman)
+478 Peringkat
+479 Mula, saat
+480 Tempoh, saat
+481 Masa CPU, saat
+482 CPU / tempoh
+483 Panggilan CP-SAT
+484 Panggilan PuLP (HiGHS / CBC)
+485 Had masa dicapai
+486 Optimum terbukti
+487 CP-SAT: masa deterministik
+488 CP-SAT: masa sebenar, saat
+489 Saat bagi setiap unit masa deterministik
+490 Pelindung masa sebenar dicetuskan
+491 Bilangan
+492 Catatan
+493 Diubah
+495 Perbezaan daripada keputusan utama
+496 Apa yang berubah
+497 Jenis susun atur ↔ helaian bersih (hijau = terbaik, Pareto)
+498 Terbaik (Pareto)
+499 Lain-lain
+500 Jenis susun atur ↔ helaian bersih
+501 Helaian “Penyekat”
+502 Stok
+503 Dalam toleransi
+504 Kekurangan melebihi toleransi
+505 Lebihan melebihi toleransi
+506 Tidak diletakkan (lihat “Masalah”)
+507 tanpa had
+508 Tiada norma penyediaan mesin bagi
+509 dakwat; menggunakan
+511 (individu)
+512 · stok: lebihan tanpa had
+515 · SEPARA: kedudukan kosong
+516 , suapan di sepanjang lajur ↓
+517 , suapan di sepanjang baris →
+518 kedudukan kekal tetap sepanjang keseluruhan larian cetakan
+519 Peraturan:
+836 (elemen berbeza dan komponen tanpa kerajang dibenarkan)
+837 (elemen berbeza, tiada komponen tanpa kerajang)
+838 dan satu elemen kerajang (komponen tanpa kerajang dibenarkan)
+839 dan satu elemen kerajang tanpa komponen tanpa kerajang
+841 1 Membaca input dan norma
+842 10 Keputusan Excel
+843 11 PDF skema
+844 12 Semakan kendiri V01–V54
+845 2 Heuristik
+846 3 Model tepat mengikut kumpulan
+847 4 Penasihat “apa yang menghapuskan satu susun atur”
+848 5 Penyekatan kumpulan
+849 6 Kos susun atur
+850 7 Susun atur alternatif
+851 8 Apa yang menghalang penambahbaikan
+852 9 Varian pengiraan
+853 CMYK dan Pantone
+854 CP-SAT: susun atur minimum, kemudian helaian
+855 Timbul dalam dan tiada
+856 OR-Tools CP-SAT: minimum global terbukti
+857 PDF skema wujud, bilangan halaman = bilangan susun atur
+858 “Susun atur alternatif” (semakan penuh v3.3.0): setiap susun atur penuh; dakwat, varnis, CMYK/Pantone, timbul, Debossing, keserasian, klise, lorong kerajang; had susun atur bagi setiap komponen; semua komponen kumpulan dilindungi; toleransi dan N bersama; helaian termasuk penyediaan mesin paling banyak +% daripada keputusan utama
+859 “Klise untuk dibeli” = kedudukan maksimum pada satu susun atur − klise input; tanpa pembelian — 0
+860 “Kedudukan klise kerajang”: kedudukan komponen pada susun atur tidak melebihinya
+861 “Rizab jenis” wujud
+862 “Rizab jenis”: jumlah susun atur = keputusan; had bawah ≤ susun atur; jumlah had bawah = “Semakan”; kumpulan = bilangan bebas
+863 “Jenis helaian”: Kod dan Nombor item baharu — komponen, tertib dan kedudukan yang sama seperti dalam “Komponen pada helaian”; setiap satu pada baris baharu
+864 “Jenis helaian”: kedua-dua laluan varnis berasaskan air / varnis UV / Kerajang / Timbul — kedudukan pada helaian; “Varnis” — mengikut bahagian; “…: komponen” — “#No:kedudukan” bagi setiap komponen
+865 “Kos susun atur”: “Pareto = ya” hanya untuk baris yang tidak didominasi; baris keputusan utama = keputusan
+866 Toleransi khusus komponen: “Toleransi komponen, %” = nilai input
+867 Maklumat
+868 Maklumat — tiada tindakan diperlukan
+869 Maklumat — huruf besar/kecil, ruang berlebihan dan aksara Cyrillic/Latin yang serupa tidak menjadikan varnis atau kerajang berbeza
+870 Maklumat: 0 atau kosong = bilangan kedudukan komponen pada helaian tidak dihadkan
+871 Maklumat: dikira seperti dalam 3.6.7. Lajur “Warna kerajang” dan “Elemen cap kerajang panas” disyorkan (penukaran: tools/convert_foil_columns.py)
+872 Maklumat; masukkan kuantiti jika komponen diperlukan
+873 Tiada susun atur lain ditemui
+876 Tanpa norma penyediaan mesin
+877 Tanpa model tepat (heuristik sahaja)
+878 Varnis berasaskan air, laluan ke-1 (belakang)
+879 Varnis berasaskan air laluan ke-2 dan tiada
+880 Varnis berasaskan air, laluan ke-2 (belakang)
+881 Varian: “Perbezaan helaian bersih” = helaian bersih − helaian bersih keputusan utama; “terbaik (Pareto)” = tidak didominasi; kesimpulan berdasarkan helaian bersih
+882 Varian: “tetapan lalai” dikira dengan kaedah yang sama seperti keputusan utama
+883 Varian: kaedah baris lalai
+884 Varian: baris pertama = keputusan utama
+885 Varian: perbezaan helaian bersih, Pareto, kesimpulan
+886 Tiada varian tanpa pelanggaran yang lebih baik daripada keputusan utama ditemui.
+888 Buku kerja input tidak berubah (SHA-256 sebelum = selepas)
+889 Perbezaan dan perbezaan % dikira dengan betul
+890 Komponen pada sebarang bilangan susun atur
+891 Komponen yang diletakkan pada helaian tidak mempunyai mesej “tidak dapat diletakkan”; elemen kerajang yang klisenya tidak memenuhi satu lorong hanya diletakkan dengan pembelian klise atau helaian separa (lorong hanya memuatkan elemen itu dan kedudukan kosong)
+892 Komponen stok: hanya komponen yang dipilih tidak mempunyai had lebihan cetakan; lebihan tidak dikira dalam N; status “Stok”
+893 Komponen cetakan hadapan-belakang bersama komponen hadapan sahaja
+894 Komponen dengan dan tanpa bahagian belakang — mengikut suis
+895 Komponen daripada kumpulan keserasian berbeza tidak sekali-kali berkongsi helaian
+896 Sebelum “+” pertama ialah bahagian hadapan, semua selepasnya ialah bahagian belakang. Semak helaian “Komponen”
+897 Tambah kata kunci ke settings.json → foil_materials atau betulkan warna (perak / emas …)
+898 Tambah kata kunci ke settings.json → foil_materials atau betulkan nama (perak / emas …)
+899 Toleransi lebihan cetakan komponen, %
+900 Toleransi kekurangan cetakan komponen, %
+901 Penambahbaikan 2–3 susun atur
+902 Tiada tindakan diperlukan; jika komponen berkerajang, isi “Warna kerajang”
+903 Heuristik (penyelesai tepat dilumpuhkan atau tidak dipasang)
+904 Elemen kerajang dalam satu lorong
+905 Tiada komponen dengan 0 unit (kecuali “tidak dapat diletakkan” yang disahkan secara bebas dengan sebab dalam “Masalah”)
+906 Dengan norma penyediaan mesin
+907 Untuk menggunakan tetapan sesuatu varian, gunakan “Guna varian…”.
+908 Kalkulator susun atur
+909 Setiap susun atur: kedudukan komponen + kosong = kedudukan helaian; kosong hanya jika helaian separa dibenarkan
+910 Tiada lajur atau baris “Penyediaan mesin” / “Helaian untuk dikeluarkan” dalam keputusan; tiada lajur tersembunyi
+911 Warna kerajang (seperti dalam fail)
+912 Kedudukan maksimum pada helaian (kerajang)
+913 Matriks pengagihan = kedudukan × helaian
+914 Campuran CMYK dan Pantone
+915 Komponen berkerajang dan tanpa kerajang pada satu helaian
+916 Komponen dengan dan tanpa varnis berasaskan air laluan ke-2
+917 Dicetak = jumlah merentas susun atur
+918 Varian terbaik tanpa pelanggaran (helaian “Varian pengiraan”):
+925 Kekurangan cetakan, unit
+926 Tiada dua susun atur yang serupa (jika ada, ia sudah digabungkan)
+927 Tiada komponen
+928 Tiada komponen dengan kuantiti lebih besar daripada sifar
+929 Tiada fail norma
+930 Dipilih
+931 Elemen serupa dengan nota berbeza dikira sebagai klise yang berbeza — buang nota jika klisenya sama
+932 Anggaran dengan tetapan semasa; minimum yang tepat diketahui selepas pengiraan
+933 Pasangan suis dan carian N / toleransi
+934 Semak nilai itu — mungkin ia nota dan bukan varnis (komponen dengan “varnis” berbeza tidak akan berkongsi helaian)
+935 Semak bilangan dakwat pada helaian “Komponen”; pemisah piawai ialah “;”
+936 Berikan kedua-dua fail kepada AI: templat menunjukkan format, panduan menerangkan syarat.
+937 Penasihat: nasihat yang digunakan menghapuskan satu susun atur
+938 Penasihat: nasihat yang digunakan benar-benar menghapuskan satu susun atur
+939 Pelanggaran toleransi
+940 Carian: N minimum komponen bertoleransi tanpa pelanggaran
+941 Carian: N komponen bertoleransi terkecil yang mencukupi
+942 Peraturan bagi laluan ke-1 dan ke-2 varnis berasaskan air pada setiap bahagian
+943 Peraturan CMYK / Pantone (bahagian hadapan dan belakang secara berasingan)
+944 Peraturan bagi bahan kerajang yang berbeza
+945 Peraturan: komponen berkerajang dan tanpa kerajang pada satu helaian
+946 Dilangkau: kuantiti = 0
+947 Kumpulan susun atur: model utama
+948 Kumpulan susun atur: pengumpulan
+949 Jumlah “Semakan” = jumlah merentas susun atur
+950 Ringkasan
+952 Perbezaan helaian bersih
+953 Bahan kerajang berbeza
+954 Tiada satu komponen atau peraturan pun yang dapat menghapuskan satu susun atur
+955 Tetapan lalai (kaedah sama, had masa singkat)
+956 Status sepadan dengan pelanggaran
+957 Dua fail telah dicipta:
+958 Terdapat skema bagi setiap susun atur
+959 Skema: bilangan dakwat dalam pengepala = “Jenis helaian”
+960 Skema: label Krj / Tmb / Tmd / VA 1 / VA 2 / UV / CMYK / P / Belakang sepadan dengan komponen (hadapan dan belakang)
+961 Skema: satu bahan kerajang bagi setiap lorong; had lorong kerajang
+962 Skema: semua sel, nombor komponen = kedudukan susun atur
+963 Skema (Excel) tanpa “keluarkan … helaian”; pengepala skema hanya menunjukkan helaian bersih
+964 Skema: Kod, Nombor item baharu dan “Kerajang (warna)” dalam legenda = buku kerja input
+965 Skema: legenda berada di sebelah kanan grid selepas satu lajur kosong dan tidak bertindih dengan skema
+966 Senario satu parameter
+967 Ya — secara global
+968 Istilah “Helaian bersih” digunakan di seluruh keputusan (istilah lama tiada)
+969 Susun atur ↔ helaian bersih (hijau — terbaik, Pareto)
+970 Kuantiti = 0 — baris akan dilangkau
+971 Kuantiti setiap susun atur ≥ minimum
+972 UV dan tanpa UV
+973 Varnis UV (belakang)
+974 Varnis UV: paling banyak satu jenis bagi setiap bahagian; peraturan percampuran
+975 Varnis UV: kedudukan dalam “Jenis helaian” = kedudukan komponen UV
+976 Perhatian
+977 Semua komponen input ada dalam ringkasan, kuantiti sepadan
+978 Semua helaian keputusan ada
+979 Semua percampuran dibenarkan
+980 Semua percampuran dilarang
+981 Fail .variants.json (butang “Guna varian”) = helaian “Varian pengiraan”
+982 Fail .variants.json = helaian “Varian pengiraan”
+983 Dakwat (belakang)
+984 Dakwat (hadapan)
+985 Kerajang (elemen klise)
+986 Kerajang dan timbul: kedudukan dalam “Jenis helaian” = komponen
+987 Varian ini tidak boleh digunakan sebagai tetapan program
+988 Kos susun atur (susun atur ↔ helaian)
+989 Sebahagiannya melalui suis; pasangan selebihnya disekat oleh dakwat / varnis (peraturan tetap)
+990 Apa yang perlu dilakukan
+991 Jika warnanya sama, kekalkan warna sahaja dalam lajur dan alihkan corak / klise ke “Elemen cap kerajang panas”; jika kerajang itu berbeza (kemasan, jenama), tambahkannya ke settings.json → foil_materials
+993 tiada perubahan
+994 tanpa pelanggaran
+996 biru-kelabu
+999 lilac
+1004 varian dilumpuhkan
+1005 dilumpuhkan
+1006 lebih teruk pada semua ukuran
+1007 untuk −1 susun atur
+1008 heuristik (sandaran sahaja)
+1010 pembelian klise: tidak
+1011 pembelian klise: ya
+1012 sama seperti tetapan semasa
+1014 dengan dan tanpa bahagian belakang
+1015 warna tidak dikenali
+1016 timbul dan tanpa timbul
+1018 lebih baik pada semua ukuran
+1019 biru muda pucat
+1020 kuning lemon
+1022 helaian minimum terbukti
+1023 terbaik yang ditemui dalam had masa (belum terbukti)
+1024 terbaik (Pareto)
+1025 tiada kesan pada tempahan ini: tiada pasangan komponen yang berubah keserasiannya
+1026 belum dapat ditentukan (had masa)
+1027 belum dapat ditentukan — tingkatkan had “Apa yang menghalang penambahbaikan” dan kira semula
+1028 tidak membantu (terbukti)
+1029 bukan penyekat: pelan dengan 1 susun atur lebih sedikit wujud walaupun tanpa konsesi
+1030 tidak dikira semula
+1031 tiada nilai untuk disemak
+1032 komponen tidak serasi
+1033 tidak (terbukti)
+1034 tidak (mungkin lebih sedikit)
+1035 keputusan yang serupa dijamin hanya dengan buku kerja input, fail tetapan, versi penyelesai yang sama dan “Cache penyelesai” = Tidak (atau cache dikosongkan) pada kedua-dua PC
+1036 oren-perang
+1037 keputusan utama
+1040 lorong kerajang
+1041 carian tanpa keputusan
+1042 peraturan
+1043 menghapuskan 1 susun atur
+1045 susun atur yang sama
+1046 Timbul dalam berbeza
+1047 varnis UV berbeza
+1048 klise timbul berbeza
+1049 varnis berasaskan air berbeza
+1050 varnis berasaskan air laluan ke-2 berbeza
+1051 bahan kerajang berbeza
+1052 merah jambu cerah
+1053 kelabu cerah
+1054 kelabu sederhana
+1056 format laluan berasingan lama dengan varnis berasaskan air biasa
+1057 status: ditemui dalam had — nilai yang lebih kecil tidak berjaya dalam had masa yang singkat, tetapi kemustahilannya belum dibuktikan
+1059 kelabu tua
+1060 kerajang dan tanpa kerajang
+1062 ini TIDAK membuktikan bahawa toleransi sedemikian tidak mencukupi (tingkatkan had varian)
+1064 pelanggaran toleransi — jangan guna tanpa konsesi
+1065 kapasiti helaian
+1067 toleransi khusus komponen — lajur PartTolPlusPct / PartTolMinusPct dalam buku kerja input
+1068 tiada helaian
+1069 bukan parameter aplikasi
+1070 tiada nilai untuk digunakan
+1071 toleransi khusus komponen ditetapkan dalam lajur input PartTolPlusPct / PartTolMinusPct
+1072 pelan utama
+1073 tiada perubahan
+1074 toleransi:
+1075 kuantiti tepat:
+1076 pasangan baharu pada helaian:
+1077 pasangan dipisahkan:
+1078 lebih teruk daripada #
+1079 susun atur untuk +
+1080 helaian bersih (
+1081 helaian bagi setiap susun atur)
+1082 bilangan susun atur sama, −
+1083 bilangan susun atur sama, +
+1084 helaian bersih — lebih teruk
+1085 susun atur untuk −
+1086 satu susun atur lebih sedikit
+1087 N terkecil komponen yang dibenarkan bertoleransi tanpa pelanggaran
+1088 N terkecil yang mencukupi bagi komponen yang dibenarkan bertoleransi
+1089 toleransi lebihan cetakan minimum
+1090 toleransi kekurangan cetakan minimum
+1091 Carian:
+1092 Panduan lajur
+1093 Panduan contoh
+1094 Contoh yang dibaca
+1095 Syarat
+1096 Buku kerja input tidak ditemui:
+1097 dalam toleransi:
+1098 dalam toleransi, tetapi melebihi
+1101 susun atur, helaian bersih
+1102 jenis susun atur
+1104 Fasa B
+1105 mesej maklumat
+1106 "Ya"
+1107 "Tidak"
+1108 "Dibenarkan"
+1109 "Dilarang"
+1110 "Helaian homogen sahaja"
+1111 "Satu elemen tanpa timbul"
+1112 "Sebarang campuran"
+1113 "Digabungkan dengan komponen tanpa Debossing"
+1114 "Hanya satu elemen dalam satu lorong"
+1115 "Satu elemen dan komponen tanpa kerajang"
+1116 "Elemen kerajang berbeza tanpa komponen biasa"
+1117 "Elemen kerajang berbeza dengan komponen biasa"
+1118 "Ringan"
+1119 "Sederhana"
+1120 "Berat"
+1121 "Manual"
+1124 Laporan:
+1125 Semakan kendiri: RALAT (
+1126 ) — lihat helaian “Semakan kendiri”
+1127 Semakan kendiri OK (
+1128 Status:
+1129 · semakan kendiri OK (
+1130 Selesai:
+1131 susun atur, bersih
+1132 helaian, status:
+1133 , semakan kendiri:
+1134 Templat input gagal:
+1136 Panduan syarat:
+1137 Cache penyelesai dikosongkan (fail:
+1138 (tidak aktif:
+1139 — disyorkan: “
+1141 Ditetapkan oleh mod “
+1143 ). Untuk mengubahnya, pilih “Manual”.
+1144 lalai
+1145 contohnya
+1147 s bagi setiap kumpulan komponen + penambahbaikan
+1148 Daripada
+1150 saat. Lalai
+1152 (tiada dalam buku kerja input)
+1153 “Komponen stok” = Tidak
+1154 Pemalar mesin (settings.json → machine): bilangan maksimum lorong kerajang (sisipan) =
+1155 minimum terbukti:
+1158 Tidak dapat menyemak folder kongsi kemas kini:\n\n
+1159 Tidak dapat melancarkan pemasang:\n\n
+1160 Komponen pemasang tidak ditemui:\n
+1161 Krj:
+1166 UV:
+1176 panduan syarat
+1177 panduan format dan pemprosesan
+1178 Dijana
+1179 baris contoh
+1180 helaian “
+1181 setiap baris menunjukkan
+1182 cara kemasukan yang disokong
+1183 Ini bukan tempahan sebenar
+1184 sintetik
+1185 Tugas
+1186 Tukar hamparan pengeluaran
+1187 Kalkulator hanya membaca helaian ini
+1188 sel kosong bermaksud
+1189 Satu komponen bagi setiap baris
+1190 mesti unik dalam buku kerja
+1191 Kuantiti
+1192 bilangan bulat unit
+1193 rekodkan ini dalam laporan penukaran
+1194 biarkan kosong
+1195 Output mestilah .xlsx yang mengandungi NILAI
+1196 tidak sepatutnya ada ralat
+1197 Setiap lajur dilindungi
+1198 baris contoh:
+1199 kalkulator melangkau
+1200 Setiap baris mempunyai tahap
+1201 gunakan format ini
+1202 diterima
+1203 kalkulator melaporkan
+1204 kalkulator mengeluarkan mesej
+1205 dikecualikan daripada pengiraan
+1206 Templat tidak mengandungi baris yang akan ditolak oleh kalkulator
+1207 amaran:
+1208 mesej maklumat:
+1209 Lihat mesej
+1210 menunjukkan cara kalkulator membaca setiap baris
+1211 Templat tidak mengandungi formula
+1212 Kamus warna kerajang
+1213 Templat tidak bergantung pada tetapan pengiraan semasa
+1214 tetapan lalai
+1215 Templat mengandungi contoh PELBAGAI, bukan tempahan sebenar
+1216 ini dijangka
+1217 Keperluan buku kerja
+1218 fail sementara
+1219 baris pengepala
+1220 ralat
+1221 Pengepala lajur mesti unik
+1222 Lajur boleh dalam sebarang tertib
+1223 Lajur wajib
+1224 Pilihan
+1225 Baris yang kosong sepenuhnya dilangkau
+1226 Kalkulator tidak mengubah suai buku kerja input
+1227 Peraturan kemasukan data
+1228 Kosong bermaksud
+1229 ruang berlebihan dan ruang tidak terputus digabungkan
+1230 Huruf besar/kecil dan huruf Cyrillic/Latin yang serupa
+1231 tidak menjadikan nama
+1232 berbeza
+1233 Hadapan / belakang
+1234 sebelum “+” pertama ialah bahagian hadapan
+1235 semua selepasnya ialah bahagian belakang
+1236 Nilai toleransi SENTIASA dalam peratusan
+1237 Mengikut lajur
+1238 Nama kosong
+1239 amaran
+1240 Had klise kerajang
+1241 TIDAK menerima
+1242 Diterima dengan amaran
+1243 Isian yang kabur
+1244 kalkulator akan membaca
+1245 Mesej kalkulator
+1246 Aliran kerja
+1247 Simpan buku kerja .xlsx yang mengandungi nilai
+1248 Baris:
+1249 Komponen:
+1250 Dakwat:
+1251 Kerajang:
+1252 Varnis:
+1258 {0} — bertentangan
+1259 {0} (= lalai)
+1260 {0}: Ya
+1261 {0}: Tidak
+1262 RALAT: {0}
+1263 RALAT {0}
+1264 N bersama: kumpulan {0} — varian “kuantiti tepat”
+1265 Susun atur alternatif: kumpulan {0}
+1266 Apa yang menghalang penambahbaikan: kumpulan {0}
+1267 Kos susun atur: kumpulan {0}, {1}
+1268 {0} susun atur
+1269 {0} susun atur
+1270 Penambahbaikan: langkah {0} (susun atur {1})
+1271 Varian: {0}/{1} (proses: {2})
+1272 Varian: {0}/{1}
+1273 Pasangan dan carian: {0}/{1} (proses: {2})
+1274 Pasangan dan carian: {0}/{1}
+1276 Keputusan: {0}
+1277 Kaedah: {0}
+1278 Perbandingan: {0}
+1279 Ralat: {0}
+1280 Laporan: {0}
+1281 Dibatalkan oleh pengguna. Fail tidak lengkap dibuang: {0}
+1282 Status: {0} · semakan kendiri OK ({1}/{2}) · susun atur: {3} (had bawah {4}) · helaian bersih: {5} · {6} s
+1283 Semakan kendiri: RALAT ({0}) — lihat helaian “Semakan kendiri”
+1284 Keputusan gagal dalam semakan kendiri: {0}
+1285 Susun atur: {0} (had bawah {1}; minimum terbukti: {2}) · helaian bersih: {3} · pelanggaran: {4}
+1286   {0}. #{1} {2} — {3} susun atur, {4} helaian bersih
+1287 Masa: {0} · panggilan CP-SAT: {1}, had masa dicapai: {2}
+1288 {0} — {1} s ({2} %)
+1289 Amaran: {0} panggilan penyelesai dihentikan oleh masa sebenar dan bukannya had deterministik — bahagian keputusan ini mungkin berbeza pada PC lain (helaian “Masa setiap peringkat”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; sandaran PuLP/HiGHS/CBC (hanya tanpa CP-SAT): tingkatkan had masa penasihat.
+1290 Semakan buku kerja input: {0}
+1291 Varian #{0} “{1}” digunakan: {2}
+1292 Fail: {0}. Pilih satu baris dan klik “Guna yang dipilih”.
+1293 Kalkulator susun atur • Print Plan Solver {0}
+1294 Cache penyelesai dikosongkan (fail: {0}).
+1295 dipilih: {0} (tidak aktif: “Komponen stok” = Tidak)
+1296 dipilih: {0}
+1297 Templat input: ralat — {0}
+1298 Parameter mengandungi ralat: {0}
+1299 Fail tidak ditemui: {0}
+1300 Fail tetapan: {0}
+1301 settings.json rosak ({0}) — tetapan lalai telah digunakan. Fail tidak diubah.
+1302 user_settings.json rosak ({0}) — tetapan lalai telah digunakan.
+1303 Tetapan saya (user_settings.json) mengandungi ralat: {0} — nilai lalai telah digunakan.
+1304 {0}–{1}, lalai {2}
+1305 Daripada {0} hingga {1} saat. Lalai {2} s.
+1306 Ditetapkan oleh mod “{0}” ({1}). Untuk mengubahnya, pilih mod “Manual”.
+1307 Teras CPU: {0} — disyorkan: “{1}”. {2}
+1308 sehingga lebih kurang {0} {1} bagi setiap kumpulan komponen + penambahbaikan {2}; varian — sehingga lebih kurang {3} bagi setiap kumpulan dalam setiap senario
+1309 Pemalar mesin (settings.json → machine sahaja): bilangan maksimum lorong kerajang (sisipan) = {0}.
+1310 “{0}”: “{1}” tidak mungkin dengan tetapan semasa — “{2}” dipilih.
+1311 “{0}” dipudarkan: {1}.
+1312 “{0}” tidak aktif: {1}.
+1313 Print Plan Solver {0}. Log perubahan penuh terdapat dalam CHANGELOG.md.
+1314 versi {0}
+1315 Templat input: {0}
+1316 Panduan syarat: {0}
+1317 Baris contoh: {0}; mesej kalkulator bagi templat: ralat {1}, amaran {2} (disengajakan — lihat helaian “Panduan baris”).
+1318 Folder: {0}
+1320 {0} (tiada dalam buku kerja input)
+1321 Belum diisi: {0}
+1322 Model tepat (OR-Tools CP-SAT) mengikut kumpulan (heuristik: {0} → {1} susun atur)
+1323 Model tepat ({0}) mengikut kumpulan (heuristik: {1} → {2} susun atur)
+1324 {0} → heuristik (sandaran sahaja)
+1325 PuLP/HiGHS: highspy gagal dimuatkan: {0}
+1326 Susun atur sebelum/selepas: {0} → {1}; di luar toleransi: {2}; melebihi N dengan toleransi: {3}; helaian bersih: {4}
+1327 OK ({0}/{1})
+1328 VA laluan 1: {0}; VA laluan 2: {1}; UV: {2}
+1329 hadapan — {0}
+1330 belakang — {0}
+1332 OR-Tools CP-SAT: {0} komponen bertoleransi lebih banyak daripada yang dibenarkan — tingkatkan “{1}” atau benarkan percampuran
+1333 N bersama diagihkan antara kumpulan (tidak mencukupi untuk semua): kumpulan — {0}
+1334 had bawah dicapai ({0})
+1335 Untuk mendapatkan {0} dan bukannya {1}: Pilihan A — lebihan cetakan sahaja: {2}
+1336 Pilihan B — kekurangan cetakan sahaja: {0}. Toleransi khusus komponen — lajur PartTolPlusPct / PartTolMinusPct, atau mod “susun atur minimum”.
+1337 Pilihan B — kekurangan cetakan sahaja: {0}
+1338 mustahil walaupun dengan konsesi sehingga {0} % daripada kuantiti (terbukti)
+1339 mustahil walaupun dengan konsesi sehingga {0} % daripada kuantiti (belum dapat ditentukan dalam had masa)
+1340 “{0}” = Dibenarkan: +{1} pasangan dalam kumpulan, +{2} pasangan dengan kumpulan lain (lihat “Varian pengiraan” dan “Penyekatan kumpulan”)
+1341 Kurang daripada {0} adalah mustahil: sebanyak itu komponen dalam kumpulan tidak serasi secara berpasangan (dakwat, varnis, kerajang, timbul).
+1342 belakang: {0}
+1343 Jumlah dakwat {0} > {1}
+1345 Dihapuskan oleh suis: {0}
+1346 kump.{0}: {1}
+1347 dengan bilangan susun atur yang sama, tanpa pelanggaran dan dengan helaian paling banyak +{0} % — tidak ditemui dalam had masa penasihat; kumpulan dengan pelanggaran toleransi atau helaian separa tidak dipertimbangkan
+1348 ya: −{0} susun atur
+1349 {0} susun atur, helaian bersih {1}
+1350 Dalam toleransi, tetapi melebihi {0} komponen: dicetak {1}, dibenarkan {2}
+1351 Dalam toleransi, tetapi melebihi {0} komponen
+1352 Kuantiti berada dalam toleransi, tetapi lebih banyak komponen daripada yang dibenarkan berbeza daripada kuantiti tempahan ({0}) — tingkatkan N atau benarkan percampuran
+1353 Kerajang dimasukkan dalam format “Foil” lama (warna dan elemen dalam satu nama; baris: {0})
+1354 Tiada norma penyediaan mesin bagi {0} dakwat — kumpulan {1} dakwat digunakan
+1355 {0}: dicetak {1}, dibenarkan {2}
+1356 Komponen: {0}, kuantiti: {1} unit, kumpulan serasi: {2}, susun atur sekurang-kurangnya: {3}
+1357 Ralat: {0}, amaran: {1}. Buku kerja boleh dikira.
+1358 Ralat: {0}, amaran: {1}. Betulkan ralat dalam buku kerja input sebelum mengira.
+1359 “Elemen cap kerajang panas” = “{0}”: mengandungi nota / tarikh “{1}”
+1360 “Kedudukan klise kerajang” = {0} → 0 selepas dibundarkan ke bawah — tanpa had
+1361 “Kedudukan klise kerajang” = {0}, tetapi tiada kerajang dinyatakan — nombor diabaikan dan tidak mengehadkan penempatan
+1362 “Warna kerajang” = “{0}”: warna tidak dikenali
+1363 “Warna kerajang” = “{0}”: kelihatan seperti “{1}”, tetapi mempunyai perkataan tambahan “{2}” — diterima sebagai bahan berasingan (gelung kerajang) “{3}”
+1364 “Warna kerajang” = “{0}”: kelihatan seperti “{1}”, tetapi mempunyai perkataan tambahan “{2}”
+1365 Lebih daripada satu “+” dalam dakwat / varnis (baris: {0})
+1366 Elemen cap kerajang panas: nama serupa dengan ejaan berbeza digabungkan: {0}
+1367 Warna kerajang (seperti dalam fail): nama serupa dengan ejaan berbeza digabungkan: {0}
+1368 Timbul: nama serupa dengan ejaan berbeza digabungkan: {0}
+1369 Dakwat serupa dengan ejaan berbeza digabungkan: {0}
+1370 {0}: nama serupa dengan ejaan berbeza digabungkan: {1}
+1371 Kekalkan warna sahaja dalam lajur; corak / klise dimasukkan ke dalam “Elemen cap kerajang panas”. Jika tidak, ia menjadi bahan berasingan “{0}”
+1372 {0}: “{1}” tidak kelihatan seperti nama varnis
+1373 Dakwat diasingkan dengan koma — dibaca sebagai dakwat berasingan (baris: {0})
+1374 Kerajang “{0}”: bahan tidak dikenali — diterima sebagai bahan berasingan “{1}”
+1375 Kerajang “{0}”: nama mengandungi nota / tarikh “{1}”
+1376 Buku kerja input tidak ditemui: {0}
+1377 susun atur {0}, helaian bersih {1}, lebihan cetakan {2} unit
+1378 lebih teruk daripada #{0}
+1379 toleransi: {0}
+1380 kuantiti tepat: {0}
+1381 pasangan baharu pada helaian: {0}
+1382 pasangan dipisahkan: {0}
+1383 −{0} susun atur untuk +{1} helaian bersih ({2} helaian bagi setiap susun atur)
+1384 +{0} susun atur untuk −{1} helaian bersih
+1385 bilangan susun atur sama, −{0} helaian bersih
+1386 bilangan susun atur sama, +{0} helaian bersih — lebih teruk
+1387 ★ pengurangan susun atur paling menguntungkan: {0}
+1388 Timbul pada helaian: {0}
+1389 Elemen kerajang dalam satu lorong: {0}
+1390 Timbul dalam pada helaian: {0}
+1391 Toleransi lebihan {0} %
+1392 Toleransi kekurangan {0} %
+1393 Helaian minimum bagi setiap susun atur {0}
+1394 Toleransi untuk {0} komponen
+1395 Satu komponen pada paling banyak {0} susun atur
+1396 Campuran CMYK dan Pantone dibenarkan + toleransi lebihan {0} %
+1397 Campuran CMYK dan Pantone dibenarkan + toleransi untuk {0} komponen
+1398 Pasangan: {0} + {1}
+1399 Carian: toleransi lebihan minimum {0}
+1400 Carian: toleransi kekurangan minimum {0}
+1401 {0} = {1} (semasa {2})
+1402 nilai yang disemak: {0}
+1403 status: belum dapat ditentukan — tidak ditemui dalam {0} pada had masa yang singkat
+1404 Nasihat kumpulan {0}, pilihan {1}: {2}
+1405 #{0} lebih {1} %
+1406 #{0} kurang {1} %
+1407 Bukan tetapan program: {0}
+1408 separa: {0}
+1409 minimum {0}
+1410 input {0}, ringkasan {1}
+1411 Setiap komponen dalam toleransi (+{0} % / −{1} %, toleransi khusus komponen)
+1412 Setiap komponen dalam toleransi (+{0} % / −{1} %)
+1413 Dakwat pada setiap bahagian ≤ {0} dan “Bilangan dakwat” = bahagian yang lebih banyak
+1414 Skema: satu bahan kerajang bagi setiap lorong{0}; had lorong kerajang
+1415 status {0}
+1416 kumpulan {0} / {1}
+1417 {0} pendua
+1418 Komponen dengan kuantiti ≠ tempahan ≤ N ({0}); “Dalam toleransi” dalam “Ringkasan komponen” = kiraan bebas
+1419 dengan toleransi: {0}, dibenarkan: {1}, “Dalam toleransi”: {2}
+1420 halaman {0}, susun atur {1}
+1421 nasihat yang disemak: {0}
+1422 grid {0} lajur, legenda bermula dari {1}
+1423 “Peraturan”: geometri helaian = parameter larian ({0} × {1} = {2})
+1424 Setiap komponen pada paling banyak “Bilangan maksimum susun atur bagi setiap komponen” ({0}) susun atur; lajur “Ringkasan komponen” = kiraan bebas
+1425 maksimum: {0}
+1426 elemen pendek: {0}
+1427 Kumpulan {0} ({1} komponen)
+1428 Kumpulan {0} ({1} komponen) — “kuantiti tepat” (N bersama)
+1429 susun atur: {0}
+1430 langkah diterima: {0}
+1431 kumpulan {0}: teras ketidakbolehlaksanaan, pengiraan {1}, dalam teras {2}
+1432 kumpulan {0}: {1}
+1433 proses: {0}
+1434 senario yang dikira semula: {0}
+1435 serupa mengikut parameter (keputusan diambil daripada yang pertama): {0}
+1436 jumlah masa proses pekerja {0} s

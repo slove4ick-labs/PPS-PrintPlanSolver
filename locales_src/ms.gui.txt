@@ -1,0 +1,67 @@
+264 Kemas kini tersedia
+265 Kemas kini automatik
+266 Anda menggunakan versi terkini.
+267 Kemas kini automatik tersedia dalam binaan EXE mudah alih.
+268 Versi baharu tersedia.
+269 Versi semasa:
+270 Perubahan:
+271 Zum keluar (Ctrl + −)
+272 Zum masuk (Ctrl + +)
+273 Had lalai
+274 Muat semula senarai daripada buku kerja input
+275 Perubahan yang akan digunakan
+287 Warna kerajang yang berbeza dalam satu lorong tidak dibenarkan.
+291 0 = tanpa had
+292 “Varian pengiraan”:
+293 Varian: carian N / toleransi minimum
+294 s
+295 contohnya 15 atau 0.5
+296 Tidak tersedia: “Susun atur alternatif” ditetapkan kepada 0
+300 Pilih satu baris.
+301 Pilih tepat dua fail (Ctrl+klik).
+302 Semak data input. Lihat log dan laporan untuk butiran.\n\n
+303 PDF belum dicipta. Jalankan pengiraan terlebih dahulu.
+304 Tidak dapat menyimpan user_settings.json
+306 Pilih fail
+307 Buku kerja keputusan
+308 Pilih DUA buku kerja keputusan
+309 Templat fail input
+310 PDF skema
+311 Pemprosesan dihentikan
+312 Tetapan saya
+314 Semakan buku kerja input
+316 Tetapan lalai dipulihkan.
+317 Menghentikan pengiraan…
+318 Keputusan:
+319 Kaedah:
+320 Perbandingan:
+321 Pilih folder keputusan.
+324 Bandingkan keputusan
+325 Peraturan bagi larian terakhir
+326 Pengiraan sedang berjalan
+329 settings.json: header_row mestilah integer yang lebih besar daripada atau sama dengan 1
+330 Nilai wajib tiada:
+331 Masukkan nombor
+334 (tidak aktif: “Komponen stok” = Tidak)
+346 Masa:
+815 contohnya 3
+816 Guna varian
+817 masukkan saat sebagai nombor
+818 Ralat kemas kini automatik
+819 objek JSON dijangka
+820 Tidak dapat memulakan pemasang:\n\n
+821 Tidak dapat menyediakan kemas kini:\n\n
+822 Tidak dapat menyediakan pemasang:\n\n
+823 Komponen pemasangan tidak ditemui:\n
+824 Keputusan gagal dalam semakan kendiri:
+825 Tidak dapat memadamkan pengemas kini sementara
+826 Tidak dapat menulis log kemas kini
+827 Tidak dapat menyemak folder kemas kini rangkaian:\n\n
+828 \nJangan hantar untuk dicetak — lihat helaian “Semakan kendiri”.
+829 \nTetapan tersimpan anda akan ditimpa dengan nilai lalai.
+830 Pasangan suis yang paling mempengaruhi keputusan; 0 = tidak dikira.
+831 0 = automatik: sehingga 4 proses, satu bagi setiap 2 teras CPU; 1 = berjujukan.
+832 Pekerja CP-SAT. Dalam mod deterministik, nombor ini (bukan teras PC) yang menentukan keputusan.
+833 (untuk pengguna lain: letakkan di sebelah program — fail ini diutamakan berbanding settings.json)
+834 Berapa banyak susun atur lain dengan bilangan jenis susun atur yang sama untuk dipaparkan (helaian “Susun atur alternatif”); 0 = tidak dicari.
+835 Untuk perbandingan dengan PC lain: “Cache penyelesai” = Ya — permulaan pengiraan bergantung pada larian terdahulu pada PC ini. Untuk keputusan yang sama pada kedua-dua PC, tetapkan “Cache penyelesai” = Tidak (tab “Penyelesai dan masa”) dan kira semula.

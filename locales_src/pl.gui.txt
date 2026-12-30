@@ -1,0 +1,67 @@
+264 Dostępna aktualizacja
+265 Automatyczne aktualizacje
+266 Masz najnowszą wersję.
+267 Automatyczne aktualizacje są dostępne w przenośnej wersji EXE.
+268 Dostępna jest nowa wersja.
+269 Bieżąca wersja:
+270 Zmiany:
+271 Zmniejsz skalę (Ctrl + −)
+272 Zwiększ skalę (Ctrl + +)
+273 Domyślne limity
+274 Odśwież listę ze skoroszytu wejściowego
+275 Zmiany do zastosowania
+287 Różne kolory folii w jednym pasie są niedozwolone.
+291 0 = bez ograniczeń
+292 „Warianty obliczeń”:
+293 Warianty: szukanie minimalnego N / tolerancji
+294 s
+295 na przykład 15 lub 0,5
+296 Niedostępne: „Alternatywne rozkłady” = 0
+300 Wybierz wiersz.
+301 Wybierz dokładnie dwa pliki (Ctrl + kliknięcie).
+302 Sprawdź dane wejściowe. Szczegóły w dziennikach i raporcie.\n\n
+303 Plik PDF nie został jeszcze utworzony. Najpierw uruchom obliczenia.
+304 Nie udało się zapisać user_settings.json
+306 Wybierz plik
+307 Skoroszyt wyników
+308 Wybierz DWA skoroszyty wyników
+309 Szablon wejściowy
+310 PDF schematów
+311 Przetwarzanie zatrzymane
+312 Moje ustawienia
+314 Sprawdzenie skoroszytu wejściowego
+316 Przywrócono ustawienia domyślne.
+317 Zatrzymywanie obliczeń…
+318 Wynik: 
+319 Metoda: 
+320 Porównanie: 
+321 Wybierz folder wyników.
+324 Porównaj wyniki
+325 Reguły ostatniego uruchomienia
+326 Obliczenia trwają
+329 settings.json: header_row musi być liczbą całkowitą nie mniejszą niż 1
+330 Brak wymaganych wartości: 
+331 Wpisz liczbę
+334  (nieaktywne: „Elementy magazynowe” = Nie)
+346 Czas: 
+815 na przykład 3
+816 Zastosuj wariant
+817 wpisz sekundy jako liczby
+818 Błąd automatycznej aktualizacji
+819 oczekiwano obiektu JSON
+820 Nie udało się uruchomić instalatora:\n\n
+821 Nie udało się przygotować aktualizacji:\n\n
+822 Nie udało się przygotować instalatora:\n\n
+823 Nie znaleziono składnika instalacyjnego:\n
+824 Wynik nie przeszedł autokontroli: 
+825 Nie udało się usunąć tymczasowego programu aktualizującego
+826 Nie udało się zapisać dziennika aktualizacji
+827 Nie udało się sprawdzić sieciowego folderu aktualizacji:\n\n
+828 \nNie przekazuj go do druku — zobacz arkusz „Autokontrola”.
+829 \nZapisane ustawienia zostaną zastąpione domyślnymi.
+830 Pary przełączników, które najbardziej zmieniły wynik; 0 = nie obliczaj.
+831 0 = automatycznie: do 4 procesów, po jednym na 2 rdzenie procesora; 1 = kolejno.
+832 Wątki CP-SAT. W trybie deterministycznym wynik określa ta liczba (a nie rdzenie komputera).
+833   (dla innego użytkownika: umieść obok programu — ma pierwszeństwo przed settings.json)
+834 Ile innych rozkładów z taką samą liczbą typów pokazać (arkusz „Alternatywne rozkłady”); 0 = nie szukaj.
+835 Do porównania z innym komputerem: „Pamięć podręczna rozwiązań” = Tak — start obliczeń zależy od wcześniejszych uruchomień na tym komputerze. Aby uzyskać identyczne wyniki na obu komputerach, ustaw „Pamięć podręczna rozwiązań” = Nie (karta „Solwer i czas”) i przelicz ponownie.

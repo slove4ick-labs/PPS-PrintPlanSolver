@@ -1,0 +1,67 @@
+264 K dispozícii je aktualizácia
+265 Automatické aktualizácie
+266 Máte najnovšiu verziu.
+267 Automatické aktualizácie sú dostupné v prenosnej zostave EXE.
+268 K dispozícii je nová verzia.
+269 Aktuálna verzia:
+270 Zmeny:
+271 Oddialiť (Ctrl + −)
+272 Priblížiť (Ctrl + +)
+273 Predvolené limity
+274 Obnoviť zoznam zo vstupného zošita
+275 Zmeny na použitie
+287 Rôzne farby fólie v rovnakom páse nie sú povolené.
+291 0 = bez obmedzenia
+292 „Varianty výpočtu“:
+293 Varianty: hľadanie minimálneho N / tolerancie
+294 s
+295 napríklad 15 alebo 0,5
+296 Nedostupné: „Alternatívne rozloženia“ je nastavené na 0
+300 Vyberte riadok.
+301 Vyberte presne dva súbory (Ctrl+kliknutie).
+302 Skontrolujte vstupné údaje. Podrobnosti nájdete v protokoloch a správe.\n\n
+303 PDF ešte nebolo vytvorené. Najprv spustite výpočet.
+304 Nepodarilo sa uložiť user_settings.json
+306 Vyberte súbor
+307 Výsledný zošit
+308 Vyberte DVA výsledné zošity
+309 Vstupná šablóna
+310 PDF so schémami
+311 Spracovanie zastavené
+312 Moje nastavenia
+314 Kontrola vstupného zošita
+316 Predvolené nastavenia boli obnovené.
+317 Zastavuje sa výpočet…
+318 Výsledok: 
+319 Metóda: 
+320 Porovnanie: 
+321 Vyberte výstupný priečinok.
+324 Porovnať výsledky
+325 Pravidlá posledného spustenia
+326 Prebieha výpočet
+329 settings.json: header_row musí byť celé číslo väčšie alebo rovné 1
+330 Chýbajú povinné hodnoty: 
+331 Zadajte číslo
+334  (neaktívne: „Skladové diely“ = Nie)
+346 Časy: 
+815 napríklad 3
+816 Použiť variant
+817 zadajte sekundy ako čísla
+818 Chyba automatickej aktualizácie
+819 očakával sa objekt JSON
+820 Nepodarilo sa spustiť inštalátor:\n\n
+821 Nepodarilo sa pripraviť aktualizáciu:\n\n
+822 Nepodarilo sa pripraviť inštalátor:\n\n
+823 Inštalačný komponent sa nenašiel:\n
+824 Výsledok neprešiel autokontrolou: 
+825 Nepodarilo sa odstrániť dočasný aktualizátor
+826 Nepodarilo sa zapísať protokol aktualizácie
+827 Nepodarilo sa skontrolovať sieťový priečinok aktualizácií:\n\n
+828 \nNeposielajte do tlače — pozrite si hárok „Autokontrola“.
+829 \nVaše uložené nastavenia budú prepísané predvolenými.
+830 Dvojice prepínačov, ktoré zmenili výsledok najviac; 0 = nepočítať.
+831 0 = automaticky: najviac 4 procesy, jeden na 2 jadrá CPU; 1 = postupne.
+832 Pracovné vlákna CP-SAT. V deterministickom režime výsledok určuje toto číslo (nie počet jadier PC).
+833   (pre iného používateľa: umiestnite ho vedľa programu — má prednosť pred settings.json)
+834 Koľko ďalších rozložení s rovnakým počtom typov rozloženia zobraziť (hárok „Alternatívne rozloženia“); 0 = nehľadať.
+835 Pri porovnaní s iným PC: „Vyrovnávacia pamäť riešiča“ = Áno — začiatok výpočtu závisí od predchádzajúcich behov na tomto PC. Pre rovnaké výsledky na oboch PC nastavte „Vyrovnávacia pamäť riešiča“ = Nie (karta „Riešič a čas“) a prepočítajte znova.

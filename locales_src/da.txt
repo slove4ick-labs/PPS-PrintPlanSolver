@@ -1,0 +1,267 @@
+!name=Dansk
+!fallback=en
+!lacquer_keywords=lak,mat,blank,glans,vandbaseret,uv,perlemor,glitter,struktur,tekstur,sand,metallic,primer
+001 Arktyper
+002 Skemaer
+003 Fordelingsmatrix
+004 Oversigt over emner
+005 Kontrol
+006 Selvkontrol
+007 Beregningsvarianter
+008 Problemer
+009 Emner
+010 Regler
+011 Typereserve
+012 Gruppeblokering
+013 Typeomkostninger
+014 Alternative opstillinger
+015 Hindringer
+016 Tid pr. trin
+017 Variantdiagram
+018 Emne
+019 Påkrævet oplag
+020 Farver på forsiden
+021 Vandbaseret lak, 1. gennemløb
+022 Vandbaseret lak, 2. gennemløb
+023 UV-lak på forsiden
+024 Folie
+025 Prægning
+026 Dybprægning
+027 Klichépositioner til folie
+028 Kode
+029 Nyt varenummer
+030 Foliens farve
+031 Folieelementer
+032 Overskudstolerance for emnet, %
+033 Underskudstolerance for emnet, %
+034 Nr.
+035 Bestilt, stk.
+036 Trykt, stk.
+037 Status
+038 Emner på arket (nr. navn:positioner)
+039 Nettoark
+040 Ja
+041 Nej
+042 Tilladt
+043 Forbudt
+044 Kun homogent ark
+045 Ét element uden prægning
+046 Vilkårlig blanding
+047 Sammen med emner uden dybprægning
+048 Kun ét element pr. bane
+049 Ét element og emner uden folie
+050 Forskellige folieelementer uden almindelige emner
+051 Forskellige folieelementer og almindelige emner
+052 Let
+053 Mellem
+054 Tung
+055 Manuel
+056 Input og normer
+057 Heuristik
+058 Nøjagtig model pr. gruppe
+059 Rådgiver til typereduktion
+060 Omkostning ved opstillingstypen
+061 Excel-resultat
+062 PDF-skemaer
+063 Fol.:
+064 Præg.:
+065 Dyb.:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 BAGSIDE:
+070 BAGSIDE VL 1:
+071 BAGSIDE VL 2:
+072 BAGSIDE UV:
+073 PMS:
+074 Hologram
+075 Rosaguld
+076 Sølv
+077 Guld
+078 Kobber
+079 Bronze
+080 Hvid
+081 Sort
+082 Bordeaux
+083 Rød
+084 Hindbær
+085 Pink
+086 Orange
+087 Gul
+088 Rav
+089 Grøn
+090 Turkis
+091 Lyseblå
+092 Blå
+093 Violet
+094 Grå
+095 Brun
+096 Beige
+097 Perlemor
+098 Gennemsigtig
+099 Ikke-genkendt farve
+100 Ark
+101 Arktype
+102 Opstilling
+103 Position
+104 Foliemateriale
+105 Foliekliché
+106 Foliebane
+107 Vandbaseret lak
+108 UV-lak
+109 Bagside
+110 Maskinopsætning
+111 Lagerejemner
+112 Pantone
+113 Arkgeometri
+114 For- og bagside
+115 Antal og navne på farver
+116 Blanding af CMYK og Pantone på ét ark
+117 UV-lak blandet med emner uden UV
+118 Folie og emner uden folie på ét ark
+119 Forskellige foliematerialer på ét ark
+120 Folieelementer i én bane
+121 Prægning på arket
+122 Dybprægning på arket
+123 Delvist restark
+124 Oplagstolerance
+125 Normer for maskinopsætning
+126 Foliepositioner pr. emne på et ark
+127 Køb af folieklichéer
+128 Folianbaner (maskingrænse)
+129 Antal ark (automatisk)
+130 Maksimalt antal opstillingstyper pr. emne
+131 Optimeringsrækkefølge og løsere
+132 Løserens tidsgrænser
+133 Typereserve og rådgiver
+134 Opstillingsomkostning
+135 Opstillingspulje
+136 Nedre grænse for opstillingstyper
+137 Reproducerbarhed og cache
+138 Finjustering af to eller tre opstillinger
+139 Beregningstilstande
+140 Modstridende kontakter
+141 Hvad hindrer forbedring
+142 Emnespecifik tolerance
+143 Oplag, lakker og tomme værdier
+144 Parametre, der kun indstilles i appen
+145 Sprog
+146 Tema
+147 Grænsefladeskala
+148 Arkskemaer
+149 tom position
+150 Fol.: varmfolieprægning; Præg.: prægning; Dyb.: dybprægning; VL 1 / VL 2: vandbaserede lakker pr. gennemløb; UV: UV-lak; BAGSIDE: bagside; PMS: Pantone-farver. Positionerne ændres ikke under hele oplaget.
+151 ikke-genkendt farve
+152 uden folie
+153 Bagside
+154 Forside
+155 uden farver
+156 indføring langs kolonner ↓
+157 indføring langs rækker →
+158 nettoark
+159 DELVIST
+160 tomme positioner
+161 farver
+162 Positioner
+163 Folie (farve)
+164 Prægning / Dybprægning
+165 Vandbaseret lak, 1. gennemløb (forside)
+166 Vandbaseret lak, 2. gennemløb (forside)
+167 UV-lak (forside)
+168 CMYK
+169 Bagside: farver; VL 1; VL 2; UV
+170 Ark:
+171 Inputkolonner:
+172 Aktive indstillinger:
+173 Søg efter opdateringer
+174 System
+175 Mørk
+176 Beregning
+177 Parametre
+178 Nyheder
+179 Beregner til trykplanlægning
+180 Version
+181 Input-projektmappe
+182 Fil med normer for maskinopsætning
+183 Resultatmappe
+184 Gennemse
+185 Opret trykplan
+186 Annuller beregning
+187 Stopper…
+188 Oversigt over seneste beregning
+189 Kontroller input-projektmappen
+190 Anvend alternativ…
+191 Sammenlign resultater…
+192 Skabelon til inputfil…
+193 Behandlingsregler
+194 Åbn resultat
+195 Åbn PDF med skemaer
+196 Åbn resultatmappen
+197 Åbn logge
+198 Indstillingsfil
+199 Log
+200 Farver og lakker
+201 Folie og prægning
+202 Oplag, tolerance, maskinopsætning
+203 Løser og tid
+204 Beregningstilstand
+205 Estimat
+206 Annuller
+207 Husk mine indstillinger
+208 Gendan standardindstillinger
+209 Ryd løserens cache
+210 Luk
+211 Anvend markerede
+212 Scenarie
+213 Opstillinger
+214 Overtrædelser
+215 Score
+216 Niveau
+217 Række
+218 Meddelelse
+219 Handling
+220 Baner pr. ark (lang side)
+221 Emner pr. bane (kort side)
+222 Mindste antal nettoark pr. opstillingstype
+223 Bland CMYK og Pantone på ét ark
+224 Bland emner med og uden UV-lak
+225 Dybprægning på ét ark
+226 Prægning på ét ark
+227 Overskudstolerance, %
+228 Underskudstolerance, %
+229 Anvend tolerance på højst N emner
+230 Brug normer for maskinopsætning
+231 Tillad køb af ekstra folieklichéer
+232 Delvist restark (tomme positioner)
+233 Lagerejemner: ingen grænse for overskudstolerance
+234 Lagerejemner (liste)
+235 Løserens cache
+236 Kan blandes med emner uden dybprægning
+237 Ét folieelement pr. bane
+238 Ét folieelement og emner uden folie
+239 Forskellige folieelementer og emner uden folie
+240 Læser og kontrollerer data
+241 Selvkontrol af resultatet
+242 Annulleret af brugeren.
+243 Beregningen blev annulleret
+244 Stopper beregningen…
+245 Der er overtrædelser
+246 FEJL
+247 Fejl
+248 Advarsel
+249 Heuristisk søgning: variant {0}/{1}
+250 Nøjagtig model: gruppe {0}/{1} ({2} emner)
+251 Færdig: {0} opstillinger, {1} nettoark, status: {2}, selvkontrol: {3}
+252 ingen
+253 Blå ramme
+254 optrukken
+255 stiplet
+256 dobbelt
+257 kun bagside
+258 begge sider
+259 positionerne ændres ikke under hele oplaget
+260 udfyldning: {0}
+@position one={count} position | other={count} positioner
+@column one={count} kolonne | other={count} kolonner
+@row one={count} række | other={count} rækker
+@flow one={count} foliebane | other={count} foliebaner

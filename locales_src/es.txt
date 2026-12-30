@@ -1,0 +1,267 @@
+!name=Español (España)
+!fallback=en
+!lacquer_keywords=barniz,mate,brillante,acuoso,uv,nacarado,purpurina,textura,arena,metalizado,imprimación
+001 Tipos de hoja
+002 Esquemas
+003 Matriz de distribución
+004 Resumen de piezas
+005 Comprobación
+006 Autocomprobación
+007 Variantes de cálculo
+008 Problemas
+009 Piezas
+010 Reglas
+011 Reserva de tipos
+012 Bloqueo de grupos
+013 Coste de tipos
+014 Distribuciones alternativas
+015 Bloqueos
+016 Tiempos por etapa
+017 Gráfico de variantes
+018 Pieza
+019 Cantidad requerida
+020 Colores del anverso
+021 Barniz acuoso, 1.ª pasada
+022 Barniz acuoso, 2.ª pasada
+023 Barniz UV del anverso
+024 Foil
+025 Relieve (gofrado)
+026 Bajorrelieve
+027 Posiciones de cliché de foil
+028 Código
+029 Nuevo número de artículo
+030 Color del foil
+031 Elementos de estampado de foil
+032 Tolerancia de exceso de la pieza, %
+033 Tolerancia de defecto de la pieza, %
+034 N.º
+035 Pedido, uds.
+036 Impreso, uds.
+037 Estado
+038 Piezas en la hoja (n.º nombre:posiciones)
+039 Hojas netas
+040 Sí
+041 No
+042 Permitido
+043 Prohibido
+044 Solo hoja homogénea
+045 Un elemento y sin relieve
+046 Cualquier mezcla
+047 Combinado con piezas sin bajorrelieve
+048 Solo un elemento por pista
+049 Un elemento y piezas sin foil
+050 Elementos de foil distintos sin piezas lisas
+051 Elementos de foil distintos y piezas lisas
+052 Ligero
+053 Medio
+054 Pesado
+055 Manual
+056 Entrada y normas
+057 Heurística
+058 Modelo exacto por grupos
+059 Asesor de reducción de tipos
+060 Coste del tipo de distribución
+061 Resultado en Excel
+062 Esquemas en PDF
+063 Foil:
+064 Rel.:
+065 Baj.:
+066 BA 1:
+067 BA 2:
+068 UV:
+069 REV:
+070 REV BA 1:
+071 REV BA 2:
+072 REV UV:
+073 PMS:
+074 Holograma
+075 Oro rosa
+076 Plata
+077 Oro
+078 Cobre
+079 Bronce
+080 Blanco
+081 Negro
+082 Burdeos
+083 Rojo
+084 Frambuesa
+085 Rosa
+086 Naranja
+087 Amarillo
+088 Ámbar
+089 Verde
+090 Turquesa
+091 Azul claro
+092 Azul
+093 Violeta
+094 Gris
+095 Marrón
+096 Beige
+097 Nacarado
+098 Transparente
+099 Color no reconocido
+100 Hoja
+101 Tipo de hoja
+102 Distribución
+103 Posición
+104 Material del foil
+105 Cliché de foil
+106 Pista de foil
+107 Barniz acuoso
+108 Barniz UV
+109 Reverso
+110 Puesta a punto
+111 Piezas de stock
+112 Pantone
+113 Geometría de la hoja
+114 Anverso y reverso
+115 Número y nombres de colores
+116 Mezcla de CMYK y Pantone en una hoja
+117 Barniz UV mezclado con piezas sin UV
+118 Foil y piezas sin foil en una hoja
+119 Materiales de foil distintos en una hoja
+120 Elementos de foil en una pista
+121 Relieve en la hoja
+122 Bajorrelieve en la hoja
+123 Hoja residual parcial
+124 Tolerancia de tirada
+125 Normas de puesta a punto
+126 Posiciones de foil por pieza en una hoja
+127 Compra de clichés de foil
+128 Pistas de foil (límite de la máquina)
+129 Cantidad de hojas (automática)
+130 Máximo de tipos de distribución por pieza
+131 Orden de optimización y solucionadores
+132 Límites de tiempo del solucionador
+133 Reserva de tipos y asesor
+134 Coste de la distribución
+135 Banco de distribuciones
+136 Cota inferior de tipos de distribución
+137 Reproducibilidad y caché
+138 Refinamiento de dos o tres distribuciones
+139 Modos de cálculo
+140 Interruptores en conflicto
+141 Qué impide mejorar
+142 Tolerancia específica de la pieza
+143 Cantidad, barnices y valores vacíos
+144 Parámetros configurados solo en la aplicación
+145 Idioma
+146 Tema
+147 Escala de la interfaz
+148 Esquemas de hoja
+149 posición vacía
+150 Foil: estampado en caliente; Rel.: relieve; Baj.: bajorrelieve; BA 1 / BA 2: barnices acuosos por pasada; UV: barniz UV; REV: reverso; PMS: colores Pantone. Las posiciones no cambian durante toda la tirada.
+151 color no reconocido
+152 sin foil
+153 Reverso
+154 Anverso
+155 sin tintas
+156 alimentación por columnas ↓
+157 alimentación por filas →
+158 hojas netas
+159 PARCIAL
+160 posiciones vacías
+161 tintas
+162 Posiciones
+163 Foil (color)
+164 Relieve / Bajorrelieve
+165 Barniz acuoso, 1.ª pasada (anverso)
+166 Barniz acuoso, 2.ª pasada (anverso)
+167 Barniz UV (anverso)
+168 CMYK
+169 Reverso: tintas; BA 1; BA 2; UV
+170 Hoja:
+171 Columnas de entrada:
+172 Ajustes activos:
+173 Buscar actualizaciones
+174 Sistema
+175 Oscuro
+176 Cálculo
+177 Parámetros
+178 Novedades
+179 Calculadora de planificación de impresión
+180 Versión
+181 Libro de entrada
+182 Archivo de normas de puesta a punto
+183 Carpeta de resultados
+184 Examinar
+185 Generar plan de impresión
+186 Cancelar cálculo
+187 Deteniendo…
+188 Resumen del último cálculo
+189 Comprobar libro de entrada
+190 Aplicar alternativa…
+191 Comparar resultados…
+192 Plantilla de entrada…
+193 Reglas de procesamiento
+194 Abrir resultado
+195 Abrir PDF de esquemas
+196 Abrir carpeta de resultados
+197 Abrir registros
+198 Archivo de ajustes
+199 Registro
+200 Tintas y barnices
+201 Foil y relieve
+202 Cantidad, tolerancia, puesta a punto
+203 Solucionador y tiempo
+204 Modo de cálculo
+205 Estimación
+206 Cancelar
+207 Recordar mis ajustes
+208 Restaurar ajustes predeterminados
+209 Borrar caché del solucionador
+210 Cerrar
+211 Aplicar selección
+212 Escenario
+213 Distribuciones
+214 Infracciones
+215 Puntuación
+216 Nivel
+217 Fila
+218 Mensaje
+219 Acción
+220 Pistas por hoja (lado largo)
+221 Piezas por pista (lado corto)
+222 Mínimo de hojas netas por tipo de distribución
+223 Mezclar CMYK y Pantone en una hoja
+224 Mezclar piezas con barniz UV y sin UV
+225 Bajorrelieve en una hoja
+226 Relieve en una hoja
+227 Tolerancia de exceso, %
+228 Tolerancia de defecto, %
+229 Aplicar tolerancia como máximo a N piezas
+230 Usar normas de puesta a punto
+231 Permitir comprar clichés de foil adicionales
+232 Hoja residual parcial (posiciones vacías)
+233 Piezas de stock: sin límite de tolerancia de exceso
+234 Piezas de stock (lista)
+235 Caché del solucionador
+236 Se puede mezclar con piezas sin bajorrelieve
+237 Un elemento de foil por pista
+238 Un elemento de foil y piezas sin foil
+239 Elementos de foil distintos y piezas sin foil
+240 Leyendo y comprobando los datos
+241 Autocomprobación del resultado
+242 Cancelado por el usuario.
+243 Cálculo cancelado
+244 Deteniendo el cálculo…
+245 Hay infracciones
+246 ERROR
+247 Error
+248 Advertencia
+249 Búsqueda heurística: variante {0}/{1}
+250 Modelo exacto: grupo {0}/{1} ({2} piezas)
+251 Listo: {0} distribuciones, {1} hojas netas, estado: {2}, autocomprobación: {3}
+252 ninguno
+253 Borde azul
+254 continuo
+255 discontinuo
+256 doble
+257 solo reverso
+258 ambas caras
+259 las posiciones no cambian durante toda la tirada
+260 relleno: {0}
+@position one={count} posición | many={count} posiciones | other={count} posiciones
+@column one={count} columna | many={count} columnas | other={count} columnas
+@row one={count} fila | many={count} filas | other={count} filas
+@flow one={count} pista de foil | many={count} pistas de foil | other={count} pistas de foil

@@ -1,0 +1,67 @@
+264 Pembaruan tersedia
+265 Pembaruan otomatis
+266 Anda menggunakan versi terbaru.
+267 Pembaruan otomatis tersedia pada build EXE portabel.
+268 Versi baru tersedia.
+269 Versi saat ini:
+270 Perubahan:
+271 Perkecil (Ctrl + −)
+272 Perbesar (Ctrl + +)
+273 Batas default
+274 Segarkan daftar dari buku kerja input
+275 Perubahan yang akan diterapkan
+287 Warna foil yang berbeda dalam satu jalur tidak diizinkan.
+291 0 = tanpa batas
+292 “Varian perhitungan”:
+293 Varian: pencarian N / toleransi minimum
+294 dtk
+295 misalnya 15 atau 0,5
+296 Tidak tersedia: “Tata letak alternatif” diatur ke 0
+300 Pilih satu baris.
+301 Pilih tepat dua berkas (Ctrl+klik).
+302 Periksa data input. Lihat log dan laporan untuk detailnya.\n\n
+303 PDF belum dibuat. Jalankan perhitungan terlebih dahulu.
+304 Tidak dapat menyimpan user_settings.json
+306 Pilih berkas
+307 Buku kerja hasil
+308 Pilih DUA buku kerja hasil
+309 Templat berkas input
+310 PDF skema
+311 Pemrosesan dihentikan
+312 Pengaturan saya
+314 Pemeriksaan buku kerja input
+316 Pengaturan default dipulihkan.
+317 Menghentikan perhitungan…
+318 Hasil:
+319 Metode:
+320 Perbandingan:
+321 Pilih folder hasil.
+324 Bandingkan hasil
+325 Aturan untuk proses terakhir
+326 Perhitungan sedang berjalan
+329 settings.json: header_row harus berupa bilangan bulat yang lebih besar dari atau sama dengan 1
+330 Nilai wajib belum diisi:
+331 Masukkan angka
+334 (tidak aktif: “Komponen stok” = Tidak)
+346 Waktu:
+815 misalnya 3
+816 Terapkan varian
+817 masukkan detik sebagai angka
+818 Kesalahan pembaruan otomatis
+819 diharapkan objek JSON
+820 Tidak dapat memulai penginstal:\n\n
+821 Tidak dapat menyiapkan pembaruan:\n\n
+822 Tidak dapat menyiapkan penginstal:\n\n
+823 Komponen instalasi tidak ditemukan:\n
+824 Hasil gagal dalam pemeriksaan mandiri:
+825 Tidak dapat menghapus pembaru sementara
+826 Tidak dapat menulis log pembaruan
+827 Tidak dapat memeriksa folder pembaruan jaringan:\n\n
+828 \nJangan kirim ke cetak — lihat lembar “Pemeriksaan mandiri”.
+829 \nPengaturan tersimpan Anda akan ditimpa dengan nilai default.
+830 Pasangan sakelar yang paling memengaruhi hasil; 0 = tidak dihitung.
+831 0 = otomatis: hingga 4 proses, satu per 2 inti CPU; 1 = berurutan.
+832 Worker CP-SAT. Pada mode deterministik, angka ini (bukan jumlah inti PC) yang menentukan hasil.
+833 (untuk pengguna lain: letakkan di samping program — berkas ini diutamakan di atas settings.json)
+834 Berapa banyak tata letak lain dengan jumlah jenis tata letak yang sama yang ditampilkan (lembar “Tata letak alternatif”); 0 = tidak dicari.
+835 Untuk perbandingan dengan PC lain: “Cache solver” = Ya — awal perhitungan bergantung pada proses sebelumnya di PC ini. Untuk hasil identik di kedua PC, atur “Cache solver” = Tidak (tab “Solver dan waktu”) lalu hitung ulang.

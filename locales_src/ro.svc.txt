@@ -1,0 +1,723 @@
+263 Calculator de planificare a tipăririi\nVersiunea 3.8.0
+276 Rezultatul curent
+277 Rezultatul principal
+278 Variante: procese paralele (0 = automat)
+279 Variante: număr maxim de perechi de comutatoare
+280 Dispuneri alternative pe grup
+281 Alternative: maximum de coli suplimentare, %
+282 Variante de calcul: limită de timp pe grup, s
+283 „Ce împiedică acest lucru?”: limită de timp pe verificare, s
+284 Bazinul de dispuneri și modelul principal de selecție
+285 Analiza „Ce împiedică acest lucru?”
+286 Nuclee CPU: 
+288 De la 1 la 7
+289 Introduceți valorile de timp în secunde
+290 De exemplu
+297 Indisponibil
+298 O bandă este o coloană
+305 Fișierul nu a fost găsit: 
+313 Salvează settings.json
+315 Calculatorul a citit
+322 Aplică setările alternativei
+323 Fișier: 
+327 Au fost create două fișiere:\n
+328 \nDosar: 
+332 nu este posibil cu setările curente — 
+333 selectat: 
+335 până la ~
+336  pe grup de piese + rafinare 
+337 ; variante — până la ~
+338  pe grup în fiecare scenariu
+339 Tipuri de dispunere: 
+340  (limită inferioară 
+341 ; minim demonstrat: 
+342 ) · coli nete: 
+343  · încălcări: 
+344  dispuneri, 
+348  s (
+350  · apeluri CP-SAT: 
+351 , limita de timp atinsă: 
+353 Nu au fost găsite probleme
+354 Negăsit
+358 INCOMPLET
+367 Dispunerile colilor: pozițiile pieselor rămân neschimbate pe tot parcursul tirajului. # = numărul piesei (vedeți legenda din dreapta).
+368 Fol.: — ștanțare cu folie la cald (umplere — culoarea foliei, cheie în antetul fiecărei coli și în legendă; alb — fără folie, violet — culoare nerecunoscută). Emb.: — embosare (clișeu). LA 1: / LA 2: — lacuri pe bază de apă pentru prima / a doua trecere pe față. UV: — lac UV pe față. Chenar albastru: continuu gros — UV față, întrerupt — UV doar pe verso, dublu — UV pe ambele fețe. CMYK: — culorile de cuadricromie ale piesei (o literă lipsă — culoarea lipsește). P: — Pantone. Verso: — culorile verso; Verso LA 1: / Verso LA 2: / Verso UV: — lacurile verso. Lacurile pe ambele fețe sunt afișate și în antetul colii.
+369 Versiunea aplicației
+370 Numărul de tipuri de dispunere
+371 Metoda de calcul
+372 Solvere disponibile
+373 Solvere indisponibile
+374 Nuclee CPU
+375 Rezultat reproductibil (mod determinist)
+376 Procese de lucru CP-SAT
+377 Grupuri pornite din cache
+378 Versiunile solverelor
+379 Comparație între PC-uri
+380 Dispuneri în bazin (toate grupurile)
+381 Grupuri de piese compatibile
+382 Limita inferioară garantată a tipurilor de dispunere
+383 Decalaj față de limita inferioară, dispuneri
+384 Minim global al numărului de dispuneri demonstrat
+385 Numărul de dispuneri din euristică
+386 Numărul de încălcări
+387 Piese cu tirajul tipărit diferit de comandă (în toleranță)
+388 Numărul maxim de piese cărora li se permite să varieze (N)
+389 Numărul maxim de dispuneri pentru o piesă (real)
+390 Piese cu surplus trimis în stoc
+391 Surplus în stoc, buc.
+392 Dispuneri parțiale (poziții goale)
+393 Total poziții goale
+394 Clișee pentru folie de cumpărat, total
+395 Surplus total, buc.
+396 Deficit total, buc.
+397 Redistribuirea tirajelor după unificare
+398 Piese procesate
+399 Suma de control a registrului de intrare (SHA-256)
+400 Timp de calcul, s
+401 Orientare
+402 Cod:poziții
+403 Număr nou de articol:poziții
+404 Număr de cerneluri
+406 Lacuri
+407 Lac pe bază de apă, trecerea 1: piese
+408 Lac pe bază de apă, trecerea 2: piese
+409 Lac UV: poziții
+410 Lac UV: tipuri
+411 Lac UV: piese
+412 Folie: poziții
+413 Folie: materiale
+414 Folie: tipuri
+415 Folie: piese
+416 Benzi de folie
+417 Embosare: poziții
+418 Embosare: tipuri
+419 Embosare: piese
+420 Verso: poziții
+421 Verso: piese
+422 Debosare: poziții
+423 Debosare: piese
+425 Minim în toleranță, buc.
+426 Maxim în toleranță, buc.
+427 Diferență, buc.
+428 Diferență, %
+429 Toleranța piesei, %
+430 Dispuneri care conțin piesa
+431 Pe dispuneri
+432 Clișee pentru folie (intrare)
+433 Poziții maxime pe o dispunere
+434 Clișee de cumpărat
+435 Grup
+436 Tiraj, buc.
+437 Piese (nr.)
+438 Dispuneri (euristică)
+439 Dispuneri (rezultat)
+440 Limita inferioară (garantată)
+441 Minimul grupului (model exact)
+442 Minim demonstrat
+443 Rezervă peste limita inferioară, dispuneri
+444 Explicația limitei inferioare
+445 Dispuneri în bazin
+446 Starea calculului
+447 Ce ar putea elimina o dispunere (consilier)
+448 CP-SAT faza B: obiectiv
+449 CP-SAT faza B: limita inferioară
+450 CP-SAT faza B: decalaj
+451 Grupul A
+452 Grupul B
+453 Piese A
+454 Piese B
+455 Perechi de piese
+456 Factor de blocare (pereche: regulă)
+457 Setări care pot elimina blocajul
+458 Concluzie
+459 Surplus, buc.
+460 Diferență față de principal, coli
+461 Coli pe dispunerea eliminată
+462 Dispuneri pe grupuri
+463 Pareto (dintre cele găsite)
+464 Stare (v3.3.0)
+465 Alternativă
+466 Comparat cu principalul
+467 Dispuneri în grup
+468 Piesă / regulă
+469 Fără limită de toleranță în plus (stoc)
+470 Fără această piesă
+471 Motiv / modificare sugerată
+472 Indicator
+473 Valoare
+474 Regulă
+476 Descriere
+477 Parametrii rulării (chei interne)
+478 Etapă
+479 Început, s
+480 Durată, s
+481 Timp CPU, s
+482 CPU / durată
+483 Apeluri CP-SAT
+484 Apeluri PuLP (HiGHS / CBC)
+485 Limita de timp atinsă
+486 Optim demonstrat
+487 CP-SAT: timp determinist
+488 CP-SAT: timp real, s
+489 Secunde pe unitate de timp determinist
+490 Protecția de timp real declanșată
+491 Număr
+492 Notă
+493 Modificat
+495 Diferență față de principal
+496 Ce s-a schimbat
+497 Tipuri de dispunere ↔ coli nete (verde = cel mai bun, Pareto)
+498 Cel mai bun (Pareto)
+499 Altele
+500 Tipuri de dispunere ↔ coli nete
+501 Foaia „Obstacole”
+502 Stoc
+503 În toleranță
+504 Deficit în afara toleranței
+505 Surplus în afara toleranței
+506 Neamplasat (vedeți „Probleme”)
+507 nelimitat
+508 Nu există norme de reglaj pentru 
+509  cerneluri; se folosește grupul de 
+511  (individual)
+512  · stoc: surplus nelimitat
+515  · PARȚIAL: poziții goale 
+516 , alimentare pe coloane ↓
+517 , alimentare pe rânduri →
+518 pozițiile rămân fixe pe tot parcursul tirajului
+519 Regulă:
+836  (elemente diferite și piese fără folie permise)
+837  (elemente diferite, fără piese fără folie)
+838  și un element de folie (piese fără folie permise)
+839  și un element de folie fără piese fără folie
+841 1 Citirea datelor de intrare și a normelor
+842 10 Rezultat Excel
+843 11 PDF cu scheme
+844 12 Autoverificare V01–V54
+845 2 Euristică
+846 3 Model exact pe grup
+847 4 Consilierul „ce elimină o dispunere”
+848 5 Blocarea grupurilor
+849 6 Costul dispunerilor
+850 7 Dispuneri alternative
+851 8 Ce împiedică îmbunătățirea
+852 9 Variante de calcul
+853 CMYK și Pantone
+854 CP-SAT: minimul de dispuneri, apoi de coli
+855 Debosare și fără
+856 OR-Tools CP-SAT: minim demonstrat global
+857 PDF-ul cu scheme există, pagini = dispuneri
+858 „Dispuneri alternative” (verificare completă v3.3.0): fiecare dispunere completă; cerneluri, lacuri, CMYK/Pantone, embosare, debosare, compatibilitate, clișee, benzi de folie; limita de dispuneri pe piesă; toate piesele grupului acoperite; toleranță și N comun; coli incl. reglaj cel mult +% față de rezultatul principal
+859 „Clișee de cumpărat” = poziții maxime pe o dispunere − clișee de intrare; fără cumpărare — 0
+860 „Poziții de clișee pentru folie”: pozițiile piesei pe o dispunere nu o depășesc
+861 „Rezerva de tipuri” este prezentă
+862 „Rezerva de tipuri”: suma dispunerilor = rezultat; limită ≤ dispuneri; suma limitelor = „Verificare”; grupuri = număr independent
+863 „Tipuri de coli”: Cod și Număr nou de articol — aceleași piese, ordine și poziții ca în „Piese pe coală”; fiecare pe un rând nou
+864 „Tipuri de coli”: ambele treceri de lac pe bază de apă / lac UV / Folie / Embosare — poziții pe coală; „Lacuri” — pe părți; „…: piese” — „#Nr:poziții” ale fiecărei piese
+865 „Costul dispunerilor”: „Pareto = da” numai pentru rândurile nedominate; rândul rezultatului principal = rezultatul
+866 Toleranțe specifice pieselor: „Toleranța piesei, %” = valorile de intrare
+867 Info
+868 Informativ — nu este necesară nicio acțiune
+869 Informativ — majusculele, spațiile în plus și literele chirilice/latine asemănătoare nu fac un lac sau o folie diferite
+870 Informativ: 0 sau gol = numărul de poziții ale piesei pe o coală nu este limitat
+871 Informativ: calculat ca în 3.6.7. Se recomandă coloanele „Culoarea foliei” și „Elemente de ștanțare cu folie la cald” (conversie: tools/convert_foil_columns.py)
+872 Informativ; introduceți un tiraj dacă piesa este necesară
+873 Nu au fost găsite alte dispuneri
+876 Fără norme de reglaj
+877 Fără modelul exact (doar euristică)
+878 Lac pe bază de apă, trecerea 1 (verso)
+879 Lac pe bază de apă trecerea 2 și fără
+880 Lac pe bază de apă, trecerea 2 (verso)
+881 Variante: „Diferența de coli nete” = nete − nete ale rezultatului principal; „cel mai bun (Pareto)” = nedominat; concluzie după colile nete
+882 Variante: „setările implicite” calculate cu aceeași metodă ca rezultatul principal
+883 Variante: metoda rândului implicit
+884 Variante: primul rând = rezultatul principal
+885 Variante: diferența de coli nete, Pareto, concluzie
+886 Nu au fost găsite variante fără încălcări mai bune decât rezultatul principal.
+888 Registrul de intrare neschimbat (SHA-256 înainte = după)
+889 Diferența și diferența în % sunt calculate corect
+890 O piesă pe orice număr de dispuneri
+891 O piesă amplasată pe o coală nu are mesajul „nu poate fi amplasată”; un element de folie ale cărui clișee nu umplu o bandă este amplasat numai cu cumpărarea de clișee sau cu o coală parțială (banda conține doar acel element și poziții goale)
+892 Piese de stoc: numai piesele selectate nu au limită de surplus; surplusul nu se numără în N; stare „Stoc”
+893 Piese față-verso împreună cu piese doar pe față
+894 Piese cu și fără verso — conform comutatorului
+895 Piesele din grupuri de compatibilitate diferite nu împart niciodată o coală
+896 Înainte de primul „+” este fața, tot ce urmează este verso. Verificați foaia „Piese”
+897 Adăugați un cuvânt-cheie în settings.json → foil_materials sau corectați culoarea (argintiu / auriu …)
+898 Adăugați un cuvânt-cheie în settings.json → foil_materials sau corectați numele (argintiu / auriu …)
+899 Toleranța în plus a piesei, %
+900 Toleranța în minus a piesei, %
+901 Rafinarea a 2–3 dispuneri
+902 Nu este necesară nicio acțiune; dacă piesa are folie, completați „Culoarea foliei”
+903 Euristică (solverele exacte sunt dezactivate sau neinstalate)
+904 Elemente de folie pe o bandă
+905 Nicio piesă nu are 0 buc. (cu excepția „nu poate fi amplasată” confirmat independent, cu un motiv în „Probleme”)
+906 Cu norme de reglaj
+907 Pentru a aplica setările unei variante, folosiți „Aplică varianta…”.
+908 Calculator de dispuneri
+909 Fiecare dispunere: pozițiile pieselor + goale = pozițiile colii; goale numai dacă este permisă o coală parțială
+910 Fără coloane sau rânduri „Reglaj” / „Coli de emis” în rezultat; fără coloane ascunse
+911 Culoarea foliei (ca în fișier)
+912 Poziții maxime pe o coală (folie)
+913 Matricea de distribuție = poziții × coli
+914 Amestec CMYK și Pantone
+915 Piese cu și fără folie pe o coală
+916 Piese cu și fără lac pe bază de apă în trecerea a 2-a
+917 Tipărit = suma pe dispuneri
+918 Cele mai bune variante fără încălcări (foaia „Variante de calcul”):
+925 Deficit, buc.
+926 Nu există două dispuneri identice (ar fi fost unificate)
+927 Nu există piese
+928 Nu există nicio piesă cu tiraj mai mare decât zero
+929 Fără fișier de norme
+930 Selectat
+931 Elementele identice cu note diferite se numără ca clișee diferite — ștergeți nota dacă este același clișeu
+932 Estimare cu setările curente; minimul exact se cunoaște după calcul
+933 Perechi de comutatoare și căutarea N / toleranței
+934 Verificați valoarea — poate fi o notă, nu un lac (piesele cu „lacuri” diferite nu vor împărți o coală)
+935 Verificați numărul de cerneluri din foaia „Piese”; separatorul standard este „;”
+936 Dați ambele fișiere AI-ului: șablonul arată formatul, ghidul condițiile.
+937 Consilier: un sfat aplicat elimină o dispunere
+938 Consilier: un sfat aplicat elimină cu adevărat o dispunere
+939 Încălcări ale toleranței
+940 Căutare: N minim de piese cu toleranță fără încălcări
+941 Căutare: cel mai mic N suficient de piese cu toleranță
+942 Reguli pentru prima și a doua trecere de lac pe bază de apă pe fiecare parte
+943 Regula CMYK / Pantone (față și verso separat)
+944 Regula pentru materiale de folie diferite
+945 Regula: piese cu și fără folie pe o coală
+946 Sărit: tiraj = 0
+947 Bazinul de dispuneri: modelul principal
+948 Bazinul de dispuneri: colectare
+949 Totalurile din „Verificare” = sume pe dispuneri
+950 Rezumat
+952 Diferența de coli nete
+953 Materiale de folie diferite
+954 Nicio piesă sau regulă singură nu a putut elimina o dispunere
+955 Setări implicite (aceeași metodă, limită de timp scurtă)
+956 Starea corespunde încălcărilor
+957 Au fost create două fișiere:
+958 Există o schemă pentru fiecare dispunere
+959 Schemă: numărul de cerneluri din antet = „Tipuri de coli”
+960 Schemă: etichetele Fol. / Emb. / Deb. / LA 1 / LA 2 / UV / CMYK / P / Verso corespund piesei (față și verso)
+961 Schemă: un singur material de folie pe bandă; limita benzilor de folie
+962 Schemă: toate celulele, numerele pieselor = pozițiile dispunerii
+963 Scheme (Excel) fără „emiterea … coli”; antetele schemelor arată numai coli nete
+964 Scheme: Cod, Număr nou de articol și „Folie (culoare)” în legendă = registrul de intrare
+965 Scheme: legenda este în dreapta grilei, după o coloană goală, și nu se suprapune cu schema
+966 Scenarii cu un singur parametru
+967 Da — global
+968 Termenul „Coli nete” este folosit în tot rezultatul (termenul vechi lipsește)
+969 Dispuneri ↔ coli nete (verde — cel mai bun, Pareto)
+970 Tiraj = 0 — rândul va fi sărit
+971 Tirajul fiecărei dispuneri ≥ minim
+972 UV și fără UV
+973 Lac UV (verso)
+974 Lac UV: cel mult un tip pe parte; regula de amestec
+975 Lac UV: pozițiile din „Tipuri de coli” = pozițiile pieselor UV
+976 Atenție
+977 Toate piesele de intrare sunt în rezumat, tirajele coincid
+978 Toate colile rezultatului sunt prezente
+979 Toate amestecurile permise
+980 Toate amestecurile interzise
+981 Fișierul .variants.json (butonul „Aplică varianta”) = foaia „Variante de calcul”
+982 Fișierul .variants.json = foaia „Variante de calcul”
+983 Cerneluri (verso)
+984 Cerneluri (față)
+985 Folie (elementul clișeului)
+986 Folie și embosare: pozițiile din „Tipuri de coli” = piese
+987 Această variantă nu poate fi aplicată ca setare a programului
+988 Costul dispunerilor (dispuneri ↔ coli)
+989 Parțial printr-un comutator; perechile rămase sunt blocate de cerneluri / lacuri (reguli fixe)
+990 Ce trebuie făcut
+991 Dacă este aceeași culoare, păstrați în coloană doar culoarea și mutați modelul / clișeul în „Elemente de ștanțare cu folie la cald”; dacă este altă folie (finisaj, marcă), adăugați-o în settings.json → foil_materials
+993 fără modificare
+994 fără încălcări
+996 albastru-cenușiu
+999 liliachiu
+1004 variante dezactivate
+1005 dezactivat
+1006 mai rău la toți indicatorii
+1007 pentru −1 dispunere
+1008 euristică (doar rezervă)
+1010 cumpărare de clișee: nu
+1011 cumpărare de clișee: da
+1012 la fel ca setările curente
+1014 cu și fără verso
+1015 culoare nerecunoscută
+1016 embosare și fără embosare
+1018 mai bine la toți indicatorii
+1019 albastru pal
+1020 lămâie
+1022 numărul minim de coli demonstrat
+1023 cel mai bun găsit în limita de timp (nedemonstrat)
+1024 cel mai bun (Pareto)
+1025 nu are efect asupra acestei comenzi: nicio pereche de piese nu își schimbă compatibilitatea
+1026 nestabilit (limită de timp)
+1027 nestabilit — măriți limita „Ce împiedică îmbunătățirea” și recalculați
+1028 nu ajută (demonstrat)
+1029 nu este obstacol: există un plan cu 1 dispunere mai puțin chiar și fără concesii
+1030 nerecalculat
+1031 nu există valori de verificat
+1032 piese incompatibile
+1033 nu (demonstrat)
+1034 nu (pot fi mai puține)
+1035 un rezultat identic este garantat numai cu același registru de intrare, același fișier de setări, aceleași versiuni de solver și „Cache-ul solverului” = Nu (sau cache golit) pe ambele PC-uri
+1036 portocaliu-maroniu
+1037 rezultatul principal
+1040 benzi de folie
+1041 căutare fără rezultat
+1042 regulă
+1043 elimină 1 dispunere
+1045 aceeași dispunere
+1046 altă debosare
+1047 lacuri UV diferite
+1048 clișee de embosare diferite
+1049 lacuri pe bază de apă diferite
+1050 lacuri pe bază de apă diferite în trecerea a 2-a
+1051 materiale de folie diferite
+1052 roz deschis
+1053 gri deschis
+1054 gri mediu
+1056 format vechi cu treceri separate și lac pe bază de apă obișnuit
+1057 stare: găsit în limită — o valoare mai mică nu a reușit în limita scurtă de timp, dar imposibilitatea nu este demonstrată
+1059 gri închis
+1060 folie și fără folie
+1062 aceasta NU demonstrează că o astfel de toleranță este insuficientă (măriți limita variantelor)
+1064 încălcări ale toleranței — a nu se aplica fără concesii
+1065 capacitatea colii
+1067 toleranță specifică piesei — coloanele PartTolPlusPct / PartTolMinusPct din registrul de intrare
+1068 nicio coală
+1069 nu este un parametru al aplicației
+1070 nu există valori de aplicat
+1071 toleranța specifică piesei se setează în coloanele de intrare PartTolPlusPct / PartTolMinusPct
+1072 planul principal
+1073 fără modificări
+1074 toleranță: 
+1075 tiraj exact: 
+1076 perechi noi pe coală: 
+1077 perechi separate: 
+1078 mai rău decât nr.
+1079 dispuneri pentru +
+1080  coli nete (
+1081  coli pe dispunere)
+1082 același număr de dispuneri, −
+1083 același număr de dispuneri, +
+1084  coli nete — mai rău
+1085 dispuneri pentru −
+1086 cu o dispunere mai puțin
+1087 cel mai mic N de piese cu toleranță permisă fără încălcări
+1088 cel mai mic N suficient de piese cu toleranță permisă
+1089 toleranță minimă în plus
+1090 toleranță minimă în minus
+1091 Căutare:
+1092 Ghidul coloanelor
+1093 Ghidul exemplelor
+1094 Exemple interpretate
+1095 Condiții
+1096 Registrul de intrare nu a fost găsit: 
+1097 în toleranță: 
+1098 în toleranță, dar peste 
+1101 dispuneri, coli nete 
+1102 tipuri de dispunere 
+1104 Faza B
+1105 mesaj informativ
+1106 „Da”
+1107 „Nu”
+1108 „Permis”
+1109 „Interzis”
+1110 „Doar coală omogenă”
+1111 „Un element fără embosare”
+1112 „Orice amestec”
+1113 „Combinat cu piese fără debosare”
+1114 „Un singur element pe bandă”
+1115 „Un element și piese fără folie”
+1116 „Elemente de folie diferite, fără piese simple”
+1117 „Elemente de folie diferite și piese simple”
+1118 „Ușor”
+1119 „Mediu”
+1120 „Greu”
+1121 „Manual”
+1124 Raport: 
+1125 Autoverificare: EROARE (
+1126 ) — vedeți foaia „Autoverificare”
+1127 Autoverificare OK (
+1128 Stare: 
+1129  · autoverificare OK (
+1130 Gata: 
+1131  dispuneri, nete 
+1132  coli, stare: 
+1133 , autoverificare: 
+1134 Șablonul de intrare a eșuat: 
+1136 Ghidul condițiilor: 
+1137 Cache-ul solverului a fost golit (fișiere: 
+1138  (inactiv: 
+1139  — recomandat: “
+1141 Stabilit de modul “
+1143 ). Pentru a-l schimba, selectați „Manual”.
+1144 implicit 
+1145 de exemplu 
+1147  s pe grup de piese + rafinare 
+1148 De la 
+1150  secunde. Implicit 
+1152  (nu este în registrul de intrare)
+1153 „Piese de stoc” = Nu
+1154 Constanta mașinii (settings.json → machine): numărul maxim de benzi de folie (inserții) = 
+1155 minim demonstrat: 
+1158 Nu s-a putut verifica dosarul partajat cu actualizări:\n\n
+1159 Nu s-a putut porni programul de instalare:\n\n
+1160 Componenta programului de instalare nu a fost găsită:\n
+1161 Fol.: 
+1166 UV: 
+1176 ghidul condițiilor
+1177 ghid de format și procesare
+1178 Generat 
+1179 rânduri de exemplu
+1180 foaia „
+1181 fiecare rând arată
+1182 un mod acceptat de introducere
+1183 Aceasta nu este o comandă reală
+1184 sintetic
+1185 Sarcină
+1186 Convertiți tabelele de producție
+1187 Calculatorul citește numai această foaie
+1188 o celulă goală înseamnă
+1189 O piesă pe rând
+1190 trebuie să fie unic în registru
+1191 Tiraj
+1192 un număr întreg de bucăți
+1193 notați acest lucru în raportul de conversie
+1194 lăsați gol
+1195 Ieșirea trebuie să fie un fișier .xlsx care conține VALORI
+1196 nu trebuie să existe erori
+1197 Fiecare coloană este acoperită
+1198 rânduri de exemplu: 
+1199 calculatorul sare peste
+1200 Fiecare rând are un nivel
+1201 folosiți acest format
+1202 acceptat
+1203 calculatorul raportează
+1204 calculatorul emite un mesaj
+1205 exclus din calcul
+1206 Șablonul nu conține rânduri pe care calculatorul le-ar respinge
+1207 avertismente: 
+1208 mesaje informative: 
+1209 Vedeți mesajele
+1210 arată cum a citit calculatorul fiecare rând
+1211 Șablonul nu conține formule
+1212 Dicționarul culorilor foliei
+1213 Șablonul este independent de setările curente de calcul
+1214 setări implicite
+1215 Șablonul conține exemple DIVERSE, nu o comandă reală
+1216 acest lucru este de așteptat
+1217 Cerințe pentru registru
+1218 fișiere temporare
+1219 rândul de antet
+1220 eroare
+1221 Antetele coloanelor trebuie să fie unice
+1222 Coloanele pot apărea în orice ordine
+1223 Coloane obligatorii
+1224 Opțional
+1225 Rândurile complet goale sunt sărite
+1226 Calculatorul nu modifică registrul de intrare
+1227 Reguli de introducere a datelor
+1228 Gol înseamnă
+1229 spațiile în plus și cele insecabile sunt comprimate
+1230 Majusculele și literele chirilice/latine asemănătoare
+1231 nu fac numele
+1232 diferite
+1233 Față / verso
+1234 înainte de primul „+” este fața
+1235 tot ce urmează este verso
+1236 Valorile toleranței sunt ÎNTOTDEAUNA procente
+1237 După coloană
+1238 Un nume gol
+1239 avertisment
+1240 Limita clișeelor pentru folie
+1241 NU acceptă
+1242 Acceptat cu un avertisment
+1243 Intrări ambigue
+1244 calculatorul va citi
+1245 Mesajele calculatorului
+1246 Flux de lucru
+1247 Salvați un registru .xlsx care conține valori
+1248 Rânduri: 
+1249 Piesă:
+1250 Cerneluri:
+1251 Folie:
+1252 Lacuri:
+1258 {0} — opus
+1259 {0} (= implicit)
+1260 {0}: Da
+1261 {0}: Nu
+1262 EROARE: {0}
+1263 EROARE {0}
+1264 N comun: grupul {0} — varianta „tiraj exact”
+1265 Dispuneri alternative: grupul {0}
+1266 Ce împiedică îmbunătățirea: grupul {0}
+1267 Costul dispunerilor: grupul {0}, {1}
+1268 {0} dispunere
+1269 {0} dispuneri
+1270 Rafinare: pasul {0} (dispuneri {1})
+1271 Variante: {0}/{1} (procese: {2})
+1272 Variante: {0}/{1}
+1273 Perechi și căutare: {0}/{1} (procese: {2})
+1274 Perechi și căutare: {0}/{1}
+1276 Rezultat: {0}
+1277 Metodă: {0}
+1278 Comparație: {0}
+1279 Eroare: {0}
+1280 Raport: {0}
+1281 Anulat de utilizator. Fișiere incomplete șterse: {0}
+1282 Stare: {0} · autoverificare OK ({1}/{2}) · dispuneri: {3} (limită inferioară {4}) · coli nete: {5} · {6} s
+1283 Autoverificare: EROARE ({0}) — vedeți foaia „Autoverificare”
+1284 Rezultatul nu a trecut autoverificarea: {0}
+1285 Dispuneri: {0} (limită inferioară {1}; minim demonstrat: {2}) · coli nete: {3} · încălcări: {4}
+1286   {0}. nr. {1} {2} — {3} dispuneri, {4} coli nete
+1287 Timp: {0} · apeluri CP-SAT: {1}, limita de timp atinsă: {2}
+1288 {0} — {1} s ({2} %)
+1289 Avertisment: {0} apeluri ale solverului au fost oprite de timpul real, nu de limita deterministă — această parte a rezultatului poate diferi pe alt PC (foaia „Durata etapelor”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; soluția de rezervă PuLP/HiGHS/CBC (doar fără CP-SAT): măriți limita de timp a consilierului.
+1290 Verificarea registrului de intrare: {0}
+1291 Varianta nr. {0} „{1}” aplicată: {2}
+1292 Fișier: {0}. Selectați un rând și faceți clic pe „Aplică selecția”.
+1293 Calculator de dispuneri • Print Plan Solver {0}
+1294 Cache-ul solverului a fost golit (fișiere: {0}).
+1295 selectat: {0} (inactiv: „Piese de stoc” = Nu)
+1296 selectat: {0}
+1297 Șablon de intrare: eroare — {0}
+1298 Parametrii conțin o eroare: {0}
+1299 Fișierul nu a fost găsit: {0}
+1300 Fișierul de setări: {0}
+1301 settings.json este deteriorat ({0}) — au fost aplicate setările implicite. Fișierul nu a fost modificat.
+1302 user_settings.json este deteriorat ({0}) — au fost aplicate setările implicite.
+1303 Setările mele (user_settings.json) conțin o eroare: {0} — au fost aplicate valorile implicite.
+1304 {0}–{1}, implicit {2}
+1305 De la {0} la {1} secunde. Implicit {2} s.
+1306 Stabilit de modul „{0}” ({1}). Pentru a-l schimba, selectați modul „Manual”.
+1307 Nuclee CPU: {0} — recomandat: „{1}”. {2}
+1308 până la ~{0} {1} pe grup de piese + rafinare {2}; variante — până la ~{3} pe grup în fiecare scenariu
+1309 Constanta mașinii (doar settings.json → machine): numărul maxim de benzi de folie (inserții) = {0}.
+1310 „{0}”: „{1}” nu este posibil cu setările curente — „{2}” selectat.
+1311 „{0}” estompat: {1}.
+1312 „{0}” inactiv: {1}.
+1313 Print Plan Solver {0}. Istoricul complet al modificărilor este în CHANGELOG.md.
+1314 versiunea {0}
+1315 Șablon de intrare: {0}
+1316 Ghidul condițiilor: {0}
+1317 Rânduri de exemplu: {0}; mesajele calculatorului pentru șablon: erori {1}, avertismente {2} (intenționate — vedeți foaia „Ghidul rândurilor”).
+1318 Dosar: {0}
+1320 {0} (nu este în registrul de intrare)
+1321 Necompletat: {0}
+1322 Model exact (OR-Tools CP-SAT) pe grup (euristică: {0} → {1} dispuneri)
+1323 Model exact ({0}) pe grup (euristică: {1} → {2} dispuneri)
+1324 {0} → euristică (doar rezervă)
+1325 PuLP/HiGHS: încărcarea highspy a eșuat: {0}
+1326 Dispuneri înainte/după: {0} → {1}; în afara toleranței: {2}; peste N cu toleranță: {3}; coli nete: {4}
+1327 OK ({0}/{1})
+1328 LA 1: {0}; LA 2: {1}; UV: {2}
+1329 față — {0}
+1330 verso — {0}
+1332 OR-Tools CP-SAT: cu {0} piese mai multe cu toleranță decât este permis — măriți „{1}” sau permiteți amestecuri
+1333 N comun distribuit între grupuri (nu ajunge pentru toate): grupul — {0}
+1334 limita inferioară atinsă ({0})
+1335 Pentru a obține {0} în loc de {1}: varianta A — doar surplus: {2}
+1336 Varianta B — doar deficit: {0}. Toleranță specifică piesei — coloanele PartTolPlusPct / PartTolMinusPct sau modul „minim de dispuneri”.
+1337 Varianta B — doar deficit: {0}
+1338 imposibil chiar și cu concesii de până la {0} % din tiraj (demonstrat)
+1339 imposibil chiar și cu concesii de până la {0} % din tiraj (nestabilit în limita de timp)
+1340 „{0}” = Permis: +{1} perechi în grup, +{2} perechi cu alte grupuri (vedeți „Variante de calcul” și „Blocarea grupurilor”)
+1341 Mai puțin de {0} este imposibil: atâtea piese ale grupului sunt incompatibile două câte două (cerneluri, lacuri, folie, embosare).
+1342 verso: {0}
+1343 {0} cerneluri împreună > {1}
+1345 Eliminat de comutator: {0}
+1346 gr. {0}: {1}
+1347 cu același număr de dispuneri, fără încălcări și cu cel mult +{0} % coli — negăsit în limita de timp a consilierului; grupurile cu încălcări ale toleranței sau cu coală parțială nu sunt luate în considerare
+1348 da: −{0} dispunere
+1349 {0} dispuneri, coli nete {1}
+1350 În toleranță, dar peste {0} piese: tipărit {1}, permis {2}
+1351 În toleranță, dar peste {0} piese
+1352 Tirajul este în toleranță, dar mai multe piese decât este permis diferă de tirajul comandat ({0}) — măriți N sau permiteți amestecuri
+1353 Folia este introdusă în formatul vechi „Foil” (culoare și element într-un singur nume; rânduri: {0})
+1354 Nu există norme de reglaj pentru {0} cerneluri — s-a folosit grupul de {1} cerneluri
+1355 {0}: tipărit {1}, permis {2}
+1356 Piese: {0}, tiraj: {1} buc., grupuri compatibile: {2}, dispuneri cel puțin: {3}
+1357 Erori: {0}, avertismente: {1}. Registrul poate fi calculat.
+1358 Erori: {0}, avertismente: {1}. Corectați erorile din registrul de intrare înainte de calcul.
+1359 „Elemente de ștanțare cu folie la cald” = „{0}”: conține o notă / dată „{1}”
+1360 „Poziții de clișee pentru folie” = {0} → 0 după rotunjirea în jos — fără limită
+1361 „Poziții de clișee pentru folie” = {0}, dar nu este indicată folie — numărul este ignorat și nu limitează amplasarea
+1362 „Culoarea foliei” = „{0}”: culoare nerecunoscută
+1363 „Culoarea foliei” = „{0}”: seamănă cu „{1}”, dar are cuvinte în plus „{2}” — acceptat ca material separat (rolă de folie) „{3}”
+1364 „Culoarea foliei” = „{0}”: seamănă cu „{1}”, dar are cuvinte în plus „{2}”
+1365 Mai mult de un „+” în cerneluri / lacuri (rânduri: {0})
+1366 Elemente de ștanțare cu folie la cald: nume identice cu grafii diferite unificate: {0}
+1367 Culoarea foliei (ca în fișier): nume identice cu grafii diferite unificate: {0}
+1368 Embosare: nume identice cu grafii diferite unificate: {0}
+1369 Cerneluri identice cu grafii diferite unificate: {0}
+1370 {0}: nume identice cu grafii diferite unificate: {1}
+1371 Păstrați în coloană doar culoarea; modelul / clișeul merge în „Elemente de ștanțare cu folie la cald”. Altfel este un material separat „{0}”
+1372 {0}: „{1}” nu seamănă cu numele unui lac
+1373 Cerneluri separate prin virgule — citite ca cerneluri separate (rânduri: {0})
+1374 Folia „{0}”: material nerecunoscut — acceptat ca material separat „{1}”
+1375 Folia „{0}”: numele conține o notă / dată „{1}”
+1376 Registrul de intrare nu a fost găsit: {0}
+1377 dispuneri {0}, coli nete {1}, surplus {2} buc.
+1378 mai rău decât nr. {0}
+1379 toleranță: {0}
+1380 tiraj exact: {0}
+1381 perechi noi pe o coală: {0}
+1382 perechi separate: {0}
+1383 −{0} dispuneri pentru +{1} coli nete ({2} coli pe dispunere)
+1384 +{0} dispuneri pentru −{1} coli nete
+1385 același număr de dispuneri, −{0} coli nete
+1386 același număr de dispuneri, +{0} coli nete — mai rău
+1387 ★ cea mai avantajoasă reducere a dispunerilor: {0}
+1388 Embosare pe coală: {0}
+1389 Elemente de folie pe o bandă: {0}
+1390 Debosare pe coală: {0}
+1391 Toleranță în plus {0} %
+1392 Toleranță în minus {0} %
+1393 Minimum de coli pe dispunere {0}
+1394 Toleranță pentru {0} piese
+1395 O piesă pe cel mult {0} dispuneri
+1396 Amestec CMYK și Pantone permis + toleranță în plus {0} %
+1397 Amestec CMYK și Pantone permis + toleranță pentru {0} piese
+1398 Pereche: {0} + {1}
+1399 Căutare: toleranță minimă în plus {0}
+1400 Căutare: toleranță minimă în minus {0}
+1401 {0} = {1} (acum {2})
+1402 valori verificate: {0}
+1403 stare: nestabilit — negăsit în {0} în limita scurtă de timp
+1404 Sfat pentru grupul {0}, varianta {1}: {2}
+1405 nr. {0} peste {1} %
+1406 nr. {0} sub {1} %
+1407 Nu sunt setări ale programului: {0}
+1408 parțial: {0}
+1409 minim {0}
+1410 intrare {0}, rezumat {1}
+1411 Fiecare piesă în toleranță (+{0} % / −{1} %, toleranțe specifice pieselor)
+1412 Fiecare piesă în toleranță (+{0} % / −{1} %)
+1413 Cerneluri pe fiecare parte ≤ {0} și „Număr de cerneluri” = partea mai mare
+1414 Schemă: un singur material de folie pe bandă{0}; limita benzilor de folie
+1415 stare {0}
+1416 grupuri {0} / {1}
+1417 {0} duplicate
+1418 Piese cu tiraj ≠ comandat ≤ N ({0}); „În toleranță” din „Rezumatul pieselor” = numărătoare independentă
+1419 cu toleranță: {0}, permis: {1}, „În toleranță”: {2}
+1420 pagini {0}, dispuneri {1}
+1421 sfaturi verificate: {0}
+1422 grilă {0} col., legendă de la {1}
+1423 „Reguli”: geometria colii = parametrii rulării ({0} × {1} = {2})
+1424 Fiecare piesă pe cel mult „Număr maxim de tipuri de dispunere pe piesă” ({0}) dispuneri; coloanele din „Rezumatul pieselor” = numărătoare independentă
+1425 maxim: {0}
+1426 elemente scurte: {0}
+1427 Grupul {0} ({1} piese)
+1428 Grupul {0} ({1} piese) — „tiraj exact” (N comun)
+1429 dispuneri: {0}
+1430 pași acceptați: {0}
+1431 grupul {0}: nucleu de infezabilitate, calcule {1}, în nucleu {2}
+1432 grupul {0}: {1}
+1433 procese: {0}
+1434 scenarii recalculate: {0}
+1435 identice după parametri (rezultat preluat de la primul): {0}
+1436 timpul total al proceselor de lucru {0} s

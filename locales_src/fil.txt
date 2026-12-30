@@ -1,0 +1,267 @@
+!name=Filipino
+!fallback=en
+!lacquer_keywords=barnis,matte,makintab,glossy,water-based,uv,perlas,glitter,texture,buhangin,metallic,primer
+001 Mga uri ng sheet
+002 Mga iskema
+003 Matrix ng distribusyon
+004 Buod ng mga bahagi
+005 Pagsusuri
+006 Sariling pagsusuri
+007 Mga variant ng kalkulasyon
+008 Mga problema
+009 Mga bahagi
+010 Mga panuntunan
+011 Reserba ng mga uri
+012 Pagharang sa mga grupo
+013 Gastos ng mga uri
+014 Mga alternatibong layout
+015 Mga hadlang
+016 Oras ng bawat yugto
+017 Tsart ng mga variant
+018 Bahagi
+019 Kinakailangang dami
+020 Mga kulay sa harap
+021 Water-based na barnis, unang pasada
+022 Water-based na barnis, ikalawang pasada
+023 UV na barnis sa harap
+024 Foil
+025 Emboss
+026 Deboss
+027 Mga posisyon ng foil die
+028 Code
+029 Bagong numero ng item
+030 Kulay ng foil
+031 Mga elemento ng foil stamping
+032 Toleransiya sa sobra ng bahagi, %
+033 Toleransiya sa kulang ng bahagi, %
+034 Blg.
+035 Inorder, piraso
+036 Na-print, piraso
+037 Katayuan
+038 Mga bahagi sa sheet (blg. pangalan:posisyon)
+039 Netong sheet
+040 Oo
+041 Hindi
+042 Pinapayagan
+043 Ipinagbabawal
+044 Homogeneous na sheet lamang
+045 Isang elemento na walang emboss
+046 Anumang halo
+047 Maaaring isama sa mga bahaging walang deboss
+048 Isang elemento lamang bawat lane
+049 Isang elemento at mga bahaging walang foil
+050 Magkakaibang elemento ng foil na walang karaniwang bahagi
+051 Magkakaibang elemento ng foil at karaniwang bahagi
+052 Magaan
+053 Katamtaman
+054 Mabigat
+055 Manwal
+056 Input at mga pamantayan
+057 Heuristic
+058 Eksaktong modelo ayon sa grupo
+059 Tagapayo sa pagbabawas ng uri
+060 Gastos ng uri ng layout
+061 Resulta sa Excel
+062 Mga iskema sa PDF
+063 Foil:
+064 Emb.:
+065 Deb.:
+066 WB 1:
+067 WB 2:
+068 UV:
+069 LIKOD:
+070 LIKOD WB 1:
+071 LIKOD WB 2:
+072 LIKOD UV:
+073 PMS:
+074 Hologram
+075 Rose gold
+076 Pilak
+077 Ginto
+078 Tanso
+079 Bronse
+080 Puti
+081 Itim
+082 Burgundy
+083 Pula
+084 Raspberry
+085 Rosas
+086 Kahel
+087 Dilaw
+088 Amber
+089 Berde
+090 Turkesa
+091 Mapusyaw na asul
+092 Asul
+093 Lila
+094 Abo
+095 Kayumanggi
+096 Beige
+097 Perlas
+098 Transparent
+099 Hindi nakilalang kulay
+100 Sheet
+101 Uri ng sheet
+102 Layout
+103 Posisyon
+104 Materyal ng foil
+105 Foil die
+106 Lane ng foil
+107 Water-based na barnis
+108 UV na barnis
+109 Likod na bahagi
+110 Paghahanda ng makina
+111 Mga bahaging nasa stock
+112 Pantone
+113 Heometriya ng sheet
+114 Harap at likod
+115 Bilang at pangalan ng mga kulay
+116 Halo ng CMYK at Pantone sa isang sheet
+117 UV na barnis na hinaluan ng mga bahaging walang UV
+118 Foil at mga bahaging walang foil sa isang sheet
+119 Magkakaibang materyal ng foil sa isang sheet
+120 Mga elemento ng foil sa isang lane
+121 Emboss sa sheet
+122 Deboss sa sheet
+123 Bahagyang natirang sheet
+124 Toleransiya ng dami ng print
+125 Mga pamantayan sa paghahanda ng makina
+126 Mga posisyon ng foil bawat bahagi sa isang sheet
+127 Pagbili ng mga foil die
+128 Mga lane ng foil (limitasyon ng makina)
+129 Bilang ng sheet (awtomatiko)
+130 Pinakamaraming uri ng layout bawat bahagi
+131 Pagkakasunod-sunod ng optimisasyon at mga solver
+132 Mga limitasyon sa oras ng solver
+133 Reserba ng mga uri at tagapayo
+134 Gastos ng layout
+135 Pool ng mga layout
+136 Pinakamababang hangganan ng mga uri ng layout
+137 Reproducibility at cache
+138 Pagpino sa dalawa o tatlong layout
+139 Mga mode ng kalkulasyon
+140 Magkasalungat na switch
+141 Ano ang humahadlang sa pagpapabuti
+142 Toleransiyang partikular sa bahagi
+143 Dami, mga barnis, at mga walang laman na halaga
+144 Mga parametrong itinatakda lamang sa app
+145 Wika
+146 Tema
+147 Sukat ng interface
+148 Mga iskema ng sheet
+149 walang lamang posisyon
+150 Foil: hot foil stamping; Emb.: emboss; Deb.: deboss; WB 1 / WB 2: water-based na barnis bawat pasada; UV: UV na barnis; LIKOD: likod na bahagi; PMS: mga kulay ng Pantone. Hindi nagbabago ang mga posisyon sa buong print run.
+151 hindi nakilalang kulay
+152 walang foil
+153 Likod
+154 Harap
+155 walang tinta
+156 pagpapakain sa mga column ↓
+157 pagpapakain sa mga hilera →
+158 netong sheet
+159 BAHAGYA
+160 walang lamang posisyon
+161 mga tinta
+162 Mga posisyon
+163 Foil (kulay)
+164 Emboss / Deboss
+165 Water-based na barnis, unang pasada (harap)
+166 Water-based na barnis, ikalawang pasada (harap)
+167 UV na barnis (harap)
+168 CMYK
+169 Likod: mga tinta; WB 1; WB 2; UV
+170 Sheet:
+171 Mga input na column:
+172 Mga aktibong setting:
+173 Tingnan ang mga update
+174 Sistema
+175 Madilim
+176 Kalkulasyon
+177 Mga parametro
+178 Ano ang bago
+179 Calculator sa pagpaplano ng print
+180 Bersyon
+181 Input na workbook
+182 File ng mga pamantayan sa paghahanda ng makina
+183 Folder ng mga resulta
+184 Mag-browse
+185 Buuin ang plano sa pag-print
+186 Kanselahin ang kalkulasyon
+187 Humihinto…
+188 Buod ng huling kalkulasyon
+189 Suriin ang input na workbook
+190 Ilapat ang alternatibo…
+191 Ihambing ang mga resulta…
+192 Template ng input na file…
+193 Mga panuntunan sa pagproseso
+194 Buksan ang resulta
+195 Buksan ang PDF ng mga iskema
+196 Buksan ang folder ng mga resulta
+197 Buksan ang mga log
+198 File ng mga setting
+199 Log
+200 Mga tinta at barnis
+201 Foil at emboss
+202 Dami, toleransiya, paghahanda ng makina
+203 Solver at oras
+204 Mode ng kalkulasyon
+205 Pagtataya
+206 Kanselahin
+207 Tandaan ang aking mga setting
+208 Ibalik ang mga default na setting
+209 I-clear ang cache ng solver
+210 Isara
+211 Ilapat ang napili
+212 Senaryo
+213 Mga layout
+214 Mga paglabag
+215 Marka
+216 Antas
+217 Hilera
+218 Mensahe
+219 Aksyon
+220 Mga lane bawat sheet (mahabang gilid)
+221 Mga bahagi bawat lane (maikling gilid)
+222 Pinakamababang netong sheet bawat uri ng layout
+223 Paghaluin ang CMYK at Pantone sa isang sheet
+224 Paghaluin ang mga bahaging may UV at walang UV na barnis
+225 Deboss sa isang sheet
+226 Emboss sa isang sheet
+227 Toleransiya sa sobra, %
+228 Toleransiya sa kulang, %
+229 Ilapat ang toleransiya sa hindi hihigit sa N bahagi
+230 Gamitin ang mga pamantayan sa paghahanda ng makina
+231 Payagan ang pagbili ng karagdagang foil die
+232 Bahagyang natirang sheet (walang lamang posisyon)
+233 Mga bahaging nasa stock: walang limitasyon sa toleransiya sa sobra
+234 Mga bahaging nasa stock (listahan)
+235 Cache ng solver
+236 Maaaring ihalo sa mga bahaging walang deboss
+237 Isang elemento ng foil bawat lane
+238 Isang elemento ng foil at mga bahaging walang foil
+239 Magkakaibang elemento ng foil at mga bahaging walang foil
+240 Binabasa at sinusuri ang data
+241 Sariling pagsusuri ng resulta
+242 Kinansela ng user.
+243 Nakansela ang kalkulasyon
+244 Hinihinto ang kalkulasyon…
+245 May mga paglabag
+246 ERROR
+247 Error
+248 Babala
+249 Heuristic na paghahanap: variant {0}/{1}
+250 Eksaktong modelo: grupo {0}/{1} ({2} bahagi)
+251 Tapos na: {0} layout, {1} netong sheet, katayuan: {2}, sariling pagsusuri: {3}
+252 wala
+253 Asul na hangganan
+254 tuloy-tuloy
+255 putol-putol
+256 doble
+257 likod lamang
+258 magkabilang panig
+259 hindi nagbabago ang mga posisyon sa buong print run
+260 punô: {0}
+@position one={count} posisyon | other={count} posisyon
+@column one={count} column | other={count} column
+@row one={count} hilera | other={count} hilera
+@flow one={count} lane ng foil | other={count} lane ng foil

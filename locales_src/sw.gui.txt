@@ -1,0 +1,67 @@
+264 Sasisho linapatikana
+265 Masasisho ya kiotomatiki
+266 Una toleo la hivi karibuni.
+267 Masasisho ya kiotomatiki yanapatikana katika toleo la EXE linalobebeka.
+268 Toleo jipya linapatikana.
+269 Toleo la sasa:
+270 Mabadiliko:
+271 Punguza ukubwa (Ctrl + −)
+272 Kuza (Ctrl + +)
+273 Mipaka chaguomsingi
+274 Onyesha upya orodha kutoka kitabu cha kazi cha ingizo
+275 Mabadiliko yatakayotumika
+287 Rangi tofauti za foili katika njia moja haziruhusiwi.
+291 0 = bila kikomo
+292 “Njia mbadala za hesabu”:
+293 Njia mbadala: kutafuta N ya chini kabisa / ustahimilivu
+294 sek
+295 kwa mfano 15 au 0.5
+296 Haipatikani: “Mipangilio mbadala” imewekwa kuwa 0
+300 Chagua safu mlalo.
+301 Chagua faili mbili hasa (Ctrl+bofya).
+302 Kagua data ya ingizo. Tazama kumbukumbu na ripoti kwa maelezo.\n\n
+303 PDF bado haijaundwa. Fanya hesabu kwanza.
+304 Imeshindwa kuhifadhi user_settings.json
+306 Chagua faili
+307 Kitabu cha kazi cha matokeo
+308 Chagua vitabu viwili vya kazi vya matokeo
+309 Kiolezo cha ingizo
+310 PDF ya michoro
+311 Uchakataji umesimamishwa
+312 Mipangilio yangu
+314 Ukaguzi wa kitabu cha kazi cha ingizo
+316 Mipangilio chaguomsingi imerejeshwa.
+317 Inasimamisha hesabu…
+318 Matokeo: 
+319 Njia: 
+320 Ulinganisho: 
+321 Chagua folda ya matokeo.
+324 Linganisha matokeo
+325 Kanuni za utekelezaji wa mwisho
+326 Hesabu inaendelea
+329 settings.json: header_row lazima iwe nambari kamili isiyopungua 1
+330 Thamani zinazohitajika hazipo: 
+331 Weka nambari
+334  (haitumiki: “Sehemu za akiba” = Hapana)
+346 Nyakati: 
+815 kwa mfano 3
+816 Tumia njia mbadala
+817 weka sekunde kama nambari
+818 Hitilafu ya sasisho la kiotomatiki
+819 kitu cha JSON kilitarajiwa
+820 Imeshindwa kuanzisha kisakinishi:\n\n
+821 Imeshindwa kuandaa sasisho:\n\n
+822 Imeshindwa kuandaa kisakinishi:\n\n
+823 Sehemu ya usakinishaji haikupatikana:\n
+824 Matokeo hayakufaulu ukaguzi wa ndani: 
+825 Imeshindwa kuondoa kisasishi cha muda
+826 Imeshindwa kuandika kumbukumbu ya sasisho
+827 Imeshindwa kukagua folda ya masasisho ya mtandao:\n\n
+828 \nUsitume kuchapishwa — tazama ukurasa wa “Ukaguzi wa ndani”.
+829 \nMipangilio yako iliyohifadhiwa itabadilishwa na mipangilio chaguomsingi.
+830 Jozi za swichi zilizobadilisha matokeo zaidi; 0 = usihesabu.
+831 0 = kiotomatiki: hadi michakato 4, mmoja kwa kila kori 2 za CPU; 1 = kwa mfuatano.
+832 Wafanyakazi wa CP-SAT. Katika hali ya kuamua mapema, nambari hii (si kori za kompyuta) ndiyo huamua matokeo.
+833   (kwa mtumiaji mwingine: iweke karibu na programu — ina kipaumbele juu ya settings.json)
+834 Mipangilio mingine mingapi yenye idadi sawa ya aina za mpangilio ionyeshwe (ukurasa wa “Mipangilio mbadala”); 0 = usitafute.
+835 Kwa ulinganisho na kompyuta nyingine: “Akiba ya kitatuzi” = Ndiyo — mwanzo wa hesabu unategemea utekelezaji wa awali kwenye kompyuta hii. Kwa matokeo yanayofanana kwenye kompyuta zote mbili weka “Akiba ya kitatuzi” = Hapana (kichupo cha “Kitatuzi na muda”) kisha hesabu tena.

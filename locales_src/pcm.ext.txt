@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Where embossing die go dey
+1440 Where embossed part go dey for sheet
+1441 To buy embossing dies
+1442 Allow to buy extra embossing dies
+1443 Embossing dies (input)
+1444 Embossing dies to buy
+1445 Embossing dies to buy, total
+1446 No (default): di “Where embossing die go dey” column dey limit how many positions one part fit take for sheet to di number of embossing dies.\nYes go remove dis limit and allow make you buy more dies; di number to buy go show for “Embossing dies to buy” column for “Summary of parts” sheet.\nDis column na only for parts wey get embossing (Embossing).
+1447 Where embossing die go dey na di highest number of positions wey dis part fit get for one sheet type (how many embossing dies dey). Di format be like foil die positions: “10+10” = 20; decimal go round down; empty or zero mean no limit. E dey work only for parts wey get Embossing value. For part wey get both foil and embossing, di smaller limit go work.
+1448 When “buy extra embossing dies” dey off (default), di input “Where embossing die go dey” dey limit how many positions one part fit get for one sheet type. When e dey on, di limit go comot; di summary of parts go show di input embossing dies and di ones to buy (= most positions for one layout − input embossing dies). To buy embossing dies no go remove di foil die limit, and di other way round too.
+1449 Highest positions for dis part for one sheet (how many embossing dies dey). Whole number, decimal wey round down, or sum like "10+10". Empty or zero mean no limit; na only for parts wey get embossing.
+1450 Bad text or negative value na ERROR. Value for part wey no get embossing go dey ignored with info message.
+1451 Embossing wey get die limit
+1452 Embossing die limit without embossing
+1453 Column “Where embossing die go dey”: how many positions of di part fit dey for one sheet (how many embossing dies dey).
+1454 Di number for “Where embossing die go dey” column na only for parts wey get embossing; here Embossing empty, so dem go ignore di number (info message).
+1455 Most positions (embossing dies)
+1456 Where embossing die go dey: how many positions of one embossed part fit dey for one sheet type.
+1457 Most positions for sheet (embossing)
+1458 How many embossing dies to buy: check di “Embossing dies to buy” column for “Summary of parts” sheet
+1459 “Where embossing die go dey”: di part positions for one layout no pass am
+1460 “Embossing dies to buy” = most positions for one layout − input embossing dies; if you no buy — 0
+1461 to buy embossing dies: yes
+1462 to buy embossing dies: no
+1463 no “Embossing dies to buy” columns
+1464 “Where embossing die go dey” = {0} → 0 after round down — no limit
+1465 “Where embossing die go dey” = {0}, but no embossing dey — dem go ignore di number and e no go limit placement
+1466 No need to do anything; if di part get embossing, fill “{0}”
+1467 “Allow to buy extra embossing dies” = {0}: di “Where embossing die go dey” limit no dey work
+1468 Di part fit take only {0} positions for sheet (“Where embossing die go dey”), and no compatible parts dey to fill di remaining {1} positions: on “Allow to buy extra embossing dies”, change “Embossing for one sheet”, or increase di value for di column

@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Klichépositioner för prägling
+1440 Positioner för en präglad detalj på arket
+1441 Inköp av präglingskliché
+1442 Tillåt inköp av extra präglingskliché
+1443 Präglingskliché (indata)
+1444 Präglingskliché att köpa
+1445 Präglingskliché att köpa, totalt
+1446 Nej (standard): kolumnen ”Klichépositioner för prägling” begränsar en detaljs positioner på arket till antalet präglingskliché.\nJa tar bort gränsen och tillåter inköp; antalet att köpa visas i kolumnen ”Präglingskliché att köpa” på bladet ”Sammanställning av detaljer”.\nKolumnen gäller bara detaljer med prägling (Embossing).
+1447 Klichépositioner för prägling är det högsta antalet positioner för detaljen på en arktyp (så många präglingskliché finns). Samma format som för foliekliché: ”10+10” = 20; decimaler avrundas nedåt; tomt eller noll betyder obegränsat. Gäller bara detaljer med ett Embossing-värde. För en detalj med folie och prägling gäller den minsta av de två gränserna.
+1448 När inköp av extra präglingskliché är avstängt (standard) begränsar indata Klichépositioner för prägling hur många positioner en detalj får ha på en arktyp. När det är påslaget upphävs gränsen; sammanställningen av detaljer visar inmatade präglingskliché och kliché att köpa (= högsta antal positioner på ett upplägg − inmatade präglingskliché). Inköp av präglingskliché upphäver inte gränsen för foliekliché, och tvärtom.
+1449 Högsta antal positioner för detaljen på ett ark (så många präglingskliché finns). Heltal, decimal avrundad nedåt eller en summa som "10+10". Tomt eller noll betyder obegränsat; gäller bara detaljer med prägling.
+1450 Ogiltig text eller ett negativt värde är ett FEL. Ett värde för en detalj utan prägling ignoreras med ett informationsmeddelande.
+1451 Prägling med klichégräns
+1452 Gräns för präglingskliché utan prägling
+1453 Kolumnen ”Klichépositioner för prägling”: hur många positioner av detaljen som får plats på ett ark (så många präglingskliché finns).
+1454 Talet i kolumnen ”Klichépositioner för prägling” gäller bara detaljer med prägling; här är Embossing tomt, så talet ignoreras (informationsmeddelande).
+1455 Max. positioner (präglingskliché)
+1456 Klichépositioner för prägling: hur många positioner av en präglad detalj som är möjliga på en arktyp.
+1457 Max. positioner på arket (prägling)
+1458 Hur många präglingskliché som ska köpas: se kolumnen ”Präglingskliché att köpa” på bladet ”Sammanställning av detaljer”
+1459 ”Klichépositioner för prägling”: detaljens positioner på ett upplägg överstiger inte den
+1460 ”Präglingskliché att köpa” = högsta antal positioner på ett upplägg − inmatade präglingskliché; utan inköp — 0
+1461 inköp av präglingskliché: ja
+1462 inköp av präglingskliché: nej
+1463 inga kolumner ”Präglingskliché att köpa”
+1464 ”Klichépositioner för prägling” = {0} → 0 efter avrundning nedåt — ingen gräns
+1465 ”Klichépositioner för prägling” = {0}, men ingen prägling anges — talet ignoreras och begränsar inte placeringen
+1466 Ingen åtgärd behövs; om detaljen har prägling, fyll i ”{0}”
+1467 ”Tillåt inköp av extra präglingskliché” = {0}: gränsen ”Klichépositioner för prägling” gäller inte
+1468 Detaljen får uppta högst {0} positioner på arket (”Klichépositioner för prägling”) och det finns inga kompatibla detaljer för de återstående {1} positionerna: slå på ”Tillåt inköp av extra präglingskliché”, ändra ”Prägling på ett ark” eller öka värdet i kolumnen

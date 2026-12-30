@@ -1,0 +1,723 @@
+263 Baskı planlama hesaplayıcısı\nSürüm 3.8.0
+276 Geçerli sonuç
+277 Ana sonuç
+278 Varyantlar: paralel işlemler (0 = otomatik)
+279 Varyantlar: en fazla anahtar çifti
+280 Grup başına alternatif dizilimler
+281 Alternatifler: en fazla ek tabaka, %
+282 Hesaplama varyantları: grup başına süre sınırı, sn
+283 “Bunu ne engelliyor?”: kontrol başına süre sınırı, sn
+284 Dizilim havuzu ve ana seçim modeli
+285 “Bunu ne engelliyor?” analizi
+286 CPU çekirdekleri: 
+288 1 ile 7 arası
+289 Süre değerlerini saniye olarak girin
+290 Örneğin
+297 Kullanılamıyor
+298 Şerit bir sütundur
+305 Dosya bulunamadı: 
+313 settings.json’ı kaydet
+315 Hesaplayıcı şunu okudu
+322 Alternatifin ayarlarını uygula
+323 Dosya: 
+327 İki dosya oluşturuldu:\n
+328 \nKlasör: 
+332 geçerli ayarlarla mümkün değil — 
+333 seçilen: 
+335 en fazla ~
+336  parça grubu başına + iyileştirme 
+337 ; varyantlar — her senaryoda en fazla ~
+338  grup başına
+339 Dizilim türleri: 
+340  (alt sınır 
+341 ; kanıtlanan minimum: 
+342 ) · net tabaka: 
+343  · ihlal: 
+344  dizilim, 
+348  sn (
+350  · CP-SAT çağrıları: 
+351 , süre sınırına ulaşıldı: 
+353 Sorun bulunamadı
+354 Bulunamadı
+358 EKSİK
+367 Tabaka dizilimleri: parça konumları baskı boyunca sabit kalır. # = parça numarası (sağdaki göstergeye bakın).
+368 Fol.: — sıcak folyo baskısı (dolgu — folyo rengi, her tabakanın başlığında ve göstergede belirtilir; beyaz — folyo yok, mor — renk tanınmadı). Kab.: — kabartma (klişe). SV 1: / SV 2: — ön yüzdeki birinci / ikinci geçiş sulu vernikler. UV: — ön yüz UV vernik. Mavi kenarlık: kalın sürekli — ön yüz UV, kesikli — yalnızca arka yüz UV, çift — her iki yüzde UV. CMYK: — parçanın proses renkleri (eksik bir harf — o renk yok). P: — Pantone. Arka: — arka yüz renkleri; Arka SV 1: / Arka SV 2: / Arka UV: — arka yüz vernikleri. Her iki yüzdeki vernikler tabaka başlığında da gösterilir.
+369 Uygulama sürümü
+370 Dizilim türü sayısı
+371 Hesaplama yöntemi
+372 Kullanılabilir çözücüler
+373 Kullanılamayan çözücüler
+374 CPU çekirdekleri
+375 Tekrarlanabilir sonuç (deterministik mod)
+376 CP-SAT işçileri
+377 Önbellekten başlatılan gruplar
+378 Çözücü sürümleri
+379 Bilgisayarlar arası karşılaştırma
+380 Havuzdaki dizilimler (tüm gruplar)
+381 Uyumlu parça grupları
+382 Dizilim türleri için garanti edilen alt sınır
+383 Alt sınırla fark, dizilim
+384 Küresel en az dizilim sayısı kanıtlandı
+385 Sezgisel dizilim sayısı
+386 İhlal sayısı
+387 Basılan adedi siparişten farklı olan parçalar (tolerans içinde)
+388 Değişmesine izin verilen en fazla parça sayısı (N)
+389 Bir parça için en fazla dizilim (gerçek)
+390 Fazlası stoğa gönderilen parçalar
+391 Stoğa giden fazlalık, adet
+392 Kısmi dizilimler (boş konumlar)
+393 Toplam boş konum
+394 Satın alınacak folyo klişeleri, toplam
+395 Toplam fazla basım, adet
+396 Toplam eksik basım, adet
+397 Birleştirmeden sonra adetlerin yeniden dağıtımı
+398 İşlenen parçalar
+399 Girdi çalışma kitabı sağlama toplamı (SHA-256)
+400 Hesaplama süresi, sn
+401 Yönlendirme
+402 Kod:konumlar
+403 Yeni makale numarası:konumlar
+404 Mürekkep sayısı
+406 Vernikler
+407 Sulu vernik, 1. geçiş: parçalar
+408 Sulu vernik, 2. geçiş: parçalar
+409 UV vernik: konumlar
+410 UV vernik: türler
+411 UV vernik: parçalar
+412 Folyo: konumlar
+413 Folyo: malzemeler
+414 Folyo: türler
+415 Folyo: parçalar
+416 Folyo şeritleri
+417 Kabartma: konumlar
+418 Kabartma: türler
+419 Kabartma: parçalar
+420 Arka yüz: konumlar
+421 Arka yüz: parçalar
+422 Çukur kabartma: konumlar
+423 Çukur kabartma: parçalar
+425 Tolerans içinde en az, adet
+426 Tolerans içinde en çok, adet
+427 Fark, adet
+428 Fark, %
+429 Parça toleransı, %
+430 Parçayı içeren dizilimler
+431 Dizilimlerde
+432 Folyo klişeleri (girdi)
+433 Bir dizilimdeki en fazla konum
+434 Satın alınacak klişeler
+435 Grup
+436 Adet, adet
+437 Parçalar (no)
+438 Dizilimler (sezgisel)
+439 Dizilimler (sonuç)
+440 Alt sınır (garantili)
+441 Grup minimumu (kesin model)
+442 Kanıtlanan minimum
+443 Alt sınırın üzerindeki rezerv, dizilim
+444 Alt sınır açıklaması
+445 Havuzdaki dizilimler
+446 Hesaplama durumu
+447 Bir dizilimi neyin kaldırabileceği (danışman)
+448 CP-SAT B aşaması: amaç
+449 CP-SAT B aşaması: alt sınır
+450 CP-SAT B aşaması: boşluk
+451 Grup A
+452 Grup B
+453 Parçalar A
+454 Parçalar B
+455 Parça çiftleri
+456 Engelleyen etken (çift: kural)
+457 Engeli kaldırabilecek ayarlar
+458 Sonuç
+459 Fazla basım, adet
+460 Ana sonuçtan fark, tabaka
+461 Kaldırılan dizilim başına tabaka
+462 Gruplara göre dizilimler
+463 Pareto (bulunanlar arasında)
+464 Durum (v3.3.0)
+465 Alternatif
+466 Ana sonuçla karşılaştırma
+467 Gruptaki dizilimler
+468 Parça / kural
+469 Fazla adet toleransı sınırı yok (stok)
+470 Bu parça olmadan
+471 Neden / önerilen değişiklik
+472 Ölçüt
+473 Değer
+474 Kural
+476 Açıklama
+477 Çalıştırma parametreleri (dahili anahtarlar)
+478 Aşama
+479 Başlangıç, sn
+480 Süre, sn
+481 CPU süresi, sn
+482 CPU / süre
+483 CP-SAT çağrıları
+484 PuLP çağrıları (HiGHS / CBC)
+485 Süre sınırına ulaşıldı
+486 Optimum kanıtlandı
+487 CP-SAT: deterministik süre
+488 CP-SAT: gerçek süre, sn
+489 Deterministik süre birimi başına saniye
+490 Gerçek zaman güvencesi devreye girdi
+491 Sayı
+492 Not
+493 Değiştirildi
+495 Ana sonuçtan fark
+496 Ne değişti
+497 Dizilim türleri ↔ net tabaka (yeşil = en iyi, Pareto)
+498 En iyi (Pareto)
+499 Diğer
+500 Dizilim türleri ↔ net tabaka
+501 “Engeller” sayfası
+502 Stok
+503 Tolerans içinde
+504 Tolerans dışında eksik basım
+505 Tolerans dışında fazla basım
+506 Yerleştirilmedi (“Sorunlar” sayfasına bakın)
+507 sınırsız
+508 Şunun için makine hazırlık normu yok: 
+509  mürekkep; şu grup kullanılıyor: 
+511  (tekil)
+512  · stok: sınırsız fazla basım
+515  · KISMİ: boş konumlar 
+516 , besleme sütunlar boyunca ↓
+517 , besleme satırlar boyunca →
+518 konumlar baskı boyunca sabit kalır
+519 Kural:
+836  (farklı öğelere ve folyosuz parçalara izin verilir)
+837  (farklı öğeler, folyosuz parça yok)
+838  ve bir folyo öğesi (folyosuz parçalara izin verilir)
+839  ve bir folyo öğesi, folyosuz parça yok
+841 1 Girdi ve normların okunması
+842 10 Excel sonucu
+843 11 Şema PDF’si
+844 12 Otomatik kontrol V01–V54
+845 2 Sezgisel yöntem
+846 3 Gruba göre kesin model
+847 4 Danışman “neyin bir dizilimi kaldırdığı”
+848 5 Grup engelleme
+849 6 Dizilim maliyeti
+850 7 Alternatif dizilimler
+851 8 İyileştirmeyi ne engelliyor
+852 9 Hesaplama varyantları
+853 CMYK ve Pantone
+854 CP-SAT: en az dizilim, sonra tabaka
+855 Çukur kabartma ve yok
+856 OR-Tools CP-SAT: minimum küresel olarak kanıtlandı
+857 Şema PDF’si var, sayfalar = dizilimler
+858 “Alternatif dizilimler” (v3.3.0 tam kontrolü): her dizilim eksiksiz; mürekkepler, vernikler, CMYK/Pantone, kabartma, çukur kabartma, uyumluluk, klişeler, folyo şeritleri; parça başına dizilim sınırı; grubun tüm parçaları kapsanır; tolerans ve ortak N; makine hazırlığı dahil tabaka ana sonuca göre en fazla +%
+859 “Satın alınacak klişeler” = bir dizilimdeki en fazla konum − girdi klişeleri; satın alma yoksa — 0
+860 “Folyo klişe konumları”: parçanın bir dizilimdeki konumları bunu aşmaz
+861 “Tür rezervi” mevcut
+862 “Tür rezervi”: dizilimlerin toplamı = sonuç; sınır ≤ dizilimler; sınırların toplamı = “Kontrol”; gruplar = bağımsız sayı
+863 “Tabaka türleri”: Kod ve Yeni makale numarası — “Tabakadaki parçalar” ile aynı parçalar, sıra ve konumlar; her biri yeni satırda
+864 “Tabaka türleri”: her iki sulu vernik geçişi / UV vernik / Folyo / Kabartma — tabakadaki konumlar; “Vernikler” — yüze göre; “…: parçalar” — her parçanın “#No:konumlar” değeri
+865 “Dizilim maliyeti”: “Pareto = evet” yalnızca baskın olmayan satırlar için; ana sonuç satırı = sonuç
+866 Parçaya özgü toleranslar: “Parça toleransı, %” = girdi değerleri
+867 Bilgi
+868 Bilgi amaçlı — işlem gerekmez
+869 Bilgi amaçlı — harf büyüklüğü, fazla boşluklar ve Kiril/Latin benzer harfler bir verniği veya folyoyu farklı kılmaz
+870 Bilgi amaçlı: 0 veya boş = parçanın bir tabakadaki konum sayısı sınırlı değildir
+871 Bilgi amaçlı: 3.6.7’deki gibi hesaplandı. “Folyo rengi” ve “Sıcak folyo baskı öğeleri” sütunları önerilir (dönüştürme: tools/convert_foil_columns.py)
+872 Bilgi amaçlı; parça gerekiyorsa bir adet girin
+873 Başka dizilim bulunamadı
+876 Makine hazırlık normları olmadan
+877 Kesin model olmadan (yalnızca sezgisel yöntem)
+878 Sulu vernik, 1. geçiş (arka yüz)
+879 2. geçiş sulu vernik ve yok
+880 Sulu vernik, 2. geçiş (arka yüz)
+881 Varyantlar: “Net tabaka farkı” = net − ana sonucun neti; “en iyi (Pareto)” = baskın değil; sonuç net tabakaya göre
+882 Varyantlar: “varsayılan ayarlar” ana sonuçla aynı yöntemle hesaplanır
+883 Varyantlar: varsayılan satırın yöntemi
+884 Varyantlar: ilk satır = ana sonuç
+885 Varyantlar: net tabaka farkı, Pareto, sonuç
+886 Ana sonuçtan daha iyi, ihlalsiz varyant bulunamadı.
+888 Girdi çalışma kitabı değişmedi (SHA-256 önce = sonra)
+889 Fark ve % fark doğru hesaplanır
+890 Herhangi bir sayıda dizilimde bir parça
+891 Bir tabakaya yerleştirilen parçada “yerleştirilemez” mesajı yoktur; klişeleri bir şeridi doldurmayan bir folyo öğesi yalnızca klişe satın alınarak veya kısmi tabakayla yerleştirilir (şerit yalnızca onu ve boş konumları içerir)
+892 Stok parçalar: yalnızca seçilen parçaların fazla basım sınırı yoktur; fazlalık N’ye sayılmaz; durum “Stok”
+893 Ön-arka baskılı parçalar, yalnızca ön yüzü baskılı parçalarla birlikte
+894 Arka yüzü olan ve olmayan parçalar — anahtara göre
+895 Farklı uyumluluk gruplarındaki parçalar hiçbir zaman bir tabakayı paylaşmaz
+896 İlk “+” öncesi ön yüzdür, sonrası arka yüzdür. “Parçalar” sayfasını kontrol edin
+897 settings.json → foil_materials içine bir anahtar sözcük ekleyin veya rengi düzeltin (gümüş / altın …)
+898 settings.json → foil_materials içine bir anahtar sözcük ekleyin veya adı düzeltin (gümüş / altın …)
+899 Parça fazla adet toleransı, %
+900 Parça eksik adet toleransı, %
+901 2–3 dizilimin iyileştirilmesi
+902 İşlem gerekmez; parçada folyo varsa “Folyo rengi” alanını doldurun
+903 Sezgisel yöntem (kesin çözücüler devre dışı veya kurulu değil)
+904 Tek şeritte folyo öğeleri
+905 Hiçbir parçanın adedi 0 değildir (“Sorunlar” sayfasında nedeni belirtilen, bağımsız olarak doğrulanmış “yerleştirilemez” durumu hariç)
+906 Makine hazırlık normlarıyla
+907 Bir varyantın ayarlarını uygulamak için “Varyantı uygula…” seçeneğini kullanın.
+908 Dizilim hesaplayıcısı
+909 Her dizilim: parça konumları + boş = tabaka konumları; boş yalnızca kısmi tabakaya izin verilmişse
+910 Sonuçta “Makine hazırlığı” / “Basılacak tabaka” sütunları veya satırları yok; gizli sütun yok
+911 Folyo rengi (dosyadaki gibi)
+912 Bir tabakadaki en fazla konum (folyo)
+913 Dağılım matrisi = konumlar × tabakalar
+914 CMYK ve Pantone karışımı
+915 Bir tabakada folyolu ve folyosuz parçalar
+916 2. geçişte sulu verniği olan ve olmayan parçalar
+917 Basılan = dizilimler üzerindeki toplam
+918 İhlalsiz en iyi varyantlar (“Hesaplama varyantları” sayfası):
+925 Eksik basım, adet
+926 Aynı iki dizilim yok (birleştirilmiş olurlardı)
+927 Parça yok
+928 Adedi sıfırdan büyük parça yok
+929 Norm dosyası yok
+930 Seçildi
+931 Farklı notlara sahip aynı öğeler farklı klişe sayılır — aynı klişeyse notu kaldırın
+932 Geçerli ayarlarla tahmin; kesin minimum hesaplamadan sonra bilinir
+933 Anahtar çiftleri ve N / tolerans araması
+934 Değeri kontrol edin — vernik değil not olabilir (farklı “vernikli” parçalar tabakayı paylaşmaz)
+935 “Parçalar” sayfasındaki mürekkep sayısını kontrol edin; standart ayırıcı “;” işaretidir
+936 Her iki dosyayı da yapay zekâya verin: şablon biçimi, kılavuz koşulları gösterir.
+937 Danışman: uygulanan bir öneri bir dizilimi kaldırır
+938 Danışman: uygulanan bir öneri gerçekten bir dizilimi kaldırır
+939 Tolerans ihlalleri
+940 Arama: ihlalsiz toleranslı en az N parça
+941 Arama: yeterli en küçük N toleranslı parça
+942 Her yüzde birinci ve ikinci sulu vernik geçişi için kurallar
+943 CMYK / Pantone kuralı (ön ve arka yüz ayrı)
+944 Farklı folyo malzemeleri için kural
+945 Kural: bir tabakada folyolu ve folyosuz parçalar
+946 Atlandı: adet = 0
+947 Dizilim havuzu: ana model
+948 Dizilim havuzu: toplama
+949 “Kontrol” toplamları = dizilimler üzerindeki toplamlar
+950 Özet
+952 Net tabaka farkı
+953 Farklı folyo malzemeleri
+954 Hiçbir tekil parça veya kural bir dizilimi kaldıramadı
+955 Varsayılan ayarlar (aynı yöntem, kısa süre sınırı)
+956 Durum ihlallerle eşleşiyor
+957 İki dosya oluşturuldu:
+958 Her dizilim için bir şema var
+959 Şema: başlıktaki mürekkep sayısı = “Tabaka türleri”
+960 Şema: Fol. / Kab. / Çuk. / SV 1 / SV 2 / UV / CMYK / P / Arka etiketleri parçayla eşleşir (ön ve arka yüz)
+961 Şema: şerit başına bir folyo malzemesi; folyo şeridi sınırı
+962 Şema: tüm hücreler, parça numaraları = dizilim konumları
+963 Şemalar (Excel) “… tabaka çıkış” ifadesi olmadan; şema başlıkları yalnızca net tabakayı gösterir
+964 Şemalar: göstergedeki Kod, Yeni makale numarası ve “Folyo (renk)” = girdi çalışma kitabı
+965 Şemalar: gösterge, boş bir sütundan sonra ızgaranın sağındadır ve şemayla çakışmaz
+966 Tek parametreli senaryolar
+967 Evet — küresel olarak
+968 “Net tabaka” terimi sonucun tamamında kullanılır (eski terim yok)
+969 Dizilimler ↔ net tabaka (yeşil — en iyi, Pareto)
+970 Adet = 0 — satır atlanacak
+971 Her dizilimin adedi ≥ minimum
+972 UV ve UV yok
+973 UV vernik (arka yüz)
+974 UV vernik: yüz başına en fazla bir tür; karışım kuralı
+975 UV vernik: “Tabaka türleri”ndeki konumlar = UV’li parçaların konumları
+976 Dikkat
+977 Tüm girdi parçaları özette, adetler eşleşiyor
+978 Tüm sonuç sayfaları mevcut
+979 Tüm karışımlara izin verildi
+980 Tüm karışımlar yasak
+981 .variants.json dosyası (“Varyantı uygula” düğmesi) = “Hesaplama varyantları” sayfası
+982 .variants.json dosyası = “Hesaplama varyantları” sayfası
+983 Mürekkepler (arka yüz)
+984 Mürekkepler (ön yüz)
+985 Folyo (klişe öğesi)
+986 Folyo ve kabartma: “Tabaka türleri”ndeki konumlar = parçalar
+987 Bu varyant program ayarı olarak uygulanamaz
+988 Dizilim maliyeti (dizilimler ↔ tabakalar)
+989 Kısmen bir anahtarla; kalan çiftler mürekkepler / vernikler tarafından engelleniyor (sabit kurallar)
+990 Ne yapmalı
+991 Aynı renkse sütunda yalnızca rengi bırakın ve deseni / klişeyi “Sıcak folyo baskı öğeleri”ne taşıyın; farklı bir folyoysa (yüzey, marka) settings.json → foil_materials içine ekleyin
+993 değişiklik yok
+994 ihlalsiz
+996 mavimsi gri
+999 leylak
+1004 varyantlar devre dışı
+1005 devre dışı
+1006 her ölçütte daha kötü
+1007 −1 dizilim karşılığında
+1008 sezgisel yöntem (yalnızca yedek)
+1010 klişe satın alma: hayır
+1011 klişe satın alma: evet
+1012 geçerli ayarlarla aynı
+1014 arka yüzlü ve arka yüzsüz
+1015 renk tanınmadı
+1016 kabartmalı ve kabartmasız
+1018 her ölçütte daha iyi
+1019 açık mavi
+1020 limon
+1022 en az tabaka kanıtlandı
+1023 süre sınırı içinde bulunan en iyi (kanıtlanmadı)
+1024 en iyi (Pareto)
+1025 bu siparişi etkilemez: hiçbir parça çiftinin uyumluluğu değişmiyor
+1026 belirlenemedi (süre sınırı)
+1027 belirlenemedi — “İyileştirmeyi ne engelliyor” sınırını artırın ve yeniden hesaplayın
+1028 yardımcı olmaz (kanıtlandı)
+1029 engel değil: tavizsiz de 1 dizilim daha az olan bir plan var
+1030 yeniden hesaplanmadı
+1031 kontrol edilecek değer yok
+1032 uyumsuz parçalar
+1033 hayır (kanıtlandı)
+1034 hayır (daha az olabilir)
+1035 özdeş bir sonuç yalnızca aynı girdi çalışma kitabı, aynı ayar dosyası, aynı çözücü sürümleri ve her iki bilgisayarda “Çözücü önbelleği” = Hayır (veya temizlenmiş önbellek) ile garanti edilir
+1036 turuncu-kahverengi
+1037 ana sonuç
+1040 folyo şeritleri
+1041 sonuçsuz arama
+1042 kural
+1043 1 dizilimi kaldırır
+1045 aynı dizilim
+1046 farklı çukur kabartma
+1047 farklı UV vernikler
+1048 farklı kabartma klişeleri
+1049 farklı sulu vernikler
+1050 farklı 2. geçiş sulu vernikleri
+1051 farklı folyo malzemeleri
+1052 açık pembe
+1053 açık gri
+1054 orta gri
+1056 normal sulu vernikli eski ayrı geçiş biçimi
+1057 durum: sınır içinde bulundu — daha küçük bir değer kısa süre sınırı içinde işe yaramadı, ancak imkânsızlık kanıtlanmadı
+1059 koyu gri
+1060 folyolu ve folyosuz
+1062 bu, böyle bir toleransın yetersiz olduğunu KANITLAMAZ (varyant sınırını artırın)
+1064 tolerans ihlalleri — tavizsiz uygulamayın
+1065 tabaka kapasitesi
+1067 parçaya özgü tolerans — girdi çalışma kitabındaki PartTolPlusPct / PartTolMinusPct sütunları
+1068 tabaka yok
+1069 uygulama parametresi değil
+1070 uygulanacak değer yok
+1071 parçaya özgü tolerans PartTolPlusPct / PartTolMinusPct girdi sütunlarında ayarlanır
+1072 ana plan
+1073 değişiklik yok
+1074 tolerans: 
+1075 tam adet: 
+1076 tabakada yeni çiftler: 
+1077 ayrılan çiftler: 
+1078 şundan daha kötü: no.
+1079 dizilim karşılığında +
+1080  net tabaka (
+1081  dizilim başına tabaka)
+1082 aynı dizilim sayısı, −
+1083 aynı dizilim sayısı, +
+1084  net tabaka — daha kötü
+1085 dizilim karşılığında −
+1086 bir dizilim daha az
+1087 ihlalsiz toleranslı izin verilen en küçük N parça
+1088 toleranslı izin verilen yeterli en küçük N parça
+1089 en az fazla adet toleransı
+1090 en az eksik adet toleransı
+1091 Arama:
+1092 Sütun kılavuzu
+1093 Örnek kılavuzu
+1094 Okunan örnekler
+1095 Koşullar
+1096 Girdi çalışma kitabı bulunamadı: 
+1097 tolerans içinde: 
+1098 tolerans içinde, ancak şunun üzerinde: 
+1101 dizilim, net tabaka 
+1102 dizilim türü 
+1104 B aşaması
+1105 bilgi mesajı
+1106 “Evet”
+1107 “Hayır”
+1108 “İzin verilir”
+1109 “Yasak”
+1110 “Yalnızca homojen tabaka”
+1111 “Bir öğe, kabartmasız”
+1112 “Herhangi bir karışım”
+1113 “Çukur kabartması olmayan parçalarla birlikte”
+1114 “Şeritte yalnızca bir öğe”
+1115 “Bir öğe ve folyosuz parçalar”
+1116 “Farklı folyo öğeleri, düz parçalar olmadan”
+1117 “Farklı folyo öğeleri ve düz parçalar”
+1118 “Hafif”
+1119 “Orta”
+1120 “Ağır”
+1121 “Manuel”
+1124 Rapor: 
+1125 Otomatik kontrol: HATA (
+1126 ) — “Otomatik kontrol” sayfasına bakın
+1127 Otomatik kontrol TAMAM (
+1128 Durum: 
+1129  · otomatik kontrol TAMAM (
+1130 Bitti: 
+1131  dizilim, net 
+1132  tabaka, durum: 
+1133 , otomatik kontrol: 
+1134 Girdi şablonu başarısız oldu: 
+1136 Koşullar kılavuzu: 
+1137 Çözücü önbelleği temizlendi (dosya: 
+1138  (etkin değil: 
+1139  — önerilen: “
+1141 Şu mod tarafından ayarlandı: “
+1143 ). Değiştirmek için “Manuel” seçeneğini seçin.
+1144 varsayılan 
+1145 örneğin 
+1147  sn parça grubu başına + iyileştirme 
+1148 Şundan: 
+1150  saniye. Varsayılan 
+1152  (girdi çalışma kitabında yok)
+1153 “Stok parçalar” = Hayır
+1154 Makine sabiti (settings.json → machine): en fazla folyo şeridi (ek) = 
+1155 kanıtlanan minimum: 
+1158 Güncelleme paylaşımı kontrol edilemedi:\n\n
+1159 Yükleyici başlatılamadı:\n\n
+1160 Yükleyici bileşeni bulunamadı:\n
+1161 Fol.: 
+1166 UV: 
+1176 koşullar kılavuzu
+1177 biçim ve işleme kılavuzu
+1178 Oluşturuldu 
+1179 örnek satırlar
+1180 sayfa “
+1181 her satır şunu gösterir
+1182 girmenin desteklenen bir yolu
+1183 Bu gerçek bir sipariş değildir
+1184 sentetik
+1185 Görev
+1186 Üretim elektronik tablolarını dönüştürün
+1187 Hesaplayıcı yalnızca bu sayfayı okur
+1188 boş bir hücre şu anlama gelir
+1189 Satır başına bir parça
+1190 çalışma kitabında benzersiz olmalıdır
+1191 Adet
+1192 tam sayıda adet
+1193 bunu dönüştürme raporuna kaydedin
+1194 boş bırakın
+1195 Çıktı, DEĞERLER içeren bir .xlsx dosyası olmalıdır
+1196 hata olmamalıdır
+1197 Her sütun kapsanır
+1198 örnek satırlar: 
+1199 hesaplayıcı atlar
+1200 Her satırın bir düzeyi vardır
+1201 bu biçimi kullanın
+1202 kabul edildi
+1203 hesaplayıcı bildirir
+1204 hesaplayıcı bir mesaj verir
+1205 hesaplamadan hariç tutuldu
+1206 Şablon, hesaplayıcının reddedeceği satırlar içermez
+1207 uyarılar: 
+1208 bilgi mesajları: 
+1209 Mesajlara bakın
+1210 hesaplayıcının her satırı nasıl okuduğunu gösterir
+1211 Şablon formül içermez
+1212 Folyo rengi sözlüğü
+1213 Şablon, geçerli hesaplama ayarlarından bağımsızdır
+1214 varsayılan ayarlar
+1215 Şablon, gerçek bir sipariş değil, ÇEŞİTLİ örnekler içerir
+1216 bu beklenen bir durumdur
+1217 Çalışma kitabı gereksinimleri
+1218 geçici dosyalar
+1219 başlık satırı
+1220 hata
+1221 Sütun başlıkları benzersiz olmalıdır
+1222 Sütunlar herhangi bir sırada yer alabilir
+1223 Zorunlu sütunlar
+1224 İsteğe bağlı
+1225 Tamamen boş satırlar atlanır
+1226 Hesaplayıcı girdi çalışma kitabını değiştirmez
+1227 Veri girişi kuralları
+1228 Boş şu anlama gelir
+1229 fazladan ve bölünemeyen boşluklar tek boşluğa indirilir
+1230 Harf büyüklüğü ve Kiril/Latin benzer harfler
+1231 adları
+1232 farklı yapmaz
+1233 Ön yüz / arka yüz
+1234 ilk “+” öncesi ön yüzdür
+1235 sonrasındaki her şey arka yüzdür
+1236 Tolerans değerleri HER ZAMAN yüzdedir
+1237 Sütuna göre
+1238 Boş bir ad
+1239 uyarı
+1240 Folyo klişesi sınırı
+1241 kabul ETMEZ
+1242 Uyarıyla kabul edilir
+1243 Belirsiz girdiler
+1244 hesaplayıcı şöyle okuyacaktır
+1245 Hesaplayıcı mesajları
+1246 İş akışı
+1247 Değerler içeren bir .xlsx çalışma kitabı kaydedin
+1248 Satırlar: 
+1249 Parça:
+1250 Mürekkepler:
+1251 Folyo:
+1252 Vernikler:
+1258 {0} — karşıtı
+1259 {0} (= varsayılan)
+1260 {0}: Evet
+1261 {0}: Hayır
+1262 HATA: {0}
+1263 HATA {0}
+1264 Ortak N: grup {0} — “tam adet” varyantı
+1265 Alternatif dizilimler: grup {0}
+1266 İyileştirmeyi ne engelliyor: grup {0}
+1267 Dizilim maliyeti: grup {0}, {1}
+1268 {0} dizilim
+1269 {0} dizilim
+1270 İyileştirme: adım {0} (dizilimler {1})
+1271 Varyantlar: {0}/{1} (işlemler: {2})
+1272 Varyantlar: {0}/{1}
+1273 Çiftler ve arama: {0}/{1} (işlemler: {2})
+1274 Çiftler ve arama: {0}/{1}
+1276 Sonuç: {0}
+1277 Yöntem: {0}
+1278 Karşılaştırma: {0}
+1279 Hata: {0}
+1280 Rapor: {0}
+1281 Kullanıcı tarafından iptal edildi. Tamamlanmamış dosyalar silindi: {0}
+1282 Durum: {0} · otomatik kontrol TAMAM ({1}/{2}) · dizilimler: {3} (alt sınır {4}) · net tabaka: {5} · {6} sn
+1283 Otomatik kontrol: HATA ({0}) — “Otomatik kontrol” sayfasına bakın
+1284 Sonuç otomatik kontrolü geçemedi: {0}
+1285 Dizilimler: {0} (alt sınır {1}; kanıtlanan minimum: {2}) · net tabaka: {3} · ihlaller: {4}
+1286   {0}. no. {1} {2} — {3} dizilim, {4} net tabaka
+1287 Süre: {0} · CP-SAT çağrıları: {1}, süre sınırına ulaşıldı: {2}
+1288 {0} — {1} sn (%{2})
+1289 Uyarı: {0} çözücü çağrısı deterministik sınırda değil, gerçek zamanda durduruldu — sonucun bu kısmı başka bir bilgisayarda farklı olabilir (“Aşama süreleri” sayfası). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC yedeği (yalnızca CP-SAT olmadan): danışmanın süre sınırını artırın.
+1290 Girdi çalışma kitabı kontrolü: {0}
+1291 {0} numaralı “{1}” varyantı uygulandı: {2}
+1292 Dosya: {0}. Bir satır seçin ve “Seçileni uygula” düğmesine tıklayın.
+1293 Dizilim hesaplayıcısı • Print Plan Solver {0}
+1294 Çözücü önbelleği temizlendi (dosya: {0}).
+1295 seçilen: {0} (etkin değil: “Stok parçalar” = Hayır)
+1296 seçilen: {0}
+1297 Girdi şablonu: hata — {0}
+1298 Parametreler bir hata içeriyor: {0}
+1299 Dosya bulunamadı: {0}
+1300 Ayar dosyası: {0}
+1301 settings.json hasarlı ({0}) — varsayılan ayarlar uygulandı. Dosya değiştirilmedi.
+1302 user_settings.json hasarlı ({0}) — varsayılan ayarlar uygulandı.
+1303 Ayarlarım (user_settings.json) bir hata içeriyor: {0} — varsayılanlar uygulandı.
+1304 {0}–{1}, varsayılan {2}
+1305 {0} ile {1} saniye arası. Varsayılan {2} sn.
+1306 “{0}” modu tarafından ayarlandı ({1}). Değiştirmek için “Manuel” modunu seçin.
+1307 CPU çekirdekleri: {0} — önerilen: “{1}”. {2}
+1308 parça grubu başına en fazla ~{0} {1} + iyileştirme {2}; varyantlar — her senaryoda grup başına en fazla ~{3}
+1309 Makine sabiti (yalnızca settings.json → machine): en fazla folyo şeridi (ek) = {0}.
+1310 “{0}”: “{1}” geçerli ayarlarla mümkün değil — “{2}” seçildi.
+1311 Soluklaştırıldı “{0}”: {1}.
+1312 Etkin değil “{0}”: {1}.
+1313 Print Plan Solver {0}. Tam değişiklik günlüğü CHANGELOG.md içindedir.
+1314 sürüm {0}
+1315 Girdi şablonu: {0}
+1316 Koşullar kılavuzu: {0}
+1317 Örnek satırlar: {0}; şablon için hesaplayıcı mesajları: hata {1}, uyarı {2} (kasıtlı — “Satır kılavuzu” sayfasına bakın).
+1318 Klasör: {0}
+1320 {0} (girdi çalışma kitabında yok)
+1321 Doldurulmadı: {0}
+1322 Gruba göre kesin model (OR-Tools CP-SAT) (sezgisel: {0} → {1} dizilim)
+1323 Gruba göre kesin model ({0}) (sezgisel: {1} → {2} dizilim)
+1324 {0} → sezgisel yöntem (yalnızca yedek)
+1325 PuLP/HiGHS: highspy yüklenemedi: {0}
+1326 Dizilimler önce/sonra: {0} → {1}; tolerans dışı: {2}; toleranslı N üzeri: {3}; net tabaka: {4}
+1327 TAMAM ({0}/{1})
+1328 SV geçiş 1: {0}; SV geçiş 2: {1}; UV: {2}
+1329 ön yüz — {0}
+1330 arka yüz — {0}
+1332 OR-Tools CP-SAT: izin verilenden {0} fazla toleranslı parça — “{1}” değerini artırın veya karışımlara izin verin
+1333 ortak N gruplar arasında dağıtıldı (hepsine yetmiyor): grup — {0}
+1334 alt sınıra ulaşıldı ({0})
+1335 {1} yerine {0} elde etmek için: A seçeneği — yalnızca fazla basım: {2}
+1336 B seçeneği — yalnızca eksik basım: {0}. Parçaya özgü tolerans — PartTolPlusPct / PartTolMinusPct sütunları veya “en az dizilim” modu.
+1337 B seçeneği — yalnızca eksik basım: {0}
+1338 adedin %{0}’ına kadar tavizlerle bile imkânsız (kanıtlandı)
+1339 adedin %{0}’ına kadar tavizlerle bile imkânsız (süre sınırı içinde belirlenemedi)
+1340 “{0}” = İzin verilir: grupta +{1} çift, diğer gruplarla +{2} çift (“Hesaplama varyantları” ve “Grup engelleme” sayfalarına bakın)
+1341 {0} değerinden azı imkânsızdır: grubun bu kadar parçası ikili olarak uyumsuzdur (mürekkepler, vernikler, folyo, kabartma).
+1342 arka yüz: {0}
+1343 {0} mürekkep birlikte > {1}
+1345 Anahtar tarafından kaldırıldı: {0}
+1346 gr. {0}: {1}
+1347 aynı dizilim sayısıyla, ihlalsiz ve en fazla +%{0} tabakayla — danışmanın süre sınırı içinde bulunamadı; tolerans ihlali olan veya kısmi tabakası olan gruplar dikkate alınmaz
+1348 evet: −{0} dizilim
+1349 {0} dizilim, net tabaka {1}
+1350 Tolerans içinde, ancak {0} parçanın üzerinde: basılan {1}, izin verilen {2}
+1351 Tolerans içinde, ancak {0} parçanın üzerinde
+1352 Adet tolerans içinde, ancak izin verilenden daha fazla parçanın adedi sipariş adedinden ({0}) farklı — N değerini artırın veya karışımlara izin verin
+1353 Folyo eski “Foil” biçiminde girildi (renk ve öğe tek adda; satırlar: {0})
+1354 {0} mürekkep için makine hazırlık normu yok — {1} mürekkepli grup kullanıldı
+1355 {0}: basılan {1}, izin verilen {2}
+1356 Parçalar: {0}, adet: {1}, uyumlu gruplar: {2}, en az dizilim: {3}
+1357 Hatalar: {0}, uyarılar: {1}. Çalışma kitabı hesaplanabilir.
+1358 Hatalar: {0}, uyarılar: {1}. Hesaplamadan önce girdi çalışma kitabındaki hataları düzeltin.
+1359 “Sıcak folyo baskı öğeleri” = “{0}”: bir not / tarih içeriyor “{1}”
+1360 “Folyo klişe konumları” = {0} → aşağı yuvarlamadan sonra 0 — sınır yok
+1361 “Folyo klişe konumları” = {0}, ancak folyo belirtilmemiş — sayı yok sayılır ve yerleşimi sınırlamaz
+1362 “Folyo rengi” = “{0}”: renk tanınmadı
+1363 “Folyo rengi” = “{0}”: “{1}” gibi görünüyor ancak fazladan “{2}” sözcükleri var — ayrı bir malzeme (folyo rulosu) “{3}” olarak kabul edildi
+1364 “Folyo rengi” = “{0}”: “{1}” gibi görünüyor ancak fazladan “{2}” sözcükleri var
+1365 Mürekkeplerde / vernikte birden fazla “+” (satırlar: {0})
+1366 Sıcak folyo baskı öğeleri: farklı yazımlı aynı adlar birleştirildi: {0}
+1367 Folyo rengi (dosyadaki gibi): farklı yazımlı aynı adlar birleştirildi: {0}
+1368 Kabartma: farklı yazımlı aynı adlar birleştirildi: {0}
+1369 Farklı yazımlı aynı mürekkepler birleştirildi: {0}
+1370 {0}: farklı yazımlı aynı adlar birleştirildi: {1}
+1371 Sütunda yalnızca rengi bırakın; desen / klişe “Sıcak folyo baskı öğeleri”ne gider. Aksi hâlde ayrı bir malzeme “{0}” olur
+1372 {0}: “{1}” bir vernik adına benzemiyor
+1373 Virgülle ayrılmış mürekkepler — ayrı mürekkepler olarak okundu (satırlar: {0})
+1374 Folyo “{0}”: malzeme tanınmadı — ayrı malzeme “{1}” olarak kabul edildi
+1375 Folyo “{0}”: ad bir not / tarih içeriyor “{1}”
+1376 Girdi çalışma kitabı bulunamadı: {0}
+1377 dizilim {0}, net tabaka {1}, fazla basım {2} adet
+1378 şundan daha kötü: no. {0}
+1379 tolerans: {0}
+1380 tam adet: {0}
+1381 tabakada yeni çiftler: {0}
+1382 ayrılan çiftler: {0}
+1383 +{1} net tabaka karşılığında −{0} dizilim (dizilim başına {2} tabaka)
+1384 −{1} net tabaka karşılığında +{0} dizilim
+1385 aynı dizilim sayısı, −{0} net tabaka
+1386 aynı dizilim sayısı, +{0} net tabaka — daha kötü
+1387 ★ en kazançlı dizilim azaltma: {0}
+1388 Tabakada kabartma: {0}
+1389 Tek şeritte folyo öğeleri: {0}
+1390 Tabakada çukur kabartma: {0}
+1391 Fazla adet toleransı %{0}
+1392 Eksik adet toleransı %{0}
+1393 Dizilim başına en az tabaka {0}
+1394 {0} parça için tolerans
+1395 Bir parça en fazla {0} dizilimde
+1396 CMYK ve Pantone karışımına izin verildi + fazla adet toleransı %{0}
+1397 CMYK ve Pantone karışımına izin verildi + {0} parça için tolerans
+1398 Çift: {0} + {1}
+1399 Arama: en az fazla adet toleransı {0}
+1400 Arama: en az eksik adet toleransı {0}
+1401 {0} = {1} (şu anda {2})
+1402 kontrol edilen değerler: {0}
+1403 durum: belirlenemedi — kısa süre sınırı içinde {0} içinde bulunamadı
+1404 Grup {0} önerisi, seçenek {1}: {2}
+1405 no. {0} %{1} üzerinde
+1406 no. {0} %{1} altında
+1407 Program ayarı değil: {0}
+1408 kısmi: {0}
+1409 en az {0}
+1410 girdi {0}, özet {1}
+1411 Her parça tolerans içinde (+%{0} / −%{1}, parçaya özgü toleranslar)
+1412 Her parça tolerans içinde (+%{0} / −%{1})
+1413 Her yüzdeki mürekkepler ≤ {0} ve “Mürekkep sayısı” = büyük yüz
+1414 Şema: şerit başına bir folyo malzemesi{0}; folyo şeridi sınırı
+1415 durum {0}
+1416 gruplar {0} / {1}
+1417 {0} yineleme
+1418 Adedi ≠ sipariş olan parçalar ≤ N ({0}); “Parça özeti”ndeki “Tolerans içinde” = bağımsız sayım
+1419 toleranslı: {0}, izin verilen: {1}, “Tolerans içinde”: {2}
+1420 sayfalar {0}, dizilimler {1}
+1421 kontrol edilen öneriler: {0}
+1422 ızgara {0} sütun, gösterge {1} sütunundan başlar
+1423 “Kurallar”: tabaka geometrisi = çalıştırma parametreleri ({0} × {1} = {2})
+1424 Her parça en fazla “Parça başına en fazla dizilim” ({0}) dizilimde; “Parça özeti” sütunları = bağımsız sayım
+1425 en fazla: {0}
+1426 kısa öğeler: {0}
+1427 Grup {0} ({1} parça)
+1428 Grup {0} ({1} parça) — “tam adet” (ortak N)
+1429 dizilimler: {0}
+1430 kabul edilen adımlar: {0}
+1431 grup {0}: uygulanamazlık çekirdeği, hesaplamalar {1}, çekirdekte {2}
+1432 grup {0}: {1}
+1433 işlemler: {0}
+1434 yeniden hesaplanan senaryolar: {0}
+1435 parametreler bakımından özdeş (sonuç ilkinden alındı): {0}
+1436 işçi işlemlerinin toplam süresi {0} sn

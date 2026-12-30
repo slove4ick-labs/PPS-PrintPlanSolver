@@ -1,0 +1,267 @@
+!name=Svenska
+!fallback=en
+!lacquer_keywords=lack,matt,blank,glans,vatten,uv,pärl,glitter,struktur,textur,sand,metall,primer
+001 Arktyper
+002 Scheman
+003 Fördelningsmatris
+004 Sammanställning av detaljer
+005 Kontroll
+006 Självkontroll
+007 Beräkningsvarianter
+008 Problem
+009 Detaljer
+010 Regler
+011 Typreserv
+012 Gruppblockering
+013 Typkostnad
+014 Alternativa upplägg
+015 Hinder
+016 Tid per steg
+017 Variantdiagram
+018 Detalj
+019 Önskad upplaga
+020 Färger på framsidan
+021 Vattenbaserad lack, 1:a passet
+022 Vattenbaserad lack, 2:a passet
+023 UV-lack på framsidan
+024 Folie
+025 Prägling
+026 Fördjupad prägling
+027 Klichépositioner för folie
+028 Kod
+029 Nytt artikelnummer
+030 Folies färg
+031 Folieelement
+032 Överskottstolerans för detaljen, %
+033 Underskottstolerans för detaljen, %
+034 Nr
+035 Beställt, st
+036 Tryckt, st
+037 Status
+038 Detaljer på arket (nr namn:positioner)
+039 Nettoark
+040 Ja
+041 Nej
+042 Tillåtet
+043 Förbjudet
+044 Endast homogent ark
+045 Ett element utan prägling
+046 Valfri blandning
+047 Tillsammans med detaljer utan fördjupad prägling
+048 Endast ett element per bana
+049 Ett element och detaljer utan folie
+050 Olika folieelement utan enkla detaljer
+051 Olika folieelement och enkla detaljer
+052 Lätt
+053 Medel
+054 Tung
+055 Manuell
+056 Indata och normer
+057 Heuristik
+058 Exakt modell per grupp
+059 Rådgivare för typminskning
+060 Kostnad för upplägget
+061 Excel-resultat
+062 PDF-scheman
+063 Fol.:
+064 Präg.:
+065 Förd.:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 BAKSIDA:
+070 BAKSIDA VL 1:
+071 BAKSIDA VL 2:
+072 BAKSIDA UV:
+073 PMS:
+074 Hologram
+075 Roséguld
+076 Silver
+077 Guld
+078 Koppar
+079 Brons
+080 Vit
+081 Svart
+082 Vinröd
+083 Röd
+084 Hallon
+085 Rosa
+086 Orange
+087 Gul
+088 Bärnsten
+089 Grön
+090 Turkos
+091 Ljusblå
+092 Blå
+093 Violett
+094 Grå
+095 Brun
+096 Beige
+097 Pärlemor
+098 Genomskinlig
+099 Okänd färg
+100 Ark
+101 Arktyp
+102 Upplägg
+103 Position
+104 Foliematerial
+105 Foliekliché
+106 Foliebana
+107 Vattenbaserad lack
+108 UV-lack
+109 Baksida
+110 Maskininställning
+111 Lagerdetaljer
+112 Pantone
+113 Arkgeometri
+114 Fram- och baksida
+115 Antal och namn på färger
+116 Blandning av CMYK och Pantone på ett ark
+117 UV-lack blandad med detaljer utan UV
+118 Folie och detaljer utan folie på ett ark
+119 Olika foliematerial på ett ark
+120 Folieelement i en bana
+121 Prägling på arket
+122 Fördjupad prägling på arket
+123 Delvis restark
+124 Upplagetolerans
+125 Normer för maskininställning
+126 Foliepositioner per detalj på ett ark
+127 Inköp av foliekliché
+128 Folianbanor (maskinbegränsning)
+129 Antal ark (automatiskt)
+130 Högsta antal upplägg per detalj
+131 Optimeringsordning och lösare
+132 Lösarens tidsgränser
+133 Typreserv och rådgivare
+134 Kostnad för upplägg
+135 Upplägg i poolen
+136 Nedre gräns för upplägg
+137 Reproducerbarhet och cache
+138 Förfining av två eller tre upplägg
+139 Beräkningslägen
+140 Motstridiga omkopplare
+141 Vad som hindrar förbättring
+142 Detaljspecifik tolerans
+143 Upplaga, lacker och tomma värden
+144 Parametrar som endast ställs in i appen
+145 Språk
+146 Tema
+147 Gränssnittsskala
+148 Arkscheman
+149 tom position
+150 Fol.: varmfolieprägling; Präg.: prägling; Förd.: fördjupad prägling; VL 1 / VL 2: vattenbaserade lacker per pass; UV: UV-lack; BAKSIDA: baksida; PMS: Pantone-färger. Positionerna ändras inte under hela upplagan.
+151 okänd färg
+152 utan folie
+153 Baksida
+154 Framsida
+155 utan färger
+156 matning längs kolumner ↓
+157 matning längs rader →
+158 nettoark
+159 DELVIS
+160 tomma positioner
+161 färger
+162 Positioner
+163 Folie (färg)
+164 Prägling / Fördjupad prägling
+165 Vattenbaserad lack, 1:a passet (fram)
+166 Vattenbaserad lack, 2:a passet (fram)
+167 UV-lack (fram)
+168 CMYK
+169 Baksida: färger; VL 1; VL 2; UV
+170 Ark:
+171 Indatakolumner:
+172 Aktiva inställningar:
+173 Sök efter uppdateringar
+174 System
+175 Mörkt
+176 Beräkning
+177 Parametrar
+178 Nyheter
+179 Kalkylator för tryckplanering
+180 Version
+181 Indataarbetsbok
+182 Fil med normer för maskininställning
+183 Resultatmapp
+184 Bläddra
+185 Skapa tryckplan
+186 Avbryt beräkning
+187 Stoppar…
+188 Sammanfattning av senaste beräkning
+189 Kontrollera indataarbetsboken
+190 Använd alternativ…
+191 Jämför resultat…
+192 Mall för indatafil…
+193 Bearbetningsregler
+194 Öppna resultat
+195 Öppna PDF med scheman
+196 Öppna resultatmappen
+197 Öppna loggar
+198 Inställningsfil
+199 Logg
+200 Färger och lacker
+201 Folie och prägling
+202 Upplaga, tolerans, maskininställning
+203 Lösare och tid
+204 Beräkningsläge
+205 Uppskattning
+206 Avbryt
+207 Kom ihåg mina inställningar
+208 Återställ standardinställningar
+209 Rensa lösarens cache
+210 Stäng
+211 Använd markerade
+212 Scenario
+213 Upplägg
+214 Överträdelser
+215 Poäng
+216 Nivå
+217 Rad
+218 Meddelande
+219 Åtgärd
+220 Banor per ark (långsidan)
+221 Detaljer per bana (kortsidan)
+222 Minsta antal nettoark per upplägg
+223 Blanda CMYK och Pantone på ett ark
+224 Blanda detaljer med och utan UV-lack
+225 Fördjupad prägling på ett ark
+226 Prägling på ett ark
+227 Överskottstolerans, %
+228 Underskottstolerans, %
+229 Tillämpa toleransen på högst N detaljer
+230 Använd normer för maskininställning
+231 Tillåt inköp av extra foliekliché
+232 Delvis restark (tomma positioner)
+233 Lagerdetaljer: ingen gräns för överskottstolerans
+234 Lagerdetaljer (lista)
+235 Lösarens cache
+236 Kan blandas med detaljer utan fördjupad prägling
+237 Ett folieelement per bana
+238 Ett folieelement och detaljer utan folie
+239 Olika folieelement och detaljer utan folie
+240 Läser och kontrollerar data
+241 Självkontroll av resultatet
+242 Avbrutet av användaren.
+243 Beräkningen avbröts
+244 Stoppar beräkningen…
+245 Det finns överträdelser
+246 FEL
+247 Fel
+248 Varning
+249 Heuristisk sökning: variant {0}/{1}
+250 Exakt modell: grupp {0}/{1} ({2} detaljer)
+251 Klart: {0} upplägg, {1} nettoark, status: {2}, självkontroll: {3}
+252 ingen
+253 Blå ram
+254 heldragen
+255 streckad
+256 dubbel
+257 endast baksida
+258 båda sidor
+259 positionerna ändras inte under hela upplagan
+260 fyllning: {0}
+@position one={count} position | other={count} positioner
+@column one={count} kolumn | other={count} kolumner
+@row one={count} rad | other={count} rader
+@flow one={count} foliebana | other={count} foliebanor

@@ -1,0 +1,286 @@
+521 Não envie para impressão — consulte a planilha “Autoverificação”
+523 Baixar e instalar a atualização agora? O aplicativo será reiniciado; as configurações, os modelos, os dados de entrada e saída e os registros serão mantidos.
+524 Aguarde o término do cálculo antes de instalar a atualização.
+525 A instalação só está disponível na versão EXE portátil para Windows.
+526 Não foi possível determinar o arquivo EXE do aplicativo para reiniciar.
+527 É preciso extrair novamente o pacote completo do aplicativo.
+528 Voltar para 100% (Ctrl + 0). Use Ctrl + roda do mouse para ajustar o zoom.\nA escala e o tema são salvos quando “Lembrar minhas configurações” está ativado.
+529 Interrompe o cálculo em qualquer etapa. Os arquivos gravados parcialmente nesta execução são removidos.
+530 Após o cálculo, aqui aparecerão o número de tipos de imposição, as violações e as melhores alternativas.
+531 Verificação rápida sem executar o cálculo: nomes duplicados, quantidades vazias, vernizes ou hot stamping suspeitos e excesso de cores.
+532 Selecione uma linha da planilha “Variantes de cálculo” para copiar suas configurações para a guia Parâmetros.
+533 Selecione dois arquivos PrintPlan_*.xlsx para comparar os tipos de imposição, as quantidades e o posicionamento das peças.
+534 Elementos de hot stamping diferentes; sem peças sem hot stamping
+535 Máximo de tintas por folha (sem contar o verniz aquoso; máx. 7)
+536 Misturar peças impressas frente e verso com peças impressas só na frente
+537 Misturar peças com e sem 2ª passada de verniz aquoso
+538 Verniz aquoso, 2ª passada. Proibido (padrão): todas as peças de uma folha devem usar o mesmo verniz na 2ª passada ou nenhuma. Permitido: apenas algumas peças podem exigir a 2ª passada, mas dois vernizes diferentes na 2ª passada continuam incompatíveis.
+539 Em Colors, nas duas colunas de verniz aquoso e em Lacquer_UF, o texto depois de “+” descreve o verso. Permitido por padrão: as peças impressas no verso podem dividir a folha com peças impressas só na frente.
+540 Misturar na folha peças com e sem hot stamping
+541 Materiais de lâmina diferentes (prata + ouro) em uma mesma folha
+542 Elementos de hot stamping (clichês) em uma mesma faixa (coluna)
+543 Máximo de tipos de imposição por peça (0 = sem limite)
+544 Threads do CP-SAT (fixas no modo determinístico)
+545 Cálculo principal: limite de tempo por grupo de peças, s
+546 Consultor “Remover um tipo de imposição”: limite de tempo por opção, s
+547 Variantes: refinar a quantidade de folhas após minimizar os tipos de imposição, s
+548 “Custo do tipo de imposição”: limite de tempo por quantidade de tipos, s
+549 Refinar 2–3 tipos de imposição: limite de tempo por grupo, s (0 = desativado)
+550 Computador modesto (até 4 núcleos e 8 GB de RAM): limites mais curtos e 4 threads. As variantes continuam sendo executadas em paralelo. O conjunto de imposições e o refinamento estão ativados, então o número de tipos de imposição costuma ser o mesmo do modo Médio; a quantidade de folhas pode ser um pouco maior.
+551 Computador de escritório típico (4–8 núcleos): configurações equilibradas. Padrão.
+552 Computador de alto desempenho (8+ núcleos, 16+ GB): limites mais longos, 16 threads, mais refinamento, 3 alternativas e mais pares de chaves para obter melhores resultados e mais opções; o cálculo leva várias vezes mais tempo.
+553 Defina manualmente todos os limites e quantidades (os campos abaixo passam a ser editáveis).
+554 As predefinições Leve / Médio / Pesado definem os limites de tempo, as threads do CP-SAT, as alternativas e os pares de chaves (os campos abaixo ficam somente leitura). No modo Manual, edite os campos abaixo.\nO modo não depende do número de núcleos do processador, então o mesmo modo dá o mesmo resultado em qualquer computador; um computador mais lento demora mais. A recomendação com base nos núcleos aparece à direita.
+555 Limites de tempo dos solucionadores exatos. Um limite maior pode melhorar o resultado (menos folhas a emitir),\nmas demora mais. O número de tipos de imposição geralmente é provado em segundos.
+556 Peças em estoque (marque as peças da pasta de trabalho de entrada):
+557 Selecione as peças em estoque que podem ser impressas acima da quantidade pedida sem limite de tolerância para mais (o excedente vai para o estoque). Aplica-se quando “Peças em estoque” = Sim.
+558 Procura o menor N e a menor tolerância para mais/para menos que eliminam as violações ou um tipo de imposição.
+559 Na pasta de trabalho de entrada, “+” em Colors / verniz aquoso 1ª passada / verniz aquoso 2ª passada / Lacquer_UF separa a frente (antes de “+”) do verso (depois de “+”).\nOs limites de tintas, CMYK/Pantone, cada passada de verniz aquoso e o verniz UV são verificados separadamente para cada face.
+560 Sim (padrão): a mesma entrada e as mesmas configurações produzem o mesmo resultado em qualquer computador, com um número fixo de threads do CP-SAT e limites de tempo determinísticos. Não: mais rápido em computadores com vários núcleos, mas os resultados podem variar um pouco entre execuções.
+561 Padrão: Não (v3.6.3). Os resultados dependem apenas da pasta de trabalho de entrada e das configurações. Sim: as melhores imposições são guardadas na pasta cache ao lado do aplicativo e usadas como ponto de partida no próximo cálculo do mesmo pedido (mesmo após alterar as configurações, se a imposição continuar válida).
+562 Sim: todas as imposições encontradas pela heurística, pelo modelo exato, pelo cache e pelos cálculos de peças isoladas e de pares são reunidas em um conjunto; um modelo separado escolhe a melhor combinação de tipos de imposição e quantidades.
+563 Sim: adiciona uma planilha “Bloqueios” que mostra qual peça ou regra impede a remoção de um tipo de imposição.
+564 De 1 a 7. Uma folha não pode ter mais de 7 tintas (o verniz aquoso tem seção própria).
+565 Informe sempre porcentagens: 15 ou 15% significa 15%; 0,5 significa 0,5%. Até 999.999.999% (na prática, sem limite).
+566 Informe sempre uma porcentagem. 0 proíbe o déficit; 100 ou mais permite imprimir até 1 exemplar (uma peça não pode ter quantidade zero).
+567 A tolerância se aplica a no máximo N peças (o programa escolhe quais); todas as demais peças são impressas exatamente na quantidade pedida.\nConsulte as planilhas “Reserva de tipos”, “Bloqueio de grupos” e “Custo dos tipos” para ver sugestões.
+568 Distribui as peças nas folhas. A pasta de trabalho de entrada não é alterada — o resultado é salvo em um arquivo separado.
+570 Sim: as peças em estoque selecionadas podem ser impressas acima da quantidade pedida sem limite de tolerância para mais; o excedente vai para o estoque e não conta em N.\nNão (padrão): a tolerância normal se aplica às demais peças.
+571 Não (padrão): a coluna “Posições de clichê de hot stamping” limita o número de posições que uma peça pode ocupar em uma folha ao número de clichês.\nSim remove esse limite e permite comprar clichês adicionais; o número a comprar aparece na coluna “Compra de clichês de hot stamping” da planilha “Resumo das peças”.\nEssa coluna se aplica apenas a peças com hot stamping (coluna “Cor da lâmina” ou a antiga coluna Foil).
+572 Uma alternativa pode usar até essa porcentagem a mais de folhas (incluindo o acerto) em relação ao resultado principal.
+573 Na pasta de trabalho de entrada, “+” em Colors, nas colunas de verniz aquoso de 1ª e 2ª passada e em Lacquer_UF separa a frente (antes de “+”) do verso (depois de “+”).\nCada passada de verniz aquoso, o limite de tintas, CMYK/Pantone e o verniz UV são verificados separadamente para cada face.
+574 Ativado: suas configurações, limites de tempo, escala e tema são salvos em user_settings.json e, da próxima vez, têm prioridade sobre os padrões (settings.json).\nDesativado: o aplicativo sempre inicia com as configurações padrão.
+575 Restaura todos os campos aos valores padrão (settings.json). Exige confirmação.
+576 Exclui as imposições salvas da pasta cache. O próximo cálculo começará do zero.
+577 Cria na pasta selecionada um modelo de pasta de trabalho de entrada com exemplos de valores válidos em cada coluna e um guia de condições (.md). Esses arquivos podem ser entregues a uma IA para converter as planilhas dos gerentes para o formato da calculadora.
+578 Abre a pasta do aplicativo e seleciona o arquivo de configurações (user_settings.json ou settings.json) para que você possa compartilhá-lo com outro usuário e comparar resultados.
+579 A coluna “Cor da lâmina” (ou a antiga coluna Foil). Nível da FOLHA: Permitido deixa peças com e sem hot stamping dividirem a folha; Proibido exige que a folha tenha apenas peças com hot stamping ou apenas peças sem hot stamping.\nSe peças sem hot stamping podem dividir uma faixa é controlado por “Elementos de hot stamping em uma faixa”.
+580 O material da lâmina vem da coluna “Cor da lâmina” e é normalizado pelo dicionário de materiais (por exemplo, prata). Uma faixa sempre usa um único material.
+581 Uma faixa é uma coluna ao longo do lado mais longo da folha. Lâminas de cores diferentes nunca podem dividir uma faixa.\n“Um elemento de hot stamping por faixa” permite apenas o mesmo elemento.\n“Um elemento de hot stamping e peças sem hot stamping” permite um elemento e peças sem hot stamping.\n“Elementos de hot stamping diferentes; sem peças sem hot stamping” permite elementos diferentes, mas não peças sem hot stamping.\n“Elementos de hot stamping diferentes e peças sem hot stamping” (padrão) permite tudo junto.\nSe não houver clichês suficientes para preencher uma faixa (primeiro e terceiro modos), compre mais clichês ou permita uma folha parcial.
+582 Permite que peças que usam apenas tintas CMYK dividam a folha com peças com Pantone.
+583 A coluna Lacquer_UF. Dois vernizes UV diferentes nunca podem ser usados na mesma folha.
+584 A coluna Embossing. Homogêneo: todas as peças usam o mesmo clichê ou nenhuma usa. Um elemento e sem relevo: um clichê pode ser combinado com peças sem relevo. Qualquer mistura (padrão): clichês diferentes e peças sem relevo podem dividir a folha.
+585 A coluna Debossing. Homogêneo (padrão): todas as peças têm o mesmo valor de Debossing ou nenhuma tem. O modo misto permite um valor de Debossing junto com peças sem Debossing.
+586 Normas de acerto do arquivo de normas: porcentagem da quantidade da imposição, de acordo com a faixa de quantidade e o número de cores.
+587 A tolerância para mais/para menos se aplica a no máximo esse número de peças do pedido. Todas as demais peças são impressas exatamente na quantidade pedida. O aplicativo escolhe quais peças recebem a tolerância.
+588 Número máximo de tipos de imposição diferentes (T1, T2, …) em que a mesma peça pode aparecer. 1 significa que cada peça aparece em um único tipo de imposição; 0 significa sem limite; o padrão é 2. Essa restrição se aplica à heurística, ao modelo exato, às variantes e à autoverificação (V49).
+589 Somente para uma folha RESIDUAL: use quando uma peça não consegue preencher uma folha sozinha (por exemplo, porque tem apenas dois clichês de hot stamping) e uma folha completa exigiria um tipo de imposição extra ou violaria a tolerância.\nSim permite um tipo de imposição parcial por grupo de peças compatíveis; as posições vazias são minimizadas (mostradas como “○ posição vazia” no esquema).\nNão (padrão): as peças compatíveis preenchem as posições restantes de acordo com as regras de tolerância (N peças com tolerância e “Peças em estoque”).
+590 “Folha residual parcial” se aplica apenas a uma peça restante que não consegue preencher uma folha sozinha (consulte a dica do campo).
+591 “Máximo de tipos de imposição por peça” limita em quantos tipos de imposição diferentes a mesma peça pode estar (0 significa sem limite).
+592 Interromper o cálculo? O resultado desta execução não será salvo.
+593 Este resultado não tem variantes (o cálculo foi executado sem variantes).
+594 Escolha onde salvar o modelo de entrada e o guia de condições
+595 “Peças em estoque” está como Sim, mas nenhuma peça foi selecionada (consulte a guia “Quantidade, tolerância, acerto”).
+596 Minhas configurações foram salvas (user_settings.json).
+597 “Lembrar minhas configurações” está desativado; da próxima vez serão usadas as configurações padrão.
+598 Restaurar todos os parâmetros, limites de tempo e a estrutura de dados aos valores padrão?
+599 Selecione uma pasta de trabalho do Excel existente (não um arquivo temporário ~$…).
+600 As configurações foram aplicadas na guia Parâmetros.\nExecute “Gerar plano de impressão” para obter um resultado completo com essas configurações.
+601 Regras da pasta de trabalho selecionada e das configurações atuais
+602 O cálculo ainda está em execução. Cancelá-lo e sair do aplicativo?
+603 As configurações atuais diferem das padrão (settings.json).\n\nSalvá-las em user_settings.json e mostrar esse arquivo? “Lembrar minhas configurações” será ativado.\nNão — mostrar o settings.json padrão (ele NÃO corresponde às configurações atuais).
+604 \nEntregue os dois arquivos à IA: o modelo mostra o formato e o guia explica as regras.
+605 O settings.json não foi encontrado; as configurações padrão foram aplicadas. Salve-as com o botão “Salvar settings.json”.
+606 settings.json: cabeçalho de coluna vazio para 
+607 settings.json: duas colunas têm o mesmo cabeçalho
+608 settings.json: o nome da planilha de peças (sheets → parts) não pode estar vazio
+609 unidades de tempo determinísticas (≈ segundos em um computador de 8 núcleos; mais em um mais lento)
+610 Melhores alternativas sem violações (consulte a planilha “Variantes de cálculo”):
+611 Para aplicar as configurações de uma alternativa, use “Aplicar alternativa…”.
+612 Nenhuma alternativa sem violações melhor que o resultado principal foi encontrada.
+613 chamadas ao solucionador pararam no limite de tempo real e não no determinístico; esta parte do resultado pode diferir em outro computador (consulte a planilha “Tempo por etapa”). Para o CP-SAT, defina settings.json → solver → det_wall_cap_sec = 0; para o solucionador reserva PuLP/HiGHS/CBC (sem CP-SAT), aumente o limite de tempo do consultor.
+614 Uma folha contém {L} faixas × {S} posições por faixa = {POS}. Uma faixa é uma linha no sentido de alimentação: {SPOS}. Sem hot stamping, a grade é {PLAIN}; com hot stamping, é {FOILG} (uma faixa desce por uma coluna ao longo do lado mais largo da folha). A folha é alimentada pela borda larga e não é girada. Cada posição mantém a mesma peça durante toda a tiragem. O esquema e o PDF identificam cada posição e mostram hot stamping, relevo, verniz aquoso/UV, tintas CMYK/Pantone e processos do verso. As bordas das células indicam qual face tem verniz UV; os preenchimentos mostram o material real da lâmina (branco significa sem lâmina; roxo significa desconhecido).
+615 Em Colors, nas duas colunas de verniz aquoso e em Lacquer_UF, o texto antes de “+” descreve a frente e o texto depois descreve o verso. As duas colunas de verniz aquoso especificam a 1ª e a 2ª passada de forma independente. A lâmina não é dividida por face. Os limites de tintas, a compatibilidade CMYK/Pantone e as regras de verniz são verificados separadamente para cada face; as regras do verso se aplicam apenas a peças com impressão no verso. O acerto usa o número de tintas da face maior. Os resultados e esquemas mostram as duas passadas de verniz aquoso, o verniz UV e as tintas por face. A chave que controla se peças impressas no verso podem ser misturadas com peças impressas só na frente vem ativada por padrão.
+616 As cores da coluna de entrada são combinadas na folha e verificadas separadamente para a frente e o verso. O separador padrão é o ponto e vírgula; vírgulas são aceitas com um aviso. CMYK significa Cyan, Magenta, Yellow e Black. Cada face pode usar no máximo o limite de tintas configurado e nunca mais de sete. Uma peça que sozinha ultrapassa o limite não pode ser posicionada. Os nomes das tintas são normalizados quanto a maiúsculas e minúsculas, espaços e letras cirílicas/latinas de aparência idêntica. Uma barra, um “&”, “and” ou seu equivalente ucraniano entre nomes não é tratado como separador e gera um aviso.
+617 Quando permitido, uma peça que usa apenas tintas CMYK pode dividir a folha com uma peça que usa Pantone. Quando proibido, elas devem ser impressas em folhas separadas. O limite de número de tintas sempre se aplica.
+618 O verniz aquoso é informado em colunas separadas de 1ª e 2ª passada; “+” separa a frente e o verso de forma independente em cada coluna. Em cada face, as peças devem usar o mesmo verniz na 1ª passada (ou todas omiti-lo). Vernizes com nomes diferentes na coluna de 2ª passada nunca podem dividir uma folha. Por padrão, peças que exigem a 2ª passada não podem ser misturadas com as que não exigem; ativar a chave permite essa mistura de presença/ausência quando o verniz nomeado da 2ª passada é igual nos demais aspectos. Os nomes são normalizados quanto a maiúsculas e minúsculas, espaços extras e letras cirílicas/latinas de aparência idêntica.
+619 Quando permitido, peças com verniz UV podem dividir a folha com peças sem verniz UV. Quando proibido, uma folha deve conter um único tipo de verniz UV compartilhado ou apenas peças sem verniz. Dois tipos diferentes de verniz UV nunca podem dividir uma folha.
+620 Uma peça tem hot stamping quando sua coluna Cor da lâmina (ou a antiga coluna Foil) está preenchida. Quando permitido, peças com e sem hot stamping podem dividir a folha. Quando proibido, uma folha deve conter apenas peças com hot stamping ou apenas peças sem hot stamping.
+621 O material da lâmina é lido de Cor da lâmina e normalizado pelo dicionário de materiais de lâmina; por exemplo, “Silver” e “lâmina prata” são resolvidos como prata. Um valor só é reconhecido quando a célula inteira nomeia um único material do dicionário; palavras extras criam um material separado, não reconhecido, e um aviso. Os valores antigos de Foil são normalizados pelo nome da cor, e nomes desconhecidos permanecem distintos. Palavras de posição não afetam a identidade do material. Um único material de lâmina é permitido em uma mesma faixa. Faixas diferentes podem usar materiais diferentes somente quando esta chave está ativada; caso contrário, a folha inteira fica limitada a um material. Faixas de lâmina parcialmente vazias só são suportadas pelos modos de elementos de lâmina aplicáveis.
+622 Uma faixa é uma coluna que desce pelo lado mais largo da folha. Um elemento de hot stamping é o material normalizado mais o valor de Elementos de hot stamping; um padrão vazio significa que o elemento é apenas o material. No formato antigo Foil, descritores de posição diferentes podem definir elementos diferentes. Uma faixa nunca pode misturar materiais de lâmina. Os quatro modos controlam se uma faixa pode conter um ou vários elementos de hot stamping e se peças sem hot stamping podem dividi-la. Nos modos que exigem uma faixa de hot stamping completa, a falta de clichês exige comprar mais clichês ou ativar a folha residual parcial; caso contrário, a peça não pode ser posicionada. Os valores antigos das chaves são mapeados para os modos atuais correspondentes.
+623 Uma célula Embossing preenchida identifica um clichê de relevo. “Somente folha homogênea” exige que todas as peças de uma folha tenham o mesmo elemento de relevo ou nenhuma tenha. “Um elemento e sem relevo” permite um elemento junto com peças sem relevo. “Qualquer mistura” permite elementos diferentes e peças sem relevo. As configurações antigas de EmbossNoneMix são convertidas para o modo atual equivalente com um aviso.
+624 A coluna Debossing identifica o processo de baixo-relevo. No modo homogêneo padrão, uma folha contém um único valor de Debossing compartilhado ou apenas peças sem Debossing. O modo misto permite um valor de Debossing junto com peças que não o têm. Valores de Debossing diferentes nunca podem dividir uma folha.
+625 Posições de clichê de hot stamping é o número máximo de posições desta peça em um tipo de folha. Valores como “10+10” são somados; valores fracionários são arredondados para baixo. Em branco, ou zero após o arredondamento, significa sem limite, com um aviso para uma fração positiva que arredonda para zero. O limite é ignorado para peças sem hot stamping.
+626 Quando a compra de clichês de hot stamping adicionais está desativada (padrão), o dado de entrada Posições de clichê de hot stamping limita quantas posições de uma peça podem aparecer em um tipo de folha. Quando ativada, esse limite é removido; o resumo das peças informa o máximo de posições e os clichês adicionais a comprar. O limite de entrada se aplica apenas a peças com um valor de Cor da lâmina (ou Foil antigo).
+627 Por padrão, toda posição da folha deve conter uma peça. Se um limite de clichês deixar posições sem preencher, peças compatíveis podem preenchê-las de acordo com as regras de tolerância e estoque. Quando folhas residuais parciais são permitidas, o modelo exato do CP-SAT pode deixar posições vazias em no máximo um tipo de folha por grupo de compatibilidade, e somente quando necessário para reduzir o número de tipos ou evitar violações de tolerância; as posições vazias são minimizadas. A heurística usa folhas parciais apenas quando uma peça não pode ser posicionada de outra forma. As posições vazias são marcadas nos esquemas e contadas no relatório de tipos de folha. Os solucionadores reserva PuLP/HiGHS/CBC não constroem folhas parciais.
+628 Quando o modo estoque está ativado, as peças selecionadas podem ser impressas acima da quantidade pedida sem limite superior de tolerância; o excedente é estoque e não consome a cota compartilhada das peças impressas dentro da tolerância. O déficit continua contando nessa cota. As peças em estoque podem ajudar a preencher uma folha quando outra peça não consegue preenchê-la sozinha. Os nomes selecionados que não constam na entrada são ignorados com um aviso.
+629 O número de faixas de hot stamping não pode exceder as {L} faixas da imposição nem o limite de {MF} estações de hot stamping da máquina. O limite efetivo desta execução é {FF}. Os usuários não podem alterar essa constante da máquina. Os esquemas, as legendas e os PDFs oferecem suporte a qualquer número de faixas configurado.
+630 As tolerâncias para mais e para menos são sempre porcentagens. Uma peça só pode ficar fora da tolerância se estiver entre as no máximo N peças autorizadas a usá-la; todas as outras devem corresponder exatamente à quantidade pedida. O solucionador escolhe quais peças usam a cota. A tolerância é verificada em folhas líquidas, nenhuma peça pode ter produção zero e as violações são informadas com sua causa. O resumo das peças marca as quantidades exatas como OK e as peças que usam tolerância separadamente.
+631 O programa escolhe automaticamente a quantidade de impressão de cada tipo de folha. A quantidade de um tipo não pode ser menor que o número mínimo de folhas líquidas configurado.
+632 Uma peça pode aparecer em no máximo N tipos de folha diferentes. N = 1 mantém toda a tiragem da peça em uma única imposição; N = 0 significa sem limite e o padrão é 2. Esse limite se aplica a todo o planejamento, à resolução exata, à análise de custos, aos conselhos e às variantes de cálculo. O resumo das peças mostra o número real e os nomes dos tipos; a autoverificação independente confere o limite. Um limite menor pode aumentar o número de tipos, o excedente ou as violações de tolerância.
+633 O acerto é calculado como porcentagem das folhas líquidas de um tipo de folha usando templates/makeready_norms.xlsx. A faixa aplicável é escolhida pela quantidade de folhas; o grupo de máquina é o menor número de tintas suportado que seja pelo menos igual ao da folha, e a maior norma ativa desse grupo é usada. A falta de normas da máquina gera um aviso. O modelo exato do CP-SAT minimiza as folhas líquidas junto com o acerto, mas o Excel, os esquemas e o PDF entregues informam apenas as folhas líquidas.
+634 A mesma ordem de prioridade é usada pelo modelo exato, pelo conjunto de imposições, pelo refinamento e pelo plano final: nunca violar regras rígidas de compatibilidade ou da máquina; primeiro minimizar as peças fora da tolerância e o tamanho de cada desvio; depois as peças que excedem a cota comum N; depois os tipos de folha; com folhas parciais ativadas, minimizar as posições vazias; depois o número de peças que usam tolerância, o total de folhas líquidas mais o acerto e, por fim, a dispersão das quantidades de impressão. O N é compartilhado por todo o pedido, então o solucionador avalia combinações entre os grupos de compatibilidade em vez de gastar a cota na ordem de processamento. A heurística roda primeiro; depois as peças compatíveis são resolvidas grupo a grupo. Os solucionadores são tentados em ordem: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC e, por fim, a heurística. O CP-SAT aceita quantidades de folha arbitrárias e pode provar um mínimo global; os solucionadores reserva usam quantidades candidatas. Se um limite de tempo impedir provar o mínimo, o solucionador exato também testa se é viável um tipo a menos. O resultado só é aceito se melhorar a heurística; depois, as imposições duplicadas e as quantidades são refinadas e a saída é verificada de forma independente.
+635 Os limites de tempo dos solucionadores são configurados no aplicativo ou no settings.json. Há limites separados para a resolução principal por grupo de compatibilidade, para o consultor por sugestão, para as variantes de cálculo por grupo, para o refinamento das quantidades de folhas e para a análise do custo dos tipos por quantidade de tipos candidata. Limites maiores podem melhorar o resultado, mas demoram mais; uma busca de quantidades de folhas com limite de tempo pode usar toda a cota. Valores inválidos ou fora do intervalo interrompem o processamento com um erro explicativo.
+636 O relatório Reserva de tipos mostra, para cada grupo de compatibilidade, as peças, as quantidades, os números de tipos da heurística e finais, o limite inferior garantido, o mínimo provado, a reserva e as sugestões do consultor. As sugestões testam as menores concessões individuais de tolerância ou mudanças de chaves que poderiam remover um tipo e depois são verificadas em Variantes de cálculo. O CP-SAT usa um limite de tempo determinístico quando disponível; os resultados distinguem: encontrado, provado impossível e não estabelecido dentro do limite. Os diagnósticos do objetivo, do limite inferior e da lacuna da fase B são informados quando disponíveis.
+637 O relatório Bloqueio de grupos explica qual regra impede cada par de grupos de compatibilidade de dividir uma folha — por exemplo, limites de tintas, CMYK/Pantone, verniz, hot stamping ou relevo — e se uma chave poderia remover o conflito.
+638 A análise do custo dos tipos testa as quantidades totais de tipos desde o limite inferior garantido até dois acima do resultado. Para cada candidato, informa as folhas líquidas do melhor plano, com o acerto incluído no objetivo, e o excedente. O indicador de Pareto identifica as linhas não dominadas simultaneamente em número de tipos, folhas e excedente. O status distingue um mínimo provado do melhor resultado encontrado dentro do limite de tempo.
+639 As imposições viáveis encontradas pela heurística, pelo solucionador exato, pelo cache ou pela geração são reunidas em um conjunto. Um modelo CP-SAT separado escolhe uma combinação de imposições do conjunto e quantidades de impressão usando as mesmas regras de tolerância, N compartilhado, tipos por peça e acerto. O resultado do conjunto só é aceito se melhorar o plano atual; seu tamanho é mostrado no relatório Reserva de tipos.
+640 O limite inferior garantido de um grupo de compatibilidade é o máximo entre: seu maior subconjunto de peças incompatíveis duas a duas, o mínimo de tipos necessário para acomodar todas as peças e o mínimo de tipos exigido pelos limites de faixas de hot stamping. O relatório Reserva de tipos explica qual restrição determina o limite. Em seguida, o modelo exato tenta provar que menos tipos é impossível.
+641 Com o modo reproduzível ativado, a mesma entrada, as mesmas configurações e as mesmas versões dos solucionadores produzem o mesmo resultado em computadores diferentes; um computador mais lento pode demorar mais. Um limite de segurança opcional em tempo real pode interromper uma execução e é registrado em Tempo por etapa. O cache de soluções pode reutilizar imposições válidas de execuções anteriores, então desative-o nos dois computadores ao comparar resultados. Os arquivos de saída só são publicados após a autoverificação; cancelar uma execução remove apenas os arquivos dessa execução.
+642 Após a resolução exata e a seleção do conjunto, o refinamento local fixa a maioria das imposições e resolve novamente as peças em grupos selecionados de duas ou três imposições. Ele só aceita uma mudança quando todo o objetivo melhora e repete até atingir o limite de refinamento. O refinamento pode melhorar um plano, mas não prova o número mínimo de tipos. O progresso e os ganhos aparecem no relatório Reserva de tipos.
+643 Os modos Leve, Médio e Pesado definem os limites de tempo do solucionador, as threads do CP-SAT, o esforço de refinamento, as alternativas e os testes de pares de chaves; o modo Manual deixa essas configurações para o usuário. O modo selecionado é independente do número de núcleos do computador. No modo reproduzível, o mesmo modo dá o mesmo resultado, embora um computador mais lento possa demorar mais. Uma recomendação de modo está disponível nas configurações Solucionador e tempo.
+644 O aplicativo desativa ou avisa sobre configurações que entram em conflito com outras escolhas. Por exemplo, proibir a mistura de peças com e sem hot stamping torna indisponíveis os modos que exigem peças sem hot stamping em uma faixa de hot stamping. Um limite zero de peças com tolerância desativa os campos de tolerância; tolerâncias para mais e para menos iguais a zero desativam o limite N; não solicitar alternativas desativa sua cota de folhas. Configurações antigas em conflito são corrigidas com um aviso.
+645 Para os maiores grupos elegíveis, o solucionador pode encontrar planos adicionais com o mesmo número de tipos, sem violações e com total de folhas (incluindo o acerto) dentro da porcentagem configurada do plano principal. Cada alternativa difere em pelo menos um par de peças que dividem a folha. As alternativas passam pelas mesmas verificações independentes de viabilidade que o plano principal.
+646 Para grupos acima do limite inferior, o consultor testa cada peça removendo seu limite superior de tolerância e removendo a própria peça, com resoluções exatas curtas. Informa se isso prova que é possível reduzir um tipo, prova que é impossível ou não permite estabelecer nenhuma das duas coisas dentro do limite de tempo. O CP-SAT pode identificar um núcleo de peças responsáveis pela inviabilidade e evitar verificações redundantes. Um relatório separado lista as mudanças de regras que poderiam remover um tipo; resultados não provados nunca são apresentados como impossíveis.
+647 As colunas opcionais PartTolPlusPct e PartTolMinusPct definem as tolerâncias individuais para mais e para menos de uma peça em porcentagem (por exemplo, 15 significa 15%). Células vazias usam a tolerância global. O limite compartilhado do número de peças que usam tolerância também se aplica a essas peças.
+648 Cada execução registra o tempo decorrido e o tempo de CPU da leitura da entrada, da heurística, da resolução exata, do consultor, da análise do custo dos tipos, das alternativas, da análise de bloqueios, das variantes, do Excel, do PDF e da autoverificação. O relatório inclui as chamadas ao solucionador, os limites de tempo atingidos, os ótimos provados, o tempo determinístico e seu custo aproximado específico da máquina. Os tempos não afetam o planejamento. Cenários reproduzíveis equivalentes são calculados uma vez e reutilizados.
+649 Após o planejamento, o aplicativo valida de forma independente a pasta de trabalho, os esquemas e o PDF. As verificações abrangem tolerâncias e N compartilhado, quantidades e acerto, tintas e vernizes por face, hot stamping e relevo, capacidades de folha, grupos, reservas, imposições duplicadas, integridade do arquivo de entrada, resultados de variantes e do consultor, limites de tipos por peça e consistência dos relatórios. Os resultados aparecem na planilha Autoverificação; qualquer verificação com falha marca o status geral como erro.
+650 As variantes de cálculo comparam o plano principal com as configurações padrão, um plano apenas heurístico, mudanças de parâmetros individuais, combinações de chaves, configurações de tolerância, quantidades mínimas de folhas e combinações selecionadas. As configurações que não podem afetar o pedido são informadas sem recalcular. Buscas binárias podem encontrar o menor N ou a menor tolerância que remove as violações ou um tipo. O relatório mostra as mudanças, as diferenças de folhas líquidas, se o mínimo é provado, as recomendações e a qualidade de Pareto; o gráfico traça os tipos em relação às folhas líquidas. Os cenários podem rodar em paralelo e uma variante selecionada pode ser aplicada no aplicativo.
+651 Os nomes das peças devem ser únicos; nomes duplicados são um erro de entrada e devem ser combinados. As quantidades devem ser números inteiros maiores ou iguais a zero; linhas com quantidade zero são ignoradas. Células vazias e travessão significam ausência de valor. Quantidades, tolerâncias e números mínimos de folhas negativos não são permitidos. Espaços em números como “10 000” são ignorados. As fórmulas não são recalculadas, os códigos mantêm os zeros à esquerda e a pasta de trabalho de entrada nunca é modificada; os resultados são gravados em um arquivo novo.
+652 Todas as configurações de planejamento são definidas no aplicativo e salvas em settings.json. Uma planilha Parâmetros na pasta de trabalho de entrada é desnecessária e é ignorada com um aviso. O nome da planilha de entrada, a linha de cabeçalhos e os nomes das colunas são configurados em settings.json. Se a pasta de trabalho não tiver uma planilha Peças e contiver apenas uma planilha, essa planilha é usada. Use o comando de modelo de entrada para obter uma pasta de trabalho com valores suportados e explicações.
+653 sim
+654 Texto (células numéricas também são lidas como texto). Deve ser único; maiúsculas e minúsculas são diferenciadas e os espaços extras são unificados.
+655 Um nome vazio em uma linha não vazia ou um nome duplicado é um ERRO; combine as linhas da mesma peça.
+656 Inteiro >= 0: uma célula numérica, um texto como “10 000” ou “5000,0” com parte fracionária zero. Zero ignora a linha.
+657 Um valor em branco, um texto não numérico, uma quantidade fracionária, um valor negativo ou uma fórmula sem valor em cache é um ERRO.
+658 sim (pode ficar em branco)
+659 Separe as tintas com ponto e vírgula; vírgulas são aceitas com um aviso. CMYK significa Cyan, Magenta, Yellow e Black. Use “+” para separar a frente e o verso. Cada face é limitada ao máximo configurado (nunca acima de 7).
+660 Exceder o limite de tintas é um ERRO. Vírgulas no lugar de ponto e vírgula e sinais de mais extras são aceitos com um aviso.
+661 Verniz aquoso, 1ª passada. Use “+” para separar a frente e o verso.
+662 Um valor sem palavra-chave de verniz ({keywords}) gera um aviso porque pode ser uma anotação.
+663 Verniz aquoso, 2ª passada. Use “+” para separar a frente e o verso. As duas passadas são independentes.
+664 Nome do verniz UV; use “+” para separar a frente e o verso.
+665 A mesma verificação de palavras-chave de verniz do verniz aquoso; entre as palavras-chave aceitas estão {keywords}.
+666 não (em branco significa sem lâmina)
+667 Informe apenas o material da lâmina, por exemplo Silver ou Gold. O material é normalizado pelo dicionário da seção 5.
+668 Cores desconhecidas ou palavras extras são aceitas como um material separado com um aviso.
+669 não
+670 Padrão ou elemento do clichê de hot stamping, por exemplo “__/__” ou “Leaf”. O clichê é o material mais o padrão; um padrão vazio significa apenas o material.
+671 Um elemento sem cor de lâmina é um ERRO. Anotações ou datas no elemento geram um aviso.
+672 Formato antigo usado antes da versão 3.7.0, com o material e o elemento em um único valor (por exemplo, “Silver __/__”). Ainda é aceito, mas este modelo não o usa.
+673 Preencher esta coluna junto com as novas colunas de cor ou elemento de lâmina na mesma linha é um ERRO.
+674 Nome do clichê de relevo. Em branco significa sem relevo.
+676 Nome do processo ou clichê de baixo-relevo. Em branco significa nenhum.
+677 Número máximo de posições desta peça em uma folha. Inteiro, decimal arredondado para baixo ou soma como “10+10”. Em branco ou zero significa sem limite; aplica-se apenas a peças com hot stamping.
+678 Um texto inválido ou um valor negativo é um ERRO. Um valor informado para uma peça sem hot stamping é ignorado com uma mensagem informativa.
+679 Texto; os zeros à esquerda são mantidos (por exemplo, “00123456”). Uma célula numérica é lida como seus dígitos; consulte a seção 8 para ressalvas sobre formatos de número.
+680 Texto ou número. Mostrado ao lado da peça no resultado.
+681 Tolerância para mais específica da peça, em porcentagem. Em branco usa a tolerância global do aplicativo.
+682 Valores negativos, texto não numérico ou valores acima de 999.999.999 são um ERRO.
+683 Tolerância para menos específica da peça, em porcentagem. Em branco usa a tolerância global do aplicativo.
+684 Igual à tolerância para mais.
+685 Chave interna
+686 Cabeçalho da pasta de trabalho
+687 Obrigatória
+688 Linha do Excel
+689 O que este exemplo demonstra
+690 Mensagem da calculadora
+691 Quantidade lida
+692 Tintas da frente
+693 Tintas do verso
+694 Verniz aquoso da frente
+695 Verniz aquoso do verso
+696 Verniz aquoso 1ª passada, frente
+697 Verniz aquoso 1ª passada, verso
+698 Verniz aquoso 2ª passada, frente
+699 Verniz aquoso 2ª passada, verso
+700 Verniz UV do verso
+701 Cor da lâmina (como informada)
+702 Cor da lâmina (normalizada)
+703 Elementos de hot stamping a quente
+704 Clichê de hot stamping (cor + padrão)
+705 Máx. de posições (clichês)
+706 Coluna
+707 O que informar
+708 O que acontece se for inválido
+709 Cor
+710 Palavras-chave (inícios de palavra; UK / EN)
+711 Entrada da célula
+712 Como a calculadora lê
+713 Formato correto
+714 Modelo de entrada do Print Plan Solver 
+715  — guia de formato e processamento
+716 1. Tarefa para o conversor de IA
+717 2. Como este modelo foi construído
+718 3. Requisitos da pasta de trabalho
+719 4. Regras de entrada de dados
+720 4.1. Gerais
+721 4.2. Referência das colunas
+722 4.3. Como cada coluna afeta o plano
+723 5. Dicionário de cores de lâmina (normalização de “
+724 6. Entradas rejeitadas (erros)
+725 7. Aceitas com avisos (corrija na origem sempre que possível)
+726 8. Entradas ambíguas: aceitas, mas não interpretadas como pretendido
+727 9. Mensagens da calculadora exibidas para este modelo
+728 10. Fluxo de conversão com IA
+729 Linha mínima
+730 Quantidade como inteiro
+731 Quantidade como texto com separador de milhar
+732 Quantidade com espaço não separável
+733 Quantidade como texto sem separadores
+734 Quantidade com parte decimal zero
+735 Quantidade pequena
+736 Quantidade muito grande
+737 Quantidade zero
+738 Abreviação CMYK
+739 CMYK por extenso
+740 Uma única tinta
+741 CMYK mais um Pantone
+742 Nomes completos de Pantone
+743 Sete tintas na frente
+744 Somente Pantone, sem CMYK
+745 Maiúsculas e minúsculas misturadas e espaços extras
+746 O mesmo Pantone com C latino
+747 Tintas separadas por vírgulas
+748 Pantone informado como número
+749 Sem tintas, somente verniz
+750 CMYK na frente e no verso
+751 Verso com Pantone
+752 Verso somente preto
+753 Somente verso
+754 Sete tintas no verso
+755 Sinal de mais extra
+756 Verniz aquoso fosco
+757 Verniz aquoso brilhante
+758 Nome de verniz sem “aquoso”
+759 Verniz aquoso nas duas passadas
+760 Verniz aquoso na frente e no verso
+761 Verniz aquoso somente no verso
+762 Verniz aquoso de 2ª passada somente no verso
+763 O mesmo verniz com grafia diferente
+764 Verniz UV: brilhante
+765 Verniz UV: fosco
+766 Verniz UV informado em ucraniano
+767 Verniz UV na frente e no verso
+768 Verniz UV somente no verso
+769 Verniz UV com nome personalizado
+770 Verniz aquoso e UV juntos
+771 Somente relevo
+772 Somente baixo-relevo
+773 Relevo e baixo-relevo juntos
+774 Relevo com grafia diferente
+775 Limite de clichês de hot stamping sem lâmina
+776 Código como texto com zeros à esquerda
+777 Código alfanumérico
+778 Código como número sem formatação
+779 Code e New Item em branco
+780 Tolerância como números
+781 Tolerância como texto com sinais de porcentagem
+782 Tolerância com vírgula decimal
+783 Tolerância zero
+784 Somente tolerância para mais
+785 Tolerância para mais muito grande
+786 Todas as colunas: frente, verso, vernizes, lâmina prata
+787 Lâmina ouro, Pantone e passada de verniz separada
+788 Lâmina verde, sete tintas, verniz UV somente no verso
+789 Somente verso, com verniz e baixo-relevo
+790 Lâmina holográfica e relevo, sem Pantone
+791 Peça em estoque: quantidade grande, sem tolerância
+792 Não há alternativas para este resultado (o cálculo foi executado sem alternativas).
+793 Recomendado
+794 Aceito; mensagem informativa
+795 Aceito com aviso
+796 Linha ignorada
+801 Relevo CCR
+802 Relevo A
+803 Relevo B assinatura
+804 Relevo
+805 Verniz fosco
+806 Aquoso fosco
+807 Aquoso brilhante
+808 UV brilhante
+809 Folha
+810 Flor
+811 Logotipo
+812 Folha inferior
+813 Folha superior

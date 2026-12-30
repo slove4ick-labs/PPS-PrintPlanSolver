@@ -1,0 +1,67 @@
+264 Päivitys saatavilla
+265 Automaattiset päivitykset
+266 Käytössäsi on uusin versio.
+267 Automaattiset päivitykset ovat käytettävissä kannettavassa EXE-versiossa.
+268 Uusi versio on saatavilla.
+269 Nykyinen versio:
+270 Muutokset:
+271 Loitonna (Ctrl + −)
+272 Lähennä (Ctrl + +)
+273 Oletusrajat
+274 Päivitä luettelo lähtötietojen työkirjasta
+275 Käytettävät muutokset
+287 Eri foliovärejä ei sallita samalla kaistalla.
+291 0 = rajoittamaton
+292 ”Laskentavaihtoehdot”:
+293 Vaihtoehdot: pienimmän N:n / toleranssin haku
+294 s
+295 esimerkiksi 15 tai 0,5
+296 Ei käytettävissä: ”Vaihtoehtoiset asettelut” on asetettu arvoon 0
+300 Valitse rivi.
+301 Valitse tasan kaksi tiedostoa (Ctrl+napsautus).
+302 Tarkista lähtötiedot. Lisätietoja on lokeissa ja raportissa.\n\n
+303 PDF-tiedostoa ei ole vielä luotu. Suorita ensin laskenta.
+304 Tiedostoa user_settings.json ei voitu tallentaa
+306 Valitse tiedosto
+307 Tulostyökirja
+308 Valitse KAKSI tulostyökirjaa
+309 Lähtötietojen malli
+310 Kaavio-PDF
+311 Käsittely keskeytettiin
+312 Omat asetukseni
+314 Lähtötietojen työkirjan tarkistus
+316 Oletusasetukset palautettiin.
+317 Laskentaa pysäytetään…
+318 Tulos: 
+319 Menetelmä: 
+320 Vertailu: 
+321 Valitse tulostekansio.
+324 Vertaa tuloksia
+325 Viimeisimmän ajon säännöt
+326 Laskenta käynnissä
+329 settings.json: header_row on oltava kokonaisluku, joka on vähintään 1
+330 Pakollisia arvoja puuttuu: 
+331 Anna luku
+334  (ei käytössä: ”Varastoosat” = Ei)
+346 Ajat: 
+815 esimerkiksi 3
+816 Käytä vaihtoehtoa
+817 anna sekunnit lukuina
+818 Automaattisen päivityksen virhe
+819 odotettiin JSON-oliota
+820 Asennusohjelmaa ei voitu käynnistää:\n\n
+821 Päivitystä ei voitu valmistella:\n\n
+822 Asennusohjelmaa ei voitu valmistella:\n\n
+823 Asennuskomponenttia ei löytynyt:\n
+824 Tulos ei läpäissyt itsetarkistusta: 
+825 Väliaikaista päivitysohjelmaa ei voitu poistaa
+826 Päivityslokia ei voitu kirjoittaa
+827 Verkon päivityskansiota ei voitu tarkistaa:\n\n
+828 \nÄlä lähetä painoon — katso ”Itsetarkistus”-taulukko.
+829 \nTallennetut asetuksesi korvataan oletusasetuksilla.
+830 Kytkinparit, jotka muuttivat tulosta eniten; 0 = älä laske.
+831 0 = automaattinen: enintään 4 prosessia, yksi kutakin 2 suoritinydintä kohden; 1 = peräkkäin.
+832 CP-SAT-työntekijät. Deterministisessä tilassa tuloksen määrää tämä luku (ei tietokoneen ytimet).
+833   (toiselle käyttäjälle: aseta se ohjelman viereen — sillä on etusija settings.json-tiedostoon nähden)
+834 Montako muuta asettelua, joissa on yhtä monta asettelutyyppiä, näytetään (”Vaihtoehtoiset asettelut” -taulukko); 0 = älä hae.
+835 Vertailuun toisen tietokoneen kanssa: ”Ratkaisijan välimuisti” = Kyllä — laskennan alku riippuu tämän tietokoneen aiemmista ajoista. Jos haluat identtiset tulokset molemmilla tietokoneilla, aseta ”Ratkaisijan välimuisti” = Ei (”Ratkaisija ja aika” -välilehti) ja laske uudelleen.

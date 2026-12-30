@@ -1,0 +1,286 @@
+521 Không gửi đi in — xem trang tính “Tự kiểm tra”
+523 Tải xuống và cài đặt bản cập nhật ngay bây giờ? Ứng dụng sẽ khởi động lại; cài đặt, mẫu, dữ liệu đầu vào/đầu ra và nhật ký sẽ được giữ nguyên.
+524 Hãy đợi tính toán hoàn tất trước khi cài đặt bản cập nhật.
+525 Chỉ có thể cài đặt trong bản EXE di động dành cho Windows.
+526 Không xác định được tệp EXE của ứng dụng cần khởi động lại.
+527 Bạn cần giải nén lại toàn bộ gói ứng dụng.
+528 Đặt lại về 100% (Ctrl + 0). Dùng Ctrl + con lăn chuột để thu phóng.\nTỷ lệ và giao diện được lưu khi bật “Ghi nhớ cài đặt của tôi”.
+529 Dừng tính toán ở bất kỳ giai đoạn nào. Các tệp mới ghi một phần trong lần chạy này sẽ bị xóa.
+530 Số cách sắp xếp, số vi phạm và các phương án thay thế tốt nhất sẽ hiển thị ở đây sau khi tính toán.
+531 Kiểm tra nhanh mà không chạy tính toán: tên trùng, số lượng trống, dầu bóng hoặc ép kim đáng ngờ, và quá nhiều màu.
+532 Chọn một dòng trong trang tính “Phương án tính toán” để sao chép cài đặt của dòng đó sang tab Tham số.
+533 Chọn hai tệp PrintPlan_*.xlsx để so sánh các loại sắp xếp, số lượng và cách bố trí chi tiết.
+534 Các phần tử ép kim khác nhau; không có chi tiết không ép kim
+535 Số mực tối đa trên mỗi tờ (không tính dầu bóng gốc nước; tối đa 7)
+536 Trộn chi tiết in hai mặt với chi tiết chỉ in mặt trước
+537 Trộn chi tiết có và không có dầu bóng gốc nước lượt 2
+538 Dầu bóng gốc nước lượt 2. Cấm (mặc định): mọi chi tiết trên một tờ phải dùng cùng một loại dầu bóng lượt 2 hoặc đều không dùng. Cho phép: chỉ một số chi tiết cần lượt 2, nhưng hai loại dầu bóng lượt 2 khác nhau vẫn không tương thích.
+539 Trong Colors, cả hai cột dầu bóng gốc nước và Lacquer_UF, phần sau dấu “+” mô tả mặt sau. Mặc định là cho phép: chi tiết in mặt sau có thể dùng chung tờ với chi tiết chỉ in mặt trước.
+540 Trộn chi tiết có ép kim và không ép kim trên một tờ
+541 Các vật liệu ép kim khác nhau (bạc + vàng) trên một tờ
+542 Các phần tử ép kim (khuôn) trong một dải (cột)
+543 Số loại sắp xếp tối đa cho mỗi chi tiết (0 = không giới hạn)
+544 Tiến trình CP-SAT (cố định ở chế độ xác định)
+545 Tính toán chính: giới hạn thời gian cho mỗi nhóm chi tiết, giây
+546 Cố vấn “Loại bỏ một loại sắp xếp”: giới hạn thời gian cho mỗi lựa chọn, giây
+547 Phương án: tinh chỉnh số tờ sau khi giảm tối đa số loại sắp xếp, giây
+548 “Chi phí loại sắp xếp”: giới hạn thời gian cho mỗi số lượng cách sắp xếp, giây
+549 Tinh chỉnh 2–3 loại sắp xếp: giới hạn thời gian cho mỗi nhóm, giây (0 = tắt)
+550 Máy cấu hình thấp (tối đa 4 lõi, RAM 8 GB): giới hạn ngắn hơn và 4 tiến trình. Các phương án vẫn chạy song song. Kho các cách sắp xếp và tinh chỉnh được bật nên số loại sắp xếp thường bằng chế độ Trung bình; số tờ có thể nhỉnh hơn một chút.
+551 Máy văn phòng thông thường (4–8 lõi): cài đặt cân bằng. Mặc định.
+552 Máy hiệu năng cao (từ 8 lõi, từ 16 GB RAM): giới hạn dài hơn, 16 tiến trình, tinh chỉnh nhiều hơn, 3 phương án thay thế và nhiều cặp công tắc hơn để có kết quả tốt hơn và nhiều lựa chọn hơn; tính toán lâu hơn vài lần.
+553 Đặt thủ công mọi giới hạn và số lượng (các trường bên dưới có thể chỉnh sửa).
+554 Các mức cài sẵn Nhẹ / Trung bình / Nặng đặt giới hạn thời gian, tiến trình CP-SAT, phương án thay thế và cặp công tắc (các trường bên dưới chỉ đọc). Ở chế độ Thủ công, hãy chỉnh các trường bên dưới.\nChế độ không phụ thuộc vào số lõi CPU nên cùng một chế độ cho cùng kết quả trên mọi máy; máy chậm hơn sẽ mất nhiều thời gian hơn. Đề xuất theo số lõi hiển thị ở bên phải.
+555 Giới hạn thời gian của các bộ giải chính xác. Giới hạn cao hơn có thể cải thiện kết quả (ít tờ phải xuất hơn),\nnhưng mất nhiều thời gian hơn. Số loại sắp xếp thường được chứng minh trong vài giây.
+556 Chi tiết tồn kho (đánh dấu các chi tiết từ sổ làm việc đầu vào):
+557 Chọn các chi tiết tồn kho được phép in vượt số lượng đặt hàng mà không bị giới hạn dung sai dư (phần dư chuyển vào kho). Áp dụng khi “Chi tiết tồn kho” được đặt là Có.
+558 Tìm N tối thiểu và dung sai dư/thiếu tối thiểu giúp loại bỏ vi phạm hoặc một loại sắp xếp.
+559 Trong sổ làm việc đầu vào, dấu “+” trong Colors / dầu bóng gốc nước lượt 1 / dầu bóng gốc nước lượt 2 / Lacquer_UF phân tách mặt trước (trước “+”) và mặt sau (sau “+”).\nGiới hạn mực, CMYK/Pantone, từng lượt dầu bóng gốc nước và dầu bóng UV được kiểm tra riêng cho từng mặt.
+560 Có (mặc định): cùng dữ liệu đầu vào và cài đặt cho cùng kết quả trên mọi máy, nhờ số tiến trình CP-SAT cố định và giới hạn thời gian xác định. Không: nhanh hơn trên máy nhiều lõi, nhưng kết quả có thể khác đôi chút giữa các lần chạy.
+561 Mặc định: Không (v3.6.3). Kết quả chỉ phụ thuộc vào sổ làm việc đầu vào và cài đặt. Có: các cách sắp xếp tốt nhất được lưu trong thư mục bộ nhớ đệm cạnh ứng dụng và dùng làm điểm xuất phát cho lần tính tiếp theo của cùng đơn hàng (kể cả khi cài đặt đã đổi, nếu cách sắp xếp vẫn hợp lệ).
+562 Có: mọi cách sắp xếp do heuristic, mô hình chính xác, bộ nhớ đệm, các lần chạy từng chi tiết và từng cặp tìm được sẽ được gom vào kho; một mô hình riêng chọn tổ hợp loại sắp xếp và số lượng tốt nhất.
+563 Có: thêm trang tính “Trở ngại” cho biết chi tiết hoặc quy tắc nào ngăn việc loại bỏ một loại sắp xếp.
+564 Từ 1 đến 7. Một tờ không được chứa quá 7 màu mực (dầu bóng gốc nước có mục riêng).
+565 Luôn nhập theo phần trăm: 15 hoặc 15% nghĩa là 15%; 0,5 nghĩa là 0,5%. Tối đa 999.999.999% (thực tế là không giới hạn).
+566 Luôn nhập theo phần trăm. 0 không cho phép in thiếu; 100 trở lên cho phép in giảm xuống còn 1 bản (số lượng của chi tiết không thể bằng 0).
+567 Dung sai chỉ áp dụng cho tối đa N chi tiết (do chương trình chọn); mọi chi tiết khác được in đúng số lượng đặt hàng.\nXem các trang tính “Dự phòng loại”, “Chặn nhóm” và “Chi phí loại” để biết các đề xuất.
+568 Sắp xếp các chi tiết lên tờ in. Sổ làm việc đầu vào không bị sửa đổi; kết quả được lưu vào tệp riêng.
+570 Có: các chi tiết tồn kho đã chọn được phép in vượt số lượng đặt hàng mà không bị giới hạn dung sai dư; phần dư chuyển vào kho và không tính vào N.\nKhông (mặc định): dung sai thông thường áp dụng cho mọi chi tiết khác.
+571 Không (mặc định): cột “Vị trí khuôn ép kim” giới hạn số vị trí mà một chi tiết có thể chiếm trên tờ bằng số khuôn.\nCó sẽ bỏ giới hạn này và cho phép mua thêm khuôn; số lượng cần mua hiển thị trong cột “Khuôn ép kim cần mua” của trang tính “Tóm tắt chi tiết”.\nCột này chỉ áp dụng cho chi tiết có ép kim (cột “Màu kim loại ép” hoặc cột Foil cũ).
+572 Một phương án thay thế có thể dùng nhiều tờ hơn kết quả chính (gồm cả chuẩn bị máy) tối đa theo tỷ lệ phần trăm này.
+573 Trong sổ làm việc đầu vào, dấu “+” trong Colors, các cột dầu bóng gốc nước lượt 1 và lượt 2, và Lacquer_UF phân tách mặt trước (trước “+”) với mặt sau (sau “+”).\nTừng lượt dầu bóng gốc nước, giới hạn mực, CMYK/Pantone và dầu bóng UV được kiểm tra riêng cho từng mặt.
+574 Bật: cài đặt, giới hạn thời gian, tỷ lệ và giao diện của bạn được lưu trong user_settings.json và được ưu tiên hơn mặc định (settings.json) ở lần sau.\nTắt: ứng dụng khởi động với cài đặt mặc định mỗi lần.
+575 Khôi phục mọi trường về giá trị mặc định (settings.json). Cần xác nhận.
+576 Xóa các cách sắp xếp đã lưu khỏi thư mục bộ nhớ đệm. Lần tính tiếp theo bắt đầu lại từ đầu.
+577 Tạo mẫu sổ làm việc đầu vào có ví dụ về giá trị hợp lệ ở mỗi cột, cùng tài liệu hướng dẫn điều kiện (.md), trong thư mục đã chọn. Có thể đưa các tệp này cho AI để chuyển bảng tính của người quản lý sang định dạng của công cụ.
+578 Mở thư mục ứng dụng và chọn tệp cài đặt (user_settings.json hoặc settings.json) để bạn gửi cho người dùng khác nhằm so sánh kết quả.
+579 Cột “Màu kim loại ép” (hoặc cột Foil cũ). Cấp TỜ: Cho phép thì chi tiết có ép kim và không ép kim có thể dùng chung tờ; Cấm thì tờ chỉ được chứa toàn chi tiết ép kim hoặc toàn chi tiết không ép kim.\nViệc chi tiết không ép kim có được dùng chung dải hay không do “Phần tử ép kim trong một dải” quyết định.
+580 Vật liệu ép kim lấy từ cột “Màu kim loại ép” và được chuẩn hóa theo từ điển vật liệu (ví dụ Bạc). Một dải luôn dùng một vật liệu.
+581 Dải là một cột chạy dọc theo cạnh dài của tờ. Các màu ép kim khác nhau không bao giờ được dùng chung một dải.\n“Một phần tử ép kim trên mỗi dải” chỉ cho phép cùng một phần tử.\n“Một phần tử ép kim và chi tiết không ép kim” cho phép một phần tử cùng chi tiết không ép kim.\n“Các phần tử ép kim khác nhau, không có chi tiết thường” cho phép các phần tử khác nhau nhưng không có chi tiết không ép kim.\n“Các phần tử ép kim khác nhau và chi tiết thường” (mặc định) cho phép tất cả cùng nhau.\nNếu không đủ khuôn để lấp đầy một dải (chế độ thứ nhất và thứ ba), hãy mua thêm khuôn hoặc cho phép tờ một phần.
+582 Cho phép chi tiết chỉ dùng mực CMYK dùng chung tờ với chi tiết Pantone.
+583 Cột Lacquer_UF. Hai loại dầu bóng UV khác nhau không bao giờ được dùng trên cùng một tờ.
+584 Cột Embossing. Đồng nhất: mọi chi tiết dùng cùng một khuôn hoặc đều không dùng. Một phần tử, không dập nổi: một khuôn có thể kết hợp với chi tiết không dập nổi. Trộn tùy ý (mặc định): các khuôn khác nhau và chi tiết không dập nổi có thể dùng chung tờ.
+585 Cột Debossing. Đồng nhất (mặc định): mọi chi tiết dùng cùng một giá trị Debossing hoặc đều không dùng. Chế độ trộn cho phép một giá trị Debossing cùng chi tiết không có Debossing.
+586 Định mức chuẩn bị máy từ sổ làm việc định mức: tỷ lệ phần trăm của số lượng sắp xếp, dựa trên bước số lượng và số màu.
+587 Dung sai dư/thiếu áp dụng cho tối đa chừng này chi tiết trong đơn hàng. Mọi chi tiết khác được in đúng số lượng đặt hàng. Ứng dụng chọn chi tiết nào được hưởng dung sai.
+588 Số loại sắp xếp khác nhau tối đa (T1, T2, …) mà cùng một chi tiết có thể xuất hiện. 1 nghĩa là mỗi chi tiết chỉ xuất hiện trong một loại sắp xếp; 0 là không giới hạn; mặc định là 2. Ràng buộc này áp dụng cho heuristic, mô hình chính xác, các phương án và bước tự kiểm tra (V49).
+589 Chỉ dành cho tờ DƯ: dùng khi một chi tiết không thể tự lấp đầy một tờ (ví dụ vì chỉ có hai khuôn ép kim) và một tờ đầy đủ sẽ cần thêm một loại sắp xếp hoặc vi phạm dung sai.\nCó cho phép một loại sắp xếp một phần cho mỗi nhóm chi tiết tương thích; số vị trí trống được giảm tối thiểu (hiển thị là “○ vị trí trống” trong sơ đồ).\nKhông (mặc định): các chi tiết tương thích lấp các vị trí còn lại theo quy tắc dung sai (N chi tiết có dung sai và “Chi tiết tồn kho”).
+590 “Tờ dư một phần” chỉ áp dụng cho chi tiết còn dư không thể tự lấp đầy một tờ (xem chú giải của trường).
+591 “Số loại sắp xếp tối đa cho mỗi chi tiết” giới hạn số loại sắp xếp khác nhau có thể chứa cùng một chi tiết (0 nghĩa là không giới hạn).
+592 Dừng tính toán? Kết quả của lần chạy này sẽ không được lưu.
+593 Kết quả này không có phương án (phép tính được chạy mà không có phương án).
+594 Chọn nơi lưu mẫu tệp đầu vào và tài liệu hướng dẫn điều kiện
+595 “Chi tiết tồn kho” là Có nhưng chưa chọn chi tiết nào (xem tab “Số lượng, dung sai, chuẩn bị máy”).
+596 Đã lưu cài đặt của tôi (user_settings.json).
+597 Đang tắt ghi nhớ cài đặt; lần sau sẽ dùng mặc định.
+598 Khôi phục mọi tham số, giới hạn thời gian và cấu trúc dữ liệu về giá trị mặc định?
+599 Chọn một sổ làm việc Excel có sẵn (không phải tệp tạm ~$…).
+600 Đã áp dụng cài đặt vào tab Tham số.\nHãy chạy “Tạo kế hoạch in” để tạo kết quả đầy đủ với các cài đặt này.
+601 Quy tắc cho sổ làm việc đã chọn và cài đặt hiện tại
+602 Phép tính vẫn đang chạy. Hủy và thoát ứng dụng?
+603 Cài đặt hiện tại khác với mặc định (settings.json).\n\nLưu chúng vào user_settings.json và hiển thị tệp đó? “Ghi nhớ cài đặt của tôi” sẽ được bật.\nKhông — hiển thị settings.json mặc định (KHÔNG khớp với cài đặt hiện tại).
+604 \nHãy đưa cả hai tệp cho AI: mẫu cho biết định dạng, tài liệu hướng dẫn giải thích các quy tắc.
+605 Không tìm thấy settings.json; đã áp dụng cài đặt mặc định. Hãy lưu bằng nút “Lưu settings.json”.
+606 settings.json: tiêu đề cột trống cho
+607 settings.json: hai cột có cùng tiêu đề
+608 settings.json: tên trang tính chi tiết (sheets → parts) không được để trống
+609 đơn vị thời gian xác định (≈ giây trên máy 8 lõi; lâu hơn trên máy chậm hơn)
+610 Các phương án thay thế tốt nhất không vi phạm (xem trang tính “Phương án tính toán”):
+611 Để áp dụng cài đặt của một phương án thay thế, hãy dùng “Áp dụng phương án thay thế…”.
+612 Không tìm thấy phương án thay thế nào không vi phạm mà tốt hơn kết quả chính.
+613 số lần gọi bộ giải bị dừng ở giới hạn thời gian thực chứ không phải giới hạn xác định; phần này của kết quả có thể khác trên máy khác (xem trang tính “Thời gian các bước”). Với CP-SAT, đặt settings.json → solver → det_wall_cap_sec = 0; với phương án dự phòng PuLP/HiGHS/CBC (không có CP-SAT), hãy tăng giới hạn thời gian của cố vấn.
+614 Một tờ chứa {L} dải × {S} vị trí mỗi dải = {POS}. Dải là một hàng chạy theo hướng cấp giấy: {SPOS}. Khi không ép kim, lưới là {PLAIN}; khi có ép kim, lưới là {FOILG} (một dải chạy dọc theo cột ở cạnh rộng của tờ). Tờ được cấp cạnh rộng trước và không bị xoay. Mỗi vị trí giữ nguyên cùng một chi tiết trong suốt quá trình in. Sơ đồ và PDF nhận dạng từng vị trí và hiển thị ép kim, dập nổi, dầu bóng gốc nước/UV, mực CMYK/Pantone và các công đoạn mặt sau. Viền ô cho biết mặt nào có dầu bóng UV; màu tô ép kim thể hiện vật liệu ép kim thực tế (trắng nghĩa là không ép kim; tím nghĩa là không xác định).
+615 Trong Colors, cả hai cột dầu bóng gốc nước và Lacquer_UF, phần trước dấu “+” mô tả mặt trước còn phần sau mô tả mặt sau. Hai cột dầu bóng gốc nước xác định lượt 1 và lượt 2 một cách độc lập. Ép kim không chia theo mặt. Giới hạn mực, tính tương thích CMYK/Pantone và quy tắc dầu bóng được kiểm tra riêng cho từng mặt; quy tắc mặt sau chỉ áp dụng cho chi tiết có in mặt sau. Chuẩn bị máy dùng số mực của mặt nhiều hơn. Kết quả và sơ đồ hiển thị cả hai lượt dầu bóng gốc nước, dầu bóng UV và mực theo từng mặt. Công tắc quy định việc chi tiết in mặt sau có được trộn với chi tiết chỉ in mặt trước được bật theo mặc định.
+616 Các màu từ cột đầu vào được gộp trên cả tờ và kiểm tra riêng cho mặt trước và mặt sau. Dấu chấm phẩy là dấu phân cách chuẩn; dấu phẩy được chấp nhận kèm cảnh báo. CMYK là Cyan, Magenta, Yellow và Black. Mỗi mặt không được dùng quá giới hạn mực đã cấu hình và không bao giờ quá bảy màu mực. Chi tiết đơn lẻ đã vượt giới hạn thì không thể xếp được. Tên mực được chuẩn hóa theo chữ hoa/thường, khoảng trắng và các chữ Cyrillic/Latin giống nhau. Dấu gạch chéo, dấu &, chữ “and” hoặc từ tương đương trong tiếng Ukraina giữa các tên không được coi là dấu phân cách và sẽ gây ra cảnh báo.
+617 Khi được phép, chi tiết chỉ dùng mực CMYK có thể dùng chung tờ với chi tiết dùng mực Pantone. Khi bị cấm, chúng phải được in trên các tờ riêng. Giới hạn số mực luôn được áp dụng.
+618 Dầu bóng gốc nước được nhập ở các cột lượt 1 và lượt 2 riêng biệt; dấu “+” tách mặt trước và mặt sau một cách độc lập trong từng cột. Ở mỗi mặt, các chi tiết phải dùng cùng một loại dầu bóng lượt 1 (hoặc đều không dùng). Các loại dầu bóng có tên khác nhau trong cột lượt 2 không bao giờ được dùng chung tờ. Theo mặc định, chi tiết cần lượt 2 không được trộn với chi tiết không cần; bật công tắc sẽ cho phép trộn có/không có như vậy khi loại dầu bóng lượt 2 có cùng tên. Tên được chuẩn hóa theo chữ hoa/thường, khoảng trắng thừa và các chữ Cyrillic/Latin giống nhau.
+619 Khi được phép, chi tiết có dầu bóng UV có thể dùng chung tờ với chi tiết không có dầu bóng UV. Khi bị cấm, một tờ phải chứa một loại dầu bóng UV chung hoặc chỉ chứa chi tiết không phủ. Hai loại dầu bóng UV khác nhau không bao giờ được dùng chung tờ.
+620 Một chi tiết được coi là có ép kim khi cột Màu kim loại ép (hoặc cột Foil cũ) được điền. Khi được phép, chi tiết có ép kim và không ép kim có thể dùng chung tờ. Khi bị cấm, một tờ phải chỉ chứa chi tiết có ép kim hoặc chỉ chứa chi tiết không ép kim.
+621 Vật liệu ép kim được đọc từ Màu kim loại ép và chuẩn hóa theo từ điển vật liệu ép kim; ví dụ “Silver” và “silver foil” đều được nhận là bạc. Một giá trị chỉ được nhận dạng khi toàn bộ ô nêu đúng một vật liệu trong từ điển; từ thừa sẽ tạo thành một vật liệu riêng không nhận dạng được và kèm cảnh báo. Giá trị Foil cũ được chuẩn hóa theo tên màu, còn tên không rõ vẫn được coi là khác nhau. Các từ chỉ vị trí không ảnh hưởng đến danh tính vật liệu. Trong một dải chỉ cho phép một vật liệu ép kim. Các dải khác nhau chỉ được dùng vật liệu khác nhau khi bật công tắc này; nếu không, cả tờ bị giới hạn ở một vật liệu. Dải ép kim trống một phần chỉ được hỗ trợ bởi các chế độ phần tử ép kim phù hợp.
+622 Dải là một cột chạy dọc theo cạnh rộng của tờ. Phần tử ép kim là vật liệu đã chuẩn hóa cộng với giá trị Phần tử ép kim; mẫu trống nghĩa là phần tử chỉ là vật liệu. Trong định dạng Foil cũ, các mô tả vị trí khác nhau có thể xác định các phần tử khác nhau. Một dải không bao giờ được trộn các vật liệu ép kim. Bốn chế độ quy định một dải có thể chứa một hay nhiều phần tử ép kim và chi tiết không ép kim có được dùng chung hay không. Ở các chế độ yêu cầu dải ép kim đầy, nếu thiếu khuôn thì phải mua thêm khuôn hoặc bật tờ dư một phần; nếu không, chi tiết không thể được xếp. Các giá trị công tắc cũ được ánh xạ sang chế độ hiện hành tương ứng.
+623 Ô Embossing đã điền xác định một khuôn dập nổi. “Chỉ tờ đồng nhất” yêu cầu mọi chi tiết trên tờ có cùng một phần tử dập nổi hoặc đều không có. “Một phần tử, không dập nổi” cho phép một phần tử cùng chi tiết không dập nổi. “Trộn tùy ý” cho phép các phần tử khác nhau và chi tiết không dập nổi. Các cài đặt EmbossNoneMix cũ được chuyển sang chế độ hiện hành tương đương kèm thông báo.
+624 Cột Debossing xác định công đoạn dập chìm. Ở chế độ đồng nhất mặc định, một tờ chứa một giá trị Debossing chung hoặc chỉ chứa chi tiết không có Debossing. Chế độ trộn cho phép một giá trị Debossing cùng chi tiết không có Debossing. Các giá trị Debossing khác nhau không bao giờ được dùng chung tờ.
+625 Vị trí khuôn ép kim là số vị trí tối đa của chi tiết này trên một loại tờ. Các giá trị như “10+10” được cộng lại; số thập phân được làm tròn xuống. Để trống hoặc bằng 0 sau khi làm tròn nghĩa là không giới hạn, kèm thông báo nếu phân số dương bị làm tròn về 0. Giới hạn bị bỏ qua đối với chi tiết không ép kim.
+626 Khi tắt việc mua thêm khuôn ép kim (mặc định), dữ liệu Vị trí khuôn ép kim giới hạn số vị trí của một chi tiết có thể xuất hiện trên một loại tờ. Khi bật, giới hạn đó được bỏ; bảng tóm tắt chi tiết báo cáo số vị trí tối đa và số khuôn bổ sung cần mua. Giới hạn đầu vào chỉ áp dụng cho chi tiết có giá trị Màu kim loại ép (hoặc Foil cũ).
+627 Theo mặc định, mọi vị trí trên tờ phải có một chi tiết. Nếu giới hạn khuôn ép kim khiến một số vị trí chưa được lấp, các chi tiết tương thích có thể lấp chúng theo quy tắc dung sai và tồn kho. Khi cho phép tờ dư một phần, mô hình CP-SAT chính xác có thể để trống vị trí trên tối đa một loại tờ cho mỗi nhóm tương thích, và chỉ khi cần để giảm số loại hoặc tránh vi phạm dung sai; số vị trí trống được giảm tối thiểu. Heuristic chỉ dùng tờ một phần khi chi tiết không thể xếp theo cách khác. Vị trí trống được đánh dấu trong sơ đồ và được tính trong báo cáo loại tờ. Các bộ giải dự phòng PuLP/HiGHS/CBC không tạo tờ một phần.
+628 Khi bật chế độ tồn kho, các chi tiết đã chọn có thể được in vượt số lượng đặt hàng mà không có giới hạn dung sai trên; phần dư là hàng tồn kho và không tiêu hao hạn mức chung dành cho các chi tiết in trong dung sai. In thiếu vẫn được tính vào hạn mức đó. Chi tiết tồn kho có thể giúp lấp đầy tờ khi chi tiết khác không thể tự lấp. Các tên đã chọn không có trong dữ liệu đầu vào sẽ bị bỏ qua kèm thông báo.
+629 Số dải ép kim không được vượt quá {L} dải của cách sắp xếp hay giới hạn trạm ép kim của máy là {MF}. Giới hạn hiệu lực cho lần chạy này là {FF}. Người dùng không thể thay đổi hằng số máy này. Sơ đồ, chú giải và PDF hỗ trợ mọi số dải đã cấu hình.
+630 Dung sai in dư và in thiếu luôn tính theo phần trăm. Một chi tiết chỉ được nằm ngoài dung sai khi thuộc nhóm tối đa N chi tiết được phép dùng dung sai; mọi chi tiết khác phải khớp chính xác số lượng đặt hàng. Bộ giải chọn chi tiết nào dùng hạn mức này. Dung sai được kiểm tra trên số tờ in thực, không chi tiết nào được có sản lượng bằng 0, và các vi phạm được báo cáo kèm nguyên nhân. Bảng tóm tắt chi tiết đánh dấu số lượng chính xác là OK và các chi tiết dùng dung sai riêng biệt.
+631 Chương trình tự động chọn số lượng in cho từng loại tờ. Số lượng của một loại không được thấp hơn số tờ in thực tối thiểu đã cấu hình.
+632 Một chi tiết chỉ được xuất hiện trong tối đa N loại tờ khác nhau. N = 1 giữ toàn bộ số lượng in của chi tiết trong một cách sắp xếp; N = 0 nghĩa là không giới hạn, mặc định là 2. Giới hạn này áp dụng trong toàn bộ quá trình lập kế hoạch, giải chính xác, phân tích chi phí, tư vấn và các phương án tính toán. Bảng tóm tắt chi tiết hiển thị số lượng và tên thực tế của các loại; bước tự kiểm tra độc lập xác minh giới hạn này. Giới hạn thấp hơn có thể làm tăng số loại, số dư hoặc vi phạm dung sai.
+633 Chuẩn bị máy được tính theo tỷ lệ phần trăm số tờ in thực của một loại tờ, dùng templates/makeready_norms.xlsx. Khoảng áp dụng được chọn theo số lượng tờ; nhóm máy là số mực được hỗ trợ nhỏ nhất mà không nhỏ hơn số mực của tờ, và dùng định mức đang hoạt động cao nhất trong nhóm đó. Thiếu định mức máy sẽ gây ra cảnh báo. Mô hình CP-SAT chính xác giảm tối thiểu số tờ in thực cùng với chuẩn bị máy, nhưng Excel, sơ đồ và PDF được giao chỉ báo cáo số tờ in thực.
+634 Mô hình chính xác, kho các cách sắp xếp, tinh chỉnh và kế hoạch cuối cùng dùng chung một thứ tự ưu tiên: không bao giờ vi phạm các quy tắc cứng về tương thích hoặc máy móc; trước hết giảm tối thiểu số chi tiết nằm ngoài dung sai và mức độ lệch của từng chi tiết; sau đó giảm tối thiểu số chi tiết vượt hạn mức N chung; rồi giảm tối thiểu số loại tờ; khi bật tờ một phần thì giảm tối thiểu vị trí trống; tiếp theo giảm tối thiểu số chi tiết dùng dung sai, tổng số tờ in thực cộng chuẩn bị máy, và cuối cùng là độ phân tán của số lượng in. N được dùng chung cho toàn bộ đơn hàng, nên bộ giải đánh giá các tổ hợp trên các nhóm tương thích thay vì tiêu hao hạn mức theo thứ tự xử lý. Heuristic chạy trước, sau đó các chi tiết tương thích được giải theo từng nhóm. Các bộ giải được thử theo thứ tự: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, rồi heuristic. CP-SAT hỗ trợ số lượng tờ tùy ý và có thể chứng minh mức tối thiểu toàn cục; các bộ giải dự phòng dùng các số lượng ứng viên. Nếu giới hạn thời gian ngăn việc chứng minh mức tối thiểu, bộ giải chính xác cũng thử xem có khả thi với ít hơn một loại hay không. Kết quả chỉ được chấp nhận khi tốt hơn heuristic, sau đó các cách sắp xếp và số lượng trùng lặp được tinh chỉnh và đầu ra được kiểm tra độc lập.
+635 Giới hạn thời gian của bộ giải được cấu hình trong ứng dụng hoặc settings.json. Có các giới hạn riêng cho lời giải chính theo từng nhóm tương thích, cố vấn theo từng đề xuất, phương án tính toán theo từng nhóm, tinh chỉnh số lượng tờ và phân tích chi phí loại theo từng số loại ứng viên. Giới hạn cao hơn có thể cải thiện kết quả nhưng mất nhiều thời gian hơn; việc tìm số lượng tờ có giới hạn thời gian có thể dùng hết toàn bộ hạn mức. Giá trị không hợp lệ hoặc nằm ngoài phạm vi sẽ dừng xử lý kèm thông báo lỗi giải thích.
+636 Báo cáo Dự phòng loại hiển thị chi tiết, số lượng, số loại theo heuristic và kết quả cuối, cận dưới đảm bảo, mức tối thiểu đã chứng minh, phần dự phòng và đề xuất của cố vấn cho từng nhóm tương thích. Các đề xuất thử những nhượng bộ dung sai riêng lẻ hoặc thay đổi công tắc nhỏ nhất có thể loại bỏ một loại, sau đó được kiểm tra trong Phương án tính toán. CP-SAT dùng giới hạn thời gian xác định khi có thể; kết quả phân biệt đã tìm thấy, đã chứng minh là không thể và chưa xác định được trong giới hạn. Các chẩn đoán mục tiêu, cận dưới và khoảng cách của giai đoạn B được báo cáo khi có.
+637 Báo cáo Chặn nhóm giải thích quy tắc nào ngăn từng cặp nhóm tương thích dùng chung tờ — ví dụ giới hạn mực, CMYK/Pantone, dầu bóng, ép kim hoặc dập nổi — và liệu có công tắc nào gỡ được xung đột đó hay không.
+638 Phân tích chi phí loại thử tổng số loại từ cận dưới đảm bảo đến lớn hơn kết quả hai đơn vị. Với mỗi ứng viên, báo cáo số tờ in thực của kế hoạch tốt nhất, trong đó chuẩn bị máy được tính vào hàm mục tiêu, cùng số dư. Cờ Pareto xác định các dòng không bị vượt trội đồng thời về số loại, số tờ và số dư. Trạng thái phân biệt mức tối thiểu đã chứng minh với kết quả tốt nhất tìm được trong giới hạn thời gian.
+639 Các cách sắp xếp khả thi do heuristic, bộ giải chính xác, bộ nhớ đệm hoặc quá trình sinh ra được gom vào một kho. Một mô hình CP-SAT riêng chọn tổ hợp các cách sắp xếp trong kho và số lượng in theo cùng các quy tắc dung sai, N chung, số loại cho mỗi chi tiết và chuẩn bị máy. Kết quả từ kho chỉ được chấp nhận nếu cải thiện kế hoạch hiện tại; kích thước kho được hiển thị trong báo cáo Dự phòng loại.
+640 Cận dưới đảm bảo của một nhóm tương thích là giá trị lớn nhất trong ba đại lượng: tập con lớn nhất gồm các chi tiết đôi một không tương thích, số loại tối thiểu cần để chứa tất cả chi tiết, và số loại tối thiểu do giới hạn dải ép kim yêu cầu. Báo cáo Dự phòng loại giải thích ràng buộc nào quyết định cận dưới. Sau đó mô hình chính xác cố gắng chứng minh rằng ít loại hơn là không thể.
+641 Khi bật chế độ tái lập, cùng dữ liệu đầu vào, cài đặt và phiên bản bộ giải cho cùng kết quả trên các máy tính khác nhau; máy chậm hơn có thể mất nhiều thời gian hơn. Một giới hạn an toàn theo thời gian thực (tùy chọn) có thể dừng lần chạy và được ghi trong Thời gian các bước. Bộ nhớ đệm lời giải có thể dùng lại các cách sắp xếp hợp lệ từ các lần chạy trước, vì vậy hãy tắt nó trên cả hai máy khi so sánh kết quả. Các tệp đầu ra chỉ được công bố sau bước tự kiểm tra; hủy một lần chạy chỉ xóa các tệp của lần chạy đó.
+642 Sau lời giải chính xác và bước chọn từ kho, tinh chỉnh cục bộ cố định phần lớn các cách sắp xếp và giải lại các chi tiết trên những nhóm hai hoặc ba cách sắp xếp được chọn. Chỉ chấp nhận thay đổi khi toàn bộ hàm mục tiêu được cải thiện, và lặp lại cho đến khi đạt giới hạn tinh chỉnh. Tinh chỉnh có thể cải thiện kế hoạch nhưng không chứng minh số loại tối thiểu. Tiến độ và mức cải thiện được hiển thị trong báo cáo Dự phòng loại.
+643 Các chế độ Nhẹ, Trung bình và Nặng đặt giới hạn thời gian của bộ giải, tiến trình CP-SAT, mức độ tinh chỉnh, phương án thay thế và số cặp công tắc được thử; chế độ Thủ công để người dùng tự đặt các cài đặt này. Chế độ được chọn không phụ thuộc vào số lõi của máy tính. Ở chế độ tái lập, cùng một chế độ cho cùng một kết quả, dù máy chậm hơn có thể mất nhiều thời gian hơn. Đề xuất chế độ có trong cài đặt Bộ giải và thời gian.
+644 Ứng dụng vô hiệu hóa hoặc cảnh báo các cài đặt mâu thuẫn với lựa chọn khác. Ví dụ, cấm trộn chi tiết ép kim với chi tiết thường sẽ khiến các chế độ yêu cầu chi tiết thường trong dải ép kim không khả dụng. Giới hạn số chi tiết có dung sai bằng 0 sẽ vô hiệu hóa các trường dung sai; dung sai dư và thiếu cùng bằng 0 sẽ vô hiệu hóa giới hạn N; không yêu cầu phương án thay thế sẽ vô hiệu hóa hạn mức số tờ của chúng. Các cài đặt cũ mâu thuẫn sẽ được sửa kèm thông báo.
+645 Với các nhóm đủ điều kiện lớn nhất, bộ giải có thể tìm thêm các kế hoạch có cùng số loại, không vi phạm và tổng số tờ (gồm chuẩn bị máy) nằm trong tỷ lệ phần trăm đã cấu hình so với kế hoạch chính. Mỗi phương án khác ít nhất ở một cặp chi tiết dùng chung tờ. Các phương án thay thế trải qua cùng các kiểm tra khả thi độc lập như kế hoạch chính.
+646 Với các nhóm vượt cận dưới, cố vấn thử từng chi tiết bằng cách bỏ giới hạn dung sai trên của chi tiết đó và bằng cách loại bỏ chi tiết, dùng các lời giải chính xác ngắn. Cố vấn báo cáo liệu cách này chứng minh được việc giảm một loại là khả thi, chứng minh là không thể, hay không xác định được trong giới hạn thời gian. CP-SAT có thể xác định một tập hạt nhân gồm các chi tiết gây ra vô nghiệm và tránh các kiểm tra thừa. Một báo cáo riêng liệt kê các thay đổi quy tắc có thể loại bỏ một loại; kết quả chưa được chứng minh sẽ không bao giờ được trình bày là không thể.
+647 Các cột tùy chọn PartTolPlusPct và PartTolMinusPct đặt dung sai in dư và in thiếu của từng chi tiết theo phần trăm (ví dụ 15 nghĩa là 15%). Ô trống dùng dung sai chung. Giới hạn chung về số chi tiết dùng dung sai cũng áp dụng cho các chi tiết này.
+648 Mỗi lần chạy ghi lại thời gian trôi qua và thời gian CPU cho việc đọc dữ liệu đầu vào, heuristic, giải chính xác, cố vấn, phân tích chi phí loại, phương án thay thế, phân tích trở ngại, các phương án, Excel, PDF và tự kiểm tra. Báo cáo gồm số lần gọi bộ giải, số lần đạt giới hạn thời gian, các tối ưu đã chứng minh, thời gian xác định và chi phí xấp xỉ riêng của từng máy. Các số đo thời gian không ảnh hưởng đến việc lập kế hoạch. Các kịch bản tái lập tương đương chỉ được tính một lần và được dùng lại.
+649 Sau khi lập kế hoạch, ứng dụng kiểm tra độc lập sổ làm việc, sơ đồ và PDF. Các kiểm tra bao gồm dung sai và N chung, số lượng và chuẩn bị máy, mực và dầu bóng theo từng mặt, ép kim và dập nổi, sức chứa của tờ, các nhóm, phần dự phòng, cách sắp xếp trùng lặp, tính toàn vẹn của tệp đầu vào, kết quả phương án và cố vấn, giới hạn số loại cho mỗi chi tiết và tính nhất quán của báo cáo. Kết quả hiển thị trên trang tính Tự kiểm tra; bất kỳ kiểm tra nào thất bại sẽ đánh dấu trạng thái chung là lỗi.
+650 Các phương án tính toán so sánh kế hoạch chính với cài đặt chuẩn, kế hoạch chỉ dùng heuristic, từng thay đổi tham số riêng lẻ, các tổ hợp công tắc, cài đặt dung sai, số tờ tối thiểu và các tổ hợp được chọn. Các cài đặt không thể ảnh hưởng đến đơn hàng được báo cáo mà không cần tính lại. Tìm kiếm nhị phân có thể tìm N hoặc dung sai nhỏ nhất giúp loại bỏ vi phạm hoặc một loại. Báo cáo hiển thị các thay đổi, chênh lệch số tờ in thực, việc mức tối thiểu đã được chứng minh hay chưa, các khuyến nghị và chất lượng Pareto; biểu đồ thể hiện số loại so với số tờ in thực. Các kịch bản có thể chạy song song, và có thể áp dụng một phương án đã chọn trong ứng dụng.
+651 Tên chi tiết phải là duy nhất; tên trùng là lỗi dữ liệu đầu vào và cần được gộp lại. Số lượng phải là số nguyên lớn hơn hoặc bằng 0; các dòng có số lượng 0 sẽ bị bỏ qua. Ô trống và dấu gạch ngang nghĩa là không có giá trị. Không cho phép số lượng, dung sai và số tờ tối thiểu âm. Khoảng trắng trong các số như “10 000” được bỏ qua. Công thức không được tính lại, mã giữ nguyên các số 0 đứng đầu và sổ làm việc đầu vào không bao giờ bị sửa đổi; kết quả được ghi vào một tệp mới.
+652 Mọi cài đặt lập kế hoạch được cấu hình trong ứng dụng và lưu trong settings.json. Trang tính Parameters trong sổ làm việc đầu vào là không cần thiết và bị bỏ qua kèm thông báo. Tên trang tính đầu vào, dòng tiêu đề và tên các cột được cấu hình trong settings.json. Nếu sổ làm việc không có trang tính Parts và chỉ chứa một trang tính, trang tính đó sẽ được dùng. Hãy dùng lệnh tạo mẫu tệp đầu vào để có sổ làm việc với các giá trị được hỗ trợ kèm giải thích.
+653 có
+654 Văn bản (ô số cũng được đọc như văn bản). Phải là duy nhất; phân biệt chữ hoa/thường và khoảng trắng thừa được gộp lại.
+655 Tên trống trong một dòng không trống hoặc tên trùng là LỖI; hãy gộp các dòng của cùng một chi tiết.
+656 Số nguyên >= 0: ô số, văn bản như "10 000", hoặc "5000,0" có phần thập phân bằng không. Số 0 sẽ bỏ qua dòng.
+657 Ô trống, văn bản không phải số, số lượng có phần thập phân, giá trị âm hoặc công thức không có giá trị lưu đệm là LỖI.
+658 có (có thể để trống)
+659 Phân tách các màu mực bằng dấu chấm phẩy; dấu phẩy được chấp nhận kèm cảnh báo. CMYK là Cyan, Magenta, Yellow và Black. Dùng "+" để tách mặt trước và mặt sau. Mỗi mặt bị giới hạn ở mức tối đa đã cấu hình (không bao giờ quá 7).
+660 Vượt giới hạn mực là LỖI. Dùng dấu phẩy thay cho dấu chấm phẩy và thừa dấu cộng được chấp nhận kèm cảnh báo.
+661 Dầu bóng gốc nước lượt 1. Dùng "+" để tách mặt trước và mặt sau.
+662 Giá trị không có từ khóa dầu bóng ({keywords}) sẽ gây cảnh báo vì có thể chỉ là ghi chú.
+663 Dầu bóng gốc nước lượt 2. Dùng "+" để tách mặt trước và mặt sau. Hai lượt là độc lập.
+664 Tên dầu bóng UV; dùng "+" để tách mặt trước và mặt sau.
+665 Kiểm tra từ khóa dầu bóng giống như với dầu bóng gốc nước; các từ khóa được chấp nhận gồm {keywords}.
+666 không (để trống nghĩa là không ép kim)
+667 Chỉ nhập vật liệu ép kim, ví dụ Bạc hoặc Vàng. Vật liệu được chuẩn hóa theo từ điển ở mục 5.
+668 Màu không xác định hoặc từ thừa được chấp nhận như một vật liệu riêng kèm cảnh báo.
+669 không
+670 Mẫu hoặc phần tử khuôn ép kim, ví dụ "__/__" hoặc "Leaf". Khuôn là vật liệu cộng với mẫu; mẫu trống nghĩa là chỉ có vật liệu.
+671 Phần tử không có màu ép kim là LỖI. Ghi chú hoặc ngày tháng trong phần tử sẽ gây cảnh báo.
+672 Định dạng cũ dùng trước phiên bản 3.7.0, trong đó vật liệu và phần tử nằm trong một giá trị (ví dụ "Silver __/__"). Vẫn được chấp nhận nhưng không dùng trong mẫu này.
+673 Điền cột này cùng các cột màu hoặc phần tử ép kim mới trong cùng một dòng là LỖI.
+674 Tên khuôn dập nổi. Để trống nghĩa là không dập nổi.
+676 Tên công đoạn hoặc khuôn dập chìm. Để trống nghĩa là không có.
+677 Số vị trí tối đa của chi tiết này trên một tờ. Số nguyên, số thập phân được làm tròn xuống, hoặc tổng như "10+10". Để trống hoặc 0 nghĩa là không giới hạn; chỉ áp dụng cho chi tiết ép kim.
+678 Văn bản không hợp lệ hoặc giá trị âm là LỖI. Giá trị cho chi tiết không ép kim bị bỏ qua kèm thông báo.
+679 Văn bản; các số 0 đứng đầu được giữ nguyên (ví dụ "00123456"). Ô số được đọc theo các chữ số của nó; xem mục 8 về lưu ý định dạng số.
+680 Văn bản hoặc số. Hiển thị bên cạnh chi tiết trong kết quả.
+681 Dung sai in dư riêng của chi tiết, tính theo phần trăm. Để trống thì dùng dung sai chung của ứng dụng.
+682 Giá trị âm, văn bản không phải số hoặc giá trị trên 999.999.999 là LỖI.
+683 Dung sai in thiếu riêng của chi tiết, tính theo phần trăm. Để trống thì dùng dung sai chung của ứng dụng.
+684 Giống dung sai in dư.
+685 Khóa nội bộ
+686 Tiêu đề trong sổ làm việc
+687 Bắt buộc
+688 Dòng Excel
+689 Ví dụ này minh họa điều gì
+690 Thông báo của công cụ
+691 Số lượng đã đọc
+692 Mực mặt trước
+693 Mực mặt sau
+694 Dầu bóng gốc nước mặt trước
+695 Dầu bóng gốc nước mặt sau
+696 Dầu bóng gốc nước lượt 1, mặt trước
+697 Dầu bóng gốc nước lượt 1, mặt sau
+698 Dầu bóng gốc nước lượt 2, mặt trước
+699 Dầu bóng gốc nước lượt 2, mặt sau
+700 Dầu bóng UV mặt sau
+701 Màu ép kim (như đã nhập)
+702 Màu ép kim (đã chuẩn hóa)
+703 Phần tử ép kim nóng
+704 Khuôn ép kim (màu + mẫu)
+705 Số vị trí tối đa (khuôn)
+706 Cột
+707 Cần nhập gì
+708 Điều gì xảy ra nếu không hợp lệ
+709 Màu
+710 Từ khóa (phần đầu từ; UK / EN)
+711 Nội dung ô
+712 Công cụ đọc như thế nào
+713 Định dạng đúng
+714 Mẫu tệp đầu vào Print Plan Solver 
+715  — hướng dẫn định dạng và xử lý
+716 1. Nhiệm vụ cho bộ chuyển đổi AI
+717 2. Mẫu này được tạo như thế nào
+718 3. Yêu cầu đối với sổ làm việc
+719 4. Quy tắc nhập dữ liệu
+720 4.1. Chung
+721 4.2. Tham chiếu cột
+722 4.3. Mỗi cột ảnh hưởng đến kế hoạch như thế nào
+723 5. Từ điển màu ép kim (chuẩn hóa cho “
+724 6. Dữ liệu bị từ chối (lỗi)
+725 7. Được chấp nhận kèm cảnh báo (nên sửa ở nguồn nếu có thể)
+726 8. Mục nhập mơ hồ: được chấp nhận nhưng không được hiểu theo ý định
+727 9. Thông báo của công cụ hiển thị cho mẫu này
+728 10. Quy trình chuyển đổi bằng AI
+729 Dòng tối thiểu
+730 Số lượng dạng số nguyên
+731 Số lượng dạng văn bản có dấu phân cách hàng nghìn
+732 Số lượng có khoảng trắng không ngắt
+733 Số lượng dạng văn bản không có dấu phân cách
+734 Số lượng có phần thập phân bằng không
+735 Số lượng nhỏ
+736 Số lượng rất lớn
+737 Số lượng bằng 0
+738 CMYK viết tắt
+739 CMYK viết đầy đủ
+740 Một màu mực
+741 CMYK cộng một màu Pantone
+742 Tên đầy đủ của Pantone
+743 Bảy màu mực mặt trước
+744 Chỉ Pantone, không có CMYK
+745 Chữ hoa chữ thường lẫn lộn và khoảng trắng thừa
+746 Cùng Pantone với chữ C Latin
+747 Các màu mực phân tách bằng dấu phẩy
+748 Pantone nhập dưới dạng số
+749 Không mực, chỉ dầu bóng
+750 CMYK mặt trước và mặt sau
+751 Mặt sau có Pantone
+752 Mặt sau chỉ mực đen
+753 Chỉ mặt sau
+754 Bảy màu mực mặt sau
+755 Thừa dấu cộng
+756 Dầu bóng gốc nước mờ
+757 Dầu bóng gốc nước bóng
+758 Tên dầu bóng không có từ “gốc nước”
+759 Dầu bóng gốc nước ở cả hai lượt
+760 Dầu bóng gốc nước ở mặt trước và mặt sau
+761 Dầu bóng gốc nước chỉ ở mặt sau
+762 Dầu bóng gốc nước lượt 2 chỉ ở mặt sau
+763 Cùng một loại dầu bóng nhưng viết khác nhau
+764 Dầu bóng UV: Bóng
+765 Dầu bóng UV: Mờ
+766 Dầu bóng UV nhập bằng tiếng Ukraina
+767 Dầu bóng UV ở mặt trước và mặt sau
+768 Dầu bóng UV chỉ ở mặt sau
+769 Dầu bóng UV có tên tùy chỉnh
+770 Dầu bóng gốc nước và UV cùng lúc
+771 Chỉ dập nổi
+772 Chỉ dập chìm
+773 Dập nổi và dập chìm cùng lúc
+774 Dập nổi viết theo cách khác
+775 Giới hạn khuôn ép kim khi không ép kim
+776 Mã dạng văn bản có số 0 đứng đầu
+777 Mã chữ và số
+778 Mã dạng số không định dạng
+779 Mã và Mã hàng mới để trống
+780 Dung sai dạng số
+781 Dung sai dạng văn bản có dấu phần trăm
+782 Dung sai có dấu phẩy thập phân
+783 Dung sai bằng 0
+784 Chỉ dung sai dư
+785 Dung sai dư rất lớn
+786 Tất cả các cột: mặt trước, mặt sau, dầu bóng, ép kim bạc
+787 Ép kim vàng, Pantone và lượt dầu bóng riêng
+788 Ép kim xanh lục, bảy màu mực, dầu bóng UV chỉ ở mặt sau
+789 Chỉ mặt sau, có dầu bóng và dập chìm
+790 Ép kim ánh ngũ sắc và dập nổi, không có Pantone
+791 Chi tiết tồn kho: số lượng lớn, không dung sai
+792 Không có phương án thay thế nào cho kết quả này (phép tính được chạy mà không có phương án thay thế).
+793 Khuyến nghị
+794 Được chấp nhận; thông báo mang tính thông tin
+795 Được chấp nhận kèm cảnh báo
+796 Dòng bị bỏ qua
+801 Dập nổi CCR
+802 Dập nổi A
+803 Dập nổi B chữ ký
+804 Dập nổi
+805 Dầu bóng mờ
+806 Gốc nước mờ
+807 Gốc nước bóng
+808 UV bóng
+809 Lá
+810 Hoa
+811 Logo
+812 Lá dưới
+813 Lá trên

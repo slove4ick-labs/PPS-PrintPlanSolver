@@ -1,0 +1,286 @@
+521 Ne küldje nyomtatásra — lásd az „Önellenőrzés” lapot
+523 Letölti és telepíti most a frissítést? Az alkalmazás újraindul; a beállítások, sablonok, bemeneti/kimeneti adatok és naplók megmaradnak.
+524 A frissítés telepítése előtt várja meg a számítás befejezését.
+525 A telepítés csak a Windowsos hordozható EXE-verzióban érhető el.
+526 Nem sikerült megállapítani az újraindítandó EXE-fájlt.
+527 A teljes alkalmazáscsomagot újra ki kell csomagolni.
+528 Visszaállítás 100%-ra (Ctrl + 0). A Ctrl + egérgörgő a nagyítást módosítja.\nA nagyítás és a téma mentésre kerül, ha a „Beállításaim megjegyzése” be van kapcsolva.
+529 A számítást bármely szakaszban leállítja. Az ehhez a futtatáshoz részben kiírt fájlok törlődnek.
+530 Számítás után itt jelenik meg az elrendezéstípusok száma, a szabálysértések és a legjobb alternatívák.
+531 Gyors ellenőrzés számítás nélkül: ismétlődő nevek, üres példányszámok, gyanús lakkok vagy fólia és túl sok szín.
+532 Válasszon egy sort a „Számítási változatok” lapról, hogy a beállításai átkerüljenek a Paraméterek fülre.
+533 Válasszon két PrintPlan_*.xlsx fájlt az elrendezéstípusok, példányszámok és alkatrész-elhelyezések összehasonlításához.
+534 Különböző fóliaelemek; fólia nélküli alkatrészek nélkül
+535 Legfeljebb ennyi festék íveként (a vizes lakk nélkül; legfeljebb 7)
+536 Két oldalon nyomtatott és csak előoldalon nyomtatott alkatrészek keverése
+537 Második menetű vizes lakkos és anélküli alkatrészek keverése
+538 Vizes lakk, 2. menet. Tiltott (alapértelmezés): az íven lévő minden alkatrésznek ugyanazt a 2. menetű lakkot kell használnia, vagy egyiknek sem. Engedélyezett: csak egyes alkatrészeknek lehet szüksége a 2. menetre, de két különböző 2. menetű lakk továbbra is összeférhetetlen.
+539 A Colors, a két vizes lakk oszlop és a Lacquer_UF oszlopban a „+” utáni szöveg a hátoldalt írja le. Alapértelmezés szerint engedélyezett: a hátoldalon is nyomtatott alkatrészek osztozhatnak íven a csak előoldalon nyomtatottakkal.
+540 Fóliázott és fólia nélküli alkatrészek keverése az íven
+541 Különböző fóliaanyagok (ezüst + arany) egy íven
+542 Fóliaelemek (klisék) egy sávban (oszlopban)
+543 Alkatrészenként legfeljebb ennyi elrendezéstípus (0 = korlátlan)
+544 CP-SAT munkaszálak (determinisztikus módban rögzített)
+545 Fő számítás: időkorlát alkatrészcsoportonként, mp
+546 „Elrendezéstípus eltávolítása” tanácsadó: időkorlát lehetőségenként, mp
+547 Változatok: az ívszám finomítása az elrendezéstípusok minimalizálása után, mp
+548 „Elrendezéstípus költsége”: időkorlát típusszámonként, mp
+549 2–3 elrendezéstípus finomítása: időkorlát csoportonként, mp (0 = ki)
+550 Gyenge gép (legfeljebb 4 mag, 8 GB RAM): rövidebb korlátok és 4 munkaszál. A változatok továbbra is párhuzamosan futnak. Az elrendezéskészlet és a finomítás be van kapcsolva, ezért az elrendezéstípusok száma általában ugyanannyi, mint a Közepes módban; az ívek száma kissé nagyobb lehet.
+551 Tipikus irodai gép (4–8 mag): kiegyensúlyozott beállítások. Alapértelmezett.
+552 Nagy teljesítményű gép (8+ mag, 16+ GB): hosszabb korlátok, 16 munkaszál, több finomítás, 3 alternatíva és több kapcsolópár a jobb eredményekért és több lehetőségért; a számítás többszörösen tovább tart.
+553 Minden korlát és darabszám kézi beállítása (az alábbi mezők szerkeszthetővé válnak).
+554 A Könnyű / Közepes / Nehéz előbeállítások az időkorlátokat, a CP-SAT munkaszálakat, az alternatívákat és a kapcsolópárokat határozzák meg (az alábbi mezők csak olvashatók). Kézi módban az alábbi mezők szerkeszthetők.\nA mód nem függ a processzormagok számától, ezért ugyanaz a mód bármely gépen ugyanazt az eredményt adja; a lassabb gép tovább számol. A magszám alapján javasolt mód a jobb oldalon látható.
+555 A pontos megoldók időkorlátai. A magasabb korlát javíthat az eredményen (kevesebb kiadandó ív),\nde tovább tart. Az elrendezéstípusok számát általában másodpercek alatt igazolja.
+556 Raktári alkatrészek (jelölje be a bemeneti munkafüzet alkatrészeit):
+557 Válassza ki azokat a raktári alkatrészeket, amelyek a megrendelt mennyiség felett, többlet-tűrési korlát nélkül nyomtathatók (a többlet a raktárba kerül). Akkor érvényes, ha a „Raktári alkatrészek” értéke Igen.
+558 Megkeresi a legkisebb N-t és a legkisebb többlet-/hiánytűrést, amely megszünteti a szabálysértéseket vagy egy elrendezéstípust.
+559 A bemeneti munkafüzetben a „+” a Colors / vizes lakk 1. menet / vizes lakk 2. menet / Lacquer_UF oszlopokban elválasztja az előoldalt („+” előtt) és a hátoldalt („+” után).\nA festékkorlátokat, a CMYK/Pantone-t, a vizes lakk minden menetét és az UV-lakkot oldalanként külön ellenőrzi.
+560 Igen (alapértelmezés): ugyanaz a bemenet és beállítás bármely gépen ugyanazt az eredményt adja, rögzített számú CP-SAT munkaszállal és determinisztikus időkorlátokkal. Nem: többmagos gépen gyorsabb, de az eredmények futtatásonként kissé eltérhetnek.
+561 Alapértelmezés: Nem (v3.6.3). Az eredmény csak a bemeneti munkafüzettől és a beállításoktól függ. Igen: a legjobb elrendezések az alkalmazás melletti cache mappába kerülnek, és ugyanannak a megrendelésnek a következő számításához kiindulópontként szolgálnak (a beállítások módosítása után is, ha az elrendezés még érvényes).
+562 Igen: a heurisztika, a pontos modell, a gyorsítótár, az egyes alkatrészek és a párok futtatása során talált összes elrendezés egy készletbe kerül; egy külön modell választja ki az elrendezéstípusok és mennyiségek legjobb kombinációját.
+563 Igen: hozzáad egy „Akadályok” lapot, amely megmutatja, melyik alkatrész vagy szabály akadályozza egy elrendezéstípus eltávolítását.
+564 1 és 7 között. Egy íven legfeljebb 7 festék lehet (a vizes lakknak külön szakasza van).
+565 A megadás mindig százalékban történik: a 15 vagy 15% 15%-ot jelent; a 0,5 0,5%-ot. Legfeljebb 999 999 999% (gyakorlatilag korlátlan).
+566 A megadás mindig százalékban történik. A 0 tiltja a hiányt; a 100 vagy több megengedi akár 1 példányig csökkentést is (egy alkatrész példányszáma nem lehet nulla).
+567 A tűrés legfeljebb N alkatrészre érvényes (a program választja ki, melyekre); az összes többi alkatrész pontosan a megrendelt mennyiségben készül.\nJavaslatokért lásd a „Típustartalék”, a „Csoportok blokkolása” és a „Típusköltség” lapot.
+568 Az alkatrészeket ívekre rendezi. A bemeneti munkafüzet nem módosul — az eredmény külön fájlba kerül.
+570 Igen: a kiválasztott raktári alkatrészek a megrendelt mennyiség felett, többlet-tűrési korlát nélkül nyomtathatók; a többlet a raktárba kerül, és nem számít bele az N-be.\nNem (alapértelmezés): a többi alkatrészre a szokásos tűrés érvényes.
+571 Nem (alapértelmezés): a „Fóliaklisé pozíciók” oszlop az alkatrész íven elfoglalható pozícióinak számát a klisék számára korlátozza.\nAz Igen megszünteti ezt a korlátot, és lehetővé teszi további klisék vásárlását; a megvásárlandó mennyiség az „Alkatrészek összesítése” lap „Fóliaklisék vásárlása” oszlopában jelenik meg.\nEz az oszlop csak a fóliás alkatrészekre vonatkozik (a „Fólia színe” oszlop vagy a régi Foil oszlop).
+572 Egy alternatíva legfeljebb ennyi százalékkal több ívet (a gépbeállítással együtt) használhat, mint a fő eredmény.
+573 A bemeneti munkafüzetben a „+” a Colors, az 1. és 2. menetű vizes lakk oszlopokban és a Lacquer_UF oszlopban elválasztja az előoldalt („+” előtt) és a hátoldalt („+” után).\nA vizes lakk minden menetét, a festékkorlátot, a CMYK/Pantone-t és az UV-lakkot oldalanként külön ellenőrzi.
+574 Bekapcsolva: a beállításai, időkorlátai, nagyítása és témája a user_settings.json fájlba kerül, és legközelebb elsőbbséget élvez az alapértelmezésekkel (settings.json) szemben.\nKikapcsolva: az alkalmazás mindig az alapértelmezett beállításokkal indul.
+575 Minden mezőt visszaállít az alapértelmezett értékre (settings.json). Megerősítés szükséges.
+576 Törli a mentett elrendezéseket a cache mappából. A következő számítás nulláról indul.
+577 A kiválasztott mappában létrehoz egy bemeneti munkafüzet-sablont, amely minden oszlophoz érvényes értékek példáit tartalmazza, valamint egy feltételleírást (.md). Ezek a fájlok átadhatók egy MI-nek, hogy a vezetők táblázatait a számológép formátumára alakítsa.
+578 Megnyitja az alkalmazás mappáját, és kijelöli a beállításfájlt (user_settings.json vagy settings.json), hogy átadhassa egy másik felhasználónak az eredmények összehasonlításához.
+579 A „Fólia színe” oszlop (vagy a régi Foil oszlop). ÍV szintje: az Engedélyezett lehetővé teszi, hogy fóliás és fólia nélküli alkatrészek osszanak meg egy ívet; a Tiltott esetén az íven csak fóliás vagy csak fólia nélküli alkatrészek lehetnek.\nAzt, hogy a fólia nélküli alkatrészek osztozhatnak-e egy sávon, a „Fóliaelemek egy sávban” szabályozza.
+580 A fóliaanyag a „Fólia színe” oszlopból származik, és az anyagszótár alapján normalizálódik (például ezüst). Egy sáv mindig egy anyagot használ.
+581 A sáv az ív hosszabb oldala mentén futó oszlop. Különböző színű fóliák soha nem osztozhatnak egy sávon.\nAz „Egy fóliaelem sávonként” csak ugyanazt az elemet engedi.\nAz „Egy fóliaelem és fólia nélküli alkatrészek” egy elemet és fólia nélküli alkatrészeket engedélyez.\nA „Különböző fóliaelemek; fólia nélküli alkatrészek nélkül” különböző elemeket engedélyez, de fólia nélküli alkatrészeket nem.\nA „Különböző fóliaelemek és fólia nélküli alkatrészek” (alapértelmezett) mindent együtt engedélyez.\nHa a klisék nem elegendők egy sáv kitöltéséhez (az első és a harmadik mód), vásároljon további klisékat, vagy engedélyezzen részleges ívet.
+582 Lehetővé teszi, hogy a csak CMYK festéket használó alkatrészek íven osztozzanak Pantone-t használó alkatrészekkel.
+583 A Lacquer_UF oszlop. Két különböző UV-lakk soha nem használható ugyanazon az íven.
+584 Az Embossing oszlop. Egységes: minden alkatrész ugyanazt a klisét használja, vagy egyik sem. Egy elem + dombornyomás nélkül: egy klisé kombinálható dombornyomás nélküli alkatrészekkel. Bármilyen keverék (alapértelmezett): különböző klisék és dombornyomás nélküli alkatrészek osztozhatnak egy íven.
+585 A Debossing oszlop. Egységes (alapértelmezett): minden alkatrésznek ugyanaz a Debossing értéke, vagy egyiknek sincs. A vegyes mód egy Debossing értéket engedélyez Debossing nélküli alkatrészekkel együtt.
+586 A gépbeállítási normák a normafájlból: az elrendezés példányszámának százaléka, a példányszám-lépcső és a színek száma alapján.
+587 A többlet-/hiánytűrés a megrendelés legfeljebb ennyi alkatrészére vonatkozik. Az összes többi alkatrész pontosan a megrendelt mennyiségben készül. Hogy mely alkatrészek kapnak tűrést, azt az alkalmazás választja.
+588 Azon különböző elrendezéstípusok (T1, T2, …) legnagyobb száma, amelyeken ugyanaz az alkatrész szerepelhet. Az 1 azt jelenti, hogy minden alkatrész egy elrendezéstípuson szerepel; a 0 korlátlant jelent; az alapértelmezés 2. Ez a megkötés a heurisztikára, a pontos modellre, a változatokra és az önellenőrzésre (V49) vonatkozik.
+589 Csak MARADÉK ívhez: akkor használja, ha egy alkatrész önmagában nem tud ívet kitölteni (például mert csak két fóliaklisé van hozzá), és egy teljes ívhez extra elrendezéstípus kellene, vagy sérülne a tűrés.\nAz Igen csoportonként egy részleges elrendezéstípust engedélyez az összeférhető alkatrészeknél; az üres pozíciók minimalizálódnak (a sémán „○ üres pozíció”).\nNem (alapértelmezett): az összeférhető alkatrészek a tűrési szabályok szerint (N tűrést használó alkatrész és a „Raktári alkatrészek”) töltik ki a maradék pozíciókat.
+590 A „Részleges maradék ív” csak olyan maradék alkatrészre vonatkozik, amely önmagában nem tud ívet kitölteni (lásd a mező súgóját).
+591 Az „Alkatrészenkénti elrendezéstípusok maximális száma” azt korlátozza, hogy ugyanaz az alkatrész hány különböző elrendezéstípuson szerepelhet (0 = korlátlan).
+592 Leállítja a számítást? Ennek a futtatásnak az eredménye nem kerül mentésre.
+593 Ennek az eredménynek nincsenek változatai (a számítást változatok nélkül futtatták).
+594 Válassza ki, hová mentse a bemeneti sablont és a feltételleírást
+595 A „Raktári alkatrészek” értéke Igen, de nincs kijelölt alkatrész (lásd a „Példányszám, tűrés, gépbeállítás” fület).
+596 A beállításaim mentve (user_settings.json).
+597 A „Beállításaim megjegyzése” ki van kapcsolva; legközelebb az alapértelmezett beállítások lesznek használatban.
+598 Visszaállítja az összes paramétert, időkorlátot és adatstruktúrát az alapértelmezett értékekre?
+599 Válasszon egy létező Excel-munkafüzetet (nem ideiglenes ~$… fájlt).
+600 A beállítások alkalmazva a Paraméterek fülön.\nFuttassa a „Nyomtatási terv készítése” parancsot, hogy ezekkel a beállításokkal teljes eredményt kapjon.
+601 A kiválasztott munkafüzet és az aktuális beállítások szabályai
+602 A számítás még fut. Megszakítja, és kilép az alkalmazásból?
+603 Az aktuális beállítások eltérnek az alapértelmezettektől (settings.json).\n\nMenti őket a user_settings.json fájlba, és megjeleníti azt a fájlt? A „Beállításaim megjegyzése” bekapcsol.\nNem — az alapértelmezett settings.json megjelenítése (NEM egyezik az aktuális beállításokkal).
+604 \nAdja át mindkét fájlt az MI-nek: a sablon a formátumot mutatja, a leírás a szabályokat magyarázza.
+605 A settings.json nem található; az alapértelmezett beállítások lettek alkalmazva. Mentse őket a „settings.json mentése” gombbal.
+606 settings.json: üres oszlopfejléc ehhez: 
+607 settings.json: két oszlopnak ugyanaz a fejléce
+608 settings.json: az alkatrészek lapjának neve (sheets → parts) nem lehet üres
+609 determinisztikus időegységek (≈ másodperc egy 8 magos gépen; lassabb gépen hosszabb)
+610 A legjobb szabálysértésmentes alternatívák (lásd a „Számítási változatok” lapot):
+611 Egy alternatíva beállításainak alkalmazásához használja az „Alternatíva alkalmazása…” parancsot.
+612 Nem találhatók a fő eredménynél jobb, szabálysértésmentes alternatívák.
+613 megoldóhívás állt le a valós idejű, nem a determinisztikus korlátnál; az eredménynek ez a része eltérhet egy másik gépen (lásd a „Lépések időtartama” lapot). CP-SAT esetén állítsa be: settings.json → solver → det_wall_cap_sec = 0; a PuLP/HiGHS/CBC tartalékmegoldóhoz (CP-SAT nélkül) növelje a tanácsadó időkorlátját.
+614 Egy íven {L} sáv × sávonként {S} pozíció = {POS} található. A sáv a továbbítási irány mentén futó sor: {SPOS}. Fólia nélkül a rács {PLAIN}; fóliával {FOILG} (a sáv az ív szélesebb oldala mentén egy oszlopban fut lefelé). Az ívet a széles éle felől vezetik be, és nem forgatják. Minden pozíció a teljes példányszám alatt ugyanazt az alkatrészt tartja. A séma és a PDF azonosítja az egyes pozíciókat, és mutatja a fóliát, a dombornyomást, a vizes/UV-lakkot, a CMYK/Pantone festékeket és a hátoldali műveleteket. A cellák szegélye jelzi, melyik oldalon van UV-lakk; a fólia kitöltése a tényleges fóliaanyagot mutatja (a fehér fólia nélkülit, a lila ismeretlent jelent).
+615 A Colors, a két vizes lakk oszlop és a Lacquer_UF oszlopban a „+” előtti szöveg az előoldalt, az utána lévő a hátoldalt írja le. A két vizes lakk oszlop az 1. és 2. menetet egymástól függetlenül adja meg. A fóliát nem osztja oldalakra. A festékkorlátokat, a CMYK/Pantone-összeférhetőséget és a lakkszabályokat oldalanként külön ellenőrzi; a hátoldali szabályok csak a hátoldalon is nyomtatott alkatrészekre vonatkoznak. A gépbeállítás a nagyobb oldal festékszámát használja. Az eredmények és sémák oldalanként mutatják mindkét vizes menetet, az UV-lakkot és a festékeket. A kapcsoló, amely szabályozza, hogy a hátoldalon is nyomtatott alkatrészek keverhetők-e a csak előoldalon nyomtatottakkal, alapértelmezés szerint be van kapcsolva.
+616 A bemeneti oszlop színeit az ív egészén összevonja, és az előoldalra és hátoldalra külön ellenőrzi. A szabványos elválasztó a pontosvessző; a vessző figyelmeztetéssel elfogadott. A CMYK jelentése Cyan, Magenta, Yellow és Black. Minden oldal legfeljebb a beállított festékkorlátot használhatja, és soha nem többet hétnél. Az az alkatrész, amely önmagában túllépi a korlátot, nem helyezhető el. A festéknevek normalizálódnak a kis- és nagybetűk, a szóközök és a gyakori cirill/latin hasonmás betűk tekintetében. A nevek közötti perjel, és-jel, az „and” vagy annak ukrán megfelelője nem számít elválasztónak, és figyelmeztetést vált ki.
+617 Engedélyezéskor a csak CMYK festéket használó alkatrész osztozhat íven Pantone festéket használó alkatrésszel. Tiltáskor külön íveken kell nyomtatni őket. A festékszám-korlát mindig érvényes.
+618 A vizes lakkot külön 1. és 2. menetű oszlopban kell megadni; mindkét oszlopban a „+” egymástól függetlenül választja el az előoldalt és a hátoldalt. Minden oldalon az alkatrészeknek ugyanazt az 1. menetű lakkot kell használniuk (vagy mind elhagyják). A 2. menetű oszlopban különböző nevesített lakkok soha nem osztozhatnak íven. Alapértelmezés szerint a 2. menetet igénylő alkatrészek nem keverhetők az azt nem igénylőkkel; a kapcsoló bekapcsolása engedélyezi ezt a megléti/hiányi keveredést, ha a nevesített 2. menetű lakk egyébként azonos. A nevek normalizálódnak a kis- és nagybetűk, a felesleges szóközök és a gyakori cirill/latin hasonmás betűk tekintetében.
+619 Engedélyezéskor az UV-lakkos alkatrészek osztozhatnak íven UV-lakk nélküli alkatrészekkel. Tiltáskor az íven vagy egyetlen közös UV-lakktípus, vagy csak lakkozatlan alkatrészek lehetnek. Két különböző UV-lakktípus soha nem osztozhat íven.
+620 Egy alkatrész fóliázott, ha a Fólia színe (vagy a régi Foil) oszlopa ki van töltve. Engedélyezéskor fóliázott és fólia nélküli alkatrészek osztozhatnak íven. Tiltáskor az íven vagy csak fóliázott, vagy csak fólia nélküli alkatrészek lehetnek.
+621 A fóliaanyagot a Fólia színe oszlopból olvassa, és a fóliaanyag-szótár alapján normalizálja; például az „Silver” és az „ezüst fólia” ezüstként értelmeződik. Az érték csak akkor ismerhető fel, ha a teljes cella egyetlen szótárbeli anyagot nevez meg; a további szavak külön, fel nem ismert anyagot és figyelmeztetést eredményeznek. A régi Foil értékek a színnév alapján normalizálódnak, az ismeretlen nevek pedig külön maradnak. A pozícióra utaló szavak nem befolyásolják az anyag azonosságát. Egyetlen sávon belül egy fóliaanyag engedélyezett. Különböző sávok csak akkor használhatnak különböző anyagokat, ha ez a kapcsoló be van kapcsolva; ellenkező esetben az egész ív egyetlen anyagra korlátozódik. A részben üres fóliasávokat csak az erre vonatkozó fóliaelem-módok támogatják.
+622 A sáv az ív szélesebb oldala mentén lefelé futó oszlop. A fóliaelem a normalizált anyag és a Fóliázási elemek értéke; az üres minta azt jelenti, hogy az elem maga az anyag. A régi Foil formátumban a különböző pozíciókifejezések különböző elemeket határozhatnak meg. Egy sáv soha nem keverhet fóliaanyagokat. A négy mód szabályozza, hogy egy sáv egy vagy több fóliaelemet tartalmazhat-e, és hogy fólia nélküli alkatrészek osztozhatnak-e rajta. A teljes fóliasávot igénylő módokban a kevés klisé további klisék vásárlását vagy a részleges maradék ív engedélyezését teszi szükségessé; ellenkező esetben az alkatrész nem helyezhető el. A régi kapcsolóértékek a megfelelő mai módokra képeződnek le.
+623 Egy kitöltött Embossing cella dombornyomó klisét jelöl. Az „Csak egységes ív” megköveteli, hogy az íven minden alkatrésznek ugyanaz a dombornyomási eleme legyen, vagy egyiknek se. Az „Egy elem + dombornyomás nélkül” egy elemet enged a dombornyomás nélküli alkatrészekkel együtt. A „Bármilyen keverék” különböző elemeket és dombornyomás nélküli alkatrészeket enged. A régebbi EmbossNoneMix beállítások értesítéssel a megfelelő mai módra alakulnak.
+624 A Debossing oszlop a mélynyomási műveletet azonosítja. Az alapértelmezett egységes módban az íven vagy egy közös Debossing érték, vagy csak Debossing nélküli alkatrészek vannak. A vegyes mód egy Debossing értéket enged az azt nem tartalmazó alkatrészekkel együtt. Különböző Debossing értékek soha nem osztozhatnak íven.
+625 A Fóliaklisé pozíciók az alkatrész legnagyobb pozíciószáma egy ívtípuson. Az olyan értékeket, mint „10+10”, összeadja; a törtértékeket lefelé kerekíti. Az üres vagy kerekítés után nulla érték korlátlant jelent, értesítéssel a nullára kerekedő pozitív törtre. A korlátot a fólia nélküli alkatrészeknél figyelmen kívül hagyja.
+626 Ha a további fóliaklisék vásárlása ki van kapcsolva (alapértelmezés), a bemeneti Fóliaklisé pozíciók korlátozzák, hogy egy alkatrész hány pozícióban szerepelhet egy ívtípuson. Bekapcsolva ez a korlát megszűnik; az alkatrészösszesítés jelzi a legnagyobb pozíciószámot és a megvásárlandó további klisék számát. A bemeneti korlát csak a Fólia színe (vagy régi Foil) értékkel rendelkező alkatrészekre vonatkozik.
+627 Alapértelmezés szerint az ív minden pozíciójának tartalmaznia kell egy alkatrészt. Ha a klisékorlát miatt pozíciók maradnak kitöltetlenül, az összeférhető alkatrészek a tűrési és raktári szabályok szerint kitölthetik őket. Ha a részleges maradék ívek engedélyezettek, a pontos CP-SAT modell összeférhetőségi csoportonként legfeljebb egy ívtípuson hagyhat üres pozíciókat, és csak akkor, ha ez szükséges a típusok számának csökkentéséhez vagy a tűrés megsértésének elkerüléséhez; az üres pozíciók minimalizálódnak. A heurisztika csak akkor használ részleges íveket, ha az alkatrész másképp nem helyezhető el. Az üres pozíciókat a sémák jelölik, és az ívtípusok jelentése számolja. A tartalék PuLP/HiGHS/CBC megoldók nem építenek részleges íveket.
+628 Raktári mód bekapcsolásakor a kiválasztott alkatrészek a rendelési mennyiségük felett, felső tűrési korlát nélkül nyomtathatók; a többlet raktárkészlet, és nem emészti fel a tűrésen belül nyomtatott alkatrészek közös keretét. A hiány továbbra is beleszámít ebbe a keretbe. A raktári alkatrészek segíthetnek ívet kitölteni, ha más alkatrész önmagában nem tudja. A bemenetben nem szereplő kiválasztott neveket értesítéssel figyelmen kívül hagyja.
+629 A fóliasávok száma nem haladhatja meg az elrendezés {L} sávját vagy a gép {MF} fóliaállomás-korlátját. Ennek a futtatásnak a tényleges korlátja {FF}. A felhasználók nem módosíthatják ezt a gépállandót. A sémák, jelmagyarázatok és PDF-ek bármely beállított sávszámot támogatnak.
+630 A többlet- és hiánytűrés mindig százalék. Egy alkatrész csak akkor lehet a tűrésen kívül, ha a tűrést használhatók legfeljebb N alkatrésze között van; az összes többi alkatrésznek pontosan egyeznie kell a megrendelt mennyiséggel. A megoldó választja ki, mely alkatrészek használják a keretet. A tűrést a nettó íveken ellenőrzi, egy alkatrész kimenete sem lehet nulla, a szabálysértéseket okukkal együtt jelenti. Az alkatrészösszesítés a pontos mennyiségeket OK-ként, a tűrést használó alkatrészeket külön jelöli.
+631 A program automatikusan választja ki az egyes ívtípusok nyomtatási mennyiségét. Egy típus mennyisége nem lehet kisebb a beállított minimális nettó ívszámnál.
+632 Egy alkatrész legfeljebb N különböző ívtípuson szerepelhet. Az N = 1 a teljes példányszámot egyetlen elrendezésen tartja; az N = 0 korlátlant jelent, az alapértelmezés 2. A korlát a tervezés, a pontos megoldás, a költségelemzés, a tanácsok és a számítási változatok során mindenütt érvényes. Az alkatrészösszesítés a típusok tényleges számát és nevét mutatja; a független önellenőrzés ellenőrzi a korlátot. Alacsonyabb korlát növelheti a típusok számát, a többletet vagy a tűrés megsértését.
+633 A gépbeállítást az ívtípus nettó íveinek százalékaként számítja a templates/makeready_norms.xlsx alapján. Az alkalmazandó tartományt az ívmennyiség választja ki; a gépcsoport a legkisebb támogatott festékszám, amely legalább akkora, mint az ív festékszáma, és az adott csoport legmagasabb aktív normáját használja. A hiányzó gépnormák figyelmeztetést okoznak. A pontos CP-SAT modell a nettó íveket a gépbeállítással együtt minimalizálja, de a kiadott Excel, a sémák és a PDF csak a nettó íveket jelentik.
+634 A pontos modell, az elrendezéskészlet, a finomítás és a végső terv ugyanazt a prioritási sorrendet használja: soha ne sértse a kemény összeférhetőségi vagy gépszabályokat; először a tűrésen kívüli alkatrészek számát és az egyes eltérések nagyságát minimalizálja; majd a közös N keretet meghaladó alkatrészeket; majd az ívtípusokat; részleges ívek engedélyezésekor az üres pozíciókat; majd a tűrést használó alkatrészek számát, az összes nettó ívet plusz a gépbeállítást, végül a nyomtatási mennyiségek szórását. Az N az egész megrendelésre közös, ezért a megoldó az összeférhetőségi csoportok közötti kombinációkat értékeli, ahelyett hogy a keretet a feldolgozási sorrendben használná fel. Először a heurisztika fut, majd az összeférhető alkatrészeket csoportonként oldja meg. A megoldókat sorrendben próbálja: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, majd a heurisztika. A CP-SAT tetszőleges ívmennyiségeket támogat, és globális minimumot tud igazolni; a tartalékmegoldók jelölt mennyiségeket használnak. Ha az időkorlát megakadályozza a minimum igazolását, a pontos megoldó azt is ellenőrzi, hogy eggyel kevesebb típus megvalósítható-e. Az eredményt csak akkor fogadja el, ha javít a heurisztikán, majd a duplikált elrendezéseket és mennyiségeket finomítja, és a kimenetet függetlenül ellenőrzi.
+635 A megoldók időkorlátait az alkalmazásban vagy a settings.json fájlban kell beállítani. Külön korlátok vonatkoznak az összeférhetőségi csoportonkénti fő megoldásra, a tanácsadóra javaslatonként, a számítási változatokra csoportonként, az ívmennyiség-finomításra és a típusköltség-elemzésre jelölt típusszámonként. A magasabb korlátok javíthatják az eredményt, de tovább tartanak; az időkorlátos ívmennyiség-keresés a teljes keretet felhasználhatja. Az érvénytelen vagy tartományon kívüli értékek magyarázó hibával leállítják a feldolgozást.
+636 A Típustartalék jelentés minden összeférhetőségi csoporthoz megmutatja az alkatrészeket, mennyiségeket, a heurisztikus és a végső típusszámot, a garantált alsó korlátot, az igazolt minimumot, a tartalékot és a tanácsadó javaslatait. A javaslatok a legkisebb egyéni tűrési engedményeket vagy kapcsolóváltásokat tesztelik, amelyek eltávolíthatnának egy típust, majd a Számítási változatokban ellenőrzi őket. A CP-SAT determinisztikus időkorlátot használ, ha elérhető; az eredmények megkülönböztetik: megtalálva, igazoltan lehetetlen és a korláton belül nem megállapítható. A B fázis célértékének, alsó korlátjának és hézagának diagnosztikája elérhetősége esetén jelentésre kerül.
+637 A Csoportok blokkolása jelentés megmagyarázza, melyik szabály akadályozza az összeférhetőségi csoportok egyes párjait az ívmegosztásban — például festékkorlátok, CMYK/Pantone, lakk, fólia vagy dombornyomás —, és hogy egy kapcsoló feloldhatná-e az ütközést.
+638 A típusköltség-elemzés a garantált alsó korláttól az eredmény fölötti kettőig teszteli az összes típusszámot. Minden jelöltnél jelenti a legjobb terv nettó íveit, a gépbeállítást a célfüggvényben szerepeltetve, és a többletet. A Pareto-jelző azokat a sorokat azonosítja, amelyeket a típusszám, az ívek és a többlet szerint egyidejűleg nem előz meg másik. Az állapot megkülönbözteti az igazolt minimumot az időkorláton belül talált legjobb eredménytől.
+639 A heurisztika, a pontos megoldó, a gyorsítótár vagy a generálás által talált megvalósítható elrendezések egy készletbe gyűlnek. Egy külön CP-SAT modell választja ki a készlet elrendezéseinek és nyomtatási mennyiségeinek kombinációját ugyanazokkal a tűrési, közös N, alkatrészenkénti típus- és gépbeállítási szabályokkal. A készlet eredményét csak akkor fogadja el, ha javítja az aktuális tervet; mérete a Típustartalék jelentésben látható.
+640 Egy összeférhetőségi csoport garantált alsó korlátja a következők maximuma: a páronként összeférhetetlen alkatrészek legnagyobb részhalmaza, az összes alkatrész elhelyezéséhez szükséges minimális típusszám, valamint a fóliasáv-korlátok által megkívánt minimális típusszám. A Típustartalék jelentés megmagyarázza, melyik megkötés határozza meg a korlátot. A pontos modell ezután megpróbálja igazolni, hogy kevesebb típus lehetetlen.
+641 Reprodukálható mód mellett ugyanaz a bemenet, beállítás és megoldóverzió ugyanazt az eredményt adja a különböző számítógépeken; a lassabb gép tovább számolhat. Egy opcionális valós idejű biztonsági korlát leállíthatja a futást, és a Lépések időtartama lapon rögzítésre kerül. A megoldásgyorsítótár újra felhasználhat korábbi futások érvényes elrendezéseit, ezért eredmények összehasonlításakor kapcsolja ki mindkét számítógépen. A kimeneti fájlok csak az önellenőrzés után jelennek meg; a futás megszakítása csak az adott futás fájljait törli.
+642 A pontos megoldás és a készletből való választás után a helyi finomítás a legtöbb elrendezést rögzíti, és két vagy három elrendezésből álló kiválasztott csoportokon újra megoldja az alkatrészeket. Csak akkor fogad el módosítást, ha a teljes célfüggvény javul, és addig ismétli, amíg el nem éri a finomítási korlátot. A finomítás javíthatja a tervet, de nem igazolja a típusok minimális számát. Az előrehaladás és a nyereség a Típustartalék jelentésben látható.
+643 A Könnyű, Közepes és Nehéz mód beállítja a megoldó időkorlátait, a CP-SAT munkaszálakat, a finomítási erőfeszítést, az alternatívákat és a kapcsolópár-teszteket; a Kézi mód ezeket a beállításokat a felhasználóra bízza. A kiválasztott mód nem függ a számítógép magjainak számától. Reprodukálható módban ugyanaz a mód ugyanazt az eredményt adja, bár a lassabb számítógép tovább számolhat. A módajánlás a Megoldó és idő beállításokban érhető el.
+644 Az alkalmazás letiltja vagy jelzi azokat a beállításokat, amelyek ütköznek más választásokkal. Például a fóliás/sima alkatrészek keverésének tiltása elérhetetlenné teszi azokat a módokat, amelyek sima alkatrészeket igényelnek a fóliasávban. A tűrést használó alkatrészek nulla korlátja letiltja a tűrésmezőket; a nulla többlet- és hiánytűrés letiltja az N korlátot; ha nem kér alternatívát, letiltja azok ívszám-keretét. A régi ütköző beállítások értesítéssel javításra kerülnek.
+645 A legnagyobb jogosult csoportoknál a megoldó további terveket találhat, amelyek típusszáma ugyanannyi, szabálysértést nem tartalmaznak, és összes ívszámuk (a gépbeállítással együtt) a fő terv beállított százalékán belül van. Minden alternatíva legalább egy íven osztozó alkatrészpárban különbözik. Az alternatívák ugyanazokon a független megvalósíthatósági ellenőrzéseken esnek át, mint az elsődleges terv.
+646 Az alsó korlát feletti csoportoknál a tanácsadó rövid pontos megoldásokkal minden alkatrészt kipróbál a felső tűrési korlátjának eltávolításával és az alkatrész eltávolításával. Jelenti, hogy ez igazolja-e egy típus csökkentésének lehetőségét, igazolja-e a lehetetlenséget, vagy az időkorláton belül egyik sem állapítható meg. A CP-SAT azonosíthatja a megvalósíthatatlanságért felelős alkatrészek magját, és elkerülheti a felesleges ellenőrzéseket. Egy külön jelentés felsorolja azokat a szabályváltoztatásokat, amelyek eltávolíthatnának egy típust; az igazolatlan eredményeket soha nem mutatja lehetetlenként.
+647 Az opcionális PartTolPlusPct és PartTolMinusPct oszlopok egy alkatrész egyéni többlet- és hiánytűrését adják meg százalékban (például a 15 15%-ot jelent). Az üres cellák a globális tűrést használják. A tűrést használó alkatrészek számára vonatkozó közös korlát ezekre az alkatrészekre is érvényes.
+648 Minden futás rögzíti az eltelt időt és a processzoridőt a bemenet olvasására, a heurisztikára, a pontos megoldásra, a tanácsadóra, a típusköltség-elemzésre, az alternatívákra, az akadályelemzésre, a változatokra, az Excelre, a PDF-re és az önellenőrzésre. A jelentés tartalmazza a megoldóhívásokat, az időkorlát-találatokat, az igazolt optimumokat, a determinisztikus időt és annak hozzávetőleges, géptől függő költségét. Az időzítések nem befolyásolják a tervezést. Az egyenértékű reprodukálható forgatókönyveket egyszer számolja ki, és újra felhasználja.
+649 A tervezés után az alkalmazás függetlenül ellenőrzi a munkafüzetet, a sémákat és a PDF-et. Az ellenőrzések kiterjednek a tűrésekre és a közös N-re, a mennyiségekre és a gépbeállításra, a festékekre és lakkokra oldalanként, a fóliára és a dombornyomásra, az ívkapacitásokra, a csoportokra, a tartalékokra, a duplikált elrendezésekre, a bemeneti fájl épségére, a változatok és a tanácsadó eredményeire, az alkatrészenkénti típuskorlátokra és a jelentések következetességére. Az eredmények az Önellenőrzés lapon jelennek meg; bármely sikertelen ellenőrzés hibára állítja az általános állapotot.
+650 A számítási változatok a fő tervet összehasonlítják a szabványos beállításokkal, egy csak heurisztikus tervvel, az egyes paraméterváltozásokkal, kapcsolókombinációkkal, tűrésbeállításokkal, minimális ívmennyiségekkel és kiválasztott kombinációkkal. A megrendelést nem befolyásoló beállításokat újraszámolás nélkül jelenti. A bináris keresés megtalálhatja a legkisebb N-t vagy tűrést, amely megszünteti a szabálysértéseket vagy egy típust. A jelentés megmutatja a változásokat, a nettó ívek különbségét, hogy igazolt-e a minimum, az ajánlásokat és a Pareto-minőséget; a diagram a típusokat ábrázolja a nettó ívek függvényében. A forgatókönyvek futhatnak párhuzamosan, és a kiválasztott változat alkalmazható az alkalmazásban.
+651 Az alkatrésznevek egyediek kell legyenek; az ismétlődő nevek bemeneti hibák, és össze kell vonni őket. A példányszámok nullánál nagyobb vagy azzal egyenlő egész számok lehetnek; a nulla példányszámú sorokat kihagyja. Az üres cellák és a gondolatjel értéknélküliséget jelentenek. A negatív példányszám, tűrés és minimális ívszám nem megengedett. A „10 000” típusú számokban a szóközöket figyelmen kívül hagyja. A képleteket nem számolja újra, a kódok megőrzik a kezdő nullákat, és a bemeneti munkafüzet soha nem módosul; az eredmények új fájlba kerülnek.
+652 Az összes tervezési beállítást az alkalmazásban kell megadni, és a settings.json fájlba kerülnek. A bemeneti munkafüzet Paraméterek lapja szükségtelen, és értesítéssel figyelmen kívül marad. A bemeneti lap nevét, a fejlécsort és az oszlopneveket a settings.json adja meg. Ha a munkafüzetben nincs Alkatrészek lap, és csak egy lapot tartalmaz, azt a lapot használja. A támogatott értékeket és magyarázatokat tartalmazó munkafüzethez használja a bemeneti sablon parancsot.
+653 igen
+654 Szöveg (a számcellákat is szövegként olvassa). Egyedinek kell lennie; a kis- és nagybetű számít, a felesleges szóközöket összevonja.
+655 Üres név egy nem üres sorban vagy ismétlődő név HIBA; vonja össze ugyanazon alkatrész sorait.
+656 Nullánál nem kisebb egész szám: számcella, olyan szöveg, mint „10 000”, vagy „5000,0” nulla törtrésszel. A nulla kihagyja a sort.
+657 Üres, nem számszerű szöveg, tört példányszám, negatív érték vagy gyorsítótárazott érték nélküli képlet HIBA.
+658 igen (lehet üres)
+659 A festékeket pontosvesszővel válassza el; a vessző figyelmeztetéssel elfogadott. A CMYK jelentése Cyan, Magenta, Yellow és Black. A „+” választja el az előoldalt és a hátoldalt. Minden oldal a beállított maximumra korlátozott (soha nem több 7-nél).
+660 A festékkorlát túllépése HIBA. A pontosvessző helyett vessző és a felesleges plusz jelek figyelmeztetéssel elfogadottak.
+661 Vizes lakk, 1. menet. A „+” választja el az előoldalt és a hátoldalt.
+662 A lakk-kulcsszó ({keywords}) nélküli érték figyelmeztetést okoz, mert megjegyzés is lehet.
+663 Vizes lakk, 2. menet. A „+” választja el az előoldalt és a hátoldalt. A két menet független.
+664 UV-lakk neve; a „+” választja el az előoldalt és a hátoldalt.
+665 Ugyanaz a lakk-kulcsszó-ellenőrzés, mint a vizes lakknál; az elfogadott kulcsszavak közé tartozik: {keywords}.
+666 nem (az üres fólia nélkülit jelent)
+667 Csak a fóliaanyagot adja meg, például Silver vagy Gold. Az anyag az 5. szakasz szótára alapján normalizálódik.
+668 Az ismeretlen színek vagy további szavak külön anyagként, figyelmeztetéssel elfogadottak.
+669 nem
+670 A fóliaklisé mintája vagy eleme, például „__/__” vagy „Leaf”. A klisé az anyag plusz a minta; az üres minta csak az anyagot jelenti.
+671 Fóliaszín nélküli elem HIBA. Az elemben lévő megjegyzések vagy dátumok figyelmeztetést okoznak.
+672 A 3.7.0 verzió előtt használt régi formátum, amelyben az anyag és az elem egy értékben szerepel (például „Silver __/__”). Továbbra is elfogadott, de ez a sablon nem használja.
+673 Ennek az oszlopnak a kitöltése az új fóliaszín- vagy elemoszlopokkal együtt ugyanabban a sorban HIBA.
+674 A dombornyomó klisé neve. Az üres dombornyomás nélkülit jelent.
+676 A mélynyomási művelet vagy klisé neve. Az üres semmit jelent.
+677 Az alkatrész legnagyobb pozíciószáma egy íven. Egész szám, lefelé kerekített tört vagy összeg, például „10+10”. Az üres vagy nulla korlátlant jelent; csak fóliás alkatrészekre vonatkozik.
+678 Érvénytelen szöveg vagy negatív érték HIBA. A fólia nélküli alkatrészhez megadott értéket tájékoztató üzenettel figyelmen kívül hagyja.
+679 Szöveg; a kezdő nullák megmaradnak (például „00123456”). A számcellát a számjegyei szerint olvassa; a számformátumokkal kapcsolatos megjegyzéseket lásd a 8. szakaszban.
+680 Szöveg vagy szám. Az eredményben az alkatrész mellett jelenik meg.
+681 Alkatrészspecifikus többlettűrés százalékban. Az üres az alkalmazás globális tűrését használja.
+682 A negatív értékek, a nem számszerű szöveg vagy a 999 999 999 feletti értékek HIBÁK.
+683 Alkatrészspecifikus hiánytűrés százalékban. Az üres az alkalmazás globális tűrését használja.
+684 Ugyanaz, mint a többlettűrés.
+685 Belső kulcs
+686 Munkafüzet-fejléc
+687 Kötelező
+688 Excel-sor
+689 Amit ez a példa bemutat
+690 Számológép-üzenet
+691 Beolvasott példányszám
+692 Előoldali festékek
+693 Hátoldali festékek
+694 Előoldali vizes lakk
+695 Hátoldali vizes lakk
+696 Vizes lakk 1. menet, előoldal
+697 Vizes lakk 1. menet, hátoldal
+698 Vizes lakk 2. menet, előoldal
+699 Vizes lakk 2. menet, hátoldal
+700 Hátoldali UV-lakk
+701 Fólia színe (ahogy megadták)
+702 Fólia színe (normalizált)
+703 Forró fóliázás elemei
+704 Fóliaklisé (szín + minta)
+705 Legnagyobb pozíciószám (klisék)
+706 Oszlop
+707 Mit kell megadni
+708 Mi történik érvénytelen érték esetén
+709 Szín
+710 Kulcsszavak (szókezdetek; UK / EN)
+711 Cellabejegyzés
+712 Hogyan olvassa a számológép
+713 Helyes formátum
+714 Print Plan Solver bemeneti sablon 
+715  — formátum- és feldolgozási útmutató
+716 1. Feladat az MI-átalakító számára
+717 2. Hogyan épült ez a sablon
+718 3. A munkafüzet követelményei
+719 4. Az adatbevitel szabályai
+720 4.1. Általános
+721 4.2. Oszlopleírás
+722 4.3. Hogyan befolyásolja az egyes oszlopok a tervet
+723 5. Fóliaszín-szótár (normalizálás ehhez: „
+724 6. Elutasított bemenet (hibák)
+725 7. Figyelmeztetéssel elfogadott (ha lehet, javítsa a forrásban)
+726 8. Félreérthető bejegyzések: elfogadott, de nem a szándékolt módon értelmezett
+727 9. Ehhez a sablonhoz megjelenő számológép-üzenetek
+728 10. Az MI-átalakítás menete
+729 Minimális sor
+730 Példányszám egész számként
+731 Példányszám ezreselválasztós szövegként
+732 Példányszám nem törhető szóközzel
+733 Példányszám elválasztó nélküli szövegként
+734 Példányszám nulla tizedes résszel
+735 Kis példányszám
+736 Nagyon nagy példányszám
+737 Nulla példányszám
+738 CMYK rövidítés
+739 CMYK kibontva
+740 Egyetlen festék
+741 CMYK plusz egy Pantone
+742 Pantone teljes nevek
+743 Hét előoldali festék
+744 Csak Pantone, CMYK nélkül
+745 Vegyes kis- és nagybetű, felesleges szóközök
+746 Ugyanaz a Pantone latin C-vel
+747 Vesszővel elválasztott festékek
+748 Számként megadott Pantone
+749 Festék nélkül, csak lakk
+750 CMYK elő- és hátoldalon
+751 Hátoldal Pantone-nal
+752 Csak fekete hátoldal
+753 Csak hátoldal
+754 Hét hátoldali festék
+755 Felesleges plusz jel
+756 Matt vizes lakk
+757 Fényes vizes lakk
+758 Lakknév a „vizes” szó nélkül
+759 Vizes lakk mindkét menetben
+760 Vizes lakk elő- és hátoldalon
+761 Vizes lakk csak a hátoldalon
+762 2. menetű vizes lakk csak a hátoldalon
+763 Ugyanaz a lakk eltérő írásmóddal
+764 UV-lakk: fényes
+765 UV-lakk: matt
+766 Ukránul megadott UV-lakk
+767 UV-lakk elő- és hátoldalon
+768 UV-lakk csak a hátoldalon
+769 UV-lakk egyedi névvel
+770 Vizes és UV-lakk együtt
+771 Csak dombornyomás
+772 Csak mélynyomás
+773 Dombornyomás és mélynyomás együtt
+774 Dombornyomás eltérő írásmóddal
+775 Klisékorlát fólia nélkül
+776 Kód szövegként kezdő nullákkal
+777 Alfanumerikus kód
+778 Kód formázatlan számként
+779 Üres Code és New Item
+780 Tűrés számként
+781 Tűrés százalékjeles szövegként
+782 Tűrés tizedesvesszővel
+783 Nulla tűrés
+784 Csak többlettűrés
+785 Nagyon nagy többlettűrés
+786 Minden oszlop: előoldal, hátoldal, lakkok, ezüst fólia
+787 Arany fólia, Pantone és külön lakkmenet
+788 Zöld fólia, hét festék, UV-lakk csak a hátoldalon
+789 Csak hátoldal, lakkal és mélynyomással
+790 Hologramfólia és dombornyomás, Pantone nélkül
+791 Raktári alkatrész: nagy példányszám, tűrés nélkül
+792 Ehhez az eredményhez nincsenek alternatívák (a számítást alternatívák nélkül futtatták).
+793 Ajánlott
+794 Elfogadott; tájékoztató üzenet
+795 Elfogadott figyelmeztetéssel
+796 Sor kihagyva
+801 Dombornyomás CCR
+802 Dombornyomás A
+803 Dombornyomás B aláírás
+804 Dombornyomás
+805 Matt lakk
+806 Vizes matt
+807 Vizes fényes
+808 UV fényes
+809 Levél
+810 Virág
+811 Logó
+812 Alsó levél
+813 Felső levél

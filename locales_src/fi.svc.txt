@@ -1,0 +1,723 @@
+263 Painosuunnittelulaskin\nVersio 3.8.0
+276 Nykyinen tulos
+277 Päätulos
+278 Vaihtoehdot: rinnakkaiset prosessit (0 = automaattinen)
+279 Vaihtoehdot: kytkinparien enimmäismäärä
+280 Vaihtoehtoiset asettelut ryhmää kohden
+281 Vaihtoehdot: lisäarkkien enimmäismäärä, %
+282 Laskentavaihtoehdot: aikaraja ryhmää kohden, s
+283 ”Mikä estää tämän?”: aikaraja tarkistusta kohden, s
+284 Asetteluvaranto ja pääasiallinen valintamalli
+285 ”Mikä estää tämän?” -analyysi
+286 Suoritinytimet: 
+288 1–7
+289 Anna aika-arvot sekunteina
+290 Esimerkiksi
+297 Ei käytettävissä
+298 Kaista on sarake
+305 Tiedostoa ei löytynyt: 
+313 Tallenna settings.json
+315 Laskin luki
+322 Ota vaihtoehdon asetukset käyttöön
+323 Tiedosto: 
+327 Luotiin kaksi tiedostoa:\n
+328 \nKansio: 
+332 ei ole mahdollista nykyisillä asetuksilla — 
+333 valittu: 
+335 enintään ~
+336  osaryhmää kohden + tarkennus 
+337 ; vaihtoehdot — enintään ~
+338  ryhmää kohden kussakin skenaariossa
+339 Asettelutyypit: 
+340  (alaraja 
+341 ; minimi todistettu: 
+342 ) · nettoarkit: 
+343  · rikkomukset: 
+344  asettelua, 
+348  s (
+350  · CP-SAT-kutsut: 
+351 , aikaraja saavutettiin: 
+353 Ongelmia ei löytynyt
+354 Ei löytynyt
+358 KESKEN
+367 Arkkien asettelut: osien paikat pysyvät muuttumattomina koko painosmäärän ajan. # = osan numero (katso selite oikealla).
+368 Fol.: — kuumafoliopainatus (täyttö — folion väri, ilmoitetaan jokaisen arkin otsikossa ja selitteessä; valkoinen — ei foliota, violetti — väriä ei tunnistettu). Koho: — kohokuviointi (laatta). VL 1: / VL 2: — vesilakat etupuolen ensimmäiselle / toiselle kierrokselle. UV: — etupuolen UV-lakka. Sininen reuna: yhtenäinen paksu — etupuolen UV, katkoviiva — UV vain takapuolella, kaksoisviiva — UV molemmilla puolilla. CMYK: — osan prosessivärit (puuttuva kirjain — väriä ei ole). P: — Pantone. Taka: — takapuolen värit; Taka VL 1: / Taka VL 2: / Taka UV: — takapuolen lakat. Molempien puolten lakat näkyvät myös arkin otsikossa.
+369 Sovelluksen versio
+370 Asettelutyyppien määrä
+371 Laskentamenetelmä
+372 Käytettävissä olevat ratkaisijat
+373 Ei käytettävissä olevat ratkaisijat
+374 Suoritinytimet
+375 Toistettava tulos (deterministinen tila)
+376 CP-SAT-työntekijät
+377 Välimuistista käynnistetyt ryhmät
+378 Ratkaisijoiden versiot
+379 Tietokoneiden vertailu
+380 Asettelut varannossa (kaikki ryhmät)
+381 Yhteensopivat osaryhmät
+382 Asettelutyyppien taattu alaraja
+383 Etäisyys alarajaan, asettelut
+384 Asettelujen globaali minimimäärä todistettu
+385 Heuristiikan asettelujen määrä
+386 Rikkomusten määrä
+387 Osat, joiden painettu määrä poikkeaa tilauksesta (toleranssin rajoissa)
+388 Enimmäismäärä osia, joiden sallitaan poiketa (N)
+389 Asettelujen enimmäismäärä yhdelle osalle (todellinen)
+390 Osat, joiden ylijäämä menee varastoon
+391 Ylijäämä varastoon, kpl
+392 Osittaiset asettelut (tyhjät paikat)
+393 Tyhjät paikat yhteensä
+394 Ostettavat foliolaatat yhteensä
+395 Ylitys yhteensä, kpl
+396 Alitus yhteensä, kpl
+397 Painosmäärien uudelleenjako yhdistämisen jälkeen
+398 Käsitellyt osat
+399 Lähtötietojen työkirjan tarkistussumma (SHA-256)
+400 Laskenta-aika, s
+401 Suunta
+402 Koodi:paikat
+403 Uusi nimike:paikat
+404 Värien määrä
+406 Lakat
+407 Vesilakka, 1. kierros: osat
+408 Vesilakka, 2. kierros: osat
+409 UV-lakka: paikat
+410 UV-lakka: tyypit
+411 UV-lakka: osat
+412 Folio: paikat
+413 Folio: materiaalit
+414 Folio: tyypit
+415 Folio: osat
+416 Foliokaistat
+417 Kohokuviointi: paikat
+418 Kohokuviointi: tyypit
+419 Kohokuviointi: osat
+420 Takapuoli: paikat
+421 Takapuoli: osat
+422 Painokuviointi: paikat
+423 Painokuviointi: osat
+425 Minimi toleranssin rajoissa, kpl
+426 Maksimi toleranssin rajoissa, kpl
+427 Ero, kpl
+428 Ero, %
+429 Osan toleranssi, %
+430 Asettelut, jotka sisältävät osan
+431 Asetteluissa
+432 Foliolaatat (lähtötieto)
+433 Paikkojen enimmäismäärä yhdessä asettelussa
+434 Ostettavat laatat
+435 Ryhmä
+436 Painosmäärä, kpl
+437 Osat (nro)
+438 Asettelut (heuristiikka)
+439 Asettelut (tulos)
+440 Alaraja (taattu)
+441 Ryhmän minimi (tarkka malli)
+442 Todistettu minimi
+443 Varaus alarajan yläpuolella, asettelut
+444 Alarajan selitys
+445 Asettelut varannossa
+446 Laskennan tila
+447 Mikä voisi poistaa asettelun (neuvoja)
+448 CP-SAT B-vaihe: tavoite
+449 CP-SAT B-vaihe: alaraja
+450 CP-SAT B-vaihe: rako
+451 Ryhmä A
+452 Ryhmä B
+453 Osat A
+454 Osat B
+455 Osaparit
+456 Estävä tekijä (pari: sääntö)
+457 Asetukset, jotka voivat poistaa eston
+458 Johtopäätös
+459 Ylitys, kpl
+460 Ero päätulokseen, arkit
+461 Arkit poistettua asettelua kohden
+462 Asettelut ryhmittäin
+463 Pareto (löydetyistä)
+464 Tila (v3.3.0)
+465 Vaihtoehto
+466 Verrattuna päätulokseen
+467 Asettelut ryhmässä
+468 Osa / sääntö
+469 Ei ylitystoleranssin rajaa (varasto)
+470 Ilman tätä osaa
+471 Syy / ehdotettu muutos
+472 Mittari
+473 Arvo
+474 Sääntö
+476 Kuvaus
+477 Ajon parametrit (sisäiset avaimet)
+478 Vaihe
+479 Alku, s
+480 Kesto, s
+481 Suoritinaika, s
+482 Suoritin / kesto
+483 CP-SAT-kutsut
+484 PuLP-kutsut (HiGHS / CBC)
+485 Aikaraja saavutettu
+486 Optimi todistettu
+487 CP-SAT: deterministinen aika
+488 CP-SAT: todellinen aika, s
+489 Sekuntia deterministisen ajan yksikköä kohden
+490 Todellisen ajan suojaus lauennut
+491 Määrä
+492 Huomautus
+493 Muutettu
+495 Ero päätulokseen
+496 Mikä muuttui
+497 Asettelutyypit ↔ nettoarkit (vihreä = paras, Pareto)
+498 Paras (Pareto)
+499 Muut
+500 Asettelutyypit ↔ nettoarkit
+501 ”Esteet”-taulukko
+502 Varasto
+503 Toleranssin rajoissa
+504 Alitus toleranssin ulkopuolella
+505 Ylitys toleranssin ulkopuolella
+506 Ei sijoitettu (katso ”Ongelmat”)
+507 rajoittamaton
+508 Koneen asetusnormeja ei ole värimäärälle 
+509  väriä; käytetään ryhmää, jossa on 
+511  (yksittäinen)
+512  · varasto: rajoittamaton ylitys
+515  · OSITTAINEN: tyhjät paikat 
+516 , syöttö sarakkeiden suuntaan ↓
+517 , syöttö rivien suuntaan →
+518 paikat pysyvät kiinteinä koko painosmäärän ajan
+519 Sääntö:
+836  (eri elementit ja osat ilman foliota sallittu)
+837  (eri elementit, ei osia ilman foliota)
+838  ja yksi folioelementti (osat ilman foliota sallittu)
+839  ja yksi folioelementti ilman osia ilman foliota
+841 1 Lähtötietojen ja normien luku
+842 10 Excel-tulos
+843 11 Kaavio-PDF
+844 12 Itsetarkistus V01–V54
+845 2 Heuristiikka
+846 3 Tarkka malli ryhmittäin
+847 4 Neuvoja ”mikä poistaa asettelun”
+848 5 Ryhmien esto
+849 6 Asettelujen kustannus
+850 7 Vaihtoehtoiset asettelut
+851 8 Mikä estää parantamisen
+852 9 Laskentavaihtoehdot
+853 CMYK ja Pantone
+854 CP-SAT: asettelujen vähimmäismäärä, sitten arkit
+855 Painokuviointi ja ei mitään
+856 OR-Tools CP-SAT: minimi todistettu globaalisti
+857 Kaavio-PDF on olemassa, sivut = asettelut
+858 ”Vaihtoehtoiset asettelut” (täysi tarkistus v3.3.0): kukin asettelu täydellinen; värit, lakat, CMYK/Pantone, kohokuviointi, painokuviointi, yhteensopivuus, laatat, foliokaistat; asetteluraja osaa kohden; kaikki ryhmän osat katettu; toleranssi ja yhteinen N; arkit koneen asetus mukaan lukien enintään +% päätuloksesta
+859 ”Ostettavat laatat” = paikkojen enimmäismäärä yhdessä asettelussa − lähtötietojen laatat; ilman ostoa — 0
+860 ”Foliolaattojen paikat”: osan paikat asettelussa eivät ylitä tätä
+861 ”Tyyppivaraus” on olemassa
+862 ”Tyyppivaraus”: asettelujen summa = tulos; raja ≤ asettelut; rajojen summa = ”Tarkistus”; ryhmät = riippumaton määrä
+863 ”Arkkityypit”: Koodi ja Uusi nimike — samat osat, järjestys ja paikat kuin ”Osat arkilla” -taulukossa; kukin omalla rivillään
+864 ”Arkkityypit”: molemmat vesilakkakierrokset / UV-lakka / Folio / Kohokuviointi — paikat arkilla; ”Lakat” — puolittain; ”…: osat” — kunkin osan ”#Nro:paikat”
+865 ”Asettelujen kustannus”: ”Pareto = kyllä” vain dominoimattomille riveille; päätuloksen rivi = tulos
+866 Osakohtaiset toleranssit: ”Osan toleranssi, %” = lähtöarvot
+867 Info
+868 Tiedoksi — toimia ei tarvita
+869 Tiedoksi — kirjainkoko, ylimääräiset välilyönnit ja kyrilliset/latinalaiset samannäköiset merkit eivät tee lakasta tai foliosta erilaista
+870 Tiedoksi: 0 tai tyhjä = osan paikkojen määrää arkilla ei ole rajoitettu
+871 Tiedoksi: laskettu kuten versiossa 3.6.7. Sarakkeita ”Folion väri” ja ”Kuumafoliopainatuksen elementit” suositellaan (muunnos: tools/convert_foil_columns.py)
+872 Tiedoksi; anna painosmäärä, jos osaa tarvitaan
+873 Muita asetteluja ei löytynyt
+876 Ilman koneen asetusnormeja
+877 Ilman tarkkaa mallia (vain heuristiikka)
+878 Vesilakka, 1. kierros (takapuoli)
+879 2. kierroksen vesilakka ja ei mitään
+880 Vesilakka, 2. kierros (takapuoli)
+881 Vaihtoehdot: ”Nettoarkkien ero” = netto − päätuloksen netto; ”paras (Pareto)” = dominoimaton; johtopäätös nettoarkkien perusteella
+882 Vaihtoehdot: ”oletusasetukset” lasketaan samalla menetelmällä kuin päätulos
+883 Vaihtoehdot: oletusrivin menetelmä
+884 Vaihtoehdot: ensimmäinen rivi = päätulos
+885 Vaihtoehdot: nettoarkkien ero, Pareto, johtopäätös
+886 Päätulosta parempia rikkomuksettomia vaihtoehtoja ei löytynyt.
+888 Lähtötietojen työkirja muuttumaton (SHA-256 ennen = jälkeen)
+889 Ero ja %-ero on laskettu oikein
+890 Osa missä tahansa määrässä asetteluja
+891 Arkille sijoitetulla osalla ei ole viestiä ”ei voida sijoittaa”; folioelementti, jonka laatat eivät täytä kaistaa, sijoitetaan vain laattojen ostolla tai osittaisella arkilla (kaista sisältää vain sen ja tyhjiä paikkoja)
+892 Varastoosat: vain valituilla osilla ei ole ylitysrajaa; ylijäämää ei lasketa N:ään; tila ”Varasto”
+893 Etu- ja takapuolelta painettavat osat yhdessä vain etupuolelta painettavien osien kanssa
+894 Osat takapuolella ja ilman — kytkimen mukaan
+895 Eri yhteensopivuusryhmien osat eivät koskaan jaa arkkia
+896 Ennen ensimmäistä ”+”-merkkiä on etupuoli, kaikki sen jälkeen on takapuolta. Tarkista ”Osat”-taulukko
+897 Lisää avainsana settings.json → foil_materials tai korjaa väri (hopea / kulta …)
+898 Lisää avainsana settings.json → foil_materials tai korjaa nimi (hopea / kulta …)
+899 Osan ylitystoleranssi, %
+900 Osan alitustoleranssi, %
+901 2–3 asettelun tarkennus
+902 Toimia ei tarvita; jos osassa on folio, täytä ”Folion väri”
+903 Heuristiikka (tarkat ratkaisijat pois käytöstä tai ei asennettu)
+904 Folioelementit yhdellä kaistalla
+905 Minkään osan määrä ei ole 0 kpl (paitsi riippumattomasti vahvistettu ”ei voida sijoittaa” syyllä kohdassa ”Ongelmat”)
+906 Koneen asetusnormien kanssa
+907 Käytä vaihtoehdon asetuksia valitsemalla ”Käytä vaihtoehtoa…”.
+908 Asettelulaskin
+909 Jokainen asettelu: osien paikat + tyhjät = arkin paikat; tyhjät vain jos osittainen arkki on sallittu
+910 Tuloksessa ei ole ”Koneen asetus” / ”Luovutettavat arkit” -sarakkeita tai -rivejä; ei piilotettuja sarakkeita
+911 Folion väri (kuten tiedostossa)
+912 Paikkojen enimmäismäärä arkilla (folio)
+913 Jakaumamatriisi = paikat × arkit
+914 CMYK- ja Pantone-värien sekoitus
+915 Foliolliset ja foliottomat osat yhdellä arkilla
+916 Osat, joissa on vesilakka 2. kierroksella, ja osat, joissa sitä ei ole
+917 Painettu = summa asetteluissa
+918 Parhaat vaihtoehdot ilman rikkomuksia (”Laskentavaihtoehdot”-taulukko):
+925 Alitus, kpl
+926 Kahta samanlaista asettelua ei ole (ne olisi yhdistetty)
+927 Osia ei ole
+928 Osaa, jonka painosmäärä olisi nollaa suurempi, ei ole
+929 Ei normitiedostoa
+930 Valittu
+931 Identtiset elementit eri huomautuksilla lasketaan eri laatoiksi — poista huomautus, jos laatta on sama
+932 Arvio nykyisillä asetuksilla; tarkka minimi tiedetään laskennan jälkeen
+933 Kytkinparit ja N:n / toleranssin haku
+934 Tarkista arvo — se voi olla muistiinpano eikä lakka (osat, joilla on eri ”lakat”, eivät jaa arkkia)
+935 Tarkista värien määrä ”Osat”-taulukossa; oletuserotin on ”;”
+936 Anna molemmat tiedostot tekoälylle: malli näyttää muodon, opas ehdot.
+937 Neuvoja: käytetty neuvo poistaa asettelun
+938 Neuvoja: käytetty neuvo poistaa todella asettelun
+939 Toleranssirikkomukset
+940 Haku: pienin N toleranssia käyttävää osaa ilman rikkomuksia
+941 Haku: pienin riittävä N toleranssia käyttävää osaa
+942 Säännöt ensimmäiselle ja toiselle vesilakkakierrokselle kummallakin puolella
+943 CMYK-/Pantone-sääntö (etu- ja takapuoli erikseen)
+944 Sääntö eri foliomateriaaleille
+945 Sääntö: foliolliset ja foliottomat osat yhdellä arkilla
+946 Ohitettu: painosmäärä = 0
+947 Asetteluvaranto: päämalli
+948 Asetteluvaranto: keruu
+949 ”Tarkistus”-kohdan summat = summat asetteluissa
+950 Yhteenveto
+952 Nettoarkkien ero
+953 Eri foliomateriaalit
+954 Mikään yksittäinen osa tai sääntö ei voinut poistaa asettelua
+955 Oletusasetukset (sama menetelmä, lyhyt aikaraja)
+956 Tila vastaa rikkomuksia
+957 Luotiin kaksi tiedostoa:
+958 Jokaiselle asettelulle on kaavio
+959 Kaavio: värien määrä otsikossa = ”Arkkityypit”
+960 Kaavio: tunnisteet Fol. / Koho / Paino / VL 1 / VL 2 / UV / CMYK / P / Taka vastaavat osaa (etu- ja takapuoli)
+961 Kaavio: yksi foliomateriaali kaistaa kohden; foliokaistaraja
+962 Kaavio: kaikki solut, osien numerot = asettelun paikat
+963 Kaaviot (Excel) ilman ”luovutus … arkkia”; kaavioiden otsikot näyttävät vain nettoarkit
+964 Kaaviot: selitteen Koodi, Uusi nimike ja ”Folio (väri)” = lähtötietojen työkirja
+965 Kaaviot: selite on ruudukon oikealla puolella tyhjän sarakkeen jälkeen eikä ole päällekkäin kaavion kanssa
+966 Yhden parametrin skenaariot
+967 Kyllä — globaalisti
+968 Termiä ”Nettoarkit” käytetään koko tuloksessa (vanha termi puuttuu)
+969 Asettelut ↔ nettoarkit (vihreä — paras, Pareto)
+970 Painosmäärä = 0 — rivi ohitetaan
+971 Kunkin asettelun painosmäärä ≥ minimi
+972 UV ja ei UV:ta
+973 UV-lakka (takapuoli)
+974 UV-lakka: enintään yksi tyyppi puolta kohden; sekoitussääntö
+975 UV-lakka: paikat ”Arkkityypit”-taulukossa = UV-osien paikat
+976 Huomio
+977 Kaikki lähtötietojen osat ovat yhteenvedossa, painosmäärät täsmäävät
+978 Kaikki tulostaulukot ovat olemassa
+979 Kaikki sekoitukset sallittu
+980 Kaikki sekoitukset kielletty
+981 .variants.json-tiedosto (”Käytä vaihtoehtoa” -painike) = ”Laskentavaihtoehdot”-taulukko
+982 .variants.json-tiedosto = ”Laskentavaihtoehdot”-taulukko
+983 Värit (takapuoli)
+984 Värit (etupuoli)
+985 Folio (laatan elementti)
+986 Folio ja kohokuviointi: paikat ”Arkkityypit”-taulukossa = osat
+987 Tätä vaihtoehtoa ei voi ottaa käyttöön ohjelman asetuksena
+988 Asettelujen kustannus (asettelut ↔ arkit)
+989 Osittain kytkimellä; jäljellä olevat parit estävät värit / lakat (kiinteät säännöt)
+990 Mitä tehdä
+991 Jos väri on sama, jätä sarakkeeseen vain väri ja siirrä kuvio / laatta kohtaan ”Kuumafoliopainatuksen elementit”; jos kyseessä on eri folio (viimeistely, merkki), lisää se settings.json → foil_materials
+993 ei muutosta
+994 ilman rikkomuksia
+996 sinertävänharmaa
+999 lila
+1004 vaihtoehdot pois käytöstä
+1005 pois käytöstä
+1006 huonompi kaikilla mittareilla
+1007 −1 asettelun hinnalla
+1008 heuristiikka (vain vararatkaisu)
+1010 laattojen osto: ei
+1011 laattojen osto: kyllä
+1012 sama kuin nykyiset asetukset
+1014 takapuolella ja ilman
+1015 väriä ei tunnistettu
+1016 kohokuviointi ja ei kohokuviointia
+1018 parempi kaikilla mittareilla
+1019 vaaleansininen
+1020 sitruuna
+1022 arkkien vähimmäismäärä todistettu
+1023 paras aikarajan puitteissa löydetty (ei todistettu)
+1024 paras (Pareto)
+1025 ei vaikuta tähän tilaukseen: minkään osaparin yhteensopivuus ei muutu
+1026 ei selvitetty (aikaraja)
+1027 ei selvitetty — kasvata ”Mikä estää parantamisen” -rajaa ja laske uudelleen
+1028 ei auta (todistettu)
+1029 ei este: suunnitelma, jossa on 1 asettelu vähemmän, on olemassa ilman myönnytyksiäkin
+1030 ei laskettu uudelleen
+1031 ei tarkistettavia arvoja
+1032 yhteensopimattomat osat
+1033 ei (todistettu)
+1034 ei (voi olla vähemmän)
+1035 identtinen tulos taataan vain samalla lähtötietojen työkirjalla, samalla asetustiedostolla, samoilla ratkaisijaversioilla ja ”Ratkaisijan välimuisti” = Ei (tai tyhjennetty välimuisti) molemmilla tietokoneilla
+1036 oranssinruskea
+1037 päätulos
+1040 foliokaistat
+1041 haku ilman tulosta
+1042 sääntö
+1043 poistaa 1 asettelun
+1045 sama asettelu
+1046 eri painokuviointi
+1047 eri UV-lakat
+1048 eri kohokuviointilaatat
+1049 eri vesilakat
+1050 eri 2. kierroksen vesilakat
+1051 eri foliomateriaalit
+1052 vaaleanpunainen
+1053 vaaleanharmaa
+1054 keskiharmaa
+1056 vanha erillisten kierrosten muoto tavallisella vesilakalla
+1057 tila: löydetty rajan puitteissa — pienempi arvo ei toiminut lyhyen aikarajan puitteissa, mutta mahdottomuutta ei ole todistettu
+1059 tummanharmaa
+1060 folio ja ei foliota
+1062 tämä EI todista, että tällainen toleranssi on riittämätön (kasvata vaihtoehtojen rajaa)
+1064 toleranssirikkomukset — älä käytä ilman myönnytyksiä
+1065 arkin kapasiteetti
+1067 osakohtainen toleranssi — lähtötietojen työkirjan sarakkeet PartTolPlusPct / PartTolMinusPct
+1068 ei arkkia
+1069 ei sovelluksen parametri
+1070 ei käytettäviä arvoja
+1071 osakohtainen toleranssi asetetaan lähtötietosarakkeissa PartTolPlusPct / PartTolMinusPct
+1072 päävaihtoehto
+1073 ei muutoksia
+1074 toleranssi: 
+1075 tarkka painosmäärä: 
+1076 uudet parit arkilla: 
+1077 erotetut parit: 
+1078 huonompi kuin nro
+1079 asettelua hintaan +
+1080  nettoarkkia (
+1081  arkkia asettelua kohden)
+1082 sama määrä asetteluja, −
+1083 sama määrä asetteluja, +
+1084  nettoarkkia — huonompi
+1085 asettelua hintaan −
+1086 yksi asettelu vähemmän
+1087 pienin N toleranssia käyttävää osaa ilman rikkomuksia
+1088 pienin riittävä N toleranssia käyttävää osaa
+1089 pienin ylitystoleranssi
+1090 pienin alitustoleranssi
+1091 Haku:
+1092 Sarakeopas
+1093 Esimerkkiopas
+1094 Luetut esimerkit
+1095 Ehdot
+1096 Lähtötietojen työkirjaa ei löytynyt: 
+1097 toleranssin rajoissa: 
+1098 toleranssin rajoissa, mutta yli 
+1101 asettelua, nettoarkkia 
+1102 asettelutyyppiä 
+1104 B-vaihe
+1105 tiedoksiantoviesti
+1106 ”Kyllä”
+1107 ”Ei”
+1108 ”Sallittu”
+1109 ”Kielletty”
+1110 ”Vain homogeeninen arkki”
+1111 ”Yksi elementti ilman kohokuviointia”
+1112 ”Mikä tahansa yhdistelmä”
+1113 ”Yhdessä osien kanssa, joissa ei ole painokuviointia”
+1114 ”Vain yksi elementti kaistalla”
+1115 ”Yksi elementti ja osat ilman foliota”
+1116 ”Eri folioelementit ilman tavallisia osia”
+1117 ”Eri folioelementit ja tavalliset osat”
+1118 ”Kevyt”
+1119 ”Keskitaso”
+1120 ”Raskas”
+1121 ”Manuaalinen”
+1124 Raportti: 
+1125 Itsetarkistus: VIRHE (
+1126 ) — katso ”Itsetarkistus”-taulukko
+1127 Itsetarkistus OK (
+1128 Tila: 
+1129  · itsetarkistus OK (
+1130 Valmis: 
+1131  asettelua, netto 
+1132  arkkia, tila: 
+1133 , itsetarkistus: 
+1134 Lähtötietojen malli epäonnistui: 
+1136 Ehto-opas: 
+1137 Ratkaisijan välimuisti tyhjennetty (tiedostoja: 
+1138  (ei käytössä: 
+1139  — suositus: ”
+1141 Tilan määrittämä: ”
+1143 ). Muuta valitsemalla ”Manuaalinen”.
+1144 oletus 
+1145 esimerkiksi 
+1147  s osaryhmää kohden + tarkennus 
+1148 Väli 
+1150  sekuntia. Oletus 
+1152  (ei lähtötietojen työkirjassa)
+1153 ”Varastoosat” = Ei
+1154 Koneen vakio (settings.json → machine): foliokaistojen (liitosten) enimmäismäärä = 
+1155 minimi todistettu: 
+1158 Päivitysjakoa ei voitu tarkistaa:\n\n
+1159 Asennusohjelmaa ei voitu käynnistää:\n\n
+1160 Asennusohjelman komponenttia ei löytynyt:\n
+1161 Fol.: 
+1166 UV: 
+1176 ehto-opas
+1177 muoto- ja käsittelyopas
+1178 Luotu 
+1179 esimerkkirivit
+1180 taulukko ”
+1181 jokainen rivi osoittaa
+1182 tuetun tavan syöttää
+1183 Tämä ei ole oikea tilaus
+1184 synteettinen
+1185 Tehtävä
+1186 Muunna tuotantotaulukot
+1187 Laskin lukee vain tämän taulukon
+1188 tyhjä solu tarkoittaa
+1189 Yksi osa riviä kohden
+1190 on oltava yksilöllinen työkirjassa
+1191 Painosmäärä
+1192 kokonaisluku kappaleita
+1193 kirjaa tämä muunnosraporttiin
+1194 jätä tyhjäksi
+1195 Tulosteen on oltava .xlsx-tiedosto, joka sisältää ARVOJA
+1196 virheitä ei saa olla
+1197 Jokainen sarake on katettu
+1198 esimerkkirivit: 
+1199 laskin ohittaa
+1200 Jokaisella rivillä on taso
+1201 käytä tätä muotoa
+1202 hyväksytty
+1203 laskin ilmoittaa
+1204 laskin antaa viestin
+1205 suljettu laskennan ulkopuolelle
+1206 Malli ei sisällä rivejä, jotka laskin hylkäisi
+1207 varoitukset: 
+1208 tiedoksiantoviestit: 
+1209 Katso viestit
+1210 näyttää, miten laskin luki kunkin rivin
+1211 Malli ei sisällä kaavoja
+1212 Folion värien sanakirja
+1213 Malli on riippumaton nykyisistä laskenta-asetuksista
+1214 oletusasetukset
+1215 Malli sisältää ERILAISIA esimerkkejä, ei oikeaa tilausta
+1216 tämä on odotettua
+1217 Työkirjan vaatimukset
+1218 väliaikaiset tiedostot
+1219 otsikkorivi
+1220 virhe
+1221 Sarakeotsikoiden on oltava yksilöllisiä
+1222 Sarakkeet voivat olla missä tahansa järjestyksessä
+1223 Pakolliset sarakkeet
+1224 Valinnainen
+1225 Täysin tyhjät rivit ohitetaan
+1226 Laskin ei muuta lähtötietojen työkirjaa
+1227 Tietojen syöttösäännöt
+1228 Tyhjä tarkoittaa
+1229 ylimääräiset ja sitovat välilyönnit supistetaan
+1230 Kirjainkoko ja kyrilliset/latinalaiset samannäköiset kirjaimet
+1231 eivät tee nimistä
+1232 erilaisia
+1233 Etupuoli / takapuoli
+1234 ennen ensimmäistä ”+”-merkkiä on etupuoli
+1235 kaikki sen jälkeen on takapuoli
+1236 Toleranssiarvot ovat AINA prosentteja
+1237 Sarakkeittain
+1238 Tyhjä nimi
+1239 varoitus
+1240 Foliolaattaraja
+1241 EI hyväksy
+1242 Hyväksytty varoituksella
+1243 Monitulkintaiset syötteet
+1244 laskin lukee
+1245 Laskimen viestit
+1246 Työnkulku
+1247 Tallenna .xlsx-työkirja, joka sisältää arvoja
+1248 Rivit: 
+1249 Osa:
+1250 Värit:
+1251 Folio:
+1252 Lakat:
+1258 {0} — päinvastainen
+1259 {0} (= oletus)
+1260 {0}: Kyllä
+1261 {0}: Ei
+1262 VIRHE: {0}
+1263 VIRHE {0}
+1264 Yhteinen N: ryhmä {0} — ”tarkka painosmäärä” -vaihtoehto
+1265 Vaihtoehtoiset asettelut: ryhmä {0}
+1266 Mikä estää parantamisen: ryhmä {0}
+1267 Asettelujen kustannus: ryhmä {0}, {1}
+1268 {0} asettelu
+1269 {0} asettelua
+1270 Tarkennus: vaihe {0} (asettelut {1})
+1271 Vaihtoehdot: {0}/{1} (prosessit: {2})
+1272 Vaihtoehdot: {0}/{1}
+1273 Parit ja haku: {0}/{1} (prosessit: {2})
+1274 Parit ja haku: {0}/{1}
+1276 Tulos: {0}
+1277 Menetelmä: {0}
+1278 Vertailu: {0}
+1279 Virhe: {0}
+1280 Raportti: {0}
+1281 Käyttäjä peruutti. Keskeneräiset tiedostot poistettu: {0}
+1282 Tila: {0} · itsetarkistus OK ({1}/{2}) · asettelut: {3} (alaraja {4}) · nettoarkit: {5} · {6} s
+1283 Itsetarkistus: VIRHE ({0}) — katso ”Itsetarkistus”-taulukko
+1284 Tulos ei läpäissyt itsetarkistusta: {0}
+1285 Asettelut: {0} (alaraja {1}; minimi todistettu: {2}) · nettoarkit: {3} · rikkomukset: {4}
+1286   {0}. nro {1} {2} — {3} asettelua, {4} nettoarkkia
+1287 Aika: {0} · CP-SAT-kutsut: {1}, aikaraja saavutettiin: {2}
+1288 {0} — {1} s ({2} %)
+1289 Varoitus: {0} ratkaisijakutsua pysäytti todellinen aika eikä deterministinen raja — tämä osa tuloksesta voi poiketa toisella tietokoneella (”Vaiheiden kestot” -taulukko). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC-varavaihtoehto (vain ilman CP-SAT:ia): kasvata neuvojan aikarajaa.
+1290 Lähtötietojen työkirjan tarkistus: {0}
+1291 Vaihtoehto nro {0} ”{1}” otettu käyttöön: {2}
+1292 Tiedosto: {0}. Valitse rivi ja napsauta ”Käytä valittua”.
+1293 Asettelulaskin • Print Plan Solver {0}
+1294 Ratkaisijan välimuisti tyhjennetty (tiedostoja: {0}).
+1295 valittu: {0} (ei käytössä: ”Varastoosat” = Ei)
+1296 valittu: {0}
+1297 Lähtötietojen malli: virhe — {0}
+1298 Parametrit sisältävät virheen: {0}
+1299 Tiedostoa ei löytynyt: {0}
+1300 Asetustiedosto: {0}
+1301 settings.json on vioittunut ({0}) — oletusasetukset otettiin käyttöön. Tiedostoa ei muutettu.
+1302 user_settings.json on vioittunut ({0}) — oletusasetukset otettiin käyttöön.
+1303 Omat asetukseni (user_settings.json) sisältävät virheen: {0} — oletusarvot otettiin käyttöön.
+1304 {0}–{1}, oletus {2}
+1305 {0}–{1} sekuntia. Oletus {2} s.
+1306 Tilan ”{0}” määrittämä ({1}). Muuta valitsemalla tila ”Manuaalinen”.
+1307 Suoritinytimet: {0} — suositus: ”{1}”. {2}
+1308 enintään ~{0} {1} osaryhmää kohden + tarkennus {2}; vaihtoehdot — enintään ~{3} ryhmää kohden kussakin skenaariossa
+1309 Koneen vakio (vain settings.json → machine): foliokaistojen (liitosten) enimmäismäärä = {0}.
+1310 ”{0}”: ”{1}” ei ole mahdollista nykyisillä asetuksilla — valittiin ”{2}”.
+1311 Himmennetty ”{0}”: {1}.
+1312 Ei käytössä ”{0}”: {1}.
+1313 Print Plan Solver {0}. Täydellinen muutosloki on tiedostossa CHANGELOG.md.
+1314 versio {0}
+1315 Lähtötietojen malli: {0}
+1316 Ehto-opas: {0}
+1317 Esimerkkirivit: {0}; mallin laskinviestit: virheitä {1}, varoituksia {2} (tarkoituksellisia — katso ”Riviopas”-taulukko).
+1318 Kansio: {0}
+1320 {0} (ei lähtötietojen työkirjassa)
+1321 Ei täytetty: {0}
+1322 Tarkka malli (OR-Tools CP-SAT) ryhmittäin (heuristiikka: {0} → {1} asettelua)
+1323 Tarkka malli ({0}) ryhmittäin (heuristiikka: {1} → {2} asettelua)
+1324 {0} → heuristiikka (vain vararatkaisu)
+1325 PuLP/HiGHS: highspy:n lataus epäonnistui: {0}
+1326 Asettelut ennen/jälkeen: {0} → {1}; toleranssin ulkopuolella: {2}; yli N toleranssilla: {3}; nettoarkit: {4}
+1327 OK ({0}/{1})
+1328 VL kierros 1: {0}; VL kierros 2: {1}; UV: {2}
+1329 etupuoli — {0}
+1330 takapuoli — {0}
+1332 OR-Tools CP-SAT: {0} osaa enemmän toleranssilla kuin sallittu — kasvata ”{1}” tai salli sekoitukset
+1333 yhteinen N jaettu ryhmien kesken (ei riitä kaikille): ryhmä — {0}
+1334 alaraja saavutettu ({0})
+1335 Saadaksesi {0} arvon {1} sijaan: vaihtoehto A — vain ylitys: {2}
+1336 Vaihtoehto B — vain alitus: {0}. Osakohtainen toleranssi — sarakkeet PartTolPlusPct / PartTolMinusPct tai tila ”asettelujen vähimmäismäärä”.
+1337 Vaihtoehto B — vain alitus: {0}
+1338 mahdotonta jopa myönnytyksillä, jotka ovat enintään {0} % painosmäärästä (todistettu)
+1339 mahdotonta jopa myönnytyksillä, jotka ovat enintään {0} % painosmäärästä (ei selvitetty aikarajan puitteissa)
+1340 ”{0}” = Sallittu: +{1} paria ryhmässä, +{2} paria muiden ryhmien kanssa (katso ”Laskentavaihtoehdot” ja ”Ryhmien esto”)
+1341 Alle {0} on mahdotonta: näin monta ryhmän osaa on pareittain yhteensopimattomia (värit, lakat, folio, kohokuviointi).
+1342 takapuoli: {0}
+1343 {0} väriä yhteensä > {1}
+1345 Kytkimen poistama: {0}
+1346 ryhmä {0}: {1}
+1347 samalla asettelumäärällä, ilman rikkomuksia ja enintään +{0} %:lla arkeista — ei löytynyt neuvojan aikarajan puitteissa; ryhmiä, joissa on toleranssirikkomuksia tai osittainen arkki, ei huomioida
+1348 kyllä: −{0} asettelu
+1349 {0} asettelua, nettoarkit {1}
+1350 Toleranssin rajoissa, mutta yli {0} osan: painettu {1}, sallittu {2}
+1351 Toleranssin rajoissa, mutta yli {0} osan
+1352 Painosmäärä on toleranssin rajoissa, mutta useampi osa kuin sallittu poikkeaa tilatusta painosmäärästä ({0}) — kasvata N:ää tai salli sekoitukset
+1353 Folio on annettu vanhassa ”Foil”-muodossa (väri ja elementti yhdessä nimessä; rivit: {0})
+1354 Koneen asetusnormeja ei ole {0} värille — käytettiin {1} värin ryhmää
+1355 {0}: painettu {1}, sallittu {2}
+1356 Osat: {0}, painosmäärä: {1} kpl, yhteensopivat ryhmät: {2}, asetteluja vähintään: {3}
+1357 Virheet: {0}, varoitukset: {1}. Työkirja voidaan laskea.
+1358 Virheet: {0}, varoitukset: {1}. Korjaa lähtötietojen työkirjan virheet ennen laskentaa.
+1359 ”Kuumafoliopainatuksen elementit” = ”{0}”: sisältää muistiinpanon / päivämäärän ”{1}”
+1360 ”Foliolaattojen paikat” = {0} → 0 alaspäin pyöristyksen jälkeen — ei rajaa
+1361 ”Foliolaattojen paikat” = {0}, mutta foliota ei ole määritetty — luku ohitetaan eikä se rajoita sijoittelua
+1362 ”Folion väri” = ”{0}”: väriä ei tunnistettu
+1363 ”Folion väri” = ”{0}”: muistuttaa väriä ”{1}”, mutta sisältää ylimääräisiä sanoja ”{2}” — hyväksytty erillisenä materiaalina (foliorulla) ”{3}”
+1364 ”Folion väri” = ”{0}”: muistuttaa väriä ”{1}”, mutta sisältää ylimääräisiä sanoja ”{2}”
+1365 Useampi kuin yksi ”+” väreissä / lakoissa (rivit: {0})
+1366 Kuumafoliopainatuksen elementit: identtiset nimet eri kirjoitusasuilla yhdistetty: {0}
+1367 Folion väri (kuten tiedostossa): identtiset nimet eri kirjoitusasuilla yhdistetty: {0}
+1368 Kohokuviointi: identtiset nimet eri kirjoitusasuilla yhdistetty: {0}
+1369 Identtiset värit eri kirjoitusasuilla yhdistetty: {0}
+1370 {0}: identtiset nimet eri kirjoitusasuilla yhdistetty: {1}
+1371 Jätä sarakkeeseen vain väri; kuvio / laatta kuuluu kohtaan ”Kuumafoliopainatuksen elementit”. Muuten kyseessä on erillinen materiaali ”{0}”
+1372 {0}: ”{1}” ei näytä lakan nimeltä
+1373 Pilkuilla erotetut värit — luettu erillisinä väreinä (rivit: {0})
+1374 Folio ”{0}”: materiaalia ei tunnistettu — hyväksytty erillisenä materiaalina ”{1}”
+1375 Folio ”{0}”: nimi sisältää muistiinpanon / päivämäärän ”{1}”
+1376 Lähtötietojen työkirjaa ei löytynyt: {0}
+1377 asettelut {0}, nettoarkit {1}, ylitys {2} kpl
+1378 huonompi kuin nro {0}
+1379 toleranssi: {0}
+1380 tarkka painosmäärä: {0}
+1381 uudet parit arkilla: {0}
+1382 erotetut parit: {0}
+1383 −{0} asettelua hintaan +{1} nettoarkkia ({2} arkkia asettelua kohden)
+1384 +{0} asettelua hintaan −{1} nettoarkkia
+1385 sama määrä asetteluja, −{0} nettoarkkia
+1386 sama määrä asetteluja, +{0} nettoarkkia — huonompi
+1387 ★ kannattavin asettelujen vähennys: {0}
+1388 Kohokuviointi arkilla: {0}
+1389 Folioelementit yhdellä kaistalla: {0}
+1390 Painokuviointi arkilla: {0}
+1391 Ylitystoleranssi {0} %
+1392 Alitustoleranssi {0} %
+1393 Arkkien vähimmäismäärä asettelua kohden {0}
+1394 Toleranssi {0} osalle
+1395 Osa enintään {0} asettelussa
+1396 CMYK- ja Pantone-sekoitus sallittu + ylitystoleranssi {0} %
+1397 CMYK- ja Pantone-sekoitus sallittu + toleranssi {0} osalle
+1398 Pari: {0} + {1}
+1399 Haku: pienin ylitystoleranssi {0}
+1400 Haku: pienin alitustoleranssi {0}
+1401 {0} = {1} (nyt {2})
+1402 tarkistetut arvot: {0}
+1403 tila: ei selvitetty — ei löytynyt {0} kuluessa lyhyellä aikarajalla
+1404 Neuvo ryhmälle {0}, vaihtoehto {1}: {2}
+1405 nro {0} yli {1} %
+1406 nro {0} alle {1} %
+1407 Eivät ole ohjelman asetuksia: {0}
+1408 osittainen: {0}
+1409 minimi {0}
+1410 lähtötieto {0}, yhteenveto {1}
+1411 Jokainen osa toleranssin rajoissa (+{0} % / −{1} %, osakohtaiset toleranssit)
+1412 Jokainen osa toleranssin rajoissa (+{0} % / −{1} %)
+1413 Värit kummallakin puolella ≤ {0} ja ”Värien määrä” = suurempi puoli
+1414 Kaavio: yksi foliomateriaali kaistaa kohden{0}; foliokaistaraja
+1415 tila {0}
+1416 ryhmät {0} / {1}
+1417 {0} kaksoiskappaletta
+1418 Osat, joiden painosmäärä ≠ tilattu ≤ N ({0}); ”Toleranssin rajoissa” kohdassa ”Osien yhteenveto” = riippumaton laskenta
+1419 toleranssilla: {0}, sallittu: {1}, ”Toleranssin rajoissa”: {2}
+1420 sivut {0}, asettelut {1}
+1421 tarkistetut neuvot: {0}
+1422 ruudukko {0} sar., selite alkaa sarakkeesta {1}
+1423 ”Säännöt”: arkin geometria = ajon parametrit ({0} × {1} = {2})
+1424 Jokainen osa enintään ”Asettelutyyppien enimmäismäärä osaa kohti” ({0}) asettelussa; ”Osien yhteenveto” -sarakkeet = riippumaton laskenta
+1425 enimmäismäärä: {0}
+1426 lyhyet elementit: {0}
+1427 Ryhmä {0} ({1} osaa)
+1428 Ryhmä {0} ({1} osaa) — ”tarkka painosmäärä” (yhteinen N)
+1429 asettelut: {0}
+1430 hyväksytyt vaiheet: {0}
+1431 ryhmä {0}: mahdottomuuden ydin, laskelmat {1}, ytimessä {2}
+1432 ryhmä {0}: {1}
+1433 prosessit: {0}
+1434 uudelleen lasketut skenaariot: {0}
+1435 parametreiltaan identtiset (tulos otettu ensimmäisestä): {0}
+1436 työprosessien kokonaisaika {0} s

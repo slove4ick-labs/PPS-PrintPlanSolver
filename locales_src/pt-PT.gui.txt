@@ -1,0 +1,17 @@
+274 Atualizar a lista a partir do livro de entrada
+301 Selecione exatamente dois ficheiros (Ctrl + clique).
+302 Verifique os dados de entrada. Os detalhes estão nos registos e no relatório.\n\n
+304 Não foi possível guardar o user_settings.json
+306 Selecionar um ficheiro
+307 Livro de resultados
+312 Minhas definições
+314 Verificação do livro de entrada
+316 Definições padrão restauradas.
+331 Introduza um número
+334  (inativo: “Peças em stock” = Não)
+817 introduza os segundos como números
+826 Não foi possível gravar o registo de atualização
+828 \nNão envie para impressão — consulte a folha de cálculo “Autoverificação”.
+829 \nSuas definições guardadas serão substituídas pelas padrão.
+833   (para outro utilizador: coloque ao lado do programa — tem prioridade sobre o settings.json)
+834 Quantas outras imposições com o mesmo número de tipos mostrar (folha de cálculo “Imposições alternativas”); 0 = não procurar.

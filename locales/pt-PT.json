@@ -1,0 +1,491 @@
+{
+  "locale": "pt-PT",
+  "name": "Português (Portugal)",
+  "catalog_role": "reference",
+  "fallback": "pt-BR",
+  "sheets": {
+    "check": "Verificação"
+  },
+  "common_text": {
+    "Перевірка": "Verificação",
+    "Вхідний файл": "Livro de entrada",
+    "Файл налаштуваннь": "Ficheiro de definições",
+    "Самоперевірка результату": "Autoverificação do resultado",
+    "Скасовано користувачем.": "Cancelado pelo utilizador.",
+    "ні": "no",
+    "введіть числа секунд": "introduza os segundos como números",
+    "Не вдалося записати журнал автооновлення": "Não foi possível gravar o registo de atualização",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Quantas outras imposições com o mesmo número de tipos mostrar (folha de cálculo “Imposições alternativas”); 0 = não procurar.",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Imposições alternativas” (verificação completa v3.3.0): cada imposição completa; tintas, vernizes, CMYK/Pantone, relevo, baixo-relevo, compatibilidade, clichês, faixas de hot stamping; limite de imposições por peça; todas as peças do grupo cobertas; tolerância e N partilhado; folhas com afinação no máximo +% do resultado principal",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Clichês a comprar” = máximo de posições numa imposição − clichês de entrada; sem compra — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Posições de clichê de hot stamping”: as posições da peça numa imposição não a ultrapassam",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Tipos de folha”: Code e New Item number — as mesmas peças, ordem e posições de “Peças na folha”; cada um numa nova linha",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informação: 0 ou em branco = o número de posições da peça numa folha não é limitado",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informação; introduza uma quantidade se a peça for necessária",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Sem normas de afinação",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Variantes: as “definições predefinidas” são calculadas com o mesmo método do resultado principal",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Livro de entrada inalterada (SHA-256 antes = depois)",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Uma peça posicionada numa folha não tem mensagem “não pode ser posicionada”; um elemento de hot stamping cujos clichês não preenchem uma faixa só é posicionado com compra de clichês ou folha parcial (a faixa contém apenas ele e posições vazias)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Peças em stock: somente as peças selecionadas não têm limite de excesso; o excedente não conta para N; status “Stock”",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Antes do primeiro “+” fica a frente, e tudo o que vem depois é o verso. Verifique a folha de cálculo “Peças”",
+    "Елементи фольги в одному потоці": "Elementos de hot stamping numa faixa",
+    "З нормами приладки": "Com normas de afinação",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Para aplicar as definições de uma variante, use “Aplicar variante…”.",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Não há colunas nem linhas “Afinação” / “Folhas a emitir” no resultado; não há colunas ocultas",
+    "Колір фольги (як у файлі)": "Cor da lâmina (como no ficheiro)",
+    "Макс. позицій на аркуші (фольга)": "Máx. de posições numa folha (hot stamping)",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Hot stamping e peças sem hot stamping numa folha",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Melhores variantes sem violações (folha de cálculo “Variantes de cálculo”):",
+    "Немає файла норм": "Sem ficheiro de normas",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Estimativa com as definições atuais; o mínimo exato será conhecido após o cálculo",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Verifique o número de tintas na folha de cálculo “Peças”; o separador padrão é “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Entregue os dois ficheiros à IA: o modelo mostra o formato e o guia as condições.",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Regra: hot stamping e peças sem hot stamping numa folha",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Definições padrão (mesmo método, limite de tempo curto)",
+    "Створено два файли:": "Dois ficheiros foram criados:",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Esquemas: Code, New Item number e “Hot stamping (cor)” na legenda = livro de entrada",
+    "Усі листи результату присутні": "Todas as folhas de cálculo do resultado estão presentes",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "O ficheiro .variants.json (botão “Aplicar variante”) = a folha de cálculo “Variantes de cálculo”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "O ficheiro .variants.json = a folha de cálculo “Variantes de cálculo”",
+    "Цей варіант не можна застосувати як параметри програми": "Esta variante não pode ser aplicada como definições do programa",
+    "збігається з поточними параметрами": "igual às definições atuais",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "um resultado idêntico só é garantido com a mesma livro de entrada, o mesmo ficheiro de definições e as mesmas versões dos solucionadores, e com “Cache do solucionador” = Não (ou cache limpo) nos dois computadores",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "tolerância específica da peça — colunas PartTolPlusPct / PartTolMinusPct do livro de entrada",
+    "немає листа": "sem folha de cálculo",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (para outro utilizador: coloque ao lado do programa — tem prioridade sobre o settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nSuas definições guardadas serão substituídas pelas padrão.",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nNão envie para impressão — consulte a folha de cálculo “Autoverificação”."
+  },
+  "glossary": {
+    "makeready": "Afinação",
+    "stock_parts": "Peças em stock"
+  },
+  "rules": {
+    "rule.stock": "Peças em stock",
+    "rule.makeready": "Normas de afinação",
+    "rule.app_settings_only": "Parâmetros definidos apenas na aplicação"
+  },
+  "pdf": {
+    "no_foil": "sem hot stamping"
+  },
+  "excel_text": {
+    "без фольги": "sem hot stamping",
+    "Деталі на склад (перелік)": "Peças em stock (lista)",
+    "Деталей з надлишком на склад": "Peças com excedente enviado ao stock",
+    "Надлишок на склад, шт": "Excedente para o stock, un.",
+    "Контрольна сума вхідного файла (SHA-256)": "Soma de verificação do livro de entrada (SHA-256)",
+    "Макс. позицій на одному типі": "Máximo de posições numa imposição",
+    "Без ліміту допуску вгору (на склад)": "Sem limite de tolerância para mais (stock)",
+    "Лист «Що заважає»": "Folha de cálculo “Bloqueios”",
+    "На склад": "Stock",
+    "Немає норм приладки для ": "Não há normas de afinação para ",
+    " · на склад: угору без обмеження": " · stock: excesso sem limite"
+  },
+  "ui_text": {
+    "Перевірити оновлення": "Procurar atualizações",
+    "Перевірка оновлень": "Procurar atualizações",
+    "Вхідний Excel": "Livro de entrada",
+    "Вхідний файл": "Livro de entrada",
+    "Файл норм приладки": "Ficheiro de normas de afinação",
+    "Вибрати": "Procurar",
+    "Перевірити вхідний файл": "Verificar o livro de entrada",
+    "Шаблон вхідного файлу…": "Modelo do ficheiro de entrada…",
+    "Відкрити output": "Abrir pasta de resultados",
+    "Відкрити logs": "Abrir registos",
+    "Файл налаштувань": "Ficheiro de definições",
+    "Журнал": "Registo",
+    "Тираж, допуск, приладка": "Quantidade, tolerância, afinação",
+    "Зберігати мої налаштування": "Memorizar as minhas definições",
+    "Відновити налаштування за замовчуванням": "Repor as definições predefinidas",
+    "Очистити кеш розв’язків": "Limpar a cache do solucionador",
+    "Враховувати норми приладки": "Utilizar normas de afinação",
+    "Деталі на склад: без ліміту допуску вгору": "Peças em stock: sem limite de tolerância para mais",
+    "Деталі на склад (перелік)": "Peças em stock (lista)",
+    "Скасовано користувачем.": "Cancelado pelo utilizador.",
+    "Калькулятор розкладки\nверсія 3.8.0": "Calculadora de planeamento de impressão\\\nVersão 3.8.0",
+    "Оновити перелік з вхідного файла": "Atualizar a lista a partir do livro de entrada",
+    "Введіть числа секунд": "Introduza os valores de tempo em segundos",
+    "с": "s",
+    "Виберіть рівно два файли (Ctrl + клік).": "Selecione exatamente dois ficheiros (Ctrl + clique).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Verifique os dados de entrada. Os detalhes estão nos registos e no relatório.\n\n",
+    "Не вдалося записати user_settings.json": "Não foi possível guardar o user_settings.json",
+    "Файл не знайдено: ": "Ficheiro não encontrado: ",
+    "Вибір файла": "Selecionar um ficheiro",
+    "Файл результату": "Livro de resultados",
+    "Мої налаштування": "Minhas definições",
+    "Зберегти settings.json": "Guardar settings.json",
+    "Перевірка вхідного файла": "Verificação do livro de entrada",
+    "Відновлено налаштування за замовчуванням.": "Definições padrão restauradas.",
+    "Застосуйте параметри варіанта": "Aplicar as definições da alternativa",
+    "Файл: ": "Ficheiro: ",
+    "Створено два файли:\n": "Dois ficheiros foram criados:\\\n",
+    "Введіть число": "Introduza um número",
+    "неможливе за поточних параметрів — ": "não é possível com as definições atuais — ",
+    " (не діє: «Деталі на склад» = Ні)": " (inativo: “Peças em stock” = Não)",
+    " — ": " — ",
+    " %)": " %)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Não envie para impressão — consulte a folha de cálculo “Autoverificação”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Transferir e instalar a atualização agora? A aplicação será reiniciada; as definições, os modelos, os dados de entrada e saída e os registos serão mantidos.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Não foi possível determinar o ficheiro EXE da aplicação para reiniciar.",
+    "Потрібно повторно розпакувати повний пакет програми.": "É preciso extrair novamente o pacote completo da aplicação.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Voltar para 100% (Ctrl + 0). Use Ctrl + roda do rato para ajustar o zoom.\nA escala e o tema são guardados quando “Memorizar as minhas definições” está ativado.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Interrompe o cálculo em qualquer etapa. Os ficheiros gravados parcialmente nesta execução são removidos.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Selecione uma linha da folha de cálculo “Variantes de cálculo” para copiar suas definições para o separador Parâmetros.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Selecione dois ficheiros PrintPlan_*.xlsx para comparar os tipos de imposição, as quantidades e o posicionamento das peças.",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Verniz aquoso, 2ª passada. Proibido (predefinido): todas as peças de uma folha devem usar o mesmo verniz na 2ª passada ou nenhuma. Permitido: apenas algumas peças podem exigir a 2ª passada, mas dois vernizes diferentes na 2ª passada continuam incompatíveis.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Em Colors, nas duas colunas de verniz aquoso e em Lacquer_UF, o texto depois de “+” descreve o verso. Permitido por predefinição: as peças impressas no verso podem dividir a folha com peças impressas só na frente.",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Materiais de lâmina diferentes (prata + ouro) numa mesma folha",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Elementos de hot stamping (clichês) numa mesma faixa (coluna)",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Computador de escritório típico (4–8 núcleos): definições equilibradas. Predefinido.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Peças em stock (marque as peças do livro de entrada):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Selecione as peças em stock que podem ser impressas acima da quantidade pedida sem limite de tolerância para mais (o excedente vai para o stock). Aplica-se quando “Peças em stock” = Sim.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "No livro de entrada, “+” em Colors / verniz aquoso 1ª passada / verniz aquoso 2ª passada / Lacquer_UF separa a frente (antes de “+”) do verso (depois de “+”).\nOs limites de tintas, CMYK/Pantone, cada passada de verniz aquoso e o verniz UV são verificados separadamente para cada face.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Sim (predefinido): a mesma entrada e as mesmas definições produzem o mesmo resultado em qualquer computador, com um número fixo de threads do CP-SAT e limites de tempo determinísticos. Não: mais rápido em computadores com vários núcleos, mas os resultados podem variar um pouco entre execuções.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Predefinido: Não (v3.6.3). Os resultados dependem apenas do livro de entrada e das definições. Sim: as melhores imposições são guardadas na pasta cache ao lado da aplicação e usadas como ponto de partida no próximo cálculo do mesmo pedido (mesmo após alterar as definições, se a imposição continuar válida).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Sim: todas as imposições encontradas pela heurística, pelo modelo exato, pelo cache e pelos cálculos de peças isoladas e de pares são reunidas num conjunto; um modelo separado escolhe a melhor combinação de tipos de imposição e quantidades.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Sim: adiciona uma folha de cálculo “Bloqueios” que mostra qual peça ou regra impede a remoção de um tipo de imposição.",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Introduza sempre percentagens: 15 ou 15% significa 15%; 0,5 significa 0,5%. Até 999.999.999% (na prática, sem limite).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Introduza sempre uma percentagem. 0 proíbe o déficit; 100 ou mais permite imprimir até 1 exemplar (uma peça não pode ter quantidade zero).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "A tolerância se aplica a no máximo N peças (o programa escolhe quais); todas as demais peças são impressas exatamente na quantidade pedida.\nConsulte as folhas de cálculo “Reserva de tipos”, “Bloqueio de grupos” e “Custo dos tipos” para ver sugestões.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Distribui as peças nas folhas. O livro de entrada não é alterada — o resultado é guardado num ficheiro separado.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Sim: as peças em stock selecionadas podem ser impressas acima da quantidade pedida sem limite de tolerância para mais; o excedente vai para o stock e não conta em N.\nNão (predefinido): a tolerância normal se aplica às demais peças.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Não (predefinido): a coluna “Posições de clichê de hot stamping” limita o número de posições que uma peça pode ocupar numa folha ao número de clichês.\nSim remove esse limite e permite comprar clichês adicionais; o número a comprar aparece na coluna “Compra de clichês de hot stamping” da folha de cálculo “Resumo das peças”.\nEssa coluna se aplica apenas a peças com hot stamping (coluna “Cor da lâmina” ou a antiga coluna Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Uma alternativa pode usar até essa percentagem a mais de folhas (incluindo a afinação) em relação ao resultado principal.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "No livro de entrada, “+” em Colors, nas colunas de verniz aquoso de 1ª e 2ª passada e em Lacquer_UF separa a frente (antes de “+”) do verso (depois de “+”).\nCada passada de verniz aquoso, o limite de tintas, CMYK/Pantone e o verniz UV são verificados separadamente para cada face.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Ativado: suas definições, limites de tempo, escala e tema são guardados em user_settings.json e, da próxima vez, têm prioridade sobre os padrões (settings.json).\nDesativado: a aplicação sempre inicia com as definições predefinidas.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Restaura todos os campos aos valores predefinidos (settings.json). Exige confirmação.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Exclui as imposições guardadas da pasta cache. O próximo cálculo começará do zero.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Cria na pasta selecionada um modelo de livro de entrada com exemplos de valores válidos em cada coluna e um guia de condições (.md). Esses ficheiros podem ser entregues a uma IA para converter as folhas de cálculo dos gestores para o formato da calculadora.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Abre a pasta da aplicação e seleciona o ficheiro de definições (user_settings.json ou settings.json) para que possa partilhá-lo com outro utilizador e comparar resultados.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "A coluna “Cor da lâmina” (ou a antiga coluna Foil). Nível da FOLHA: Permitido deixa peças com e sem hot stamping dividirem a folha; Proibido exige que a folha tenha apenas peças com hot stamping ou apenas peças sem hot stamping.\nSe peças sem hot stamping podem dividir uma faixa é controlado por “Elementos de hot stamping numa faixa”.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Uma faixa é uma coluna ao longo do lado mais longo da folha. Lâminas de cores diferentes nunca podem dividir uma faixa.\n“Um elemento de hot stamping por faixa” permite apenas o mesmo elemento.\n“Um elemento de hot stamping e peças sem hot stamping” permite um elemento e peças sem hot stamping.\n“Elementos de hot stamping diferentes; sem peças sem hot stamping” permite elementos diferentes, mas não peças sem hot stamping.\n“Elementos de hot stamping diferentes e peças sem hot stamping” (predefinido) permite tudo junto.\nSe não houver clichês suficientes para preencher uma faixa (primeiro e terceiro modos), compre mais clichês ou permita uma folha parcial.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "A coluna Embossing. Homogêneo: todas as peças usam o mesmo clichê ou nenhuma usa. Um elemento e sem relevo: um clichê pode ser combinado com peças sem relevo. Qualquer mistura (predefinido): clichês diferentes e peças sem relevo podem dividir a folha.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "A coluna Debossing. Homogêneo (predefinido): todas as peças têm o mesmo valor de Debossing ou nenhuma tem. O modo misto permite um valor de Debossing junto com peças sem Debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Normas de afinação do ficheiro de normas: percentagem da quantidade da imposição, de acordo com a faixa de quantidade e o número de cores.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "A tolerância para mais/para menos se aplica a no máximo esse número de peças do pedido. Todas as demais peças são impressas exatamente na quantidade pedida. A aplicação escolhe quais peças recebem a tolerância.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Número máximo de tipos de imposição diferentes (T1, T2, …) em que a mesma peça pode aparecer. 1 significa que cada peça aparece num único tipo de imposição; 0 significa sem limite; o valor predefinido é 2. Essa restrição se aplica à heurística, ao modelo exato, às variantes e à autoverificação (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Somente para uma folha RESIDUAL: use quando uma peça não consegue preencher uma folha sozinha (por exemplo, porque tem apenas dois clichês de hot stamping) e uma folha completa exigiria um tipo de imposição extra ou violaria a tolerância.\nSim permite um tipo de imposição parcial por grupo de peças compatíveis; as posições vazias são minimizadas (mostradas como “○ posição vazia” no esquema).\nNão (predefinido): as peças compatíveis preenchem as posições restantes de acordo com as regras de tolerância (N peças com tolerância e “Peças em stock”).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Interromper o cálculo? O resultado desta execução não será guardado.",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Escolha onde guardar o modelo de entrada e o guia de condições",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Peças em stock” está como Sim, mas nenhuma peça foi selecionada (consulte o separador “Quantidade, tolerância, afinação”).",
+    "Мої налаштування збережено (user_settings.json).": "Minhas definições foram guardadas (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "“Memorizar as minhas definições” está desativado; da próxima vez serão usadas as definições predefinidas.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Restaurar todos os parâmetros, limites de tempo e a estrutura de dados aos valores predefinidos?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Selecione uma livro do Excel existente (não um ficheiro temporário ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "As definições foram aplicadas no separador Parâmetros.\nExecute “Gerar plano de impressão” para obter um resultado completo com essas definições.",
+    "Правила для вибраного файла і поточних параметрів": "Regras do livro selecionada e das definições atuais",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "O cálculo ainda está em execução. Cancelá-lo e sair da aplicação?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "As definições atuais diferem das predefinidas (settings.json).\n\nGuardá-las em user_settings.json e mostrar esse ficheiro? “Memorizar as minhas definições” será ativado.\nNão — mostrar o settings.json predefinido (ele NÃO corresponde às definições atuais).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nEntregue os dois ficheiros à IA: o modelo mostra o formato e o guia explica as regras.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "O settings.json não foi encontrado; as definições predefinidas foram aplicadas. Guarde-as com o botão “Guardar settings.json”.",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: o nome da folha de cálculo de peças (sheets → parts) não pode estar vazio",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "unidades de tempo determinísticas (≈ segundos num computador de 8 núcleos; mais num mais lento)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Melhores alternativas sem violações (consulte a folha de cálculo “Variantes de cálculo”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Para aplicar as definições de uma alternativa, use “Aplicar alternativa…”.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " chamadas ao solucionador pararam no limite de tempo real e não no determinístico; esta parte do resultado pode diferir noutro computador (consulte a folha de cálculo “Tempo por etapa”). Para o CP-SAT, defina settings.json → solver → det_wall_cap_sec = 0; para o solucionador reserva PuLP/HiGHS/CBC (sem CP-SAT), aumente o limite de tempo do consultor.",
+    "ні": "no",
+    "введіть числа секунд": "introduza os segundos como números",
+    "Не вдалося записати журнал автооновлення": "Não foi possível gravar o registo de atualização",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nNão envie para impressão — consulte a folha de cálculo “Autoverificação”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nSuas definições guardadas serão substituídas pelas padrão.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (para outro utilizador: coloque ao lado do programa — tem prioridade sobre o settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Quantas outras imposições com o mesmo número de tipos mostrar (folha de cálculo “Imposições alternativas”); 0 = não procurar."
+  },
+  "gui_text_fragments": {
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Computador de escritório típico (4–8 núcleos): definições equilibradas. Predefinido.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Melhores alternativas sem violações (consulte a folha de cálculo “Variantes de cálculo”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Para aplicar as definições de uma alternativa, use “Aplicar alternativa…”.",
+    "ні": "no",
+    "». ": "”. ",
+    "» (": "” (",
+    "або ": "or ",
+    " до ": " to ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (não está no livro de entrada)",
+    "«Деталі на склад» = Ні": "“Peças em stock” = Não",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Não foi possível verificar o partilhamento de atualizações:\\\n\\\n\n"
+  },
+  "rule_descriptions": {
+    "rule.sides": "Em Colors, nas duas colunas de verniz aquoso e em Lacquer_UF, o texto antes de “+” descreve a frente e o texto depois descreve o verso. As duas colunas de verniz aquoso especificam a 1ª e a 2ª passada de forma independente. A lâmina não é dividida por face. Os limites de tintas, a compatibilidade CMYK/Pantone e as regras de verniz são verificados separadamente para cada face; as regras do verso se aplicam apenas a peças com impressão no verso. A afinação usa o número de tintas da face maior. Os resultados e esquemas mostram as duas passadas de verniz aquoso, o verniz UV e as tintas por face. A chave que controla se peças impressas no verso podem ser misturadas com peças impressas só na frente vem ativada por predefinição.",
+    "rule.vd_lacquer": "O verniz aquoso é informado em colunas separadas de 1ª e 2ª passada; “+” separa a frente e o verso de forma independente em cada coluna. Em cada face, as peças devem usar o mesmo verniz na 1ª passada (ou todas omiti-lo). Vernizes com nomes diferentes na coluna de 2ª passada nunca podem dividir uma folha. Por predefinição, peças que exigem a 2ª passada não podem ser misturadas com as que não exigem; ativar a chave permite essa mistura de presença/ausência quando o verniz nomeado da 2ª passada é igual nos demais aspectos. Os nomes são normalizados quanto a maiúsculas e minúsculas, espaços extras e letras cirílicas/latinas de aparência idêntica.",
+    "rule.uf_lacquer": "Quando permitido, peças com verniz UV podem dividir a folha com peças sem verniz UV. Quando proibido, uma folha deve conter um único tipo de verniz UV partilhado ou apenas peças sem verniz. Dois tipos diferentes de verniz UV nunca podem dividir uma folha.",
+    "rule.foil_material_mix": "O material da lâmina é lido de Cor da lâmina e normalizado pelo dicionário de materiais de lâmina; por exemplo, “Silver” e “lâmina prata” são resolvidos como prata. Um valor só é reconhecido quando a célula inteira nomeia um único material do dicionário; palavras extras criam um material separado, não reconhecido, e um aviso. Os valores antigos de Foil são normalizados pelo nome da cor, e nomes desconhecidos permanecem distintos. Palavras de posição não afetam a identidade do material. Um único material de lâmina é permitido numa mesma faixa. Faixas diferentes podem usar materiais diferentes somente quando esta chave está ativada; caso contrário, a folha inteira fica limitada a um material. Faixas de lâmina parcialmente vazias só são suportadas pelos modos de elementos de lâmina aplicáveis.",
+    "rule.emboss": "Uma célula Embossing preenchida identifica um clichê de relevo. “Somente folha homogênea” exige que todas as peças de uma folha tenham o mesmo elemento de relevo ou nenhuma tenha. “Um elemento e sem relevo” permite um elemento junto com peças sem relevo. “Qualquer mistura” permite elementos diferentes e peças sem relevo. As definições antigas de EmbossNoneMix são convertidas para o modo atual equivalente com um aviso.",
+    "rule.deboss": "A coluna Debossing identifica o processo de baixo-relevo. No modo homogéneo predefinido, uma folha contém um único valor de Debossing partilhado ou apenas peças sem Debossing. O modo misto permite um valor de Debossing junto com peças que não o têm. Valores de Debossing diferentes nunca podem dividir uma folha.",
+    "rule.foil_positions": "Posições de clichê de hot stamping é o número máximo de posições desta peça num tipo de folha. Valores como “10+10” são somados; valores fracionários são arredondados para baixo. Em branco, ou zero após o arredondamento, significa sem limite, com um aviso para uma fração positiva que arredonda para zero. O limite é ignorado para peças sem hot stamping.",
+    "rule.foil_die_purchase": "Quando a compra de clichês de hot stamping adicionais está desativada (predefinido), o dado de entrada Posições de clichê de hot stamping limita quantas posições de uma peça podem aparecer num tipo de folha. Quando ativada, esse limite é removido; o resumo das peças informa o máximo de posições e os clichês adicionais a comprar. O limite de entrada se aplica apenas a peças com um valor de Cor da lâmina (ou Foil antigo).",
+    "rule.partial_sheet": "Por predefinição, toda posição da folha deve conter uma peça. Se um limite de clichês deixar posições sem preencher, peças compatíveis podem preenchê-las de acordo com as regras de tolerância e stock. Quando folhas residuais parciais são permitidas, o modelo exato do CP-SAT pode deixar posições vazias em no máximo um tipo de folha por grupo de compatibilidade, e somente quando necessário para reduzir o número de tipos ou evitar violações de tolerância; as posições vazias são minimizadas. A heurística usa folhas parciais apenas quando uma peça não pode ser posicionada de outra forma. As posições vazias são marcadas nos esquemas e contadas no relatório de tipos de folha. Os solucionadores reserva PuLP/HiGHS/CBC não constroem folhas parciais.",
+    "rule.stock": "Quando o modo stock está ativado, as peças selecionadas podem ser impressas acima da quantidade pedida sem limite superior de tolerância; o excedente é stock e não consome a cota partilhada das peças impressas dentro da tolerância. O déficit continua contando nessa cota. As peças em stock podem ajudar a preencher uma folha quando outra peça não consegue preenchê-la sozinha. Os nomes selecionados que não constam na entrada são ignorados com um aviso.",
+    "rule.foil_flows": "O número de faixas de hot stamping não pode exceder as {L} faixas da imposição nem o limite de {MF} estações de hot stamping da máquina. O limite efetivo desta execução é {FF}. Os utilizadores não podem alterar essa constante da máquina. Os esquemas, as legendas e os PDFs oferecem suporte a qualquer número de faixas configurado.",
+    "rule.tolerance": "As tolerâncias para mais e para menos são sempre percentagens. Uma peça só pode ficar fora da tolerância se estiver entre as no máximo N peças autorizadas a usá-la; todas as outras devem corresponder exatamente à quantidade pedida. O solucionador escolhe quais peças usam a cota. A tolerância é verificada em folhas líquidas, nenhuma peça pode ter produção zero e as violações são informadas com sua causa. O resumo das peças marca as quantidades exatas como OK e as peças que usam tolerância separadamente.",
+    "rule.max_sheet_types_per_part": "Uma peça pode aparecer em no máximo N tipos de folha diferentes. N = 1 mantém toda a tiragem da peça numa única imposição; N = 0 significa sem limite e o valor predefinido é 2. Esse limite se aplica a todo o planeamento, à resolução exata, à análise de custos, aos conselhos e às variantes de cálculo. O resumo das peças mostra o número real e os nomes dos tipos; a autoverificação independente confere o limite. Um limite menor pode aumentar o número de tipos, o excedente ou as violações de tolerância.",
+    "rule.makeready": "A afinação é calculado como percentagem das folhas líquidas de um tipo de folha usando templates/makeready_norms.xlsx. A faixa aplicável é escolhida pela quantidade de folhas; o grupo de máquina é o menor número de tintas suportado que seja pelo menos igual ao da folha, e a maior norma ativa desse grupo é usada. A falta de normas da máquina gera um aviso. O modelo exato do CP-SAT minimiza as folhas líquidas junto com a afinação, mas o Excel, os esquemas e o PDF entregues informam apenas as folhas líquidas.",
+    "rule.optimization_order": "A mesma ordem de prioridade é usada pelo modelo exato, pelo conjunto de imposições, pelo refinamento e pelo plano final: nunca violar regras rígidas de compatibilidade ou da máquina; primeiro minimizar as peças fora da tolerância e o tamanho de cada desvio; depois as peças que excedem a cota comum N; depois os tipos de folha; com folhas parciais ativadas, minimizar as posições vazias; depois o número de peças que usam tolerância, o total de folhas líquidas mais a afinação e, por fim, a dispersão das quantidades de impressão. O N é partilhado por todo o pedido, então o solucionador avalia combinações entre os grupos de compatibilidade em vez de gastar a cota na ordem de processamento. A heurística roda primeiro; depois as peças compatíveis são resolvidas grupo a grupo. Os solucionadores são tentados em ordem: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC e, por fim, a heurística. O CP-SAT aceita quantidades de folha arbitrárias e pode provar um mínimo global; os solucionadores reserva usam quantidades candidatas. Se um limite de tempo impedir provar o mínimo, o solucionador exato também testa se é viável um tipo a menos. O resultado só é aceito se melhorar a heurística; depois, as imposições duplicadas e as quantidades são refinadas e a saída é verificada de forma independente.",
+    "rule.solver_time_limits": "Os limites de tempo dos solucionadores são configurados na aplicação ou no settings.json. Há limites separados para a resolução principal por grupo de compatibilidade, para o consultor por sugestão, para as variantes de cálculo por grupo, para o refinamento das quantidades de folhas e para a análise do custo dos tipos por quantidade de tipos candidata. Limites maiores podem melhorar o resultado, mas demoram mais; uma busca de quantidades de folhas com limite de tempo pode usar toda a cota. Valores inválidos ou fora do intervalo interrompem o processamento com um erro explicativo.",
+    "rule.type_cost": "A análise do custo dos tipos testa as quantidades totais de tipos desde o limite inferior garantido até dois acima do resultado. Para cada candidato, informa as folhas líquidas do melhor plano, com a afinação incluído no objetivo, e o excedente. O indicador de Pareto identifica as linhas não dominadas simultaneamente em número de tipos, folhas e excedente. O status distingue um mínimo provado do melhor resultado encontrado dentro do limite de tempo.",
+    "rule.layout_pool": "As imposições viáveis encontradas pela heurística, pelo solucionador exato, pelo cache ou pela geração são reunidas num conjunto. Um modelo CP-SAT separado escolhe uma combinação de imposições do conjunto e quantidades de impressão usando as mesmas regras de tolerância, N partilhado, tipos por peça e afinação. O resultado do conjunto só é aceito se melhorar o plano atual; seu tamanho é mostrado no relatório Reserva de tipos.",
+    "rule.reproducibility_cache": "Com o modo reproduzível ativado, a mesma entrada, as mesmas definições e as mesmas versões dos solucionadores produzem o mesmo resultado em computadores diferentes; um computador mais lento pode demorar mais. Um limite de segurança opcional em tempo real pode interromper uma execução e é registado em Tempo por etapa. O cache de soluções pode reutilizar imposições válidas de execuções anteriores, então desative-o nos dois computadores ao comparar resultados. Os ficheiros de saída só são publicados após a autoverificação; cancelar uma execução remove apenas os ficheiros dessa execução.",
+    "rule.calculation_modes": "Os modos Leve, Médio e Pesado definem os limites de tempo do solucionador, as threads do CP-SAT, o esforço de refinamento, as alternativas e os testes de pares de chaves; o modo Manual deixa essas definições para o utilizador. O modo selecionado é independente do número de núcleos do computador. No modo reproduzível, o mesmo modo dá o mesmo resultado, embora um computador mais lento possa demorar mais. Uma recomendação de modo está disponível nas definições Solucionador e tempo.",
+    "rule.conflicting_switches": "A aplicação desativa ou avisa sobre definições que entram em conflito com outras escolhas. Por exemplo, proibir a mistura de peças com e sem hot stamping torna indisponíveis os modos que exigem peças sem hot stamping numa faixa de hot stamping. Um limite zero de peças com tolerância desativa os campos de tolerância; tolerâncias para mais e para menos iguais a zero desativam o limite N; não solicitar alternativas desativa sua cota de folhas. Definições antigas em conflito são corrigidas com um aviso.",
+    "rule.alternative_layouts": "Para os maiores grupos elegíveis, o solucionador pode encontrar planos adicionais com o mesmo número de tipos, sem violações e com total de folhas (incluindo a afinação) dentro da percentagem configurada do plano principal. Cada alternativa difere em pelo menos um par de peças que dividem a folha. As alternativas passam pelas mesmas verificações independentes de viabilidade que o plano principal.",
+    "rule.part_tolerance": "As colunas opcionais PartTolPlusPct e PartTolMinusPct definem as tolerâncias individuais para mais e para menos de uma peça em percentagem (por exemplo, 15 significa 15%). Células vazias usam a tolerância global. O limite partilhado do número de peças que usam tolerância também se aplica a essas peças.",
+    "rule.stage_timing": "Cada execução regista o tempo decorrido e o tempo de CPU da leitura da entrada, da heurística, da resolução exata, do consultor, da análise do custo dos tipos, das alternativas, da análise de bloqueios, das variantes, do Excel, do PDF e da autoverificação. O relatório inclui as chamadas ao solucionador, os limites de tempo atingidos, os ótimos provados, o tempo determinístico e seu custo aproximado específico da máquina. Os tempos não afetam o planeamento. Cenários reproduzíveis equivalentes são calculados uma vez e reutilizados.",
+    "rule.selfcheck": "Após o planeamento, a aplicação valida de forma independente o livro, os esquemas e o PDF. As verificações abrangem tolerâncias e N partilhado, quantidades e afinação, tintas e vernizes por face, hot stamping e relevo, capacidades de folha, grupos, reservas, imposições duplicadas, integridade do ficheiro de entrada, resultados de variantes e do consultor, limites de tipos por peça e consistência dos relatórios. Os resultados aparecem na folha de cálculo Autoverificação; qualquer verificação com falha marca o status geral como erro.",
+    "rule.variants": "As variantes de cálculo comparam o plano principal com as definições predefinidas, um plano apenas heurístico, mudanças de parâmetros individuais, combinações de chaves, definições de tolerância, quantidades mínimas de folhas e combinações selecionadas. As definições que não podem afetar o pedido são informadas sem recalcular. Buscas binárias podem encontrar o menor N ou a menor tolerância que remove as violações ou um tipo. O relatório mostra as mudanças, as diferenças de folhas líquidas, se o mínimo é provado, as recomendações e a qualidade de Pareto; o gráfico traça os tipos em relação às folhas líquidas. Os cenários podem rodar em paralelo e uma variante selecionada pode ser aplicada na aplicação.",
+    "rule.input_values": "Os nomes das peças devem ser únicos; nomes duplicados são um erro de entrada e devem ser combinados. As quantidades devem ser números inteiros maiores ou iguais a zero; linhas com quantidade zero são ignoradas. Células vazias e travessão significam ausência de valor. Quantidades, tolerâncias e números mínimos de folhas negativos não são permitidos. Espaços em números como “10 000” são ignorados. As fórmulas não são recalculadas, os códigos mantêm os zeros à esquerda e o livro de entrada nunca é modificada; os resultados são gravados num ficheiro novo.",
+    "rule.app_settings_only": "Todas as definições de planeamento são definidas na aplicação e guardadas em settings.json. Uma folha de cálculo Parâmetros no livro de entrada é desnecessária e é ignorada com um aviso. O nome da folha de cálculo de entrada, a linha de cabeçalhos e os nomes das colunas são configurados em settings.json. Se o livro não tiver uma folha de cálculo Peças e contiver apenas uma folha de cálculo, essa folha de cálculo é usada. Use o comando de modelo de entrada para obter uma livro com valores suportados e explicações."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "yes",
+      "Text (numeric cells are also read as text). Must be unique; case is significant and extra spaces are collapsed.",
+      "Um nome vazio numa linha não vazia ou um nome duplicado é um ERRO; combine as linhas da mesma peça."
+    ],
+    "FoilColor": [
+      "no (blank means no foil)",
+      "Introduza apenas o material da lâmina, por exemplo Silver ou Gold. O material é normalizado pelo dicionário da seção 5.",
+      "Unknown colors or extra words are accepted as a separate material with a warning."
+    ],
+    "FoilElement": [
+      "no",
+      "Foil die pattern or element, for example \"__/__\" or \"Leaf\". The die is the material plus the pattern; a blank pattern means the material alone.",
+      "An element without a foil color is an ERROR. Notes or dates in the element trigger a warning."
+    ],
+    "FoilLegacy": [
+      "no",
+      "Formato antigo usado antes da versão 3.7.0, com o material e o elemento num único valor (por exemplo, “Silver __/__”). Ainda é aceito, mas este modelo não o usa.",
+      "Filling this together with the new foil color or element columns in one row is an ERROR."
+    ],
+    "Debossing": [
+      "no",
+      "Debossing process or die name. Blank means none.",
+      "—"
+    ],
+    "FoilMax": [
+      "no",
+      "Número máximo de posições desta peça numa folha. Inteiro, decimal arredondado para baixo ou soma como “10+10”. Em branco ou zero significa sem limite; aplica-se apenas a peças com hot stamping.",
+      "Invalid text or a negative value is an ERROR. A value for a part without foil is ignored with an informational message."
+    ],
+    "Code": [
+      "no",
+      "Text; leading zeroes are preserved (for example, \"00123456\"). A numeric cell is read as its digits; see section 8 for number-format caveats.",
+      "—"
+    ],
+    "NewItem": [
+      "no",
+      "Text or number. Shown next to the part in the result.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "no",
+      "Tolerância para mais específica da peça, em percentagem. Em branco usa a tolerância global da aplicação.",
+      "Negative values, non-numeric text, or values above 999,999,999 are an ERROR."
+    ],
+    "PartTolMinusPct": [
+      "no",
+      "Tolerância para menos específica da peça, em percentagem. Em branco usa a tolerância global da aplicação.",
+      "Same as the overrun tolerance."
+    ],
+    "EmbossMax": [
+      "no",
+      "Maximum positions for this part on one sheet (how many embossing dies are available). Integer, decimal rounded down, or a sum such as \"10+10\". Blank or zero means unlimited; applies only to parts with embossing.",
+      "Invalid text or a negative value is an ERROR. A value for a part without embossing is ignored with an informational message."
+    ],
+    "Embossing": [
+      "yes (may be blank)",
+      "Embossing die name. Blank means no embossing.",
+      "—"
+    ]
+  },
+  "template_text": {
+    "ні": "no",
+    "Заголовок у файлі": "Cabeçalho do livro",
+    "3. Вимоги до файлу": "3. Requisitos do livro",
+    "Допуск текстом із %": "Tolerância como texto com sinais de percentagem",
+    "Ходова деталь: великий тираж, без допуску": "Peça em stock: quantidade grande, sem tolerância"
+  },
+  "template_values": {
+    "ні": "no"
+  },
+  "variant_text": {
+    "не є параметром програми": "não é um parâmetro da aplicação"
+  },
+  "excel_text_fragments": {
+    "Вхідний файл не знайдено: ": "Livro de entrada não encontrada: "
+  },
+  "ui_text_fragments": {
+    "Вхідний файл не знайдено: ": "Livro de entrada não encontrada: ",
+    ") — див. лист «Самоперевірка»": ") — consulte a folha de cálculo “Autoverificação”",
+    "Кеш розв’язків очищено (файлів: ": "Cache do solucionador limpo (ficheiros: ",
+    "Перевірка вхідного файла: ": "Verificação do livro de entrada: "
+  },
+  "template_text_fragments": {
+    "лист «": "folha de cálculo “",
+    "Перетворити таблиці менеджерів": "Converter folhas de cálculo de produção",
+    "Калькулятор читає лише цей лист": "A calculadora lê somente esta folha de cálculo",
+    "унікальна в межах файла": "deve ser único no livro",
+    "Шаблон не залежить від поточних параметрів розрахунку": "O modelo é independente das definições de cálculo atuais",
+    "стандартними параметрами": "definições predefinidas",
+    "Вимоги до файлу": "Requisitos do livro",
+    "тимчасові файли": "ficheiros temporários",
+    "Калькулятор вхідний файл не змінює": "A calculadora não modifica o livro de entrada",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Os valores de tolerância são SEMPRE percentagens",
+    "Зберегти .xlsx зі значеннями": "Salve uma livro .xlsx contendo valores"
+  },
+  "common_patterns": [
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "N partilhado: grupo {0} — variante “quantidade exata”"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Cancelado pelo utilizador. Arquivos incompletos removidos: {0}"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Autoverificação: ERRO ({0}) — consulte a folha de cálculo “Autoverificação”"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Atenção: {0} chamadas ao solucionador pararam no limite de tempo real e não no determinístico — esta parte do resultado pode diferir noutro computador (folha de cálculo “Tempo por etapa”). Para o CP-SAT, defina settings.json → solver → det_wall_cap_sec = 0; para o solucionador reserva PuLP/HiGHS/CBC (sem CP-SAT), aumente o limite de tempo do consultor."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Verificação do livro de entrada: {0}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Ficheiro: {0}. Selecione uma linha e clique em “Aplicar selecionado”."
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Cache do solucionador limpo (ficheiros: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "selecionado: {0} (inativo: “Peças em stock” = Não)"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Ficheiro não encontrado: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Ficheiro de definições: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "O settings.json está danificado ({0}) — as definições predefinidas foram aplicadas. O ficheiro não foi alterado."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "O user_settings.json está danificado ({0}) — as definições predefinidas foram aplicadas."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Minhas definições (user_settings.json) contêm um erro: {0} — os padrões foram aplicados."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” não é possível com as definições atuais — “{2}” selecionado."
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Linhas de exemplo: {0}; mensagens da calculadora sobre o modelo: erros {1}, avisos {2} (intencional — consulte a folha de cálculo “Guia dos exemplos”)."
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (não está no livro de entrada)"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "o N partilhado foi distribuído entre os grupos (não bastava para todos): grupo — {0}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "A lâmina foi informada no formato antigo “Foil” (cor e elemento num único nome; linhas: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Não há normas de afinação para {0} tintas — foi usado o grupo de {1} tintas"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Erros: {0}, avisos: {1}. O livro pode ser calculada."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Erros: {0}, avisos: {1}. Corrija os erros do livro de entrada antes de calcular."
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Cor da lâmina (como no ficheiro): nomes idênticos com grafias diferentes mesclados: {0}"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Livro de entrada não encontrada: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "novos pares numa folha: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Elementos de hot stamping numa faixa: {0}"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Não são definições do programa: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Grupo {0} ({1} peças) — “quantidade exata” (N partilhado)"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ]
+  ]
+}

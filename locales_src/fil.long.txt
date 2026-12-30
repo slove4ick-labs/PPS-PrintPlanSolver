@@ -1,0 +1,286 @@
+521 Huwag ipadala sa print — tingnan ang sheet na “Sariling pagsusuri”
+523 I-download at i-install ang update ngayon? Magre-restart ang app; mananatili ang mga setting, template, input/output na data, at mga log.
+524 Hintaying matapos ang kalkulasyon bago mag-install ng update.
+525 Available lamang ang pag-install sa portable na EXE build para sa Windows.
+526 Hindi matukoy ang EXE ng aplikasyon na kailangang i-restart.
+527 Kailangan mong i-extract muli ang buong package ng aplikasyon.
+528 I-reset sa 100% (Ctrl + 0). Gamitin ang Ctrl + gulong ng mouse para mag-zoom.\nNase-save ang sukat at tema kapag naka-on ang “Tandaan ang aking mga setting”.
+529 Hinihinto ang kalkulasyon sa anumang yugto. Aalisin ang mga file na bahagya lamang na naisulat sa pagpapatakbong ito.
+530 Lalabas dito ang bilang ng mga layout, paglabag, at pinakamahuhusay na alternatibo pagkatapos ng kalkulasyon.
+531 Mabilis na pagsusuri nang hindi nagpapatakbo ng kalkulasyon: magkaparehong pangalan, walang lamang dami, kahina-hinalang barnis o foil, at sobrang daming kulay.
+532 Pumili ng hilera mula sa sheet na “Mga variant ng kalkulasyon” para kopyahin ang mga setting nito sa tab na Mga parametro.
+533 Pumili ng dalawang file na PrintPlan_*.xlsx para ihambing ang mga uri ng layout, dami, at pagkakalagay ng mga bahagi.
+534 Magkakaibang elemento ng foil; walang mga bahaging walang foil
+535 Pinakamaraming tinta bawat sheet (hindi kasama ang water-based na barnis; max. 7)
+536 Paghaluin ang mga bahaging may print sa harap at likod at mga bahaging sa harap lamang
+537 Paghaluin ang mga bahaging may at walang water-based na barnis sa ikalawang pasada
+538 Water-based na barnis sa ikalawang pasada. Ipinagbabawal (default): ang bawat bahagi sa isang sheet ay dapat gumamit ng parehong barnis sa ikalawang pasada o wala. Pinapayagan: ilang bahagi lamang ang maaaring mangailangan ng ikalawang pasada, ngunit hindi pa rin magkatugma ang dalawang magkaibang barnis sa ikalawang pasada.
+539 Sa Colors, sa parehong column ng water-based na barnis, at sa Lacquer_UF, inilalarawan ng teksto pagkatapos ng “+” ang likod na bahagi. Pinapayagan bilang default: ang mga bahaging may print sa likod ay maaaring makihati ng sheet sa mga bahaging sa harap lamang.
+540 Paghaluin ang mga bahaging may foil at walang foil sa isang sheet
+541 Magkakaibang materyal ng foil (pilak + ginto) sa isang sheet
+542 Mga elemento ng foil (die) sa isang lane (column)
+543 Pinakamaraming uri ng layout bawat bahagi (0 = walang limitasyon)
+544 Mga CP-SAT worker (nakapirmi sa deterministic na mode)
+545 Pangunahing kalkulasyon: limitasyon sa oras bawat grupo ng bahagi, s
+546 Tagapayong “Alisin ang isang uri ng layout”: limitasyon sa oras bawat opsyon, s
+547 Mga variant: pinuhin ang bilang ng sheet matapos paliitin ang mga uri ng layout, s
+548 “Gastos ng uri ng layout”: limitasyon sa oras bawat bilang ng layout, s
+549 Pinuhin ang 2–3 uri ng layout: limitasyon sa oras bawat grupo, s (0 = naka-off)
+550 PC na mababa ang specs (hanggang 4 na core, 8 GB RAM): mas maiikling limitasyon at 4 na worker. Parallel pa ring tumatakbo ang mga variant. Naka-enable ang pool ng mga layout at ang pagpino, kaya kadalasang pareho sa Katamtaman ang bilang ng mga uri ng layout; maaaring bahagyang mas marami ang bilang ng sheet.
+551 Karaniwang PC sa opisina (4–8 core): balanseng mga setting. Default.
+552 PC na mataas ang performance (8+ core, 16+ GB): mas mahahabang limitasyon, 16 na worker, mas maraming pagpino, 3 alternatibo, at mas maraming pares ng switch para sa mas magagandang resulta at mas maraming opsyon; ilang beses na mas matagal ang kalkulasyon.
+553 Manu-manong itakda ang lahat ng limitasyon at bilang (maaaring i-edit ang mga field sa ibaba).
+554 Itinatakda ng mga preset na Magaan / Katamtaman / Mabigat ang mga limitasyon sa oras, mga CP-SAT worker, mga alternatibo, at mga pares ng switch (read-only ang mga field sa ibaba). Sa Manwal na mode, i-edit ang mga field sa ibaba.\nHindi nakadepende ang mode sa bilang ng CPU core, kaya pareho ang resulta ng parehong mode sa anumang PC; mas matagal sa mas mabagal na PC. Ipinapakita sa kanan ang rekomendasyon batay sa bilang ng core.
+555 Mga limitasyon sa oras para sa mga eksaktong solver. Maaaring mapabuti ng mas mataas na limitasyon ang resulta (mas kaunting sheet na ilalabas),\nngunit mas matagal. Karaniwang napapatunayan sa loob ng ilang segundo ang bilang ng mga uri ng layout.
+556 Mga bahaging nasa stock (lagyan ng tsek ang mga bahagi mula sa input na workbook):
+557 Piliin ang mga bahaging nasa stock na maaaring i-print nang higit sa inorder na dami nang walang limitasyon sa toleransiya sa sobra (mapupunta sa stock ang sobra). Nalalapat kapag nakatakda sa Oo ang “Mga bahaging nasa stock”.
+558 Hanapin ang pinakamababang N at pinakamababang toleransiya sa sobra/kulang na mag-aalis ng mga paglabag o ng isang uri ng layout.
+559 Sa input na workbook, ang “+” sa Colors / water-based na barnis sa unang pasada / water-based na barnis sa ikalawang pasada / Lacquer_UF ay naghihiwalay sa harap (bago ang “+”) at likod (pagkatapos ng “+”).\nHiwalay na sinusuri para sa bawat panig ang limitasyon sa tinta, CMYK/Pantone, bawat pasada ng water-based na barnis, at UV na barnis.
+560 Oo (default): pareho ang resulta ng parehong input at mga setting sa anumang PC, gamit ang nakapirming bilang ng CP-SAT worker at deterministic na mga limitasyon sa oras. Hindi: mas mabilis sa mga PC na maraming core, ngunit maaaring bahagyang magkaiba ang mga resulta sa bawat pagpapatakbo.
+561 Default: Hindi (v3.6.3). Nakadepende lamang sa input na workbook at mga setting ang mga resulta. Oo: ang pinakamahuhusay na layout ay iniimbak sa cache folder sa tabi ng app at ginagamit bilang panimulang punto sa susunod na kalkulasyon ng parehong order (kahit nagbago ang mga setting, basta valid pa ang layout).
+562 Oo: pinagsasama sa isang pool ang lahat ng layout na nahanap ng heuristic, eksaktong modelo, cache, mga pagpapatakbo ng iisang bahagi, at mga pares; isang hiwalay na modelo ang pumipili ng pinakamahusay na kombinasyon ng mga uri ng layout at dami.
+563 Oo: magdagdag ng sheet na “Mga hadlang” na nagpapakita kung aling bahagi o panuntunan ang pumipigil sa pag-alis ng isang uri ng layout.
+564 Mula 1 hanggang 7. Hindi maaaring maglaman ang isang sheet ng higit sa 7 tinta (may hiwalay na seksyon ang water-based na barnis).
+565 Palaging maglagay ng porsiyento: ang 15 o 15% ay 15%; ang 0.5 ay 0.5%. Hanggang 999,999,999% (halos walang limitasyon).
+566 Palaging maglagay ng porsiyento. Hindi pinapayagan ng 0 ang kulang; pinapayagan ng 100 o higit pa ang pag-print hanggang 1 kopya (hindi maaaring zero ang dami ng isang bahagi).
+567 Nalalapat ang toleransiya sa hindi hihigit sa N bahagi (ang programa ang pipili); ang lahat ng iba pang bahagi ay ipi-print sa eksaktong inorder na dami.\nTingnan ang mga sheet na “Reserba ng mga uri”, “Pagharang sa mga grupo”, at “Gastos ng mga uri” para sa mga mungkahi.
+568 Ayusin ang mga bahagi sa mga sheet. Hindi binabago ang input na workbook; sine-save ang mga resulta sa hiwalay na file.
+570 Oo: ang mga napiling bahaging nasa stock ay maaaring i-print nang higit sa inorder na dami nang walang limitasyon sa toleransiya sa sobra; mapupunta sa stock ang sobra at hindi ito kasama sa N.\nHindi (default): nalalapat ang normal na toleransiya sa lahat ng iba pang bahagi.
+571 Hindi (default): nililimitahan ng column na “Mga posisyon ng foil die” ang bilang ng posisyong maaaring okupahin ng isang bahagi sa sheet sa bilang ng mga die.\nPinapatay ito ng Oo at pinapayagan ang pagbili ng karagdagang die; lalabas ang bilang na bibilhin sa column na “Mga foil die na bibilhin” sa sheet na “Buod ng mga bahagi”.\nNalalapat lamang ang column na ito sa mga bahaging may foil (ang column na “Kulay ng foil” o ang lumang column na Foil).
+572 Maaaring gumamit ang isang alternatibo ng hanggang ganitong porsiyentong mas maraming sheet (kasama ang paghahanda ng makina) kaysa sa pangunahing resulta.
+573 Sa input na workbook, ang “+” sa Colors, sa mga column ng water-based na barnis sa una at ikalawang pasada, at sa Lacquer_UF ay naghihiwalay sa harap (bago ang “+”) mula sa likod (pagkatapos ng “+”).\nHiwalay na sinusuri para sa bawat panig ang bawat pasada ng water-based na barnis, ang limitasyon sa tinta, CMYK/Pantone, at UV na barnis.
+574 Naka-on: nase-save sa user_settings.json ang iyong mga setting, limitasyon sa oras, sukat, at tema, at nangingibabaw ang mga ito sa mga default (settings.json) sa susunod.\nNaka-off: nagsisimula ang app sa mga default na setting tuwing bubuksan.
+575 Ibinabalik ang lahat ng field sa kanilang mga default na halaga (settings.json). Kailangan ng kumpirmasyon.
+576 Binubura ang mga naka-save na layout mula sa cache folder. Magsisimula sa simula ang susunod na kalkulasyon.
+577 Gumagawa ng template ng input na workbook na may mga halimbawa ng valid na halaga sa bawat column, kasama ang gabay sa mga kondisyon (.md), sa napiling folder. Maaaring ibigay ang mga file na ito sa AI para i-convert ang mga spreadsheet ng mga manager sa format ng calculator.
+578 Binubuksan ang folder ng app at pinipili ang file ng mga setting (user_settings.json o settings.json) para maibahagi mo ito sa ibang user upang maghambing ng mga resulta.
+579 Ang column na “Kulay ng foil” (o ang lumang column na Foil). Antas ng SHEET: ang Pinapayagan ay nagpapahintulot sa mga bahaging may foil at walang foil na magbahagi ng sheet; ang Ipinagbabawal ay nangangailangan na ang sheet ay maglaman lamang ng mga bahaging may foil o lamang ng mga bahaging walang foil.\nAng “Mga elemento ng foil sa isang lane” ang kumokontrol kung maaaring makihati sa lane ang mga bahaging walang foil.
+580 Ang materyal ng foil ay kinukuha sa column na “Kulay ng foil” at ginagawang pamantayan gamit ang diksiyonaryo ng materyal (halimbawa, Pilak). Palaging isang materyal ang gamit ng isang lane.
+581 Ang lane ay isang column sa mahabang gilid ng sheet. Hindi kailanman maaaring magbahagi ng lane ang magkakaibang kulay ng foil.\nAng “Isang elemento ng foil bawat lane” ay nagpapahintulot lamang sa parehong elemento.\nAng “Isang elemento ng foil at mga bahaging walang foil” ay nagpapahintulot ng isang elemento at mga bahaging walang foil.\nAng “Magkakaibang elemento ng foil na walang karaniwang bahagi” ay nagpapahintulot ng magkakaibang elemento ngunit walang bahaging walang foil.\nAng “Magkakaibang elemento ng foil at karaniwang bahagi” (default) ay nagpapahintulot sa lahat nang magkakasama.\nKung kulang ang mga die para mapunan ang isang lane (ang una at ikatlong mode), bumili ng karagdagang die o payagan ang bahagyang sheet.
+582 Pinapayagan ang mga bahaging CMYK lamang ang tinta na makihati ng sheet sa mga bahaging Pantone.
+583 Ang column na Lacquer_UF. Hindi kailanman maaaring gamitin sa iisang sheet ang dalawang magkaibang UV na barnis.
+584 Ang column na Embossing. Homogeneous: iisang die ang gamit ng lahat ng bahagi o wala. Isang elemento na walang emboss: maaaring isama ang isang die sa mga bahaging walang emboss. Anumang halo (default): maaaring magbahagi ng sheet ang magkakaibang die at mga bahaging walang emboss.
+585 Ang column na Debossing. Homogeneous (default): iisang halaga ng Debossing ang gamit ng lahat ng bahagi o wala. Pinapayagan ng pinaghalong mode ang isang halaga ng Debossing kasama ang mga bahaging walang Debossing.
+586 Mga pamantayan sa paghahanda ng makina mula sa workbook ng mga pamantayan: porsiyento ng dami ng layout, batay sa pagtaas ng dami at bilang ng kulay.
+587 Nalalapat ang toleransiya sa sobra/kulang sa hindi hihigit sa ganitong bilang ng bahagi sa order. Ang lahat ng iba pang bahagi ay ipi-print sa eksaktong inorder na dami. Ang app ang pipili kung aling mga bahagi ang tatanggap ng toleransiya.
+588 Ang pinakamaraming magkakaibang uri ng layout (T1, T2, …) kung saan maaaring lumitaw ang parehong bahagi. Ang 1 ay nangangahulugang sa isang uri ng layout lamang lumilitaw ang bawat bahagi; ang 0 ay walang limitasyon; ang default ay 2. Nalalapat ang limitasyong ito sa heuristic, eksaktong modelo, mga variant, at sariling pagsusuri (V49).
+589 Para sa NATIRANG sheet lamang: gamitin kapag hindi mapupunan ng isang bahagi ang sheet nang mag-isa (halimbawa, dahil dalawang foil die lamang ang mayroon) at mangangailangan ng karagdagang uri ng layout o lalabag sa toleransiya ang buong sheet.\nPinapayagan ng Oo ang isang bahagyang uri ng layout bawat grupo ng magkatugmang bahagi; pinapaliit ang mga walang lamang posisyon (ipinapakita bilang “○ walang lamang posisyon” sa iskema).\nHindi (default): pinupunan ng magkatugmang bahagi ang natitirang posisyon ayon sa mga panuntunan sa toleransiya (N bahaging may toleransiya at “Mga bahaging nasa stock”).
+590 Nalalapat lamang ang “Bahagyang natirang sheet” sa natirang bahagi na hindi makapupuno ng sheet nang mag-isa (tingnan ang tooltip ng field).
+591 Nililimitahan ng “Pinakamaraming uri ng layout bawat bahagi” kung ilang magkakaibang uri ng layout ang maaaring maglaman ng parehong bahagi (0 ay walang limitasyon).
+592 Ihinto ang kalkulasyon? Hindi ise-save ang resulta ng pagpapatakbong ito.
+593 Walang mga variant ang resultang ito (pinatakbo ang kalkulasyon nang walang mga variant).
+594 Pumili kung saan ise-save ang template ng input at ang gabay sa mga kondisyon
+595 Oo ang “Mga bahaging nasa stock”, ngunit walang napiling bahagi (tingnan ang tab na “Dami, toleransiya, paghahanda ng makina”).
+596 Na-save ang aking mga setting (user_settings.json).
+597 Naka-off ang Tandaan ang aking mga setting; gagamitin ang mga default sa susunod.
+598 Ibalik ang lahat ng parametro, limitasyon sa oras, at istruktura ng data sa kanilang mga default na halaga?
+599 Pumili ng umiiral na Excel workbook (hindi pansamantalang file na ~$…).
+600 Nailapat ang mga setting sa tab na Mga parametro.\nPatakbuhin ang “Buuin ang plano sa pag-print” para makabuo ng kumpletong resulta gamit ang mga setting na ito.
+601 Mga panuntunan para sa napiling workbook at kasalukuyang mga setting
+602 Tumatakbo pa ang kalkulasyon. Kanselahin ito at lumabas sa aplikasyon?
+603 Iba ang kasalukuyang mga setting sa mga default (settings.json).\n\nI-save ang mga ito sa user_settings.json at ipakita ang file na iyon? Mao-on ang “Tandaan ang aking mga setting”.\nHindi — ipakita ang default na settings.json (HINDI ito tugma sa kasalukuyang mga setting).
+604 \nIbigay ang parehong file sa AI: ipinapakita ng template ang format, ipinapaliwanag ng gabay ang mga panuntunan.
+605 Hindi nahanap ang settings.json; inilapat ang mga default na setting. I-save ang mga ito gamit ang button na “I-save ang settings.json”.
+606 settings.json: walang laman ang header ng column para sa
+607 settings.json: pareho ang header ng dalawang column
+608 settings.json: hindi maaaring walang laman ang pangalan ng sheet ng mga bahagi (sheets → parts)
+609 mga yunit ng deterministic na oras (≈ segundo sa PC na may 8 core; mas matagal sa mas mabagal na PC)
+610 Pinakamahuhusay na alternatibong walang paglabag (tingnan ang sheet na “Mga variant ng kalkulasyon”):
+611 Para ilapat ang mga setting ng isang alternatibo, gamitin ang “Ilapat ang alternatibo…”.
+612 Walang nakitang alternatibong walang paglabag na mas mahusay kaysa sa pangunahing resulta.
+613 mga tawag sa solver na itinigil sa limitasyon ng aktwal na oras sa halip na sa deterministic na limitasyon; maaaring magkaiba sa ibang PC ang bahaging ito ng resulta (tingnan ang sheet na “Oras ng bawat yugto”). Para sa CP-SAT, itakda ang settings.json → solver → det_wall_cap_sec = 0; para sa PuLP/HiGHS/CBC na panghalili (walang CP-SAT), dagdagan ang limitasyon sa oras ng tagapayo.
+614 Ang isang sheet ay naglalaman ng {L} lane × {S} posisyon bawat lane = {POS}. Ang lane ay isang linya sa direksyon ng pagpapakain: {SPOS}. Kapag walang foil, ang grid ay {PLAIN}; kapag may foil, ito ay {FOILG} (ang lane ay tumatakbo pababa sa isang column sa mas malapad na gilid ng sheet). Ipinapakain ang sheet nang unang ang malapad na gilid at hindi ito iniikot. Pareho ang bahaging nananatili sa bawat posisyon sa buong pagpapatakbo. Tinutukoy ng iskema at PDF ang bawat posisyon at ipinapakita ang foil, emboss, water-based/UV na barnis, CMYK/Pantone na tinta, at mga proseso sa likod na bahagi. Ipinapakita ng mga hangganan ng cell kung aling panig ang may UV na barnis; ipinapakita ng punô ng foil ang aktwal na materyal ng foil (puti ay walang foil; lila ay hindi kilala).
+615 Sa Colors, sa parehong column ng water-based na barnis, at sa Lacquer_UF, inilalarawan ng teksto bago ang “+” ang harap at ng teksto pagkatapos nito ang likod. Hiwalay na tinutukoy ng dalawang column ng water-based na barnis ang una at ikalawang pasada. Hindi hinahati ang foil ayon sa panig. Hiwalay na sinusuri para sa bawat panig ang limitasyon sa tinta, pagkakatugma ng CMYK/Pantone, at mga panuntunan sa barnis; nalalapat lamang sa mga bahaging may print sa likod ang mga panuntunan sa likod. Ginagamit ng paghahanda ng makina ang bilang ng tinta ng panig na mas marami. Ipinapakita ng mga resulta at iskema ang dalawang pasada ng water-based na barnis, UV na barnis, at tinta ayon sa panig. Naka-on bilang default ang switch na kumokontrol kung maaaring ihalo ang mga bahaging may print sa likod sa mga bahaging sa harap lamang.
+616 Pinagsasama sa buong sheet ang mga kulay mula sa input na column at hiwalay na sinusuri para sa harap at likod. Ang tuldok-kuwit ang karaniwang panghati; tinatanggap ang kuwit na may babala. Ang CMYK ay Cyan, Magenta, Yellow, at Black. Hindi maaaring lumampas ang bawat panig sa naka-configure na limitasyon sa tinta at hindi kailanman lalampas sa pitong tinta. Hindi mailalagay ang isang bahaging nag-iisang lumalampas sa limitasyon. Pinapantay ang mga pangalan ng tinta sa laki ng titik, mga espasyo, at karaniwang magkakamukhang titik na Cyrillic/Latin. Ang slash, ampersand, “and,” o ang katumbas nito sa Ukrainian sa pagitan ng mga pangalan ay hindi itinuturing na panghati at nagti-trigger ng babala.
+617 Kapag pinapayagan, maaaring makihati ng sheet ang bahaging CMYK lamang ang tinta sa bahaging gumagamit ng Pantone. Kapag ipinagbabawal, dapat silang i-print sa magkahiwalay na sheet. Palaging nalalapat ang limitasyon sa bilang ng tinta.
+618 Inilalagay ang water-based na barnis sa magkahiwalay na column ng unang pasada at ikalawang pasada; hiwalay na pinaghahati ng “+” ang harap at likod sa bawat column. Sa bawat panig, ang mga bahagi ay dapat gumamit ng parehong barnis sa unang pasada (o wala). Hindi kailanman maaaring magbahagi ng sheet ang magkakaibang pinangalanang barnis sa column ng ikalawang pasada. Bilang default, hindi maaaring ihalo ang mga bahaging nangangailangan ng ikalawang pasada sa mga hindi nangangailangan; pinapayagan ng pag-on ng switch ang paghahalong may/walang ganoon kapag magkapareho ang pangalan ng barnis sa ikalawang pasada. Pinapantay ang mga pangalan sa laki ng titik, labis na espasyo, at karaniwang magkakamukhang titik na Cyrillic/Latin.
+619 Kapag pinapayagan, maaaring makihati ng sheet ang mga bahaging may UV na barnis sa mga bahaging walang UV na barnis. Kapag ipinagbabawal, dapat maglaman ang sheet ng iisang karaniwang uri ng UV na barnis o ng mga bahaging walang barnis lamang. Hindi kailanman maaaring magbahagi ng sheet ang dalawang magkaibang uri ng UV na barnis.
+620 May foil ang isang bahagi kapag may laman ang column na Kulay ng foil (o ang lumang column na Foil). Kapag pinapayagan, maaaring magbahagi ng sheet ang mga bahaging may foil at walang foil. Kapag ipinagbabawal, dapat maglaman ang sheet ng mga bahaging may foil lamang o mga bahaging walang foil lamang.
+621 Binabasa ang materyal ng foil mula sa Kulay ng foil at ginagawang pamantayan gamit ang diksiyonaryo ng materyal ng foil; halimbawa, ang “Silver” at “silver foil” ay kinikilalang pilak. Kinikilala lamang ang isang halaga kapag ang buong cell ay pumapangalan sa isang materyal ng diksiyonaryo; ang mga dagdag na salita ay lumilikha ng hiwalay, hindi kilalang materyal at isang babala. Pinapamantayan ang mga lumang halaga ng Foil ayon sa pangalan ng kulay, habang nananatiling magkakaiba ang mga hindi kilalang pangalan. Hindi nakaaapekto sa pagkakakilanlan ng materyal ang mga salita ng posisyon. Isang materyal ng foil lamang ang pinapayagan sa iisang lane. Maaaring gumamit ng magkaibang materyal ang magkakaibang lane kapag naka-enable lamang ang switch na ito; kung hindi, limitado sa isang materyal ang buong sheet. Sinusuportahan lamang ng naaangkop na mga mode ng elemento ng foil ang mga lane ng foil na bahagyang walang laman.
+622 Ang lane ay isang column na tumatakbo pababa sa mas malapad na gilid ng sheet. Ang elemento ng foil ay ang pinamantayang materyal kasama ang halaga ng Mga elemento ng foil stamping; ang walang lamang pattern ay nangangahulugang ang materyal lamang ang elemento. Sa lumang format ng Foil, maaaring tumukoy ng magkakaibang elemento ang magkakaibang paglalarawan ng posisyon. Hindi kailanman maaaring paghaluin ng isang lane ang mga materyal ng foil. Kinokontrol ng apat na mode kung maaaring maglaman ang isang lane ng isa o ilang elemento ng foil at kung maaaring makihati rito ang mga bahaging walang foil. Sa mga mode na nangangailangan ng buong lane ng foil, kapag kulang ang mga die, kailangang bumili ng karagdagang die o i-enable ang bahagyang natirang sheet; kung hindi, hindi mailalagay ang bahagi. Itinatapat ang mga lumang halaga ng switch sa katumbas na kasalukuyang mode.
+623 Tinutukoy ng may lamang cell ng Embossing ang isang emboss na die. Ang “Homogeneous na sheet lamang” ay nangangailangan na iisang elemento ng emboss ang gamit ng lahat ng bahagi sa sheet o wala. Ang “Isang elemento na walang emboss” ay nagpapahintulot ng isang elemento kasama ang mga bahaging walang emboss. Ang “Anumang halo” ay nagpapahintulot ng magkakaibang elemento at mga bahaging walang emboss. Kino-convert ang mga lumang setting ng EmbossNoneMix sa katumbas na kasalukuyang mode na may paunawa.
+624 Tinutukoy ng column na Debossing ang proseso ng deboss. Sa default na homogeneous na mode, ang sheet ay naglalaman ng iisang karaniwang halaga ng Debossing o ng mga bahaging walang Debossing lamang. Pinapayagan ng pinaghalong mode ang isang halaga ng Debossing kasama ang mga bahaging walang Debossing. Hindi kailanman maaaring magbahagi ng sheet ang magkakaibang halaga ng Debossing.
+625 Ang Mga posisyon ng foil die ay ang pinakamaraming posisyon ng bahaging ito sa isang uri ng sheet. Pinagsasama ang mga halagang gaya ng “10+10”; binabawasan ang mga decimal pababa. Ang walang laman o zero pagkatapos ng pagbabawas ay nangangahulugang walang limitasyon, na may paunawa para sa positibong decimal na naging zero. Hindi pinapansin ang limitasyon para sa mga bahaging walang foil.
+626 Kapag naka-disable ang pagbili ng karagdagang foil die (default), nililimitahan ng input na Mga posisyon ng foil die kung ilang posisyon ng isang bahagi ang maaaring lumitaw sa isang uri ng sheet. Kapag naka-enable, inaalis ang limitasyong iyon; iniuulat ng buod ng bahagi ang pinakamaraming posisyon at ang karagdagang die na bibilhin. Nalalapat lamang ang limitasyon ng input sa mga bahaging may halaga ng Kulay ng foil (o lumang Foil).
+627 Bilang default, ang bawat posisyon sa sheet ay dapat may bahagi. Kung nag-iiwan ng mga hindi napunang posisyon ang limitasyon sa foil die, maaari itong punan ng magkatugmang bahagi ayon sa mga panuntunan sa toleransiya at stock. Kapag pinapayagan ang bahagyang natirang sheet, maaaring mag-iwan ng walang lamang posisyon ang eksaktong CP-SAT na modelo sa hindi hihigit sa isang uri ng sheet bawat grupo ng pagkakatugma, at kapag kailangan lamang para bawasan ang bilang ng uri o iwasan ang paglabag sa toleransiya; pinapaliit ang mga walang lamang posisyon. Gumagamit lamang ang heuristic ng bahagyang sheet kapag hindi mailalagay ang bahagi sa ibang paraan. Minamarkahan sa mga iskema ang mga walang lamang posisyon at binibilang sa ulat ng mga uri ng sheet. Hindi bumubuo ng bahagyang sheet ang mga panghalili na solver na PuLP/HiGHS/CBC.
+628 Kapag naka-enable ang stock mode, ang mga napiling bahagi ay maaaring i-print nang higit sa kanilang inorder na dami nang walang pang-itaas na limitasyon sa toleransiya; ang sobra ay stock at hindi umuubos sa pinagsasaluhang alokasyon para sa mga bahaging naka-print sa loob ng toleransiya. Binibilang pa rin sa alokasyong iyon ang kulang na produksyon. Makakatulong ang mga bahaging nasa stock na punan ang sheet kapag hindi ito mapupunan ng ibang bahagi nang mag-isa. Hindi pinapansin, na may paunawa, ang mga napiling pangalan na wala sa input.
+629 Hindi maaaring lumampas ang bilang ng mga lane ng foil sa {L} lane ng layout o sa limitasyon ng foil station ng makina na {MF}. Ang epektibong limitasyon para sa pagpapatakbong ito ay {FF}. Hindi mababago ng mga user ang konstante ng makinang ito. Sinusuportahan ng mga iskema, alamat, at PDF ang anumang naka-configure na bilang ng lane.
+630 Palaging porsiyento ang mga toleransiya sa sobra at kulang na print. Maaaring nasa labas ng toleransiya ang isang bahagi kapag kabilang lamang ito sa hindi hihigit sa N bahaging pinapayagang gumamit ng toleransiya; ang lahat ng iba pang bahagi ay dapat eksaktong tumugma sa inorder na dami. Ang solver ang pipili kung aling mga bahagi ang gagamit ng alokasyon. Sinusuri ang toleransiya sa mga netong sheet, walang bahaging maaaring may zero na output, at iniuulat ang mga paglabag kasama ang sanhi. Minamarkahan ng buod ng bahagi bilang OK ang eksaktong dami at hiwalay ang mga bahaging gumagamit ng toleransiya.
+631 Awtomatikong pinipili ng programa ang dami ng print para sa bawat uri ng sheet. Hindi maaaring mas mababa ang dami ng isang uri sa naka-configure na pinakamababang bilang ng netong sheet.
+632 Ang isang bahagi ay maaaring lumitaw sa hindi hihigit sa N magkakaibang uri ng sheet. Pinananatili ng N = 1 ang buong print run nito sa isang layout; ang N = 0 ay walang limitasyon, at ang default ay 2. Nalalapat ang limitasyong ito sa buong pagpaplano, eksaktong paglutas, pagsusuri ng gastos, payo, at mga variant ng kalkulasyon. Ipinapakita ng buod ng bahagi ang aktwal na bilang at mga pangalan ng mga uri; bine-verify ng independiyenteng sariling pagsusuri ang limitasyon. Maaaring magpataas ng bilang ng uri, sobra, o mga paglabag sa toleransiya ang mas mababang limitasyon.
+633 Kinakalkula ang paghahanda ng makina bilang porsiyento ng mga netong sheet ng isang uri ng sheet gamit ang templates/makeready_norms.xlsx. Pinipili ang naaangkop na saklaw ayon sa dami ng sheet; ang grupo ng makina ay ang pinakamaliit na sinusuportahang bilang ng tinta na hindi bababa sa bilang ng tinta ng sheet, at ginagamit ang pinakamataas na aktibong pamantayan sa grupong iyon. Nagbibigay ng babala ang kawalan ng pamantayan ng makina. Pinapaliit ng eksaktong CP-SAT na modelo ang mga netong sheet kasama ang paghahanda ng makina, ngunit netong sheet lamang ang iniuulat ng naihatid na Excel, mga iskema, at PDF.
+634 Iisang pagkakasunod-sunod ng prayoridad ang ginagamit ng eksaktong modelo, pool ng mga layout, pagpino, at huling plano: huwag kailanman lalabag sa mahigpit na panuntunan sa pagkakatugma o sa makina; una, paliitin ang mga bahaging nasa labas ng toleransiya at ang laki ng bawat paglihis; pagkatapos ay paliitin ang mga bahaging lumalampas sa pinagsasaluhang alokasyong N; pagkatapos ay paliitin ang mga uri ng sheet; kapag naka-enable ang bahagyang sheet, paliitin ang mga walang lamang posisyon; pagkatapos ay paliitin ang bilang ng mga bahaging gumagamit ng toleransiya, kabuuang netong sheet kasama ang paghahanda ng makina, at panghuli ang pagkakalat ng mga dami ng print. Pinagsasaluhan ng buong order ang N, kaya sinusuri ng solver ang mga kombinasyon sa mga grupo ng pagkakatugma sa halip na ubusin ang alokasyon ayon sa pagkakasunod-sunod ng pagproseso. Una ang heuristic, pagkatapos ay nilulutas ang magkatugmang bahagi grupo-grupo. Sinusubukan ang mga solver nang may pagkakasunod-sunod: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, pagkatapos ay ang heuristic. Sinusuportahan ng CP-SAT ang anumang dami ng sheet at kayang patunayan ang pandaigdigang pinakamababa; gumagamit ng mga kandidatong dami ang mga panghalili na solver. Kung pinipigilan ng limitasyon sa oras ang pagpapatunay ng pinakamababa, sinusubok din ng eksaktong solver kung posible ang isang uring mas kaunti. Tinatanggap lamang ang resulta kapag mas mahusay ito sa heuristic, pagkatapos ay pinipino ang mga dobleng layout at dami at independiyenteng sinusuri ang output.
+635 Itinatakda ang mga limitasyon sa oras ng solver sa app o sa settings.json. May magkakahiwalay na limitasyon para sa pangunahing paglutas bawat grupo ng pagkakatugma, tagapayo bawat mungkahi, mga variant ng kalkulasyon bawat grupo, pagpino ng bilang ng sheet, at pagsusuri ng gastos ng uri bawat kandidatong bilang ng uri. Maaaring pagbutihin ng mas mataas na limitasyon ang resulta ngunit mas matagal; maaaring gamitin ng paghahanap ng bilang ng sheet na may limitasyon sa oras ang buong alokasyon. Itinitigil ang pagproseso ng mga hindi valid o labas-sa-saklaw na halaga na may nagpapaliwanag na error.
+636 Ipinapakita ng ulat na Reserba ng mga uri ang mga bahagi, dami, bilang ng uri ayon sa heuristic at huling resulta, garantisadong pinakamababang hangganan, napatunayang pinakamababa, reserba, at mga mungkahi ng tagapayo ng bawat grupo ng pagkakatugma. Sinusubok ng mga mungkahi ang pinakamaliliit na indibidwal na konsesyon sa toleransiya o pagbabago ng switch na maaaring mag-alis ng isang uri, pagkatapos ay sinusuri sa Mga variant ng kalkulasyon. Gumagamit ang CP-SAT ng deterministic na limitasyon sa oras kung available; pinagkakaiba ng mga resulta ang nahanap, napatunayang imposible, at hindi natiyak sa loob ng limitasyon. Iniuulat ang mga diagnostic ng layunin, pinakamababang hangganan, at agwat ng Phase B kung available.
+637 Ipinapaliwanag ng ulat na Pagharang sa mga grupo kung aling panuntunan ang pumipigil sa bawat pares ng mga grupo ng pagkakatugma na magbahagi ng sheet—halimbawa, limitasyon sa tinta, CMYK/Pantone, barnis, foil, o emboss—at kung maaaring alisin ng isang switch ang salungatan.
+638 Sinusubok ng pagsusuri ng gastos ng uri ang kabuuang bilang ng uri mula sa garantisadong pinakamababang hangganan hanggang dalawa sa itaas ng resulta. Para sa bawat kandidato, iniuulat nito ang mga netong sheet para sa pinakamahusay na plano, kasama ang paghahanda ng makina sa layunin, at ang sobra. Tinutukoy ng flag na Pareto ang mga hilerang hindi natatalo nang sabay-sabay sa bilang ng uri, sheet, at sobra. Pinagkakaiba ng katayuan ang napatunayang pinakamababa mula sa pinakamahusay na resultang nahanap sa loob ng limitasyon sa oras.
+639 Kinokolekta sa isang pool ang mga posibleng layout na nahanap ng heuristic, eksaktong solver, cache, o pagbuo. Isang hiwalay na CP-SAT na modelo ang pumipili ng kombinasyon ng mga layout sa pool at mga dami ng print gamit ang parehong panuntunan sa toleransiya, pinagsasaluhang N, uri bawat bahagi, at paghahanda ng makina. Tinatanggap lamang ang resulta ng pool kapag napapabuti nito ang kasalukuyang plano; ipinapakita ang laki nito sa ulat na Reserba ng mga uri.
+640 Ang garantisadong pinakamababang hangganan para sa isang grupo ng pagkakatugma ay ang pinakamalaki sa tatlo: ang pinakamalaking subset na magkakapares na hindi magkatugma, ang pinakamababang bilang ng uri na kailangan para magkasya ang lahat ng bahagi, at ang pinakamababang bilang ng uri na hinihingi ng mga limitasyon sa lane ng foil. Ipinapaliwanag ng ulat na Reserba ng mga uri kung aling limitasyon ang tumutukoy sa hangganan. Pagkatapos ay sinusubukan ng eksaktong modelo na patunayang imposible ang mas kaunting uri.
+641 Kapag naka-enable ang maaaring ulitin na mode, pareho ang resulta ng parehong input, mga setting, at bersyon ng solver sa iba't ibang computer; maaaring mas matagal ang mas mabagal na computer. Maaaring ihinto ng opsyonal na proteksyon sa aktwal na oras ang pagpapatakbo at itinatala ito sa Oras ng bawat yugto. Maaaring muling gamitin ng cache ng solusyon ang mga valid na layout mula sa mga naunang pagpapatakbo, kaya i-disable ito sa parehong computer kapag naghahambing ng mga resulta. Inilalathala lamang ang mga output file pagkatapos ng sariling pagsusuri; ang pagkansela ng pagpapatakbo ay nag-aalis lamang ng mga file ng pagpapatakbong iyon.
+642 Pagkatapos ng eksaktong paglutas at pagpili sa pool, inaayos ng lokal na pagpino ang karamihan ng mga layout at nilulutas muli ang mga bahagi sa mga napiling grupo ng dalawa o tatlong layout. Tinatanggap lamang nito ang pagbabago kapag bumuti ang buong layunin, at inuulit hanggang maabot ang limitasyon ng pagpino. Maaaring mapabuti ng pagpino ang plano ngunit hindi nito pinatutunayan ang pinakamababang bilang ng uri. Ipinapakita sa ulat na Reserba ng mga uri ang progreso at mga natamo.
+643 Itinatakda ng mga mode na Magaan, Katamtaman, at Mabigat ang mga limitasyon sa oras ng solver, mga CP-SAT worker, pagsisikap sa pagpino, mga alternatibo, at pagsubok sa pares ng switch; ang Manwal na mode ay iniiwan ang mga setting na ito sa user. Hindi nakadepende ang napiling mode sa bilang ng core ng computer. Sa maaaring ulitin na mode, pareho ang resulta ng parehong mode, bagaman maaaring mas matagal ang mas mabagal na computer. May rekomendasyon sa mode sa mga setting ng Solver at oras.
+644 Dini-disable o binabalaan ng app ang mga setting na sumasalungat sa ibang pagpili. Halimbawa, kapag ipinagbawal ang paghahalo ng foil/karaniwan, hindi magiging available ang mga mode na nangangailangan ng karaniwang bahagi sa lane ng foil. Dini-disable ng limitasyong zero sa mga bahaging may toleransiya ang mga field ng toleransiya; dini-disable ng zero na toleransiya sa sobra at kulang ang limitasyong N; dini-disable ng hindi paghiling ng mga alternatibo ang alokasyon nila sa bilang ng sheet. Itinutuwid na may paunawa ang mga lumang sumasalungat na setting.
+645 Para sa pinakamalalaking karapat-dapat na grupo, makakahanap ang solver ng karagdagang plano na pareho ang bilang ng uri, walang paglabag, at ang kabuuang sheet (kasama ang paghahanda ng makina) ay nasa loob ng naka-configure na porsiyento ng pangunahing plano. Naiiba ang bawat alternatibo sa kahit isang pares ng bahaging nagbabahagi ng sheet. Dumadaan ang mga alternatibo sa parehong independiyenteng pagsusuri ng pagiging posible gaya ng pangunahing plano.
+646 Para sa mga grupong nasa itaas ng kanilang pinakamababang hangganan, sinusubok ng tagapayo ang bawat bahagi sa pamamagitan ng pag-alis ng pang-itaas na limitasyon nito sa toleransiya at ng pag-alis sa bahagi, gamit ang maiikling eksaktong paglutas. Iniuulat nito kung napatutunayan nito na posible ang pagbabawas ng isang uri, napatutunayang imposible, o hindi matiyak ang alinman sa loob ng limitasyon sa oras. Maaaring tukuyin ng CP-SAT ang isang core na hanay ng mga bahaging sanhi ng kawalan ng solusyon at iwasan ang mga di-kinakailangang pagsusuri. Naglilista ang hiwalay na ulat ng mga pagbabago sa panuntunan na maaaring mag-alis ng isang uri; hindi kailanman ipinapakitang imposible ang mga resultang hindi napatunayan.
+647 Itinatakda ng opsyonal na mga column na PartTolPlusPct at PartTolMinusPct ang toleransiya sa sobra at kulang ng indibidwal na bahagi bilang porsiyento (halimbawa, ang 15 ay 15%). Ginagamit ng mga walang lamang cell ang pandaigdigang toleransiya. Nalalapat din sa mga bahaging ito ang pinagsasaluhang limitasyon sa bilang ng mga bahaging gumagamit ng toleransiya.
+648 Itinatala ng bawat pagpapatakbo ang lumipas na oras at oras ng CPU para sa pagbasa ng input, heuristic, eksaktong paglutas, tagapayo, pagsusuri ng gastos ng uri, mga alternatibo, pagsusuri ng mga hadlang, mga variant, Excel, PDF, at sariling pagsusuri. Kasama sa ulat ang mga tawag sa solver, pag-abot sa limitasyon sa oras, mga napatunayang optimum, deterministic na oras, at ang tinatayang gastos nitong partikular sa makina. Hindi nakaaapekto sa pagpaplano ang mga sukat ng oras. Minsan lamang kinakalkula at muling ginagamit ang magkakatumbas na maaaring ulitin na senaryo.
+649 Pagkatapos magplano, independiyenteng bine-validate ng app ang workbook, mga iskema, at PDF. Sumasaklaw ang mga pagsusuri sa mga toleransiya at pinagsasaluhang N, dami at paghahanda ng makina, tinta at barnis ayon sa panig, foil at emboss, kapasidad ng sheet, mga grupo, reserba, dobleng layout, integridad ng input na file, mga resulta ng variant at tagapayo, limitasyon sa uri ng bahagi, at pagkakapare-pareho ng ulat. Lumalabas ang mga resulta sa sheet na Sariling pagsusuri; ang anumang bigong pagsusuri ay nagmamarka sa pangkalahatang katayuan bilang error.
+650 Inihahambing ng mga variant ng kalkulasyon ang pangunahing plano sa karaniwang mga setting, planong heuristic lamang, mga indibidwal na pagbabago ng parametro, mga kombinasyon ng switch, mga setting ng toleransiya, pinakamababang dami ng sheet, at mga napiling kombinasyon. Iniuulat nang walang muling kalkulasyon ang mga setting na hindi makaaapekto sa order. Makakahanap ang mga binary search ng pinakamaliit na N o toleransiya na nag-aalis ng mga paglabag o ng isang uri. Ipinapakita ng ulat ang mga pagbabago, pagkakaiba sa netong sheet, kung napatunayan ang pinakamababa, mga rekomendasyon, at kalidad ng Pareto; inilalagay ng tsart ang mga uri laban sa netong sheet. Maaaring tumakbo nang parallel ang mga senaryo, at maaaring ilapat sa app ang napiling variant.
+651 Dapat natatangi ang mga pangalan ng bahagi; ang magkaparehong pangalan ay error sa input at dapat pagsamahin. Dapat buong numero ang mga dami na mas malaki o katumbas ng zero; nilalaktawan ang mga hilerang zero ang dami. Ang walang lamang cell at gitling ay nangangahulugang walang halaga. Hindi pinapayagan ang negatibong dami, toleransiya, at pinakamababang bilang ng sheet. Hindi pinapansin ang mga espasyo sa mga numerong gaya ng “10 000”. Hindi muling kinakalkula ang mga formula, pinananatili ng mga code ang mga zero sa unahan, at hindi kailanman binabago ang input na workbook; isinusulat ang mga resulta sa bagong file.
+652 Lahat ng setting sa pagpaplano ay kino-configure sa app at sine-save sa settings.json. Hindi kailangan ang sheet na Parameters sa input na workbook at hindi ito pinapansin na may paunawa. Kino-configure sa settings.json ang pangalan ng input na sheet, header row, at mga pangalan ng column. Kung walang sheet na Parts ang workbook at isang sheet lamang ang laman nito, gagamitin ang sheet na iyon. Gamitin ang command na template ng input para sa workbook na may mga sinusuportahang halaga at paliwanag.
+653 oo
+654 Teksto (binabasa rin bilang teksto ang mga numerong cell). Dapat natatangi; mahalaga ang laki ng titik at pinagsasama ang labis na espasyo.
+655 Ang walang lamang pangalan sa hilerang may laman o ang magkaparehong pangalan ay ERROR; pagsamahin ang mga hilera para sa parehong bahagi.
+656 Buong numero >= 0: numerong cell, tekstong gaya ng "10 000", o "5000,0" na zero ang bahaging decimal. Nilalaktawan ng zero ang hilera.
+657 Ang walang laman, tekstong hindi numero, decimal na dami, negatibong halaga, o formula na walang naka-cache na halaga ay ERROR.
+658 oo (maaaring walang laman)
+659 Paghiwalayin ang mga tinta gamit ang tuldok-kuwit; tinatanggap ang kuwit na may babala. Ang CMYK ay Cyan, Magenta, Yellow, at Black. Gamitin ang "+" para paghiwalayin ang harap at likod. Limitado ang bawat panig sa naka-configure na maximum (hindi kailanman lalampas sa 7).
+660 Ang paglampas sa limitasyon sa tinta ay ERROR. Tinatanggap na may babala ang kuwit sa halip na tuldok-kuwit at ang labis na plus.
+661 Water-based na barnis sa unang pasada. Gamitin ang "+" para paghiwalayin ang harap at likod.
+662 Ang halagang walang keyword ng barnis ({keywords}) ay nagti-trigger ng babala dahil maaaring tala lamang ito.
+663 Water-based na barnis sa ikalawang pasada. Gamitin ang "+" para paghiwalayin ang harap at likod. Magkahiwalay ang dalawang pasada.
+664 Pangalan ng UV na barnis; gamitin ang "+" para paghiwalayin ang harap at likod.
+665 Parehong pagsusuri ng keyword ng barnis gaya ng sa water-based na barnis; kasama sa mga tinatanggap na keyword ang {keywords}.
+666 hindi (ang walang laman ay nangangahulugang walang foil)
+667 Materyal ng foil lamang ang ilagay, halimbawa Pilak o Ginto. Pinapamantayan ang materyal gamit ang diksiyonaryo sa seksyon 5.
+668 Tinatanggap na may babala bilang hiwalay na materyal ang mga hindi kilalang kulay o dagdag na salita.
+669 hindi
+670 Pattern o elemento ng foil die, halimbawa "__/__" o "Leaf". Ang die ay ang materyal kasama ang pattern; ang walang lamang pattern ay nangangahulugang ang materyal lamang.
+671 Ang elementong walang kulay ng foil ay ERROR. Nagti-trigger ng babala ang mga tala o petsa sa elemento.
+672 Lumang format na ginamit bago ang bersyon 3.7.0, na nasa iisang halaga ang materyal at elemento (halimbawa, "Silver __/__"). Tinatanggap pa rin, ngunit hindi ginagamit sa template na ito.
+673 Ang pagpuno rito kasabay ng bagong mga column ng kulay o elemento ng foil sa iisang hilera ay ERROR.
+674 Pangalan ng emboss na die. Ang walang laman ay nangangahulugang walang emboss.
+676 Proseso ng deboss o pangalan ng die. Ang walang laman ay nangangahulugang wala.
+677 Pinakamaraming posisyon para sa bahaging ito sa isang sheet. Buong numero, decimal na binabawasan pababa, o kabuuang gaya ng "10+10". Ang walang laman o zero ay walang limitasyon; nalalapat lamang sa mga bahaging may foil.
+678 Ang di-wastong teksto o negatibong halaga ay ERROR. Hindi pinapansin, na may mensaheng impormasyon, ang halaga para sa bahaging walang foil.
+679 Teksto; pinananatili ang mga zero sa unahan (halimbawa, "00123456"). Binabasa ang numerong cell ayon sa mga digit nito; tingnan ang seksyon 8 para sa mga paalala sa format ng numero.
+680 Teksto o numero. Ipinapakita sa tabi ng bahagi sa resulta.
+681 Toleransiya sa sobrang print na partikular sa bahagi, sa porsiyento. Ang walang laman ay gumagamit ng pandaigdigang toleransiya ng aplikasyon.
+682 Ang mga negatibong halaga, tekstong hindi numero, o halagang lampas sa 999,999,999 ay ERROR.
+683 Toleransiya sa kulang na print na partikular sa bahagi, sa porsiyento. Ang walang laman ay gumagamit ng pandaigdigang toleransiya ng aplikasyon.
+684 Kapareho ng toleransiya sa sobrang print.
+685 Panloob na susi
+686 Header ng workbook
+687 Kinakailangan
+688 Hilera sa Excel
+689 Ipinapakita ng halimbawang ito
+690 Mensahe ng calculator
+691 Nabasang dami
+692 Mga tinta sa harap
+693 Mga tinta sa likod
+694 Water-based na barnis sa harap
+695 Water-based na barnis sa likod
+696 Water-based na barnis sa unang pasada, harap
+697 Water-based na barnis sa unang pasada, likod
+698 Water-based na barnis sa ikalawang pasada, harap
+699 Water-based na barnis sa ikalawang pasada, likod
+700 UV na barnis sa likod
+701 Kulay ng foil (ayon sa pagkakalagay)
+702 Kulay ng foil (pinamantayan)
+703 Mga elemento ng hot foil stamping
+704 Foil die (kulay + pattern)
+705 Pinakamaraming posisyon (mga die)
+706 Column
+707 Ano ang ilalagay
+708 Ano ang mangyayari kung hindi valid
+709 Kulay
+710 Mga keyword (simula ng salita; UK / EN)
+711 Laman ng cell
+712 Paano ito binabasa ng calculator
+713 Tamang format
+714 Template ng input ng Print Plan Solver 
+715  — gabay sa format at pagproseso
+716 1. Gawain para sa AI converter
+717 2. Paano binuo ang template na ito
+718 3. Mga kinakailangan sa workbook
+719 4. Mga panuntunan sa pagpasok ng data
+720 4.1. Pangkalahatan
+721 4.2. Sanggunian ng mga column
+722 4.3. Paano nakaaapekto ang bawat column sa plano
+723 5. Diksiyonaryo ng kulay ng foil (pamantayan para sa “
+724 6. Mga tinanggihang input (mga error)
+725 7. Tinatanggap na may babala (iwasto sa pinagmulan kung maaari)
+726 8. Malalabong entry: tinatanggap, ngunit hindi binibigyang-kahulugan ayon sa layunin
+727 9. Mga mensahe ng calculator na ipinapakita para sa template na ito
+728 10. Daloy ng trabaho sa AI conversion
+729 Pinakamaliit na hilera
+730 Dami bilang buong numero
+731 Dami bilang teksto na may panghati ng libo
+732 Dami na may non-breaking na espasyo
+733 Dami bilang teksto na walang panghati
+734 Dami na may zero na bahaging decimal
+735 Maliit na dami
+736 Napakalaking dami
+737 Zero na dami
+738 Pinaikling CMYK
+739 Buong CMYK
+740 Isang tinta
+741 CMYK kasama ang isang Pantone
+742 Buong pangalan ng Pantone
+743 Pitong tinta sa harap
+744 Pantone lamang, walang CMYK
+745 Halu-halong laki ng titik at labis na espasyo
+746 Parehong Pantone na may Latin na C
+747 Mga tinta na pinaghihiwalay ng kuwit
+748 Pantone na inilagay bilang numero
+749 Walang tinta, barnis lamang
+750 CMYK sa harap at likod
+751 Likod na may Pantone
+752 Likod na itim lamang
+753 Likod lamang
+754 Pitong tinta sa likod
+755 Sobrang plus
+756 Matte na water-based na barnis
+757 Makintab na water-based na barnis
+758 Pangalan ng barnis na walang salitang “water-based”
+759 Water-based na barnis sa parehong pasada
+760 Water-based na barnis sa harap at likod
+761 Water-based na barnis sa likod lamang
+762 Water-based na barnis sa ikalawang pasada sa likod lamang
+763 Parehong barnis na magkaiba ang baybay
+764 UV na barnis: Makintab
+765 UV na barnis: Matte
+766 UV na barnis na inilagay sa Ukrainian
+767 UV na barnis sa harap at likod
+768 UV na barnis sa likod lamang
+769 UV na barnis na may pasadyang pangalan
+770 Water-based at UV na barnis nang magkasama
+771 Emboss lamang
+772 Deboss lamang
+773 Emboss at deboss nang magkasama
+774 Emboss na magkaiba ang baybay
+775 Limitasyon ng foil die na walang foil
+776 Code bilang teksto na may mga zero sa unahan
+777 Alphanumeric na code
+778 Code bilang numerong walang format
+779 Walang laman ang Code at Bagong numero ng item
+780 Toleransiya bilang mga numero
+781 Toleransiya bilang teksto na may simbolo ng porsiyento
+782 Toleransiya na may decimal na kuwit
+783 Zero na toleransiya
+784 Toleransiya sa sobra lamang
+785 Napakalaking toleransiya sa sobra
+786 Lahat ng column: harap, likod, mga barnis, pilak na foil
+787 Gintong foil, Pantone, at hiwalay na pasada ng barnis
+788 Berdeng foil, pitong tinta, UV na barnis sa likod lamang
+789 Likod lamang, may barnis at deboss
+790 Holographic na foil at emboss, walang Pantone
+791 Bahaging nasa stock: malaking dami, walang toleransiya
+792 Walang available na alternatibo para sa resultang ito (pinatakbo ang kalkulasyon nang walang mga alternatibo).
+793 Inirerekomenda
+794 Tinatanggap; mensaheng impormasyon
+795 Tinatanggap na may babala
+796 Nilaktawan ang hilera
+801 Emboss CCR
+802 Emboss A
+803 Emboss B lagda
+804 Emboss
+805 Matte na barnis
+806 Water-based na matte
+807 Water-based na makintab
+808 UV na makintab
+809 Dahon
+810 Bulaklak
+811 Logo
+812 Ibabang dahon
+813 Itaas na dahon

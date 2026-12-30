@@ -1,0 +1,286 @@
+521 Nu trimiteți la tipar — vedeți foaia „Autoverificare”
+523 Descărcați și instalați acum actualizarea? Aplicația va reporni; setările, șabloanele, datele de intrare/ieșire și jurnalele vor fi păstrate.
+524 Așteptați terminarea calculului înainte de a instala actualizarea.
+525 Instalarea este disponibilă numai în versiunea portabilă EXE pentru Windows.
+526 Nu s-a putut determina EXE-ul aplicației care trebuie repornit.
+527 Trebuie să extrageți din nou întregul pachet al aplicației.
+528 Revenire la 100% (Ctrl + 0). Folosiți Ctrl + rotița mouse-ului pentru zoom.\nScara și tema se salvează când „Ține minte setările mele” este activat.
+529 Oprește calculul în orice etapă. Fișierele scrise parțial în această rulare sunt șterse.
+530 Numărul de dispuneri, de încălcări și cele mai bune alternative vor apărea aici după calcul.
+531 Verificare rapidă fără calcul: nume duplicate, tiraje goale, lacuri sau folii suspecte și prea multe culori.
+532 Selectați un rând din foaia „Variante de calcul” pentru a-i copia setările în fila Parametri.
+533 Selectați două fișiere PrintPlan_*.xlsx pentru a compara tipurile de dispunere, tirajele și amplasarea pieselor.
+534 Elemente de folie diferite; fără piese fără folie
+535 Număr maxim de cerneluri pe coală (fără lac pe bază de apă; max. 7)
+536 Amestecă piese față-verso cu piese doar pe față
+537 Amestecă piese cu și fără lac pe bază de apă în a doua trecere
+538 Lac pe bază de apă în a doua trecere. Interzis (implicit): fiecare piesă de pe o coală trebuie să folosească același lac de a doua trecere sau niciunul. Permis: doar unele piese pot cere a doua trecere, dar două lacuri diferite de a doua trecere rămân incompatibile.
+539 În Colors, în ambele coloane de lac pe bază de apă și în Lacquer_UF, textul de după „+” descrie verso-ul. Permis implicit: piesele tipărite pe verso pot împărți coala cu piese doar pe față.
+540 Amestecă piese cu și fără ștanțare cu folie pe o coală
+541 Materiale de folie diferite (argintiu + auriu) pe o coală
+542 Elemente de folie (clișee) pe o bandă (coloană)
+543 Număr maxim de tipuri de dispunere pe piesă (0 = nelimitat)
+544 Procese de lucru CP-SAT (fixe în modul determinist)
+545 Calculul principal: limită de timp pe grup de piese, s
+546 Consilierul „Elimină un tip de dispunere”: limită de timp pe opțiune, s
+547 Variante: rafinează numărul de coli după minimizarea tipurilor de dispunere, s
+548 „Costul tipului de dispunere”: limită de timp pe număr de dispuneri, s
+549 Rafinează 2–3 tipuri de dispunere: limită de timp pe grup, s (0 = oprit)
+550 PC slab (până la 4 nuclee, 8 GB RAM): limite mai scurte și 4 procese de lucru. Variantele rulează în continuare în paralel. Bazinul de dispuneri și rafinarea sunt activate, deci numărul de tipuri de dispunere este de obicei același ca în modul Mediu; numărul de coli poate fi puțin mai mare.
+551 PC de birou obișnuit (4–8 nuclee): setări echilibrate. Implicit.
+552 PC performant (8+ nuclee, 16+ GB): limite mai lungi, 16 procese de lucru, mai multă rafinare, 3 alternative și mai multe perechi de comutatoare pentru rezultate mai bune și mai multe opțiuni; calculele durează de câteva ori mai mult.
+553 Setați manual toate limitele și numerele (câmpurile de mai jos devin editabile).
+554 Presetările Ușor / Mediu / Greu stabilesc limitele de timp, procesele de lucru CP-SAT, alternativele și perechile de comutatoare (câmpurile de mai jos sunt doar pentru citire). În modul Manual, editați câmpurile de mai jos.\nModul nu depinde de numărul de nuclee ale CPU, deci același mod dă același rezultat pe orice PC; PC-urile mai lente durează mai mult. Recomandarea bazată pe nuclee apare în dreapta.
+555 Limite de timp pentru solverele exacte. O limită mai mare poate îmbunătăți rezultatul (mai puține coli de emis),\ndar durează mai mult. Numărul de tipuri de dispunere se dovedește de obicei în câteva secunde.
+556 Piese de stoc (bifați piesele din registrul de intrare):
+557 Selectați piesele de stoc care pot fi tipărite peste tirajul comandat fără limită de toleranță în plus (surplusul merge în stoc). Se aplică atunci când „Piese de stoc” este setat la Da.
+558 Caută minimul N și toleranța minimă în plus/în minus care elimină încălcările sau un tip de dispunere.
+559 În registrul de intrare, „+” în Colors / lac pe bază de apă trecerea 1 / lac pe bază de apă trecerea 2 / Lacquer_UF separă fața (înainte de „+”) de verso (după „+”).\nLimitele de cerneluri, CMYK/Pantone, fiecare trecere de lac pe bază de apă și lacul UV se verifică separat pentru fiecare parte.
+560 Da (implicit): aceleași date de intrare și setări dau același rezultat pe orice PC, cu un număr fix de procese de lucru CP-SAT și limite de timp deterministe. Nu: mai rapid pe PC-uri cu mai multe nuclee, dar rezultatele pot varia ușor între rulări.
+561 Implicit: Nu (v3.6.3). Rezultatele depind numai de registrul de intrare și de setări. Da: cele mai bune dispuneri sunt salvate în dosarul cache de lângă aplicație și folosite ca punct de plecare pentru următorul calcul al aceleiași comenzi (chiar și după schimbarea setărilor, dacă dispunerea rămâne validă).
+562 Da: toate dispunerile găsite de euristică, de modelul exact, din cache, din rulările pe piese individuale și pe perechi sunt strânse într-un bazin; un model separat alege cea mai bună combinație de tipuri de dispunere și tiraje.
+563 Da: adaugă o foaie „Obstacole” care arată ce piesă sau regulă împiedică eliminarea unui tip de dispunere.
+564 De la 1 la 7. O coală nu poate conține mai mult de 7 cerneluri (lacul pe bază de apă are o secțiune separată).
+565 Introduceți întotdeauna procente: 15 sau 15% înseamnă 15%; 0,5 înseamnă 0,5%. Până la 999.999.999% (practic nelimitat).
+566 Introduceți întotdeauna un procent. 0 interzice tirajul în minus; 100 sau mai mult permite tipărirea până la 1 exemplar (o piesă nu poate avea tiraj zero).
+567 Toleranța se aplică la cel mult N piese (le alege programul); toate celelalte piese se tipăresc în tirajul comandat exact.\nPentru sugestii vedeți foile „Rezerva de tipuri”, „Blocarea grupurilor” și „Costul tipurilor”.
+568 Aranjează piesele pe coli. Registrul de intrare nu este modificat; rezultatele se salvează într-un fișier separat.
+570 Da: piesele de stoc selectate pot fi tipărite peste tirajul comandat fără limită de toleranță în plus; surplusul merge în stoc și nu se numără în N.\nNu (implicit): pentru toate celelalte piese se aplică toleranța normală.
+571 Nu (implicit): coloana „Poziții de clișee pentru folie” limitează la numărul de clișee numărul de poziții pe care le poate ocupa o piesă pe o coală.\nDa dezactivează această limită și permite achiziția de clișee suplimentare; numărul de cumpărat apare în coloana „Clișee pentru folie de cumpărat” din foaia „Rezumatul pieselor”.\nAceastă coloană se aplică numai pieselor cu folie (coloana „Culoarea foliei” sau coloana veche Foil).
+572 O alternativă poate folosi până la acest procent de coli în plus (inclusiv reglajul) față de rezultatul principal.
+573 În registrul de intrare, „+” în Colors, în coloanele de lac pe bază de apă pentru prima și a doua trecere și în Lacquer_UF separă fața (înainte de „+”) de verso (după „+”).\nFiecare trecere de lac pe bază de apă, limita de cerneluri, CMYK/Pantone și lacul UV se verifică separat pentru fiecare parte.
+574 Activat: setările dvs., limitele de timp, scara și tema sunt salvate în user_settings.json și au prioritate față de cele implicite (settings.json) data viitoare.\nDezactivat: aplicația pornește de fiecare dată cu setările implicite.
+575 Restabilește toate câmpurile la valorile implicite (settings.json). Este necesară confirmarea.
+576 Șterge dispunerile salvate din dosarul cache. Următorul calcul începe de la zero.
+577 Creează în dosarul selectat un șablon de registru de intrare cu exemple de valori valide în fiecare coloană, plus un ghid al condițiilor (.md). Aceste fișiere pot fi date unui AI pentru a converti tabelele managerilor în formatul calculatorului.
+578 Deschide dosarul aplicației și selectează fișierul de setări (user_settings.json sau settings.json) pentru a-l putea trimite altui utilizator în vederea comparării rezultatelor.
+579 Coloana „Culoarea foliei” (sau coloana veche Foil). Nivel COALĂ: Permis lasă piesele cu și fără folie să împartă o coală; Interzis cere ca coala să conțină numai piese cu folie sau numai piese fără folie.\nDacă piesele fără folie pot împărți o bandă este controlat de „Elemente de folie pe o bandă”.
+580 Materialul foliei provine din coloana „Culoarea foliei” și este normalizat cu dicționarul de materiale (de exemplu Argintiu). O bandă folosește întotdeauna un singur material.
+581 O bandă este o coloană de-a lungul laturii mai lungi a colii. Culorile de folie diferite nu pot împărți niciodată o bandă.\n„Un element de folie pe bandă” permite doar același element.\n„Un element și piese fără folie” permite un element și piese fără folie.\n„Elemente de folie diferite; fără piese fără folie” permite elemente diferite, dar nicio piesă fără folie.\n„Elemente de folie diferite și piese fără folie” (implicit) permite totul laolaltă.\nDacă nu sunt destule clișee pentru a umple o bandă (primul și al treilea mod), cumpărați mai multe clișee sau permiteți o coală parțială.
+582 Permite pieselor care folosesc doar cerneluri CMYK să împartă o coală cu piese Pantone.
+583 Coloana Lacquer_UF. Două lacuri UV diferite nu pot fi folosite niciodată pe aceeași coală.
+584 Coloana Embossing. Omogen: toate piesele folosesc același clișeu sau niciunul. Un element fără embosare: un clișeu poate fi combinat cu piese fără embosare. Orice amestec (implicit): clișee diferite și piese fără embosare pot împărți o coală.
+585 Coloana Debossing. Omogen (implicit): toate piesele folosesc aceeași valoare de debosare sau niciuna. Modul mixt permite o singură valoare de debosare împreună cu piese fără debosare.
+586 Normele de reglaj din registrul cu norme: un procent din tirajul dispunerii, în funcție de pasul tirajului și de numărul de culori.
+587 Toleranța în plus/în minus se aplică la cel mult acest număr de piese din comandă. Toate celelalte piese se tipăresc exact în tirajul comandat. Aplicația alege ce piese primesc toleranța.
+588 Numărul maxim de tipuri de dispunere diferite (T1, T2, …) pe care poate apărea aceeași piesă. 1 înseamnă că fiecare piesă apare pe un singur tip de dispunere; 0 înseamnă nelimitat; valoarea implicită este 2. Această restricție se aplică euristicii, modelului exact, variantelor și autoverificării (V49).
+589 Doar pentru o coală REZIDUALĂ: folosiți când o piesă nu poate umple singură o coală (de exemplu pentru că are doar două clișee pentru folie), iar o coală plină ar cere un tip de dispunere în plus sau ar încălca toleranța.\nDa permite un tip de dispunere parțial pe grup de piese compatibile; pozițiile goale sunt minimizate (în schemă apar ca „○ poziție goală”).\nNu (implicit): piesele compatibile umplu pozițiile rămase conform regulilor de toleranță (N piese cu toleranță și „Piese de stoc”).
+590 „Coala reziduală parțială” se aplică numai unei piese rămase care nu poate umple singură o coală (vedeți sfatul câmpului).
+591 „Număr maxim de tipuri de dispunere pe piesă” limitează pe câte tipuri de dispunere diferite poate apărea aceeași piesă (0 înseamnă nelimitat).
+592 Opriți calculul? Rezultatul acestei rulări nu va fi salvat.
+593 Acest rezultat nu are variante (calculul a fost rulat fără variante).
+594 Alegeți unde se salvează șablonul de intrare și ghidul condițiilor
+595 „Piese de stoc” este Da, dar nu este selectată nicio piesă (vedeți fila „Tiraj, toleranță, reglaj”).
+596 Setările mele au fost salvate (user_settings.json).
+597 „Ține minte setările mele” este dezactivat; data viitoare se vor folosi valorile implicite.
+598 Restabiliți la valorile implicite toți parametrii, limitele de timp și structura datelor?
+599 Selectați un registru Excel existent (nu un fișier temporar ~$…).
+600 Setările au fost aplicate în fila Parametri.\nRulați „Generează planul de tipărire” pentru a obține un rezultat complet cu aceste setări.
+601 Reguli pentru registrul selectat și setările curente
+602 Calculul încă rulează. Îl anulați și închideți aplicația?
+603 Setările curente diferă de cele implicite (settings.json).\n\nLe salvați în user_settings.json și afișați acel fișier? „Ține minte setările mele” va fi activat.\nNu — afișați settings.json implicit (NU corespunde setărilor curente).
+604 \nDați ambele fișiere AI-ului: șablonul arată formatul, ghidul explică regulile.
+605 settings.json nu a fost găsit; au fost aplicate setările implicite. Salvați-le cu butonul „Salvează settings.json”.
+606 settings.json: antet de coloană gol pentru 
+607 settings.json: două coloane au același antet
+608 settings.json: numele foii cu piese (sheets → parts) nu poate fi gol
+609 unități de timp deterministe (≈ secunde pe un PC cu 8 nuclee; mai mult pe un PC mai lent)
+610 Cele mai bune alternative fără încălcări (vedeți foaia „Variante de calcul”):
+611 Pentru a aplica setările unei alternative, folosiți „Aplică alternativa…”.
+612 Nu au fost găsite alternative fără încălcări mai bune decât rezultatul principal.
+613  apeluri ale solverului au fost oprite de limita de timp real, nu de cea deterministă; această parte a rezultatului poate diferi pe alt PC (vedeți foaia „Durata etapelor”). Pentru CP-SAT setați settings.json → solver → det_wall_cap_sec = 0; pentru soluția de rezervă PuLP/HiGHS/CBC (fără CP-SAT) măriți limita de timp a consilierului.
+614 O coală conține {L} benzi × {S} poziții pe bandă = {POS}. O bandă este o linie în direcția de alimentare: {SPOS}. Fără folie grila este {PLAIN}; cu folie este {FOILG} (o bandă merge de-a lungul unei coloane pe latura mai lată a colii). Coala este alimentată cu latura lată înainte și nu se rotește. Fiecare poziție păstrează aceeași piesă pe tot tirajul. Schema și PDF-ul identifică fiecare poziție și arată folia, embosarea, lacul pe bază de apă/UV, cernelurile CMYK/Pantone și procesele de pe verso. Marginile celulelor arată pe ce parte este lacul UV; umplerile foliei arată materialul real al foliei (alb înseamnă fără folie; violet înseamnă necunoscut).
+615 În Colors, în ambele coloane de lac pe bază de apă și în Lacquer_UF, textul dinaintea „+” descrie fața, iar cel de după descrie verso-ul. Cele două coloane de lac pe bază de apă indică independent prima și a doua trecere. Folia nu se împarte pe părți. Limitele de cerneluri, compatibilitatea CMYK/Pantone și regulile de lac se verifică separat pentru fiecare parte; regulile pentru verso se aplică numai pieselor tipărite pe verso. Reglajul folosește numărul de cerneluri al părții mai mari. Rezultatele și schemele arată ambele treceri de lac pe bază de apă, lacul UV și cernelurile pe părți. Comutatorul care controlează dacă piesele tipărite pe verso pot fi amestecate cu piese doar pe față este activat implicit.
+616 Culorile din coloana de intrare sunt combinate pe coală și verificate separat pentru față și verso. Punctul și virgula este separatorul standard; virgulele sunt acceptate cu un avertisment. CMYK înseamnă Cyan, Magenta, Yellow și Black. Fiecare parte poate folosi cel mult limita de cerneluri configurată și niciodată mai mult de șapte cerneluri. O piesă care singură depășește limita nu poate fi amplasată. Numele cernelurilor sunt normalizate după majuscule, spații și litere chirilice/latine asemănătoare. O bară oblică, un ampersand, „și” sau echivalentul său ucrainean între nume nu este tratat ca separator și produce un avertisment.
+617 Când este permis, o piesă care folosește doar cerneluri CMYK poate împărți o coală cu o piesă care folosește cerneluri Pantone. Când este interzis, ele trebuie tipărite pe coli separate. Limita numărului de cerneluri se aplică întotdeauna.
+618 Lacul pe bază de apă se introduce în coloane separate pentru prima și a doua trecere; „+” separă independent fața și verso în fiecare coloană. Pe fiecare parte, piesele trebuie să folosească același lac de prima trecere (sau toate să-l omită). Lacurile cu nume diferite din coloana celei de-a doua treceri nu pot împărți niciodată o coală. Implicit, piesele care cer a doua trecere nu pot fi amestecate cu cele care nu o cer; activarea comutatorului permite acest amestec de prezență/absență dacă lacul numit de a doua trecere este altfel același. Numele sunt normalizate după majuscule, spații în plus și litere chirilice/latine asemănătoare.
+619 Când este permis, piesele cu lac UV pot împărți o coală cu piese fără lac UV. Când este interzis, o coală trebuie să conțină un singur tip comun de lac UV sau doar piese fără lac. Două tipuri diferite de lac UV nu pot împărți niciodată o coală.
+620 O piesă este ștanțată cu folie când coloana Culoarea foliei (sau coloana veche Foil) este completată. Când este permis, piesele cu și fără folie pot împărți o coală. Când este interzis, o coală trebuie să conțină numai piese cu folie sau numai piese fără folie.
+621 Materialul foliei este citit din Culoarea foliei și normalizat cu dicționarul materialelor de folie; de exemplu „Argintiu” și „folie argintie” se potrivesc cu argintiu. O valoare este recunoscută numai când întreaga celulă numește un singur material din dicționar; cuvintele în plus creează un material separat nerecunoscut și un avertisment. Valorile vechi Foil sunt normalizate după numele culorii, iar numele necunoscute rămân distincte. Cuvintele de poziție nu influențează identitatea materialului. Într-o singură bandă este permis un singur material de folie. Benzi diferite pot folosi materiale diferite numai dacă acest comutator este activat; altfel întreaga coală este limitată la un singur material. Benzile de folie parțial goale sunt acceptate numai de modurile aplicabile pentru elementele de folie.
+622 O bandă este o coloană de-a lungul laturii mai late a colii. Un element de folie este materialul normalizat plus valoarea Elemente de ștanțare cu folie; un model gol înseamnă că elementul este doar materialul. În formatul vechi Foil, descriptori de poziție diferiți pot defini elemente diferite. O bandă nu poate amesteca niciodată materiale de folie. Cele patru moduri controlează dacă o bandă poate conține unul sau mai multe elemente de folie și dacă piesele fără folie o pot împărți. În modurile care cer o bandă de folie plină, lipsa clișeelor cere cumpărarea de clișee sau activarea unei coli reziduale parțiale; altfel piesa nu poate fi amplasată. Valorile vechi ale comutatoarelor sunt mapate pe modurile curente corespunzătoare.
+623 O celulă Embossing completată identifică un clișeu de embosare. „Doar coală omogenă” cere ca toate piesele de pe o coală să aibă același element de embosare sau niciunul. „Un element fără embosare” permite un element împreună cu piese fără embosare. „Orice amestec” permite elemente diferite și piese fără embosare. Setările mai vechi EmbossNoneMix sunt convertite în modul curent echivalent, cu o notificare.
+624 Coloana Debossing identifică procesul de debosare. În modul omogen implicit, o coală conține o singură valoare comună de debosare sau doar piese fără debosare. Modul mixt permite o singură valoare de debosare împreună cu piese fără ea. Valori diferite de debosare nu pot împărți niciodată o coală.
+625 Poziții de clișee pentru folie este numărul maxim de poziții ale acestei piese pe un tip de coală. Valorile precum „10+10” se adună; fracțiile se rotunjesc în jos. Gol sau zero după rotunjire înseamnă nelimitat, cu o notificare pentru o fracție pozitivă care se rotunjește la zero. Limita este ignorată pentru piesele fără folie.
+626 Când achiziția de clișee suplimentare pentru folie este dezactivată (implicit), datele Poziții de clișee pentru folie limitează câte poziții ale unei piese pot apărea pe un tip de coală. Când este activată, limita este ridicată; rezumatul pieselor raportează pozițiile maxime și clișeele suplimentare de cumpărat. Limita de intrare se aplică numai pieselor cu o valoare Culoarea foliei (sau Foil vechi).
+627 Implicit, fiecare poziție a colii trebuie să conțină o piesă. Dacă o limită de clișee pentru folie lasă poziții necompletate, piesele compatibile le pot umple conform regulilor de toleranță și de stoc. Când coli reziduale parțiale sunt permise, modelul exact CP-SAT poate lăsa poziții goale pe cel mult un tip de coală per grup de compatibilitate, și numai când este necesar pentru a reduce numărul de tipuri sau a evita încălcări ale toleranței; pozițiile goale sunt minimizate. Euristica folosește coli parțiale numai când altfel o piesă nu poate fi amplasată. Pozițiile goale sunt marcate în scheme și numărate în raportul despre tipurile de coli. Solverele de rezervă PuLP/HiGHS/CBC nu construiesc coli parțiale.
+628 Când modul de stoc este activat, piesele selectate pot fi tipărite peste tirajul comandat fără limită superioară de toleranță; surplusul este stoc și nu consumă rezerva comună pentru piesele tipărite în toleranță. Producția în minus se numără în continuare în acea rezervă. Piesele de stoc pot ajuta la umplerea unei coli când o altă piesă nu o poate umple singură. Numele selectate care lipsesc din datele de intrare sunt ignorate cu o notificare.
+629 Numărul de benzi de folie nu poate depăși cele {L} benzi ale dispunerii sau limita de {MF} stații de folie a mașinii. Limita efectivă pentru această rulare este {FF}. Utilizatorii nu pot modifica această constantă a mașinii. Schemele, legendele și PDF-urile acceptă orice număr configurat de benzi.
+630 Toleranțele în plus și în minus sunt întotdeauna procente. O piesă poate ieși din toleranță numai dacă se numără printre cele cel mult N piese care au voie să o folosească; toate celelalte piese trebuie să corespundă exact tirajului comandat. Solverul alege ce piese folosesc rezerva. Toleranța se verifică pe coli nete, nicio piesă nu poate avea producție zero, iar încălcările sunt raportate cu cauza lor. Rezumatul pieselor marchează tirajele exacte ca OK, iar piesele care folosesc toleranța separat.
+631 Programul alege automat tirajul pentru fiecare tip de coală. Tirajul unui tip nu poate fi mai mic decât numărul minim configurat de coli nete.
+632 O piesă poate apărea pe cel mult N tipuri de coli diferite. N = 1 păstrează tot tirajul ei pe o singură dispunere; N = 0 înseamnă nelimitat, iar valoarea implicită este 2. Această limită se aplică pe tot parcursul planificării, rezolvării exacte, analizei costurilor, sfaturilor și variantelor de calcul. Rezumatul pieselor arată numărul real și numele tipurilor; autoverificarea independentă verifică limita. O limită mai mică poate crește numărul de tipuri, surplusul sau încălcările toleranței.
+633 Reglajul se calculează ca procent din colile nete ale unui tip de coală folosind templates/makeready_norms.xlsx. Intervalul aplicabil se alege după numărul de coli; grupul mașinii este cel mai mic număr de cerneluri acceptat care este cel puțin egal cu numărul de cerneluri al colii, iar din acel grup se folosește norma activă cea mai mare. Normele de mașină lipsă produc un avertisment. Modelul exact CP-SAT minimizează colile nete împreună cu reglajul, dar Excel-ul, schemele și PDF-ul livrate raportează numai coli nete.
+634 Aceeași ordine de prioritate este folosită de modelul exact, bazinul de dispuneri, rafinare și planul final: nu se încalcă niciodată regulile stricte de compatibilitate sau ale mașinii; mai întâi se minimizează piesele în afara toleranței și mărimea fiecărei abateri; apoi piesele care depășesc rezerva comună N; apoi tipurile de coli; cu colile parțiale activate, se minimizează pozițiile goale; apoi numărul de piese care folosesc toleranța, totalul colilor nete plus reglajul și, în final, dispersia tirajelor. N este comun pentru întreaga comandă, deci solverul evaluează combinații între grupurile de compatibilitate în loc să consume rezerva în ordinea procesării. Euristica rulează prima, apoi piesele compatibile sunt rezolvate grup cu grup. Solverele se încearcă în ordinea: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, apoi euristica. CP-SAT acceptă tiraje arbitrare de coli și poate demonstra un minim global; solverele de rezervă folosesc tiraje candidate. Dacă o limită de timp împiedică demonstrarea minimului, solverul exact testează și dacă este posibil un tip în minus. Rezultatul este acceptat numai dacă îmbunătățește euristica; apoi dispunerile și tirajele duplicate sunt rafinate, iar ieșirea este verificată independent.
+635 Limitele de timp ale solverelor se configurează în aplicație sau în settings.json. Limite separate se aplică rezolvării principale pe grup de compatibilitate, consilierului pe sugestie, variantelor de calcul pe grup, rafinării numărului de coli și analizei costului tipurilor pe număr candidat de tipuri. Limitele mai mari pot îmbunătăți rezultatul, dar durează mai mult; o căutare a numărului de coli limitată în timp poate folosi întreaga rezervă. Valorile nevalide sau în afara intervalului opresc procesarea cu o eroare explicativă.
+636 Raportul Rezerva de tipuri arată pentru fiecare grup de compatibilitate piesele, tirajele, numărul de tipuri din euristică și cel final, limita inferioară garantată, minimul demonstrat, rezerva și sugestiile consilierului. Sugestiile testează cele mai mici concesii individuale de toleranță sau modificări ale comutatoarelor care ar putea elimina un tip, apoi sunt verificate în Variante de calcul. CP-SAT folosește o limită de timp deterministă când este disponibilă; rezultatele disting între găsit, demonstrat imposibil și nestabilit în limită. Obiectivul, limita inferioară și decalajul fazei B sunt raportate când sunt disponibile.
+637 Raportul Blocarea grupurilor explică ce regulă împiedică fiecare pereche de grupuri de compatibilitate să împartă o coală — de exemplu limite de cerneluri, CMYK/Pantone, lac, folie sau embosare — și dacă un comutator ar putea elimina conflictul.
+638 Analiza costului tipurilor testează numere totale de tipuri de la limita inferioară garantată până la două peste rezultat. Pentru fiecare candidat raportează colile nete ale celui mai bun plan, cu reglajul inclus în funcția obiectiv, și surplusul. Indicatorul Pareto identifică rândurile care nu sunt dominate simultan la numărul de tipuri, coli și surplus. Starea distinge un minim demonstrat de cel mai bun rezultat găsit în limita de timp.
+639 Dispunerile fezabile găsite de euristică, de solverul exact, din cache sau prin generare sunt strânse într-un bazin. Un model CP-SAT separat alege o combinație de dispuneri din bazin și tiraje cu aceleași reguli de toleranță, N comun, tipuri pe piesă și reglaj. Rezultatul din bazin este acceptat numai dacă îmbunătățește planul curent; dimensiunea lui apare în raportul Rezerva de tipuri.
+640 Limita inferioară garantată pentru un grup de compatibilitate este maximul dintre cel mai mare subansamblu de piese incompatibile două câte două, numărul minim de tipuri necesar pentru a încăpea toate piesele și numărul minim de tipuri cerut de limitele benzilor de folie. Raportul Rezerva de tipuri explică ce restricție determină limita. Modelul exact încearcă apoi să demonstreze că mai puține tipuri sunt imposibile.
+641 Cu modul reproductibil activat, aceleași date de intrare, setări și versiuni de solver dau același rezultat pe computere diferite; un computer mai lent poate dura mai mult. O limită de siguranță opțională în timp real poate opri o rulare și este înregistrată în Durata etapelor. Cache-ul soluțiilor poate refolosi dispuneri valide din rulări anterioare, deci dezactivați-l pe ambele computere când comparați rezultate. Fișierele de ieșire sunt publicate numai după autoverificare; anularea unei rulări șterge numai fișierele acelei rulări.
+642 După rezolvarea exactă și selecția din bazin, rafinarea locală fixează majoritatea dispunerilor și rezolvă din nou piesele pe grupuri selectate de două sau trei dispuneri. Acceptă o modificare numai când se îmbunătățește întreaga funcție obiectiv și se repetă până la atingerea limitei de rafinare. Rafinarea poate îmbunătăți un plan, dar nu demonstrează numărul minim de tipuri. Progresul și câștigurile apar în raportul Rezerva de tipuri.
+643 Modurile Ușor, Mediu și Greu stabilesc limitele de timp ale solverelor, procesele de lucru CP-SAT, efortul de rafinare, alternativele și testele cu perechi de comutatoare; modul Manual lasă aceste setări utilizatorului. Modul ales nu depinde de numărul de nuclee ale computerului. În modul reproductibil, același mod dă același rezultat, deși un computer mai lent poate dura mai mult. O recomandare de mod este disponibilă în setările Solver și timp.
+644 Aplicația dezactivează sau avertizează asupra setărilor care intră în conflict cu alte alegeri. De exemplu, interzicerea amestecului de folie și piese simple face indisponibile modurile care cer piese simple pe o bandă de folie. O limită zero de piese cu toleranță dezactivează câmpurile de toleranță; toleranța zero în plus și în minus dezactivează limita N; cererea de zero alternative dezactivează rezerva lor de coli. Setările vechi aflate în conflict sunt corectate cu o notificare.
+645 Pentru cele mai mari grupuri eligibile, solverul poate găsi planuri suplimentare cu același număr de tipuri, fără încălcări și cu totalul colilor (reglaj inclus) în procentul configurat față de planul principal. Fiecare alternativă diferă prin cel puțin o pereche de piese care împart o coală. Alternativele trec prin aceleași verificări independente de fezabilitate ca planul principal.
+646 Pentru grupurile peste limita lor inferioară, consilierul testează fiecare piesă eliminându-i limita superioară de toleranță și eliminând piesa, prin rezolvări exacte scurte. Raportează dacă aceasta demonstrează posibilă o reducere cu un tip, o demonstrează imposibilă sau nu poate stabili nici una în limita de timp. CP-SAT poate identifica un nucleu de piese responsabile de infezabilitate și poate evita verificările redundante. Un raport separat listează modificările de reguli care ar putea elimina un tip; rezultatele nedemonstrate nu sunt prezentate niciodată ca imposibile.
+647 Coloanele opționale PartTolPlusPct și PartTolMinusPct stabilesc toleranțele în plus și în minus ale unei piese individuale ca procente (de exemplu 15 înseamnă 15%). Celulele goale folosesc toleranța globală. Limita comună privind numărul de piese care folosesc toleranța se aplică și acestor piese.
+648 Fiecare rulare înregistrează timpul scurs și timpul CPU pentru citirea datelor de intrare, euristică, rezolvarea exactă, consilier, analiza costului tipurilor, alternative, analiza obstacolelor, variante, Excel, PDF și autoverificare. Raportul include apelurile solverului, limitele de timp atinse, optimele demonstrate, timpul determinist și costul său aproximativ specific mașinii. Duratele nu influențează planificarea. Scenariile reproductibile echivalente sunt calculate o singură dată și refolosite.
+649 După planificare, aplicația validează independent registrul, schemele și PDF-ul. Verificările acoperă toleranțele și N comun, tirajele și reglajul, cernelurile și lacurile pe părți, folia și embosarea, capacitățile colilor, grupurile, rezervele, dispunerile duplicate, integritatea fișierului de intrare, variantele și rezultatele consilierului, limitele de tipuri pe piesă și coerența rapoartelor. Rezultatele apar în foaia Autoverificare; orice verificare eșuată marchează starea generală ca eroare.
+650 Variantele de calcul compară planul principal cu setările standard, un plan doar euristic, modificări individuale de parametri, combinații de comutatoare, setări de toleranță, numere minime de coli și combinații selectate. Setările care nu pot afecta comanda sunt raportate fără recalculare. Căutările binare pot găsi cel mai mic N sau cea mai mică toleranță care elimină încălcările sau un tip. Raportul arată modificările, diferențele de coli nete, dacă minimul este demonstrat, recomandările și calitatea Pareto; graficul reprezintă tipurile în funcție de colile nete. Scenariile pot rula în paralel, iar o variantă selectată poate fi aplicată în aplicație.
+651 Numele pieselor trebuie să fie unice; numele duplicate sunt o eroare de intrare și trebuie combinate. Tirajele trebuie să fie numere întregi mai mari sau egale cu zero; rândurile cu tiraj zero sunt sărite. Celulele goale și o liniuță înseamnă fără valoare. Tirajele, toleranțele și numerele minime de coli negative nu sunt permise. Spațiile din numere precum „10 000” sunt ignorate. Formulele nu sunt recalculate, codurile păstrează zerourile de la început, iar registrul de intrare nu este modificat niciodată; rezultatele se scriu într-un fișier nou.
+652 Toate setările de planificare se configurează în aplicație și se salvează în settings.json. O foaie Parametri în registrul de intrare nu este necesară și este ignorată cu o notificare. Numele foii de intrare, rândul de antet și numele coloanelor se configurează în settings.json. Dacă registrul nu are foaia Piese și conține o singură foaie, se folosește acea foaie. Folosiți comanda pentru șablonul de intrare pentru a obține un registru cu valori acceptate și explicații.
+653 da
+654 Text (celulele numerice sunt citite și ele ca text). Trebuie să fie unic; se face distincție între majuscule și minuscule, iar spațiile în plus sunt comprimate.
+655 Un nume gol într-un rând nevid sau un nume duplicat este o EROARE; combinați rândurile aceleiași piese.
+656 Număr întreg >= 0: o celulă numerică, un text precum „10 000” sau „5000,0” cu parte fracționară zero. Zero sare peste rând.
+657 Gol, text nenumeric, tiraj fracționar, valoare negativă sau formulă fără valoare în cache este o EROARE.
+658 da (poate fi gol)
+659 Separați cernelurile cu punct și virgulă; virgulele sunt acceptate cu un avertisment. CMYK înseamnă Cyan, Magenta, Yellow și Black. Folosiți „+” pentru a separa fața și verso. Fiecare parte este limitată la maximul configurat (niciodată peste 7).
+660 Depășirea limitei de cerneluri este o EROARE. Virgulele în loc de punct și virgulă și semnele plus în plus sunt acceptate cu un avertisment.
+661 Lac pe bază de apă, prima trecere. Folosiți „+” pentru a separa fața și verso.
+662 O valoare fără cuvânt-cheie de lac ({keywords}) produce un avertisment, deoarece poate fi o notă.
+663 Lac pe bază de apă, a doua trecere. Folosiți „+” pentru a separa fața și verso. Cele două treceri sunt independente.
+664 Numele lacului UV; folosiți „+” pentru a separa fața și verso.
+665 Aceeași verificare a cuvintelor-cheie de lac ca la lacul pe bază de apă; cuvintele-cheie acceptate includ {keywords}.
+666 nu (gol înseamnă fără folie)
+667 Introduceți doar materialul foliei, de exemplu Argintiu sau Auriu. Materialul este normalizat cu dicționarul din secțiunea 5.
+668 Culorile necunoscute sau cuvintele în plus sunt acceptate ca material separat, cu un avertisment.
+669 nu
+670 Modelul sau elementul clișeului pentru folie, de exemplu „__/__” sau „Frunză”. Clișeul este materialul plus modelul; un model gol înseamnă doar materialul.
+671 Un element fără culoarea foliei este o EROARE. Notele sau datele din element produc un avertisment.
+672 Format vechi folosit înainte de versiunea 3.7.0, cu material și element într-o singură valoare (de exemplu „Argintiu __/__”). Încă acceptat, dar nefolosit în acest șablon.
+673 Completarea acesteia împreună cu noile coloane de culoare sau element al foliei în același rând este o EROARE.
+674 Numele clișeului de embosare. Gol înseamnă fără embosare.
+676 Procesul sau numele clișeului de debosare. Gol înseamnă niciunul.
+677 Numărul maxim de poziții ale acestei piese pe o coală. Număr întreg, zecimal rotunjit în jos sau sumă precum „10+10”. Gol sau zero înseamnă nelimitat; se aplică numai pieselor cu folie.
+678 Un text nevalid sau o valoare negativă este o EROARE. O valoare pentru o piesă fără folie este ignorată cu un mesaj informativ.
+679 Text; zerourile de la început sunt păstrate (de exemplu „00123456”). O celulă numerică este citită ca cifrele ei; vedeți secțiunea 8 pentru avertismentele privind formatul numerelor.
+680 Text sau număr. Afișat lângă piesă în rezultat.
+681 Toleranța în plus specifică piesei, în procente. Gol folosește toleranța globală a aplicației.
+682 Valorile negative, textul nenumeric sau valorile peste 999.999.999 sunt o EROARE.
+683 Toleranța în minus specifică piesei, în procente. Gol folosește toleranța globală a aplicației.
+684 La fel ca toleranța în plus.
+685 Cheie internă
+686 Antetul din registru
+687 Obligatoriu
+688 Rând Excel
+689 Ce demonstrează acest exemplu
+690 Mesajul calculatorului
+691 Tiraj citit
+692 Cerneluri față
+693 Cerneluri verso
+694 Lac pe bază de apă față
+695 Lac pe bază de apă verso
+696 Lac pe bază de apă trecerea 1, față
+697 Lac pe bază de apă trecerea 1, verso
+698 Lac pe bază de apă trecerea 2, față
+699 Lac pe bază de apă trecerea 2, verso
+700 Lac UV verso
+701 Culoarea foliei (ca introdusă)
+702 Culoarea foliei (normalizată)
+703 Elemente de ștanțare cu folie la cald
+704 Clișeu pentru folie (culoare + model)
+705 Poziții maxime (clișee)
+706 Coloană
+707 Ce se introduce
+708 Ce se întâmplă dacă este nevalid
+709 Culoare
+710 Cuvinte-cheie (începuturi de cuvânt; UK / EN)
+711 Intrare în celulă
+712 Cum o citește calculatorul
+713 Format corect
+714 Șablon de intrare Print Plan Solver 
+715  — ghid de format și procesare
+716 1. Sarcina pentru convertorul AI
+717 2. Cum a fost construit acest șablon
+718 3. Cerințe pentru registru
+719 4. Reguli de introducere a datelor
+720 4.1. General
+721 4.2. Ghid al coloanelor
+722 4.3. Cum influențează fiecare coloană planul
+723 5. Dicționarul culorilor foliei (normalizare pentru „
+724 6. Date de intrare respinse (erori)
+725 7. Acceptate cu avertismente (corectați la sursă când este posibil)
+726 8. Intrări ambigue: acceptate, dar neinterpretate așa cum s-a intenționat
+727 9. Mesajele calculatorului afișate pentru acest șablon
+728 10. Fluxul de conversie cu AI
+729 Rând minim
+730 Tiraj ca număr întreg
+731 Tiraj ca text cu separator al miilor
+732 Tiraj cu spațiu insecabil
+733 Tiraj ca text fără separatori
+734 Tiraj cu parte zecimală zero
+735 Tiraj mic
+736 Tiraj foarte mare
+737 Tiraj zero
+738 Prescurtare CMYK
+739 CMYK dezvoltat
+740 O singură cerneală
+741 CMYK plus un Pantone
+742 Nume complete Pantone
+743 Șapte cerneluri pe față
+744 Doar Pantone, fără CMYK
+745 Majuscule amestecate și spații în plus
+746 Același Pantone cu C latin
+747 Cerneluri separate prin virgule
+748 Pantone introdus ca număr
+749 Fără cerneluri, doar lac
+750 CMYK pe față și verso
+751 Verso cu Pantone
+752 Verso doar negru
+753 Doar verso
+754 Șapte cerneluri pe verso
+755 Semn plus în plus
+756 Lac mat pe bază de apă
+757 Lac lucios pe bază de apă
+758 Numele lacului fără „pe bază de apă”
+759 Lac pe bază de apă în ambele treceri
+760 Lac pe bază de apă pe față și verso
+761 Lac pe bază de apă doar pe verso
+762 Lac pe bază de apă de trecerea a 2-a doar pe verso
+763 Același lac cu altă grafie
+764 Lac UV: lucios
+765 Lac UV: mat
+766 Lac UV introdus în ucraineană
+767 Lac UV pe față și verso
+768 Lac UV doar pe verso
+769 Lac UV cu nume personalizat
+770 Lac pe bază de apă și lac UV împreună
+771 Doar embosare
+772 Doar debosare
+773 Embosare și debosare împreună
+774 Embosare cu altă grafie
+775 Limită de clișee pentru folie fără folie
+776 Cod ca text cu zerouri la început
+777 Cod alfanumeric
+778 Cod ca număr fără formatare
+779 Cod și Articol nou goale
+780 Toleranță ca numere
+781 Toleranță ca text cu semne de procent
+782 Toleranță cu virgulă zecimală
+783 Toleranță zero
+784 Doar toleranță în plus
+785 Toleranță în plus foarte mare
+786 Toate coloanele: față, verso, lacuri, folie argintie
+787 Folie aurie, Pantone și trecere separată de lac
+788 Folie verde, șapte cerneluri, lac UV doar pe verso
+789 Doar verso, cu lac și debosare
+790 Folie holografică și embosare, fără Pantone
+791 Piesă de stoc: tiraj mare, fără toleranță
+792 Nu sunt disponibile alternative pentru acest rezultat (calculul a fost rulat fără alternative).
+793 Recomandat
+794 Acceptat; mesaj informativ
+795 Acceptat cu avertisment
+796 Rând sărit
+801 Embosare CCR
+802 Embosare A
+803 Embosare cu semnătura B
+804 Embosare
+805 Lac mat
+806 Pe bază de apă mat
+807 Pe bază de apă lucios
+808 UV lucios
+809 Frunză
+810 Floare
+811 Logo
+812 Frunză jos
+813 Frunză sus

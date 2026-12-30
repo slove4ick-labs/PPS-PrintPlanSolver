@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Poziții de clișee pentru embosare
+1440 Poziții ale unei piese embosate pe coală
+1441 Achiziția de clișee pentru embosare
+1442 Permite achiziția de clișee suplimentare pentru embosare
+1443 Clișee pentru embosare (intrare)
+1444 Clișee pentru embosare de cumpărat
+1445 Clișee pentru embosare de cumpărat, total
+1446 Nu (implicit): coloana „Poziții de clișee pentru embosare” limitează pozițiile unei piese pe coală la numărul de clișee pentru embosare.\nDa elimină această limită și permite cumpărarea de clișee; numărul de cumpărat apare în coloana „Clișee pentru embosare de cumpărat” din foaia „Rezumatul pieselor”.\nColoana se aplică doar pieselor cu embosare (Embossing).
+1447 Poziții de clișee pentru embosare este numărul maxim de poziții ale acestei piese pe un tip de coală (câte clișee pentru embosare există). Același format ca la pozițiile de clișee pentru folie: „10+10” = 20; zecimalele se rotunjesc în jos; gol sau zero înseamnă fără limită. Se aplică doar pieselor cu valoare Embossing. Pentru o piesă cu folie și embosare se aplică cea mai mică dintre cele două limite.
+1448 Când achiziția de clișee suplimentare pentru embosare este dezactivată (implicit), intrarea Poziții de clișee pentru embosare limitează câte poziții ale unei piese pot apărea pe un tip de coală. Când este activată, limita dispare; rezumatul pieselor arată clișeele pentru embosare de la intrare și cele de cumpărat (= poziții maxime pe o dispunere − clișee pentru embosare de la intrare). Achiziția de clișee pentru embosare nu elimină limita clișeelor pentru folie și invers.
+1449 Numărul maxim de poziții ale acestei piese pe o coală (câte clișee pentru embosare există). Întreg, zecimal rotunjit în jos sau sumă precum "10+10". Gol sau zero înseamnă fără limită; se aplică doar pieselor cu embosare.
+1450 Textul nevalid sau o valoare negativă este o EROARE. O valoare pentru o piesă fără embosare este ignorată cu un mesaj informativ.
+1451 Embosare cu limită de clișee
+1452 Limită de clișee pentru embosare fără embosare
+1453 Coloana „Poziții de clișee pentru embosare”: câte poziții ale piesei pot fi pe o coală (câte clișee pentru embosare există).
+1454 Numărul din coloana „Poziții de clișee pentru embosare” se aplică doar pieselor cu embosare; aici Embossing este gol, deci numărul este ignorat (mesaj informativ).
+1455 Poziții max. (clișee pentru embosare)
+1456 Poziții de clișee pentru embosare: câte poziții ale unei piese embosate sunt posibile pe un tip de coală.
+1457 Poziții max. pe coală (embosare)
+1458 Câte clișee pentru embosare trebuie cumpărate: vezi coloana „Clișee pentru embosare de cumpărat” din foaia „Rezumatul pieselor”
+1459 „Poziții de clișee pentru embosare”: pozițiile piesei pe o dispunere nu o depășesc
+1460 „Clișee pentru embosare de cumpărat” = poziții maxime pe o dispunere − clișee pentru embosare de la intrare; fără achiziție — 0
+1461 achiziție de clișee pentru embosare: da
+1462 achiziție de clișee pentru embosare: nu
+1463 nu există coloanele „Clișee pentru embosare de cumpărat”
+1464 „Poziții de clișee pentru embosare” = {0} → 0 după rotunjirea în jos — fără limită
+1465 „Poziții de clișee pentru embosare” = {0}, dar nu este indicată embosare — numărul este ignorat și nu limitează amplasarea
+1466 Nu este necesară nicio acțiune; dacă piesa are embosare, completați „{0}”
+1467 „Permite achiziția de clișee suplimentare pentru embosare” = {0}: limita „Poziții de clișee pentru embosare” nu se aplică
+1468 Piesa poate ocupa cel mult {0} poziții pe coală („Poziții de clișee pentru embosare”) și nu există piese compatibile pentru celelalte {1} poziții: activați „Permite achiziția de clișee suplimentare pentru embosare”, schimbați „Embosare pe o coală” sau măriți valoarea din coloană

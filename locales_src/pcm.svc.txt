@@ -1,0 +1,723 @@
+263 Print planning calculator\nVersion 3.8.0
+276 Current result
+277 Main result
+278 Different ways: processes wey dey run together (0 = auto)
+279 Different ways: most switch pairs
+280 Other layouts for each group
+281 Other ways: most extra sheets, %
+282 Different ways to calculate: time limit for each group, sec
+283 “Wetin dey stop dis?”: time limit for each check, sec
+284 Pool of layouts and main selection model
+285 “Wetin dey stop dis?” analysis
+286 CPU cores: 
+288 From 1 to 7
+289 Enter time values for seconds
+290 For example
+297 E no dey available
+298 Lane na column
+305 Dem no find di file: 
+313 Save settings.json
+315 Di calculator read
+322 Use di settings of di other way
+323 File: 
+327 Dem create two files:\n
+328 \nFolder: 
+332 no possible with di current settings — 
+333 dem choose: 
+335 up to ~
+336  for each part group + polish 
+337 ; different ways — up to ~
+338  for each group for each scenario
+339 Layout types: 
+340  (lower bound 
+341 ; minimum proven: 
+342 ) · clean sheets: 
+343  · violations: 
+344  layouts, 
+348  sec (
+350  · CP-SAT calls: 
+351 , dem reach di time limit: 
+353 Dem no find any wahala
+354 Dem no find am
+358 NOT COMPLETE
+367 Sheet layouts: di part positions dey stay fixed for di whole print run. # = part number (see di legend for right).
+368 Foil: — hot foil stamping (fill — foil colour, key for each sheet header and for di legend; white — no foil, violet — colour wey dem no recognise). Emb.: — embossing (die). WV 1: / WV 2: — water varnishes for di first / second pass for front. UV: — front UV varnish. Blue border: solid thick — front UV, dashed — back UV only, double — UV for both sides. CMYK: — process colours of di part (letter wey miss — di colour no dey). P: — Pantone. Back: — back colours; Back WV 1: / Back WV 2: / Back UV: — back varnishes. Dem dey show varnishes for both sides for di sheet header too.
+369 Application version
+370 Number of layout types
+371 Calculation method
+372 Solvers wey dey available
+373 Solvers wey no dey available
+374 CPU cores
+375 Result wey fit repeat (deterministic mode)
+376 CP-SAT workers
+377 Groups wey start from cache
+378 Solver versions
+379 Comparison between PCs
+380 Layouts for pool (all groups)
+381 Part groups wey fit go together
+382 Guaranteed lower bound for layout types
+383 Gap to di lower bound, layouts
+384 Dem don prove di global minimum layout count
+385 Heuristic layout count
+386 Number of violations
+387 Parts wey di printed quantity no be di same as di order (inside tolerance)
+388 Most parts wey dem allow to differ (N)
+389 Most layouts for one part (real)
+390 Parts wey dem send di extra go stock
+391 Extra go stock, pcs
+392 Partial layouts (empty positions)
+393 Total empty positions
+394 Foil dies to buy, total
+395 Total overrun, pcs
+396 Total underrun, pcs
+397 How dem share di quantities again after dem merge
+398 Parts wey dem process
+399 Input workbook checksum (SHA-256)
+400 Calculation time, sec
+401 Orientation
+402 Code:positions
+403 New Item number:positions
+404 Ink count
+406 Varnishes
+407 Water varnish, 1st pass: parts
+408 Water varnish, 2nd pass: parts
+409 UV varnish: positions
+410 UV varnish: types
+411 UV varnish: parts
+412 Foil: positions
+413 Foil: materials
+414 Foil: types
+415 Foil: parts
+416 Foil lanes
+417 Embossing: positions
+418 Embossing: types
+419 Embossing: parts
+420 Back side: positions
+421 Back side: parts
+422 Debossing: positions
+423 Debossing: parts
+425 Minimum inside tolerance, pcs
+426 Maximum inside tolerance, pcs
+427 Difference, pcs
+428 Difference, %
+429 Part tolerance, %
+430 Layouts wey get di part
+431 For layouts
+432 Foil dies (input)
+433 Most positions for one layout
+434 Dies to buy
+435 Group
+436 Quantity, pcs
+437 Parts (no.)
+438 Layouts (heuristic)
+439 Layouts (result)
+440 Lower bound (guaranteed)
+441 Group minimum (exact model)
+442 Minimum proven
+443 Reserve above di lower bound, layouts
+444 Lower-bound explanation
+445 Layouts for pool
+446 Calculation status
+447 Wetin fit remove one layout (adviser)
+448 CP-SAT Phase B: objective
+449 CP-SAT Phase B: lower bound
+450 CP-SAT Phase B: gap
+451 Group A
+452 Group B
+453 Parts A
+454 Parts B
+455 Part pairs
+456 Blocking factor (pair: rule)
+457 Settings wey fit remove di block
+458 Conclusion
+459 Overrun, pcs
+460 Difference from main, sheets
+461 Sheets for each layout wey dem remove
+462 Layouts by group
+463 Pareto (among di ones wey dem find)
+464 Status (v3.3.0)
+465 Other way
+466 Compared with di main one
+467 Layouts for group
+468 Part / rule
+469 No limit for extra tolerance (stock)
+470 Without dis part
+471 Reason / change wey dem suggest
+472 Measure
+473 Value
+474 Rule
+476 Description
+477 Run parameters (internal keys)
+478 Stage
+479 Start, sec
+480 Duration, sec
+481 CPU time, sec
+482 CPU / duration
+483 CP-SAT calls
+484 PuLP calls (HiGHS / CBC)
+485 Dem reach di time limit
+486 Optimum proven
+487 CP-SAT: deterministic time
+488 CP-SAT: wall time, sec
+489 Seconds for each deterministic-time unit
+490 Wall-clock safeguard don trigger
+491 Count
+492 Note
+493 Changed
+495 Difference from di main one
+496 Wetin change
+497 Layout types ↔ clean sheets (green = best, Pareto)
+498 Best (Pareto)
+499 Others
+500 Layout types ↔ clean sheets
+501 “Blockers” sheet
+502 Stock
+503 Inside tolerance
+504 Underrun pass tolerance
+505 Overrun pass tolerance
+506 Dem no place am (see “Wahala dem”)
+507 no limit
+508 No make-machine-ready norms for 
+509  inks; dem use di group of 
+511  (single)
+512  · stock: overs no get limit
+515  · PARTIAL: empty positions 
+516 , feed dey follow columns ↓
+517 , feed dey follow rows →
+518 positions dey stay fixed for di whole print run
+519 Rule:
+836  (different tins and parts wey no get foil dem allow am)
+837  (different tins, no parts wey no get foil)
+838  and one foil tin (dem allow parts wey no get foil)
+839  and one foil tin without parts wey no get foil
+841 1 Reading input and norms
+842 10 Excel result
+843 11 PDF schemes
+844 12 Self-check V01–V54
+845 2 Heuristic
+846 3 Exact model by group
+847 4 Adviser “wetin dey remove one layout”
+848 5 Group blocking
+849 6 Layout cost
+850 7 Other layouts
+851 8 Wetin dey stop improvement
+852 9 Different ways to calculate
+853 CMYK and Pantone
+854 CP-SAT: fewest layouts, then sheets
+855 Debossing and none
+856 OR-Tools CP-SAT: minimum don dey proven globally
+857 Scheme PDF dey, pages = layouts
+858 “Other layouts” (full check v3.3.0): each layout complete; inks, varnishes, CMYK/Pantone, embossing, debossing, compatibility, dies, foil lanes; layout limit for each part; all parts of di group dey covered; tolerance and shared N; sheets incl. make-machine-ready at most +% of di main result
+859 “Dies to buy” = most positions for one layout − input dies; without buying — 0
+860 “Where foil die go dey”: di positions of di part for one layout no pass am
+861 “Types wey dey reserve” dey
+862 “Types wey dey reserve”: sum of layouts = result; bound ≤ layouts; sum of bounds = “Check”; groups = independent count
+863 “Sheet types”: Code and New Item number — di same parts, order and positions as for “Parts for sheet”; each one for new line
+864 “Sheet types”: both water-varnish passes / UV varnish / Foil / Embossing — positions for di sheet; “Varnishes” — by side; “…: parts” — “#No:positions” of each part
+865 “Layout cost”: “Pareto = yes” only for rows wey no get another row wey beat dem; di main-result row = di result
+866 Tolerances for each part: “Part tolerance, %” = input values
+867 Info
+868 Information — you no need do anytin
+869 Information — letter case, extra spaces and Cyrillic/Latin lookalikes no dey make varnish or foil different
+870 Information: 0 or empty = di number of positions of di part for sheet no get limit
+871 Information: dem calculate am like for 3.6.7. Dem recommend di “Foil colour” and “Hot foil stamping tins” columns (conversion: tools/convert_foil_columns.py)
+872 Information; enter quantity if dem need di part
+873 Dem no find any other layouts
+876 Without make-machine-ready norms
+877 Without di exact model (heuristic only)
+878 Water varnish, 1st pass (back)
+879 2nd-pass water varnish and none
+880 Water varnish, 2nd pass (back)
+881 Different ways: “Clean-sheet difference” = clean − clean of di main result; “best (Pareto)” = no other row beat am; conclusion by clean sheets
+882 Different ways: “default settings” dem calculate am with di same method as di main result
+883 Different ways: method of di default row
+884 Different ways: first row = main result
+885 Different ways: clean-sheet difference, Pareto, conclusion
+886 Dem no find any different way wey no break rule wey better pass di main result.
+888 Input workbook no change (SHA-256 before = after)
+889 Dem calculate di difference and % difference well
+890 One part for any number of layouts
+891 One part wey dem place for sheet no get “no fit place am” message; one foil tin wey im dies no fill lane go only get place if dem buy dies or use partial sheet (di lane get only dat tin and empty positions)
+892 Stock parts: only di parts wey dem choose no get overrun limit; di extra no count for N; status “Stock”
+893 Parts wey get front and back together with front-only parts
+894 Parts wey get back side and wey no get — follow di switch
+895 Parts for different compatibility groups no dey ever share sheet
+896 Before di first “+” na di front, everytin wey follow am na di back. Check di “Parts” sheet
+897 Add keyword for settings.json → foil_materials or correct di colour (silver / gold …)
+898 Add keyword for settings.json → foil_materials or correct di name (silver / gold …)
+899 Part over-run tolerance, %
+900 Part under-run tolerance, %
+901 Polish 2–3 layouts
+902 You no need do anytin; if di part get foil, fill “Foil colour”
+903 Heuristic (exact solvers dey off or dem no install dem)
+904 Foil tins for one lane
+905 No part get 0 pcs (except “no fit place am” wey dem confirm independently with reason for “Wahala dem”)
+906 With make-machine-ready norms
+907 To apply di settings of one variant, use “Use di variant…”.
+908 Layout calculator
+909 Each layout: part positions + empty = sheet positions; empty only if dem allow partial sheet
+910 No “Make machine ready” / “Sheets to issue” columns or rows for di result; no hidden columns
+911 Foil colour (as e dey for di file)
+912 Most positions for one sheet (foil)
+913 Distribution matrix = positions × sheets
+914 CMYK and Pantone mix
+915 Parts wey get foil and parts wey no get foil for one sheet
+916 Parts wey get 2nd-pass water varnish and wey no get
+917 Printed = sum for di layouts
+918 Di best different ways wey no break rule (“Different ways to calculate” sheet):
+925 Underrun, pcs
+926 No two layouts dey di same (dem for don merge dem)
+927 Parts no dey
+928 No part get quantity wey big pass zero
+929 No norms file
+930 Dem choose am
+931 Tins wey dey di same but get different notes dem count dem as different dies — remove di note if na di same die
+932 Estimate with di current settings; we go know di exact minimum after di calculation
+933 Switch pairs and N / tolerance search
+934 Check di value — e fit be note, no be varnish (parts wey get different “varnishes” no go share sheet)
+935 Check di number of inks for di “Parts” sheet; di standard separator na “;”
+936 Give AI di two files: di template dey show di format, di guide dey show di conditions.
+937 Adviser: one advice wey dem apply dey remove one layout
+938 Adviser: one advice wey dem apply really dey remove one layout
+939 Tolerance violations
+940 Search: smallest N of parts with tolerance without violations
+941 Search: smallest N wey reach of parts with tolerance
+942 Rules for di first and second water-varnish passes for each side
+943 CMYK / Pantone rule (front and back separately)
+944 Rule for different foil materials
+945 Rule: parts wey get foil and parts wey no get foil for one sheet
+946 Dem skip am: quantity = 0
+947 Pool of layouts: main model
+948 Pool of layouts: gathering
+949 “Check” totals = sums for di layouts
+950 Summary
+952 Clean-sheet difference
+953 Different foil materials
+954 No single part or rule fit remove one layout
+955 Default settings (di same method, short time limit)
+956 Di status match di violations
+957 Dem create two files:
+958 Scheme dey for each layout
+959 Scheme: ink count for di header = “Sheet types”
+960 Scheme: di labels Foil / Emb. / Deb. / WV 1 / WV 2 / UV / CMYK / P / Back match di part (front and back)
+961 Scheme: one foil material for one lane; foil lane limit
+962 Scheme: all cells, part numbers = layout positions
+963 Schemes (Excel) without “issue … sheets”; scheme headers dey show clean sheets only
+964 Schemes: Code, New Item number and “Foil (colour)” for di legend = input workbook
+965 Schemes: di legend dey for right of di grid after one empty column and e no dey cover di scheme
+966 One-parameter scenarios
+967 Yes — globally
+968 Dem dey use di term “Clean sheets” for di whole result (di old term no dey)
+969 Layouts ↔ clean sheets (green — best, Pareto)
+970 Quantity = 0 — dem go skip di row
+971 Quantity of each layout ≥ minimum
+972 UV and no UV
+973 UV varnish (back)
+974 UV varnish: one type at most for each side; mix rule
+975 UV varnish: positions for “Sheet types” = positions of UV parts
+976 Attention
+977 All di input parts dey di summary, di quantities match
+978 All di result sheets dey
+979 All di mixes dem allow am
+980 All di mixes dem no allow am
+981 Di .variants.json file (“Use di variant” button) = di “Different ways to calculate” sheet
+982 Di .variants.json file = di “Different ways to calculate” sheet
+983 Inks (back)
+984 Inks (front)
+985 Foil (die tin)
+986 Foil and embossing: positions for “Sheet types” = parts
+987 Dem no fit apply dis variant as program settings
+988 Layout cost (layouts ↔ sheets)
+989 Partly by switch; inks / varnishes dey block di remaining pairs (fixed rules)
+990 Wetin to do
+991 If na di same colour, keep only di colour for di column and move di pattern / die go “Hot foil stamping tins”; if na different foil (finish, brand), add am for settings.json → foil_materials
+993 no change
+994 without violations
+996 blue-grey
+999 lilac
+1004 different ways dey off
+1005 off
+1006 worse for all measures
+1007 for −1 layout
+1008 heuristic (fallback only)
+1010 buying dies: no
+1011 buying dies: yes
+1012 di same as di current settings
+1014 with back side and without
+1015 colour no recognised
+1016 embossing and no embossing
+1018 better for all measures
+1019 pale blue
+1020 lemon
+1022 minimum sheets don dey proven
+1023 best wey dem find inside di time limit (dem no prove am)
+1024 best (Pareto)
+1025 e no affect dis order: no pair of parts dey change compatibility
+1026 dem no establish am (time limit)
+1027 dem no establish am — increase di “Wetin dey stop improvement” limit and calculate again
+1028 e no help (proven)
+1029 no be blocker: plan wey get 1 layout less dey even without concessions
+1030 dem no calculate am again
+1031 no values to check
+1032 parts wey no fit go together
+1033 no (proven)
+1034 no (e fit be less)
+1035 Na only with di same input workbook, di same settings file, di same solver versions and “Solver cache” = No (or cache wey dem clear) for both PCs dem fit guarantee identical result
+1036 orange-brown
+1037 main result
+1040 foil lanes
+1041 search wey no get result
+1042 rule
+1043 e dey remove 1 layout
+1045 di same layout
+1046 different Debossing
+1047 different UV varnishes
+1048 different embossing dies
+1049 different water varnishes
+1050 different 2nd-pass water varnishes
+1051 different foil materials
+1052 light pink
+1053 light grey
+1054 medium grey
+1056 old separate-pass format with regular water varnish
+1057 status: dem find am inside di limit — smaller value no work inside di short time limit, but dem no prove say e no possible
+1059 dark grey
+1060 foil and no foil
+1062 Dis NO prove say di tolerance like dis no reach (increase di variants limit)
+1064 tolerance violations — no apply am without concessions
+1065 sheet capacity
+1067 tolerance for each part — PartTolPlusPct / PartTolMinusPct columns for di input workbook
+1068 no sheet
+1069 no be application parameter
+1070 no values to apply
+1071 dem dey set tolerance for each part for di PartTolPlusPct / PartTolMinusPct input columns
+1072 main plan
+1073 no changes
+1074 tolerance: 
+1075 exact quantity: 
+1076 new pairs for sheet: 
+1077 pairs wey dem split: 
+1078 worse than no.
+1079 layouts for +
+1080  clean sheets (
+1081  sheets for each layout)
+1082 di same number of layouts, −
+1083 di same number of layouts, +
+1084  clean sheets — worse
+1085 layouts for −
+1086 one layout less
+1087 di smallest N of parts wey dem allow tolerance without violations
+1088 di smallest N wey reach of parts wey dem allow tolerance
+1089 minimum over-run tolerance
+1090 minimum under-run tolerance
+1091 Search:
+1092 Column guide
+1093 Example guide
+1094 Examples wey dem read
+1095 Conditions
+1096 Dem no find di input workbook: 
+1097 inside tolerance: 
+1098 inside tolerance, but above 
+1101 layouts, clean sheets 
+1102 layout types 
+1104 Phase B
+1105 information message
+1106 “Yes”
+1107 “No”
+1108 “Allowed”
+1109 “Forbidden”
+1110 “Same-kind sheet only”
+1111 “One tin wey no get embossing”
+1112 “Any mix”
+1113 “Fit join parts wey no get debossing”
+1114 “Only one tin for one lane”
+1115 “One tin and parts wey no get foil”
+1116 “Different foil tins, no plain parts”
+1117 “Different foil tins and plain parts”
+1118 “Light”
+1119 “Medium”
+1120 “Heavy”
+1121 “Manual”
+1124 Report: 
+1125 Self-check: ERROR (
+1126 ) — see di “Self-check” sheet
+1127 Self-check OK (
+1128 Status: 
+1129  · self-check OK (
+1130 E don finish: 
+1131  layouts, clean 
+1132  sheets, status: 
+1133 , self-check: 
+1134 Input template no work: 
+1136 Conditions guide: 
+1137 Dem don clear di solver cache (files: 
+1138  (no dey active: 
+1139  — recommended: “
+1141 Di mode wey set am: “
+1143 ). To change am, choose “Manual”.
+1144 default 
+1145 for example 
+1147  sec for each part group + polish 
+1148 From 
+1150  seconds. Default 
+1152  (no dey for di input workbook)
+1153 “Stock parts” = No
+1154 Machine constant (settings.json → machine): most foil lanes (inserts) = 
+1155 minimum proven: 
+1158 E no fit check di update share:\n\n
+1159 E no fit start di installer:\n\n
+1160 Dem no find di installer component:\n
+1161 Foil: 
+1166 UV: 
+1176 conditions guide
+1177 format and processing guide
+1178 Dem generate am 
+1179 example rows
+1180 sheet “
+1181 each row dey show
+1182 one way wey dem support to enter am
+1183 Dis no be real order
+1184 synthetic
+1185 Task
+1186 Convert production spreadsheets
+1187 Di calculator dey read only dis sheet
+1188 empty cell mean
+1189 One part for one row
+1190 must dey unique for di workbook
+1191 Quantity
+1192 whole number of pieces
+1193 record dis for di conversion report
+1194 leave am empty
+1195 Di output must be .xlsx wey get VALUES
+1196 errors no suppose dey
+1197 Every column dey covered
+1198 example rows: 
+1199 di calculator dey skip
+1200 Each row get level
+1201 use dis format
+1202 dem accept am
+1203 di calculator dey report
+1204 di calculator dey issue message
+1205 dem leave am out of di calculation
+1206 Di template no get rows wey di calculator go reject
+1207 warnings: 
+1208 information messages: 
+1209 See di messages
+1210 e dey show how di calculator read each row
+1211 Di template no get formulas
+1212 Foil colour dictionary
+1213 Di template no depend on di current calculation settings
+1214 default settings
+1215 Di template get DIFFERENT examples, no be real order
+1216 dis one dey expected
+1217 Workbook requirements
+1218 temporary files
+1219 header row
+1220 error
+1221 Column headers must dey unique
+1222 Columns fit show for any order
+1223 Required columns
+1224 Optional
+1225 Rows wey completely empty dem dey skip dem
+1226 Di calculator no dey change di input workbook
+1227 Data-entry rules
+1228 Empty mean
+1229 dem dey collapse extra and non-breaking spaces
+1230 Letter case and Cyrillic/Latin lookalike letters
+1231 no dey make names
+1232 different
+1233 Front / back
+1234 before di first “+” na di front
+1235 everytin wey follow am na di back
+1236 Tolerance values na ALWAYS percentages
+1237 By column
+1238 Empty name
+1239 warning
+1240 Foil-die limit
+1241 NO accept
+1242 Dem accept am with warning
+1243 Entries wey no clear
+1244 di calculator go read
+1245 Calculator messages
+1246 Workflow
+1247 Save .xlsx workbook wey get values
+1248 Rows: 
+1249 Part:
+1250 Inks:
+1251 Foil:
+1252 Varnishes:
+1258 {0} — opposite
+1259 {0} (= default)
+1260 {0}: Yes
+1261 {0}: No
+1262 ERROR: {0}
+1263 ERROR {0}
+1264 Shared N: group {0} — “exact quantity” variant
+1265 Other layouts: group {0}
+1266 Wetin dey stop improvement: group {0}
+1267 Layout cost: group {0}, {1}
+1268 {0} layout
+1269 {0} layouts
+1270 Polish: step {0} (layouts {1})
+1271 Different ways: {0}/{1} (processes: {2})
+1272 Different ways: {0}/{1}
+1273 Pairs and search: {0}/{1} (processes: {2})
+1274 Pairs and search: {0}/{1}
+1276 Result: {0}
+1277 Method: {0}
+1278 Comparison: {0}
+1279 Error: {0}
+1280 Report: {0}
+1281 User cancel am. Dem don remove incomplete files: {0}
+1282 Status: {0} · self-check OK ({1}/{2}) · layouts: {3} (lower bound {4}) · clean sheets: {5} · {6} sec
+1283 Self-check: ERROR ({0}) — see di “Self-check” sheet
+1284 Di result no pass di self-check: {0}
+1285 Layouts: {0} (lower bound {1}; minimum proven: {2}) · clean sheets: {3} · violations: {4}
+1286   {0}. no. {1} {2} — {3} layouts, {4} clean sheets
+1287 Time: {0} · CP-SAT calls: {1}, dem reach di time limit: {2}
+1288 {0} — {1} sec ({2} %)
+1289 Warning: {0} solver calls stop because of wall-clock time instead of di deterministic limit — dis part of di result fit different for another PC (“How long each step take” sheet). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC fallback (only without CP-SAT): increase di adviser time limit.
+1290 Input workbook check: {0}
+1291 Dem apply variant no. {0} “{1}”: {2}
+1292 File: {0}. Choose one row and click “Apply selected”.
+1293 Layout calculator • Print Plan Solver {0}
+1294 Dem don clear di solver cache (files: {0}).
+1295 dem choose: {0} (no dey active: “Stock parts” = No)
+1296 dem choose: {0}
+1297 Input template: error — {0}
+1298 Di parameters get error: {0}
+1299 Dem no find di file: {0}
+1300 Settings file: {0}
+1301 settings.json don spoil ({0}) — dem don apply di default settings. Dem no change di file.
+1302 user_settings.json don spoil ({0}) — dem don apply di default settings.
+1303 My settings (user_settings.json) get error: {0} — dem don apply di defaults.
+1304 {0}–{1}, default {2}
+1305 From {0} to {1} seconds. Default {2} sec.
+1306 Di “{0}” mode set am ({1}). To change am, choose di “Manual” mode.
+1307 CPU cores: {0} — recommended: “{1}”. {2}
+1308 up to ~{0} {1} for each part group + polish {2}; different ways — up to ~{3} for each group for each scenario
+1309 Machine constant (settings.json → machine only): most foil lanes (inserts) = {0}.
+1310 “{0}”: “{1}” no possible with di current settings — dem choose “{2}”.
+1311 Dem make am dim “{0}”: {1}.
+1312 No dey active “{0}”: {1}.
+1313 Print Plan Solver {0}. Di full change log dey for CHANGELOG.md.
+1314 version {0}
+1315 Input template: {0}
+1316 Conditions guide: {0}
+1317 Example rows: {0}; calculator messages for di template: errors {1}, warnings {2} (dem do am on purpose — see di “Row guide” sheet).
+1318 Folder: {0}
+1320 {0} (no dey for di input workbook)
+1321 Dem no fill am: {0}
+1322 Exact model (OR-Tools CP-SAT) by group (heuristic: {0} → {1} layouts)
+1323 Exact model ({0}) by group (heuristic: {1} → {2} layouts)
+1324 {0} → heuristic (fallback only)
+1325 PuLP/HiGHS: highspy no load: {0}
+1326 Layouts before/after: {0} → {1}; outside tolerance: {2}; above N with tolerance: {3}; clean sheets: {4}
+1327 OK ({0}/{1})
+1328 WV pass 1: {0}; WV pass 2: {1}; UV: {2}
+1329 front — {0}
+1330 back — {0}
+1332 OR-Tools CP-SAT: {0} more parts with tolerance than dem allow — increase “{1}” or allow mixes
+1333 Dem share di N between groups (e no reach for all): group — {0}
+1334 dem reach di lower bound ({0})
+1335 To get {0} instead of {1}: option A — overrun only: {2}
+1336 Option B — underrun only: {0}. Tolerance for each part — PartTolPlusPct / PartTolMinusPct columns, or di “fewest layouts” mode.
+1337 Option B — underrun only: {0}
+1338 no possible even with concessions up to {0} % of di quantity (proven)
+1339 no possible even with concessions up to {0} % of di quantity (dem no establish am inside di time limit)
+1340 “{0}” = Allowed: +{1} pairs for di group, +{2} pairs with other groups (see “Different ways to calculate” and “Group blocking”)
+1341 Fewer than {0} no possible: dis many parts of di group no fit go together in pairs (inks, varnishes, foil, embossing).
+1342 back: {0}
+1343 {0} inks together > {1}
+1345 Di switch remove am: {0}
+1346 gr. {0}: {1}
+1347 with di same number of layouts, without violations and with at most +{0} % sheets — dem no find am inside di adviser time limit; dem no dey count groups wey get tolerance violations or partial sheet
+1348 yes: −{0} layout
+1349 {0} layouts, clean sheets {1}
+1350 Inside tolerance, but above {0} parts: printed {1}, allowed {2}
+1351 Inside tolerance, but above {0} parts
+1352 Di quantity dey inside tolerance, but more parts than dem allow no match di quantity wey dem order ({0}) — increase N or allow mixes
+1353 Dem enter foil for di old “Foil” format (colour and tin for one name; rows: {0})
+1354 No make-machine-ready norms for {0} inks — dem use di group of {1} inks
+1355 {0}: printed {1}, allowed {2}
+1356 Parts: {0}, quantity: {1} pcs, compatible groups: {2}, layouts at least: {3}
+1357 Errors: {0}, warnings: {1}. Dem fit calculate di workbook.
+1358 Errors: {0}, warnings: {1}. Fix di errors for di input workbook before you calculate.
+1359 “Hot foil stamping tins” = “{0}”: e get note / date “{1}”
+1360 “Where foil die go dey” = {0} → 0 after dem round down — no limit
+1361 “Where foil die go dey” = {0}, but dem no specify foil — dem ignore di number and e no dey limit placement
+1362 “Foil colour” = “{0}”: colour no recognised
+1363 “Foil colour” = “{0}”: e look like “{1}”, but e get extra words “{2}” — dem accept am as separate material (foil roll) “{3}”
+1364 “Foil colour” = “{0}”: e look like “{1}”, but e get extra words “{2}”
+1365 More than one “+” for inks / varnishes (rows: {0})
+1366 Hot foil stamping tins: dem merge identical names wey get different spelling: {0}
+1367 Foil colour (as e dey for di file): dem merge identical names wey get different spelling: {0}
+1368 Embossing: dem merge identical names wey get different spelling: {0}
+1369 Dem merge identical inks wey get different spelling: {0}
+1370 {0}: dem merge identical names wey get different spelling: {1}
+1371 Keep only di colour for di column; di pattern / die go for “Hot foil stamping tins”. If not, na separate material “{0}”
+1372 {0}: “{1}” no look like varnish name
+1373 Inks wey dem separate with commas — dem read dem as separate inks (rows: {0})
+1374 Foil “{0}”: material no recognised — dem accept am as separate material “{1}”
+1375 Foil “{0}”: di name get note / date “{1}”
+1376 Dem no find di input workbook: {0}
+1377 layouts {0}, clean sheets {1}, overrun {2} pcs
+1378 worse than no. {0}
+1379 tolerance: {0}
+1380 exact quantity: {0}
+1381 new pairs for one sheet: {0}
+1382 pairs wey dem split: {0}
+1383 −{0} layouts for +{1} clean sheets ({2} sheets for each layout)
+1384 +{0} layouts for −{1} clean sheets
+1385 di same number of layouts, −{0} clean sheets
+1386 di same number of layouts, +{0} clean sheets — worse
+1387 ★ di layout reduction wey pay pass: {0}
+1388 Embossing for di sheet: {0}
+1389 Foil tins for one lane: {0}
+1390 Debossing for di sheet: {0}
+1391 Over-run tolerance {0} %
+1392 Under-run tolerance {0} %
+1393 Least sheets for each layout {0}
+1394 Tolerance for {0} parts
+1395 One part for {0} layouts at most
+1396 CMYK and Pantone mix dem allow am + over-run tolerance {0} %
+1397 CMYK and Pantone mix dem allow am + tolerance for {0} parts
+1398 Pair: {0} + {1}
+1399 Search: minimum over-run tolerance {0}
+1400 Search: minimum under-run tolerance {0}
+1401 {0} = {1} (now {2})
+1402 values wey dem check: {0}
+1403 status: dem no establish am — dem no find am inside {0} for di short time limit
+1404 Advice for group {0}, option {1}: {2}
+1405 no. {0} over {1} %
+1406 no. {0} under {1} %
+1407 No be program settings: {0}
+1408 partial: {0}
+1409 minimum {0}
+1410 input {0}, summary {1}
+1411 Each part inside tolerance (+{0} % / −{1} %, tolerances for each part)
+1412 Each part inside tolerance (+{0} % / −{1} %)
+1413 Inks for each side ≤ {0} and “Ink count” = di bigger side
+1414 Scheme: one foil material for one lane{0}; foil lane limit
+1415 status {0}
+1416 groups {0} / {1}
+1417 {0} duplicates
+1418 Parts wey quantity ≠ di one wey dem order ≤ N ({0}); “Inside tolerance” for “Summary of parts” = independent count
+1419 with tolerance: {0}, allowed: {1}, “Inside tolerance”: {2}
+1420 pages {0}, layouts {1}
+1421 advice wey dem check: {0}
+1422 grid {0} col., legend from {1}
+1423 “Rules”: sheet geometry = run parameters ({0} × {1} = {2})
+1424 Each part for “Maximum layout types for each part” ({0}) layouts at most; “Summary of parts” columns = independent count
+1425 maximum: {0}
+1426 short tins: {0}
+1427 Group {0} ({1} parts)
+1428 Group {0} ({1} parts) — “exact quantity” (shared N)
+1429 layouts: {0}
+1430 steps wey dem accept: {0}
+1431 group {0}: infeasibility core, calculations {1}, for di core {2}
+1432 group {0}: {1}
+1433 processes: {0}
+1434 scenarios wey dem calculate again: {0}
+1435 identical by parameters (dem take di result from di first one): {0}
+1436 total worker-process time {0} sec

@@ -1,0 +1,267 @@
+!name=Français
+!fallback=en
+!lacquer_keywords=vernis,mat,brillant,aqueux,uv,nacré,paillet,texture,sable,métallis,apprêt
+001 Types de feuille
+002 Schémas
+003 Matrice de répartition
+004 Récapitulatif des pièces
+005 Contrôle
+006 Autocontrôle
+007 Variantes de calcul
+008 Problèmes
+009 Pièces
+010 Règles
+011 Réserve de types
+012 Blocage des groupes
+013 Coût des types
+014 Montages alternatifs
+015 Obstacles
+016 Durée des étapes
+017 Graphique des variantes
+018 Pièce
+019 Quantité demandée
+020 Couleurs recto
+021 Vernis aqueux, 1re passe
+022 Vernis aqueux, 2e passe
+023 Vernis UV recto
+024 Dorure
+025 Gaufrage
+026 Gaufrage en creux
+027 Positions de clichés de dorure
+028 Code
+029 Nouveau numéro d’article
+030 Couleur de dorure
+031 Éléments de dorure
+032 Tolérance en plus de la pièce, %
+033 Tolérance en moins de la pièce, %
+034 N°
+035 Commandé, pcs
+036 Imprimé, pcs
+037 Statut
+038 Pièces sur la feuille (n° nom : positions)
+039 Feuilles nettes
+040 Oui
+041 Non
+042 Autorisé
+043 Interdit
+044 Feuille homogène uniquement
+045 Un élément sans gaufrage
+046 Mélange libre
+047 Combiné avec des pièces sans gaufrage en creux
+048 Un seul élément par piste
+049 Un élément et pièces sans dorure
+050 Éléments de dorure différents sans pièces simples
+051 Éléments de dorure différents et pièces simples
+052 Léger
+053 Moyen
+054 Lourd
+055 Manuel
+056 Entrée et normes
+057 Heuristique
+058 Modèle exact par groupes
+059 Conseiller de réduction des types
+060 Coût du type de montage
+061 Résultat Excel
+062 Schémas PDF
+063 Dor. :
+064 Gauf. :
+065 Creux :
+066 VA 1 :
+067 VA 2 :
+068 UV :
+069 VERSO :
+070 VERSO VA 1 :
+071 VERSO VA 2 :
+072 VERSO UV :
+073 PMS :
+074 Hologramme
+075 Or rose
+076 Argent
+077 Or
+078 Cuivre
+079 Bronze
+080 Blanc
+081 Noir
+082 Bordeaux
+083 Rouge
+084 Framboise
+085 Rose
+086 Orange
+087 Jaune
+088 Ambre
+089 Vert
+090 Turquoise
+091 Bleu clair
+092 Bleu
+093 Violet
+094 Gris
+095 Marron
+096 Beige
+097 Nacré
+098 Transparent
+099 Couleur non reconnue
+100 Feuille
+101 Type de feuille
+102 Montage
+103 Position
+104 Matière de dorure
+105 Cliché de dorure
+106 Piste de dorure
+107 Vernis aqueux
+108 Vernis UV
+109 Verso
+110 Calage
+111 Pièces en stock
+112 Pantone
+113 Géométrie de la feuille
+114 Recto et verso
+115 Nombre et noms des couleurs
+116 Mélange CMYK et Pantone sur une feuille
+117 Vernis UV mélangé à des pièces sans UV
+118 Dorure et pièces sans dorure sur une feuille
+119 Matières de dorure différentes sur une feuille
+120 Éléments de dorure sur une piste
+121 Gaufrage sur la feuille
+122 Gaufrage en creux sur la feuille
+123 Feuille résiduelle partielle
+124 Tolérance de tirage
+125 Normes de calage
+126 Positions de dorure par pièce sur une feuille
+127 Achat de clichés de dorure
+128 Pistes de dorure (limite machine)
+129 Quantité de feuilles (automatique)
+130 Nombre maximal de types de montage par pièce
+131 Ordre d’optimisation et solveurs
+132 Limites de temps du solveur
+133 Réserve de types et conseiller
+134 Coût du montage
+135 Réservoir de montages
+136 Borne inférieure des types de montage
+137 Reproductibilité et cache
+138 Affinage de deux ou trois montages
+139 Modes de calcul
+140 Commutateurs en conflit
+141 Ce qui empêche d’améliorer
+142 Tolérance propre à la pièce
+143 Quantité, vernis et valeurs vides
+144 Paramètres définis uniquement dans l’application
+145 Langue
+146 Thème
+147 Échelle de l’interface
+148 Schémas de feuille
+149 position vide
+150 Dor. : dorure à chaud ; Gauf. : gaufrage ; Creux : gaufrage en creux ; VA 1 / VA 2 : vernis aqueux par passe ; UV : vernis UV ; VERSO : verso ; PMS : couleurs Pantone. Les positions restent inchangées pendant tout le tirage.
+151 couleur non reconnue
+152 sans dorure
+153 Verso
+154 Recto
+155 sans encres
+156 alimentation par colonnes ↓
+157 alimentation par lignes →
+158 feuilles nettes
+159 PARTIEL
+160 positions vides
+161 encres
+162 Positions
+163 Dorure (couleur)
+164 Gaufrage / Gaufrage en creux
+165 Vernis aqueux, 1re passe (recto)
+166 Vernis aqueux, 2e passe (recto)
+167 Vernis UV (recto)
+168 CMYK
+169 Verso : encres ; VA 1 ; VA 2 ; UV
+170 Feuille :
+171 Colonnes d’entrée :
+172 Paramètres actifs :
+173 Rechercher des mises à jour
+174 Système
+175 Sombre
+176 Calcul
+177 Paramètres
+178 Nouveautés
+179 Calculateur de planification d’impression
+180 Version
+181 Classeur d’entrée
+182 Fichier des normes de calage
+183 Dossier de résultats
+184 Parcourir
+185 Générer le plan d’impression
+186 Annuler le calcul
+187 Arrêt…
+188 Résumé du dernier calcul
+189 Vérifier le classeur d’entrée
+190 Appliquer l’alternative…
+191 Comparer les résultats…
+192 Modèle de fichier d’entrée…
+193 Règles de traitement
+194 Ouvrir le résultat
+195 Ouvrir le PDF des schémas
+196 Ouvrir le dossier de résultats
+197 Ouvrir les journaux
+198 Fichier de paramètres
+199 Journal
+200 Encres et vernis
+201 Dorure et gaufrage
+202 Quantité, tolérance, calage
+203 Solveur et durée
+204 Mode de calcul
+205 Estimation
+206 Annuler
+207 Mémoriser mes paramètres
+208 Rétablir les paramètres par défaut
+209 Vider le cache du solveur
+210 Fermer
+211 Appliquer la sélection
+212 Scénario
+213 Montages
+214 Infractions
+215 Score
+216 Niveau
+217 Ligne
+218 Message
+219 Action
+220 Pistes par feuille (grand côté)
+221 Pièces par piste (petit côté)
+222 Minimum de feuilles nettes par type de montage
+223 Mélanger CMYK et Pantone sur une feuille
+224 Mélanger pièces avec et sans vernis UV
+225 Gaufrage en creux sur une feuille
+226 Gaufrage sur une feuille
+227 Tolérance en plus, %
+228 Tolérance en moins, %
+229 Appliquer la tolérance à N pièces au maximum
+230 Utiliser les normes de calage
+231 Autoriser l’achat de clichés de dorure supplémentaires
+232 Feuille résiduelle partielle (positions vides)
+233 Pièces en stock : sans limite de tolérance en plus
+234 Pièces en stock (liste)
+235 Cache du solveur
+236 Peut être mélangé avec des pièces sans gaufrage en creux
+237 Un élément de dorure par piste
+238 Un élément de dorure et pièces sans dorure
+239 Éléments de dorure différents et pièces sans dorure
+240 Lecture et vérification des données
+241 Autocontrôle du résultat
+242 Annulé par l’utilisateur.
+243 Calcul annulé
+244 Arrêt du calcul…
+245 Des infractions existent
+246 ERREUR
+247 Erreur
+248 Avertissement
+249 Recherche heuristique : variante {0}/{1}
+250 Modèle exact : groupe {0}/{1} ({2} pièces)
+251 Terminé : {0} montages, {1} feuilles nettes, statut : {2}, autocontrôle : {3}
+252 aucun
+253 Cadre bleu
+254 continu
+255 pointillé
+256 double
+257 verso uniquement
+258 recto et verso
+259 les positions restent inchangées pendant tout le tirage
+260 remplissage: {0}
+@position one={count} position | many={count} positions | other={count} positions
+@column one={count} colonne | many={count} colonnes | other={count} colonnes
+@row one={count} ligne | many={count} lignes | other={count} lignes
+@flow one={count} piste de dorure | many={count} pistes de dorure | other={count} pistes de dorure

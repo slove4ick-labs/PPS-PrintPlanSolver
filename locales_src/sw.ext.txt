@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Nafasi za kalibu ya embossing
+1440 Nafasi za sehemu yenye embossing kwenye karatasi
+1441 Ununuzi wa kalibu za embossing
+1442 Ruhusu ununuzi wa kalibu za ziada za embossing
+1443 Kalibu za embossing (ingizo)
+1444 Kalibu za embossing za kununua
+1445 Kalibu za embossing za kununua, jumla
+1446 Hapana (chaguo-msingi): safu “Nafasi za kalibu ya embossing” inapunguza nafasi za sehemu kwenye karatasi hadi idadi ya kalibu za embossing.\nNdiyo huondoa kikomo hiki na kuruhusu kununua kalibu; idadi ya kununua inaonekana kwenye safu “Kalibu za embossing za kununua” katika karatasi “Muhtasari wa sehemu”.\nSafu hii inatumika tu kwa sehemu zenye embossing (Embossing).
+1447 Nafasi za kalibu ya embossing ni idadi ya juu ya nafasi za sehemu hii kwenye aina moja ya karatasi (idadi ya kalibu za embossing zilizopo). Muundo ni kama wa nafasi za kalibu ya foili: “10+10” = 20; desimali hukatwa kwenda chini; tupu au sifuri ni bila kikomo. Inatumika tu kwa sehemu zenye thamani ya Embossing. Kwa sehemu yenye foili na embossing, kikomo kidogo kati ya viwili ndicho kinatumika.
+1448 Ununuzi wa kalibu za ziada za embossing ukiwa umezimwa (chaguo-msingi), ingizo Nafasi za kalibu ya embossing linapunguza nafasi za sehemu kwenye aina moja ya karatasi. Ukiwashwa, kikomo kinaondolewa; muhtasari wa sehemu unaonyesha kalibu za embossing za ingizo na za kununua (= nafasi za juu katika mpangilio mmoja − kalibu za embossing za ingizo). Kununua kalibu za embossing hakuondoi kikomo cha kalibu za foili, na kinyume chake.
+1449 Idadi ya juu ya nafasi za sehemu hii kwenye karatasi moja (idadi ya kalibu za embossing zilizopo). Nambari kamili, desimali iliyokatwa chini, au jumla kama "10+10". Tupu au sifuri ni bila kikomo; inatumika tu kwa sehemu zenye embossing.
+1450 Maandishi batili au thamani hasi ni HITILAFU. Thamani ya sehemu isiyo na embossing hupuuzwa pamoja na ujumbe wa taarifa.
+1451 Embossing yenye kikomo cha kalibu
+1452 Kikomo cha kalibu za embossing bila embossing
+1453 Safu “Nafasi za kalibu ya embossing”: nafasi ngapi za sehemu zinaweza kuwekwa kwenye karatasi moja (idadi ya kalibu za embossing zilizopo).
+1454 Nambari katika safu “Nafasi za kalibu ya embossing” inatumika tu kwa sehemu zenye embossing; hapa Embossing ni tupu, kwa hiyo nambari hupuuzwa (ujumbe wa taarifa).
+1455 Nafasi za juu (kalibu za embossing)
+1456 Nafasi za kalibu ya embossing: nafasi ngapi za sehemu yenye embossing zinawezekana kwenye aina moja ya karatasi.
+1457 Nafasi za juu kwenye karatasi (embossing)
+1458 Kalibu ngapi za embossing za kununua: tazama safu “Kalibu za embossing za kununua” kwenye karatasi “Muhtasari wa sehemu”
+1459 “Nafasi za kalibu ya embossing”: nafasi za sehemu katika mpangilio hazizidi kiasi hiki
+1460 “Kalibu za embossing za kununua” = nafasi za juu katika mpangilio mmoja − kalibu za embossing za ingizo; bila ununuzi — 0
+1461 ununuzi wa kalibu za embossing: ndiyo
+1462 ununuzi wa kalibu za embossing: hapana
+1463 hakuna safu “Kalibu za embossing za kununua”
+1464 “Nafasi za kalibu ya embossing” = {0} → 0 baada ya kukata kwenda chini — bila kikomo
+1465 “Nafasi za kalibu ya embossing” = {0}, lakini embossing haijatajwa — nambari hupuuzwa na haipunguzi upangaji
+1466 Hakuna hatua inayohitajika; ikiwa sehemu ina embossing, jaza “{0}”
+1467 “Ruhusu ununuzi wa kalibu za ziada za embossing” = {0}: kikomo cha “Nafasi za kalibu ya embossing” hakitumiki
+1468 Sehemu inaweza kuchukua nafasi zisizozidi {0} kwenye karatasi (“Nafasi za kalibu ya embossing”), na hakuna sehemu zinazooana kujaza nafasi {1} zilizobaki: washa “Ruhusu ununuzi wa kalibu za ziada za embossing”, badilisha “Embossing kwenye karatasi moja”, au ongeza thamani katika safu

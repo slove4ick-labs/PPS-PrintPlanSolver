@@ -1,0 +1,2435 @@
+{
+  "locale": "tr",
+  "name": "Türkçe",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "vernik",
+      "mat",
+      "parlak",
+      "sulu",
+      "uv",
+      "sedef",
+      "glitter",
+      "simli",
+      "yapı",
+      "doku",
+      "kum",
+      "metalik",
+      "astar"
+    ]
+  },
+  "sheets": {
+    "types": "Tabaka türleri",
+    "schemes": "Şemalar",
+    "matrix": "Dağılım matrisi",
+    "summary": "Parça özeti",
+    "check": "Kontrol",
+    "selfcheck": "Otomatik kontrol",
+    "variants": "Hesaplama varyantları",
+    "problems": "Sorunlar",
+    "parts": "Parçalar",
+    "rules": "Kurallar",
+    "reserve": "Tür rezervi",
+    "blocking": "Grup engelleme",
+    "price": "Tür maliyeti",
+    "alts": "Alternatif dizilimler",
+    "blockers": "Engeller",
+    "timing": "Aşama süreleri",
+    "variant_chart": "Varyant grafiği"
+  },
+  "common_text": {
+    "Перевірка": "Kontrol",
+    "Деталі": "Parçalar",
+    "ВД лак 1-ий прогін": "Sulu vernik, 1. geçiş",
+    "ВД-лак 2-ий прогін": "Sulu vernik, 2. geçiş",
+    "Конгрев": "Kabartma",
+    "Код": "Kod",
+    "Чистих аркушів": "Net tabaka",
+    "Так": "Evet",
+    "Ні": "Hayır",
+    "Дозволено": "İzin verilir",
+    "Заборонено": "Yasak",
+    "Тільки однорідний аркуш": "Yalnızca homojen tabaka",
+    "Один елемент + без конгреву": "Bir öğe, kabartmasız",
+    "Будь-який мікс": "Herhangi bir karışım",
+    "Разом із деталями без Debossing": "Çukur kabartması olmayan parçalarla birlikte",
+    "У стовпці лише один елемент": "Şeritte yalnızca bir öğe",
+    "Один елемент і деталі без фольги": "Bir öğe ve folyosuz parçalar",
+    "Різні елементи фольги, крім деталей без фольги": "Farklı folyo öğeleri, düz parçalar olmadan",
+    "Різні елементи фольги + елементи без фольги": "Farklı folyo öğeleri ve düz parçalar",
+    "Легкий": "Hafif",
+    "Середній": "Orta",
+    "Важкий": "Ağır",
+    "Ручний": "Manuel",
+    "Матеріал фольги": "Folyo malzemesi",
+    "Мікс УФ-лаку з деталями без УФ": "UV vernikli parçaların UV'siz parçalarla karışımı",
+    "Конгрев на аркуші": "Tabakada kabartma",
+    "Debossing на аркуші": "Tabakada çukur kabartma",
+    "Резерв типів і порадник": "Tür rezervi ve danışman",
+    "УФ-лак (лице)": "UV vernik (ön)",
+    "Вхідний файл": "Girdi çalışma kitabı",
+    "Скасувати розрахунок": "Hesaplamayı iptal et",
+    "Зупинка…": "Durduruluyor…",
+    "Файл налаштуваннь": "Ayar dosyası",
+    "Застосувати вибраний": "Seçileni uygula",
+    "Типів аркушів": "Dizilimler",
+    "Рівень": "Düzey",
+    "Рядок": "Satır",
+    "Повідомлення": "İleti",
+    "Читання та перевірка даних": "Veriler okunuyor ve denetleniyor",
+    "Самоперевірка результату": "Sonucun otomatik kontrolü",
+    "Скасовано користувачем.": "Kullanıcı tarafından iptal edildi.",
+    "Розрахунок скасовано": "Hesaplama iptal edildi",
+    "Зупинка розрахунку…": "Hesaplama durduruluyor…",
+    "Є порушення": "İhlaller var",
+    "ПОМИЛКА": "HATA",
+    "Помилка": "Hata",
+    "Попередження": "Uyarı",
+    "Основний результат": "Ana sonuç",
+    "Проблем не виявлено": "Sorun bulunamadı",
+    "Етап": "Aşama",
+    "Старт, с": "Başlangıç, sn",
+    "Тривалість, с": "Süre, sn",
+    "Час процесора, с": "CPU süresi, sn",
+    "Процесор / тривалість": "CPU / süre",
+    "Викликів CP-SAT": "CP-SAT çağrıları",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP çağrıları (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Süre sınırına ulaşıldı",
+    "Оптимум доведено": "Optimum kanıtlandı",
+    "Кількість": "Sayı",
+    "Примітка": "Not",
+    "Найкращі (Парето)": "En iyi (Pareto)",
+    "Інші": "Diğer",
+    "так": "evet",
+    "ні": "hayır",
+    "Елементи тиснення фольгою": "Sıcak folyo baskı öğeleri",
+    "Застосувати варіант": "Varyantı uygula",
+    "введіть числа секунд": "saniyeleri sayı olarak girin",
+    "Помилка автооновлення": "Otomatik güncelleme hatası",
+    "очікувався JSON-об’єкт": "bir JSON nesnesi bekleniyordu",
+    "Не вдалося прибрати тимчасовий updater": "Geçici güncelleyici kaldırılamadı",
+    "Не вдалося записати журнал автооновлення": "Güncelleme günlüğü yazılamadı",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Sonucu en çok değiştiren anahtar çiftleri; 0 = hesaplama.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = otomatik: en fazla 4 işlem, her 2 CPU çekirdeği için bir işlem; 1 = sırayla.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT işçileri. Deterministik modda sonucu bu sayı belirler (bilgisayarın çekirdekleri değil).",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Aynı sayıda dizilim türüne sahip kaç başka dizilimin gösterileceği (“Alternatif dizilimler” sayfası); 0 = arama yapma.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Başka bir bilgisayarla karşılaştırma için: “Çözücü önbelleği” = Evet — hesaplamanın başlangıcı bu bilgisayardaki önceki çalıştırmalara bağlıdır. Her iki bilgisayarda aynı sonuçlar için “Çözücü önbelleği” = Hayır yapın (“Çözücü ve süre” sekmesi) ve yeniden hesaplayın.",
+    " (різні елементи і деталі без фольги дозволені)": " (farklı öğelere ve folyosuz parçalara izin verilir)",
+    " (різні елементи, без деталей без фольги)": " (farklı öğeler, folyosuz parça yok)",
+    " і один елемент фольги (деталі без фольги дозволені)": " ve bir folyo öğesi (folyosuz parçalara izin verilir)",
+    " і один елемент фольги без деталей без фольги": " ve bir folyo öğesi, folyosuz parça yok",
+    "1 Читання входу і норм": "1 Girdi ve normların okunması",
+    "10 Excel-результат": "10 Excel sonucu",
+    "11 PDF схем": "11 Şema PDF’si",
+    "12 Самоперевірка V01–V54": "12 Otomatik kontrol V01–V54",
+    "2 Евристика": "2 Sezgisel yöntem",
+    "3 Точна модель по групах": "3 Gruba göre kesin model",
+    "4 Порадник «що прибере тип»": "4 Danışman “neyin bir dizilimi kaldırdığı”",
+    "5 Блокування груп": "5 Grup engelleme",
+    "6 Ціна типів": "6 Dizilim maliyeti",
+    "7 Альтернативні розкладки": "7 Alternatif dizilimler",
+    "8 Що заважає": "8 İyileştirmeyi ne engelliyor",
+    "9 Варіанти розрахунку": "9 Hesaplama varyantları",
+    "CMYK і Pantone": "CMYK ve Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: en az dizilim, sonra tabaka",
+    "Debossing і без": "Çukur kabartma ve yok",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum küresel olarak kanıtlandı",
+    "PDF схем існує, сторінок = типів": "Şema PDF’si var, sayfalar = dizilimler",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Alternatif dizilimler” (v3.3.0 tam kontrolü): her dizilim eksiksiz; mürekkepler, vernikler, CMYK/Pantone, kabartma, çukur kabartma, uyumluluk, klişeler, folyo şeritleri; parça başına dizilim sınırı; grubun tüm parçaları kapsanır; tolerans ve ortak N; makine hazırlığı dahil tabaka ana sonuca göre en fazla +%",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Satın alınacak klişeler” = bir dizilimdeki en fazla konum − girdi klişeleri; satın alma yoksa — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Folyo klişe konumları”: parçanın bir dizilimdeki konumları bunu aşmaz",
+    "«Резерв типів» присутній": "“Tür rezervi” mevcut",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Tür rezervi”: dizilimlerin toplamı = sonuç; sınır ≤ dizilimler; sınırların toplamı = “Kontrol”; gruplar = bağımsız sayı",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Tabaka türleri”: Kod ve Yeni makale numarası — “Tabakadaki parçalar” ile aynı parçalar, sıra ve konumlar; her biri yeni satırda",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Tabaka türleri”: her iki sulu vernik geçişi / UV vernik / Folyo / Kabartma — tabakadaki konumlar; “Vernikler” — yüze göre; “…: parçalar” — her parçanın “#No:konumlar” değeri",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Dizilim maliyeti”: “Pareto = evet” yalnızca baskın olmayan satırlar için; ana sonuç satırı = sonuç",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Parçaya özgü toleranslar: “Parça toleransı, %” = girdi değerleri",
+    "Інфо": "Bilgi",
+    "Інформаційно — дій не потрібно": "Bilgi amaçlı — işlem gerekmez",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Bilgi amaçlı — harf büyüklüğü, fazla boşluklar ve Kiril/Latin benzer harfler bir verniği veya folyoyu farklı kılmaz",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Bilgi amaçlı: 0 veya boş = parçanın bir tabakadaki konum sayısı sınırlı değildir",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Bilgi amaçlı: 3.6.7’deki gibi hesaplandı. “Folyo rengi” ve “Sıcak folyo baskı öğeleri” sütunları önerilir (dönüştürme: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Bilgi amaçlı; parça gerekiyorsa bir adet girin",
+    "Інших розкладок не знайдено": "Başka dizilim bulunamadı",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Makine hazırlık normları olmadan",
+    "Без точної моделі (лише евристика)": "Kesin model olmadan (yalnızca sezgisel yöntem)",
+    "ВД лак 1-ий прогін (зворот)": "Sulu vernik, 1. geçiş (arka yüz)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "2. geçiş sulu vernik ve yok",
+    "ВД-лак 2-ий прогін (зворот)": "Sulu vernik, 2. geçiş (arka yüz)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Varyantlar: “Net tabaka farkı” = net − ana sonucun neti; “en iyi (Pareto)” = baskın değil; sonuç net tabakaya göre",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Varyantlar: “varsayılan ayarlar” ana sonuçla aynı yöntemle hesaplanır",
+    "Варіанти: метод стандартного рядка": "Varyantlar: varsayılan satırın yöntemi",
+    "Варіанти: перший рядок = основний результат": "Varyantlar: ilk satır = ana sonuç",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Varyantlar: net tabaka farkı, Pareto, sonuç",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Ana sonuçtan daha iyi, ihlalsiz varyant bulunamadı.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Girdi çalışma kitabı değişmedi (SHA-256 önce = sonra)",
+    "Відхилення і % відхилення пораховані правильно": "Fark ve % fark doğru hesaplanır",
+    "Деталь на будь-якій кількості типів аркушів": "Herhangi bir sayıda dizilimde bir parça",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Bir tabakaya yerleştirilen parçada “yerleştirilemez” mesajı yoktur; klişeleri bir şeridi doldurmayan bir folyo öğesi yalnızca klişe satın alınarak veya kısmi tabakayla yerleştirilir (şerit yalnızca onu ve boş konumları içerir)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Stok parçalar: yalnızca seçilen parçaların fazla basım sınırı yoktur; fazlalık N’ye sayılmaz; durum “Stok”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Ön-arka baskılı parçalar, yalnızca ön yüzü baskılı parçalarla birlikte",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Arka yüzü olan ve olmayan parçalar — anahtara göre",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Farklı uyumluluk gruplarındaki parçalar hiçbir zaman bir tabakayı paylaşmaz",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "İlk “+” öncesi ön yüzdür, sonrası arka yüzdür. “Parçalar” sayfasını kontrol edin",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "settings.json → foil_materials içine bir anahtar sözcük ekleyin veya rengi düzeltin (gümüş / altın …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "settings.json → foil_materials içine bir anahtar sözcük ekleyin veya adı düzeltin (gümüş / altın …)",
+    "Допуск угору деталі, %": "Parça fazla adet toleransı, %",
+    "Допуск униз деталі, %": "Parça eksik adet toleransı, %",
+    "Доуточнення 2–3 типів": "2–3 dizilimin iyileştirilmesi",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "İşlem gerekmez; parçada folyo varsa “Folyo rengi” alanını doldurun",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Sezgisel yöntem (kesin çözücüler devre dışı veya kurulu değil)",
+    "Елементи фольги в одному потоці": "Tek şeritte folyo öğeleri",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Hiçbir parçanın adedi 0 değildir (“Sorunlar” sayfasında nedeni belirtilen, bağımsız olarak doğrulanmış “yerleştirilemez” durumu hariç)",
+    "З нормами приладки": "Makine hazırlık normlarıyla",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Bir varyantın ayarlarını uygulamak için “Varyantı uygula…” seçeneğini kullanın.",
+    "Калькулятор розкладки": "Dizilim hesaplayıcısı",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Her dizilim: parça konumları + boş = tabaka konumları; boş yalnızca kısmi tabakaya izin verilmişse",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Sonuçta “Makine hazırlığı” / “Basılacak tabaka” sütunları veya satırları yok; gizli sütun yok",
+    "Колір фольги (як у файлі)": "Folyo rengi (dosyadaki gibi)",
+    "Макс. позицій на аркуші (фольга)": "Bir tabakadaki en fazla konum (folyo)",
+    "Матриця розподілу = позицій × аркушів": "Dağılım matrisi = konumlar × tabakalar",
+    "Мікс CMYK і Pantone": "CMYK ve Pantone karışımı",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Bir tabakada folyolu ve folyosuz parçalar",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "2. geçişte sulu verniği olan ve olmayan parçalar",
+    "Надруковано = сума по типах": "Basılan = dizilimler üzerindeki toplam",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "İhlalsiz en iyi varyantlar (“Hesaplama varyantları” sayfası):",
+    "Недодрук, шт": "Eksik basım, adet",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Aynı iki dizilim yok (birleştirilmiş olurlardı)",
+    "Немає жодної деталі": "Parça yok",
+    "Немає жодної деталі з тиражем більше нуля": "Adedi sıfırdan büyük parça yok",
+    "Немає файла норм": "Norm dosyası yok",
+    "Обрано": "Seçildi",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Farklı notlara sahip aynı öğeler farklı klişe sayılır — aynı klişeyse notu kaldırın",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Geçerli ayarlarla tahmin; kesin minimum hesaplamadan sonra bilinir",
+    "Пари перемикачів і пошук N / допуску": "Anahtar çiftleri ve N / tolerans araması",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Değeri kontrol edin — vernik değil not olabilir (farklı “vernikli” parçalar tabakayı paylaşmaz)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "“Parçalar” sayfasındaki mürekkep sayısını kontrol edin; standart ayırıcı “;” işaretidir",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Her iki dosyayı da yapay zekâya verin: şablon biçimi, kılavuz koşulları gösterir.",
+    "Порадник: застосована порада прибирає тип": "Danışman: uygulanan bir öneri bir dizilimi kaldırır",
+    "Порадник: застосована порада справді прибирає тип": "Danışman: uygulanan bir öneri gerçekten bir dizilimi kaldırır",
+    "Порушень допуску": "Tolerans ihlalleri",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Arama: ihlalsiz toleranslı en az N parça",
+    "Пошук: найменше достатнє N деталей з допуском": "Arama: yeterli en küçük N toleranslı parça",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Her yüzde birinci ve ikinci sulu vernik geçişi için kurallar",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "CMYK / Pantone kuralı (ön ve arka yüz ayrı)",
+    "Правило різних матеріалів фольги": "Farklı folyo malzemeleri için kural",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Kural: bir tabakada folyolu ve folyosuz parçalar",
+    "Пропущено: тираж = 0": "Atlandı: adet = 0",
+    "Пул розкладок: головна модель": "Dizilim havuzu: ana model",
+    "Пул розкладок: збір": "Dizilim havuzu: toplama",
+    "Підсумки «Перевірки» = сумам по типах": "“Kontrol” toplamları = dizilimler üzerindeki toplamlar",
+    "Підсумок": "Özet",
+    "Різниця чистих аркушів": "Net tabaka farkı",
+    "Різні матеріали фольги": "Farklı folyo malzemeleri",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Hiçbir tekil parça veya kural bir dizilimi kaldıramadı",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Varsayılan ayarlar (aynı yöntem, kısa süre sınırı)",
+    "Статус відповідає порушенням": "Durum ihlallerle eşleşiyor",
+    "Створено два файли:": "İki dosya oluşturuldu:",
+    "Схема є для кожного типу": "Her dizilim için bir şema var",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Şema: başlıktaki mürekkep sayısı = “Tabaka türleri”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Şema: Fol. / Kab. / Çuk. / SV 1 / SV 2 / UV / CMYK / P / Arka etiketleri parçayla eşleşir (ön ve arka yüz)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Şema: şerit başına bir folyo malzemesi; folyo şeridi sınırı",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Şema: tüm hücreler, parça numaraları = dizilim konumları",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Şemalar (Excel) “… tabaka çıkış” ifadesi olmadan; şema başlıkları yalnızca net tabakayı gösterir",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Şemalar: göstergedeki Kod, Yeni makale numarası ve “Folyo (renk)” = girdi çalışma kitabı",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Şemalar: gösterge, boş bir sütundan sonra ızgaranın sağındadır ve şemayla çakışmaz",
+    "Сценарії по одному параметру": "Tek parametreli senaryolar",
+    "Так — глобально": "Evet — küresel olarak",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "“Net tabaka” terimi sonucun tamamında kullanılır (eski terim yok)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Dizilimler ↔ net tabaka (yeşil — en iyi, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Adet = 0 — satır atlanacak",
+    "Тираж кожного типу ≥ мінімуму": "Her dizilimin adedi ≥ minimum",
+    "УФ і без УФ": "UV ve UV yok",
+    "УФ-лак (зворот)": "UV vernik (arka yüz)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV vernik: yüz başına en fazla bir tür; karışım kuralı",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV vernik: “Tabaka türleri”ndeki konumlar = UV’li parçaların konumları",
+    "Увага": "Dikkat",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Tüm girdi parçaları özette, adetler eşleşiyor",
+    "Усі листи результату присутні": "Tüm sonuç sayfaları mevcut",
+    "Усі мікси дозволені": "Tüm karışımlara izin verildi",
+    "Усі мікси заборонені": "Tüm karışımlar yasak",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": ".variants.json dosyası (“Varyantı uygula” düğmesi) = “Hesaplama varyantları” sayfası",
+    "Файл .variants.json = листу «Варіанти розрахунку»": ".variants.json dosyası = “Hesaplama varyantları” sayfası",
+    "Фарби (зворот)": "Mürekkepler (arka yüz)",
+    "Фарби (лице)": "Mürekkepler (ön yüz)",
+    "Фольга (елемент-кліше)": "Folyo (klişe öğesi)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Folyo ve kabartma: “Tabaka türleri”ndeki konumlar = parçalar",
+    "Цей варіант не можна застосувати як параметри програми": "Bu varyant program ayarı olarak uygulanamaz",
+    "Ціна типів (типи ↔ аркуші)": "Dizilim maliyeti (dizilimler ↔ tabakalar)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Kısmen bir anahtarla; kalan çiftler mürekkepler / vernikler tarafından engelleniyor (sabit kurallar)",
+    "Що зробити": "Ne yapmalı",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Aynı renkse sütunda yalnızca rengi bırakın ve deseni / klişeyi “Sıcak folyo baskı öğeleri”ne taşıyın; farklı bir folyoysa (yüzey, marka) settings.json → foil_materials içine ekleyin",
+    "без змін": "değişiklik yok",
+    "без порушень": "ihlalsiz",
+    "блакитно-сірий": "mavimsi gri",
+    "бузковий": "leylak",
+    "варіанти вимкнено": "varyantlar devre dışı",
+    "вимкнено": "devre dışı",
+    "гірше за всіма показниками": "her ölçütte daha kötü",
+    "для −1 типу": "−1 dizilim karşılığında",
+    "евристика (лише резерв)": "sezgisel yöntem (yalnızca yedek)",
+    "закупівля кліше: ні": "klişe satın alma: hayır",
+    "закупівля кліше: так": "klişe satın alma: evet",
+    "збігається з поточними параметрами": "geçerli ayarlarla aynı",
+    "зі зворотом і без звороту": "arka yüzlü ve arka yüzsüz",
+    "колір не розпізнано": "renk tanınmadı",
+    "конгрев і без конгреву": "kabartmalı ve kabartmasız",
+    "краще за всіма показниками": "her ölçütte daha iyi",
+    "ледь блакитний": "açık mavi",
+    "лимонний": "limon",
+    "мінімум аркушів доведено": "en az tabaka kanıtlandı",
+    "найкраще знайдене за ліміт часу (не доведено)": "süre sınırı içinde bulunan en iyi (kanıtlanmadı)",
+    "найкращий (Парето)": "en iyi (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "bu siparişi etkilemez: hiçbir parça çiftinin uyumluluğu değişmiyor",
+    "не встановлено (ліміт часу)": "belirlenemedi (süre sınırı)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "belirlenemedi — “İyileştirmeyi ne engelliyor” sınırını artırın ve yeniden hesaplayın",
+    "не допомагає (доведено)": "yardımcı olmaz (kanıtlandı)",
+    "не заважає: план на 1 тип менше існує і без поступок": "engel değil: tavizsiz de 1 dizilim daha az olan bir plan var",
+    "не перераховувався": "yeniden hesaplanmadı",
+    "немає значень для перевірки": "kontrol edilecek değer yok",
+    "несумісні деталі": "uyumsuz parçalar",
+    "ні (доведено)": "hayır (kanıtlandı)",
+    "ні (може бути менше)": "hayır (daha az olabilir)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "özdeş bir sonuç yalnızca aynı girdi çalışma kitabı, aynı ayar dosyası, aynı çözücü sürümleri ve her iki bilgisayarda “Çözücü önbelleği” = Hayır (veya temizlenmiş önbellek) ile garanti edilir",
+    "оранжево-коричневий": "turuncu-kahverengi",
+    "основний результат": "ana sonuç",
+    "потоки фольги": "folyo şeritleri",
+    "пошук без результату": "sonuçsuz arama",
+    "правило": "kural",
+    "прибирає 1 тип": "1 dizilimi kaldırır",
+    "розкладка та сама": "aynı dizilim",
+    "різні Debossing": "farklı çukur kabartma",
+    "різні УФ-лаки": "farklı UV vernikler",
+    "різні кліше конгреву": "farklı kabartma klişeleri",
+    "різні лаки ВД": "farklı sulu vernikler",
+    "різні лаки ВД 2-го прогону": "farklı 2. geçiş sulu vernikleri",
+    "різні матеріали фольги": "farklı folyo malzemeleri",
+    "світло-рожевий": "açık pembe",
+    "світло-сірий": "açık gri",
+    "середньо-сірий": "orta gri",
+    "старий формат окремого прогону зі звичайним лаком ВД": "normal sulu vernikli eski ayrı geçiş biçimi",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "durum: sınır içinde bulundu — daha küçük bir değer kısa süre sınırı içinde işe yaramadı, ancak imkânsızlık kanıtlanmadı",
+    "темно-сірий": "koyu gri",
+    "фольга і без фольги": "folyolu ve folyosuz",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "bu, böyle bir toleransın yetersiz olduğunu KANITLAMAZ (varyant sınırını artırın)",
+    "є порушення допуску — без поступок не застосовувати": "tolerans ihlalleri — tavizsiz uygulamayın",
+    "ємність аркуша": "tabaka kapasitesi",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "parçaya özgü tolerans — girdi çalışma kitabındaki PartTolPlusPct / PartTolMinusPct sütunları",
+    "немає листа": "tabaka yok",
+    "Закуповувати додаткові кліше конгреву": "Ek kabartma klişesi satın almaya izin ver",
+    "Макс. позицій на аркуші (конгрев)": "Tabakada en fazla konum (kabartma)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Kaç kabartma klişesi satın alınacak: “Parça özeti” sayfasındaki “Satın alınacak kabartma klişeleri” sütununa bakın",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "“Kabartma klişe konumları”: parçanın dizilimdeki konumları bunu aşmaz",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "“Satın alınacak kabartma klişeleri” = bir dizilimdeki en fazla konum − girdideki kabartma klişeleri; satın alma yoksa — 0",
+    "закупівля кліше конгреву: так": "kabartma klişesi satın alma: evet",
+    "закупівля кліше конгреву: ні": "kabartma klişesi satın alma: hayır",
+    "немає колонок «Докупити кліше конгреву»": "“Satın alınacak kabartma klişeleri” sütunları yok",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (başka bir kullanıcı için: programın yanına koyun — settings.json’dan önceliklidir)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nKayıtlı ayarlarınızın üzerine varsayılanlar yazılacak.",
+    "Не вдалося запустити установник:": "Yükleyici başlatılamadı:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Ağdaki güncelleme klasörü kontrol edilemedi:\n\n:",
+    "Не вдалося підготувати оновлення:": "Güncelleme hazırlanamadı:\n\n:",
+    "Не вдалося підготувати установник:": "Yükleyici hazırlanamadı:\n\n:",
+    "Не знайдено компонент установлення:": "Yükleme bileşeni bulunamadı:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nBaskıya göndermeyin — “Otomatik kontrol” sayfasına bakın.",
+    "Результат": "Sonuç: ",
+    "бежевий": "bej",
+    "блакитний": "açık mavi",
+    "бордовий": "bordo",
+    "бронзовий": "bronz",
+    "бурштиновий": "kehribar",
+    "білий": "beyaz",
+    "білий — без фольги": "beyaz — folyosuz",
+    "бірюзовий": "turkuaz",
+    "жовтий": "sarı",
+    "зелений": "yeşil",
+    "коричневий": "kahverengi",
+    "малиновий": "ahududu",
+    "перламутровий": "sedefli",
+    "помаранчевий": "turuncu",
+    "рожевий": "pembe",
+    "синій": "mavi",
+    "сірий": "gri",
+    "фіолетовий": "mor",
+    "червоний": "kırmızı",
+    "індивідуальний допуск": "parçaya özel tolerans"
+  },
+  "timing_stages": {
+    "selfcheck": "Otomatik kontrol",
+    "calculation_variants": "Hesaplama varyantları",
+    "group_blocking": "Grup engelleme",
+    "alternative_layouts": "Alternatif dizilimler",
+    "blockers": "Engeller",
+    "input_and_norms": "Girdi ve normlar",
+    "heuristic": "Sezgisel yöntem",
+    "exact_model": "Gruplara göre kesin model",
+    "type_removal_advisor": "Tür azaltma danışmanı",
+    "type_cost": "Dizilim türü maliyeti",
+    "excel_result": "Excel sonucu",
+    "pdf_export": "PDF şemaları"
+  },
+  "rules": {
+    "rule.selfcheck": "Otomatik kontrol",
+    "rule.variants": "Hesaplama varyantları",
+    "rule.group_blocking": "Grup engelleme",
+    "rule.alternative_layouts": "Alternatif dizilimler",
+    "rule.stage_timing": "Aşama süreleri",
+    "rule.vd_lacquer": "Sulu vernik",
+    "rule.stock": "Stok parçalar",
+    "rule.sheet_geometry": "Tabaka geometrisi",
+    "rule.sides": "Ön ve arka yüz",
+    "rule.colors": "Renk sayısı ve adları",
+    "rule.cmyk_pantone": "Bir tabakada CMYK ve Pantone karışımı",
+    "rule.uf_lacquer": "UV vernikli parçaların UV'siz parçalarla karışımı",
+    "rule.foil_none_mix": "Bir tabakada folyolu ve folyosuz parçalar",
+    "rule.foil_material_mix": "Bir tabakada farklı folyo malzemeleri",
+    "rule.foil_cliche_mix": "Bir şeritte folyo öğeleri",
+    "rule.emboss": "Tabakada kabartma",
+    "rule.deboss": "Tabakada çukur kabartma",
+    "rule.partial_sheet": "Kısmi artık tabaka",
+    "rule.tolerance": "Baskı adedi toleransı",
+    "rule.makeready": "Makine hazırlık normları",
+    "rule.foil_positions": "Tabakada parça başına folyo konumları",
+    "rule.foil_die_purchase": "Folyo klişesi satın alma",
+    "rule.foil_flows": "Folyo şeritleri (makine sınırı)",
+    "rule.sheet_quantity": "Tabaka sayısı (otomatik)",
+    "rule.max_sheet_types_per_part": "Parça başına en fazla dizilim türü",
+    "rule.optimization_order": "Optimizasyon sırası ve çözücüler",
+    "rule.solver_time_limits": "Çözücü süre sınırları",
+    "rule.type_reserve_advisor": "Tür rezervi ve danışman",
+    "rule.type_cost": "Dizilim maliyeti",
+    "rule.layout_pool": "Dizilim havuzu",
+    "rule.lower_bound_sheet_types": "Dizilim türleri alt sınırı",
+    "rule.reproducibility_cache": "Tekrarlanabilirlik ve önbellek",
+    "rule.layout_refinement": "İki veya üç dizilimin iyileştirilmesi",
+    "rule.calculation_modes": "Hesaplama modları",
+    "rule.conflicting_switches": "Çakışan anahtarlar",
+    "rule.blockers": "İyileştirmeyi engelleyenler",
+    "rule.part_tolerance": "Parçaya özel tolerans",
+    "rule.input_values": "Adet, vernikler ve boş değerler",
+    "rule.app_settings_only": "Yalnızca uygulamada ayarlanan parametreler",
+    "rule.emboss_positions": "Kabartmalı parçanın tabakadaki konumları",
+    "rule.emboss_die_purchase": "Kabartma klişesi satın alma"
+  },
+  "ui_text": {
+    "Самоперевірка": "Otomatik kontrol",
+    "Деталь": "Parça",
+    "№": "No",
+    "Чистих аркушів": "Net tabaka",
+    "Так": "Evet",
+    "Ні": "Hayır",
+    "Дозволено": "İzin verilir",
+    "Заборонено": "Yasak",
+    "Тільки однорідний аркуш": "Yalnızca homojen tabaka",
+    "Один елемент + без конгреву": "Bir öğe, kabartmasız",
+    "Будь-який мікс": "Herhangi bir karışım",
+    "Світла": "Hafif",
+    "Легкий": "Hafif",
+    "Середній": "Orta",
+    "Важкий": "Ağır",
+    "Ручний": "Manuel",
+    "Аркуш": "Tabaka",
+    "Мова": "Dil",
+    "Тема": "Tema",
+    "Масштаб інтерфейсу": "Arayüz ölçeği",
+    "Перевірити оновлення": "Güncellemeleri denetle",
+    "Перевірка оновлень": "Güncellemeleri denetle",
+    "Як у системі": "Sistem",
+    "Темна": "Koyu",
+    "Розрахунок": "Hesaplama",
+    "Параметри": "Parametreler",
+    "Що змінено": "Yenilikler",
+    "Калькулятор розкладки": "Baskı planlama hesaplayıcısı",
+    "версія": "Sürüm",
+    "Вхідний Excel": "Girdi çalışma kitabı",
+    "Вхідний файл": "Girdi çalışma kitabı",
+    "Файл норм приладки": "Makine hazırlık normları dosyası",
+    "Папка результату": "Sonuç klasörü",
+    "Вибрати": "Gözat",
+    "Побудувати план друку": "Baskı planı oluştur",
+    "Скасувати розрахунок": "Hesaplamayı iptal et",
+    "Зупинка…": "Durduruluyor…",
+    "Підсумок останнього розрахунку": "Son hesaplama özeti",
+    "Перевірити вхідний файл": "Girdi çalışma kitabını denetle",
+    "Застосувати варіант…": "Alternatifi uygula…",
+    "Порівняти результати…": "Sonuçları karşılaştır…",
+    "Шаблон вхідного файлу…": "Girdi dosyası şablonu…",
+    "Опис умов обробки": "İşleme kuralları",
+    "Відкрити результат": "Sonucu aç",
+    "Відкрити PDF схем": "Şema PDF’sini aç",
+    "Відкрити output": "Sonuç klasörünü aç",
+    "Відкрити logs": "Günlükleri aç",
+    "Файл налаштувань": "Ayar dosyası",
+    "Журнал": "Günlük",
+    "Фарби і лаки": "Mürekkepler ve vernikler",
+    "Фольга і тиснення": "Folyo ve kabartma",
+    "Тираж, допуск, приладка": "Adet, tolerans, makine hazırlığı",
+    "Розв’язувач і час": "Çözücü ve süre",
+    "Режим розрахунку": "Hesaplama modu",
+    "Орієнтовно": "Tahmin",
+    "Скасувати": "İptal",
+    "Зберігати мої налаштування": "Ayarlarımı hatırla",
+    "Відновити налаштування за замовчуванням": "Varsayılan ayarları geri yükle",
+    "Очистити кеш розв’язків": "Çözücü önbelleğini temizle",
+    "Закрити": "Kapat",
+    "Застосувати вибраний": "Seçileni uygula",
+    "Сценарій": "Senaryo",
+    "Типів": "Dizilimler",
+    "Порушень": "İhlaller",
+    "Оцінка": "Puan",
+    "Рівень": "Düzey",
+    "Рядок": "Satır",
+    "Повідомлення": "İleti",
+    "Що зробити": "Eylem",
+    "Потоків на аркуші (довга сторона)": "Tabaka başına şerit (uzun kenar)",
+    "Деталей у потоці (коротка сторона)": "Şerit başına parça (kısa kenar)",
+    "Мінімум чистих аркушів одного типу": "Dizilim türü başına en az net tabaka",
+    "Мікс CMYK і Pantone на одному аркуші": "Bir tabakada CMYK ve Pantone karıştır",
+    "Мікс УФ-лаку з деталями без УФ": "UV vernikli ve verniksiz parçaları karıştır",
+    "Debossing на аркуші": "Tabakada çukur kabartma",
+    "Конгрев на аркуші": "Tabakada kabartma",
+    "Допуск угору, %": "Fazla adet toleransı, %",
+    "Допуск униз, %": "Eksik adet toleransı, %",
+    "Допуск діє не більше ніж для N деталей": "Toleransı en fazla N parçaya uygula",
+    "Враховувати норми приладки": "Makine hazırlık normlarını kullan",
+    "Закуповувати додаткові кліше тиснення фольгою": "Ek folyo klişesi satın almaya izin ver",
+    "Неповний залишковий аркуш (порожні позиції)": "Kısmi artık tabaka (boş konumlar)",
+    "Деталі на склад: без ліміту допуску вгору": "Stok parçalar: fazla adet toleransı sınırı yok",
+    "Деталі на склад (перелік)": "Stok parçalar (liste)",
+    "Кеш розв’язків": "Çözücü önbelleği",
+    "Разом із деталями без Debossing": "Çukur kabartması olmayan parçalarla karıştırılabilir",
+    "У стовпці лише один елемент": "Şeritte bir folyo öğesi",
+    "Один елемент і деталі без фольги": "Bir folyo öğesi ve folyosuz parçalar",
+    "Різні елементи фольги + елементи без фольги": "Farklı folyo öğeleri ve folyosuz parçalar",
+    "Скасовано користувачем.": "Kullanıcı tarafından iptal edildi.",
+    "Розрахунок скасовано": "Hesaplama iptal edildi",
+    "Помилка": "Hata",
+    "Калькулятор розкладки\nверсія 3.8.0": "Baskı planlama hesaplayıcısı\nSürüm 3.8.0",
+    "Доступне оновлення": "Güncelleme mevcut",
+    "Автооновлення": "Otomatik güncellemeler",
+    "У вас установлена актуальна версія.": "En son sürümü kullanıyorsunuz.",
+    "Автооновлення доступне у portable EXE-збірці.": "Otomatik güncellemeler taşınabilir EXE sürümünde kullanılabilir.",
+    "Доступна нова версія програми.": "Yeni bir sürüm mevcut.",
+    "Поточна версія:": "Geçerli sürüm:",
+    "Зміни:": "Değişiklikler:",
+    "Зменшити масштаб (Ctrl + −)": "Uzaklaştır (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Yakınlaştır (Ctrl + +)",
+    "Стандартні ліміти": "Varsayılan sınırlar",
+    "Оновити перелік з вхідного файла": "Listeyi girdi çalışma kitabından yenile",
+    "Що буде застосовано": "Uygulanacak değişiklikler",
+    "Поточний результат": "Geçerli sonuç",
+    "Основний результат": "Ana sonuç",
+    "Варіанти: паралельних процесів (0 = авто)": "Varyantlar: paralel işlemler (0 = otomatik)",
+    "Варіанти: пар перемикачів, не більше": "Varyantlar: en fazla anahtar çifti",
+    "Альтернативних розкладок (на групу)": "Grup başına alternatif dizilimler",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatifler: en fazla ek tabaka, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Hesaplama varyantları: grup başına süre sınırı, sn",
+    "«Що заважає»: ліміт на одну перевірку, с": "“Bunu ne engelliyor?”: kontrol başına süre sınırı, sn",
+    "Пул розкладок і головна модель вибору": "Dizilim havuzu ve ana seçim modeli",
+    "Аналіз «Що заважає»": "“Bunu ne engelliyor?” analizi",
+    "Ядер процесора: ": "CPU çekirdekleri: ",
+    "Різні кольори в одному потоці — заборонено.": "Aynı şeritte farklı folyo renklerine izin verilmez.",
+    "Від 1 до 7": "1 ile 7 arası",
+    "Введіть числа секунд": "Süre değerlerini saniye olarak girin",
+    "Наприклад": "Örneğin",
+    "0 = без обмеження": "0 = sınırsız",
+    "«Варіанти розрахунку»:": "“Hesaplama varyantları”:",
+    "Варіанти: пошук мінімального N / допуску": "Varyantlar: en küçük N / tolerans araması",
+    "с": "sn",
+    "наприклад 15 або 0,5": "örneğin 15 veya 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Kullanılamıyor: “Alternatif dizilimler” 0 olarak ayarlı",
+    "Тьмяне": "Kullanılamıyor",
+    "Потік = стовпець": "Şerit bir sütundur",
+    "Виберіть рядок.": "Bir satır seçin.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Tam olarak iki dosya seçin (Ctrl+tıklama).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Girdi verilerini kontrol edin. Ayrıntılar için günlüklere ve rapora bakın.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF henüz oluşturulmadı. Önce bir hesaplama çalıştırın.",
+    "Не вдалося записати user_settings.json": "user_settings.json kaydedilemedi",
+    "Файл не знайдено: ": "Dosya bulunamadı: ",
+    "Вибір файла": "Bir dosya seçin",
+    "Файл результату": "Sonuç çalışma kitabı",
+    "Виберіть ДВА файли результату": "İKİ sonuç çalışma kitabı seçin",
+    "Шаблон вхідного файлу": "Girdi şablonu",
+    "PDF схем": "Şema PDF’si",
+    "Обробку зупинено": "İşlem durduruldu",
+    "Мої налаштування": "Ayarlarım",
+    "Зберегти settings.json": "settings.json’ı kaydet",
+    "Перевірка вхідного файла": "Girdi çalışma kitabı kontrolü",
+    "Калькулятор прочитав": "Hesaplayıcı şunu okudu",
+    "Відновлено налаштування за замовчуванням.": "Varsayılan ayarlar geri yüklendi.",
+    "Зупинка розрахунку…": "Hesaplama durduruluyor…",
+    "Результат: ": "Sonuç: ",
+    "Метод: ": "Yöntem: ",
+    "Порівняння: ": "Karşılaştırma: ",
+    "Виберіть папку результату.": "Bir çıktı klasörü seçin.",
+    "Застосуйте параметри варіанта": "Alternatifin ayarlarını uygula",
+    "Файл: ": "Dosya: ",
+    "Порівняти результати": "Sonuçları karşılaştır",
+    "Правила останнього запуску": "Son çalıştırmanın kuralları",
+    "Розрахунок триває": "Hesaplama sürüyor",
+    "Створено два файли:\n": "İki dosya oluşturuldu:\n",
+    "\nПапка: ": "\nKlasör: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row, 1’e eşit veya daha büyük bir tam sayı olmalıdır",
+    "Не заповнено: ": "Zorunlu değerler eksik: ",
+    "Введіть число": "Bir sayı girin",
+    "неможливе за поточних параметрів — ": "geçerli ayarlarla mümkün değil — ",
+    "вибрано: ": "seçilen: ",
+    " (не діє: «Деталі на склад» = Ні)": " (etkin değil: “Stok parçalar” = Hayır)",
+    "до ~": "en fazla ~",
+    " на кожну групу деталей + доуточнення ": " parça grubu başına + iyileştirme ",
+    "; варіанти — до ~": "; varyantlar — her senaryoda en fazla ~",
+    " на групу у сценарії": " grup başına",
+    "Типів аркушів: ": "Dizilim türleri: ",
+    " (нижня межа ": " (alt sınır ",
+    "; мінімум доведено: ": "; kanıtlanan minimum: ",
+    ") · чистих аркушів: ": ") · net tabaka: ",
+    " · порушень: ": " · ihlal: ",
+    " типів, ": " dizilim, ",
+    "Час: ": "Süreler: ",
+    " — ": " — ",
+    " с (": " sn (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · CP-SAT çağrıları: ",
+    ", ліміт вичерпано: ": ", süre sınırına ulaşıldı: ",
+    "Відтворюваний результат (детермінований режим)": "Tekrarlanabilir sonuç (deterministik mod)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Baskıya göndermeyin — “Otomatik kontrol” sayfasına bakın",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Güncelleme şimdi indirilip yüklensin mi? Uygulama yeniden başlatılacak; ayarlar, şablonlar, girdi/çıktı verileri ve günlükler korunacaktır.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Güncellemeyi yüklemeden önce hesaplamanın bitmesini bekleyin.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Yükleme yalnızca Windows için taşınabilir EXE sürümünde kullanılabilir.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Yeniden başlatılacak uygulama EXE dosyası belirlenemedi.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Uygulama paketinin tamamını yeniden çıkarmanız gerekiyor.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "%100’e sıfırla (Ctrl + 0). Yakınlaştırmak için Ctrl + fare tekerleğini kullanın.\n“Ayarlarımı hatırla” etkinken ölçek ve tema kaydedilir.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Hesaplamayı herhangi bir aşamada durdurur. Bu çalıştırmada kısmen yazılmış dosyalar silinir.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Dizilim sayısı, ihlaller ve en iyi alternatifler hesaplamadan sonra burada görünür.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Hesaplama çalıştırmadan hızlı kontrol: yinelenen adlar, boş adetler, şüpheli vernik veya folyo ve çok fazla renk.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Ayarlarını Parametreler sekmesine kopyalamak için “Hesaplama varyantları” sayfasından bir satır seçin.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Dizilim türlerini, adetleri ve parça yerleşimini karşılaştırmak için iki PrintPlan_*.xlsx dosyası seçin.",
+    "Різні елементи фольги, крім деталей без фольги": "Farklı folyo öğeleri; folyosuz parça yok",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Tabaka başına en fazla mürekkep sayısı (sulu vernik hariç; en çok 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Ön-arka baskılı parçaları yalnızca ön yüzü baskılı parçalarla karıştır",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "İkinci geçişte sulu verniği olan ve olmayan parçaları karıştır",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "İkinci geçiş sulu vernik. Yasak (varsayılan): bir tabakadaki her parça aynı ikinci geçiş verniğini kullanmalı ya da hiç kullanmamalıdır. İzin verilir: yalnızca bazı parçalar ikinci geçişi gerektirebilir, ancak iki farklı ikinci geçiş verniği uyumsuz kalmaya devam eder.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Colors, her iki sulu vernik sütunu ve Lacquer_UF içinde “+” işaretinden sonraki metin arka yüzü tanımlar. Varsayılan olarak izin verilir: arka yüzü baskılı parçalar yalnızca ön yüzü baskılı parçalarla aynı tabakayı paylaşabilir.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Bir tabakada folyo baskılı ve folyosuz parçaları karıştır",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Bir tabakada farklı folyo malzemeleri (gümüş + altın)",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Tek şeritte (sütunda) folyo öğeleri (klişeler)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Parça başına en fazla dizilim türü (0 = sınırsız)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "CP-SAT işçileri (deterministik modda sabit)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Ana hesaplama: parça grubu başına süre sınırı, sn",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "“Bir dizilim türünü kaldır” danışmanı: seçenek başına süre sınırı, sn",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Varyantlar: dizilim türleri en aza indirildikten sonra tabaka sayısını iyileştir, sn",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Dizilim türü maliyeti”: dizilim sayısı başına süre sınırı, sn",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "2–3 dizilim türünü iyileştir: grup başına süre sınırı, sn (0 = kapalı)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Düşük performanslı bilgisayar (en fazla 4 çekirdek, 8 GB RAM): daha kısa sınırlar ve 4 işçi. Varyantlar yine paralel çalışır. Dizilim havuzu ve iyileştirme etkindir; bu nedenle dizilim türü sayısı genellikle Orta moddakiyle aynıdır, tabaka sayısı biraz daha yüksek olabilir.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Tipik ofis bilgisayarı (4–8 çekirdek): dengeli ayarlar. Varsayılan.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Yüksek performanslı bilgisayar (8+ çekirdek, 16+ GB): daha uzun sınırlar, 16 işçi, daha fazla iyileştirme, 3 alternatif ve daha iyi sonuçlar ile daha fazla seçenek için daha çok anahtar çifti; hesaplamalar birkaç kat daha uzun sürer.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Tüm sınırları ve sayıları elle ayarlayın (aşağıdaki alanlar düzenlenebilir hale gelir).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Hafif / Orta / Ağır ön ayarları süre sınırlarını, CP-SAT işçilerini, alternatifleri ve anahtar çiftlerini belirler (aşağıdaki alanlar salt okunurdur). Manuel modda aşağıdaki alanları düzenleyin.\nMod, CPU çekirdek sayısından bağımsızdır; bu nedenle aynı mod her bilgisayarda aynı sonucu verir; yavaş bilgisayarlar daha uzun sürer. Çekirdek sayısına dayalı öneri sağda gösterilir.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Kesin çözücüler için süre sınırları. Daha yüksek bir sınır sonucu iyileştirebilir (basılacak daha az tabaka),\nancak daha uzun sürer. Dizilim türü sayısı genellikle birkaç saniye içinde kanıtlanır.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Stok parçalar (girdi çalışma kitabındaki parçaları işaretleyin):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Fazla adet toleransı sınırı olmadan sipariş edilen adedin üzerinde basılabilecek stok parçaları seçin (fazlalık stoğa gider). “Stok parçalar” Evet olduğunda geçerlidir.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "İhlalleri veya bir dizilim türünü ortadan kaldıran en küçük N’yi ve en küçük fazla/eksik adet toleransını arar.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Girdi çalışma kitabında Colors / sulu vernik 1. geçiş / sulu vernik 2. geçiş / Lacquer_UF içindeki “+” ön yüzü (“+” öncesi) ve arka yüzü (“+” sonrası) ayırır.\nMürekkep sınırları, CMYK/Pantone, her sulu vernik geçişi ve UV vernik her yüz için ayrı ayrı kontrol edilir.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Evet (varsayılan): aynı girdi ve ayarlar, sabit sayıda CP-SAT işçisi ve deterministik süre sınırlarıyla her bilgisayarda aynı sonucu verir. Hayır: çok çekirdekli bilgisayarlarda daha hızlı, ancak sonuçlar çalıştırmalar arasında hafifçe değişebilir.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Varsayılan: Hayır (v3.6.3). Sonuçlar yalnızca girdi çalışma kitabına ve ayarlara bağlıdır. Evet: en iyi dizilimler uygulamanın yanındaki önbellek klasörüne kaydedilir ve aynı siparişin bir sonraki hesaplamasında başlangıç noktası olarak kullanılır (ayarlar değişse bile, dizilim geçerli kaldığı sürece).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Evet: sezgisel yöntemin, kesin modelin, önbelleğin, tek parça çalıştırmalarının ve çiftlerin bulduğu tüm dizilimler bir havuzda toplanır; ayrı bir model dizilim türlerinin ve adetlerin en iyi birleşimini seçer.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Evet: bir dizilim türünün kaldırılmasını hangi parçanın veya kuralın engellediğini gösteren bir “Engeller” sayfası ekler.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "1 ile 7 arası. Bir tabaka 7’den fazla mürekkep içeremez (sulu verniğin ayrı bir bölümü vardır).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Her zaman yüzde girin: 15 veya %15 değeri %15 anlamına gelir; 0,5 değeri %0,5 anlamına gelir. En çok %999.999.999 (fiilen sınırsız).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Her zaman yüzde girin. 0 eksik basıma izin vermez; 100 veya daha fazlası 1 adede kadar basıma izin verir (bir parçanın adedi sıfır olamaz).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Tolerans en fazla N parçaya uygulanır (hangilerinin olacağını program seçer); diğer tüm parçalar tam sipariş adedinde basılır.\nÖneriler için “Tür rezervi”, “Grup engelleme” ve “Tür maliyeti” sayfalarına bakın.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Parçaları tabakalara yerleştirir. Girdi çalışma kitabı değiştirilmez; sonuçlar ayrı bir dosyaya kaydedilir.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Evet: seçilen stok parçalar fazla adet toleransı sınırı olmadan sipariş edilen adedin üzerinde basılabilir; fazlalık stoğa gider ve N’ye sayılmaz.\nHayır (varsayılan): diğer tüm parçalar için normal tolerans geçerlidir.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Hayır (varsayılan): “Folyo klişe konumları” sütunu, bir parçanın tabakada kaplayabileceği konum sayısını klişe sayısıyla sınırlar.\nEvet bu sınırı kaldırır ve ek klişe satın almaya izin verir; satın alınacak sayı “Parça özeti” sayfasındaki “Satın alınacak folyo klişeleri” sütununda görünür.\nBu sütun yalnızca folyolu parçalar için geçerlidir (“Folyo rengi” sütunu veya eski Foil sütunu).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Bir alternatif, ana sonuçtan bu yüzdeye kadar daha fazla tabaka (makine hazırlığı dahil) kullanabilir.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Girdi çalışma kitabında Colors, birinci ve ikinci geçiş sulu vernik sütunları ve Lacquer_UF içindeki “+” ön yüzü (“+” öncesi) ve arka yüzü (“+” sonrası) ayırır.\nHer sulu vernik geçişi, mürekkep sınırı, CMYK/Pantone ve UV vernik her yüz için ayrı ayrı kontrol edilir.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Etkin: ayarlarınız, süre sınırları, ölçek ve tema user_settings.json içine kaydedilir ve bir sonraki sefer varsayılanlara (settings.json) göre önceliklidir.\nEtkin değil: uygulama her seferinde varsayılan ayarlarla başlar.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Tüm alanları varsayılan değerlerine (settings.json) geri yükler. Onay gerekir.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Kaydedilmiş dizilimleri önbellek klasöründen siler. Bir sonraki hesaplama sıfırdan başlar.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Seçilen klasörde, her sütun için geçerli değer örnekleri içeren bir girdi çalışma kitabı şablonu ve bir koşullar kılavuzu (.md) oluşturur. Bu dosyalar, yöneticilerin elektronik tablolarını hesaplayıcının biçimine dönüştürmesi için bir yapay zekâya verilebilir.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Uygulama klasörünü açar ve sonuçları karşılaştırmak üzere başka bir kullanıcıyla paylaşabilmeniz için ayar dosyasını (user_settings.json veya settings.json) seçer.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "“Folyo rengi” sütunu (veya eski Foil sütunu). TABAKA düzeyi: İzin verilir, folyolu ve folyosuz parçaların bir tabakayı paylaşmasına izin verir; Yasak, tabakanın yalnızca folyolu ya da yalnızca folyosuz parçalar içermesini gerektirir.\nFolyosuz parçaların bir şeridi paylaşıp paylaşamayacağını “Tek şeritte folyo öğeleri” ayarı belirler.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Folyo malzemesi “Folyo rengi” sütunundan gelir ve malzeme sözlüğüyle normalleştirilir (örneğin Gümüş). Bir şerit her zaman tek malzeme kullanır.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Şerit, tabakanın uzun kenarı boyunca uzanan bir sütundur. Farklı folyo renkleri hiçbir zaman bir şeridi paylaşamaz.\n“Şeritte bir folyo öğesi” yalnızca aynı öğeye izin verir.\n“Bir folyo öğesi ve folyosuz parçalar” bir öğeye ve folyosuz parçalara izin verir.\n“Farklı folyo öğeleri; folyosuz parça yok” farklı öğelere izin verir ancak folyosuz parçalara izin vermez.\n“Farklı folyo öğeleri ve folyosuz parçalar” (varsayılan) hepsine birlikte izin verir.\nBir şeridi doldurmak için yeterli klişe yoksa (birinci ve üçüncü mod), daha fazla klişe satın alın veya kısmi tabakaya izin verin.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Yalnızca CMYK mürekkepleri kullanan parçaların Pantone’lu parçalarla bir tabakayı paylaşmasına izin verir.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Lacquer_UF sütunu. İki farklı UV vernik aynı tabakada hiçbir zaman kullanılamaz.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Embossing sütunu. Homojen: tüm parçalar aynı klişeyi kullanır veya hiçbiri kullanmaz. Bir öğe, kabartmasız: bir klişe, kabartmasız parçalarla birleştirilebilir. Herhangi bir karışım (varsayılan): farklı klişeler ve kabartmasız parçalar bir tabakayı paylaşabilir.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Debossing sütunu. Homojen (varsayılan): tüm parçalar aynı çukur kabartma değerini kullanır veya hiçbiri kullanmaz. Karma mod, çukur kabartması olmayan parçalarla birlikte bir çukur kabartma değerine izin verir.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Norm çalışma kitabındaki makine hazırlık normları: adet artışına ve renk sayısına bağlı olarak dizilim adedinin bir yüzdesi.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Fazla/eksik adet toleransı, siparişteki en fazla bu kadar parçaya uygulanır. Diğer tüm parçalar tam sipariş adedinde basılır. Toleransı hangi parçaların alacağını uygulama seçer.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Aynı parçanın yer alabileceği en fazla farklı dizilim türü sayısı (T1, T2, …). 1, her parçanın tek bir dizilim türünde yer aldığı anlamına gelir; 0 sınırsız demektir; varsayılan 2’dir. Bu kısıt sezgisel yönteme, kesin modele, varyantlara ve otomatik kontrole (V49) uygulanır.",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Yalnızca ARTIK tabaka için: bir parça tek başına bir tabakayı dolduramadığında (örneğin yalnızca iki folyo klişesi olduğu için) ve dolu bir tabaka fazladan bir dizilim türü gerektireceğinde veya toleransı ihlal edeceğinde kullanın.\nEvet, uyumlu parça grubu başına bir kısmi dizilim türüne izin verir; boş konumlar en aza indirilir (şemada “○ boş konum” olarak gösterilir).\nHayır (varsayılan): uyumlu parçalar kalan konumları tolerans kurallarına göre doldurur (toleranslı N parça ve “Stok parçalar”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "“Kısmi artık tabaka” yalnızca tek başına bir tabakayı dolduramayan artık bir parça için geçerlidir (alan ipucuna bakın).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "“Parça başına en fazla dizilim türü”, aynı parçanın kaç farklı dizilim türünde yer alabileceğini sınırlar (0 sınırsız demektir).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Hesaplama durdurulsun mu? Bu çalıştırmanın sonucu kaydedilmeyecek.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Bu sonucun varyantı yok (hesaplama varyantlar olmadan çalıştırıldı).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Girdi şablonunun ve koşullar kılavuzunun nereye kaydedileceğini seçin",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Stok parçalar” Evet, ancak hiçbir parça seçilmedi (“Adet, tolerans, makine hazırlığı” sekmesine bakın).",
+    "Мої налаштування збережено (user_settings.json).": "Ayarlarım kaydedildi (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "“Ayarlarımı hatırla” kapalı; bir sonraki sefer varsayılanlar kullanılacak.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Tüm parametreler, süre sınırları ve veri yapısı varsayılan değerlerine geri yüklensin mi?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Mevcut bir Excel çalışma kitabı seçin (geçici bir ~$… dosyası değil).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Ayarlar Parametreler sekmesine uygulandı.\nBu ayarlarla eksiksiz bir sonuç üretmek için “Baskı planı oluştur” düğmesini çalıştırın.",
+    "Правила для вибраного файла і поточних параметрів": "Seçilen çalışma kitabı ve geçerli ayarlar için kurallar",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Hesaplama hâlâ çalışıyor. İptal edilip uygulamadan çıkılsın mı?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Geçerli ayarlar varsayılanlardan (settings.json) farklı.\n\nuser_settings.json dosyasına kaydedilip o dosya gösterilsin mi? “Ayarlarımı hatırla” etkinleştirilecek.\nHayır — varsayılan settings.json gösterilir (geçerli ayarlarla EŞLEŞMEZ).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nHer iki dosyayı da yapay zekâya verin: şablon biçimi gösterir, kılavuz kuralları açıklar.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json bulunamadı; varsayılan ayarlar uygulandı. “settings.json’ı kaydet” düğmesiyle kaydedin.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: şu için boş sütun başlığı: ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: iki sütunun başlığı aynı",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: parça sayfası adı (sheets → parts) boş olamaz",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministik süre birimleri (8 çekirdekli bilgisayarda ≈ saniye; daha yavaş bilgisayarda daha uzun)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "İhlalsiz en iyi alternatifler (“Hesaplama varyantları” sayfasına bakın):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Bir alternatifin ayarlarını uygulamak için “Alternatifi uygula…” seçeneğini kullanın.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Ana sonuçtan daha iyi, ihlalsiz bir alternatif bulunamadı.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " çözücü çağrısı deterministik sınırda değil, gerçek zaman sınırında durduruldu; sonucun bu kısmı başka bir bilgisayarda farklı olabilir (“Aşama süreleri” sayfasına bakın). CP-SAT için settings.json → solver → det_wall_cap_sec = 0 yapın; PuLP/HiGHS/CBC yedeği (CP-SAT olmadan) için danışmanın süre sınırını artırın.",
+    "так": "evet",
+    "ні": "hayır",
+    "наприклад 3": "örneğin 3",
+    "Застосувати варіант": "Varyantı uygula",
+    "введіть числа секунд": "saniyeleri sayı olarak girin",
+    "Помилка автооновлення": "Otomatik güncelleme hatası",
+    "очікувався JSON-об’єкт": "bir JSON nesnesi bekleniyordu",
+    "Не вдалося запустити установник:\n\n": "Yükleyici başlatılamadı:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Güncelleme hazırlanamadı:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Yükleyici hazırlanamadı:\n\n",
+    "Не знайдено компонент установлення:\n": "Yükleme bileşeni bulunamadı:\n",
+    "Результат не пройшов самоперевірку: ": "Sonuç otomatik kontrolü geçemedi: ",
+    "Не вдалося прибрати тимчасовий updater": "Geçici güncelleyici kaldırılamadı",
+    "Не вдалося записати журнал автооновлення": "Güncelleme günlüğü yazılamadı",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Ağdaki güncelleme klasörü kontrol edilemedi:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nBaskıya göndermeyin — “Otomatik kontrol” sayfasına bakın.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nKayıtlı ayarlarınızın üzerine varsayılanlar yazılacak.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Sonucu en çok değiştiren anahtar çiftleri; 0 = hesaplama.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = otomatik: en fazla 4 işlem, her 2 CPU çekirdeği için bir işlem; 1 = sırayla.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT işçileri. Deterministik modda sonucu bu sayı belirler (bilgisayarın çekirdekleri değil).",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (başka bir kullanıcı için: programın yanına koyun — settings.json’dan önceliklidir)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Aynı sayıda dizilim türüne sahip kaç başka dizilimin gösterileceği (“Alternatif dizilimler” sayfası); 0 = arama yapma.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Başka bir bilgisayarla karşılaştırma için: “Çözücü önbelleği” = Evet — hesaplamanın başlangıcı bu bilgisayardaki önceki çalıştırmalara bağlıdır. Her iki bilgisayarda aynı sonuçlar için “Çözücü önbelleği” = Hayır yapın (“Çözücü ve süre” sekmesi) ve yeniden hesaplayın.",
+    "Закуповувати додаткові кліше конгреву": "Ek kabartma klişesi satın almaya izin ver",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Hayır (varsayılan): “Kabartma klişe konumları” sütunu bir parçanın tabakadaki konumlarını kabartma klişesi sayısıyla sınırlar.\nEvet bu sınırı kaldırır ve klişe satın almaya izin verir; satın alınacak sayı “Parça özeti” sayfasındaki “Satın alınacak kabartma klişeleri” sütununda görünür.\nBu sütun yalnızca kabartmalı (Embossing) parçalar için geçerlidir.",
+    "Результат не пройшов самоперевірку:": "Sonuç otomatik kontrolü geçemedi: :",
+    "Результат не пройшов самоперевірку": "Sonuç otomatik kontrolü geçemedi: ",
+    "Наприклад 15 або 0,5": "örneğin 15 veya 0,5",
+    " чистих аркушів": " net tabaka",
+    "Увага: ": "uyarı: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Otomatik kontrol",
+    "Деталей": "Parçalar",
+    "Деталь": "Parça",
+    "Лак ВД 1-ий прогін": "Sulu vernik, 1. geçiş",
+    "Лак ВД 2-ий прогін": "Sulu vernik, 2. geçiş",
+    "№": "No",
+    "Замовлено, шт": "Sipariş, adet",
+    "Надруковано, шт": "Basılan, adet",
+    "Статус": "Durum",
+    "Деталі на аркуші (№ назва:позицій)": "Tabakadaki parçalar (no ad:konumlar)",
+    "Чистих аркушів": "Net tabaka",
+    "Так": "Evet",
+    "Ні": "Hayır",
+    "Дозволено": "İzin verilir",
+    "Заборонено": "Yasak",
+    "Ф:": "Fol:",
+    "К:": "Kab:",
+    "Деб:": "Çuk:",
+    "ВД 1:": "SV 1:",
+    "ВД 2:": "SV 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Dizilim",
+    "Тип": "Dizilim",
+    "УФ-лак": "UV vernik",
+    "порожня позиція": "boş konum",
+    "без фольги": "folyosuz",
+    "без фарб": "mürekkepsiz",
+    "чистих аркушів": "net tabaka",
+    "порожніх позицій": "boş konum",
+    "фарб": "mürekkep",
+    "Сценарій": "Senaryo",
+    "Типів аркушів": "Dizilimler",
+    "Оцінка": "Puan",
+    "Рівень": "Düzey",
+    "Рядок": "Satır",
+    "Повідомлення": "İleti",
+    "Деталі на склад (перелік)": "Stok parçalar (liste)",
+    "Кеш розв’язків": "Çözücü önbelleği",
+    "Є порушення": "İhlaller var",
+    "ПОМИЛКА": "HATA",
+    "Помилка": "Hata",
+    "немає": "yok",
+    "Проблем не виявлено": "Sorun bulunamadı",
+    "Не знайдено": "Bulunamadı",
+    "НЕПОВНИЙ": "EKSİK",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Tabaka dizilimleri: parça konumları baskı boyunca sabit kalır. # = parça numarası (sağdaki göstergeye bakın).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fol.: — sıcak folyo baskısı (dolgu — folyo rengi, her tabakanın başlığında ve göstergede belirtilir; beyaz — folyo yok, mor — renk tanınmadı). Kab.: — kabartma (klişe). SV 1: / SV 2: — ön yüzdeki birinci / ikinci geçiş sulu vernikler. UV: — ön yüz UV vernik. Mavi kenarlık: kalın sürekli — ön yüz UV, kesikli — yalnızca arka yüz UV, çift — her iki yüzde UV. CMYK: — parçanın proses renkleri (eksik bir harf — o renk yok). P: — Pantone. Arka: — arka yüz renkleri; Arka SV 1: / Arka SV 2: / Arka UV: — arka yüz vernikleri. Her iki yüzdeki vernikler tabaka başlığında da gösterilir.",
+    "Версія програми": "Uygulama sürümü",
+    "Кількість типів аркушів": "Dizilim türü sayısı",
+    "Метод розрахунку": "Hesaplama yöntemi",
+    "Розв’язувачі (доступні)": "Kullanılabilir çözücüler",
+    "Розв’язувачі (недоступні)": "Kullanılamayan çözücüler",
+    "Ядер процесора": "CPU çekirdekleri",
+    "Відтворюваний результат (детермінований режим)": "Tekrarlanabilir sonuç (deterministik mod)",
+    "Потоків CP-SAT": "CP-SAT işçileri",
+    "Груп зі стартом із кешу": "Önbellekten başlatılan gruplar",
+    "Версії розв’язувачів": "Çözücü sürümleri",
+    "Звірка з іншим ПК": "Bilgisayarlar arası karşılaştırma",
+    "Розкладок у пулі (усі групи)": "Havuzdaki dizilimler (tüm gruplar)",
+    "Груп сумісних деталей": "Uyumlu parça grupları",
+    "Нижня межа кількості типів (гарантована)": "Dizilim türleri için garanti edilen alt sınır",
+    "Розрив до нижньої межі, типів": "Alt sınırla fark, dizilim",
+    "Мінімум типів доведено глобально": "Küresel en az dizilim sayısı kanıtlandı",
+    "Типів у евристиці": "Sezgisel dizilim sayısı",
+    "Кількість порушень": "İhlal sayısı",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Basılan adedi siparişten farklı olan parçalar (tolerans içinde)",
+    "Дозволено таких деталей (N)": "Değişmesine izin verilen en fazla parça sayısı (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Bir parça için en fazla dizilim (gerçek)",
+    "Деталей з надлишком на склад": "Fazlası stoğa gönderilen parçalar",
+    "Надлишок на склад, шт": "Stoğa giden fazlalık, adet",
+    "Неповних типів аркушів (порожні позиції)": "Kısmi dizilimler (boş konumlar)",
+    "Порожніх позицій усього": "Toplam boş konum",
+    "Докупити кліше фольги усього, шт": "Satın alınacak folyo klişeleri, toplam",
+    "Надтираж усього, шт": "Toplam fazla basım, adet",
+    "Недодрук усього, шт": "Toplam eksik basım, adet",
+    "Перепідбір тиражів після злиття": "Birleştirmeden sonra adetlerin yeniden dağıtımı",
+    "Оброблено деталей": "İşlenen parçalar",
+    "Контрольна сума вхідного файла (SHA-256)": "Girdi çalışma kitabı sağlama toplamı (SHA-256)",
+    "Час розрахунку, с": "Hesaplama süresi, sn",
+    "Орієнтація": "Yönlendirme",
+    "Code:позицій": "Kod:konumlar",
+    "New Item number:позицій": "Yeni makale numarası:konumlar",
+    "К-сть фарб": "Mürekkep sayısı",
+    "Лаки": "Vernikler",
+    "Лак ВД 1-ий прогін: деталі": "Sulu vernik, 1. geçiş: parçalar",
+    "Лак ВД 2-ий прогін: деталі": "Sulu vernik, 2. geçiş: parçalar",
+    "УФ-лак: позицій": "UV vernik: konumlar",
+    "УФ-лак: типи": "UV vernik: türler",
+    "УФ-лак: деталі": "UV vernik: parçalar",
+    "Фольга: позицій": "Folyo: konumlar",
+    "Фольга: матеріали": "Folyo: malzemeler",
+    "Фольга: типи": "Folyo: türler",
+    "Фольга: деталі": "Folyo: parçalar",
+    "Потоків з фольгою": "Folyo şeritleri",
+    "Конгрев: позицій": "Kabartma: konumlar",
+    "Конгрев: типи": "Kabartma: türler",
+    "Конгрев: деталі": "Kabartma: parçalar",
+    "Зі зворотом: позицій": "Arka yüz: konumlar",
+    "Зворот: деталі": "Arka yüz: parçalar",
+    "Debossing: позицій": "Çukur kabartma: konumlar",
+    "Debossing: деталі": "Çukur kabartma: parçalar",
+    "Мінімум за допуском, шт": "Tolerans içinde en az, adet",
+    "Максимум за допуском, шт": "Tolerans içinde en çok, adet",
+    "Відхилення, шт": "Fark, adet",
+    "Відхилення, %": "Fark, %",
+    "Допуск деталі, %": "Parça toleransı, %",
+    "Типів аркушів з деталлю": "Parçayı içeren dizilimler",
+    "На типах аркушів": "Dizilimlerde",
+    "Кліше фольги (вхід)": "Folyo klişeleri (girdi)",
+    "Макс. позицій на одному типі": "Bir dizilimdeki en fazla konum",
+    "Докупити кліше": "Satın alınacak klişeler",
+    "Група": "Grup",
+    "Тираж, шт": "Adet, adet",
+    "Деталі (№)": "Parçalar (no)",
+    "Типів (евристика)": "Dizilimler (sezgisel)",
+    "Типів (результат)": "Dizilimler (sonuç)",
+    "Нижня межа (гарантована)": "Alt sınır (garantili)",
+    "Мінімум групи (точна модель)": "Grup minimumu (kesin model)",
+    "Мінімум доведено": "Kanıtlanan minimum",
+    "Резерв до нижньої межі, типів": "Alt sınırın üzerindeki rezerv, dizilim",
+    "Що визначає нижню межу": "Alt sınır açıklaması",
+    "Розкладок у пулі": "Havuzdaki dizilimler",
+    "Стан розрахунку": "Hesaplama durumu",
+    "Що прибере тип (порадник)": "Bir dizilimi neyin kaldırabileceği (danışman)",
+    "Фаза B CP-SAT: ціль": "CP-SAT B aşaması: amaç",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT B aşaması: alt sınır",
+    "Фаза B CP-SAT: розрив": "CP-SAT B aşaması: boşluk",
+    "Група A": "Grup A",
+    "Група B": "Grup B",
+    "Деталі A": "Parçalar A",
+    "Деталі B": "Parçalar B",
+    "Пар деталей": "Parça çiftleri",
+    "Що блокує (пар: правило)": "Engelleyen etken (çift: kural)",
+    "Перемикачі, що можуть зняти блокування": "Engeli kaldırabilecek ayarlar",
+    "Висновок": "Sonuç",
+    "Надтираж, шт": "Fazla basım, adet",
+    "Різниця від основного, аркушів": "Ana sonuçtan fark, tabaka",
+    "Аркушів за кожен прибраний тип": "Kaldırılan dizilim başına tabaka",
+    "Розподіл типів по групах": "Gruplara göre dizilimler",
+    "Парето (серед знайдених)": "Pareto (bulunanlar arasında)",
+    "Статус (v3.3.0)": "Durum (v3.3.0)",
+    "Альтернатива": "Alternatif",
+    "Порівняно з основним": "Ana sonuçla karşılaştırma",
+    "Типів у групі": "Gruptaki dizilimler",
+    "Деталь / правило": "Parça / kural",
+    "Без ліміту допуску вгору (на склад)": "Fazla adet toleransı sınırı yok (stok)",
+    "Без цієї деталі": "Bu parça olmadan",
+    "Причина / що змінити": "Neden / önerilen değişiklik",
+    "Показник": "Ölçüt",
+    "Значення": "Değer",
+    "Правило": "Kural",
+    "Опис": "Açıklama",
+    "Параметри запуску (внутрішні ключі)": "Çalıştırma parametreleri (dahili anahtarlar)",
+    "Етап": "Aşama",
+    "Старт, с": "Başlangıç, sn",
+    "Тривалість, с": "Süre, sn",
+    "Час процесора, с": "CPU süresi, sn",
+    "Процесор / тривалість": "CPU / süre",
+    "Викликів CP-SAT": "CP-SAT çağrıları",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP çağrıları (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Süre sınırına ulaşıldı",
+    "Оптимум доведено": "Optimum kanıtlandı",
+    "CP-SAT: детермінований час": "CP-SAT: deterministik süre",
+    "CP-SAT: реальний час, с": "CP-SAT: gerçek süre, sn",
+    "Секунд на одиницю детермінованого часу": "Deterministik süre birimi başına saniye",
+    "Спрацював запобіжник реального часу": "Gerçek zaman güvencesi devreye girdi",
+    "Кількість": "Sayı",
+    "Примітка": "Not",
+    "Змінено": "Değiştirildi",
+    "Різниця від основного": "Ana sonuçtan fark",
+    "Що змінилось": "Ne değişti",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Dizilim türleri ↔ net tabaka (yeşil = en iyi, Pareto)",
+    "Найкращі (Парето)": "En iyi (Pareto)",
+    "Інші": "Diğer",
+    "Типи аркушів ↔ чисті аркуші": "Dizilim türleri ↔ net tabaka",
+    "Лист «Що заважає»": "“Engeller” sayfası",
+    "На склад": "Stok",
+    "У допуску": "Tolerans içinde",
+    "Недодрук понад допуск": "Tolerans dışında eksik basım",
+    "Надтираж понад допуск": "Tolerans dışında fazla basım",
+    "Не розміщено (див. «Проблеми»)": "Yerleştirilmedi (“Sorunlar” sayfasına bakın)",
+    "без обмеження": "sınırsız",
+    "Немає норм приладки для ": "Şunun için makine hazırlık normu yok: ",
+    " фарб — взято групу ": " mürekkep; şu grup kullanılıyor: ",
+    " (індивідуальний)": " (tekil)",
+    " · на склад: угору без обмеження": " · stok: sınırsız fazla basım",
+    " · НЕПОВНИЙ: порожніх позицій ": " · KISMİ: boş konumlar ",
+    ", потоки = стовпці ↓": ", besleme sütunlar boyunca ↓",
+    ", потоки = ряди →": ", besleme satırlar boyunca →",
+    "позиції незмінні протягом тиражу": "konumlar baskı boyunca sabit kalır",
+    "Правило:": "Kural:",
+    "Закуповувати додаткові кліше конгреву": "Ek kabartma klişesi satın almaya izin ver",
+    "Кліше конгреву (вхід)": "Kabartma klişeleri (girdi)",
+    "Докупити кліше конгреву": "Satın alınacak kabartma klişeleri",
+    "Докупити кліше конгреву усього, шт": "Satın alınacak kabartma klişeleri, toplam",
+    "Немає": "yok",
+    "потоки = стовпці ↓": "besleme sütunlar boyunca ↓",
+    "потоки = ряди →": "besleme satırlar boyunca →",
+    "зворот": "arka",
+    "ВД 1-го прогону": "SV 1",
+    "ВД 2-го прогону": "SV 2",
+    "неповний": "KISMİ",
+    "Зв:": "Arka:",
+    "Зв ВД 1:": "ARKA SV 1:",
+    "Зв ВД 2:": "ARKA SV 2:",
+    "Зв УФ:": "ARKA UV:",
+    "Фарби": "Mürekkepler",
+    "Порожніх позицій": "boş konum",
+    "Колонки вхідного файла": "Girdi sütunları",
+    "Метод": "Yöntem: ",
+    " фарб": " mürekkepler",
+    "зворот: ": "arka: ",
+    "лице: ": "ön: ",
+    "Параметри:": "Parametreler:"
+  },
+  "template": {
+    "parts_sheet": "Parçalar",
+    "columns_sheet": "Sütun kılavuzu",
+    "rows_sheet": "Örnek kılavuzu",
+    "parsed_sheet": "Okunan örnekler",
+    "rules_sheet": "Koşullar"
+  },
+  "columns": {
+    "PartName": "Parça",
+    "SummaryPart": "Parça",
+    "RequiredQty": "İstenen adet",
+    "Colors": "Ön yüz renkleri",
+    "Lacquer_VD": "Sulu vernik, 1. geçiş",
+    "Lacquer_VD2": "Sulu vernik, 2. geçiş",
+    "Lacquer_UF": "Ön yüz UV vernik",
+    "Foil": "Folyo",
+    "Embossing": "Kabartma",
+    "Debossing": "Çukur kabartma",
+    "FoilMax": "Folyo klişe konumları",
+    "Code": "Kod",
+    "NewItem": "Yeni ürün numarası",
+    "FoilColor": "Folyo rengi",
+    "FoilElement": "Folyo baskı öğeleri",
+    "PartTolPlusPct": "Parça fazla adet toleransı, %",
+    "PartTolMinusPct": "Parça eksik adet toleransı, %",
+    "SummaryNo": "No",
+    "SummaryRequiredQty": "Sipariş, adet",
+    "SummaryPrintedQty": "Basılan, adet",
+    "SummaryStatus": "Durum",
+    "TypeParts": "Tabakadaki parçalar (no ad:konumlar)",
+    "TypeNetSheets": "Net tabaka",
+    "EmbossMax": "Kabartma klişe konumları"
+  },
+  "glossary": {
+    "part": "Parça",
+    "foil": "Folyo",
+    "embossing": "Kabartma",
+    "debossing": "Çukur kabartma",
+    "net_sheets": "Net tabaka",
+    "sheet": "Tabaka",
+    "sheet_type": "Tabaka türü",
+    "layout": "Dizilim",
+    "position": "Konum",
+    "foil_material": "Folyo malzemesi",
+    "foil_die": "Folyo klişesi",
+    "foil_lane": "Folyo şeridi",
+    "aqueous_coating": "Sulu vernik",
+    "uv_coating": "UV vernik",
+    "back_side": "Arka yüz",
+    "makeready": "Makine hazırlığı",
+    "stock_parts": "Stok parçalar",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "No",
+      "Parça",
+      "Kod",
+      "Yeni ürün numarası",
+      "Konumlar",
+      "Folyo (renk)",
+      "Kabartma / Çukur kabartma",
+      "Sulu vernik, 1. geçiş (ön)",
+      "Sulu vernik, 2. geçiş (ön)",
+      "UV vernik (ön)",
+      "CMYK",
+      "Pantone",
+      "Arka: mürekkepler; SV 1; SV 2; UV"
+    ],
+    "aqueous": "Sulu vernik",
+    "uv": "UV vernik",
+    "title": "Tabaka şemaları",
+    "empty": "boş konum",
+    "note": "Fol: sıcak folyo baskı; Kab: kabartma; Çuk: çukur kabartma; SV 1 / SV 2: geçişe göre sulu vernikler; UV: UV vernik; ARKA: arka yüz; PMS: Pantone renkleri. Konumlar baskı boyunca değişmez.",
+    "unknown_colour": "tanınmayan renk",
+    "no_foil": "folyosuz",
+    "back": "Arka",
+    "front": "Ön",
+    "no_inks": "mürekkepsiz",
+    "flows_columns": "besleme sütunlar boyunca ↓",
+    "flows_rows": "besleme satırlar boyunca →",
+    "net_sheets": "net tabaka",
+    "partial": "KISMİ",
+    "empty_positions": "boş konum",
+    "colors": "mürekkep"
+  },
+  "template_text": {
+    "Деталь": "Parça",
+    "ВД лак 1-ий прогін": "Sulu vernik, 1. geçiş",
+    "ВД-лак 2-ий прогін": "Sulu vernik, 2. geçiş",
+    "УФ лице": "Ön yüz UV vernik",
+    "Конгрев": "Kabartma",
+    "№": "No",
+    "Рівень": "Düzey",
+    "Рядок": "Satır",
+    "Повідомлення": "İleti",
+    "Допуск + %": "Fazla adet toleransı, %",
+    "Допуск − %": "Eksik adet toleransı, %",
+    "ПОМИЛКА": "HATA",
+    "немає": "yok",
+    "Виберіть рядок.": "Bir satır seçin.",
+    "так": "evet",
+    "ні": "hayır",
+    "Внутрішній ключ": "Dahili anahtar",
+    "Заголовок у файлі": "Çalışma kitabı başlığı",
+    "Обов’язкова": "Zorunlu",
+    "Рядок Excel": "Excel satırı",
+    "Що показує рядок": "Bu örneğin gösterdiği",
+    "Повідомлення калькулятора": "Hesaplayıcı mesajı",
+    "Тираж прочитано": "Okunan adet",
+    "Фарби лице": "Ön yüz mürekkepleri",
+    "Фарби зворот": "Arka yüz mürekkepleri",
+    "Лак ВД лице": "Ön yüz sulu vernik",
+    "Лак ВД зворот": "Arka yüz sulu vernik",
+    "ВД лак 1-ий прогін лице": "1. geçiş sulu vernik, ön yüz",
+    "ВД лак 1-ий прогін зворот": "1. geçiş sulu vernik, arka yüz",
+    "ВД-лак 2-ий прогін лице": "2. geçiş sulu vernik, ön yüz",
+    "ВД-лак 2-ий прогін зворот": "2. geçiş sulu vernik, arka yüz",
+    "УФ зворот": "Arka yüz UV vernik",
+    "Колір фольги (у файлі)": "Folyo rengi (girildiği gibi)",
+    "Колір фольги (нормалізовано)": "Folyo rengi (normalleştirilmiş)",
+    "Елементи тиснення фольгою": "Sıcak folyo baskı öğeleri",
+    "Фольга: елемент-кліше (колір + візерунок)": "Folyo klişesi (renk + desen)",
+    "Макс. позицій (кліше)": "En fazla konum (klişe)",
+    "Колонка": "Sütun",
+    "Що писати": "Ne girilmeli",
+    "Що буде при порушенні": "Geçersizse ne olur",
+    "Колір": "Renk",
+    "Ключові слова (початок слова; UA / EN)": "Anahtar sözcükler (sözcük başlangıçları; UK / EN)",
+    "Запис у клітинці": "Hücre girdisi",
+    "Як калькулятор прочитає": "Hesaplayıcının nasıl okuduğu",
+    "Як писати правильно": "Doğru biçim",
+    "Шаблон вхідного файлу Print Plan Solver ": "Print Plan Solver girdi şablonu ",
+    " — опис умов формування": " — biçim ve işleme kılavuzu",
+    "1. Завдання (для ШІ-конвертера)": "1. Yapay zekâ dönüştürücüsü için görev",
+    "2. Як сформовано цей шаблон": "2. Bu şablon nasıl oluşturuldu",
+    "3. Вимоги до файлу": "3. Çalışma kitabı gereksinimleri",
+    "4. Правила значень": "4. Veri girişi kuralları",
+    "4.1. Загальні": "4.1. Genel",
+    "4.2. По колонках": "4.2. Sütun başvurusu",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Her sütunun planı nasıl etkilediği",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Folyo rengi sözlüğü (şunun için normalleştirme: “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Reddedilen girdiler (hatalar)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Uyarılarla kabul edilenler (mümkünse kaynakta düzeltin)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Belirsiz girdiler: kabul edilir, ancak amaçlandığı gibi yorumlanmaz",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Bu şablon için gösterilen hesaplayıcı mesajları",
+    "10. Порядок роботи ШІ-конвертера": "10. Yapay zekâ dönüştürme iş akışı",
+    "Мінімальний рядок": "En küçük satır",
+    "Тираж цілим числом": "Tam sayı olarak adet",
+    "Тираж текстом із пробілом тисяч": "Binlik ayırıcılı metin olarak adet",
+    "Тираж з нерозривним пробілом": "Bölünemeyen boşluklu adet",
+    "Тираж текстом без пробілів": "Ayırıcısız metin olarak adet",
+    "Тираж із нульовою дробовою частиною": "Ondalık kısmı sıfır olan adet",
+    "Малий тираж": "Küçük adet",
+    "Дуже великий тираж": "Çok büyük adet",
+    "Тираж нуль": "Sıfır adet",
+    "CMYK скорочено": "CMYK kısaltması",
+    "CMYK розгорнуто": "CMYK açık yazılışı",
+    "Одна фарба": "Tek mürekkep",
+    "CMYK і один Pantone": "CMYK artı bir Pantone",
+    "Pantone з повною назвою": "Pantone tam adları",
+    "Сім фарб на лиці": "Ön yüzde yedi mürekkep",
+    "Лише Pantone без CMYK": "Yalnızca Pantone, CMYK yok",
+    "Довільний регістр і пробіли": "Karışık harf büyüklüğü ve fazla boşluklar",
+    "Те саме Pantone латиницею": "Latin C ile aynı Pantone",
+    "Фарби через кому": "Virgülle ayrılmış mürekkepler",
+    "Pantone числом у клітинці": "Sayı olarak girilmiş Pantone",
+    "Без фарб, лише лак": "Mürekkep yok, yalnızca vernik",
+    "Зворот CMYK": "Ön ve arka yüzde CMYK",
+    "Зворот з Pantone": "Pantone’lu arka yüz",
+    "Зворот лише чорний": "Yalnızca siyah arka yüz",
+    "Лише зворот": "Yalnızca arka yüz",
+    "Зворот на сім фарб": "Arka yüzde yedi mürekkep",
+    "Зайвий плюс": "Fazladan artı işareti",
+    "Лак ВД матовий": "Mat sulu vernik",
+    "Лак ВД глянцевий": "Parlak sulu vernik",
+    "Лак без «ВД»": "“Sulu” içermeyen vernik adı",
+    "ВД лак обидва прогони": "Her iki geçişte sulu vernik",
+    "Лак ВД на лиці і на звороті": "Ön ve arka yüzde sulu vernik",
+    "Лак ВД лише на звороті": "Yalnızca arka yüzde sulu vernik",
+    "ВД-лак 2-ий прогін лише на звороті": "2. geçiş sulu vernik yalnızca arka yüzde",
+    "Те саме лак з іншим написанням": "Farklı yazımla aynı vernik",
+    "УФ-лак Glossy": "UV vernik: Parlak",
+    "УФ-лак Matt": "UV vernik: Mat",
+    "УФ-лак українською": "Ukraynaca girilmiş UV vernik",
+    "УФ-лак лице і зворот": "Ön ve arka yüzde UV vernik",
+    "УФ-лак лише на звороті": "Yalnızca arka yüzde UV vernik",
+    "УФ-лак з довільною назвою": "Özel adlı UV vernik",
+    "Лак ВД і УФ-лак разом": "Sulu ve UV vernik birlikte",
+    "Лише конгрев": "Yalnızca kabartma",
+    "Лише Debossing": "Yalnızca çukur kabartma",
+    "Конгрев і Debossing разом": "Kabartma ve çukur kabartma birlikte",
+    "Конгрев з іншим написанням": "Farklı yazımla kabartma",
+    "Ліміт кліше без фольги": "Folyosuz klişe sınırı",
+    "Code текстом із нулями": "Baştaki sıfırlı metin olarak kod",
+    "Code буквено-цифровий": "Alfasayısal kod",
+    "Code числом без формату": "Biçimlendirmesiz sayı olarak kod",
+    "Code і New Item порожні": "Kod ve Yeni Kalem boş",
+    "Допуск числами": "Sayı olarak tolerans",
+    "Допуск текстом із %": "Yüzde işaretli metin olarak tolerans",
+    "Допуск з комою": "Ondalık virgüllü tolerans",
+    "Допуск нуль": "Sıfır tolerans",
+    "Лише допуск угору": "Yalnızca fazla adet toleransı",
+    "Дуже великий допуск угору": "Çok büyük fazla adet toleransı",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Tüm sütunlar: ön yüz, arka yüz, vernikler, gümüş folyo",
+    "Золота фольга + Pantone + лак окремий прогін": "Altın folyo, Pantone ve ayrı vernik geçişi",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Yeşil folyo, yedi mürekkep, yalnızca arka yüzde UV vernik",
+    "Лише зворот із лаком і Debossing": "Yalnızca arka yüz, vernik ve çukur kabartmalı",
+    "Голограма і конгрев без Pantone": "Holografik folyo ve kabartma, Pantone yok",
+    "Ходова деталь: великий тираж, без допуску": "Stok parça: büyük adet, tolerans yok",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Bu sonuç için alternatif yok (hesaplama alternatifsiz çalıştırıldı).",
+    "Конгрев з лімітом кліше": "Klişe sınırlı kabartma",
+    "Ліміт кліше конгреву без конгреву": "Kabartmasız kabartma klişesi sınırı",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "“Kabartma klişe konumları” sütunu: parçanın bir tabakaya kaç konumu sığar (eldeki kabartma klişesi sayısı).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "“Kabartma klişe konumları” sütunundaki sayı yalnızca kabartmalı parçalar için geçerlidir; burada Embossing boş olduğundan sayı yok sayılır (bilgi iletisi).",
+    "Макс. позицій (кліше конгреву)": "En fazla konum (kabartma klişeleri)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Kabartma klişe konumları: kabartmalı bir parçanın bir tabaka türünde kaç konumu mümkündür."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Kabartma",
+    "Колір фольги": "Folyo rengi",
+    "Зворот": "Arka",
+    "немає": "yok",
+    "Шаблон вхідного файлу": "Girdi şablonu",
+    "так (може бути порожньою)": "evet (boş olabilir)",
+    "Як калькулятор прочитає": "Hesaplayıcının nasıl okuduğu",
+    "інформаційне повідомлення": "bilgi mesajı",
+    "опис умов": "koşullar kılavuzu",
+    "опис умов формування": "biçim ve işleme kılavuzu",
+    "Створено ": "Oluşturuldu ",
+    "рядків-прикладів": "örnek satırlar",
+    "лист «": "sayfa “",
+    "кожен рядок показує": "her satır şunu gösterir",
+    "допустимий варіант запису": "girmenin desteklenen bir yolu",
+    "Це не реальне замовлення": "Bu gerçek bir sipariş değildir",
+    "вигадані": "sentetik",
+    "Завдання": "Görev",
+    "Перетворити таблиці менеджерів": "Üretim elektronik tablolarını dönüştürün",
+    "Калькулятор читає лише цей лист": "Hesaplayıcı yalnızca bu sayfayı okur",
+    "порожня клітинка означає": "boş bir hücre şu anlama gelir",
+    "Одна деталь = один рядок": "Satır başına bir parça",
+    "унікальна в межах файла": "çalışma kitabında benzersiz olmalıdır",
+    "Тираж": "Adet",
+    "ціле число штук": "tam sayıda adet",
+    "зазначте це у звіті конвертації": "bunu dönüştürme raporuna kaydedin",
+    "лишайте порожнім": "boş bırakın",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Çıktı, DEĞERLER içeren bir .xlsx dosyası olmalıdır",
+    "помилок бути не повинно": "hata olmamalıdır",
+    "Кожна колонка покрита": "Her sütun kapsanır",
+    "рядків-прикладів ": "örnek satırlar: ",
+    "калькулятор пропускає": "hesaplayıcı atlar",
+    "Кожен рядок позначено рівнем": "Her satırın bir düzeyi vardır",
+    "писати саме так": "bu biçimi kullanın",
+    "приймається": "kabul edildi",
+    "калькулятор лише повідомляє": "hesaplayıcı bildirir",
+    "калькулятор видає повідомлення": "hesaplayıcı bir mesaj verir",
+    "у розрахунок не потрапляє": "hesaplamadan hariç tutuldu",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Şablon, hesaplayıcının reddedeceği satırlar içermez",
+    "попереджень ": "uyarılar: ",
+    "інформаційних ": "bilgi mesajları: ",
+    "Список повідомлень": "Mesajlara bakın",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "hesaplayıcının her satırı nasıl okuduğunu gösterir",
+    "Формул у шаблоні немає": "Şablon formül içermez",
+    "Довідник кольорів фольги": "Folyo rengi sözlüğü",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Şablon, geçerli hesaplama ayarlarından bağımsızdır",
+    "стандартними параметрами": "varsayılan ayarlar",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Şablon, gerçek bir sipariş değil, ÇEŞİTLİ örnekler içerir",
+    "це очікувано": "bu beklenen bir durumdur",
+    "Вимоги до файлу": "Çalışma kitabı gereksinimleri",
+    "тимчасові файли": "geçici dosyalar",
+    "рядок заголовків": "başlık satırı",
+    "помилка": "hata",
+    "Заголовки колонок унікальні": "Sütun başlıkları benzersiz olmalıdır",
+    "Порядок колонок довільний": "Sütunlar herhangi bir sırada yer alabilir",
+    "Обов’язкові колонки": "Zorunlu sütunlar",
+    "Необов’язкові": "İsteğe bağlı",
+    "Повністю порожні рядки пропускаються": "Tamamen boş satırlar atlanır",
+    "Калькулятор вхідний файл не змінює": "Hesaplayıcı girdi çalışma kitabını değiştirmez",
+    "Правила значень": "Veri girişi kuralları",
+    "Порожньо =": "Boş şu anlama gelir",
+    "Порожньо —": "Boş şu anlama gelir",
+    "зайві/нерозривні стискаються до одного": "fazladan ve bölünemeyen boşluklar tek boşluğa indirilir",
+    "Регістр і кириличні/латинські двійники": "Harf büyüklüğü ve Kiril/Latin benzer harfler",
+    "не роблять назви": "adları",
+    "різними": "farklı yapmaz",
+    "Лице / зворот": "Ön yüz / arka yüz",
+    "до першого «+» — лице": "ilk “+” öncesi ön yüzdür",
+    "після нього — зворот": "sonrasındaki her şey arka yüzdür",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Tolerans değerleri HER ZAMAN yüzdedir",
+    "По колонках": "Sütuna göre",
+    "Порожня назва": "Boş bir ad",
+    "попередження": "uyarı",
+    "Ліміт кліше": "Folyo klişesi sınırı",
+    "НЕ приймає": "kabul ETMEZ",
+    "Що приймається з попередженням": "Uyarıyla kabul edilir",
+    "Небезпечні записи": "Belirsiz girdiler",
+    "калькулятор прочитає": "hesaplayıcı şöyle okuyacaktır",
+    "Повідомлення калькулятора": "Hesaplayıcı mesajları",
+    "Порядок роботи": "İş akışı",
+    "Зберегти .xlsx зі значеннями": "Değerler içeren bir .xlsx çalışma kitabı kaydedin",
+    "Рядки: ": "Satırlar: ",
+    "Деталь:": "Parça:",
+    "Фарби:": "Mürekkepler:",
+    "Фольга:": "Folyo:",
+    "Лаки:": "Vernikler:"
+  },
+  "parameter_values": {
+    "yes": "Evet",
+    "no": "Hayır",
+    "allow": "İzin verilir",
+    "forbid": "Yasak",
+    "emb_same": "Yalnızca homojen tabaka",
+    "deb_same": "Yalnızca homojen tabaka",
+    "emb_one": "Bir öğe, kabartmasız",
+    "emb_any": "Herhangi bir karışım",
+    "deb_mix": "Çukur kabartması olmayan parçalarla birlikte",
+    "fc_one": "Şeritte yalnızca bir öğe",
+    "fc_plain": "Bir öğe ve folyosuz parçalar",
+    "fc_mixed": "Farklı folyo öğeleri, düz parçalar olmadan",
+    "fc_any": "Farklı folyo öğeleri ve düz parçalar",
+    "calc_light": "Hafif",
+    "calc_medium": "Orta",
+    "calc_heavy": "Ağır",
+    "calc_manual": "Manuel"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Hafif",
+    "Середній": "Orta",
+    "Важкий": "Ağır",
+    "Ручний": "Manuel",
+    "Ядер процесора: ": "CPU çekirdekleri: ",
+    "до ~": "en fazla ~",
+    "; варіанти — до ~": "; varyantlar — her senaryoda en fazla ~",
+    " на групу у сценарії": " grup başına",
+    "Типів аркушів: ": "Dizilim türleri: ",
+    " (нижня межа ": " (alt sınır ",
+    " типів, ": " dizilim, ",
+    "Час: ": "Süreler: ",
+    " с (": " sn (",
+    " · CP-SAT викликів: ": " · CP-SAT çağrıları: ",
+    ", ліміт вичерпано: ": ", süre sınırına ulaşıldı: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Düşük performanslı bilgisayar (en fazla 4 çekirdek, 8 GB RAM): daha kısa sınırlar ve 4 işçi. Varyantlar yine paralel çalışır. Dizilim havuzu ve iyileştirme etkindir; bu nedenle dizilim türü sayısı genellikle Orta moddakiyle aynıdır, tabaka sayısı biraz daha yüksek olabilir.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Tipik ofis bilgisayarı (4–8 çekirdek): dengeli ayarlar. Varsayılan.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Yüksek performanslı bilgisayar (8+ çekirdek, 16+ GB): daha uzun sınırlar, 16 işçi, daha fazla iyileştirme, 3 alternatif ve daha iyi sonuçlar ile daha fazla seçenek için daha çok anahtar çifti; hesaplamalar birkaç kat daha uzun sürer.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "İhlalsiz en iyi alternatifler (“Hesaplama varyantları” sayfasına bakın):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Bir alternatifin ayarlarını uygulamak için “Alternatifi uygula…” seçeneğini kullanın.",
+    "так": "evet",
+    "ні": "hayır",
+    "Не вдалося підготувати оновлення:\n\n": "Güncelleme hazırlanamadı:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Yükleyici hazırlanamadı:\n\n",
+    " — рекомендовано: «": " — önerilen: “",
+    "». ": "”. ",
+    "Задає режим «": "Şu mod tarafından ayarlandı: “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Değiştirmek için “Manuel” seçeneğini seçin.",
+    "стандартно ": "varsayılan ",
+    "наприклад ": "örneğin ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " sn parça grubu başına + iyileştirme ",
+    "Від ": "Şundan: ",
+    " до ": " to ",
+    " секунд. Стандартно ": " saniye. Varsayılan ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (girdi çalışma kitabında yok)",
+    "«Деталі на склад» = Ні": "“Stok parçalar” = Hayır",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Makine sabiti (settings.json → machine): en fazla folyo şeridi (ek) = ",
+    "мінімум доведено: ": "kanıtlanan minimum: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Güncelleme paylaşımı kontrol edilemedi:\n\n",
+    "Не вдалося запустити установник:\n\n": "Yükleyici başlatılamadı:\n\n",
+    "Не знайдено компонент установлення:\n": "Yükleyici bileşeni bulunamadı:\n",
+    "чистих аркушів: ": "net tabaka: ",
+    "порушень: ": "i̇hlaller: ",
+    " чистих аркушів": " net tabaka"
+  },
+  "schema_abbreviations": {
+    "foil": "Fol:",
+    "emboss": "Kab:",
+    "deboss": "Çuk:",
+    "aqueous_1": "SV 1:",
+    "aqueous_2": "SV 2:",
+    "uv": "UV:",
+    "back": "ARKA:",
+    "back_aqueous_1": "ARKA SV 1:",
+    "back_aqueous_2": "ARKA SV 2:",
+    "back_uv": "ARKA UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Roze altın",
+    "silver": "Gümüş",
+    "gold": "Altın",
+    "copper": "Bakır",
+    "bronze": "Bronz",
+    "white": "Beyaz",
+    "black": "Siyah",
+    "burgundy": "Bordo",
+    "red": "Kırmızı",
+    "raspberry": "Ahududu",
+    "pink": "Pembe",
+    "orange": "Turuncu",
+    "yellow": "Sarı",
+    "amber": "Kehribar",
+    "green": "Yeşil",
+    "turquoise": "Turkuaz",
+    "light_blue": "Açık mavi",
+    "blue": "Mavi",
+    "violet": "Mor",
+    "gray": "Gri",
+    "brown": "Kahverengi",
+    "beige": "Bej",
+    "pearl": "Sedefli",
+    "transparent": "Şeffaf",
+    "unknown": "Tanınmayan renk"
+  },
+  "ui": {
+    "language": "Dil",
+    "theme": "Tema",
+    "scale": "Arayüz ölçeği"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "mürekkepsiz",
+    "потоки = стовпці ↓": "besleme sütunlar boyunca ↓",
+    "потоки = ряди →": "besleme satırlar boyunca →",
+    "чистих аркушів": "net tabaka",
+    "НЕПОВНИЙ": "KISMİ",
+    "порожніх позицій": "boş konum",
+    "фарб": "mürekkep",
+    "немає": "yok",
+    "Синя рамка": "Mavi çerçeve",
+    "суцільна": "düz",
+    "пунктирна": "kesikli",
+    "подвійна": "çift",
+    "лише звороту": "yalnızca arka yüz",
+    "обох сторін": "her iki yüz",
+    "позиції незмінні протягом тиражу": "konumlar baskı boyunca değişmez",
+    "Ф: ": "Fol.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Kab: ",
+    "Деб: ": "Çuk: ",
+    "ВД 1: ": "SV 1: ",
+    "ВД 2: ": "SV 2: ",
+    "Зв: ": "Arka: ",
+    "Зв ВД 1: ": "ARKA SV 1: ",
+    "Зв ВД 2: ": "ARKA SV 2: ",
+    "Зв УФ: ": "ARKA UV: ",
+    "зворот:": "arka:",
+    "лак ВД 1-го прогону:": "sulu vernik, 1. geçiş:",
+    "лак ВД 2-го прогону:": "sulu vernik, 2. geçiş:",
+    "УФ-лак:": "UV vernik:",
+    "лице:": "ön:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "boş konum",
+    "не допомагає (доведено)": "yardımcı olmaz (kanıtlandı)",
+    "прибирає 1 тип": "1 dizilimi kaldırır",
+    "Пошук:": "Arama:",
+    "Вхідний файл не знайдено: ": "Girdi çalışma kitabı bulunamadı: ",
+    "у допуску: ": "tolerans içinde: ",
+    "у допуску, але понад ": "tolerans içinde, ancak şunun üzerinde: ",
+    "тип., чистих аркушів ": "dizilim, net tabaka ",
+    "типів аркушів ": "dizilim türü ",
+    "Фаза B": "B aşaması",
+    "інформаційне повідомлення": "bilgi mesajı",
+    "\"Так\"": "“Evet”",
+    "\"Ні\"": "“Hayır”",
+    "\"Дозволено\"": "“İzin verilir”",
+    "\"Заборонено\"": "“Yasak”",
+    "\"Тільки однорідний аркуш\"": "“Yalnızca homojen tabaka”",
+    "\"Один елемент + без конгреву\"": "“Bir öğe, kabartmasız”",
+    "\"Будь-який мікс\"": "“Herhangi bir karışım”",
+    "\"Разом із деталями без Debossing\"": "“Çukur kabartması olmayan parçalarla birlikte”",
+    "\"У стовпці лише один елемент\"": "“Şeritte yalnızca bir öğe”",
+    "\"Один елемент і деталі без фольги\"": "“Bir öğe ve folyosuz parçalar”",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "“Farklı folyo öğeleri, düz parçalar olmadan”",
+    "\"Різні елементи фольги + елементи без фольги\"": "“Farklı folyo öğeleri ve düz parçalar”",
+    "\"Легкий\"": "“Hafif”",
+    "\"Середній\"": "“Orta”",
+    "\"Важкий\"": "“Ağır”",
+    "\"Ручний\"": "“Manuel”",
+    " дет.": " parçalar",
+    "чистих аркушів ": "net tabaka ",
+    "порожніх позицій ": "boş konum "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Sonuç: ",
+    "Метод: ": "Yöntem: ",
+    "вибрано: ": "seçilen: ",
+    "Вхідний файл не знайдено: ": "Girdi çalışma kitabı bulunamadı: ",
+    "Звіт: ": "Rapor: ",
+    "Самоперевірка: ПОМИЛКА (": "Otomatik kontrol: HATA (",
+    ") — див. лист «Самоперевірка»": ") — “Otomatik kontrol” sayfasına bakın",
+    "Самоперевірка OK (": "Otomatik kontrol TAMAM (",
+    "Статус: ": "Durum: ",
+    " · самоперевірка OK (": " · otomatik kontrol TAMAM (",
+    "Готово: ": "Bitti: ",
+    " типів, чистих ": " dizilim, net ",
+    " аркушів, статус: ": " tabaka, durum: ",
+    ", самоперевірка: ": ", otomatik kontrol: ",
+    "Шаблон вхідного файлу: помилка — ": "Girdi şablonu başarısız oldu: ",
+    "Опис умов: ": "Koşullar kılavuzu: ",
+    "Кеш розв’язків очищено (файлів: ": "Çözücü önbelleği temizlendi (dosya: ",
+    " (не діє: ": " (etkin değil: ",
+    "Перевірка вхідного файла: ": "Girdi çalışma kitabı kontrolü: ",
+    "Помилка: ": "hata: ",
+    "Шаблон вхідного файлу: ": "Girdi şablonu: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Bir tabaka {L} şerit × şerit başına {S} konum = {POS} konum içerir. Şerit, besleme yönü boyunca bir çizgidir: {SPOS}. Folyosuz ızgara {PLAIN}; folyolu ise {FOILG} (bir şerit, tabakanın daha geniş kenarı boyunca bir sütun halinde uzanır). Tabaka geniş kenarı önde olacak şekilde beslenir ve döndürülmez. Her konum, baskı boyunca aynı parçayı korur. Şema ve PDF her konumu tanımlar; folyo, kabartma, sulu/UV vernik, CMYK/Pantone mürekkepleri ve arka yüz işlemlerini gösterir. Hücre kenarlıkları UV verniğin hangi yüzde olduğunu belirtir; folyo dolguları gerçek folyo malzemesini gösterir (beyaz folyo yok demektir; mor bilinmiyor demektir).",
+    "rule.sides": "Colors, her iki sulu vernik sütunu ve Lacquer_UF içinde “+” öncesindeki metin ön yüzü, sonrasındaki metin arka yüzü tanımlar. İki sulu vernik sütunu birinci ve ikinci geçişi birbirinden bağımsız belirtir. Folyo yüze göre bölünmez. Mürekkep sınırları, CMYK/Pantone uyumluluğu ve vernik kuralları her yüz için ayrı kontrol edilir; arka yüz kuralları yalnızca arka yüzü baskılı parçalara uygulanır. Makine hazırlığı daha büyük yüzün mürekkep sayısını kullanır. Sonuçlar ve şemalar her iki sulu vernik geçişini, UV verniği ve mürekkepleri yüze göre gösterir. Arka yüzü baskılı parçaların yalnızca ön yüzü baskılı parçalarla karıştırılıp karıştırılamayacağını belirleyen anahtar varsayılan olarak açıktır.",
+    "rule.colors": "Girdi sütunundaki renkler tabaka genelinde birleştirilir ve ön ile arka yüz için ayrı ayrı kontrol edilir. Noktalı virgül standart ayırıcıdır; virgüller uyarıyla kabul edilir. CMYK; Cyan, Magenta, Yellow ve Black anlamına gelir. Her yüz, yapılandırılan mürekkep sınırından fazlasını ve hiçbir zaman yediden fazla mürekkep kullanamaz. Tek başına sınırı aşan bir parça yerleştirilemez. Mürekkep adları büyük/küçük harf, boşluklar ve yaygın Kiril/Latin benzer harfler bakımından normalleştirilir. Adlar arasındaki eğik çizgi, “&” işareti, “ve” veya bunun Ukraynaca karşılığı ayırıcı sayılmaz ve uyarı oluşturur.",
+    "rule.cmyk_pantone": "İzin verildiğinde yalnızca CMYK mürekkepleri kullanan bir parça, Pantone mürekkepleri kullanan bir parçayla tabakayı paylaşabilir. Yasak olduğunda ayrı tabakalarda basılmaları gerekir. Mürekkep sayısı sınırı her zaman geçerlidir.",
+    "rule.vd_lacquer": "Sulu vernik, birinci ve ikinci geçiş için ayrı sütunlara girilir; “+” her sütunda ön ve arka yüzü birbirinden bağımsız ayırır. Her yüzde parçalar aynı birinci geçiş verniğini kullanmalıdır (veya hepsi kullanmamalıdır). İkinci geçiş sütunundaki farklı adlı vernikler hiçbir zaman bir tabakayı paylaşamaz. Varsayılan olarak ikinci geçiş gerektiren parçalar gerektirmeyenlerle karıştırılamaz; anahtarı etkinleştirmek, adlandırılmış ikinci geçiş verniği diğer açılardan aynıysa bu var/yok karışımına izin verir. Adlar büyük/küçük harf, fazla boşluklar ve yaygın Kiril/Latin benzer harfler bakımından normalleştirilir.",
+    "rule.uf_lacquer": "İzin verildiğinde UV vernikli parçalar, UV verniksiz parçalarla bir tabakayı paylaşabilir. Yasak olduğunda bir tabaka ya tek bir ortak UV vernik türü ya da yalnızca vernik uygulanmamış parçalar içermelidir. İki farklı UV vernik türü hiçbir zaman bir tabakayı paylaşamaz.",
+    "rule.foil_none_mix": "Bir parçanın “Folyo rengi” sütunu (veya eski Foil sütunu) doluysa folyo baskılıdır. İzin verildiğinde folyo baskılı ve folyosuz parçalar bir tabakayı paylaşabilir. Yasak olduğunda bir tabaka ya yalnızca folyo baskılı parçalar ya da yalnızca folyosuz parçalar içermelidir.",
+    "rule.foil_material_mix": "Folyo malzemesi “Folyo rengi” sütunundan okunur ve folyo malzemesi sözlüğüyle normalleştirilir; örneğin “Gümüş” ve “gümüş folyo” gümüşe çözümlenir. Bir değer yalnızca hücrenin tamamı sözlükteki tek bir malzemeyi adlandırdığında tanınır; fazladan sözcükler ayrı, tanınmayan bir malzeme ve bir uyarı oluşturur. Eski Foil değerleri renk adına göre normalleştirilir, bilinmeyen adlar ise ayrı kalır. Konum sözcükleri malzeme kimliğini etkilemez. Tek bir şeritte bir folyo malzemesine izin verilir. Farklı şeritler yalnızca bu anahtar etkinse farklı malzemeler kullanabilir; aksi hâlde tüm tabaka tek malzemeyle sınırlıdır. Kısmen boş folyo şeritleri yalnızca ilgili folyo öğesi modlarında desteklenir.",
+    "rule.foil_cliche_mix": "Şerit, tabakanın daha geniş kenarı boyunca uzanan bir sütundur. Folyo öğesi, normalleştirilmiş malzeme artı Folyo baskı öğeleri değeridir; boş bir desen, öğenin yalnızca malzeme olduğu anlamına gelir. Eski Foil biçiminde farklı konum tanımlayıcıları farklı öğeler tanımlayabilir. Bir şerit hiçbir zaman folyo malzemelerini karıştıramaz. Dört mod, bir şeridin bir veya birkaç folyo öğesi içerip içeremeyeceğini ve folyosuz parçaların onu paylaşıp paylaşamayacağını belirler. Dolu folyo şeridi gerektiren modlarda yetersiz klişe, daha fazla klişe satın almayı veya kısmi artık tabakayı etkinleştirmeyi gerektirir; aksi hâlde parça yerleştirilemez. Eski anahtar değerleri karşılık gelen güncel modlara eşlenir.",
+    "rule.emboss": "Dolu bir Embossing hücresi bir kabartma klişesini tanımlar. “Yalnızca homojen tabaka”, bir tabakadaki tüm parçaların aynı kabartma öğesine sahip olmasını veya hiçbirinin sahip olmamasını gerektirir. “Bir öğe, kabartmasız” bir öğeye kabartmasız parçalarla birlikte izin verir. “Herhangi bir karışım” farklı öğelere ve kabartmasız parçalara izin verir. Eski EmbossNoneMix ayarları bir bildirimle eşdeğer güncel moda dönüştürülür.",
+    "rule.deboss": "Debossing sütunu çukur kabartma işlemini tanımlar. Varsayılan homojen modda bir tabaka ya tek bir ortak çukur kabartma değeri ya da yalnızca çukur kabartması olmayan parçalar içerir. Karma mod, çukur kabartması olmayan parçalarla birlikte bir çukur kabartma değerine izin verir. Farklı çukur kabartma değerleri hiçbir zaman bir tabakayı paylaşamaz.",
+    "rule.foil_positions": "Folyo klişe konumları, bu parçanın bir tabaka türünde alabileceği en fazla konum sayısıdır. “10+10” gibi değerler toplanır; kesirli değerler aşağı yuvarlanır. Yuvarlamadan sonra boş veya sıfır, sınırsız anlamına gelir; sıfıra yuvarlanan pozitif bir kesir için bildirim verilir. Sınır, folyosuz parçalar için yok sayılır.",
+    "rule.foil_die_purchase": "Ek folyo klişesi satın alma kapalıyken (varsayılan), Folyo klişe konumları girdisi, bir parçanın bir tabaka türünde kaç konumda yer alabileceğini sınırlar. Açıkken bu sınır kalkar; parça özeti en fazla konum sayısını ve satın alınacak ek klişeleri bildirir. Girdi sınırı yalnızca Folyo rengi (veya eski Foil) değeri olan parçalara uygulanır.",
+    "rule.partial_sheet": "Varsayılan olarak her tabaka konumu bir parça içermelidir. Bir folyo klişesi sınırı konumları dolmamış bırakırsa uyumlu parçalar bunları tolerans ve stok kurallarına göre doldurabilir. Kısmi artık tabakalara izin verildiğinde kesin CP-SAT modeli, her uyumluluk grubunda en fazla bir tabaka türünde ve yalnızca tür sayısını azaltmak veya tolerans ihlallerinden kaçınmak için gerektiğinde konumları boş bırakabilir; boş konumlar en aza indirilir. Sezgisel yöntem kısmi tabakaları yalnızca bir parça başka türlü yerleştirilemediğinde kullanır. Boş konumlar şemalarda işaretlenir ve tabaka türleri raporunda sayılır. Yedek PuLP/HiGHS/CBC çözücüleri kısmi tabaka oluşturmaz.",
+    "rule.stock": "Stok modu etkinken seçilen parçalar, tolerans üst sınırı olmadan sipariş adetlerinin üzerinde basılabilir; fazlalık stoktur ve tolerans içinde basılan parçalar için ortak payı tüketmez. Eksik üretim ise bu paya yine de sayılır. Stok parçalar, başka bir parça tek başına dolduramadığında bir tabakanın doldurulmasına yardımcı olabilir. Girdide bulunmayan seçili adlar bir bildirimle yok sayılır.",
+    "rule.foil_flows": "Folyo şeridi sayısı dizilimin {L} şeridini veya makinenin {MF} folyo istasyonu sınırını aşamaz. Bu çalıştırma için etkin sınır {FF}’dir. Kullanıcılar bu makine sabitini değiştiremez. Şemalar, göstergeler ve PDF’ler yapılandırılmış her şerit sayısını destekler.",
+    "rule.tolerance": "Fazla ve eksik adet toleransları her zaman yüzdedir. Bir parça yalnızca toleransı kullanmasına izin verilen en fazla N parça arasındaysa tolerans dışında olabilir; diğer tüm parçalar sipariş edilen adetle tam olarak eşleşmelidir. Payı hangi parçaların kullanacağını çözücü seçer. Tolerans net tabakalar üzerinden kontrol edilir, hiçbir parçanın üretimi sıfır olamaz ve ihlaller nedenleriyle birlikte bildirilir. Parça özeti, tam adetleri OK olarak ve toleransı kullanan parçaları ayrı olarak işaretler.",
+    "rule.sheet_quantity": "Program her tabaka türü için baskı adedini otomatik seçer. Bir türün adedi, yapılandırılan en az net tabaka sayısından düşük olamaz.",
+    "rule.max_sheet_types_per_part": "Bir parça en fazla N farklı tabaka türünde yer alabilir. N = 1, tüm baskısını tek bir dizilimde tutar; N = 0 sınırsız demektir ve varsayılan 2’dir. Bu sınır planlama, kesin çözüm, maliyet analizi, öneriler ve hesaplama varyantları boyunca geçerlidir. Parça özeti türlerin gerçek sayısını ve adlarını gösterir; bağımsız otomatik kontrol sınırı doğrular. Daha düşük bir sınır tür sayısını, fazla basımı veya tolerans ihlallerini artırabilir.",
+    "rule.makeready": "Makine hazırlığı, templates/makeready_norms.xlsx kullanılarak bir tabaka türünün net tabakalarının yüzdesi olarak hesaplanır. Uygulanabilir aralık tabaka adedine göre seçilir; makine grubu, tabakanın mürekkep sayısına eşit veya ondan büyük desteklenen en küçük mürekkep sayısıdır ve o gruptaki en yüksek etkin norm kullanılır. Eksik makine normları uyarı oluşturur. Kesin CP-SAT modeli net tabakaları makine hazırlığıyla birlikte en aza indirir, ancak teslim edilen Excel, şemalar ve PDF yalnızca net tabakaları raporlar.",
+    "rule.optimization_order": "Kesin model, dizilim havuzu, iyileştirme ve nihai plan aynı öncelik sırasını kullanır: katı uyumluluk veya makine kurallarını asla ihlal etme; önce tolerans dışındaki parçaları ve her sapmanın büyüklüğünü en aza indir; sonra ortak N payını aşan parçaları en aza indir; sonra tabaka türlerini en aza indir; kısmi tabakalar etkinse boş konumları en aza indir; sonra toleransı kullanan parça sayısını, toplam net tabaka artı makine hazırlığını ve son olarak baskı adetlerinin dağılımını en aza indir. N tüm sipariş genelinde paylaşılır; bu nedenle çözücü, payı işleme sırasına göre harcamak yerine uyumluluk grupları arasındaki birleşimleri değerlendirir. Önce sezgisel yöntem çalışır, ardından uyumlu parçalar grup grup çözülür. Çözücüler şu sırayla denenir: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, sonra sezgisel yöntem. CP-SAT rastgele tabaka adetlerini destekler ve küresel bir minimum kanıtlayabilir; yedek çözücüler aday adetler kullanır. Bir süre sınırı minimumun kanıtlanmasını engelliyorsa kesin çözücü, bir tür daha azının mümkün olup olmadığını da sınar. Sonuç yalnızca sezgisel yöntemi iyileştirdiğinde kabul edilir; ardından yinelenen dizilimler ve adetler iyileştirilir ve çıktı bağımsız olarak kontrol edilir.",
+    "rule.solver_time_limits": "Çözücü süre sınırları uygulamada veya settings.json içinde yapılandırılır. Uyumluluk grubu başına ana çözüm, öneri başına danışman, grup başına hesaplama varyantları, tabaka adedi iyileştirmesi ve aday tür sayısı başına tür maliyeti analizi için ayrı sınırlar uygulanır. Daha yüksek sınırlar sonucu iyileştirebilir ancak daha uzun sürer; süre sınırlı bir tabaka adedi araması payın tamamını kullanabilir. Geçersiz veya aralık dışı değerler, açıklayıcı bir hatayla işlemi durdurur.",
+    "rule.type_reserve_advisor": "Tür rezervi raporu, her uyumluluk grubunun parçalarını, adetlerini, sezgisel ve nihai tür sayılarını, garanti edilen alt sınırı, kanıtlanan minimumu, rezervi ve danışman önerilerini gösterir. Öneriler, bir türü kaldırabilecek en küçük bireysel tolerans tavizlerini veya anahtar değişikliklerini sınar, ardından Hesaplama varyantlarında kontrol edilir. CP-SAT, varsa deterministik bir süre sınırı kullanır; sonuçlar bulundu, imkânsızlığı kanıtlandı ve sınır içinde belirlenemedi ayrımını yapar. B aşaması hedefi, alt sınırı ve boşluk tanılamaları, varsa bildirilir.",
+    "rule.group_blocking": "Grup engelleme raporu, her uyumluluk grubu çiftinin bir tabakayı paylaşmasını hangi kuralın engellediğini — örneğin mürekkep sınırları, CMYK/Pantone, vernik, folyo veya kabartma — ve bir anahtarın çatışmayı ortadan kaldırıp kaldıramayacağını açıklar.",
+    "rule.type_cost": "Tür maliyeti analizi, garanti edilen alt sınırdan sonucun iki üstüne kadar olan toplam tür sayılarını sınar. Her aday için en iyi planın net tabakalarını (makine hazırlığı amaç fonksiyonuna dahil) ve fazla basımı bildirir. Pareto işareti, tür sayısı, tabaka ve fazla basım bakımından aynı anda baskın olmayan satırları belirler. Durum, kanıtlanmış bir minimumu süre sınırı içinde bulunan en iyi sonuçtan ayırır.",
+    "rule.layout_pool": "Sezgisel yöntemin, kesin çözücünün, önbelleğin veya üretimin bulduğu uygulanabilir dizilimler bir havuzda toplanır. Ayrı bir CP-SAT modeli, aynı tolerans, ortak N, parça başına tür ve makine hazırlığı kurallarını kullanarak havuzdaki dizilimlerin ve baskı adetlerinin bir birleşimini seçer. Havuz sonucu yalnızca mevcut planı iyileştirirse kabul edilir; boyutu Tür rezervi raporunda gösterilir.",
+    "rule.lower_bound_sheet_types": "Bir uyumluluk grubu için garanti edilen alt sınır; ikili olarak uyumsuz parçaların en büyük alt kümesinin, tüm parçaları sığdırmak için gereken en az tür sayısının ve folyo şeridi sınırlarının gerektirdiği en az tür sayısının en büyüğüdür. Tür rezervi raporu, sınırı hangi kısıtın belirlediğini açıklar. Kesin model daha sonra daha az türün imkânsız olduğunu kanıtlamaya çalışır.",
+    "rule.reproducibility_cache": "Tekrarlanabilir mod etkinken aynı girdi, ayarlar ve çözücü sürümleri bilgisayarlar arasında aynı sonucu verir; daha yavaş bir bilgisayar daha uzun sürebilir. İsteğe bağlı bir gerçek zamanlı güvenlik sınırı bir çalıştırmayı durdurabilir ve Aşama sürelerine kaydedilir. Çözüm önbelleği önceki çalıştırmalardaki geçerli dizilimleri yeniden kullanabilir; bu nedenle sonuçları karşılaştırırken her iki bilgisayarda da kapatın. Çıktı dosyaları yalnızca otomatik kontrolden sonra yayımlanır; bir çalıştırmanın iptal edilmesi yalnızca o çalıştırmanın dosyalarını siler.",
+    "rule.layout_refinement": "Kesin çözüm ve havuzdan seçimden sonra yerel iyileştirme, dizilimlerin çoğunu sabitler ve parçaları iki veya üç dizilimden oluşan seçili gruplar üzerinde yeniden çözer. Bir değişikliği yalnızca tüm amaç fonksiyonu iyileştiğinde kabul eder ve iyileştirme sınırına ulaşılana kadar tekrarlar. İyileştirme bir planı geliştirebilir ancak en az tür sayısını kanıtlamaz. İlerleme ve kazanımlar Tür rezervi raporunda gösterilir.",
+    "rule.calculation_modes": "Hafif, Orta ve Ağır modları çözücü süre sınırlarını, CP-SAT işçilerini, iyileştirme çabasını, alternatifleri ve anahtar çifti testlerini belirler; Manuel mod bu ayarları kullanıcıya bırakır. Seçilen mod bilgisayarın çekirdek sayısından bağımsızdır. Tekrarlanabilir modda aynı mod aynı sonucu verir; ancak daha yavaş bir bilgisayar daha uzun sürebilir. Mod önerisi Çözücü ve süre ayarlarında bulunur.",
+    "rule.conflicting_switches": "Uygulama, diğer seçimlerle çakışan ayarları devre dışı bırakır veya bunlar hakkında uyarır. Örneğin folyo ve düz parça karışımını yasaklamak, folyo şeridinde düz parça gerektiren modları kullanılamaz hale getirir. Toleranslı parça sınırının sıfır olması tolerans alanlarını devre dışı bırakır; fazla ve eksik adet toleransının sıfır olması N sınırını devre dışı bırakır; alternatif istenmemesi onların tabaka sayısı payını devre dışı bırakır. Eski çakışan ayarlar bir bildirimle düzeltilir.",
+    "rule.alternative_layouts": "En büyük uygun gruplar için çözücü; aynı tür sayısına, ihlal içermeyen ve toplam tabakası (makine hazırlığı dahil) ana planın yapılandırılan yüzdesi içinde kalan ek planlar bulabilir. Her alternatif, bir tabakayı paylaşan en az bir parça çiftiyle farklılaşır. Alternatifler, birincil planla aynı bağımsız uygulanabilirlik kontrollerinden geçer.",
+    "rule.blockers": "Alt sınırın üzerindeki gruplar için danışman, her parçayı tolerans üst sınırını kaldırarak ve parçayı kaldırarak, kısa kesin çözümlerle sınar. Bunun bir tür azaltmanın mümkün olduğunu kanıtlayıp kanıtlamadığını, imkânsız olduğunu kanıtlayıp kanıtlamadığını ya da süre sınırı içinde ikisini de belirleyip belirleyemediğini bildirir. CP-SAT, uygulanamazlıktan sorumlu bir parça çekirdeği belirleyebilir ve gereksiz kontrollerden kaçınabilir. Ayrı bir rapor, bir türü kaldırabilecek kural değişikliklerini listeler; kanıtlanmamış sonuçlar asla imkânsız olarak sunulmaz.",
+    "rule.part_tolerance": "İsteğe bağlı PartTolPlusPct ve PartTolMinusPct sütunları, tek bir parçanın fazla ve eksik adet toleranslarını yüzde olarak belirler (örneğin 15, %15 anlamına gelir). Boş hücreler genel toleransı kullanır. Toleransı kullanan parça sayısına ilişkin ortak sınır bu parçalara da uygulanır.",
+    "rule.stage_timing": "Her çalıştırma; girdi okuma, sezgisel yöntem, kesin çözüm, danışman, tür maliyeti analizi, alternatifler, engel analizi, varyantlar, Excel, PDF ve otomatik kontrol için geçen süreyi ve CPU süresini kaydeder. Rapor; çözücü çağrılarını, ulaşılan süre sınırlarını, kanıtlanan en iyi çözümleri, deterministik süreyi ve bunun makineye özgü yaklaşık maliyetini içerir. Süreler planlamayı etkilemez. Eşdeğer tekrarlanabilir senaryolar bir kez hesaplanır ve yeniden kullanılır.",
+    "rule.selfcheck": "Planlamadan sonra uygulama çalışma kitabını, şemaları ve PDF’yi bağımsız olarak doğrular. Kontroller toleransları ve ortak N’yi, adetleri ve makine hazırlığını, yüze göre mürekkepleri ve vernikleri, folyo ve kabartmayı, tabaka kapasitelerini, grupları, rezervleri, yinelenen dizilimleri, girdi dosyası bütünlüğünü, varyantları ve danışman sonuçlarını, parça başına tür sınırlarını ve rapor tutarlılığını kapsar. Sonuçlar Otomatik kontrol sayfasında görünür; başarısız herhangi bir kontrol genel durumu hata olarak işaretler.",
+    "rule.variants": "Hesaplama varyantları, ana planı standart ayarlarla, yalnızca sezgisel bir planla, tekil parametre değişiklikleriyle, anahtar kombinasyonlarıyla, tolerans ayarlarıyla, en az tabaka adetleriyle ve seçili kombinasyonlarla karşılaştırır. Siparişi etkileyemeyecek ayarlar yeniden hesaplanmadan bildirilir. İkili aramalar, ihlalleri veya bir türü ortadan kaldıran en küçük N’yi ya da toleransı bulabilir. Rapor değişiklikleri, net tabaka farklarını, minimumun kanıtlanıp kanıtlanmadığını, önerileri ve Pareto kalitesini gösterir; grafik türleri net tabakalara karşı çizer. Senaryolar paralel çalışabilir ve seçilen bir varyant uygulamada uygulanabilir.",
+    "rule.input_values": "Parça adları benzersiz olmalıdır; yinelenen adlar bir girdi hatasıdır ve birleştirilmelidir. Adetler sıfıra eşit veya daha büyük tam sayılar olmalıdır; adedi sıfır olan satırlar atlanır. Boş hücreler ve tire, değer yok anlamına gelir. Negatif adetlere, tolerans ve en az tabaka sayılarına izin verilmez. “10 000” gibi sayılardaki boşluklar yok sayılır. Formüller yeniden hesaplanmaz, kodlar baştaki sıfırları korur ve girdi çalışma kitabı hiçbir zaman değiştirilmez; sonuçlar yeni bir dosyaya yazılır.",
+    "rule.app_settings_only": "Tüm planlama ayarları uygulamada yapılandırılır ve settings.json içine kaydedilir. Girdi çalışma kitabında Parametreler sayfasına gerek yoktur ve bildirimle yok sayılır. Girdi sayfası adı, başlık satırı ve sütun adları settings.json içinde yapılandırılır. Çalışma kitabında Parçalar sayfası yoksa ve yalnızca bir sayfa içeriyorsa o sayfa kullanılır. Desteklenen değerler ve açıklamalar içeren bir çalışma kitabı için girdi şablonu komutunu kullanın.",
+    "rule.emboss_positions": "Kabartma klişe konumları, bu parçanın bir tabaka türündeki en fazla konum sayısıdır (eldeki kabartma klişesi sayısı). Biçim folyo klişe konumlarıyla aynıdır: “10+10” = 20; ondalıklar aşağı yuvarlanır; boş veya sıfır sınırsız demektir. Yalnızca Embossing değeri olan parçalar için geçerlidir. Hem folyolu hem kabartmalı parçada iki sınırdan küçüğü geçerlidir.",
+    "rule.emboss_die_purchase": "Ek kabartma klişesi satın alma kapalıyken (varsayılan), Kabartma klişe konumları girdisi bir parçanın bir tabaka türündeki konum sayısını sınırlar. Açıkken sınır kalkar; parça özeti girdideki kabartma klişelerini ve satın alınacak klişeleri gösterir (= bir dizilimdeki en fazla konum − girdideki kabartma klişeleri). Kabartma klişesi satın almak folyo klişesi sınırını kaldırmaz; tersi de geçerlidir."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "evet",
+      "Metin (sayısal hücreler de metin olarak okunur). Benzersiz olmalıdır; büyük/küçük harf önemlidir ve fazladan boşluklar tek boşluğa indirilir.",
+      "Boş olmayan bir satırdaki boş ad veya yinelenen ad bir HATA’dır; aynı parçanın satırlarını birleştirin."
+    ],
+    "RequiredQty": [
+      "evet",
+      "Tam sayı >= 0: sayısal bir hücre, “10 000” gibi metin ya da kesirli kısmı sıfır olan “5000,0”. Sıfır satırı atlar.",
+      "Boş, sayısal olmayan metin, kesirli adet, negatif değer veya önbellek değeri olmayan formül bir HATA’dır."
+    ],
+    "Colors": [
+      "evet (boş olabilir)",
+      "Mürekkepleri noktalı virgülle ayırın; virgüller uyarıyla kabul edilir. CMYK; Cyan, Magenta, Yellow ve Black anlamına gelir. Ön ve arka yüzü ayırmak için “+” kullanın. Her yüz yapılandırılan üst sınırla (hiçbir zaman 7’nin üzerinde değil) sınırlıdır.",
+      "Mürekkep sınırını aşmak bir HATA’dır. Noktalı virgül yerine virgül ve fazladan artı işaretleri uyarıyla kabul edilir."
+    ],
+    "Lacquer_VD": [
+      "evet (boş olabilir)",
+      "Birinci geçiş sulu vernik. Ön ve arka yüzü ayırmak için “+” kullanın.",
+      "Vernik anahtar sözcüğü ({keywords}) içermeyen bir değer, not olabileceği için uyarı oluşturur."
+    ],
+    "Lacquer_VD2": [
+      "evet (boş olabilir)",
+      "İkinci geçiş sulu vernik. Ön ve arka yüzü ayırmak için “+” kullanın. İki geçiş birbirinden bağımsızdır.",
+      "Vernik anahtar sözcüğü ({keywords}) içermeyen bir değer, not olabileceği için uyarı oluşturur."
+    ],
+    "Lacquer_UF": [
+      "evet (boş olabilir)",
+      "UV vernik adı; ön ve arka yüzü ayırmak için “+” kullanın.",
+      "Sulu vernikle aynı vernik anahtar sözcüğü kontrolü; kabul edilen anahtar sözcükler arasında {keywords} bulunur."
+    ],
+    "Embossing": [
+      "evet (boş olabilir)",
+      "Kabartma klişesi adı. Boş, kabartma yok demektir.",
+      "—"
+    ],
+    "FoilColor": [
+      "hayır (boş, folyo yok demektir)",
+      "Yalnızca folyo malzemesini girin, örneğin Gümüş veya Altın. Malzeme 5. bölümdeki sözlükle normalleştirilir.",
+      "Bilinmeyen renkler veya fazladan sözcükler, uyarıyla ayrı bir malzeme olarak kabul edilir."
+    ],
+    "FoilElement": [
+      "hayır",
+      "Folyo klişesi deseni veya öğesi, örneğin “__/__” veya “Yaprak”. Klişe, malzeme artı desendir; boş desen yalnızca malzeme anlamına gelir.",
+      "Folyo rengi olmayan bir öğe bir HATA’dır. Öğedeki notlar veya tarihler uyarı oluşturur."
+    ],
+    "FoilLegacy": [
+      "hayır",
+      "3.7.0 sürümünden önce kullanılan, malzeme ve öğenin tek değerde olduğu eski biçim (örneğin “Gümüş __/__”). Hâlâ kabul edilir ancak bu şablonda kullanılmaz.",
+      "Bunu, aynı satırda yeni folyo rengi veya öğe sütunlarıyla birlikte doldurmak bir HATA’dır."
+    ],
+    "Debossing": [
+      "hayır",
+      "Çukur kabartma işlemi veya klişe adı. Boş, yok demektir.",
+      "—"
+    ],
+    "FoilMax": [
+      "hayır",
+      "Bu parçanın bir tabakadaki en fazla konum sayısı. Tam sayı, aşağı yuvarlanan ondalık sayı veya “10+10” gibi bir toplam. Boş veya sıfır sınırsız demektir; yalnızca folyolu parçalara uygulanır.",
+      "Geçersiz metin veya negatif değer bir HATA’dır. Folyosuz bir parça için girilen değer, bilgi mesajıyla yok sayılır."
+    ],
+    "Code": [
+      "hayır",
+      "Metin; baştaki sıfırlar korunur (örneğin “00123456”). Sayısal bir hücre rakamları olarak okunur; sayı biçimi uyarıları için 8. bölüme bakın.",
+      "—"
+    ],
+    "NewItem": [
+      "hayır",
+      "Metin veya sayı. Sonuçta parçanın yanında gösterilir.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "hayır",
+      "Parçaya özgü fazla adet toleransı, yüzde olarak. Boş, uygulamanın genel toleransını kullanır.",
+      "Negatif değerler, sayısal olmayan metin veya 999.999.999’un üzerindeki değerler bir HATA’dır."
+    ],
+    "PartTolMinusPct": [
+      "hayır",
+      "Parçaya özgü eksik adet toleransı, yüzde olarak. Boş, uygulamanın genel toleransını kullanır.",
+      "Fazla adet toleransıyla aynı."
+    ],
+    "EmbossMax": [
+      "hayır",
+      "Bu parçanın bir tabakadaki en fazla konum sayısı (eldeki kabartma klişesi sayısı). Tam sayı, aşağı yuvarlanan ondalık veya \"10+10\" gibi toplam. Boş veya sıfır sınırsız demektir; yalnızca kabartmalı parçalar için geçerlidir.",
+      "Geçersiz metin veya negatif değer HATADIR. Kabartmasız bir parçadaki değer bilgi iletisiyle yok sayılır."
+    ]
+  },
+  "template_values": {
+    "так": "evet",
+    "ні": "hayır",
+    "Рекомендовано": "Önerilen",
+    "Приймається, інформаційне повідомлення": "Kabul edildi; bilgi mesajı",
+    "Приймається з попередженням": "Uyarıyla kabul edildi",
+    "Рядок пропускається": "Satır atlandı",
+    "Конгрев CCR": "Kabartma CCR",
+    "Конгрев A": "Kabartma A",
+    "Конгрев B signature": "Kabartma B imzası",
+    "Конгрев": "Kabartma",
+    "Лак матовий": "Mat vernik",
+    "ВД лак матовий": "Sulu mat",
+    "ВД лак глянцевий": "Sulu parlak",
+    "УФ лак глянцевий": "UV parlak",
+    "Листок": "Yaprak",
+    "Квітка": "Çiçek",
+    "Логотип": "Logo",
+    "Низ Листок": "Alt yaprak",
+    "Листок верх": "Üst yaprak"
+  },
+  "variant_text": {
+    "без порушень": "ihlalsiz",
+    "гірше за всіма показниками": "her ölçütte daha kötü",
+    "краще за всіма показниками": "her ölçütte daha iyi",
+    "найкращий (Парето)": "en iyi (Pareto)",
+    "розкладка та сама": "aynı dizilim",
+    "є порушення допуску — без поступок не застосовувати": "tolerans ihlalleri — tavizsiz uygulamayın",
+    "не є параметром програми": "uygulama parametresi değil",
+    "немає значень для застосування": "uygulanacak değer yok",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "parçaya özgü tolerans PartTolPlusPct / PartTolMinusPct girdi sütunlarında ayarlanır",
+    "основний результат": "ana plan",
+    "без змін": "değişiklik yok",
+    "допуск: ": "tolerans: ",
+    "точно в кількість: ": "tam adet: ",
+    "нові пари на аркуші: ": "tabakada yeni çiftler: ",
+    "розділено пар: ": "ayrılan çiftler: ",
+    "гірший за №": "şundan daha kötü: no.",
+    "тип. за +": "dizilim karşılığında +",
+    " чистих аркушів (": " net tabaka (",
+    " аркушів на тип)": " dizilim başına tabaka)",
+    "та сама кількість типів, −": "aynı dizilim sayısı, −",
+    "та сама кількість типів, +": "aynı dizilim sayısı, +",
+    " чистих аркушів — гірше": " net tabaka — daha kötü",
+    "тип. за −": "dizilim karşılığında −",
+    "−1 типу": "bir dizilim daha az",
+    "мінімальне N деталей з допуском без порушень": "ihlalsiz toleranslı izin verilen en küçük N parça",
+    "найменше достатнє N деталей з допуском": "toleranslı izin verilen yeterli en küçük N parça",
+    "мінімальний допуск угору": "en az fazla adet toleransı",
+    "мінімальний допуск униз": "en az eksik adet toleransı",
+    "Пошук:": "Arama:",
+    "Закуповувати додаткові кліше конгреву": "Ek kabartma klişesi satın almaya izin ver"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} konum",
+      "other": "{count} konum"
+    },
+    "column": {
+      "one": "{count} sütun",
+      "other": "{count} sütun"
+    },
+    "row": {
+      "one": "{count} satır",
+      "other": "{count} satır"
+    },
+    "flow": {
+      "one": "{count} folyo şeridi",
+      "other": "{count} folyo şeridi"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nTabaka: {sheet}\nGirdi sütunları: {columns}\n{description}",
+    "active_settings": "\nEtkin ayarlar: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Sezgisel arama: varyant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Kesin model: grup {0}/{1} ({2} parça)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Tamamlandı: {0} dizilim, {1} net tabaka, durum: {2}, otomatik kontrol: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "dolgu: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — karşıtı"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= varsayılan)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Evet"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Hayır"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "HATA: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "HATA {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Ortak N: grup {0} — “tam adet” varyantı"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternatif dizilimler: grup {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "İyileştirmeyi ne engelliyor: grup {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Dizilim maliyeti: grup {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} dizilim"
+    ],
+    [
+      "{0} типи",
+      "{0} dizilim"
+    ],
+    [
+      "{0} типів",
+      "{0} dizilim"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "İyileştirme: adım {0} (dizilimler {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Varyantlar: {0}/{1} (işlemler: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Varyantlar: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Çiftler ve arama: {0}/{1} (işlemler: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Çiftler ve arama: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Sonuç: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Yöntem: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Karşılaştırma: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Hata: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Rapor: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Kullanıcı tarafından iptal edildi. Tamamlanmamış dosyalar silindi: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Durum: {0} · otomatik kontrol TAMAM ({1}/{2}) · dizilimler: {3} (alt sınır {4}) · net tabaka: {5} · {6} sn"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Otomatik kontrol: HATA ({0}) — “Otomatik kontrol” sayfasına bakın"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Sonuç otomatik kontrolü geçemedi: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Dizilimler: {0} (alt sınır {1}; kanıtlanan minimum: {2}) · net tabaka: {3} · ihlaller: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. no. {1} {2} — {3} dizilim, {4} net tabaka"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Süre: {0} · CP-SAT çağrıları: {1}, süre sınırına ulaşıldı: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} sn (%{2})"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Uyarı: {0} çözücü çağrısı deterministik sınırda değil, gerçek zamanda durduruldu — sonucun bu kısmı başka bir bilgisayarda farklı olabilir (“Aşama süreleri” sayfası). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC yedeği (yalnızca CP-SAT olmadan): danışmanın süre sınırını artırın."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Girdi çalışma kitabı kontrolü: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "{0} numaralı “{1}” varyantı uygulandı: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Dosya: {0}. Bir satır seçin ve “Seçileni uygula” düğmesine tıklayın."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Dizilim hesaplayıcısı • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Çözücü önbelleği temizlendi (dosya: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "seçilen: {0} (etkin değil: “Stok parçalar” = Hayır)"
+    ],
+    [
+      "вибрано: {0}",
+      "seçilen: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Girdi şablonu: hata — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parametreler bir hata içeriyor: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Dosya bulunamadı: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Ayar dosyası: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json hasarlı ({0}) — varsayılan ayarlar uygulandı. Dosya değiştirilmedi."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json hasarlı ({0}) — varsayılan ayarlar uygulandı."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Ayarlarım (user_settings.json) bir hata içeriyor: {0} — varsayılanlar uygulandı."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, varsayılan {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "{0} ile {1} saniye arası. Varsayılan {2} sn."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "“{0}” modu tarafından ayarlandı ({1}). Değiştirmek için “Manuel” modunu seçin."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "CPU çekirdekleri: {0} — önerilen: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "parça grubu başına en fazla ~{0} {1} + iyileştirme {2}; varyantlar — her senaryoda grup başına en fazla ~{3}"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Makine sabiti (yalnızca settings.json → machine): en fazla folyo şeridi (ek) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” geçerli ayarlarla mümkün değil — “{2}” seçildi."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Soluklaştırıldı “{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Etkin değil “{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Tam değişiklik günlüğü CHANGELOG.md içindedir."
+    ],
+    [
+      "версія {0}",
+      "sürüm {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Girdi şablonu: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Koşullar kılavuzu: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Örnek satırlar: {0}; şablon için hesaplayıcı mesajları: hata {1}, uyarı {2} (kasıtlı — “Satır kılavuzu” sayfasına bakın)."
+    ],
+    [
+      "Папка: {0}",
+      "Klasör: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (girdi çalışma kitabında yok)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Doldurulmadı: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Gruba göre kesin model (OR-Tools CP-SAT) (sezgisel: {0} → {1} dizilim)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Gruba göre kesin model ({0}) (sezgisel: {1} → {2} dizilim)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → sezgisel yöntem (yalnızca yedek)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: highspy yüklenemedi: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Dizilimler önce/sonra: {0} → {1}; tolerans dışı: {2}; toleranslı N üzeri: {3}; net tabaka: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "TAMAM ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "SV geçiş 1: {0}; SV geçiş 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "ön yüz — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "arka yüz — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: izin verilenden {0} fazla toleranslı parça — “{1}” değerini artırın veya karışımlara izin verin"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "ortak N gruplar arasında dağıtıldı (hepsine yetmiyor): grup — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "alt sınıra ulaşıldı ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "{1} yerine {0} elde etmek için: A seçeneği — yalnızca fazla basım: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "B seçeneği — yalnızca eksik basım: {0}. Parçaya özgü tolerans — PartTolPlusPct / PartTolMinusPct sütunları veya “en az dizilim” modu."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "B seçeneği — yalnızca eksik basım: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "adedin %{0}’ına kadar tavizlerle bile imkânsız (kanıtlandı)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "adedin %{0}’ına kadar tavizlerle bile imkânsız (süre sınırı içinde belirlenemedi)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = İzin verilir: grupta +{1} çift, diğer gruplarla +{2} çift (“Hesaplama varyantları” ve “Grup engelleme” sayfalarına bakın)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "{0} değerinden azı imkânsızdır: grubun bu kadar parçası ikili olarak uyumsuzdur (mürekkepler, vernikler, folyo, kabartma)."
+    ],
+    [
+      "зворот: {0}",
+      "arka yüz: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} mürekkep birlikte > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Anahtar tarafından kaldırıldı: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr. {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "aynı dizilim sayısıyla, ihlalsiz ve en fazla +%{0} tabakayla — danışmanın süre sınırı içinde bulunamadı; tolerans ihlali olan veya kısmi tabakası olan gruplar dikkate alınmaz"
+    ],
+    [
+      "так: −{0} тип",
+      "evet: −{0} dizilim"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} dizilim, net tabaka {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Tolerans içinde, ancak {0} parçanın üzerinde: basılan {1}, izin verilen {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Tolerans içinde, ancak {0} parçanın üzerinde"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Adet tolerans içinde, ancak izin verilenden daha fazla parçanın adedi sipariş adedinden ({0}) farklı — N değerini artırın veya karışımlara izin verin"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Folyo eski “Foil” biçiminde girildi (renk ve öğe tek adda; satırlar: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "{0} mürekkep için makine hazırlık normu yok — {1} mürekkepli grup kullanıldı"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: basılan {1}, izin verilen {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Parçalar: {0}, adet: {1}, uyumlu gruplar: {2}, en az dizilim: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Hatalar: {0}, uyarılar: {1}. Çalışma kitabı hesaplanabilir."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Hatalar: {0}, uyarılar: {1}. Hesaplamadan önce girdi çalışma kitabındaki hataları düzeltin."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Sıcak folyo baskı öğeleri” = “{0}”: bir not / tarih içeriyor “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Folyo klişe konumları” = {0} → aşağı yuvarlamadan sonra 0 — sınır yok"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Folyo klişe konumları” = {0}, ancak folyo belirtilmemiş — sayı yok sayılır ve yerleşimi sınırlamaz"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Folyo rengi” = “{0}”: renk tanınmadı"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Folyo rengi” = “{0}”: “{1}” gibi görünüyor ancak fazladan “{2}” sözcükleri var — ayrı bir malzeme (folyo rulosu) “{3}” olarak kabul edildi"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Folyo rengi” = “{0}”: “{1}” gibi görünüyor ancak fazladan “{2}” sözcükleri var"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Mürekkeplerde / vernikte birden fazla “+” (satırlar: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Sıcak folyo baskı öğeleri: farklı yazımlı aynı adlar birleştirildi: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Folyo rengi (dosyadaki gibi): farklı yazımlı aynı adlar birleştirildi: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Kabartma: farklı yazımlı aynı adlar birleştirildi: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Farklı yazımlı aynı mürekkepler birleştirildi: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: farklı yazımlı aynı adlar birleştirildi: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Sütunda yalnızca rengi bırakın; desen / klişe “Sıcak folyo baskı öğeleri”ne gider. Aksi hâlde ayrı bir malzeme “{0}” olur"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: “{1}” bir vernik adına benzemiyor"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Virgülle ayrılmış mürekkepler — ayrı mürekkepler olarak okundu (satırlar: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Folyo “{0}”: malzeme tanınmadı — ayrı malzeme “{1}” olarak kabul edildi"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Folyo “{0}”: ad bir not / tarih içeriyor “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Girdi çalışma kitabı bulunamadı: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "dizilim {0}, net tabaka {1}, fazla basım {2} adet"
+    ],
+    [
+      "гірший за №{0}",
+      "şundan daha kötü: no. {0}"
+    ],
+    [
+      "допуск: {0}",
+      "tolerans: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "tam adet: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "tabakada yeni çiftler: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "ayrılan çiftler: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "+{1} net tabaka karşılığında −{0} dizilim (dizilim başına {2} tabaka)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "−{1} net tabaka karşılığında +{0} dizilim"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "aynı dizilim sayısı, −{0} net tabaka"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "aynı dizilim sayısı, +{0} net tabaka — daha kötü"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ en kazançlı dizilim azaltma: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Tabakada kabartma: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Tek şeritte folyo öğeleri: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Tabakada çukur kabartma: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Fazla adet toleransı %{0}"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Eksik adet toleransı %{0}"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Dizilim başına en az tabaka {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "{0} parça için tolerans"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Bir parça en fazla {0} dizilimde"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "CMYK ve Pantone karışımına izin verildi + fazla adet toleransı %{0}"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "CMYK ve Pantone karışımına izin verildi + {0} parça için tolerans"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Çift: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Arama: en az fazla adet toleransı {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Arama: en az eksik adet toleransı {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (şu anda {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "kontrol edilen değerler: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "durum: belirlenemedi — kısa süre sınırı içinde {0} içinde bulunamadı"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Grup {0} önerisi, seçenek {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "no. {0} %{1} üzerinde"
+    ],
+    [
+      "#{0} униз {1} %",
+      "no. {0} %{1} altında"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Program ayarı değil: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "kısmi: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "en az {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "girdi {0}, özet {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Her parça tolerans içinde (+%{0} / −%{1}, parçaya özgü toleranslar)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Her parça tolerans içinde (+%{0} / −%{1})"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Her yüzdeki mürekkepler ≤ {0} ve “Mürekkep sayısı” = büyük yüz"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Şema: şerit başına bir folyo malzemesi{0}; folyo şeridi sınırı"
+    ],
+    [
+      "статус {0}",
+      "durum {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "gruplar {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} yineleme"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Adedi ≠ sipariş olan parçalar ≤ N ({0}); “Parça özeti”ndeki “Tolerans içinde” = bağımsız sayım"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "toleranslı: {0}, izin verilen: {1}, “Tolerans içinde”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "sayfalar {0}, dizilimler {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "kontrol edilen öneriler: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "ızgara {0} sütun, gösterge {1} sütunundan başlar"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Kurallar”: tabaka geometrisi = çalıştırma parametreleri ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Her parça en fazla “Parça başına en fazla dizilim” ({0}) dizilimde; “Parça özeti” sütunları = bağımsız sayım"
+    ],
+    [
+      "найбільше: {0}",
+      "en fazla: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "kısa öğeler: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Grup {0} ({1} parça)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Grup {0} ({1} parça) — “tam adet” (ortak N)"
+    ],
+    [
+      "типів: {0}",
+      "dizilimler: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "kabul edilen adımlar: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "grup {0}: uygulanamazlık çekirdeği, hesaplamalar {1}, çekirdekte {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "grup {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "işlemler: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "yeniden hesaplanan senaryolar: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "parametreler bakımından özdeş (sonuç ilkinden alındı): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "işçi işlemlerinin toplam süresi {0} sn"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "“Kabartma klişe konumları” = {0} → aşağı yuvarlamadan sonra 0 — sınır yok"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "“Kabartma klişe konumları” = {0}, ancak kabartma belirtilmemiş — sayı yok sayılır ve yerleşimi sınırlamaz"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "İşlem gerekmez; parçada kabartma varsa “{0}” alanını doldurun"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "“Ek kabartma klişesi satın almaya izin ver” = {0}: “Kabartma klişe konumları” sınırı uygulanmaz"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Parça tabakada en fazla {0} konum kaplayabilir (“Kabartma klişe konumları”) ve kalan {1} konumu dolduracak uyumlu parça yok: “Ek kabartma klişesi satın almaya izin ver” seçeneğini açın, “Tabakada kabartma” ayarını değiştirin veya sütundaki değeri artırın"
+    ]
+  ]
+}

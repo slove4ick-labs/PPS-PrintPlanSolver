@@ -1,0 +1,267 @@
+!name=Čeština
+!fallback=en
+!lacquer_keywords=lak,matn,lesk,vodní,uv,perleť,glitr,textur,struktur,písek,metalick,primer
+001 Typy archů
+002 Schémata
+003 Matice rozdělení
+004 Přehled dílů
+005 Kontrola
+006 Autokontrola
+007 Varianty výpočtu
+008 Problémy
+009 Díly
+010 Pravidla
+011 Rezerva typů
+012 Blokování skupin
+013 Náklady na typy
+014 Alternativní rozložení
+015 Překážky
+016 Doby etap
+017 Graf variant
+018 Díl
+019 Požadovaný náklad
+020 Barvy líce
+021 Vodní lak, 1. průchod
+022 Vodní lak, 2. průchod
+023 UV lak líce
+024 Fólie
+025 Ražba (reliéf)
+026 Slepotisk (hloubený)
+027 Pozice klišé pro ražbu fólie
+028 Kód
+029 Nové číslo položky
+030 Barva fólie
+031 Prvky ražby fólie
+032 Tolerance navíc dílu, %
+033 Tolerance méně dílu, %
+034 č.
+035 Objednáno, ks
+036 Vytištěno, ks
+037 Stav
+038 Díly na archu (č. název:pozice)
+039 Čisté archy
+040 Ano
+041 Ne
+042 Povoleno
+043 Zakázáno
+044 Pouze homogenní arch
+045 Jeden prvek bez ražby
+046 Libovolná směs
+047 Společně s díly bez slepotisku
+048 Pouze jeden prvek v pásu
+049 Jeden prvek a díly bez fólie
+050 Různé prvky fólie bez prostých dílů
+051 Různé prvky fólie a prosté díly
+052 Lehký
+053 Střední
+054 Těžký
+055 Ruční
+056 Vstup a normy
+057 Heuristika
+058 Přesný model podle skupin
+059 Poradce pro snížení počtu typů
+060 Náklady na typ rozložení
+061 Výsledek v Excelu
+062 Schémata v PDF
+063 Fól.:
+064 Raž.:
+065 Slep.:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 REVERS:
+070 REVERS VL 1:
+071 REVERS VL 2:
+072 REVERS UV:
+073 PMS:
+074 Hologram
+075 Růžové zlato
+076 Stříbrná
+077 Zlatá
+078 Měděná
+079 Bronzová
+080 Bílá
+081 Černá
+082 Vínová
+083 Červená
+084 Malinová
+085 Růžová
+086 Oranžová
+087 Žlutá
+088 Jantarová
+089 Zelená
+090 Tyrkysová
+091 Světle modrá
+092 Modrá
+093 Fialová
+094 Šedá
+095 Hnědá
+096 Béžová
+097 Perleťová
+098 Průhledná
+099 Nerozpoznaná barva
+100 Arch
+101 Typ archu
+102 Rozložení
+103 Pozice
+104 Materiál fólie
+105 Klišé pro fólii
+106 Pás fólie
+107 Vodní lak
+108 UV lak
+109 Rub
+110 Příprava stroje
+111 Skladové díly
+112 Pantone
+113 Geometrie archu
+114 Líc a rub
+115 Počet a názvy barev
+116 Směs CMYK a Pantone na jednom archu
+117 UV lak smíšený s díly bez UV
+118 Fólie a díly bez fólie na jednom archu
+119 Různé materiály fólie na jednom archu
+120 Prvky fólie v jednom pásu
+121 Ražba na archu
+122 Slepotisk na archu
+123 Částečný zbytkový arch
+124 Tolerance nákladu
+125 Normy přípravy stroje
+126 Pozice fólie na díl na archu
+127 Nákup klišé pro fólii
+128 Pásy fólie (limit stroje)
+129 Počet archů (automaticky)
+130 Maximální počet typů rozložení na díl
+131 Pořadí optimalizace a řešiče
+132 Časové limity řešiče
+133 Rezerva typů a poradce
+134 Náklady na rozložení
+135 Zásobník rozložení
+136 Dolní mez typů rozložení
+137 Reprodukovatelnost a mezipaměť
+138 Zpřesnění dvou nebo tří rozložení
+139 Režimy výpočtu
+140 Konfliktní přepínače
+141 Co brání zlepšení
+142 Individuální tolerance dílu
+143 Náklad, laky a prázdné hodnoty
+144 Parametry nastavované pouze v aplikaci
+145 Jazyk
+146 Motiv
+147 Měřítko rozhraní
+148 Schémata archů
+149 prázdná pozice
+150 Fól.: ražba fólie za tepla; Raž.: ražba; Slep.: slepotisk; VL 1 / VL 2: vodní laky podle průchodu; UV: UV lak; REVERS: rub; PMS: barvy Pantone. Pozice se během celého nákladu nemění.
+151 nerozpoznaná barva
+152 bez fólie
+153 Rub
+154 Líc
+155 bez barev
+156 podávání po sloupcích ↓
+157 podávání po řádcích →
+158 čistých archů
+159 ČÁSTEČNÝ
+160 prázdných pozic
+161 barev
+162 Pozice
+163 Fólie (barva)
+164 Ražba / Slepotisk
+165 Vodní lak, 1. průchod (líc)
+166 Vodní lak, 2. průchod (líc)
+167 UV lak (líc)
+168 CMYK
+169 Rub: barvy; VL 1; VL 2; UV
+170 Arch:
+171 Vstupní sloupce:
+172 Aktivní nastavení:
+173 Zkontrolovat aktualizace
+174 Systémový
+175 Tmavý
+176 Výpočet
+177 Parametry
+178 Co je nového
+179 Kalkulačka plánování tisku
+180 Verze
+181 Vstupní sešit
+182 Soubor norem přípravy stroje
+183 Složka výsledků
+184 Procházet
+185 Vytvořit tiskový plán
+186 Zrušit výpočet
+187 Zastavuje se…
+188 Souhrn posledního výpočtu
+189 Zkontrolovat vstupní sešit
+190 Použít alternativu…
+191 Porovnat výsledky…
+192 Šablona vstupního souboru…
+193 Pravidla zpracování
+194 Otevřít výsledek
+195 Otevřít PDF schémat
+196 Otevřít složku výsledků
+197 Otevřít protokoly
+198 Soubor nastavení
+199 Protokol
+200 Barvy a laky
+201 Fólie a ražba
+202 Náklad, tolerance, příprava stroje
+203 Řešič a čas
+204 Režim výpočtu
+205 Odhad
+206 Zrušit
+207 Pamatovat si moje nastavení
+208 Obnovit výchozí nastavení
+209 Vymazat mezipaměť řešiče
+210 Zavřít
+211 Použít vybrané
+212 Scénář
+213 Rozložení
+214 Porušení
+215 Hodnocení
+216 Úroveň
+217 Řádek
+218 Zpráva
+219 Akce
+220 Pásů na arch (delší strana)
+221 Dílů v pásu (kratší strana)
+222 Minimum čistých archů na typ rozložení
+223 Míchat CMYK a Pantone na jednom archu
+224 Míchat díly s UV lakem a bez UV
+225 Slepotisk na archu
+226 Ražba na archu
+227 Tolerance navíc, %
+228 Tolerance méně, %
+229 Použít toleranci nejvýše pro N dílů
+230 Používat normy přípravy stroje
+231 Povolit nákup dalších klišé pro fólii
+232 Částečný zbytkový arch (prázdné pozice)
+233 Skladové díly: bez limitu tolerance navíc
+234 Skladové díly (seznam)
+235 Mezipaměť řešiče
+236 Lze míchat s díly bez slepotisku
+237 Jeden prvek fólie v pásu
+238 Jeden prvek fólie a díly bez fólie
+239 Různé prvky fólie a díly bez fólie
+240 Čtení a kontrola dat
+241 Autokontrola výsledku
+242 Zrušeno uživatelem.
+243 Výpočet zrušen
+244 Zastavuje se výpočet…
+245 Existují porušení
+246 CHYBA
+247 Chyba
+248 Upozornění
+249 Heuristické hledání: varianta {0}/{1}
+250 Přesný model: skupina {0}/{1} ({2} dílů)
+251 Hotovo: {0} rozložení, {1} čistých archů, stav: {2}, autokontrola: {3}
+252 žádný
+253 Modrý rámeček
+254 plný
+255 přerušovaný
+256 dvojitý
+257 pouze rub
+258 obě strany
+259 pozice se během celého nákladu nemění
+260 výplň: {0}
+@position one={count} pozice | few={count} pozice | many={count} pozice | other={count} pozic
+@column one={count} sloupec | few={count} sloupce | many={count} sloupce | other={count} sloupců
+@row one={count} řádek | few={count} řádky | many={count} řádku | other={count} řádků
+@flow one={count} pás fólie | few={count} pásy fólie | many={count} pásu fólie | other={count} pásů fólie

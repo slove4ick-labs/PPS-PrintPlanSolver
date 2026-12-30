@@ -1,0 +1,2429 @@
+{
+  "locale": "id",
+  "name": "Bahasa Indonesia",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "pernis",
+      "doff",
+      "mengilap",
+      "berbasis air",
+      "uv",
+      "mutiara",
+      "glitter",
+      "tekstur",
+      "pasir",
+      "metalik",
+      "primer"
+    ]
+  },
+  "sheets": {
+    "types": "Jenis lembar",
+    "schemes": "Skema",
+    "matrix": "Matriks distribusi",
+    "summary": "Ringkasan komponen",
+    "check": "Pemeriksaan",
+    "selfcheck": "Pemeriksaan mandiri",
+    "variants": "Varian perhitungan",
+    "problems": "Masalah",
+    "parts": "Komponen",
+    "rules": "Aturan",
+    "reserve": "Cadangan jenis",
+    "blocking": "Pemblokiran grup",
+    "price": "Biaya jenis",
+    "alts": "Tata letak alternatif",
+    "blockers": "Hambatan",
+    "timing": "Waktu tiap tahap",
+    "variant_chart": "Grafik varian"
+  },
+  "common_text": {
+    "Перевірка": "Pemeriksaan",
+    "Деталі": "Komponen",
+    "ВД лак 1-ий прогін": "Pernis berbasis air, lintasan ke-1",
+    "ВД-лак 2-ий прогін": "Pernis berbasis air, lintasan ke-2",
+    "Конгрев": "Emboss",
+    "Код": "Kode",
+    "Чистих аркушів": "Lembar bersih",
+    "Так": "Ya",
+    "Ні": "Tidak",
+    "Дозволено": "Diizinkan",
+    "Заборонено": "Dilarang",
+    "Тільки однорідний аркуш": "Hanya lembar homogen",
+    "Один елемент + без конгреву": "Satu elemen tanpa emboss",
+    "Будь-який мікс": "Campuran apa pun",
+    "Разом із деталями без Debossing": "Digabung dengan komponen tanpa deboss",
+    "У стовпці лише один елемент": "Hanya satu elemen per jalur",
+    "Один елемент і деталі без фольги": "Satu elemen dan komponen tanpa foil",
+    "Різні елементи фольги, крім деталей без фольги": "Elemen foil berbeda tanpa komponen biasa",
+    "Різні елементи фольги + елементи без фольги": "Elemen foil berbeda dengan komponen biasa",
+    "Легкий": "Ringan",
+    "Середній": "Sedang",
+    "Важкий": "Berat",
+    "Ручний": "Manual",
+    "Матеріал фольги": "Bahan foil",
+    "Мікс УФ-лаку з деталями без УФ": "Pernis UV bercampur dengan komponen tanpa UV",
+    "Конгрев на аркуші": "Emboss pada lembar",
+    "Debossing на аркуші": "Deboss pada lembar",
+    "Резерв типів і порадник": "Cadangan jenis dan penasihat",
+    "УФ-лак (лице)": "Pernis UV (depan)",
+    "Вхідний файл": "Buku kerja input",
+    "Скасувати розрахунок": "Batalkan perhitungan",
+    "Зупинка…": "Menghentikan…",
+    "Файл налаштуваннь": "Berkas pengaturan",
+    "Застосувати вибраний": "Terapkan yang dipilih",
+    "Типів аркушів": "Tata letak",
+    "Рівень": "Tingkat",
+    "Рядок": "Baris",
+    "Повідомлення": "Pesan",
+    "Читання та перевірка даних": "Membaca dan memeriksa data",
+    "Самоперевірка результату": "Pemeriksaan mandiri hasil",
+    "Скасовано користувачем.": "Dibatalkan oleh pengguna.",
+    "Розрахунок скасовано": "Perhitungan dibatalkan",
+    "Зупинка розрахунку…": "Menghentikan perhitungan…",
+    "Є порушення": "Ada pelanggaran",
+    "ПОМИЛКА": "KESALAHAN",
+    "Помилка": "Kesalahan",
+    "Попередження": "Peringatan",
+    "Основний результат": "Hasil utama",
+    "Проблем не виявлено": "Tidak ada masalah",
+    "Етап": "Tahap",
+    "Старт, с": "Mulai, detik",
+    "Тривалість, с": "Durasi, detik",
+    "Час процесора, с": "Waktu CPU, detik",
+    "Процесор / тривалість": "CPU / durasi",
+    "Викликів CP-SAT": "Panggilan CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Panggilan PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Batas waktu tercapai",
+    "Оптимум доведено": "Optimum terbukti",
+    "Кількість": "Jumlah",
+    "Примітка": "Catatan",
+    "Найкращі (Парето)": "Terbaik (Pareto)",
+    "Інші": "Lainnya",
+    "так": "ya",
+    "ні": "tidak",
+    "Елементи тиснення фольгою": "Elemen hot foil stamping",
+    "Застосувати варіант": "Terapkan varian",
+    "введіть числа секунд": "masukkan detik sebagai angka",
+    "Помилка автооновлення": "Kesalahan pembaruan otomatis",
+    "очікувався JSON-об’єкт": "diharapkan objek JSON",
+    "Не вдалося прибрати тимчасовий updater": "Tidak dapat menghapus pembaru sementara",
+    "Не вдалося записати журнал автооновлення": "Tidak dapat menulis log pembaruan",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Pasangan sakelar yang paling memengaruhi hasil; 0 = tidak dihitung.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = otomatis: hingga 4 proses, satu per 2 inti CPU; 1 = berurutan.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Worker CP-SAT. Pada mode deterministik, angka ini (bukan jumlah inti PC) yang menentukan hasil.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Berapa banyak tata letak lain dengan jumlah jenis tata letak yang sama yang ditampilkan (lembar “Tata letak alternatif”); 0 = tidak dicari.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Untuk perbandingan dengan PC lain: “Cache solver” = Ya — awal perhitungan bergantung pada proses sebelumnya di PC ini. Untuk hasil identik di kedua PC, atur “Cache solver” = Tidak (tab “Solver dan waktu”) lalu hitung ulang.",
+    " (різні елементи і деталі без фольги дозволені)": " (elemen berbeda dan komponen tanpa foil diizinkan)",
+    " (різні елементи, без деталей без фольги)": " (elemen berbeda, tanpa komponen tanpa foil)",
+    " і один елемент фольги (деталі без фольги дозволені)": " dan satu elemen foil (komponen tanpa foil diizinkan)",
+    " і один елемент фольги без деталей без фольги": " dan satu elemen foil tanpa komponen tanpa foil",
+    "1 Читання входу і норм": "1 Membaca input dan norma",
+    "10 Excel-результат": "10 Hasil Excel",
+    "11 PDF схем": "11 PDF skema",
+    "12 Самоперевірка V01–V54": "12 Pemeriksaan mandiri V01–V54",
+    "2 Евристика": "2 Heuristik",
+    "3 Точна модель по групах": "3 Model eksak per grup",
+    "4 Порадник «що прибере тип»": "4 Penasihat “apa yang menghapus satu tata letak”",
+    "5 Блокування груп": "5 Pemblokiran grup",
+    "6 Ціна типів": "6 Biaya tata letak",
+    "7 Альтернативні розкладки": "7 Tata letak alternatif",
+    "8 Що заважає": "8 Apa yang menghalangi perbaikan",
+    "9 Варіанти розрахунку": "9 Varian perhitungan",
+    "CMYK і Pantone": "CMYK dan Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: tata letak minimum, lalu lembar",
+    "Debossing і без": "Deboss dan tanpa deboss",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum global terbukti",
+    "PDF схем існує, сторінок = типів": "PDF skema ada, jumlah halaman = jumlah tata letak",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "“Tata letak alternatif” (pemeriksaan penuh v3.3.0): setiap tata letak penuh; tinta, pernis, CMYK/Pantone, emboss, Debossing, kompatibilitas, klise, jalur foil; batas tata letak per komponen; semua komponen grup tercakup; toleransi dan N bersama; lembar termasuk persiapan mesin paling banyak +% dari hasil utama",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "“Klise yang harus dibeli” = posisi maksimum pada satu tata letak − klise input; tanpa pembelian — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "“Posisi klise foil”: posisi komponen pada tata letak tidak melebihinya",
+    "«Резерв типів» присутній": "“Cadangan jenis” tersedia",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "“Cadangan jenis”: jumlah tata letak = hasil; batas bawah ≤ tata letak; jumlah batas bawah = “Pemeriksaan”; grup = jumlah independen",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "“Jenis lembar”: Kode dan Nomor item baru — komponen, urutan, dan posisi yang sama seperti pada “Komponen pada lembar”; masing-masing pada baris baru",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "“Jenis lembar”: kedua lintasan pernis berbasis air / pernis UV / Foil / Emboss — posisi pada lembar; “Pernis” — per sisi; “…: komponen” — “#No:posisi” setiap komponen",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "“Biaya tata letak”: “Pareto = ya” hanya untuk baris yang tidak didominasi; baris hasil utama = hasil",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Toleransi khusus komponen: “Toleransi komponen, %” = nilai input",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informasi — tidak perlu tindakan",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informasi — huruf besar/kecil, spasi berlebih, dan karakter Sirilik/Latin yang mirip tidak membuat pernis atau foil menjadi berbeda",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informasi: 0 atau kosong = jumlah posisi komponen pada lembar tidak dibatasi",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informasi: dihitung seperti pada 3.6.7. Kolom “Warna foil” dan “Elemen hot foil stamping” disarankan (konversi: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informasi; masukkan jumlah jika komponen diperlukan",
+    "Інших розкладок не знайдено": "Tidak ada tata letak lain yang ditemukan",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Tanpa norma persiapan mesin",
+    "Без точної моделі (лише евристика)": "Tanpa model eksak (hanya heuristik)",
+    "ВД лак 1-ий прогін (зворот)": "Pernis berbasis air, lintasan ke-1 (belakang)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Pernis berbasis air lintasan ke-2 dan tanpa pernis",
+    "ВД-лак 2-ий прогін (зворот)": "Pernis berbasis air, lintasan ke-2 (belakang)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Varian: “Selisih lembar bersih” = lembar bersih − lembar bersih hasil utama; “terbaik (Pareto)” = tidak didominasi; kesimpulan berdasarkan lembar bersih",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Varian: “pengaturan default” dihitung dengan metode yang sama seperti hasil utama",
+    "Варіанти: метод стандартного рядка": "Varian: metode baris default",
+    "Варіанти: перший рядок = основний результат": "Varian: baris pertama = hasil utama",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Varian: selisih lembar bersih, Pareto, kesimpulan",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Tidak ditemukan varian tanpa pelanggaran yang lebih baik daripada hasil utama.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Buku kerja input tidak berubah (SHA-256 sebelum = sesudah)",
+    "Відхилення і % відхилення пораховані правильно": "Selisih dan selisih % dihitung dengan benar",
+    "Деталь на будь-якій кількості типів аркушів": "Komponen pada sejumlah tata letak berapa pun",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Komponen yang ditempatkan pada lembar tidak memiliki pesan “tidak dapat ditempatkan”; elemen foil yang klisenya tidak mengisi satu jalur hanya ditempatkan dengan pembelian klise atau lembar sebagian (jalur hanya memuat elemen itu dan posisi kosong)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Komponen stok: hanya komponen terpilih yang tidak memiliki batas kelebihan cetak; kelebihan tidak dihitung dalam N; status “Stok”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Komponen cetak depan-belakang bersama komponen satu sisi",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Komponen dengan dan tanpa sisi belakang — sesuai sakelar",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Komponen dari grup kompatibilitas berbeda tidak pernah berbagi lembar",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Sebelum “+” pertama adalah sisi depan, semua setelahnya adalah sisi belakang. Periksa lembar “Komponen”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Tambahkan kata kunci ke settings.json → foil_materials atau perbaiki warnanya (perak / emas …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Tambahkan kata kunci ke settings.json → foil_materials atau perbaiki namanya (perak / emas …)",
+    "Допуск угору деталі, %": "Toleransi kelebihan cetak komponen, %",
+    "Допуск униз деталі, %": "Toleransi kekurangan cetak komponen, %",
+    "Доуточнення 2–3 типів": "Penyempurnaan 2–3 tata letak",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Tidak perlu tindakan; jika komponen berfoil, isi “Warna foil”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristik (solver eksak dinonaktifkan atau tidak terpasang)",
+    "Елементи фольги в одному потоці": "Elemen foil dalam satu jalur",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Tidak ada komponen dengan 0 pcs (kecuali “tidak dapat ditempatkan” yang dikonfirmasi secara independen dengan alasan di “Masalah”)",
+    "З нормами приладки": "Dengan norma persiapan mesin",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Untuk menerapkan pengaturan sebuah varian, gunakan “Terapkan varian…”.",
+    "Калькулятор розкладки": "Kalkulator tata letak",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Setiap tata letak: posisi komponen + kosong = posisi lembar; kosong hanya jika lembar sebagian diizinkan",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Tidak ada kolom atau baris “Persiapan mesin” / “Lembar yang dikeluarkan” pada hasil; tidak ada kolom tersembunyi",
+    "Колір фольги (як у файлі)": "Warna foil (seperti pada berkas)",
+    "Макс. позицій на аркуші (фольга)": "Posisi maksimum pada lembar (foil)",
+    "Матриця розподілу = позицій × аркушів": "Matriks distribusi = posisi × lembar",
+    "Мікс CMYK і Pantone": "Campuran CMYK dan Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Komponen berfoil dan non-foil pada satu lembar",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Komponen dengan dan tanpa pernis berbasis air lintasan ke-2",
+    "Надруковано = сума по типах": "Dicetak = jumlah pada semua tata letak",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Varian terbaik tanpa pelanggaran (lembar “Varian perhitungan”):",
+    "Недодрук, шт": "Kekurangan cetak, pcs",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Tidak ada dua tata letak yang identik (jika ada, sudah digabung)",
+    "Немає жодної деталі": "Tidak ada komponen",
+    "Немає жодної деталі з тиражем більше нуля": "Tidak ada komponen dengan jumlah lebih besar dari nol",
+    "Немає файла норм": "Tidak ada berkas norma",
+    "Обрано": "Dipilih",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Elemen identik dengan catatan berbeda dianggap sebagai klise yang berbeda — hapus catatan jika klisenya sama",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Perkiraan dengan pengaturan saat ini; minimum yang tepat diketahui setelah perhitungan",
+    "Пари перемикачів і пошук N / допуску": "Pasangan sakelar dan pencarian N / toleransi",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Periksa nilainya — mungkin itu catatan, bukan pernis (komponen dengan “pernis” berbeda tidak akan berbagi lembar)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Periksa jumlah tinta pada lembar “Komponen”; pemisah standar adalah “;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Berikan kedua berkas ke AI: templat menunjukkan formatnya, panduan menjelaskan ketentuannya.",
+    "Порадник: застосована порада прибирає тип": "Penasihat: saran yang diterapkan menghapus satu tata letak",
+    "Порадник: застосована порада справді прибирає тип": "Penasihat: saran yang diterapkan benar-benar menghapus satu tata letak",
+    "Порушень допуску": "Pelanggaran toleransi",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Pencarian: N minimum komponen bertoleransi tanpa pelanggaran",
+    "Пошук: найменше достатнє N деталей з допуском": "Pencarian: N komponen bertoleransi terkecil yang mencukupi",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Aturan untuk lintasan ke-1 dan ke-2 pernis berbasis air pada setiap sisi",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Aturan CMYK / Pantone (sisi depan dan belakang terpisah)",
+    "Правило різних матеріалів фольги": "Aturan untuk bahan foil yang berbeda",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Aturan: komponen berfoil dan non-foil pada satu lembar",
+    "Пропущено: тираж = 0": "Dilewati: jumlah = 0",
+    "Пул розкладок: головна модель": "Kumpulan tata letak: model utama",
+    "Пул розкладок: збір": "Kumpulan tata letak: pengumpulan",
+    "Підсумки «Перевірки» = сумам по типах": "Total “Pemeriksaan” = jumlah pada semua tata letak",
+    "Підсумок": "Ringkasan",
+    "Різниця чистих аркушів": "Selisih lembar bersih",
+    "Різні матеріали фольги": "Bahan foil berbeda",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Tidak ada satu komponen atau aturan pun yang dapat menghapus satu tata letak",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Pengaturan default (metode sama, batas waktu singkat)",
+    "Статус відповідає порушенням": "Status sesuai dengan pelanggaran",
+    "Створено два файли:": "Dua berkas telah dibuat:",
+    "Схема є для кожного типу": "Ada skema untuk setiap tata letak",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Skema: jumlah tinta pada header = “Jenis lembar”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Skema: label Foil / Emb. / Deb. / PA 1 / PA 2 / UV / CMYK / P / Belakang sesuai dengan komponen (depan dan belakang)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Skema: satu bahan foil per jalur; batas jalur foil",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Skema: semua sel, nomor komponen = posisi tata letak",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Skema (Excel) tanpa “keluarkan … lembar”; header skema hanya menampilkan lembar bersih",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Skema: Kode, Nomor item baru, dan “Foil (warna)” pada legenda = buku kerja input",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Skema: legenda berada di sebelah kanan grid setelah satu kolom kosong dan tidak menimpa skema",
+    "Сценарії по одному параметру": "Skenario satu parameter",
+    "Так — глобально": "Ya — secara global",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Istilah “Lembar bersih” dipakai di seluruh hasil (istilah lama tidak ada)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Tata letak ↔ lembar bersih (hijau — terbaik, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Jumlah = 0 — baris akan dilewati",
+    "Тираж кожного типу ≥ мінімуму": "Jumlah setiap tata letak ≥ minimum",
+    "УФ і без УФ": "UV dan tanpa UV",
+    "УФ-лак (зворот)": "Pernis UV (belakang)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "Pernis UV: paling banyak satu jenis per sisi; aturan pencampuran",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "Pernis UV: posisi pada “Jenis lembar” = posisi komponen UV",
+    "Увага": "Perhatian",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Semua komponen input ada dalam ringkasan, jumlah sesuai",
+    "Усі листи результату присутні": "Semua lembar hasil tersedia",
+    "Усі мікси дозволені": "Semua pencampuran diizinkan",
+    "Усі мікси заборонені": "Semua pencampuran dilarang",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Berkas .variants.json (tombol “Terapkan varian”) = lembar “Varian perhitungan”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Berkas .variants.json = lembar “Varian perhitungan”",
+    "Фарби (зворот)": "Tinta (belakang)",
+    "Фарби (лице)": "Tinta (depan)",
+    "Фольга (елемент-кліше)": "Foil (elemen klise)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Foil dan emboss: posisi pada “Jenis lembar” = komponen",
+    "Цей варіант не можна застосувати як параметри програми": "Varian ini tidak dapat diterapkan sebagai pengaturan program",
+    "Ціна типів (типи ↔ аркуші)": "Biaya tata letak (tata letak ↔ lembar)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Sebagian melalui sakelar; pasangan lainnya diblokir oleh tinta / pernis (aturan tetap)",
+    "Що зробити": "Yang harus dilakukan",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Jika warnanya sama, simpan hanya warna di kolom dan pindahkan pola / klise ke “Elemen hot foil stamping”; jika foilnya berbeda (finishing, merek), tambahkan ke settings.json → foil_materials",
+    "без змін": "tidak ada perubahan",
+    "без порушень": "tanpa pelanggaran",
+    "блакитно-сірий": "biru keabu-abuan",
+    "бузковий": "lilac",
+    "варіанти вимкнено": "varian dinonaktifkan",
+    "вимкнено": "dinonaktifkan",
+    "гірше за всіма показниками": "lebih buruk pada semua ukuran",
+    "для −1 типу": "untuk −1 tata letak",
+    "евристика (лише резерв)": "heuristik (hanya cadangan)",
+    "закупівля кліше: ні": "pembelian klise: tidak",
+    "закупівля кліше: так": "pembelian klise: ya",
+    "збігається з поточними параметрами": "sama dengan pengaturan saat ini",
+    "зі зворотом і без звороту": "dengan dan tanpa sisi belakang",
+    "колір не розпізнано": "warna tidak dikenali",
+    "конгрев і без конгреву": "emboss dan tanpa emboss",
+    "краще за всіма показниками": "lebih baik pada semua ukuran",
+    "ледь блакитний": "biru muda pucat",
+    "лимонний": "kuning lemon",
+    "мінімум аркушів доведено": "lembar minimum terbukti",
+    "найкраще знайдене за ліміт часу (не доведено)": "terbaik yang ditemukan dalam batas waktu (belum terbukti)",
+    "найкращий (Парето)": "terbaik (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "tidak berpengaruh pada pesanan ini: tidak ada pasangan komponen yang berubah kompatibilitasnya",
+    "не встановлено (ліміт часу)": "belum dapat ditetapkan (batas waktu)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "belum dapat ditetapkan — naikkan batas “Apa yang menghalangi perbaikan” lalu hitung ulang",
+    "не допомагає (доведено)": "tidak membantu (terbukti)",
+    "не заважає: план на 1 тип менше існує і без поступок": "bukan penghambat: rencana dengan 1 tata letak lebih sedikit ada bahkan tanpa konsesi",
+    "не перераховувався": "tidak dihitung ulang",
+    "немає значень для перевірки": "tidak ada nilai untuk diperiksa",
+    "несумісні деталі": "komponen tidak kompatibel",
+    "ні (доведено)": "tidak (terbukti)",
+    "ні (може бути менше)": "tidak (mungkin lebih sedikit)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "hasil yang identik dijamin hanya dengan buku kerja input, berkas pengaturan, versi solver yang sama dan “Cache solver” = Tidak (atau cache dikosongkan) di kedua PC",
+    "оранжево-коричневий": "oranye kecokelatan",
+    "основний результат": "hasil utama",
+    "потоки фольги": "jalur foil",
+    "пошук без результату": "pencarian tanpa hasil",
+    "правило": "aturan",
+    "прибирає 1 тип": "menghapus 1 tata letak",
+    "розкладка та сама": "tata letak yang sama",
+    "різні Debossing": "Deboss berbeda",
+    "різні УФ-лаки": "pernis UV berbeda",
+    "різні кліше конгреву": "klise emboss berbeda",
+    "різні лаки ВД": "pernis berbasis air berbeda",
+    "різні лаки ВД 2-го прогону": "pernis berbasis air lintasan ke-2 berbeda",
+    "різні матеріали фольги": "bahan foil berbeda",
+    "світло-рожевий": "merah muda terang",
+    "світло-сірий": "abu-abu terang",
+    "середньо-сірий": "abu-abu sedang",
+    "старий формат окремого прогону зі звичайним лаком ВД": "format lintasan terpisah lama dengan pernis berbasis air biasa",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "status: ditemukan dalam batas — nilai yang lebih kecil tidak berhasil dalam batas waktu singkat, tetapi ketidakmungkinannya belum terbukti",
+    "темно-сірий": "abu-abu tua",
+    "фольга і без фольги": "foil dan tanpa foil",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "ini TIDAK membuktikan bahwa toleransi tersebut tidak mencukupi (naikkan batas varian)",
+    "є порушення допуску — без поступок не застосовувати": "pelanggaran toleransi — jangan diterapkan tanpa konsesi",
+    "ємність аркуша": "kapasitas lembar",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "toleransi khusus komponen — kolom PartTolPlusPct / PartTolMinusPct pada buku kerja input",
+    "немає листа": "tidak ada lembar",
+    "Закуповувати додаткові кліше конгреву": "Izinkan pembelian klise emboss tambahan",
+    "Макс. позицій на аркуші (конгрев)": "Posisi maks. pada lembar (emboss)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Berapa klise emboss yang harus dibeli: lihat kolom “Klise emboss yang harus dibeli” pada lembar “Ringkasan komponen”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "“Posisi klise emboss”: posisi komponen pada tata letak tidak melebihinya",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "“Klise emboss yang harus dibeli” = posisi maksimum pada satu tata letak − klise emboss input; tanpa pembelian — 0",
+    "закупівля кліше конгреву: так": "pembelian klise emboss: ya",
+    "закупівля кліше конгреву: ні": "pembelian klise emboss: tidak",
+    "немає колонок «Докупити кліше конгреву»": "tidak ada kolom “Klise emboss yang harus dibeli”",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "(untuk pengguna lain: letakkan di samping program — berkas ini diutamakan di atas settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nPengaturan tersimpan Anda akan ditimpa dengan nilai default.",
+    "Не вдалося запустити установник:": "Tidak dapat memulai penginstal:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Tidak dapat memeriksa folder pembaruan jaringan:\n\n:",
+    "Не вдалося підготувати оновлення:": "Tidak dapat menyiapkan pembaruan:\n\n:",
+    "Не вдалося підготувати установник:": "Tidak dapat menyiapkan penginstal:\n\n:",
+    "Не знайдено компонент установлення:": "Komponen instalasi tidak ditemukan:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nJangan kirim ke cetak — lihat lembar “Pemeriksaan mandiri”.",
+    "Результат": "Hasil",
+    "бежевий": "krem",
+    "блакитний": "biru muda",
+    "бордовий": "merah marun",
+    "бронзовий": "perunggu",
+    "бурштиновий": "kuning ambar",
+    "білий": "putih",
+    "білий — без фольги": "putih — tanpa foil",
+    "бірюзовий": "biru kehijauan",
+    "жовтий": "kuning",
+    "зелений": "hijau",
+    "коричневий": "cokelat",
+    "малиновий": "raspberi",
+    "перламутровий": "mutiara",
+    "помаранчевий": "oranye",
+    "рожевий": "merah muda",
+    "синій": "biru",
+    "сірий": "abu-abu",
+    "фіолетовий": "ungu",
+    "червоний": "merah",
+    "індивідуальний допуск": "toleransi khusus komponen"
+  },
+  "timing_stages": {
+    "selfcheck": "Pemeriksaan mandiri",
+    "calculation_variants": "Varian perhitungan",
+    "group_blocking": "Pemblokiran grup",
+    "alternative_layouts": "Tata letak alternatif",
+    "blockers": "Hambatan",
+    "input_and_norms": "Input dan norma",
+    "heuristic": "Heuristik",
+    "exact_model": "Model eksak per grup",
+    "type_removal_advisor": "Penasihat pengurangan jenis",
+    "type_cost": "Biaya jenis tata letak",
+    "excel_result": "Hasil Excel",
+    "pdf_export": "Skema PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Pemeriksaan mandiri",
+    "rule.variants": "Varian perhitungan",
+    "rule.group_blocking": "Pemblokiran grup",
+    "rule.alternative_layouts": "Tata letak alternatif",
+    "rule.stage_timing": "Waktu tiap tahap",
+    "rule.vd_lacquer": "Pernis berbasis air",
+    "rule.stock": "Komponen stok",
+    "rule.sheet_geometry": "Geometri lembar",
+    "rule.sides": "Sisi depan dan belakang",
+    "rule.colors": "Jumlah dan nama warna",
+    "rule.cmyk_pantone": "Campuran CMYK dan Pantone pada satu lembar",
+    "rule.uf_lacquer": "Pernis UV bercampur dengan komponen tanpa UV",
+    "rule.foil_none_mix": "Foil dan komponen tanpa foil pada satu lembar",
+    "rule.foil_material_mix": "Bahan foil berbeda pada satu lembar",
+    "rule.foil_cliche_mix": "Elemen foil dalam satu jalur",
+    "rule.emboss": "Emboss pada lembar",
+    "rule.deboss": "Deboss pada lembar",
+    "rule.partial_sheet": "Lembar sisa sebagian",
+    "rule.tolerance": "Toleransi jumlah cetak",
+    "rule.makeready": "Norma persiapan mesin",
+    "rule.foil_positions": "Posisi foil per komponen pada lembar",
+    "rule.foil_die_purchase": "Pembelian klise foil",
+    "rule.foil_flows": "Jalur foil (batas mesin)",
+    "rule.sheet_quantity": "Jumlah lembar (otomatis)",
+    "rule.max_sheet_types_per_part": "Jumlah maksimum jenis tata letak per komponen",
+    "rule.optimization_order": "Urutan optimasi dan solver",
+    "rule.solver_time_limits": "Batas waktu solver",
+    "rule.type_reserve_advisor": "Cadangan jenis dan penasihat",
+    "rule.type_cost": "Biaya tata letak",
+    "rule.layout_pool": "Kumpulan tata letak",
+    "rule.lower_bound_sheet_types": "Batas bawah jenis tata letak",
+    "rule.reproducibility_cache": "Reproduksibilitas dan cache",
+    "rule.layout_refinement": "Penyempurnaan dua atau tiga tata letak",
+    "rule.calculation_modes": "Mode perhitungan",
+    "rule.conflicting_switches": "Sakelar yang bertentangan",
+    "rule.blockers": "Apa yang menghambat perbaikan",
+    "rule.part_tolerance": "Toleransi khusus komponen",
+    "rule.input_values": "Jumlah cetak, pernis, dan nilai kosong",
+    "rule.app_settings_only": "Parameter yang hanya diatur di aplikasi",
+    "rule.emboss_positions": "Posisi komponen emboss pada lembar",
+    "rule.emboss_die_purchase": "Pembelian klise emboss"
+  },
+  "ui_text": {
+    "Самоперевірка": "Pemeriksaan mandiri",
+    "Деталь": "Komponen",
+    "№": "No.",
+    "Чистих аркушів": "Lembar bersih",
+    "Так": "Ya",
+    "Ні": "Tidak",
+    "Дозволено": "Diizinkan",
+    "Заборонено": "Dilarang",
+    "Тільки однорідний аркуш": "Hanya lembar homogen",
+    "Один елемент + без конгреву": "Satu elemen tanpa emboss",
+    "Будь-який мікс": "Campuran apa pun",
+    "Світла": "Ringan",
+    "Легкий": "Ringan",
+    "Середній": "Sedang",
+    "Важкий": "Berat",
+    "Ручний": "Manual",
+    "Аркуш": "Lembar",
+    "Мова": "Bahasa",
+    "Тема": "Tema",
+    "Масштаб інтерфейсу": "Skala antarmuka",
+    "Перевірити оновлення": "Periksa pembaruan",
+    "Перевірка оновлень": "Periksa pembaruan",
+    "Як у системі": "Sistem",
+    "Темна": "Gelap",
+    "Розрахунок": "Perhitungan",
+    "Параметри": "Parameter",
+    "Що змінено": "Yang baru",
+    "Калькулятор розкладки": "Kalkulator perencanaan cetak",
+    "версія": "Versi",
+    "Вхідний Excel": "Buku kerja input",
+    "Вхідний файл": "Buku kerja input",
+    "Файл норм приладки": "Berkas norma persiapan mesin",
+    "Папка результату": "Folder hasil",
+    "Вибрати": "Telusuri",
+    "Побудувати план друку": "Buat rencana cetak",
+    "Скасувати розрахунок": "Batalkan perhitungan",
+    "Зупинка…": "Menghentikan…",
+    "Підсумок останнього розрахунку": "Ringkasan perhitungan terakhir",
+    "Перевірити вхідний файл": "Periksa buku kerja input",
+    "Застосувати варіант…": "Terapkan alternatif…",
+    "Порівняти результати…": "Bandingkan hasil…",
+    "Шаблон вхідного файлу…": "Templat berkas input…",
+    "Опис умов обробки": "Aturan pemrosesan",
+    "Відкрити результат": "Buka hasil",
+    "Відкрити PDF схем": "Buka PDF skema",
+    "Відкрити output": "Buka folder hasil",
+    "Відкрити logs": "Buka log",
+    "Файл налаштувань": "Berkas pengaturan",
+    "Журнал": "Log",
+    "Фарби і лаки": "Tinta dan pernis",
+    "Фольга і тиснення": "Foil dan emboss",
+    "Тираж, допуск, приладка": "Jumlah cetak, toleransi, persiapan mesin",
+    "Розв’язувач і час": "Solver dan waktu",
+    "Режим розрахунку": "Mode perhitungan",
+    "Орієнтовно": "Perkiraan",
+    "Скасувати": "Batal",
+    "Зберігати мої налаштування": "Ingat pengaturan saya",
+    "Відновити налаштування за замовчуванням": "Pulihkan pengaturan default",
+    "Очистити кеш розв’язків": "Hapus cache solver",
+    "Закрити": "Tutup",
+    "Застосувати вибраний": "Terapkan yang dipilih",
+    "Сценарій": "Skenario",
+    "Типів": "Tata letak",
+    "Порушень": "Pelanggaran",
+    "Оцінка": "Skor",
+    "Рівень": "Tingkat",
+    "Рядок": "Baris",
+    "Повідомлення": "Pesan",
+    "Що зробити": "Tindakan",
+    "Потоків на аркуші (довга сторона)": "Jalur per lembar (sisi panjang)",
+    "Деталей у потоці (коротка сторона)": "Komponen per jalur (sisi pendek)",
+    "Мінімум чистих аркушів одного типу": "Minimum lembar bersih per jenis tata letak",
+    "Мікс CMYK і Pantone на одному аркуші": "Campur CMYK dan Pantone pada satu lembar",
+    "Мікс УФ-лаку з деталями без УФ": "Campur komponen dengan dan tanpa pernis UV",
+    "Debossing на аркуші": "Deboss pada satu lembar",
+    "Конгрев на аркуші": "Emboss pada satu lembar",
+    "Допуск угору, %": "Toleransi kelebihan, %",
+    "Допуск униз, %": "Toleransi kekurangan, %",
+    "Допуск діє не більше ніж для N деталей": "Terapkan toleransi pada paling banyak N komponen",
+    "Враховувати норми приладки": "Gunakan norma persiapan mesin",
+    "Закуповувати додаткові кліше тиснення фольгою": "Izinkan pembelian klise foil tambahan",
+    "Неповний залишковий аркуш (порожні позиції)": "Lembar sisa sebagian (posisi kosong)",
+    "Деталі на склад: без ліміту допуску вгору": "Komponen stok: tanpa batas toleransi kelebihan",
+    "Деталі на склад (перелік)": "Komponen stok (daftar)",
+    "Кеш розв’язків": "Cache solver",
+    "Разом із деталями без Debossing": "Dapat dicampur dengan komponen tanpa deboss",
+    "У стовпці лише один елемент": "Satu elemen foil per jalur",
+    "Один елемент і деталі без фольги": "Satu elemen foil dan komponen tanpa foil",
+    "Різні елементи фольги + елементи без фольги": "Elemen foil berbeda dan komponen tanpa foil",
+    "Скасовано користувачем.": "Dibatalkan oleh pengguna.",
+    "Розрахунок скасовано": "Perhitungan dibatalkan",
+    "Помилка": "Kesalahan",
+    "Калькулятор розкладки\nверсія 3.8.0": "Kalkulator perencanaan cetak\nVersi 3.8.0",
+    "Доступне оновлення": "Pembaruan tersedia",
+    "Автооновлення": "Pembaruan otomatis",
+    "У вас установлена актуальна версія.": "Anda menggunakan versi terbaru.",
+    "Автооновлення доступне у portable EXE-збірці.": "Pembaruan otomatis tersedia pada build EXE portabel.",
+    "Доступна нова версія програми.": "Versi baru tersedia.",
+    "Поточна версія:": "Versi saat ini:",
+    "Зміни:": "Perubahan:",
+    "Зменшити масштаб (Ctrl + −)": "Perkecil (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Perbesar (Ctrl + +)",
+    "Стандартні ліміти": "Batas default",
+    "Оновити перелік з вхідного файла": "Segarkan daftar dari buku kerja input",
+    "Що буде застосовано": "Perubahan yang akan diterapkan",
+    "Поточний результат": "Hasil saat ini",
+    "Основний результат": "Hasil utama",
+    "Варіанти: паралельних процесів (0 = авто)": "Varian: proses paralel (0 = otomatis)",
+    "Варіанти: пар перемикачів, не більше": "Varian: jumlah maksimum pasangan sakelar",
+    "Альтернативних розкладок (на групу)": "Tata letak alternatif per grup",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatif: maksimum tambahan lembar, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Varian perhitungan: batas waktu per grup, detik",
+    "«Що заважає»: ліміт на одну перевірку, с": "“Apa yang menghalangi?”: batas waktu per pemeriksaan, detik",
+    "Пул розкладок і головна модель вибору": "Kumpulan tata letak dan model pemilihan utama",
+    "Аналіз «Що заважає»": "Analisis “Apa yang menghalangi?”",
+    "Ядер процесора: ": "Inti CPU: ",
+    "Різні кольори в одному потоці — заборонено.": "Warna foil yang berbeda dalam satu jalur tidak diizinkan.",
+    "Від 1 до 7": "Dari 1 sampai 7",
+    "Введіть числа секунд": "Masukkan nilai waktu dalam detik",
+    "Наприклад": "Misalnya",
+    "0 = без обмеження": "0 = tanpa batas",
+    "«Варіанти розрахунку»:": "“Varian perhitungan”:",
+    "Варіанти: пошук мінімального N / допуску": "Varian: pencarian N / toleransi minimum",
+    "с": "dtk",
+    "наприклад 15 або 0,5": "misalnya 15 atau 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Tidak tersedia: “Tata letak alternatif” diatur ke 0",
+    "Тьмяне": "Tidak tersedia",
+    "Потік = стовпець": "Jalur adalah kolom",
+    "Виберіть рядок.": "Pilih satu baris.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Pilih tepat dua berkas (Ctrl+klik).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Periksa data input. Lihat log dan laporan untuk detailnya.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF belum dibuat. Jalankan perhitungan terlebih dahulu.",
+    "Не вдалося записати user_settings.json": "Tidak dapat menyimpan user_settings.json",
+    "Файл не знайдено: ": "Berkas tidak ditemukan: ",
+    "Вибір файла": "Pilih berkas",
+    "Файл результату": "Buku kerja hasil",
+    "Виберіть ДВА файли результату": "Pilih DUA buku kerja hasil",
+    "Шаблон вхідного файлу": "Templat berkas input",
+    "PDF схем": "PDF skema",
+    "Обробку зупинено": "Pemrosesan dihentikan",
+    "Мої налаштування": "Pengaturan saya",
+    "Зберегти settings.json": "Simpan settings.json",
+    "Перевірка вхідного файла": "Pemeriksaan buku kerja input",
+    "Калькулятор прочитав": "Kalkulator membaca",
+    "Відновлено налаштування за замовчуванням.": "Pengaturan default dipulihkan.",
+    "Зупинка розрахунку…": "Menghentikan perhitungan…",
+    "Результат: ": "Hasil: ",
+    "Метод: ": "Metode: ",
+    "Порівняння: ": "Perbandingan: ",
+    "Виберіть папку результату.": "Pilih folder hasil.",
+    "Застосуйте параметри варіанта": "Terapkan pengaturan alternatif",
+    "Файл: ": "Berkas: ",
+    "Порівняти результати": "Bandingkan hasil",
+    "Правила останнього запуску": "Aturan untuk proses terakhir",
+    "Розрахунок триває": "Perhitungan sedang berjalan",
+    "Створено два файли:\n": "Dua berkas telah dibuat:\n",
+    "\nПапка: ": "\nFolder: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row harus berupa bilangan bulat yang lebih besar dari atau sama dengan 1",
+    "Не заповнено: ": "Nilai wajib belum diisi: ",
+    "Введіть число": "Masukkan angka",
+    "неможливе за поточних параметрів — ": "tidak dimungkinkan dengan pengaturan saat ini — ",
+    "вибрано: ": "dipilih: ",
+    " (не діє: «Деталі на склад» = Ні)": " (tidak aktif: “Komponen stok” = Tidak)",
+    "до ~": "hingga sekitar",
+    " на кожну групу деталей + доуточнення ": " per grup komponen + penyempurnaan ",
+    "; варіанти — до ~": "; varian — hingga sekitar",
+    " на групу у сценарії": " per grup di setiap skenario",
+    "Типів аркушів: ": "Jenis tata letak: ",
+    " (нижня межа ": " (batas bawah ",
+    "; мінімум доведено: ": "; minimum terbukti: ",
+    ") · чистих аркушів: ": ") · lembar bersih: ",
+    " · порушень: ": " · pelanggaran: ",
+    " типів, ": " tata letak, ",
+    "Час: ": "Waktu: ",
+    " — ": " — ",
+    " с (": " dtk (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · panggilan CP-SAT: ",
+    ", ліміт вичерпано: ": ", batas waktu tercapai: ",
+    "Відтворюваний результат (детермінований режим)": "Hasil yang dapat direproduksi (mode deterministik)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Jangan kirim ke cetak — lihat lembar “Pemeriksaan mandiri”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Unduh dan instal pembaruan sekarang? Aplikasi akan dimulai ulang; pengaturan, templat, data input/output, dan log akan tetap tersimpan.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Tunggu hingga perhitungan selesai sebelum menginstal pembaruan.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Instalasi hanya tersedia pada build EXE portabel untuk Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "EXE aplikasi yang harus dimulai ulang tidak dapat ditentukan.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Anda perlu mengekstrak ulang seluruh paket aplikasi.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Setel ulang ke 100% (Ctrl + 0). Gunakan Ctrl + roda mouse untuk memperbesar atau memperkecil.\nSkala dan tema disimpan saat “Ingat pengaturan saya” diaktifkan.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Menghentikan perhitungan pada tahap mana pun. Berkas yang baru sebagian ditulis pada proses ini akan dihapus.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Jumlah tata letak, pelanggaran, dan alternatif terbaik akan muncul di sini setelah perhitungan.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Pemeriksaan cepat tanpa menjalankan perhitungan: nama ganda, jumlah kosong, pernis atau foil yang mencurigakan, dan terlalu banyak warna.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Pilih satu baris dari lembar “Varian perhitungan” untuk menyalin pengaturannya ke tab Parameter.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Pilih dua berkas PrintPlan_*.xlsx untuk membandingkan jenis tata letak, jumlah, dan penempatan komponen.",
+    "Різні елементи фольги, крім деталей без фольги": "Elemen foil berbeda; tanpa komponen tanpa foil",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Jumlah tinta maksimum per lembar (tidak termasuk pernis berbasis air; maks. 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Campur komponen cetak bolak-balik dengan komponen satu sisi",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Campur komponen dengan dan tanpa pernis berbasis air lintasan ke-2",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Pernis berbasis air lintasan ke-2. Dilarang (default): setiap komponen pada lembar harus memakai pernis lintasan ke-2 yang sama atau tidak memakainya sama sekali. Diizinkan: hanya sebagian komponen yang boleh memerlukan lintasan ke-2, tetapi dua pernis lintasan ke-2 yang berbeda tetap tidak kompatibel.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "Pada Colors, kedua kolom pernis berbasis air, dan Lacquer_UF, teks setelah “+” menjelaskan sisi belakang. Diizinkan secara default: komponen yang dicetak di sisi belakang boleh berbagi lembar dengan komponen satu sisi.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Campur komponen berfoil dan non-foil pada satu lembar",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Bahan foil berbeda (perak + emas) pada satu lembar",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Elemen foil (klise) dalam satu jalur (kolom)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Jumlah maksimum jenis tata letak per komponen (0 = tanpa batas)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Worker CP-SAT (tetap pada mode deterministik)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Perhitungan utama: batas waktu per grup komponen, detik",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Penasihat “Hapus satu jenis tata letak”: batas waktu per opsi, detik",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Varian: penyempurnaan jumlah lembar setelah meminimalkan jenis tata letak, detik",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "“Biaya jenis tata letak”: batas waktu per jumlah tata letak, detik",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Penyempurnaan 2–3 jenis tata letak: batas waktu per grup, detik (0 = mati)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "PC spesifikasi rendah (hingga 4 inti, RAM 8 GB): batas waktu lebih pendek dan 4 worker. Varian tetap berjalan paralel. Kumpulan tata letak dan penyempurnaan diaktifkan, sehingga jumlah jenis tata letak biasanya sama dengan mode Sedang; jumlah lembar bisa sedikit lebih banyak.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "PC kantor biasa (4–8 inti): pengaturan seimbang. Default.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "PC performa tinggi (8+ inti, RAM 16+ GB): batas waktu lebih panjang, 16 worker, penyempurnaan lebih banyak, 3 alternatif, dan lebih banyak pasangan sakelar untuk hasil lebih baik dan opsi lebih banyak; perhitungan memakan waktu beberapa kali lebih lama.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Atur semua batas dan jumlah secara manual (kolom di bawah menjadi dapat diedit).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Preset Ringan / Sedang / Berat mengatur batas waktu, worker CP-SAT, alternatif, dan pasangan sakelar (kolom di bawah hanya-baca). Pada mode Manual, ubah kolom di bawah.\nMode ini tidak bergantung pada jumlah inti CPU, sehingga mode yang sama memberi hasil yang sama di PC mana pun; PC yang lebih lambat memerlukan waktu lebih lama. Rekomendasi berdasarkan jumlah inti ditampilkan di sebelah kanan.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Batas waktu untuk solver eksak. Batas yang lebih tinggi dapat memperbaiki hasil (lebih sedikit lembar yang harus dikeluarkan),\ntetapi memakan waktu lebih lama. Jumlah jenis tata letak biasanya terbukti dalam hitungan detik.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Komponen stok (centang komponen dari buku kerja input):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Pilih komponen stok yang boleh dicetak melebihi jumlah pesanan tanpa batas toleransi kelebihan (kelebihan masuk ke stok). Berlaku saat “Komponen stok” diatur ke Ya.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Mencari N minimum serta toleransi kelebihan/kekurangan minimum yang menghilangkan pelanggaran atau satu jenis tata letak.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "Pada buku kerja input, “+” di Colors / pernis berbasis air lintasan ke-1 / pernis berbasis air lintasan ke-2 / Lacquer_UF memisahkan sisi depan (sebelum “+”) dan belakang (setelah “+”).\nBatas tinta, CMYK/Pantone, setiap lintasan pernis berbasis air, dan pernis UV diperiksa terpisah untuk setiap sisi.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Ya (default): input dan pengaturan yang sama menghasilkan hasil yang sama di PC mana pun, dengan jumlah worker CP-SAT tetap dan batas waktu deterministik. Tidak: lebih cepat pada PC multi-inti, tetapi hasil dapat sedikit berbeda antarproses.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Default: Tidak (v3.6.3). Hasil hanya bergantung pada buku kerja input dan pengaturan. Ya: tata letak terbaik disimpan di folder cache di samping aplikasi dan dipakai sebagai titik awal untuk perhitungan berikutnya pada pesanan yang sama (bahkan setelah pengaturan berubah, jika tata letak masih valid).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Ya: semua tata letak yang ditemukan oleh heuristik, model eksak, cache, proses satu komponen, dan pasangan dikumpulkan; model terpisah memilih kombinasi jenis tata letak dan jumlah terbaik.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Ya: tambahkan lembar “Penghambat” yang menunjukkan komponen atau aturan mana yang mencegah penghapusan satu jenis tata letak.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Dari 1 sampai 7. Satu lembar tidak boleh memuat lebih dari 7 tinta (pernis berbasis air memiliki bagian tersendiri).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Selalu masukkan persentase: 15 atau 15% berarti 15%; 0,5 berarti 0,5%. Hingga 999.999.999% (praktis tanpa batas).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Selalu masukkan persentase. 0 melarang kekurangan cetak; 100 atau lebih mengizinkan pencetakan hingga serendah 1 eksemplar (komponen tidak boleh berjumlah nol).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Toleransi berlaku untuk paling banyak N komponen (program yang memilih); semua komponen lain dicetak sesuai jumlah pesanan persis.\nLihat lembar “Cadangan jenis”, “Pemblokiran grup”, dan “Biaya jenis” untuk saran.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Menyusun komponen pada lembar. Buku kerja input tidak diubah; hasil disimpan ke berkas terpisah.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Ya: komponen stok yang dipilih boleh dicetak melebihi jumlah pesanan tanpa batas toleransi kelebihan; kelebihan masuk ke stok dan tidak dihitung dalam N.\nTidak (default): toleransi normal berlaku untuk semua komponen lain.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Tidak (default): kolom “Posisi klise foil” membatasi jumlah posisi yang boleh ditempati sebuah komponen pada lembar sesuai jumlah klise.\nYa menonaktifkan batas ini dan mengizinkan pembelian klise tambahan; jumlah yang harus dibeli muncul di kolom “Klise foil yang harus dibeli” pada lembar “Ringkasan komponen”.\nKolom ini hanya berlaku untuk komponen berfoil (kolom “Warna foil” atau kolom Foil lama).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Sebuah alternatif boleh memakai lembar hingga persentase ini lebih banyak (termasuk persiapan mesin) daripada hasil utama.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "Pada buku kerja input, “+” di Colors, kolom pernis berbasis air lintasan ke-1 dan ke-2, serta Lacquer_UF memisahkan sisi depan (sebelum “+”) dari sisi belakang (setelah “+”).\nSetiap lintasan pernis berbasis air, batas tinta, CMYK/Pantone, dan pernis UV diperiksa terpisah untuk setiap sisi.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Aktif: pengaturan, batas waktu, skala, dan tema Anda disimpan di user_settings.json dan diutamakan di atas default (settings.json) pada pemakaian berikutnya.\nNonaktif: aplikasi dimulai dengan pengaturan default setiap kali.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Memulihkan semua kolom ke nilai defaultnya (settings.json). Memerlukan konfirmasi.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Menghapus tata letak tersimpan dari folder cache. Perhitungan berikutnya dimulai dari awal.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Membuat templat buku kerja input berisi contoh nilai yang valid di setiap kolom, ditambah panduan ketentuan (.md), di folder yang dipilih. Berkas ini dapat diberikan kepada AI untuk mengonversi spreadsheet manajer ke format kalkulator.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Membuka folder aplikasi dan memilih berkas pengaturan (user_settings.json atau settings.json) agar dapat dibagikan kepada pengguna lain untuk membandingkan hasil.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Kolom “Warna foil” (atau kolom Foil lama). Tingkat LEMBAR: Diizinkan membolehkan komponen berfoil dan non-foil berbagi lembar; Dilarang mengharuskan lembar hanya berisi komponen berfoil atau hanya komponen non-foil.\nApakah komponen non-foil boleh berbagi jalur diatur oleh “Elemen foil dalam satu jalur”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Bahan foil diambil dari kolom “Warna foil” dan dinormalisasi memakai kamus bahan (misalnya Perak). Satu jalur selalu memakai satu bahan.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Jalur adalah kolom di sepanjang sisi lembar yang lebih panjang. Warna foil yang berbeda tidak pernah dapat berbagi satu jalur.\n“Satu elemen foil per jalur” hanya mengizinkan elemen yang sama.\n“Satu elemen foil dan komponen tanpa foil” mengizinkan satu elemen dan komponen non-foil.\n“Elemen foil berbeda tanpa komponen biasa” mengizinkan elemen berbeda tetapi tanpa komponen non-foil.\n“Elemen foil berbeda dengan komponen biasa” (default) mengizinkan semuanya bersama-sama.\nJika klise tidak cukup untuk memenuhi satu jalur (mode pertama dan ketiga), beli klise tambahan atau izinkan lembar sebagian.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Mengizinkan komponen yang hanya memakai tinta CMYK berbagi lembar dengan komponen Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Kolom Lacquer_UF. Dua pernis UV yang berbeda tidak pernah dapat dipakai pada lembar yang sama.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Kolom Embossing. Homogen: semua komponen memakai klise yang sama atau tidak ada yang memakai. Satu elemen tanpa emboss: satu klise boleh digabung dengan komponen tanpa emboss. Campuran apa pun (default): klise berbeda dan komponen tanpa emboss boleh berbagi lembar.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Kolom Debossing. Homogen (default): semua komponen memakai nilai Debossing yang sama atau tidak ada yang memakai. Mode campuran mengizinkan satu nilai Debossing bersama komponen tanpa Debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Norma persiapan mesin dari buku kerja norma: persentase dari jumlah tata letak, berdasarkan kelipatan jumlah dan banyaknya warna.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Toleransi kelebihan/kekurangan berlaku untuk paling banyak sejumlah komponen ini dalam pesanan. Semua komponen lain dicetak persis sesuai jumlah pesanan. Aplikasi memilih komponen mana yang mendapat toleransi.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Jumlah maksimum jenis tata letak yang berbeda (T1, T2, …) tempat komponen yang sama boleh muncul. 1 berarti setiap komponen muncul pada satu jenis tata letak; 0 berarti tanpa batas; default adalah 2. Batasan ini berlaku untuk heuristik, model eksak, varian, dan pemeriksaan mandiri (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Hanya untuk lembar SISA: gunakan bila sebuah komponen tidak dapat memenuhi lembar sendirian (misalnya karena hanya memiliki dua klise foil) dan lembar penuh akan memerlukan jenis tata letak tambahan atau melanggar toleransi.\nYa mengizinkan satu jenis tata letak sebagian per grup komponen yang kompatibel; posisi kosong diminimalkan (ditampilkan sebagai “○ posisi kosong” pada skema).\nTidak (default): komponen yang kompatibel mengisi posisi yang tersisa sesuai aturan toleransi (N komponen bertoleransi dan “Komponen stok”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "“Lembar sisa sebagian” hanya berlaku untuk komponen sisa yang tidak dapat memenuhi lembar sendirian (lihat tooltip kolom).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "“Jumlah maksimum jenis tata letak per komponen” membatasi berapa banyak jenis tata letak berbeda yang boleh memuat komponen yang sama (0 berarti tanpa batas).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Hentikan perhitungan? Hasil proses ini tidak akan disimpan.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Hasil ini tidak memiliki varian (perhitungan dijalankan tanpa varian).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Pilih lokasi untuk menyimpan templat input dan panduan ketentuan",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "“Komponen stok” diatur ke Ya, tetapi tidak ada komponen yang dipilih (lihat tab “Jumlah cetak, toleransi, persiapan mesin”).",
+    "Мої налаштування збережено (user_settings.json).": "Pengaturan saya telah disimpan (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "Ingat pengaturan saya dimatikan; default akan dipakai pada pemakaian berikutnya.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Pulihkan semua parameter, batas waktu, dan struktur data ke nilai defaultnya?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Pilih buku kerja Excel yang ada (bukan berkas sementara ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Pengaturan telah diterapkan pada tab Parameter.\nJalankan “Buat rencana cetak” untuk menghasilkan hasil lengkap dengan pengaturan ini.",
+    "Правила для вибраного файла і поточних параметрів": "Aturan untuk buku kerja yang dipilih dan pengaturan saat ini",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Perhitungan masih berjalan. Batalkan dan keluar dari aplikasi?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Pengaturan saat ini berbeda dari default (settings.json).\n\nSimpan ke user_settings.json dan tampilkan berkas tersebut? “Ingat pengaturan saya” akan diaktifkan.\nTidak — tampilkan settings.json default (TIDAK sesuai dengan pengaturan saat ini).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nBerikan kedua berkas ke AI: templat menunjukkan formatnya, dan panduan menjelaskan aturannya.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json tidak ditemukan; pengaturan default diterapkan. Simpan dengan tombol “Simpan settings.json”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: header kolom kosong untuk ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: dua kolom memiliki header yang sama",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: nama lembar komponen (sheets → parts) tidak boleh kosong",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "satuan waktu deterministik (≈ detik pada PC 8 inti; lebih lama pada PC yang lebih lambat)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Alternatif terbaik tanpa pelanggaran (lihat lembar “Varian perhitungan”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Untuk menerapkan pengaturan sebuah alternatif, gunakan “Terapkan alternatif…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Tidak ditemukan alternatif tanpa pelanggaran yang lebih baik daripada hasil utama.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " panggilan solver dihentikan pada batas waktu nyata, bukan batas deterministik; bagian hasil ini dapat berbeda pada PC lain (lihat lembar “Waktu tiap tahap”). Untuk CP-SAT, atur settings.json → solver → det_wall_cap_sec = 0; untuk cadangan PuLP/HiGHS/CBC (tanpa CP-SAT), naikkan batas waktu penasihat.",
+    "так": "ya",
+    "ні": "tidak",
+    "наприклад 3": "misalnya 3",
+    "Застосувати варіант": "Terapkan varian",
+    "введіть числа секунд": "masukkan detik sebagai angka",
+    "Помилка автооновлення": "Kesalahan pembaruan otomatis",
+    "очікувався JSON-об’єкт": "diharapkan objek JSON",
+    "Не вдалося запустити установник:\n\n": "Tidak dapat memulai penginstal:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Tidak dapat menyiapkan pembaruan:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Tidak dapat menyiapkan penginstal:\n\n",
+    "Не знайдено компонент установлення:\n": "Komponen instalasi tidak ditemukan:\n",
+    "Результат не пройшов самоперевірку: ": "Hasil gagal dalam pemeriksaan mandiri: ",
+    "Не вдалося прибрати тимчасовий updater": "Tidak dapat menghapus pembaru sementara",
+    "Не вдалося записати журнал автооновлення": "Tidak dapat menulis log pembaruan",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Tidak dapat memeriksa folder pembaruan jaringan:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nJangan kirim ke cetak — lihat lembar “Pemeriksaan mandiri”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nPengaturan tersimpan Anda akan ditimpa dengan nilai default.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Pasangan sakelar yang paling memengaruhi hasil; 0 = tidak dihitung.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = otomatis: hingga 4 proses, satu per 2 inti CPU; 1 = berurutan.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Worker CP-SAT. Pada mode deterministik, angka ini (bukan jumlah inti PC) yang menentukan hasil.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (untuk pengguna lain: letakkan di samping program — berkas ini diutamakan di atas settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Berapa banyak tata letak lain dengan jumlah jenis tata letak yang sama yang ditampilkan (lembar “Tata letak alternatif”); 0 = tidak dicari.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Untuk perbandingan dengan PC lain: “Cache solver” = Ya — awal perhitungan bergantung pada proses sebelumnya di PC ini. Untuk hasil identik di kedua PC, atur “Cache solver” = Tidak (tab “Solver dan waktu”) lalu hitung ulang.",
+    "Закуповувати додаткові кліше конгреву": "Izinkan pembelian klise emboss tambahan",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Tidak (bawaan): kolom “Posisi klise emboss” membatasi jumlah posisi komponen pada lembar sesuai jumlah klise emboss.\nYa menghapus batas ini dan mengizinkan pembelian klise; jumlah yang dibeli tampil di kolom “Klise emboss yang harus dibeli” pada lembar “Ringkasan komponen”.\nKolom ini hanya berlaku untuk komponen dengan emboss (Embossing).",
+    "Результат не пройшов самоперевірку:": "Hasil gagal dalam pemeriksaan mandiri:",
+    "Результат не пройшов самоперевірку": "Hasil gagal dalam pemeriksaan mandiri",
+    "Наприклад 15 або 0,5": "misalnya 15 atau 0,5",
+    " чистих аркушів": " lembar bersih",
+    "Увага: ": "peringatan: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Pemeriksaan mandiri",
+    "Деталей": "Komponen",
+    "Деталь": "Komponen",
+    "Лак ВД 1-ий прогін": "Pernis berbasis air, lintasan ke-1",
+    "Лак ВД 2-ий прогін": "Pernis berbasis air, lintasan ke-2",
+    "№": "No.",
+    "Замовлено, шт": "Dipesan, pcs",
+    "Надруковано, шт": "Dicetak, pcs",
+    "Статус": "Status",
+    "Деталі на аркуші (№ назва:позицій)": "Komponen pada lembar (no. nama:posisi)",
+    "Чистих аркушів": "Lembar bersih",
+    "Так": "Ya",
+    "Ні": "Tidak",
+    "Дозволено": "Diizinkan",
+    "Заборонено": "Dilarang",
+    "Ф:": "Foil:",
+    "К:": "Emb.:",
+    "Деб:": "Deb.:",
+    "ВД 1:": "PA 1:",
+    "ВД 2:": "PA 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Tata letak",
+    "Тип": "Tata letak",
+    "УФ-лак": "Pernis UV",
+    "порожня позиція": "posisi kosong",
+    "без фольги": "tanpa foil",
+    "без фарб": "tanpa tinta",
+    "чистих аркушів": "lembar bersih",
+    "порожніх позицій": "posisi kosong",
+    "фарб": "tinta",
+    "Сценарій": "Skenario",
+    "Типів аркушів": "Tata letak",
+    "Оцінка": "Skor",
+    "Рівень": "Tingkat",
+    "Рядок": "Baris",
+    "Повідомлення": "Pesan",
+    "Деталі на склад (перелік)": "Komponen stok (daftar)",
+    "Кеш розв’язків": "Cache solver",
+    "Є порушення": "Ada pelanggaran",
+    "ПОМИЛКА": "KESALAHAN",
+    "Помилка": "Kesalahan",
+    "немає": "tidak ada",
+    "Проблем не виявлено": "Tidak ada masalah",
+    "Не знайдено": "Tidak ditemukan",
+    "НЕПОВНИЙ": "BELUM LENGKAP",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Tata letak lembar: posisi komponen tetap selama seluruh proses cetak. # = nomor komponen (lihat legenda di sebelah kanan).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Foil: — hot stamping foil (isian — warna foil, kunci ada di header setiap lembar dan di legenda; putih — tanpa foil, ungu — warna tidak dikenali). Emb.: — emboss (klise). PA 1: / PA 2: — pernis berbasis air untuk lintasan ke-1 / ke-2 sisi depan. UV: — pernis UV sisi depan. Bingkai biru: tebal penuh — UV sisi depan, putus-putus — hanya UV sisi belakang, ganda — UV pada kedua sisi. CMYK: — warna proses komponen (huruf yang tidak ada berarti warna itu tidak ada). P: — Pantone. BELAKANG: — warna sisi belakang; BELAKANG PA 1: / BELAKANG PA 2: / BELAKANG UV: — pernis sisi belakang. Pernis pada kedua sisi juga ditampilkan di header lembar.",
+    "Версія програми": "Versi aplikasi",
+    "Кількість типів аркушів": "Jumlah jenis tata letak",
+    "Метод розрахунку": "Metode perhitungan",
+    "Розв’язувачі (доступні)": "Solver yang tersedia",
+    "Розв’язувачі (недоступні)": "Solver yang tidak tersedia",
+    "Ядер процесора": "Inti CPU",
+    "Відтворюваний результат (детермінований режим)": "Hasil yang dapat direproduksi (mode deterministik)",
+    "Потоків CP-SAT": "Worker CP-SAT",
+    "Груп зі стартом із кешу": "Grup yang dimulai dari cache",
+    "Версії розв’язувачів": "Versi solver",
+    "Звірка з іншим ПК": "Perbandingan antar-PC",
+    "Розкладок у пулі (усі групи)": "Tata letak dalam kumpulan (semua grup)",
+    "Груп сумісних деталей": "Grup komponen yang kompatibel",
+    "Нижня межа кількості типів (гарантована)": "Batas bawah terjamin jenis tata letak",
+    "Розрив до нижньої межі, типів": "Selisih terhadap batas bawah, tata letak",
+    "Мінімум типів доведено глобально": "Jumlah tata letak minimum global terbukti",
+    "Типів у евристиці": "Jumlah tata letak heuristik",
+    "Кількість порушень": "Jumlah pelanggaran",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Komponen dengan jumlah cetak berbeda dari pesanan (dalam toleransi)",
+    "Дозволено таких деталей (N)": "Maksimum komponen yang boleh berbeda (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Maksimum tata letak untuk satu komponen (aktual)",
+    "Деталей з надлишком на склад": "Komponen dengan kelebihan dikirim ke stok",
+    "Надлишок на склад, шт": "Kelebihan ke stok, pcs",
+    "Неповних типів аркушів (порожні позиції)": "Tata letak sebagian (posisi kosong)",
+    "Порожніх позицій усього": "Total posisi kosong",
+    "Докупити кліше фольги усього, шт": "Total klise foil yang harus dibeli",
+    "Надтираж усього, шт": "Total kelebihan cetak, pcs",
+    "Недодрук усього, шт": "Total kekurangan cetak, pcs",
+    "Перепідбір тиражів після злиття": "Pembagian ulang jumlah setelah penggabungan",
+    "Оброблено деталей": "Komponen yang diproses",
+    "Контрольна сума вхідного файла (SHA-256)": "Checksum buku kerja input (SHA-256)",
+    "Час розрахунку, с": "Waktu perhitungan, detik",
+    "Орієнтація": "Orientasi",
+    "Code:позицій": "Kode:posisi",
+    "New Item number:позицій": "Nomor item baru:posisi",
+    "К-сть фарб": "Jumlah tinta",
+    "Лаки": "Pernis",
+    "Лак ВД 1-ий прогін: деталі": "Pernis berbasis air, lintasan ke-1: komponen",
+    "Лак ВД 2-ий прогін: деталі": "Pernis berbasis air, lintasan ke-2: komponen",
+    "УФ-лак: позицій": "Pernis UV: posisi",
+    "УФ-лак: типи": "Pernis UV: jenis",
+    "УФ-лак: деталі": "Pernis UV: komponen",
+    "Фольга: позицій": "Foil: posisi",
+    "Фольга: матеріали": "Foil: bahan",
+    "Фольга: типи": "Foil: jenis",
+    "Фольга: деталі": "Foil: komponen",
+    "Потоків з фольгою": "Jalur foil",
+    "Конгрев: позицій": "Emboss: posisi",
+    "Конгрев: типи": "Emboss: jenis",
+    "Конгрев: деталі": "Emboss: komponen",
+    "Зі зворотом: позицій": "Sisi belakang: posisi",
+    "Зворот: деталі": "Sisi belakang: komponen",
+    "Debossing: позицій": "Deboss: posisi",
+    "Debossing: деталі": "Deboss: komponen",
+    "Мінімум за допуском, шт": "Minimum dalam toleransi, pcs",
+    "Максимум за допуском, шт": "Maksimum dalam toleransi, pcs",
+    "Відхилення, шт": "Selisih, pcs",
+    "Відхилення, %": "Selisih, %",
+    "Допуск деталі, %": "Toleransi komponen, %",
+    "Типів аркушів з деталлю": "Tata letak yang memuat komponen",
+    "На типах аркушів": "Pada tata letak",
+    "Кліше фольги (вхід)": "Klise foil (input)",
+    "Макс. позицій на одному типі": "Posisi maksimum pada satu tata letak",
+    "Докупити кліше": "Klise yang harus dibeli",
+    "Група": "Grup",
+    "Тираж, шт": "Jumlah, pcs",
+    "Деталі (№)": "Komponen (#)",
+    "Типів (евристика)": "Tata letak (heuristik)",
+    "Типів (результат)": "Tata letak (hasil)",
+    "Нижня межа (гарантована)": "Batas bawah (terjamin)",
+    "Мінімум групи (точна модель)": "Minimum grup (model eksak)",
+    "Мінімум доведено": "Minimum terbukti",
+    "Резерв до нижньої межі, типів": "Cadangan di atas batas bawah, tata letak",
+    "Що визначає нижню межу": "Penjelasan batas bawah",
+    "Розкладок у пулі": "Tata letak dalam kumpulan",
+    "Стан розрахунку": "Status perhitungan",
+    "Що прибере тип (порадник)": "Apa yang dapat mengurangi satu tata letak (penasihat)",
+    "Фаза B CP-SAT: ціль": "CP-SAT Fase B: fungsi tujuan",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT Fase B: batas bawah",
+    "Фаза B CP-SAT: розрив": "CP-SAT Fase B: selisih",
+    "Група A": "Grup A",
+    "Група B": "Grup B",
+    "Деталі A": "Komponen A",
+    "Деталі B": "Komponen B",
+    "Пар деталей": "Pasangan komponen",
+    "Що блокує (пар: правило)": "Faktor penghambat (pasangan: aturan)",
+    "Перемикачі, що можуть зняти блокування": "Pengaturan yang dapat menghilangkan hambatan",
+    "Висновок": "Kesimpulan",
+    "Надтираж, шт": "Kelebihan cetak, pcs",
+    "Різниця від основного, аркушів": "Selisih dari hasil utama, lembar",
+    "Аркушів за кожен прибраний тип": "Lembar per tata letak yang dihapus",
+    "Розподіл типів по групах": "Tata letak per grup",
+    "Парето (серед знайдених)": "Pareto (di antara yang ditemukan)",
+    "Статус (v3.3.0)": "Status (v3.3.0)",
+    "Альтернатива": "Alternatif",
+    "Порівняно з основним": "Dibandingkan dengan hasil utama",
+    "Типів у групі": "Tata letak dalam grup",
+    "Деталь / правило": "Komponen / aturan",
+    "Без ліміту допуску вгору (на склад)": "Tanpa batas toleransi kelebihan (stok)",
+    "Без цієї деталі": "Tanpa komponen ini",
+    "Причина / що змінити": "Alasan / perubahan yang disarankan",
+    "Показник": "Metrik",
+    "Значення": "Nilai",
+    "Правило": "Aturan",
+    "Опис": "Deskripsi",
+    "Параметри запуску (внутрішні ключі)": "Parameter proses (kunci internal)",
+    "Етап": "Tahap",
+    "Старт, с": "Mulai, detik",
+    "Тривалість, с": "Durasi, detik",
+    "Час процесора, с": "Waktu CPU, detik",
+    "Процесор / тривалість": "CPU / durasi",
+    "Викликів CP-SAT": "Panggilan CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Panggilan PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Batas waktu tercapai",
+    "Оптимум доведено": "Optimum terbukti",
+    "CP-SAT: детермінований час": "CP-SAT: waktu deterministik",
+    "CP-SAT: реальний час, с": "CP-SAT: waktu nyata, detik",
+    "Секунд на одиницю детермінованого часу": "Detik per satuan waktu deterministik",
+    "Спрацював запобіжник реального часу": "Pengaman waktu nyata aktif",
+    "Кількість": "Jumlah",
+    "Примітка": "Catatan",
+    "Змінено": "Diubah",
+    "Різниця від основного": "Selisih dari hasil utama",
+    "Що змінилось": "Apa yang berubah",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Jenis tata letak ↔ lembar bersih (hijau = terbaik, Pareto)",
+    "Найкращі (Парето)": "Terbaik (Pareto)",
+    "Інші": "Lainnya",
+    "Типи аркушів ↔ чисті аркуші": "Jenis tata letak ↔ lembar bersih",
+    "Лист «Що заважає»": "Lembar “Penghambat”",
+    "На склад": "Stok",
+    "У допуску": "Dalam toleransi",
+    "Недодрук понад допуск": "Kekurangan melebihi toleransi",
+    "Надтираж понад допуск": "Kelebihan melebihi toleransi",
+    "Не розміщено (див. «Проблеми»)": "Tidak ditempatkan (lihat “Masalah”)",
+    "без обмеження": "tanpa batas",
+    "Немає норм приладки для ": "Tidak ada norma persiapan mesin untuk ",
+    " фарб — взято групу ": " tinta; menggunakan ",
+    " (індивідуальний)": " (individual)",
+    " · на склад: угору без обмеження": " · stok: kelebihan tanpa batas",
+    " · НЕПОВНИЙ: порожніх позицій ": " · SEBAGIAN: posisi kosong ",
+    ", потоки = стовпці ↓": ", pengumpanan sepanjang kolom ↓",
+    ", потоки = ряди →": ", pengumpanan sepanjang baris →",
+    "позиції незмінні протягом тиражу": "posisi tetap selama seluruh proses cetak",
+    "Правило:": "Aturan:",
+    "Закуповувати додаткові кліше конгреву": "Izinkan pembelian klise emboss tambahan",
+    "Кліше конгреву (вхід)": "Klise emboss (input)",
+    "Докупити кліше конгреву": "Klise emboss yang harus dibeli",
+    "Докупити кліше конгреву усього, шт": "Klise emboss yang harus dibeli, total",
+    "Немає": "tidak ada",
+    "потоки = стовпці ↓": "pengumpanan sepanjang kolom ↓",
+    "потоки = ряди →": "pengumpanan sepanjang baris →",
+    "зворот": "belakang",
+    "ВД 1-го прогону": "PA 1",
+    "ВД 2-го прогону": "PA 2",
+    "неповний": "SEBAGIAN",
+    "Зв:": "Belakang:",
+    "Зв ВД 1:": "BELAKANG PA 1:",
+    "Зв ВД 2:": "BELAKANG PA 2:",
+    "Зв УФ:": "BELAKANG UV:",
+    "Фарби": "Tinta",
+    "Порожніх позицій": "posisi kosong",
+    "Колонки вхідного файла": "Kolom input",
+    "Метод": "Metode",
+    " фарб": " tinta",
+    "зворот: ": "belakang: ",
+    "лице: ": "depan: ",
+    "Параметри:": "Parameter:"
+  },
+  "template": {
+    "parts_sheet": "Komponen",
+    "columns_sheet": "Panduan kolom",
+    "rows_sheet": "Panduan contoh",
+    "parsed_sheet": "Contoh yang terbaca",
+    "rules_sheet": "Ketentuan"
+  },
+  "columns": {
+    "PartName": "Komponen",
+    "SummaryPart": "Komponen",
+    "RequiredQty": "Jumlah yang diminta",
+    "Colors": "Warna sisi depan",
+    "Lacquer_VD": "Pernis berbasis air, lintasan ke-1",
+    "Lacquer_VD2": "Pernis berbasis air, lintasan ke-2",
+    "Lacquer_UF": "Pernis UV sisi depan",
+    "Foil": "Foil",
+    "Embossing": "Emboss",
+    "Debossing": "Deboss",
+    "FoilMax": "Posisi klise foil",
+    "Code": "Kode",
+    "NewItem": "Nomor item baru",
+    "FoilColor": "Warna foil",
+    "FoilElement": "Elemen stamping foil",
+    "PartTolPlusPct": "Toleransi kelebihan komponen, %",
+    "PartTolMinusPct": "Toleransi kekurangan komponen, %",
+    "SummaryNo": "No.",
+    "SummaryRequiredQty": "Dipesan, pcs",
+    "SummaryPrintedQty": "Dicetak, pcs",
+    "SummaryStatus": "Status",
+    "TypeParts": "Komponen pada lembar (no. nama:posisi)",
+    "TypeNetSheets": "Lembar bersih",
+    "EmbossMax": "Posisi klise emboss"
+  },
+  "glossary": {
+    "part": "Komponen",
+    "foil": "Foil",
+    "embossing": "Emboss",
+    "debossing": "Deboss",
+    "net_sheets": "Lembar bersih",
+    "sheet": "Lembar",
+    "sheet_type": "Jenis lembar",
+    "layout": "Tata letak",
+    "position": "Posisi",
+    "foil_material": "Bahan foil",
+    "foil_die": "Klise foil",
+    "foil_lane": "Jalur foil",
+    "aqueous_coating": "Pernis berbasis air",
+    "uv_coating": "Pernis UV",
+    "back_side": "Sisi belakang",
+    "makeready": "Persiapan mesin",
+    "stock_parts": "Komponen stok",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "No.",
+      "Komponen",
+      "Kode",
+      "Nomor item baru",
+      "Posisi",
+      "Foil (warna)",
+      "Emboss / Deboss",
+      "Pernis berbasis air, lintasan ke-1 (depan)",
+      "Pernis berbasis air, lintasan ke-2 (depan)",
+      "Pernis UV (depan)",
+      "CMYK",
+      "Pantone",
+      "Belakang: tinta; PA 1; PA 2; UV"
+    ],
+    "aqueous": "Pernis berbasis air",
+    "uv": "Pernis UV",
+    "title": "Skema lembar",
+    "empty": "posisi kosong",
+    "note": "Foil: hot stamping foil; Emb.: emboss; Deb.: deboss; PA 1 / PA 2: pernis berbasis air per lintasan; UV: pernis UV; BELAKANG: sisi belakang; PMS: warna Pantone. Posisi tidak berubah selama seluruh proses cetak.",
+    "unknown_colour": "warna tidak dikenali",
+    "no_foil": "tanpa foil",
+    "back": "Belakang",
+    "front": "Depan",
+    "no_inks": "tanpa tinta",
+    "flows_columns": "pengumpanan sepanjang kolom ↓",
+    "flows_rows": "pengumpanan sepanjang baris →",
+    "net_sheets": "lembar bersih",
+    "partial": "SEBAGIAN",
+    "empty_positions": "posisi kosong",
+    "colors": "tinta"
+  },
+  "template_text": {
+    "Деталь": "Komponen",
+    "ВД лак 1-ий прогін": "Pernis berbasis air, lintasan ke-1",
+    "ВД-лак 2-ий прогін": "Pernis berbasis air, lintasan ke-2",
+    "УФ лице": "Pernis UV sisi depan",
+    "Конгрев": "Emboss",
+    "№": "No.",
+    "Рівень": "Tingkat",
+    "Рядок": "Baris",
+    "Повідомлення": "Pesan",
+    "Допуск + %": "Toleransi kelebihan, %",
+    "Допуск − %": "Toleransi kekurangan, %",
+    "ПОМИЛКА": "KESALAHAN",
+    "немає": "tidak ada",
+    "Виберіть рядок.": "Pilih satu baris.",
+    "так": "ya",
+    "ні": "tidak",
+    "Внутрішній ключ": "Kunci internal",
+    "Заголовок у файлі": "Header buku kerja",
+    "Обов’язкова": "Wajib",
+    "Рядок Excel": "Baris Excel",
+    "Що показує рядок": "Yang diperagakan contoh ini",
+    "Повідомлення калькулятора": "Pesan kalkulator",
+    "Тираж прочитано": "Jumlah yang terbaca",
+    "Фарби лице": "Tinta sisi depan",
+    "Фарби зворот": "Tinta sisi belakang",
+    "Лак ВД лице": "Pernis berbasis air sisi depan",
+    "Лак ВД зворот": "Pernis berbasis air sisi belakang",
+    "ВД лак 1-ий прогін лице": "Pernis berbasis air lintasan ke-1, sisi depan",
+    "ВД лак 1-ий прогін зворот": "Pernis berbasis air lintasan ke-1, sisi belakang",
+    "ВД-лак 2-ий прогін лице": "Pernis berbasis air lintasan ke-2, sisi depan",
+    "ВД-лак 2-ий прогін зворот": "Pernis berbasis air lintasan ke-2, sisi belakang",
+    "УФ зворот": "Pernis UV sisi belakang",
+    "Колір фольги (у файлі)": "Warna foil (sesuai input)",
+    "Колір фольги (нормалізовано)": "Warna foil (dinormalisasi)",
+    "Елементи тиснення фольгою": "Elemen hot foil stamping",
+    "Фольга: елемент-кліше (колір + візерунок)": "Klise foil (warna + pola)",
+    "Макс. позицій (кліше)": "Posisi maksimum (klise)",
+    "Колонка": "Kolom",
+    "Що писати": "Yang harus dimasukkan",
+    "Що буде при порушенні": "Yang terjadi jika tidak valid",
+    "Колір": "Warna",
+    "Ключові слова (початок слова; UA / EN)": "Kata kunci (awal kata; UK / EN)",
+    "Запис у клітинці": "Isian sel",
+    "Як калькулятор прочитає": "Cara kalkulator membacanya",
+    "Як писати правильно": "Format yang benar",
+    "Шаблон вхідного файлу Print Plan Solver ": "Templat input Print Plan Solver ",
+    " — опис умов формування": " — panduan format dan pemrosesan",
+    "1. Завдання (для ШІ-конвертера)": "1. Tugas untuk konverter AI",
+    "2. Як сформовано цей шаблон": "2. Cara templat ini dibuat",
+    "3. Вимоги до файлу": "3. Persyaratan buku kerja",
+    "4. Правила значень": "4. Aturan pengisian data",
+    "4.1. Загальні": "4.1. Umum",
+    "4.2. По колонках": "4.2. Referensi kolom",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Pengaruh setiap kolom terhadap rencana",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Kamus warna foil (normalisasi untuk “",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Input yang ditolak (kesalahan)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Diterima dengan peringatan (perbaiki pada sumber bila memungkinkan)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Isian yang ambigu: diterima, tetapi tidak ditafsirkan sesuai maksud",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Pesan kalkulator yang ditampilkan untuk templat ini",
+    "10. Порядок роботи ШІ-конвертера": "10. Alur kerja konversi AI",
+    "Мінімальний рядок": "Baris minimum",
+    "Тираж цілим числом": "Jumlah sebagai bilangan bulat",
+    "Тираж текстом із пробілом тисяч": "Jumlah sebagai teks dengan pemisah ribuan",
+    "Тираж з нерозривним пробілом": "Jumlah dengan spasi tanpa putus",
+    "Тираж текстом без пробілів": "Jumlah sebagai teks tanpa pemisah",
+    "Тираж із нульовою дробовою частиною": "Jumlah dengan bagian desimal nol",
+    "Малий тираж": "Jumlah kecil",
+    "Дуже великий тираж": "Jumlah sangat besar",
+    "Тираж нуль": "Jumlah nol",
+    "CMYK скорочено": "Singkatan CMYK",
+    "CMYK розгорнуто": "CMYK lengkap",
+    "Одна фарба": "Satu tinta",
+    "CMYK і один Pantone": "CMYK ditambah satu Pantone",
+    "Pantone з повною назвою": "Nama lengkap Pantone",
+    "Сім фарб на лиці": "Tujuh tinta sisi depan",
+    "Лише Pantone без CMYK": "Hanya Pantone, tanpa CMYK",
+    "Довільний регістр і пробіли": "Huruf besar-kecil campur dan spasi berlebih",
+    "Те саме Pantone латиницею": "Pantone yang sama dengan C Latin",
+    "Фарби через кому": "Tinta dipisahkan koma",
+    "Pantone числом у клітинці": "Pantone dimasukkan sebagai angka",
+    "Без фарб, лише лак": "Tanpa tinta, hanya pernis",
+    "Зворот CMYK": "CMYK di sisi depan dan belakang",
+    "Зворот з Pantone": "Sisi belakang dengan Pantone",
+    "Зворот лише чорний": "Sisi belakang hanya hitam",
+    "Лише зворот": "Hanya sisi belakang",
+    "Зворот на сім фарб": "Tujuh tinta sisi belakang",
+    "Зайвий плюс": "Tanda plus berlebih",
+    "Лак ВД матовий": "Pernis berbasis air doff",
+    "Лак ВД глянцевий": "Pernis berbasis air mengilap",
+    "Лак без «ВД»": "Nama pernis tanpa kata “berbasis air”",
+    "ВД лак обидва прогони": "Pernis berbasis air pada kedua lintasan",
+    "Лак ВД на лиці і на звороті": "Pernis berbasis air di sisi depan dan belakang",
+    "Лак ВД лише на звороті": "Pernis berbasis air hanya di sisi belakang",
+    "ВД-лак 2-ий прогін лише на звороті": "Pernis berbasis air lintasan ke-2 hanya di sisi belakang",
+    "Те саме лак з іншим написанням": "Pernis yang sama dengan ejaan berbeda",
+    "УФ-лак Glossy": "Pernis UV: Mengilap",
+    "УФ-лак Matt": "Pernis UV: Doff",
+    "УФ-лак українською": "Pernis UV dimasukkan dalam bahasa Ukraina",
+    "УФ-лак лице і зворот": "Pernis UV di sisi depan dan belakang",
+    "УФ-лак лише на звороті": "Pernis UV hanya di sisi belakang",
+    "УФ-лак з довільною назвою": "Pernis UV dengan nama khusus",
+    "Лак ВД і УФ-лак разом": "Pernis berbasis air dan pernis UV bersamaan",
+    "Лише конгрев": "Hanya emboss",
+    "Лише Debossing": "Hanya deboss",
+    "Конгрев і Debossing разом": "Emboss dan deboss bersamaan",
+    "Конгрев з іншим написанням": "Emboss dengan ejaan berbeda",
+    "Ліміт кліше без фольги": "Batas klise foil tanpa foil",
+    "Code текстом із нулями": "Kode sebagai teks dengan angka nol di depan",
+    "Code буквено-цифровий": "Kode alfanumerik",
+    "Code числом без формату": "Kode sebagai angka tanpa format",
+    "Code і New Item порожні": "Kode dan Nomor item baru kosong",
+    "Допуск числами": "Toleransi sebagai angka",
+    "Допуск текстом із %": "Toleransi sebagai teks dengan tanda persen",
+    "Допуск з комою": "Toleransi dengan koma desimal",
+    "Допуск нуль": "Toleransi nol",
+    "Лише допуск угору": "Hanya toleransi kelebihan",
+    "Дуже великий допуск угору": "Toleransi kelebihan sangat besar",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Semua kolom: depan, belakang, pernis, foil perak",
+    "Золота фольга + Pantone + лак окремий прогін": "Foil emas, Pantone, dan lintasan pernis terpisah",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Foil hijau, tujuh tinta, pernis UV hanya di sisi belakang",
+    "Лише зворот із лаком і Debossing": "Hanya sisi belakang, dengan pernis dan deboss",
+    "Голограма і конгрев без Pantone": "Foil hologram dan emboss, tanpa Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Komponen stok: jumlah besar, tanpa toleransi",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Tidak ada alternatif yang tersedia untuk hasil ini (perhitungan dijalankan tanpa alternatif).",
+    "Конгрев з лімітом кліше": "Emboss dengan batas klise",
+    "Ліміт кліше конгреву без конгреву": "Batas klise emboss tanpa emboss",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Kolom “Posisi klise emboss”: berapa posisi komponen yang dapat ditempatkan pada satu lembar (jumlah klise emboss yang tersedia).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Angka di kolom “Posisi klise emboss” hanya berlaku untuk komponen dengan emboss; di sini Embossing kosong, jadi angka diabaikan (pesan informasi).",
+    "Макс. позицій (кліше конгреву)": "Posisi maks. (klise emboss)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Posisi klise emboss: berapa posisi komponen emboss yang mungkin pada satu jenis lembar."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Emboss",
+    "Колір фольги": "Warna foil",
+    "Зворот": "Belakang",
+    "немає": "tidak ada",
+    "Шаблон вхідного файлу": "Templat berkas input",
+    "так (може бути порожньою)": "ya (boleh kosong)",
+    "Як калькулятор прочитає": "Cara kalkulator membacanya",
+    "інформаційне повідомлення": "pesan informasi",
+    "опис умов": "panduan ketentuan",
+    "опис умов формування": "panduan format dan pemrosesan",
+    "Створено ": "Dibuat ",
+    "рядків-прикладів": "baris contoh",
+    "лист «": "lembar “",
+    "кожен рядок показує": "setiap baris memperagakan",
+    "допустимий варіант запису": "cara pengisian yang didukung",
+    "Це не реальне замовлення": "Ini bukan pesanan sungguhan",
+    "вигадані": "sintetis",
+    "Завдання": "Tugas",
+    "Перетворити таблиці менеджерів": "Konversi spreadsheet produksi",
+    "Калькулятор читає лише цей лист": "Kalkulator hanya membaca lembar ini",
+    "порожня клітинка означає": "sel kosong berarti",
+    "Одна деталь = один рядок": "Satu komponen per baris",
+    "унікальна в межах файла": "harus unik di dalam buku kerja",
+    "Тираж": "Jumlah",
+    "ціле число штук": "bilangan bulat satuan",
+    "зазначте це у звіті конвертації": "catat hal ini dalam laporan konversi",
+    "лишайте порожнім": "biarkan kosong",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Keluaran harus berupa .xlsx yang berisi NILAI",
+    "помилок бути не повинно": "tidak boleh ada kesalahan",
+    "Кожна колонка покрита": "Setiap kolom tercakup",
+    "рядків-прикладів ": "baris contoh: ",
+    "калькулятор пропускає": "kalkulator melewati",
+    "Кожен рядок позначено рівнем": "Setiap baris memiliki tingkat",
+    "писати саме так": "gunakan format ini",
+    "приймається": "diterima",
+    "калькулятор лише повідомляє": "kalkulator melaporkan",
+    "калькулятор видає повідомлення": "kalkulator menampilkan pesan",
+    "у розрахунок не потрапляє": "dikecualikan dari perhitungan",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Templat tidak berisi baris yang akan ditolak kalkulator",
+    "попереджень ": "peringatan: ",
+    "інформаційних ": "pesan informasi: ",
+    "Список повідомлень": "Lihat pesan",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "menunjukkan bagaimana kalkulator membaca setiap baris",
+    "Формул у шаблоні немає": "Templat tidak berisi rumus",
+    "Довідник кольорів фольги": "Kamus warna foil",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Templat tidak bergantung pada pengaturan perhitungan saat ini",
+    "стандартними параметрами": "pengaturan default",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Templat berisi contoh YANG BERAGAM, bukan pesanan sungguhan",
+    "це очікувано": "hal ini wajar",
+    "Вимоги до файлу": "Persyaratan buku kerja",
+    "тимчасові файли": "berkas sementara",
+    "рядок заголовків": "baris header",
+    "помилка": "kesalahan",
+    "Заголовки колонок унікальні": "Header kolom harus unik",
+    "Порядок колонок довільний": "Kolom boleh dalam urutan apa pun",
+    "Обов’язкові колонки": "Kolom wajib",
+    "Необов’язкові": "Opsional",
+    "Повністю порожні рядки пропускаються": "Baris yang sepenuhnya kosong dilewati",
+    "Калькулятор вхідний файл не змінює": "Kalkulator tidak mengubah buku kerja input",
+    "Правила значень": "Aturan pengisian data",
+    "Порожньо =": "Kosong berarti",
+    "Порожньо —": "Kosong berarti",
+    "зайві/нерозривні стискаються до одного": "spasi berlebih dan spasi tanpa putus digabung",
+    "Регістр і кириличні/латинські двійники": "Huruf besar/kecil dan huruf Sirilik/Latin yang mirip",
+    "не роблять назви": "tidak membuat nama",
+    "різними": "berbeda",
+    "Лице / зворот": "Depan / belakang",
+    "до першого «+» — лице": "sebelum “+” pertama adalah sisi depan",
+    "після нього — зворот": "semua setelahnya adalah sisi belakang",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Nilai toleransi SELALU berupa persentase",
+    "По колонках": "Menurut kolom",
+    "Порожня назва": "Nama kosong",
+    "попередження": "peringatan",
+    "Ліміт кліше": "Batas klise foil",
+    "НЕ приймає": "TIDAK menerima",
+    "Що приймається з попередженням": "Diterima dengan peringatan",
+    "Небезпечні записи": "Isian yang ambigu",
+    "калькулятор прочитає": "kalkulator akan membaca",
+    "Повідомлення калькулятора": "Pesan kalkulator",
+    "Порядок роботи": "Alur kerja",
+    "Зберегти .xlsx зі значеннями": "Simpan buku kerja .xlsx yang berisi nilai",
+    "Рядки: ": "Baris: ",
+    "Деталь:": "Komponen:",
+    "Фарби:": "Tinta:",
+    "Фольга:": "Foil:",
+    "Лаки:": "Pernis:"
+  },
+  "parameter_values": {
+    "yes": "Ya",
+    "no": "Tidak",
+    "allow": "Diizinkan",
+    "forbid": "Dilarang",
+    "emb_same": "Hanya lembar homogen",
+    "deb_same": "Hanya lembar homogen",
+    "emb_one": "Satu elemen tanpa emboss",
+    "emb_any": "Campuran apa pun",
+    "deb_mix": "Digabung dengan komponen tanpa deboss",
+    "fc_one": "Hanya satu elemen per jalur",
+    "fc_plain": "Satu elemen dan komponen tanpa foil",
+    "fc_mixed": "Elemen foil berbeda tanpa komponen biasa",
+    "fc_any": "Elemen foil berbeda dengan komponen biasa",
+    "calc_light": "Ringan",
+    "calc_medium": "Sedang",
+    "calc_heavy": "Berat",
+    "calc_manual": "Manual"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Ringan",
+    "Середній": "Sedang",
+    "Важкий": "Berat",
+    "Ручний": "Manual",
+    "Ядер процесора: ": "Inti CPU: ",
+    "до ~": "hingga sekitar",
+    "; варіанти — до ~": "; varian — hingga sekitar",
+    " на групу у сценарії": " per grup di setiap skenario",
+    "Типів аркушів: ": "Jenis tata letak: ",
+    " (нижня межа ": " (batas bawah ",
+    " типів, ": " tata letak, ",
+    "Час: ": "Waktu: ",
+    " с (": " dtk (",
+    " · CP-SAT викликів: ": " · panggilan CP-SAT: ",
+    ", ліміт вичерпано: ": ", batas waktu tercapai: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "PC spesifikasi rendah (hingga 4 inti, RAM 8 GB): batas waktu lebih pendek dan 4 worker. Varian tetap berjalan paralel. Kumpulan tata letak dan penyempurnaan diaktifkan, sehingga jumlah jenis tata letak biasanya sama dengan mode Sedang; jumlah lembar bisa sedikit lebih banyak.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "PC kantor biasa (4–8 inti): pengaturan seimbang. Default.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "PC performa tinggi (8+ inti, RAM 16+ GB): batas waktu lebih panjang, 16 worker, penyempurnaan lebih banyak, 3 alternatif, dan lebih banyak pasangan sakelar untuk hasil lebih baik dan opsi lebih banyak; perhitungan memakan waktu beberapa kali lebih lama.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Alternatif terbaik tanpa pelanggaran (lihat lembar “Varian perhitungan”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Untuk menerapkan pengaturan sebuah alternatif, gunakan “Terapkan alternatif…”.",
+    "так": "ya",
+    "ні": "tidak",
+    "Не вдалося підготувати оновлення:\n\n": "Tidak dapat menyiapkan pembaruan:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Tidak dapat menyiapkan penginstal:\n\n",
+    " — рекомендовано: «": " — disarankan: “",
+    "». ": "”. ",
+    "Задає режим «": "Ditetapkan oleh mode “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Untuk mengubahnya, pilih “Manual”.",
+    "стандартно ": "default ",
+    "наприклад ": "misalnya ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " dtk per grup komponen + penyempurnaan ",
+    "Від ": "Dari ",
+    " до ": " to ",
+    " секунд. Стандартно ": " detik. Default ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (tidak ada di buku kerja input)",
+    "«Деталі на склад» = Ні": "“Komponen stok” = Tidak",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Konstanta mesin (settings.json → machine): jumlah maksimum jalur foil (sisipan) = ",
+    "мінімум доведено: ": "minimum terbukti: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Tidak dapat memeriksa folder bersama pembaruan:\n\n",
+    "Не вдалося запустити установник:\n\n": "Tidak dapat menjalankan penginstal:\n\n",
+    "Не знайдено компонент установлення:\n": "Komponen penginstal tidak ditemukan:\n",
+    "чистих аркушів: ": "lembar bersih: ",
+    "порушень: ": "pelanggaran: ",
+    " чистих аркушів": " lembar bersih"
+  },
+  "schema_abbreviations": {
+    "foil": "Foil:",
+    "emboss": "Emb.:",
+    "deboss": "Deb.:",
+    "aqueous_1": "PA 1:",
+    "aqueous_2": "PA 2:",
+    "uv": "UV:",
+    "back": "BELAKANG:",
+    "back_aqueous_1": "BELAKANG PA 1:",
+    "back_aqueous_2": "BELAKANG PA 2:",
+    "back_uv": "BELAKANG UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Emas mawar",
+    "silver": "Perak",
+    "gold": "Emas",
+    "copper": "Tembaga",
+    "bronze": "Perunggu",
+    "white": "Putih",
+    "black": "Hitam",
+    "burgundy": "Merah marun",
+    "red": "Merah",
+    "raspberry": "Raspberi",
+    "pink": "Merah muda",
+    "orange": "Oranye",
+    "yellow": "Kuning",
+    "amber": "Kuning ambar",
+    "green": "Hijau",
+    "turquoise": "Biru kehijauan",
+    "light_blue": "Biru muda",
+    "blue": "Biru",
+    "violet": "Ungu",
+    "gray": "Abu-abu",
+    "brown": "Cokelat",
+    "beige": "Krem",
+    "pearl": "Mutiara",
+    "transparent": "Transparan",
+    "unknown": "Warna tidak dikenali"
+  },
+  "ui": {
+    "language": "Bahasa",
+    "theme": "Tema",
+    "scale": "Skala antarmuka"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "tanpa tinta",
+    "потоки = стовпці ↓": "pengumpanan sepanjang kolom ↓",
+    "потоки = ряди →": "pengumpanan sepanjang baris →",
+    "чистих аркушів": "lembar bersih",
+    "НЕПОВНИЙ": "SEBAGIAN",
+    "порожніх позицій": "posisi kosong",
+    "фарб": "tinta",
+    "немає": "tidak ada",
+    "Синя рамка": "Bingkai biru",
+    "суцільна": "penuh",
+    "пунктирна": "putus-putus",
+    "подвійна": "ganda",
+    "лише звороту": "hanya belakang",
+    "обох сторін": "kedua sisi",
+    "позиції незмінні протягом тиражу": "posisi tidak berubah selama seluruh proses cetak",
+    "Ф: ": "Foil: ",
+    "УФ: ": "UV: ",
+    "К: ": "Emb.: ",
+    "Деб: ": "Deb.: ",
+    "ВД 1: ": "PA 1: ",
+    "ВД 2: ": "PA 2: ",
+    "Зв: ": "Belakang: ",
+    "Зв ВД 1: ": "BELAKANG PA 1: ",
+    "Зв ВД 2: ": "BELAKANG PA 2: ",
+    "Зв УФ: ": "BELAKANG UV: ",
+    "зворот:": "belakang:",
+    "лак ВД 1-го прогону:": "pernis berbasis air, lintasan ke-1:",
+    "лак ВД 2-го прогону:": "pernis berbasis air, lintasan ke-2:",
+    "УФ-лак:": "Pernis UV:",
+    "лице:": "depan:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "posisi kosong",
+    "не допомагає (доведено)": "tidak membantu (terbukti)",
+    "прибирає 1 тип": "menghapus 1 tata letak",
+    "Пошук:": "Pencarian:",
+    "Вхідний файл не знайдено: ": "Buku kerja input tidak ditemukan: ",
+    "у допуску: ": "dalam toleransi: ",
+    "у допуску, але понад ": "dalam toleransi, tetapi di atas ",
+    "тип., чистих аркушів ": "tata letak, lembar bersih ",
+    "типів аркушів ": "jenis tata letak ",
+    "Фаза B": "Fase B",
+    "інформаційне повідомлення": "pesan informasi",
+    "\"Так\"": "\"Ya\"",
+    "\"Ні\"": "\"Tidak\"",
+    "\"Дозволено\"": "\"Diizinkan\"",
+    "\"Заборонено\"": "\"Dilarang\"",
+    "\"Тільки однорідний аркуш\"": "\"Hanya lembar homogen\"",
+    "\"Один елемент + без конгреву\"": "\"Satu elemen tanpa emboss\"",
+    "\"Будь-який мікс\"": "\"Campuran apa pun\"",
+    "\"Разом із деталями без Debossing\"": "\"Digabung dengan komponen tanpa Debossing\"",
+    "\"У стовпці лише один елемент\"": "\"Hanya satu elemen per jalur\"",
+    "\"Один елемент і деталі без фольги\"": "\"Satu elemen dan komponen tanpa foil\"",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "\"Elemen foil berbeda tanpa komponen biasa\"",
+    "\"Різні елементи фольги + елементи без фольги\"": "\"Elemen foil berbeda dengan komponen biasa\"",
+    "\"Легкий\"": "\"Ringan\"",
+    "\"Середній\"": "\"Sedang\"",
+    "\"Важкий\"": "\"Berat\"",
+    "\"Ручний\"": "\"Manual\"",
+    " дет.": " komponen",
+    "чистих аркушів ": "lembar bersih ",
+    "порожніх позицій ": "posisi kosong "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Hasil: ",
+    "Метод: ": "Metode: ",
+    "вибрано: ": "dipilih: ",
+    "Вхідний файл не знайдено: ": "Buku kerja input tidak ditemukan: ",
+    "Звіт: ": "Laporan: ",
+    "Самоперевірка: ПОМИЛКА (": "Pemeriksaan mandiri: KESALAHAN (",
+    ") — див. лист «Самоперевірка»": ") — lihat lembar “Pemeriksaan mandiri”",
+    "Самоперевірка OK (": "Pemeriksaan mandiri OK (",
+    "Статус: ": "Status: ",
+    " · самоперевірка OK (": " · pemeriksaan mandiri OK (",
+    "Готово: ": "Selesai: ",
+    " типів, чистих ": " tata letak, bersih ",
+    " аркушів, статус: ": " lembar, status: ",
+    ", самоперевірка: ": ", pemeriksaan mandiri: ",
+    "Шаблон вхідного файлу: помилка — ": "Templat input gagal: ",
+    "Опис умов: ": "Panduan ketentuan: ",
+    "Кеш розв’язків очищено (файлів: ": "Cache solver dikosongkan (berkas: ",
+    " (не діє: ": " (tidak aktif: ",
+    "Перевірка вхідного файла: ": "Pemeriksaan buku kerja input: ",
+    "Помилка: ": "kesalahan: ",
+    "Шаблон вхідного файлу: ": "Templat berkas input: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Satu lembar memuat {L} jalur × {S} posisi per jalur = {POS}. Jalur adalah baris sepanjang arah pengumpanan: {SPOS}. Tanpa foil, grid-nya {PLAIN}; dengan foil, grid-nya {FOILG} (jalur berjalan menurun pada kolom di sepanjang sisi lembar yang lebih lebar). Lembar diumpankan dari sisi lebar terlebih dahulu dan tidak diputar. Setiap posisi mempertahankan komponen yang sama selama seluruh proses cetak. Skema dan PDF menandai setiap posisi serta menampilkan foil, emboss, pernis berbasis air/UV, tinta CMYK/Pantone, dan proses sisi belakang. Garis tepi sel menunjukkan sisi mana yang berpernis UV; isian foil menampilkan bahan foil sebenarnya (putih berarti tanpa foil; ungu berarti tidak dikenal).",
+    "rule.sides": "Pada Colors, kedua kolom pernis berbasis air, dan Lacquer_UF, teks sebelum “+” menjelaskan sisi depan dan teks setelahnya menjelaskan sisi belakang. Kedua kolom pernis berbasis air menetapkan lintasan ke-1 dan ke-2 secara independen. Foil tidak dibagi per sisi. Batas tinta, kompatibilitas CMYK/Pantone, dan aturan pernis diperiksa terpisah untuk setiap sisi; aturan sisi belakang hanya berlaku untuk komponen yang dicetak di sisi belakang. Persiapan mesin memakai jumlah tinta dari sisi yang lebih banyak. Hasil dan skema menampilkan kedua lintasan pernis berbasis air, pernis UV, dan tinta per sisi. Sakelar yang mengatur apakah komponen cetak sisi belakang boleh dicampur dengan komponen satu sisi aktif secara default.",
+    "rule.colors": "Warna dari kolom input digabungkan pada seluruh lembar dan diperiksa terpisah untuk sisi depan dan belakang. Titik koma adalah pemisah standar; koma diterima disertai peringatan. CMYK berarti Cyan, Magenta, Yellow, dan Black. Setiap sisi tidak boleh memakai tinta lebih dari batas yang dikonfigurasi dan tidak pernah lebih dari tujuh tinta. Komponen yang sendirian melebihi batas tidak dapat ditempatkan. Nama tinta dinormalisasi terhadap huruf besar/kecil, spasi, dan karakter Sirilik/Latin yang mirip. Garis miring, ampersand, “and”, atau padanannya dalam bahasa Ukraina di antara nama tidak dianggap sebagai pemisah dan memicu peringatan.",
+    "rule.cmyk_pantone": "Jika diizinkan, komponen yang hanya memakai tinta CMYK boleh berbagi lembar dengan komponen yang memakai tinta Pantone. Jika dilarang, keduanya harus dicetak pada lembar terpisah. Batas jumlah tinta selalu berlaku.",
+    "rule.vd_lacquer": "Pernis berbasis air dimasukkan pada kolom lintasan ke-1 dan lintasan ke-2 yang terpisah; “+” memisahkan sisi depan dan belakang secara independen pada setiap kolom. Pada setiap sisi, komponen harus memakai pernis lintasan ke-1 yang sama (atau semuanya tanpa pernis). Pernis bernama berbeda pada kolom lintasan ke-2 tidak pernah dapat berbagi lembar. Secara default, komponen yang memerlukan lintasan ke-2 tidak dapat dicampur dengan komponen yang tidak memerlukannya; mengaktifkan sakelar mengizinkan campuran ada/tidak-ada itu bila pernis lintasan ke-2 yang bernama sama. Nama dinormalisasi terhadap huruf besar/kecil, spasi berlebih, dan karakter Sirilik/Latin yang mirip.",
+    "rule.uf_lacquer": "Jika diizinkan, komponen berpernis UV boleh berbagi lembar dengan komponen tanpa pernis UV. Jika dilarang, lembar harus berisi satu jenis pernis UV yang sama atau hanya komponen tanpa pernis. Dua jenis pernis UV yang berbeda tidak pernah boleh berbagi lembar.",
+    "rule.foil_none_mix": "Komponen dianggap berfoil bila kolom Warna foil (atau kolom Foil lama) terisi. Jika diizinkan, komponen berfoil dan non-foil boleh berbagi lembar. Jika dilarang, lembar harus berisi hanya komponen berfoil atau hanya komponen tanpa foil.",
+    "rule.foil_material_mix": "Bahan foil dibaca dari Warna foil dan dinormalisasi memakai kamus bahan foil; misalnya “Silver” dan “silver foil” dikenali sebagai perak. Nilai hanya dikenali bila seluruh isi sel menyebut tepat satu bahan dalam kamus; kata tambahan membentuk bahan terpisah yang tidak dikenali dan memicu peringatan. Nilai Foil lama dinormalisasi berdasarkan nama warna, sedangkan nama yang tidak dikenal tetap dianggap berbeda. Kata posisi tidak memengaruhi identitas bahan. Satu bahan foil diizinkan dalam satu jalur. Jalur berbeda boleh memakai bahan berbeda hanya bila sakelar ini diaktifkan; jika tidak, seluruh lembar dibatasi pada satu bahan. Jalur foil yang sebagian kosong hanya didukung oleh mode elemen foil yang sesuai.",
+    "rule.foil_cliche_mix": "Jalur adalah kolom yang berjalan menurun di sepanjang sisi lembar yang lebih lebar. Elemen foil adalah bahan yang dinormalisasi ditambah nilai Elemen stamping foil; pola kosong berarti elemennya hanya bahan itu sendiri. Pada format Foil lama, deskriptor posisi yang berbeda dapat menentukan elemen yang berbeda. Satu jalur tidak boleh mencampur bahan foil. Keempat mode mengatur apakah satu jalur boleh berisi satu atau beberapa elemen foil dan apakah komponen non-foil boleh berbagi jalur. Pada mode yang memerlukan jalur foil penuh, klise yang tidak cukup mengharuskan pembelian klise tambahan atau pengaktifan lembar sisa sebagian; jika tidak, komponen tidak dapat ditempatkan. Nilai sakelar lama dipetakan ke mode terkini yang sesuai.",
+    "rule.emboss": "Sel Embossing yang terisi menandakan klise emboss. “Hanya lembar homogen” mengharuskan semua komponen pada lembar memiliki elemen emboss yang sama atau semuanya tanpa emboss. “Satu elemen tanpa emboss” mengizinkan satu elemen bersama komponen tanpa emboss. “Campuran apa pun” mengizinkan elemen berbeda dan komponen tanpa emboss. Pengaturan EmbossNoneMix yang lama dikonversi ke mode terkini yang setara dengan pemberitahuan.",
+    "rule.deboss": "Kolom Debossing menandakan proses deboss. Pada mode homogen default, lembar berisi satu nilai Debossing bersama atau hanya komponen tanpa Debossing. Mode campuran mengizinkan satu nilai Debossing bersama komponen tanpa Debossing. Nilai Debossing yang berbeda tidak pernah dapat berbagi lembar.",
+    "rule.foil_positions": "Posisi klise foil adalah jumlah posisi maksimum komponen ini pada satu jenis lembar. Nilai seperti “10+10” dijumlahkan; nilai pecahan dibulatkan ke bawah. Kosong atau nol setelah pembulatan berarti tanpa batas, dengan pemberitahuan bila pecahan positif dibulatkan menjadi nol. Batas ini diabaikan untuk komponen tanpa foil.",
+    "rule.foil_die_purchase": "Bila pembelian klise foil tambahan dinonaktifkan (default), input Posisi klise foil membatasi berapa banyak posisi komponen yang boleh muncul pada satu jenis lembar. Bila diaktifkan, batas itu dicabut; ringkasan komponen melaporkan posisi maksimum dan klise tambahan yang harus dibeli. Batas input hanya berlaku untuk komponen dengan nilai Warna foil (atau Foil lama).",
+    "rule.partial_sheet": "Secara default, setiap posisi lembar harus berisi komponen. Jika batas klise foil membuat posisi tidak terisi, komponen yang kompatibel dapat mengisinya sesuai aturan toleransi dan stok. Bila lembar sisa sebagian diizinkan, model CP-SAT eksak boleh membiarkan posisi kosong pada paling banyak satu jenis lembar per grup kompatibilitas, dan hanya bila diperlukan untuk mengurangi jumlah jenis atau menghindari pelanggaran toleransi; posisi kosong diminimalkan. Heuristik memakai lembar sebagian hanya bila komponen tidak dapat ditempatkan dengan cara lain. Posisi kosong ditandai pada skema dan dihitung dalam laporan jenis lembar. Solver cadangan PuLP/HiGHS/CBC tidak membuat lembar sebagian.",
+    "rule.stock": "Bila mode stok diaktifkan, komponen yang dipilih boleh dicetak melebihi jumlah pesanan tanpa batas toleransi atas; kelebihannya menjadi stok dan tidak menghabiskan jatah bersama untuk komponen yang dicetak dalam toleransi. Kekurangan produksi tetap dihitung terhadap jatah tersebut. Komponen stok dapat membantu memenuhi lembar bila komponen lain tidak dapat memenuhinya sendirian. Nama terpilih yang tidak ada di input diabaikan dengan pemberitahuan.",
+    "rule.foil_flows": "Jumlah jalur foil tidak boleh melebihi {L} jalur pada tata letak atau batas stasiun foil mesin sebesar {MF}. Batas efektif untuk proses ini adalah {FF}. Pengguna tidak dapat mengubah konstanta mesin ini. Skema, legenda, dan PDF mendukung jumlah jalur apa pun yang dikonfigurasi.",
+    "rule.tolerance": "Toleransi kelebihan dan kekurangan cetak selalu berupa persentase. Sebuah komponen boleh berada di luar toleransi hanya bila termasuk dalam paling banyak N komponen yang boleh memakai toleransi; semua komponen lain harus sama persis dengan jumlah pesanan. Solver memilih komponen mana yang memakai jatah tersebut. Toleransi diperiksa pada lembar bersih, tidak ada komponen yang boleh memiliki keluaran nol, dan pelanggaran dilaporkan beserta penyebabnya. Ringkasan komponen menandai jumlah yang tepat sebagai OK dan komponen yang memakai toleransi secara terpisah.",
+    "rule.sheet_quantity": "Program memilih jumlah cetak untuk setiap jenis lembar secara otomatis. Jumlah suatu jenis tidak boleh lebih rendah dari jumlah lembar bersih minimum yang dikonfigurasi.",
+    "rule.max_sheet_types_per_part": "Sebuah komponen boleh muncul pada paling banyak N jenis lembar yang berbeda. N = 1 menjaga seluruh tiraj pada satu tata letak; N = 0 berarti tanpa batas, dan defaultnya 2. Batas ini berlaku pada seluruh perencanaan, penyelesaian eksak, analisis biaya, saran, dan varian perhitungan. Ringkasan komponen menampilkan jumlah dan nama jenis yang sebenarnya; pemeriksaan mandiri independen memverifikasi batas tersebut. Batas yang lebih rendah dapat menambah jumlah jenis, kelebihan cetak, atau pelanggaran toleransi.",
+    "rule.makeready": "Persiapan mesin dihitung sebagai persentase dari lembar bersih suatu jenis lembar memakai templates/makeready_norms.xlsx. Rentang yang berlaku dipilih berdasarkan jumlah lembar; grup mesin adalah jumlah tinta terkecil yang didukung yang paling sedikit sama dengan jumlah tinta lembar, dan norma aktif tertinggi dalam grup itu dipakai. Norma mesin yang tidak ada memicu peringatan. Model CP-SAT eksak meminimalkan lembar bersih bersama persiapan mesin, tetapi Excel, skema, dan PDF yang dihasilkan hanya melaporkan lembar bersih.",
+    "rule.optimization_order": "Urutan prioritas yang sama dipakai oleh model eksak, kumpulan tata letak, penyempurnaan, dan rencana akhir: jangan pernah melanggar aturan kompatibilitas atau mesin yang bersifat tegas; pertama minimalkan komponen di luar toleransi dan besar setiap penyimpangan; lalu minimalkan komponen yang melebihi jatah N bersama; lalu minimalkan jenis lembar; bila lembar sebagian diaktifkan, minimalkan posisi kosong; lalu minimalkan jumlah komponen yang memakai toleransi, total lembar bersih ditambah persiapan mesin, dan terakhir sebaran jumlah cetak. N dipakai bersama pada seluruh pesanan, sehingga solver mengevaluasi kombinasi lintas grup kompatibilitas alih-alih menghabiskan jatah menurut urutan pemrosesan. Heuristik dijalankan lebih dulu, lalu komponen yang kompatibel diselesaikan grup demi grup. Solver dicoba berurutan: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, lalu heuristik. CP-SAT mendukung jumlah lembar sembarang dan dapat membuktikan minimum global; solver cadangan memakai jumlah kandidat. Jika batas waktu menghalangi pembuktian minimum, solver eksak juga menguji apakah satu jenis lebih sedikit layak. Hasil diterima hanya bila lebih baik daripada heuristik, kemudian tata letak dan jumlah yang duplikat disempurnakan dan keluarannya diperiksa secara independen.",
+    "rule.solver_time_limits": "Batas waktu solver diatur di aplikasi atau settings.json. Batas terpisah berlaku untuk penyelesaian utama per grup kompatibilitas, penasihat per saran, varian perhitungan per grup, penyempurnaan jumlah lembar, dan analisis biaya jenis per jumlah jenis kandidat. Batas yang lebih tinggi dapat memperbaiki hasil tetapi lebih lama; pencarian jumlah lembar yang dibatasi waktu dapat memakai seluruh jatah waktu. Nilai yang tidak valid atau di luar rentang menghentikan pemrosesan dengan pesan kesalahan yang menjelaskan.",
+    "rule.type_reserve_advisor": "Laporan Cadangan jenis menampilkan komponen, jumlah, jumlah jenis heuristik dan akhir, batas bawah terjamin, minimum terbukti, cadangan, dan saran penasihat untuk setiap grup kompatibilitas. Saran menguji konsesi toleransi individual atau perubahan sakelar terkecil yang dapat menghapus satu jenis, lalu diperiksa pada Varian perhitungan. CP-SAT memakai batas waktu deterministik bila tersedia; hasil membedakan ditemukan, terbukti mustahil, dan tidak dapat ditetapkan dalam batas waktu. Diagnostik target, batas bawah, dan selisih Fase B dilaporkan bila tersedia.",
+    "rule.group_blocking": "Laporan Pemblokiran grup menjelaskan aturan mana yang mencegah setiap pasangan grup kompatibilitas berbagi lembar—misalnya batas tinta, CMYK/Pantone, pernis, foil, atau emboss—dan apakah suatu sakelar dapat menghilangkan konflik tersebut.",
+    "rule.type_cost": "Analisis biaya jenis menguji total jumlah jenis dari batas bawah terjamin hingga dua di atas hasil. Untuk setiap kandidat, laporan menampilkan lembar bersih untuk rencana terbaik, dengan persiapan mesin termasuk dalam fungsi tujuan, serta kelebihan cetak. Tanda Pareto menandai baris yang tidak didominasi secara bersamaan pada jumlah jenis, lembar, dan kelebihan cetak. Status membedakan minimum terbukti dari hasil terbaik yang ditemukan dalam batas waktu.",
+    "rule.layout_pool": "Tata letak layak yang ditemukan oleh heuristik, solver eksak, cache, atau pembangkitan dikumpulkan dalam satu kumpulan. Model CP-SAT terpisah memilih kombinasi tata letak dalam kumpulan dan jumlah cetak dengan aturan toleransi, N bersama, jenis per komponen, dan persiapan mesin yang sama. Hasil kumpulan diterima hanya bila memperbaiki rencana saat ini; ukurannya ditampilkan dalam laporan Cadangan jenis.",
+    "rule.lower_bound_sheet_types": "Batas bawah terjamin untuk grup kompatibilitas adalah nilai maksimum dari subset terbesar yang saling tidak kompatibel berpasangan, jumlah jenis minimum yang diperlukan untuk memuat semua komponen, dan jumlah jenis minimum yang diperlukan oleh batas jalur foil. Laporan Cadangan jenis menjelaskan batasan mana yang menentukan batas tersebut. Model eksak kemudian mencoba membuktikan bahwa jenis yang lebih sedikit mustahil.",
+    "rule.reproducibility_cache": "Dengan mode reproduksibel diaktifkan, input, pengaturan, dan versi solver yang sama menghasilkan hasil yang sama di berbagai komputer; komputer yang lebih lambat mungkin memerlukan waktu lebih lama. Batas pengaman waktu nyata yang opsional dapat menghentikan proses dan dicatat pada Waktu tiap tahap. Cache solusi dapat memakai ulang tata letak valid dari proses sebelumnya, jadi nonaktifkan pada kedua komputer saat membandingkan hasil. Berkas keluaran hanya dipublikasikan setelah pemeriksaan mandiri; membatalkan proses hanya menghapus berkas proses tersebut.",
+    "rule.layout_refinement": "Setelah penyelesaian eksak dan pemilihan kumpulan, penyempurnaan lokal mengunci sebagian besar tata letak dan menyelesaikan ulang komponen pada kelompok terpilih berisi dua atau tiga tata letak. Perubahan hanya diterima bila fungsi tujuan penuh membaik, dan diulang hingga batas penyempurnaan tercapai. Penyempurnaan dapat memperbaiki rencana tetapi tidak membuktikan jumlah jenis minimum. Kemajuan dan perolehannya ditampilkan dalam laporan Cadangan jenis.",
+    "rule.calculation_modes": "Mode Ringan, Sedang, dan Berat mengatur batas waktu solver, worker CP-SAT, upaya penyempurnaan, alternatif, dan pengujian pasangan sakelar; mode Manual menyerahkan pengaturan ini kepada pengguna. Mode yang dipilih tidak bergantung pada jumlah inti komputer. Pada mode reproduksibel, mode yang sama menghasilkan hasil yang sama, meskipun komputer yang lebih lambat mungkin memerlukan waktu lebih lama. Rekomendasi mode tersedia di pengaturan Solver dan waktu.",
+    "rule.conflicting_switches": "Aplikasi menonaktifkan atau memperingatkan pengaturan yang bertentangan dengan pilihan lain. Misalnya, melarang pencampuran foil/non-foil membuat mode yang memerlukan komponen non-foil dalam jalur foil menjadi tidak tersedia. Batas komponen bertoleransi nol menonaktifkan kolom toleransi; toleransi kelebihan dan kekurangan nol menonaktifkan batas N; tidak meminta alternatif menonaktifkan batas jumlah lembar alternatif. Pengaturan lama yang bertentangan dikoreksi dengan pemberitahuan.",
+    "rule.alternative_layouts": "Untuk grup terbesar yang memenuhi syarat, solver dapat menemukan rencana tambahan dengan jumlah jenis yang sama, tanpa pelanggaran, dan total lembar (termasuk persiapan mesin) dalam persentase yang dikonfigurasi dari rencana utama. Setiap alternatif berbeda setidaknya pada satu pasangan komponen yang berbagi lembar. Alternatif menjalani pemeriksaan kelayakan independen yang sama seperti rencana utama.",
+    "rule.blockers": "Untuk grup di atas batas bawahnya, penasihat menguji setiap komponen dengan menghapus batas toleransi atasnya dan dengan menghapus komponen tersebut, memakai penyelesaian eksak singkat. Penasihat melaporkan apakah ini membuktikan pengurangan satu jenis mungkin, membuktikannya mustahil, atau tidak dapat memastikan keduanya dalam batas waktu. CP-SAT dapat mengidentifikasi himpunan inti komponen yang menyebabkan ketidaklayakan dan menghindari pemeriksaan berlebih. Laporan terpisah mencantumkan perubahan aturan yang dapat menghapus satu jenis; hasil yang belum terbukti tidak pernah disajikan sebagai mustahil.",
+    "rule.part_tolerance": "Kolom opsional PartTolPlusPct dan PartTolMinusPct menetapkan toleransi kelebihan dan kekurangan cetak setiap komponen dalam persentase (misalnya, 15 berarti 15%). Sel kosong memakai toleransi global. Batas bersama jumlah komponen yang memakai toleransi berlaku juga untuk komponen ini.",
+    "rule.stage_timing": "Setiap proses mencatat waktu berlalu dan waktu CPU untuk pembacaan input, heuristik, penyelesaian eksak, penasihat, analisis biaya jenis, alternatif, analisis penghambat, varian, Excel, PDF, dan pemeriksaan mandiri. Laporan mencakup panggilan solver, pencapaian batas waktu, optimum terbukti, waktu deterministik, dan perkiraan biayanya yang spesifik pada mesin. Pencatatan waktu tidak memengaruhi perencanaan. Skenario reproduksibel yang setara dihitung sekali dan dipakai ulang.",
+    "rule.selfcheck": "Setelah perencanaan, aplikasi memvalidasi buku kerja, skema, dan PDF secara independen. Pemeriksaan mencakup toleransi dan N bersama, jumlah dan persiapan mesin, tinta dan pernis per sisi, foil dan emboss, kapasitas lembar, grup, cadangan, tata letak duplikat, integritas berkas input, hasil varian dan penasihat, batas jenis per komponen, dan konsistensi laporan. Hasil muncul pada lembar Pemeriksaan mandiri; pemeriksaan yang gagal menandai status keseluruhan sebagai kesalahan.",
+    "rule.variants": "Varian perhitungan membandingkan rencana utama dengan pengaturan standar, rencana khusus heuristik, perubahan parameter individual, kombinasi sakelar, pengaturan toleransi, jumlah lembar minimum, dan kombinasi terpilih. Pengaturan yang tidak dapat memengaruhi pesanan dilaporkan tanpa perhitungan ulang. Pencarian biner dapat menemukan N atau toleransi terkecil yang menghilangkan pelanggaran atau satu jenis. Laporan menampilkan perubahan, selisih lembar bersih, apakah minimum terbukti, rekomendasi, dan kualitas Pareto; grafik memetakan jumlah jenis terhadap lembar bersih. Skenario dapat berjalan paralel, dan varian terpilih dapat diterapkan di aplikasi.",
+    "rule.input_values": "Nama komponen harus unik; nama ganda adalah kesalahan input dan harus digabungkan. Jumlah harus bilangan bulat yang lebih besar dari atau sama dengan nol; baris berjumlah nol dilewati. Sel kosong dan tanda hubung berarti tidak ada nilai. Jumlah, toleransi, dan jumlah lembar minimum yang negatif tidak diizinkan. Spasi pada angka seperti “10 000” diabaikan. Rumus tidak dihitung ulang, kode mempertahankan angka nol di depan, dan buku kerja input tidak pernah diubah; hasil ditulis ke berkas baru.",
+    "rule.app_settings_only": "Semua pengaturan perencanaan dikonfigurasi di aplikasi dan disimpan di settings.json. Lembar Parameters pada buku kerja input tidak diperlukan dan diabaikan dengan pemberitahuan. Nama lembar input, baris header, dan nama kolom dikonfigurasi di settings.json. Jika buku kerja tidak memiliki lembar Parts dan hanya berisi satu lembar, lembar itu yang dipakai. Gunakan perintah templat input untuk mendapatkan buku kerja dengan nilai yang didukung beserta penjelasannya.",
+    "rule.emboss_positions": "Posisi klise emboss adalah jumlah posisi maksimum komponen ini pada satu jenis lembar (jumlah klise emboss yang tersedia). Formatnya sama dengan posisi klise foil: “10+10” = 20; desimal dibulatkan ke bawah; kosong atau nol berarti tanpa batas. Hanya berlaku untuk komponen yang memiliki nilai Embossing. Untuk komponen dengan foil dan emboss, berlaku batas yang lebih kecil.",
+    "rule.emboss_die_purchase": "Jika pembelian klise emboss tambahan dinonaktifkan (bawaan), input Posisi klise emboss membatasi jumlah posisi komponen pada satu jenis lembar. Jika diaktifkan, batas dihapus; ringkasan komponen menampilkan klise emboss input dan yang harus dibeli (= posisi maksimum pada satu tata letak − klise emboss input). Membeli klise emboss tidak menghapus batas klise foil, dan sebaliknya."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "ya",
+      "Teks (sel numerik juga dibaca sebagai teks). Harus unik; huruf besar/kecil dibedakan dan spasi berlebih digabung.",
+      "Nama kosong pada baris yang tidak kosong atau nama ganda adalah KESALAHAN; gabungkan baris untuk komponen yang sama."
+    ],
+    "RequiredQty": [
+      "ya",
+      "Bilangan bulat >= 0: sel numerik, teks seperti \"10 000\", atau \"5000,0\" dengan bagian pecahan nol. Nol melewati baris.",
+      "Kosong, teks non-numerik, jumlah pecahan, nilai negatif, atau rumus tanpa nilai cache adalah KESALAHAN."
+    ],
+    "Colors": [
+      "ya (boleh kosong)",
+      "Pisahkan tinta dengan titik koma; koma diterima disertai peringatan. CMYK berarti Cyan, Magenta, Yellow, dan Black. Gunakan \"+\" untuk memisahkan sisi depan dan belakang. Setiap sisi dibatasi pada maksimum yang dikonfigurasi (tidak pernah di atas 7).",
+      "Melebihi batas tinta adalah KESALAHAN. Koma sebagai pengganti titik koma dan tanda plus berlebih diterima disertai peringatan."
+    ],
+    "Lacquer_VD": [
+      "ya (boleh kosong)",
+      "Pernis berbasis air lintasan ke-1. Gunakan \"+\" untuk memisahkan sisi depan dan belakang.",
+      "Nilai tanpa kata kunci pernis ({keywords}) memicu peringatan karena mungkin hanya catatan."
+    ],
+    "Lacquer_VD2": [
+      "ya (boleh kosong)",
+      "Pernis berbasis air lintasan ke-2. Gunakan \"+\" untuk memisahkan sisi depan dan belakang. Kedua lintasan bersifat independen.",
+      "Nilai tanpa kata kunci pernis ({keywords}) memicu peringatan karena mungkin hanya catatan."
+    ],
+    "Lacquer_UF": [
+      "ya (boleh kosong)",
+      "Nama pernis UV; gunakan \"+\" untuk memisahkan sisi depan dan belakang.",
+      "Pemeriksaan kata kunci pernis yang sama seperti pada pernis berbasis air; kata kunci yang diterima meliputi {keywords}."
+    ],
+    "Embossing": [
+      "ya (boleh kosong)",
+      "Nama klise emboss. Kosong berarti tanpa emboss.",
+      "—"
+    ],
+    "FoilColor": [
+      "tidak (kosong berarti tanpa foil)",
+      "Masukkan hanya bahan foil, misalnya Perak atau Emas. Bahan dinormalisasi memakai kamus pada bagian 5.",
+      "Warna yang tidak dikenal atau kata tambahan diterima sebagai bahan terpisah disertai peringatan."
+    ],
+    "FoilElement": [
+      "tidak",
+      "Pola atau elemen klise foil, misalnya \"__/__\" atau \"Leaf\". Klise adalah bahan ditambah pola; pola kosong berarti bahan itu sendiri.",
+      "Elemen tanpa warna foil adalah KESALAHAN. Catatan atau tanggal pada elemen memicu peringatan."
+    ],
+    "FoilLegacy": [
+      "tidak",
+      "Format lama yang dipakai sebelum versi 3.7.0, dengan bahan dan elemen dalam satu nilai (misalnya, \"Silver __/__\"). Masih diterima, tetapi tidak dipakai dalam templat ini.",
+      "Mengisi ini bersama kolom warna atau elemen foil yang baru pada satu baris adalah KESALAHAN."
+    ],
+    "Debossing": [
+      "tidak",
+      "Nama proses atau klise deboss. Kosong berarti tidak ada.",
+      "—"
+    ],
+    "FoilMax": [
+      "tidak",
+      "Posisi maksimum komponen ini pada satu lembar. Bilangan bulat, desimal yang dibulatkan ke bawah, atau penjumlahan seperti \"10+10\". Kosong atau nol berarti tanpa batas; hanya berlaku untuk komponen berfoil.",
+      "Teks tidak valid atau nilai negatif adalah KESALAHAN. Nilai untuk komponen tanpa foil diabaikan disertai pesan informasi."
+    ],
+    "Code": [
+      "tidak",
+      "Teks; angka nol di depan dipertahankan (misalnya, \"00123456\"). Sel numerik dibaca sebagai digitnya; lihat bagian 8 untuk catatan format angka.",
+      "—"
+    ],
+    "NewItem": [
+      "tidak",
+      "Teks atau angka. Ditampilkan di samping komponen pada hasil.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "tidak",
+      "Toleransi kelebihan cetak khusus komponen, dalam persen. Kosong berarti memakai toleransi global aplikasi.",
+      "Nilai negatif, teks non-numerik, atau nilai di atas 999.999.999 adalah KESALAHAN."
+    ],
+    "PartTolMinusPct": [
+      "tidak",
+      "Toleransi kekurangan cetak khusus komponen, dalam persen. Kosong berarti memakai toleransi global aplikasi.",
+      "Sama seperti toleransi kelebihan cetak."
+    ],
+    "EmbossMax": [
+      "tidak",
+      "Jumlah posisi maksimum komponen ini pada satu lembar (jumlah klise emboss yang tersedia). Bilangan bulat, desimal dibulatkan ke bawah, atau jumlah seperti \"10+10\". Kosong atau nol berarti tanpa batas; hanya untuk komponen dengan emboss.",
+      "Teks tidak valid atau nilai negatif adalah KESALAHAN. Nilai untuk komponen tanpa emboss diabaikan dengan pesan informasi."
+    ]
+  },
+  "template_values": {
+    "так": "ya",
+    "ні": "tidak",
+    "Рекомендовано": "Disarankan",
+    "Приймається, інформаційне повідомлення": "Diterima; pesan informasi",
+    "Приймається з попередженням": "Diterima dengan peringatan",
+    "Рядок пропускається": "Baris dilewati",
+    "Конгрев CCR": "Emboss CCR",
+    "Конгрев A": "Emboss A",
+    "Конгрев B signature": "Emboss B tanda tangan",
+    "Конгрев": "Emboss",
+    "Лак матовий": "Pernis doff",
+    "ВД лак матовий": "Berbasis air doff",
+    "ВД лак глянцевий": "Berbasis air mengilap",
+    "УФ лак глянцевий": "UV mengilap",
+    "Листок": "Daun",
+    "Квітка": "Bunga",
+    "Логотип": "Logo",
+    "Низ Листок": "Daun bawah",
+    "Листок верх": "Daun atas"
+  },
+  "variant_text": {
+    "без порушень": "tanpa pelanggaran",
+    "гірше за всіма показниками": "lebih buruk pada semua ukuran",
+    "краще за всіма показниками": "lebih baik pada semua ukuran",
+    "найкращий (Парето)": "terbaik (Pareto)",
+    "розкладка та сама": "tata letak yang sama",
+    "є порушення допуску — без поступок не застосовувати": "pelanggaran toleransi — jangan diterapkan tanpa konsesi",
+    "не є параметром програми": "bukan parameter aplikasi",
+    "немає значень для застосування": "tidak ada nilai untuk diterapkan",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "toleransi khusus komponen diatur pada kolom input PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "rencana utama",
+    "без змін": "tidak ada perubahan",
+    "допуск: ": "toleransi: ",
+    "точно в кількість: ": "jumlah tepat: ",
+    "нові пари на аркуші: ": "pasangan baru pada lembar: ",
+    "розділено пар: ": "pasangan terpisah: ",
+    "гірший за №": "lebih buruk dari #",
+    "тип. за +": "tata letak untuk +",
+    " чистих аркушів (": " lembar bersih (",
+    " аркушів на тип)": " lembar per tata letak)",
+    "та сама кількість типів, −": "jumlah tata letak sama, −",
+    "та сама кількість типів, +": "jumlah tata letak sama, +",
+    " чистих аркушів — гірше": " lembar bersih — lebih buruk",
+    "тип. за −": "tata letak untuk −",
+    "−1 типу": "satu tata letak lebih sedikit",
+    "мінімальне N деталей з допуском без порушень": "N terkecil komponen yang boleh bertoleransi tanpa pelanggaran",
+    "найменше достатнє N деталей з допуском": "N terkecil yang mencukupi untuk komponen yang boleh bertoleransi",
+    "мінімальний допуск угору": "toleransi kelebihan cetak minimum",
+    "мінімальний допуск униз": "toleransi kekurangan cetak minimum",
+    "Пошук:": "Pencarian:",
+    "Закуповувати додаткові кліше конгреву": "Izinkan pembelian klise emboss tambahan"
+  },
+  "plural_forms": {
+    "position": {
+      "other": "{count} posisi"
+    },
+    "column": {
+      "other": "{count} kolom"
+    },
+    "row": {
+      "other": "{count} baris"
+    },
+    "flow": {
+      "other": "{count} jalur foil"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nLembar: {sheet}\nKolom input: {columns}\n{description}",
+    "active_settings": "\nPengaturan aktif: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Pencarian heuristik: varian {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Model eksak: grup {0}/{1} ({2} komponen)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Selesai: {0} tata letak, {1} lembar bersih, status: {2}, pemeriksaan mandiri: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "isian: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — kebalikan"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= default)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Ya"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Tidak"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "KESALAHAN: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "KESALAHAN {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "N bersama: grup {0} — varian “jumlah tepat”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Tata letak alternatif: grup {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Apa yang menghalangi perbaikan: grup {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Biaya tata letak: grup {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} tata letak"
+    ],
+    [
+      "{0} типи",
+      "{0} tata letak"
+    ],
+    [
+      "{0} типів",
+      "{0} tata letak"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Penyempurnaan: langkah {0} (tata letak {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Varian: {0}/{1} (proses: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Varian: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Pasangan dan pencarian: {0}/{1} (proses: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Pasangan dan pencarian: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Hasil: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Metode: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Perbandingan: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Kesalahan: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Laporan: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Dibatalkan oleh pengguna. Berkas tidak lengkap dihapus: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Status: {0} · pemeriksaan mandiri OK ({1}/{2}) · tata letak: {3} (batas bawah {4}) · lembar bersih: {5} · {6} dtk"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Pemeriksaan mandiri: KESALAHAN ({0}) — lihat lembar “Pemeriksaan mandiri”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Hasil gagal dalam pemeriksaan mandiri: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Tata letak: {0} (batas bawah {1}; minimum terbukti: {2}) · lembar bersih: {3} · pelanggaran: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. #{1} {2} — {3} tata letak, {4} lembar bersih"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Waktu: {0} · panggilan CP-SAT: {1}, batas waktu tercapai: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} dtk ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Peringatan: {0} panggilan solver dihentikan oleh waktu nyata, bukan batas deterministik — bagian hasil ini dapat berbeda pada PC lain (lembar “Waktu tiap tahap”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; cadangan PuLP/HiGHS/CBC (hanya tanpa CP-SAT): naikkan batas waktu penasihat."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Pemeriksaan buku kerja input: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Varian #{0} “{1}” diterapkan: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Berkas: {0}. Pilih satu baris lalu klik “Terapkan yang dipilih”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Kalkulator tata letak • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Cache solver dikosongkan (berkas: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "dipilih: {0} (tidak aktif: “Komponen stok” = Tidak)"
+    ],
+    [
+      "вибрано: {0}",
+      "dipilih: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Templat input: kesalahan — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parameter mengandung kesalahan: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Berkas tidak ditemukan: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Berkas pengaturan: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json rusak ({0}) — pengaturan default diterapkan. Berkas tidak diubah."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json rusak ({0}) — pengaturan default diterapkan."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Pengaturan saya (user_settings.json) mengandung kesalahan: {0} — default diterapkan."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, default {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Dari {0} sampai {1} detik. Default {2} dtk."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Ditetapkan oleh mode “{0}” ({1}). Untuk mengubahnya, pilih mode “Manual”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Inti CPU: {0} — disarankan: “{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "hingga sekitar {0} {1} per grup komponen + penyempurnaan {2}; varian — hingga sekitar {3} per grup di setiap skenario"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Konstanta mesin (hanya settings.json → machine): jumlah maksimum jalur foil (sisipan) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "“{0}”: “{1}” tidak dimungkinkan dengan pengaturan saat ini — “{2}” dipilih."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "“{0}” diredupkan: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "“{0}” tidak aktif: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Catatan perubahan lengkap ada di CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "versi {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Templat input: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Panduan ketentuan: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Baris contoh: {0}; pesan kalkulator untuk templat: kesalahan {1}, peringatan {2} (disengaja — lihat lembar “Panduan baris”)."
+    ],
+    [
+      "Папка: {0}",
+      "Folder: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (tidak ada di buku kerja input)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Belum diisi: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Model eksak (OR-Tools CP-SAT) per grup (heuristik: {0} → {1} tata letak)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Model eksak ({0}) per grup (heuristik: {1} → {2} tata letak)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristik (hanya cadangan)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: highspy gagal dimuat: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Tata letak sebelum/sesudah: {0} → {1}; di luar toleransi: {2}; di atas N dengan toleransi: {3}; lembar bersih: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "PA lintasan 1: {0}; PA lintasan 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "depan — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "belakang — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: {0} komponen bertoleransi lebih banyak daripada yang diizinkan — naikkan “{1}” atau izinkan pencampuran"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "N bersama dibagi antar grup (tidak cukup untuk semua): grup — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "batas bawah tercapai ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Untuk mendapatkan {0} sebagai ganti {1}: Opsi A — hanya kelebihan cetak: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Opsi B — hanya kekurangan cetak: {0}. Toleransi khusus komponen — kolom PartTolPlusPct / PartTolMinusPct, atau mode “tata letak minimum”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Opsi B — hanya kekurangan cetak: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "mustahil bahkan dengan konsesi hingga {0} % dari jumlah (terbukti)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "mustahil bahkan dengan konsesi hingga {0} % dari jumlah (belum dapat ditetapkan dalam batas waktu)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "“{0}” = Diizinkan: +{1} pasangan dalam grup, +{2} pasangan dengan grup lain (lihat “Varian perhitungan” dan “Pemblokiran grup”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Kurang dari {0} mustahil: sebanyak itu komponen dalam grup saling tidak kompatibel secara berpasangan (tinta, pernis, foil, emboss)."
+    ],
+    [
+      "зворот: {0}",
+      "belakang: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "Total tinta {0} > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Dihapus oleh sakelar: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "grup {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "dengan jumlah tata letak yang sama, tanpa pelanggaran, dan dengan lembar paling banyak +{0} % — tidak ditemukan dalam batas waktu penasihat; grup dengan pelanggaran toleransi atau lembar sebagian tidak dipertimbangkan"
+    ],
+    [
+      "так: −{0} тип",
+      "ya: −{0} tata letak"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} tata letak, lembar bersih {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Dalam toleransi, tetapi di atas {0} komponen: dicetak {1}, diizinkan {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Dalam toleransi, tetapi di atas {0} komponen"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Jumlahnya dalam toleransi, tetapi lebih banyak komponen daripada yang diizinkan berbeda dari jumlah pesanan ({0}) — naikkan N atau izinkan pencampuran"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Foil dimasukkan dalam format “Foil” lama (warna dan elemen dalam satu nama; baris: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Tidak ada norma persiapan mesin untuk {0} tinta — grup {1} tinta dipakai"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: dicetak {1}, diizinkan {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Komponen: {0}, jumlah: {1} pcs, grup kompatibel: {2}, tata letak paling sedikit: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Kesalahan: {0}, peringatan: {1}. Buku kerja dapat dihitung."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Kesalahan: {0}, peringatan: {1}. Perbaiki kesalahan pada buku kerja input sebelum menghitung."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "“Elemen hot foil stamping” = “{0}”: berisi catatan / tanggal “{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "“Posisi klise foil” = {0} → 0 setelah dibulatkan ke bawah — tanpa batas"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "“Posisi klise foil” = {0}, tetapi foil tidak ditentukan — angka diabaikan dan tidak membatasi penempatan"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "“Warna foil” = “{0}”: warna tidak dikenali"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "“Warna foil” = “{0}”: mirip “{1}”, tetapi ada kata tambahan “{2}” — diterima sebagai bahan terpisah (gulungan foil) “{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "“Warna foil” = “{0}”: mirip “{1}”, tetapi ada kata tambahan “{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Lebih dari satu “+” pada tinta / pernis (baris: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Elemen hot foil stamping: nama identik dengan ejaan berbeda digabungkan: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Warna foil (seperti pada berkas): nama identik dengan ejaan berbeda digabungkan: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Emboss: nama identik dengan ejaan berbeda digabungkan: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Tinta identik dengan ejaan berbeda digabungkan: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: nama identik dengan ejaan berbeda digabungkan: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Simpan hanya warna di kolom; pola / klise masuk ke “Elemen hot foil stamping”. Jika tidak, itu menjadi bahan terpisah “{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: “{1}” tidak tampak seperti nama pernis"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Tinta dipisahkan koma — dibaca sebagai tinta terpisah (baris: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Foil “{0}”: bahan tidak dikenali — diterima sebagai bahan terpisah “{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Foil “{0}”: nama mengandung catatan / tanggal “{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Buku kerja input tidak ditemukan: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "tata letak {0}, lembar bersih {1}, kelebihan cetak {2} pcs"
+    ],
+    [
+      "гірший за №{0}",
+      "lebih buruk dari #{0}"
+    ],
+    [
+      "допуск: {0}",
+      "toleransi: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "jumlah tepat: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "pasangan baru pada lembar: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "pasangan terpisah: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} tata letak untuk +{1} lembar bersih ({2} lembar per tata letak)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} tata letak untuk −{1} lembar bersih"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "jumlah tata letak sama, −{0} lembar bersih"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "jumlah tata letak sama, +{0} lembar bersih — lebih buruk"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ pengurangan tata letak paling menguntungkan: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Emboss pada lembar: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Elemen foil dalam satu jalur: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Deboss pada lembar: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Toleransi kelebihan {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Toleransi kekurangan {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Lembar minimum per tata letak {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Toleransi untuk {0} komponen"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Satu komponen pada paling banyak {0} tata letak"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Campuran CMYK dan Pantone diizinkan + toleransi kelebihan {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Campuran CMYK dan Pantone diizinkan + toleransi untuk {0} komponen"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Pasangan: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Pencarian: toleransi kelebihan minimum {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Pencarian: toleransi kekurangan minimum {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (saat ini {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "nilai yang diperiksa: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "status: belum dapat ditetapkan — tidak ditemukan dalam {0} pada batas waktu singkat"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Saran grup {0}, opsi {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "#{0} lebih {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "#{0} kurang {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Bukan pengaturan program: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "sebagian: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "input {0}, ringkasan {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Setiap komponen dalam toleransi (+{0} % / −{1} %, toleransi khusus komponen)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Setiap komponen dalam toleransi (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Tinta pada setiap sisi ≤ {0} dan “Jumlah tinta” = sisi yang lebih banyak"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Skema: satu bahan foil per jalur{0}; batas jalur foil"
+    ],
+    [
+      "статус {0}",
+      "status {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "grup {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplikat"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Komponen dengan jumlah ≠ pesanan ≤ N ({0}); “Dalam toleransi” pada “Ringkasan komponen” = hitungan independen"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "dengan toleransi: {0}, diizinkan: {1}, “Dalam toleransi”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "halaman {0}, tata letak {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "saran yang diperiksa: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "grid {0} kol., legenda mulai dari {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "“Aturan”: geometri lembar = parameter proses ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Setiap komponen pada paling banyak “Jumlah maksimum tata letak per komponen” ({0}) tata letak; kolom “Ringkasan komponen” = hitungan independen"
+    ],
+    [
+      "найбільше: {0}",
+      "maksimum: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "elemen pendek: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Grup {0} ({1} komponen)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Grup {0} ({1} komponen) — “jumlah tepat” (N bersama)"
+    ],
+    [
+      "типів: {0}",
+      "tata letak: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "langkah diterima: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "grup {0}: inti ketidaklayakan, perhitungan {1}, dalam inti {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "grup {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "proses: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "skenario yang dihitung ulang: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "identik menurut parameter (hasil diambil dari yang pertama): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "total waktu proses worker {0} dtk"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "“Posisi klise emboss” = {0} → 0 setelah dibulatkan ke bawah — tanpa batas"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "“Posisi klise emboss” = {0}, tetapi emboss tidak ditentukan — angka diabaikan dan tidak membatasi penempatan"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Tidak perlu tindakan; jika komponen memiliki emboss, isi “{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "“Izinkan pembelian klise emboss tambahan” = {0}: batas “Posisi klise emboss” tidak berlaku"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Komponen dapat menempati paling banyak {0} posisi pada lembar (“Posisi klise emboss”), dan tidak ada komponen yang kompatibel untuk mengisi {1} posisi sisanya: aktifkan “Izinkan pembelian klise emboss tambahan”, ubah “Emboss pada satu lembar”, atau naikkan nilai di kolom"
+    ]
+  ]
+}

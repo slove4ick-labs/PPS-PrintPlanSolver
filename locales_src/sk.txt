@@ -1,0 +1,267 @@
+!name=Slovenčina
+!fallback=en
+!lacquer_keywords=lak,matn,lesk,vodn,uv,perle,glitr,štrukt,textúr,piesok,metalic,primer
+001 Typy hárkov
+002 Schémy
+003 Matica rozdelenia
+004 Prehľad dielov
+005 Kontrola
+006 Autokontrola
+007 Varianty výpočtu
+008 Problémy
+009 Diely
+010 Pravidlá
+011 Rezerva typov
+012 Blokovanie skupín
+013 Náklady na typy
+014 Alternatívne rozloženia
+015 Prekážky
+016 Časy etáp
+017 Graf variantov
+018 Diel
+019 Požadovaný náklad
+020 Farby lícnej strany
+021 Vodný lak, 1. prechod
+022 Vodný lak, 2. prechod
+023 UV lak lícnej strany
+024 Fólia
+025 Razba (reliéf)
+026 Slepotlač (hĺbená)
+027 Pozície klišé na razbu fólie
+028 Kód
+029 Nové číslo položky
+030 Farba fólie
+031 Prvky razby fólie
+032 Tolerancia navyše dielu, %
+033 Tolerancia menej dielu, %
+034 č.
+035 Objednané, ks
+036 Vytlačené, ks
+037 Stav
+038 Diely na hárku (č. názov:pozície)
+039 Čisté hárky
+040 Áno
+041 Nie
+042 Povolené
+043 Zakázané
+044 Iba homogénny hárok
+045 Jeden prvok bez razby
+046 Ľubovoľná zmes
+047 Spolu s dielmi bez slepotlače
+048 Iba jeden prvok v páse
+049 Jeden prvok a diely bez fólie
+050 Rôzne prvky fólie bez jednoduchých dielov
+051 Rôzne prvky fólie a jednoduché diely
+052 Ľahký
+053 Stredný
+054 Ťažký
+055 Ručný
+056 Vstup a normy
+057 Heuristika
+058 Presný model podľa skupín
+059 Poradca na zníženie počtu typov
+060 Náklady na typ rozloženia
+061 Výsledok v Exceli
+062 Schémy v PDF
+063 Fól.:
+064 Raz.:
+065 Slep.:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 REVERS:
+070 REVERS VL 1:
+071 REVERS VL 2:
+072 REVERS UV:
+073 PMS:
+074 Hologram
+075 Ružové zlato
+076 Strieborná
+077 Zlatá
+078 Medená
+079 Bronzová
+080 Biela
+081 Čierna
+082 Vínová
+083 Červená
+084 Malinová
+085 Ružová
+086 Oranžová
+087 Žltá
+088 Jantárová
+089 Zelená
+090 Tyrkysová
+091 Svetlomodrá
+092 Modrá
+093 Fialová
+094 Sivá
+095 Hnedá
+096 Béžová
+097 Perleťová
+098 Priehľadná
+099 Nerozpoznaná farba
+100 Hárok
+101 Typ hárka
+102 Rozloženie
+103 Pozícia
+104 Materiál fólie
+105 Klišé na fóliu
+106 Pás fólie
+107 Vodný lak
+108 UV lak
+109 Rub
+110 Príprava stroja
+111 Skladové diely
+112 Pantone
+113 Geometria hárka
+114 Líc a rub
+115 Počet a názvy farieb
+116 Zmes CMYK a Pantone na jednom hárku
+117 UV lak zmiešaný s dielmi bez UV
+118 Fólia a diely bez fólie na jednom hárku
+119 Rôzne materiály fólie na jednom hárku
+120 Prvky fólie v jednom páse
+121 Razba na hárku
+122 Slepotlač na hárku
+123 Čiastočný zvyškový hárok
+124 Tolerancia nákladu
+125 Normy prípravy stroja
+126 Pozície fólie na diel na hárku
+127 Nákup klišé na fóliu
+128 Pásy fólie (limit stroja)
+129 Počet hárkov (automaticky)
+130 Maximálny počet typov rozloženia na diel
+131 Poradie optimalizácie a riešiče
+132 Časové limity riešiča
+133 Rezerva typov a poradca
+134 Náklady na rozloženie
+135 Zásobník rozložení
+136 Dolná hranica typov rozloženia
+137 Reprodukovateľnosť a vyrovnávacia pamäť
+138 Spresnenie dvoch alebo troch rozložení
+139 Režimy výpočtu
+140 Konfliktné prepínače
+141 Čo bráni zlepšeniu
+142 Individuálna tolerancia dielu
+143 Náklad, laky a prázdne hodnoty
+144 Parametre nastavované iba v aplikácii
+145 Jazyk
+146 Motív
+147 Mierka rozhrania
+148 Schémy hárkov
+149 prázdna pozícia
+150 Fól.: razba fólie za tepla; Raz.: razba; Slep.: slepotlač; VL 1 / VL 2: vodné laky podľa prechodu; UV: UV lak; REVERS: rub; PMS: farby Pantone. Pozície sa počas celého nákladu nemenia.
+151 nerozpoznaná farba
+152 bez fólie
+153 Rub
+154 Líc
+155 bez farieb
+156 podávanie po stĺpcoch ↓
+157 podávanie po riadkoch →
+158 čistých hárkov
+159 ČIASTOČNÝ
+160 prázdnych pozícií
+161 farieb
+162 Pozície
+163 Fólia (farba)
+164 Razba / Slepotlač
+165 Vodný lak, 1. prechod (líc)
+166 Vodný lak, 2. prechod (líc)
+167 UV lak (líc)
+168 CMYK
+169 Rub: farby; VL 1; VL 2; UV
+170 Hárok:
+171 Vstupné stĺpce:
+172 Aktívne nastavenia:
+173 Skontrolovať aktualizácie
+174 Systémový
+175 Tmavý
+176 Výpočet
+177 Parametre
+178 Čo je nové
+179 Kalkulačka plánovania tlače
+180 Verzia
+181 Vstupný zošit
+182 Súbor noriem prípravy stroja
+183 Priečinok výsledkov
+184 Prehľadávať
+185 Vytvoriť tlačový plán
+186 Zrušiť výpočet
+187 Zastavuje sa…
+188 Súhrn posledného výpočtu
+189 Skontrolovať vstupný zošit
+190 Použiť alternatívu…
+191 Porovnať výsledky…
+192 Šablóna vstupného súboru…
+193 Pravidlá spracovania
+194 Otvoriť výsledok
+195 Otvoriť PDF schém
+196 Otvoriť priečinok výsledkov
+197 Otvoriť protokoly
+198 Súbor nastavení
+199 Protokol
+200 Farby a laky
+201 Fólia a razba
+202 Náklad, tolerancia, príprava stroja
+203 Riešič a čas
+204 Režim výpočtu
+205 Odhad
+206 Zrušiť
+207 Pamätať si moje nastavenia
+208 Obnoviť predvolené nastavenia
+209 Vymazať vyrovnávaciu pamäť riešiča
+210 Zavrieť
+211 Použiť vybrané
+212 Scenár
+213 Rozloženia
+214 Porušenia
+215 Hodnotenie
+216 Úroveň
+217 Riadok
+218 Správa
+219 Akcia
+220 Pásov na hárok (dlhšia strana)
+221 Dielov v páse (kratšia strana)
+222 Minimum čistých hárkov na typ rozloženia
+223 Miešať CMYK a Pantone na jednom hárku
+224 Miešať diely s UV lakom a bez UV
+225 Slepotlač na hárku
+226 Razba na hárku
+227 Tolerancia navyše, %
+228 Tolerancia menej, %
+229 Použiť toleranciu najviac pre N dielov
+230 Používať normy prípravy stroja
+231 Povoliť nákup ďalších klišé na fóliu
+232 Čiastočný zvyškový hárok (prázdne pozície)
+233 Skladové diely: bez limitu tolerancie navyše
+234 Skladové diely (zoznam)
+235 Vyrovnávacia pamäť riešiča
+236 Možno miešať s dielmi bez slepotlače
+237 Jeden prvok fólie v páse
+238 Jeden prvok fólie a diely bez fólie
+239 Rôzne prvky fólie a diely bez fólie
+240 Čítanie a kontrola údajov
+241 Autokontrola výsledku
+242 Zrušené používateľom.
+243 Výpočet zrušený
+244 Zastavuje sa výpočet…
+245 Existujú porušenia
+246 CHYBA
+247 Chyba
+248 Upozornenie
+249 Heuristické hľadanie: variant {0}/{1}
+250 Presný model: skupina {0}/{1} ({2} dielov)
+251 Hotovo: {0} rozložení, {1} čistých hárkov, stav: {2}, autokontrola: {3}
+252 žiadny
+253 Modrý rámik
+254 plný
+255 prerušovaný
+256 dvojitý
+257 iba rub
+258 obe strany
+259 pozície sa počas celého nákladu nemenia
+260 výplň: {0}
+@position one={count} pozícia | few={count} pozície | many={count} pozície | other={count} pozícií
+@column one={count} stĺpec | few={count} stĺpce | many={count} stĺpca | other={count} stĺpcov
+@row one={count} riadok | few={count} riadky | many={count} riadka | other={count} riadkov
+@flow one={count} pás fólie | few={count} pásy fólie | many={count} pásu fólie | other={count} pásov fólie

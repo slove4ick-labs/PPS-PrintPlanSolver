@@ -1,0 +1,267 @@
+!name=Română
+!fallback=en
+!lacquer_keywords=lac,mat,lucios,luciu,apă,uv,sidef,glitter,structur,textur,nisip,metaliz,grund,primer
+001 Tipuri de coli
+002 Scheme
+003 Matricea de distribuție
+004 Rezumatul pieselor
+005 Verificare
+006 Autoverificare
+007 Variante de calcul
+008 Probleme
+009 Piese
+010 Reguli
+011 Rezerva de tipuri
+012 Blocarea grupurilor
+013 Costul tipurilor
+014 Dispuneri alternative
+015 Obstacole
+016 Durata etapelor
+017 Grafic al variantelor
+018 Piesă
+019 Tiraj solicitat
+020 Culori față
+021 Lac pe bază de apă, trecerea 1
+022 Lac pe bază de apă, trecerea 2
+023 Lac UV față
+024 Folie
+025 Embosare
+026 Debosare
+027 Poziții de clișee pentru folie
+028 Cod
+029 Număr nou de articol
+030 Culoarea foliei
+031 Elemente de ștanțare cu folie
+032 Toleranță în plus a piesei, %
+033 Toleranță în minus a piesei, %
+034 Nr.
+035 Comandat, buc.
+036 Tipărit, buc.
+037 Stare
+038 Piese pe coală (nr. nume:poziții)
+039 Coli nete
+040 Da
+041 Nu
+042 Permis
+043 Interzis
+044 Doar coală omogenă
+045 Un element fără embosare
+046 Orice amestec
+047 Combinat cu piese fără debosare
+048 Un singur element pe bandă
+049 Un element și piese fără folie
+050 Elemente de folie diferite, fără piese simple
+051 Elemente de folie diferite și piese simple
+052 Ușor
+053 Mediu
+054 Greu
+055 Manual
+056 Date de intrare și norme
+057 Euristică
+058 Model exact pe grupuri
+059 Consilier pentru reducerea tipurilor
+060 Costul tipului de dispunere
+061 Rezultat Excel
+062 Scheme PDF
+063 Fol.:
+064 Emb.:
+065 Deb.:
+066 LA 1:
+067 LA 2:
+068 UV:
+069 VERSO:
+070 VERSO LA 1:
+071 VERSO LA 2:
+072 VERSO UV:
+073 PMS:
+074 Holograma
+075 Aur roz
+076 Argintiu
+077 Auriu
+078 Cupru
+079 Bronz
+080 Alb
+081 Negru
+082 Vișiniu
+083 Roșu
+084 Zmeuriu
+085 Roz
+086 Portocaliu
+087 Galben
+088 Chihlimbar
+089 Verde
+090 Turcoaz
+091 Albastru deschis
+092 Albastru
+093 Violet
+094 Gri
+095 Maro
+096 Bej
+097 Sidefat
+098 Transparent
+099 Culoare nerecunoscută
+100 Coală
+101 Tip de coală
+102 Dispunere
+103 Poziție
+104 Material folie
+105 Clișeu pentru folie
+106 Bandă de folie
+107 Lac pe bază de apă
+108 Lac UV
+109 Verso
+110 Reglaj
+111 Piese de stoc
+112 Pantone
+113 Geometria colii
+114 Față și verso
+115 Numărul și numele culorilor
+116 Amestec CMYK și Pantone pe o coală
+117 Lac UV amestecat cu piese fără UV
+118 Folie și piese fără folie pe o coală
+119 Materiale de folie diferite pe o coală
+120 Elemente de folie pe o bandă
+121 Embosare pe coală
+122 Debosare pe coală
+123 Coală reziduală parțială
+124 Toleranța tirajului
+125 Norme de reglaj
+126 Poziții de folie pe piesă pe o coală
+127 Achiziția clișeelor pentru folie
+128 Benzi de folie (limita mașinii)
+129 Numărul de coli (automat)
+130 Număr maxim de tipuri de dispunere pe piesă
+131 Ordinea de optimizare și solvere
+132 Limite de timp ale solverului
+133 Rezerva de tipuri și consilierul
+134 Costul dispunerii
+135 Bazin de dispuneri
+136 Limita inferioară a tipurilor de dispunere
+137 Reproductibilitate și cache
+138 Rafinarea a două sau trei dispuneri
+139 Moduri de calcul
+140 Comutatoare în conflict
+141 Ce împiedică îmbunătățirea
+142 Toleranță specifică piesei
+143 Tiraj, lacuri și valori goale
+144 Parametri setați doar în aplicație
+145 Limbă
+146 Temă
+147 Scara interfeței
+148 Schemele colilor
+149 poziție goală
+150 Fol.: ștanțare cu folie la cald; Emb.: embosare; Deb.: debosare; LA 1 / LA 2: lacuri pe bază de apă pe treceri; UV: lac UV; VERSO: verso; PMS: culori Pantone. Pozițiile rămân neschimbate pe tot parcursul tirajului.
+151 culoare nerecunoscută
+152 fără folie
+153 Verso
+154 Față
+155 fără cerneluri
+156 alimentare pe coloane ↓
+157 alimentare pe rânduri →
+158 coli nete
+159 PARȚIAL
+160 poziții goale
+161 cerneluri
+162 Poziții
+163 Folie (culoare)
+164 Embosare / Debosare
+165 Lac pe bază de apă, trecerea 1 (față)
+166 Lac pe bază de apă, trecerea 2 (față)
+167 Lac UV (față)
+168 CMYK
+169 Verso: cerneluri; LA 1; LA 2; UV
+170 Coală:
+171 Coloane de intrare:
+172 Setări active:
+173 Căutați actualizări
+174 Sistem
+175 Întunecat
+176 Calcul
+177 Parametri
+178 Noutăți
+179 Calculator de planificare a tipăririi
+180 Versiune
+181 Registru de intrare
+182 Fișier cu norme de reglaj
+183 Dosar de rezultate
+184 Răsfoiți
+185 Generează planul de tipărire
+186 Anulează calculul
+187 Se oprește…
+188 Rezumatul ultimului calcul
+189 Verifică registrul de intrare
+190 Aplică alternativa…
+191 Compară rezultatele…
+192 Șablon pentru fișierul de intrare…
+193 Reguli de procesare
+194 Deschide rezultatul
+195 Deschide PDF-ul schemelor
+196 Deschide dosarul de rezultate
+197 Deschide jurnalele
+198 Fișier de setări
+199 Jurnal
+200 Cerneluri și lacuri
+201 Folie și embosare
+202 Tiraj, toleranță, reglaj
+203 Solver și timp
+204 Mod de calcul
+205 Estimare
+206 Anulează
+207 Ține minte setările mele
+208 Restabilește setările implicite
+209 Golește cache-ul solverului
+210 Închide
+211 Aplică selecția
+212 Scenariu
+213 Dispuneri
+214 Încălcări
+215 Scor
+216 Nivel
+217 Rând
+218 Mesaj
+219 Acțiune
+220 Benzi pe coală (latura lungă)
+221 Piese pe bandă (latura scurtă)
+222 Minimum de coli nete pe tip de dispunere
+223 Amestecă CMYK și Pantone pe o coală
+224 Amestecă piese cu și fără lac UV
+225 Debosare pe o coală
+226 Embosare pe o coală
+227 Toleranță în plus, %
+228 Toleranță în minus, %
+229 Aplică toleranța pentru cel mult N piese
+230 Folosește normele de reglaj
+231 Permite achiziția de clișee suplimentare pentru folie
+232 Coală reziduală parțială (poziții goale)
+233 Piese de stoc: fără limită de toleranță în plus
+234 Piese de stoc (listă)
+235 Cache-ul solverului
+236 Poate fi amestecat cu piese fără debosare
+237 Un element de folie pe bandă
+238 Un element de folie și piese fără folie
+239 Elemente de folie diferite și piese fără folie
+240 Citirea și verificarea datelor
+241 Autoverificarea rezultatului
+242 Anulat de utilizator.
+243 Calcul anulat
+244 Se oprește calculul…
+245 Există încălcări
+246 EROARE
+247 Eroare
+248 Avertisment
+249 Căutare euristică: varianta {0}/{1}
+250 Model exact: grupul {0}/{1} ({2} piese)
+251 Gata: {0} dispuneri, {1} coli nete, stare: {2}, autoverificare: {3}
+252 fără
+253 Chenar albastru
+254 continuu
+255 întrerupt
+256 dublu
+257 doar verso
+258 ambele fețe
+259 pozițiile rămân neschimbate pe tot parcursul tirajului
+260 umplere: {0}
+@position one={count} poziție | few={count} poziții | other={count} de poziții
+@column one={count} coloană | few={count} coloane | other={count} de coloane
+@row one={count} rând | few={count} rânduri | other={count} de rânduri
+@flow one={count} bandă de folie | few={count} benzi de folie | other={count} de benzi de folie

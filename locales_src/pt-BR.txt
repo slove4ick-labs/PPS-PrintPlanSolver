@@ -1,0 +1,267 @@
+!name=Português (Brasil)
+!fallback=en
+!lacquer_keywords=verniz,fosco,brilh,aquoso,uv,perolado,glitter,textura,areia,metálico,primer
+001 Tipos de folha
+002 Esquemas
+003 Matriz de distribuição
+004 Resumo das peças
+005 Verificação
+006 Autoverificação
+007 Variantes de cálculo
+008 Problemas
+009 Peças
+010 Regras
+011 Reserva de tipos
+012 Bloqueio de grupos
+013 Custo dos tipos
+014 Imposições alternativas
+015 Bloqueios
+016 Tempo por etapa
+017 Gráfico de variantes
+018 Peça
+019 Quantidade solicitada
+020 Cores da frente
+021 Verniz aquoso, 1ª passada
+022 Verniz aquoso, 2ª passada
+023 Verniz UV da frente
+024 Hot stamping
+025 Relevo
+026 Baixo-relevo
+027 Posições de clichê de hot stamping
+028 Código
+029 Novo número do item
+030 Cor da lâmina
+031 Elementos de hot stamping
+032 Tolerância para mais da peça, %
+033 Tolerância para menos da peça, %
+034 Nº
+035 Pedido, un.
+036 Impresso, un.
+037 Status
+038 Peças na folha (nº nome:posições)
+039 Folhas líquidas
+040 Sim
+041 Não
+042 Permitido
+043 Proibido
+044 Somente folha homogênea
+045 Um elemento sem relevo
+046 Qualquer mistura
+047 Combinado com peças sem baixo-relevo
+048 Somente um elemento por faixa
+049 Um elemento e peças sem hot stamping
+050 Elementos de lâmina diferentes sem peças simples
+051 Elementos de lâmina diferentes e peças simples
+052 Leve
+053 Médio
+054 Pesado
+055 Manual
+056 Entrada e normas
+057 Heurística
+058 Modelo exato por grupos
+059 Consultor de redução de tipos
+060 Custo do tipo de imposição
+061 Resultado em Excel
+062 Esquemas em PDF
+063 HS:
+064 Rel.:
+065 Baixo:
+066 VA 1:
+067 VA 2:
+068 UV:
+069 VERSO:
+070 VERSO VA 1:
+071 VERSO VA 2:
+072 VERSO UV:
+073 PMS:
+074 Holograma
+075 Ouro rosé
+076 Prata
+077 Ouro
+078 Cobre
+079 Bronze
+080 Branco
+081 Preto
+082 Bordô
+083 Vermelho
+084 Framboesa
+085 Rosa
+086 Laranja
+087 Amarelo
+088 Âmbar
+089 Verde
+090 Turquesa
+091 Azul-claro
+092 Azul
+093 Violeta
+094 Cinza
+095 Marrom
+096 Bege
+097 Perolado
+098 Transparente
+099 Cor não reconhecida
+100 Folha
+101 Tipo de folha
+102 Imposição
+103 Posição
+104 Material da lâmina
+105 Clichê de hot stamping
+106 Faixa de hot stamping
+107 Verniz aquoso
+108 Verniz UV
+109 Verso
+110 Acerto
+111 Peças em estoque
+112 Pantone
+113 Geometria da folha
+114 Frente e verso
+115 Quantidade e nomes das cores
+116 Mistura de CMYK e Pantone em uma folha
+117 Verniz UV misturado com peças sem UV
+118 Hot stamping e peças sem hot stamping em uma folha
+119 Materiais de lâmina diferentes em uma folha
+120 Elementos de hot stamping em uma faixa
+121 Relevo na folha
+122 Baixo-relevo na folha
+123 Folha residual parcial
+124 Tolerância de tiragem
+125 Normas de acerto
+126 Posições de hot stamping por peça em uma folha
+127 Compra de clichês de hot stamping
+128 Faixas de hot stamping (limite da máquina)
+129 Quantidade de folhas (automática)
+130 Máximo de tipos de imposição por peça
+131 Ordem de otimização e solucionadores
+132 Limites de tempo do solucionador
+133 Reserva de tipos e consultor
+134 Custo da imposição
+135 Conjunto de imposições
+136 Limite inferior de tipos de imposição
+137 Reprodutibilidade e cache
+138 Refinamento de duas ou três imposições
+139 Modos de cálculo
+140 Chaves em conflito
+141 O que impede a melhoria
+142 Tolerância específica da peça
+143 Quantidade, vernizes e valores vazios
+144 Parâmetros definidos somente no aplicativo
+145 Idioma
+146 Tema
+147 Escala da interface
+148 Esquemas de folha
+149 posição vazia
+150 HS: hot stamping; Rel.: relevo; Baixo: baixo-relevo; VA 1 / VA 2: vernizes aquosos por passada; UV: verniz UV; VERSO: verso; PMS: cores Pantone. As posições permanecem inalteradas durante toda a tiragem.
+151 cor não reconhecida
+152 sem hot stamping
+153 Verso
+154 Frente
+155 sem tintas
+156 alimentação por colunas ↓
+157 alimentação por linhas →
+158 folhas líquidas
+159 PARCIAL
+160 posições vazias
+161 tintas
+162 Posições
+163 Hot stamping (cor)
+164 Relevo / Baixo-relevo
+165 Verniz aquoso, 1ª passada (frente)
+166 Verniz aquoso, 2ª passada (frente)
+167 Verniz UV (frente)
+168 CMYK
+169 Verso: tintas; VA 1; VA 2; UV
+170 Folha:
+171 Colunas de entrada:
+172 Configurações ativas:
+173 Verificar atualizações
+174 Sistema
+175 Escuro
+176 Cálculo
+177 Parâmetros
+178 Novidades
+179 Calculadora de planejamento de impressão
+180 Versão
+181 Pasta de trabalho de entrada
+182 Arquivo de normas de acerto
+183 Pasta de resultados
+184 Procurar
+185 Gerar plano de impressão
+186 Cancelar cálculo
+187 Parando…
+188 Resumo do último cálculo
+189 Verificar pasta de trabalho de entrada
+190 Aplicar alternativa…
+191 Comparar resultados…
+192 Modelo do arquivo de entrada…
+193 Regras de processamento
+194 Abrir resultado
+195 Abrir PDF dos esquemas
+196 Abrir pasta de resultados
+197 Abrir registros
+198 Arquivo de configurações
+199 Registro
+200 Tintas e vernizes
+201 Hot stamping e relevo
+202 Quantidade, tolerância, acerto
+203 Solucionador e tempo
+204 Modo de cálculo
+205 Estimativa
+206 Cancelar
+207 Lembrar minhas configurações
+208 Restaurar configurações padrão
+209 Limpar cache do solucionador
+210 Fechar
+211 Aplicar seleção
+212 Cenário
+213 Imposições
+214 Violações
+215 Pontuação
+216 Nível
+217 Linha
+218 Mensagem
+219 Ação
+220 Faixas por folha (lado longo)
+221 Peças por faixa (lado curto)
+222 Mínimo de folhas líquidas por tipo de imposição
+223 Misturar CMYK e Pantone em uma folha
+224 Misturar peças com e sem verniz UV
+225 Baixo-relevo em uma folha
+226 Relevo em uma folha
+227 Tolerância para mais, %
+228 Tolerância para menos, %
+229 Aplicar tolerância a no máximo N peças
+230 Usar normas de acerto
+231 Permitir a compra de clichês de hot stamping adicionais
+232 Folha residual parcial (posições vazias)
+233 Peças em estoque: sem limite de tolerância para mais
+234 Peças em estoque (lista)
+235 Cache do solucionador
+236 Pode ser misturado com peças sem baixo-relevo
+237 Um elemento de hot stamping por faixa
+238 Um elemento de hot stamping e peças sem hot stamping
+239 Elementos de hot stamping diferentes e peças sem hot stamping
+240 Lendo e verificando os dados
+241 Autoverificação do resultado
+242 Cancelado pelo usuário.
+243 Cálculo cancelado
+244 Parando o cálculo…
+245 Há violações
+246 ERRO
+247 Erro
+248 Aviso
+249 Busca heurística: variante {0}/{1}
+250 Modelo exato: grupo {0}/{1} ({2} peças)
+251 Concluído: {0} imposições, {1} folhas líquidas, status: {2}, autoverificação: {3}
+252 nenhum
+253 Borda azul
+254 contínua
+255 tracejada
+256 dupla
+257 somente verso
+258 ambos os lados
+259 as posições permanecem inalteradas durante toda a tiragem
+260 preenchimento: {0}
+@position one={count} posição | many={count} posições | other={count} posições
+@column one={count} coluna | many={count} colunas | other={count} colunas
+@row one={count} linha | many={count} linhas | other={count} linhas
+@flow one={count} faixa de hot stamping | many={count} faixas de hot stamping | other={count} faixas de hot stamping

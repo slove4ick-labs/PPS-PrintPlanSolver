@@ -1,0 +1,2440 @@
+{
+  "locale": "ro",
+  "name": "Română",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lac",
+      "mat",
+      "lucios",
+      "luciu",
+      "apă",
+      "uv",
+      "sidef",
+      "glitter",
+      "structur",
+      "textur",
+      "nisip",
+      "metaliz",
+      "grund",
+      "primer"
+    ]
+  },
+  "sheets": {
+    "types": "Tipuri de coli",
+    "schemes": "Scheme",
+    "matrix": "Matricea de distribuție",
+    "summary": "Rezumatul pieselor",
+    "check": "Verificare",
+    "selfcheck": "Autoverificare",
+    "variants": "Variante de calcul",
+    "problems": "Probleme",
+    "parts": "Piese",
+    "rules": "Reguli",
+    "reserve": "Rezerva de tipuri",
+    "blocking": "Blocarea grupurilor",
+    "price": "Costul tipurilor",
+    "alts": "Dispuneri alternative",
+    "blockers": "Obstacole",
+    "timing": "Durata etapelor",
+    "variant_chart": "Grafic al variantelor"
+  },
+  "common_text": {
+    "Перевірка": "Verificare",
+    "Деталі": "Piese",
+    "ВД лак 1-ий прогін": "Lac pe bază de apă, trecerea 1",
+    "ВД-лак 2-ий прогін": "Lac pe bază de apă, trecerea 2",
+    "Конгрев": "Embosare",
+    "Код": "Cod",
+    "Чистих аркушів": "Coli nete",
+    "Так": "Da",
+    "Ні": "Nu",
+    "Дозволено": "Permis",
+    "Заборонено": "Interzis",
+    "Тільки однорідний аркуш": "Doar coală omogenă",
+    "Один елемент + без конгреву": "Un element fără embosare",
+    "Будь-який мікс": "Orice amestec",
+    "Разом із деталями без Debossing": "Combinat cu piese fără debosare",
+    "У стовпці лише один елемент": "Un singur element pe bandă",
+    "Один елемент і деталі без фольги": "Un element și piese fără folie",
+    "Різні елементи фольги, крім деталей без фольги": "Elemente de folie diferite, fără piese simple",
+    "Різні елементи фольги + елементи без фольги": "Elemente de folie diferite și piese simple",
+    "Легкий": "Ușor",
+    "Середній": "Mediu",
+    "Важкий": "Greu",
+    "Ручний": "Manual",
+    "Матеріал фольги": "Material folie",
+    "Мікс УФ-лаку з деталями без УФ": "Lac UV amestecat cu piese fără UV",
+    "Конгрев на аркуші": "Embosare pe coală",
+    "Debossing на аркуші": "Debosare pe coală",
+    "Резерв типів і порадник": "Rezerva de tipuri și consilierul",
+    "УФ-лак (лице)": "Lac UV (față)",
+    "Вхідний файл": "Registru de intrare",
+    "Скасувати розрахунок": "Anulează calculul",
+    "Зупинка…": "Se oprește…",
+    "Файл налаштуваннь": "Fișier de setări",
+    "Застосувати вибраний": "Aplică selecția",
+    "Типів аркушів": "Dispuneri",
+    "Рівень": "Nivel",
+    "Рядок": "Rând",
+    "Повідомлення": "Mesaj",
+    "Читання та перевірка даних": "Citirea și verificarea datelor",
+    "Самоперевірка результату": "Autoverificarea rezultatului",
+    "Скасовано користувачем.": "Anulat de utilizator.",
+    "Розрахунок скасовано": "Calcul anulat",
+    "Зупинка розрахунку…": "Se oprește calculul…",
+    "Є порушення": "Există încălcări",
+    "ПОМИЛКА": "EROARE",
+    "Помилка": "Eroare",
+    "Попередження": "Avertisment",
+    "Основний результат": "Rezultatul principal",
+    "Проблем не виявлено": "Nu au fost găsite probleme",
+    "Етап": "Etapă",
+    "Старт, с": "Început, s",
+    "Тривалість, с": "Durată, s",
+    "Час процесора, с": "Timp CPU, s",
+    "Процесор / тривалість": "CPU / durată",
+    "Викликів CP-SAT": "Apeluri CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Apeluri PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Limita de timp atinsă",
+    "Оптимум доведено": "Optim demonstrat",
+    "Кількість": "Număr",
+    "Примітка": "Notă",
+    "Найкращі (Парето)": "Cel mai bun (Pareto)",
+    "Інші": "Altele",
+    "так": "da",
+    "ні": "nu",
+    "Елементи тиснення фольгою": "Elemente de ștanțare cu folie la cald",
+    "Застосувати варіант": "Aplică varianta",
+    "введіть числа секунд": "introduceți secundele ca numere",
+    "Помилка автооновлення": "Eroare la actualizarea automată",
+    "очікувався JSON-об’єкт": "se aștepta un obiect JSON",
+    "Не вдалося прибрати тимчасовий updater": "Nu s-a putut șterge programul temporar de actualizare",
+    "Не вдалося записати журнал автооновлення": "Nu s-a putut scrie jurnalul actualizării",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Perechi de comutatoare care au schimbat cel mai mult rezultatul; 0 = nu se calculează.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automat: până la 4 procese, câte unul la 2 nuclee de CPU; 1 = secvențial.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Procese de lucru CP-SAT. În modul determinist, acest număr (nu nucleele PC-ului) determină rezultatul.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Câte alte dispuneri cu același număr de tipuri de dispunere se afișează (foaia „Dispuneri alternative”); 0 = nu se caută.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Pentru comparația cu alt PC: „Cache-ul solverului” = Da — pornirea calculului depinde de rulările anterioare de pe acest PC. Pentru rezultate identice pe ambele PC-uri setați „Cache-ul solverului” = Nu (fila „Solver și timp”) și recalculați.",
+    " (різні елементи і деталі без фольги дозволені)": " (elemente diferite și piese fără folie permise)",
+    " (різні елементи, без деталей без фольги)": " (elemente diferite, fără piese fără folie)",
+    " і один елемент фольги (деталі без фольги дозволені)": " și un element de folie (piese fără folie permise)",
+    " і один елемент фольги без деталей без фольги": " și un element de folie fără piese fără folie",
+    "1 Читання входу і норм": "1 Citirea datelor de intrare și a normelor",
+    "10 Excel-результат": "10 Rezultat Excel",
+    "11 PDF схем": "11 PDF cu scheme",
+    "12 Самоперевірка V01–V54": "12 Autoverificare V01–V54",
+    "2 Евристика": "2 Euristică",
+    "3 Точна модель по групах": "3 Model exact pe grup",
+    "4 Порадник «що прибере тип»": "4 Consilierul „ce elimină o dispunere”",
+    "5 Блокування груп": "5 Blocarea grupurilor",
+    "6 Ціна типів": "6 Costul dispunerilor",
+    "7 Альтернативні розкладки": "7 Dispuneri alternative",
+    "8 Що заважає": "8 Ce împiedică îmbunătățirea",
+    "9 Варіанти розрахунку": "9 Variante de calcul",
+    "CMYK і Pantone": "CMYK și Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: minimul de dispuneri, apoi de coli",
+    "Debossing і без": "Debosare și fără",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minim demonstrat global",
+    "PDF схем існує, сторінок = типів": "PDF-ul cu scheme există, pagini = dispuneri",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "„Dispuneri alternative” (verificare completă v3.3.0): fiecare dispunere completă; cerneluri, lacuri, CMYK/Pantone, embosare, debosare, compatibilitate, clișee, benzi de folie; limita de dispuneri pe piesă; toate piesele grupului acoperite; toleranță și N comun; coli incl. reglaj cel mult +% față de rezultatul principal",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "„Clișee de cumpărat” = poziții maxime pe o dispunere − clișee de intrare; fără cumpărare — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "„Poziții de clișee pentru folie”: pozițiile piesei pe o dispunere nu o depășesc",
+    "«Резерв типів» присутній": "„Rezerva de tipuri” este prezentă",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "„Rezerva de tipuri”: suma dispunerilor = rezultat; limită ≤ dispuneri; suma limitelor = „Verificare”; grupuri = număr independent",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "„Tipuri de coli”: Cod și Număr nou de articol — aceleași piese, ordine și poziții ca în „Piese pe coală”; fiecare pe un rând nou",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "„Tipuri de coli”: ambele treceri de lac pe bază de apă / lac UV / Folie / Embosare — poziții pe coală; „Lacuri” — pe părți; „…: piese” — „#Nr:poziții” ale fiecărei piese",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "„Costul dispunerilor”: „Pareto = da” numai pentru rândurile nedominate; rândul rezultatului principal = rezultatul",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Toleranțe specifice pieselor: „Toleranța piesei, %” = valorile de intrare",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informativ — nu este necesară nicio acțiune",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informativ — majusculele, spațiile în plus și literele chirilice/latine asemănătoare nu fac un lac sau o folie diferite",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informativ: 0 sau gol = numărul de poziții ale piesei pe o coală nu este limitat",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informativ: calculat ca în 3.6.7. Se recomandă coloanele „Culoarea foliei” și „Elemente de ștanțare cu folie la cald” (conversie: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informativ; introduceți un tiraj dacă piesa este necesară",
+    "Інших розкладок не знайдено": "Nu au fost găsite alte dispuneri",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Fără norme de reglaj",
+    "Без точної моделі (лише евристика)": "Fără modelul exact (doar euristică)",
+    "ВД лак 1-ий прогін (зворот)": "Lac pe bază de apă, trecerea 1 (verso)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Lac pe bază de apă trecerea 2 și fără",
+    "ВД-лак 2-ий прогін (зворот)": "Lac pe bază de apă, trecerea 2 (verso)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Variante: „Diferența de coli nete” = nete − nete ale rezultatului principal; „cel mai bun (Pareto)” = nedominat; concluzie după colile nete",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Variante: „setările implicite” calculate cu aceeași metodă ca rezultatul principal",
+    "Варіанти: метод стандартного рядка": "Variante: metoda rândului implicit",
+    "Варіанти: перший рядок = основний результат": "Variante: primul rând = rezultatul principal",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Variante: diferența de coli nete, Pareto, concluzie",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nu au fost găsite variante fără încălcări mai bune decât rezultatul principal.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Registrul de intrare neschimbat (SHA-256 înainte = după)",
+    "Відхилення і % відхилення пораховані правильно": "Diferența și diferența în % sunt calculate corect",
+    "Деталь на будь-якій кількості типів аркушів": "O piesă pe orice număr de dispuneri",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "O piesă amplasată pe o coală nu are mesajul „nu poate fi amplasată”; un element de folie ale cărui clișee nu umplu o bandă este amplasat numai cu cumpărarea de clișee sau cu o coală parțială (banda conține doar acel element și poziții goale)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Piese de stoc: numai piesele selectate nu au limită de surplus; surplusul nu se numără în N; stare „Stoc”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Piese față-verso împreună cu piese doar pe față",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Piese cu și fără verso — conform comutatorului",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Piesele din grupuri de compatibilitate diferite nu împart niciodată o coală",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Înainte de primul „+” este fața, tot ce urmează este verso. Verificați foaia „Piese”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Adăugați un cuvânt-cheie în settings.json → foil_materials sau corectați culoarea (argintiu / auriu …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Adăugați un cuvânt-cheie în settings.json → foil_materials sau corectați numele (argintiu / auriu …)",
+    "Допуск угору деталі, %": "Toleranța în plus a piesei, %",
+    "Допуск униз деталі, %": "Toleranța în minus a piesei, %",
+    "Доуточнення 2–3 типів": "Rafinarea a 2–3 dispuneri",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Nu este necesară nicio acțiune; dacă piesa are folie, completați „Culoarea foliei”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Euristică (solverele exacte sunt dezactivate sau neinstalate)",
+    "Елементи фольги в одному потоці": "Elemente de folie pe o bandă",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Nicio piesă nu are 0 buc. (cu excepția „nu poate fi amplasată” confirmat independent, cu un motiv în „Probleme”)",
+    "З нормами приладки": "Cu norme de reglaj",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Pentru a aplica setările unei variante, folosiți „Aplică varianta…”.",
+    "Калькулятор розкладки": "Calculator de dispuneri",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Fiecare dispunere: pozițiile pieselor + goale = pozițiile colii; goale numai dacă este permisă o coală parțială",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Fără coloane sau rânduri „Reglaj” / „Coli de emis” în rezultat; fără coloane ascunse",
+    "Колір фольги (як у файлі)": "Culoarea foliei (ca în fișier)",
+    "Макс. позицій на аркуші (фольга)": "Poziții maxime pe o coală (folie)",
+    "Матриця розподілу = позицій × аркушів": "Matricea de distribuție = poziții × coli",
+    "Мікс CMYK і Pantone": "Amestec CMYK și Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Piese cu și fără folie pe o coală",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Piese cu și fără lac pe bază de apă în trecerea a 2-a",
+    "Надруковано = сума по типах": "Tipărit = suma pe dispuneri",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Cele mai bune variante fără încălcări (foaia „Variante de calcul”):",
+    "Недодрук, шт": "Deficit, buc.",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Nu există două dispuneri identice (ar fi fost unificate)",
+    "Немає жодної деталі": "Nu există piese",
+    "Немає жодної деталі з тиражем більше нуля": "Nu există nicio piesă cu tiraj mai mare decât zero",
+    "Немає файла норм": "Fără fișier de norme",
+    "Обрано": "Selectat",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Elementele identice cu note diferite se numără ca clișee diferite — ștergeți nota dacă este același clișeu",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Estimare cu setările curente; minimul exact se cunoaște după calcul",
+    "Пари перемикачів і пошук N / допуску": "Perechi de comutatoare și căutarea N / toleranței",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Verificați valoarea — poate fi o notă, nu un lac (piesele cu „lacuri” diferite nu vor împărți o coală)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Verificați numărul de cerneluri din foaia „Piese”; separatorul standard este „;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Dați ambele fișiere AI-ului: șablonul arată formatul, ghidul condițiile.",
+    "Порадник: застосована порада прибирає тип": "Consilier: un sfat aplicat elimină o dispunere",
+    "Порадник: застосована порада справді прибирає тип": "Consilier: un sfat aplicat elimină cu adevărat o dispunere",
+    "Порушень допуску": "Încălcări ale toleranței",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Căutare: N minim de piese cu toleranță fără încălcări",
+    "Пошук: найменше достатнє N деталей з допуском": "Căutare: cel mai mic N suficient de piese cu toleranță",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Reguli pentru prima și a doua trecere de lac pe bază de apă pe fiecare parte",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Regula CMYK / Pantone (față și verso separat)",
+    "Правило різних матеріалів фольги": "Regula pentru materiale de folie diferite",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Regula: piese cu și fără folie pe o coală",
+    "Пропущено: тираж = 0": "Sărit: tiraj = 0",
+    "Пул розкладок: головна модель": "Bazinul de dispuneri: modelul principal",
+    "Пул розкладок: збір": "Bazinul de dispuneri: colectare",
+    "Підсумки «Перевірки» = сумам по типах": "Totalurile din „Verificare” = sume pe dispuneri",
+    "Підсумок": "Rezumat",
+    "Різниця чистих аркушів": "Diferența de coli nete",
+    "Різні матеріали фольги": "Materiale de folie diferite",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Nicio piesă sau regulă singură nu a putut elimina o dispunere",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Setări implicite (aceeași metodă, limită de timp scurtă)",
+    "Статус відповідає порушенням": "Starea corespunde încălcărilor",
+    "Створено два файли:": "Au fost create două fișiere:",
+    "Схема є для кожного типу": "Există o schemă pentru fiecare dispunere",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Schemă: numărul de cerneluri din antet = „Tipuri de coli”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Schemă: etichetele Fol. / Emb. / Deb. / LA 1 / LA 2 / UV / CMYK / P / Verso corespund piesei (față și verso)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Schemă: un singur material de folie pe bandă; limita benzilor de folie",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Schemă: toate celulele, numerele pieselor = pozițiile dispunerii",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Scheme (Excel) fără „emiterea … coli”; antetele schemelor arată numai coli nete",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Scheme: Cod, Număr nou de articol și „Folie (culoare)” în legendă = registrul de intrare",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Scheme: legenda este în dreapta grilei, după o coloană goală, și nu se suprapune cu schema",
+    "Сценарії по одному параметру": "Scenarii cu un singur parametru",
+    "Так — глобально": "Da — global",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Termenul „Coli nete” este folosit în tot rezultatul (termenul vechi lipsește)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Dispuneri ↔ coli nete (verde — cel mai bun, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Tiraj = 0 — rândul va fi sărit",
+    "Тираж кожного типу ≥ мінімуму": "Tirajul fiecărei dispuneri ≥ minim",
+    "УФ і без УФ": "UV și fără UV",
+    "УФ-лак (зворот)": "Lac UV (verso)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "Lac UV: cel mult un tip pe parte; regula de amestec",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "Lac UV: pozițiile din „Tipuri de coli” = pozițiile pieselor UV",
+    "Увага": "Atenție",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Toate piesele de intrare sunt în rezumat, tirajele coincid",
+    "Усі листи результату присутні": "Toate colile rezultatului sunt prezente",
+    "Усі мікси дозволені": "Toate amestecurile permise",
+    "Усі мікси заборонені": "Toate amestecurile interzise",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Fișierul .variants.json (butonul „Aplică varianta”) = foaia „Variante de calcul”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Fișierul .variants.json = foaia „Variante de calcul”",
+    "Фарби (зворот)": "Cerneluri (verso)",
+    "Фарби (лице)": "Cerneluri (față)",
+    "Фольга (елемент-кліше)": "Folie (elementul clișeului)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Folie și embosare: pozițiile din „Tipuri de coli” = piese",
+    "Цей варіант не можна застосувати як параметри програми": "Această variantă nu poate fi aplicată ca setare a programului",
+    "Ціна типів (типи ↔ аркуші)": "Costul dispunerilor (dispuneri ↔ coli)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Parțial printr-un comutator; perechile rămase sunt blocate de cerneluri / lacuri (reguli fixe)",
+    "Що зробити": "Ce trebuie făcut",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Dacă este aceeași culoare, păstrați în coloană doar culoarea și mutați modelul / clișeul în „Elemente de ștanțare cu folie la cald”; dacă este altă folie (finisaj, marcă), adăugați-o în settings.json → foil_materials",
+    "без змін": "fără modificare",
+    "без порушень": "fără încălcări",
+    "блакитно-сірий": "albastru-cenușiu",
+    "бузковий": "liliachiu",
+    "варіанти вимкнено": "variante dezactivate",
+    "вимкнено": "dezactivat",
+    "гірше за всіма показниками": "mai rău la toți indicatorii",
+    "для −1 типу": "pentru −1 dispunere",
+    "евристика (лише резерв)": "euristică (doar rezervă)",
+    "закупівля кліше: ні": "cumpărare de clișee: nu",
+    "закупівля кліше: так": "cumpărare de clișee: da",
+    "збігається з поточними параметрами": "la fel ca setările curente",
+    "зі зворотом і без звороту": "cu și fără verso",
+    "колір не розпізнано": "culoare nerecunoscută",
+    "конгрев і без конгреву": "embosare și fără embosare",
+    "краще за всіма показниками": "mai bine la toți indicatorii",
+    "ледь блакитний": "albastru pal",
+    "лимонний": "lămâie",
+    "мінімум аркушів доведено": "numărul minim de coli demonstrat",
+    "найкраще знайдене за ліміт часу (не доведено)": "cel mai bun găsit în limita de timp (nedemonstrat)",
+    "найкращий (Парето)": "cel mai bun (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "nu are efect asupra acestei comenzi: nicio pereche de piese nu își schimbă compatibilitatea",
+    "не встановлено (ліміт часу)": "nestabilit (limită de timp)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "nestabilit — măriți limita „Ce împiedică îmbunătățirea” și recalculați",
+    "не допомагає (доведено)": "nu ajută (demonstrat)",
+    "не заважає: план на 1 тип менше існує і без поступок": "nu este obstacol: există un plan cu 1 dispunere mai puțin chiar și fără concesii",
+    "не перераховувався": "nerecalculat",
+    "немає значень для перевірки": "nu există valori de verificat",
+    "несумісні деталі": "piese incompatibile",
+    "ні (доведено)": "nu (demonstrat)",
+    "ні (може бути менше)": "nu (pot fi mai puține)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "un rezultat identic este garantat numai cu același registru de intrare, același fișier de setări, aceleași versiuni de solver și „Cache-ul solverului” = Nu (sau cache golit) pe ambele PC-uri",
+    "оранжево-коричневий": "portocaliu-maroniu",
+    "основний результат": "rezultatul principal",
+    "потоки фольги": "benzi de folie",
+    "пошук без результату": "căutare fără rezultat",
+    "правило": "regulă",
+    "прибирає 1 тип": "elimină 1 dispunere",
+    "розкладка та сама": "aceeași dispunere",
+    "різні Debossing": "altă debosare",
+    "різні УФ-лаки": "lacuri UV diferite",
+    "різні кліше конгреву": "clișee de embosare diferite",
+    "різні лаки ВД": "lacuri pe bază de apă diferite",
+    "різні лаки ВД 2-го прогону": "lacuri pe bază de apă diferite în trecerea a 2-a",
+    "різні матеріали фольги": "materiale de folie diferite",
+    "світло-рожевий": "roz deschis",
+    "світло-сірий": "gri deschis",
+    "середньо-сірий": "gri mediu",
+    "старий формат окремого прогону зі звичайним лаком ВД": "format vechi cu treceri separate și lac pe bază de apă obișnuit",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "stare: găsit în limită — o valoare mai mică nu a reușit în limita scurtă de timp, dar imposibilitatea nu este demonstrată",
+    "темно-сірий": "gri închis",
+    "фольга і без фольги": "folie și fără folie",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "aceasta NU demonstrează că o astfel de toleranță este insuficientă (măriți limita variantelor)",
+    "є порушення допуску — без поступок не застосовувати": "încălcări ale toleranței — a nu se aplica fără concesii",
+    "ємність аркуша": "capacitatea colii",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "toleranță specifică piesei — coloanele PartTolPlusPct / PartTolMinusPct din registrul de intrare",
+    "немає листа": "nicio coală",
+    "Закуповувати додаткові кліше конгреву": "Permite achiziția de clișee suplimentare pentru embosare",
+    "Макс. позицій на аркуші (конгрев)": "Poziții max. pe coală (embosare)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Câte clișee pentru embosare trebuie cumpărate: vezi coloana „Clișee pentru embosare de cumpărat” din foaia „Rezumatul pieselor”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "„Poziții de clișee pentru embosare”: pozițiile piesei pe o dispunere nu o depășesc",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "„Clișee pentru embosare de cumpărat” = poziții maxime pe o dispunere − clișee pentru embosare de la intrare; fără achiziție — 0",
+    "закупівля кліше конгреву: так": "achiziție de clișee pentru embosare: da",
+    "закупівля кліше конгреву: ні": "achiziție de clișee pentru embosare: nu",
+    "немає колонок «Докупити кліше конгреву»": "nu există coloanele „Clișee pentru embosare de cumpărat”",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (pentru alt utilizator: puneți-l lângă program — are prioritate față de settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nSetările dvs. salvate vor fi suprascrise cu cele implicite.",
+    "Не вдалося запустити установник:": "Nu s-a putut porni programul de instalare:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Nu s-a putut verifica dosarul de rețea cu actualizări:\n\n:",
+    "Не вдалося підготувати оновлення:": "Nu s-a putut pregăti actualizarea:\n\n:",
+    "Не вдалося підготувати установник:": "Nu s-a putut pregăti programul de instalare:\n\n:",
+    "Не знайдено компонент установлення:": "Componenta de instalare nu a fost găsită:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nNu trimiteți la tipar — vedeți foaia „Autoverificare”.",
+    "Результат": "Rezultat: ",
+    "бежевий": "bej",
+    "блакитний": "albastru deschis",
+    "бордовий": "vișiniu",
+    "бронзовий": "bronz",
+    "бурштиновий": "chihlimbar",
+    "білий": "alb",
+    "білий — без фольги": "alb — fără folie",
+    "бірюзовий": "turcoaz",
+    "жовтий": "galben",
+    "зелений": "verde",
+    "коричневий": "maro",
+    "малиновий": "zmeuriu",
+    "перламутровий": "sidefat",
+    "помаранчевий": "portocaliu",
+    "рожевий": "roz",
+    "синій": "albastru",
+    "сірий": "gri",
+    "фіолетовий": "violet",
+    "червоний": "roșu",
+    "індивідуальний допуск": "toleranță specifică piesei"
+  },
+  "timing_stages": {
+    "selfcheck": "Autoverificare",
+    "calculation_variants": "Variante de calcul",
+    "group_blocking": "Blocarea grupurilor",
+    "alternative_layouts": "Dispuneri alternative",
+    "blockers": "Obstacole",
+    "input_and_norms": "Date de intrare și norme",
+    "heuristic": "Euristică",
+    "exact_model": "Model exact pe grupuri",
+    "type_removal_advisor": "Consilier pentru reducerea tipurilor",
+    "type_cost": "Costul tipului de dispunere",
+    "excel_result": "Rezultat Excel",
+    "pdf_export": "Scheme PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Autoverificare",
+    "rule.variants": "Variante de calcul",
+    "rule.group_blocking": "Blocarea grupurilor",
+    "rule.alternative_layouts": "Dispuneri alternative",
+    "rule.stage_timing": "Durata etapelor",
+    "rule.vd_lacquer": "Lac pe bază de apă",
+    "rule.stock": "Piese de stoc",
+    "rule.sheet_geometry": "Geometria colii",
+    "rule.sides": "Față și verso",
+    "rule.colors": "Numărul și numele culorilor",
+    "rule.cmyk_pantone": "Amestec CMYK și Pantone pe o coală",
+    "rule.uf_lacquer": "Lac UV amestecat cu piese fără UV",
+    "rule.foil_none_mix": "Folie și piese fără folie pe o coală",
+    "rule.foil_material_mix": "Materiale de folie diferite pe o coală",
+    "rule.foil_cliche_mix": "Elemente de folie pe o bandă",
+    "rule.emboss": "Embosare pe coală",
+    "rule.deboss": "Debosare pe coală",
+    "rule.partial_sheet": "Coală reziduală parțială",
+    "rule.tolerance": "Toleranța tirajului",
+    "rule.makeready": "Norme de reglaj",
+    "rule.foil_positions": "Poziții de folie pe piesă pe o coală",
+    "rule.foil_die_purchase": "Achiziția clișeelor pentru folie",
+    "rule.foil_flows": "Benzi de folie (limita mașinii)",
+    "rule.sheet_quantity": "Numărul de coli (automat)",
+    "rule.max_sheet_types_per_part": "Număr maxim de tipuri de dispunere pe piesă",
+    "rule.optimization_order": "Ordinea de optimizare și solvere",
+    "rule.solver_time_limits": "Limite de timp ale solverului",
+    "rule.type_reserve_advisor": "Rezerva de tipuri și consilierul",
+    "rule.type_cost": "Costul dispunerii",
+    "rule.layout_pool": "Bazin de dispuneri",
+    "rule.lower_bound_sheet_types": "Limita inferioară a tipurilor de dispunere",
+    "rule.reproducibility_cache": "Reproductibilitate și cache",
+    "rule.layout_refinement": "Rafinarea a două sau trei dispuneri",
+    "rule.calculation_modes": "Moduri de calcul",
+    "rule.conflicting_switches": "Comutatoare în conflict",
+    "rule.blockers": "Ce împiedică îmbunătățirea",
+    "rule.part_tolerance": "Toleranță specifică piesei",
+    "rule.input_values": "Tiraj, lacuri și valori goale",
+    "rule.app_settings_only": "Parametri setați doar în aplicație",
+    "rule.emboss_positions": "Poziții ale unei piese embosate pe coală",
+    "rule.emboss_die_purchase": "Achiziția de clișee pentru embosare"
+  },
+  "ui_text": {
+    "Самоперевірка": "Autoverificare",
+    "Деталь": "Piesă",
+    "№": "Nr.",
+    "Чистих аркушів": "Coli nete",
+    "Так": "Da",
+    "Ні": "Nu",
+    "Дозволено": "Permis",
+    "Заборонено": "Interzis",
+    "Тільки однорідний аркуш": "Doar coală omogenă",
+    "Один елемент + без конгреву": "Un element fără embosare",
+    "Будь-який мікс": "Orice amestec",
+    "Світла": "Ușor",
+    "Легкий": "Ușor",
+    "Середній": "Mediu",
+    "Важкий": "Greu",
+    "Ручний": "Manual",
+    "Аркуш": "Coală",
+    "Мова": "Limbă",
+    "Тема": "Temă",
+    "Масштаб інтерфейсу": "Scara interfeței",
+    "Перевірити оновлення": "Căutați actualizări",
+    "Перевірка оновлень": "Căutați actualizări",
+    "Як у системі": "Sistem",
+    "Темна": "Întunecat",
+    "Розрахунок": "Calcul",
+    "Параметри": "Parametri",
+    "Що змінено": "Noutăți",
+    "Калькулятор розкладки": "Calculator de planificare a tipăririi",
+    "версія": "Versiune",
+    "Вхідний Excel": "Registru de intrare",
+    "Вхідний файл": "Registru de intrare",
+    "Файл норм приладки": "Fișier cu norme de reglaj",
+    "Папка результату": "Dosar de rezultate",
+    "Вибрати": "Răsfoiți",
+    "Побудувати план друку": "Generează planul de tipărire",
+    "Скасувати розрахунок": "Anulează calculul",
+    "Зупинка…": "Se oprește…",
+    "Підсумок останнього розрахунку": "Rezumatul ultimului calcul",
+    "Перевірити вхідний файл": "Verifică registrul de intrare",
+    "Застосувати варіант…": "Aplică alternativa…",
+    "Порівняти результати…": "Compară rezultatele…",
+    "Шаблон вхідного файлу…": "Șablon pentru fișierul de intrare…",
+    "Опис умов обробки": "Reguli de procesare",
+    "Відкрити результат": "Deschide rezultatul",
+    "Відкрити PDF схем": "Deschide PDF-ul schemelor",
+    "Відкрити output": "Deschide dosarul de rezultate",
+    "Відкрити logs": "Deschide jurnalele",
+    "Файл налаштувань": "Fișier de setări",
+    "Журнал": "Jurnal",
+    "Фарби і лаки": "Cerneluri și lacuri",
+    "Фольга і тиснення": "Folie și embosare",
+    "Тираж, допуск, приладка": "Tiraj, toleranță, reglaj",
+    "Розв’язувач і час": "Solver și timp",
+    "Режим розрахунку": "Mod de calcul",
+    "Орієнтовно": "Estimare",
+    "Скасувати": "Anulează",
+    "Зберігати мої налаштування": "Ține minte setările mele",
+    "Відновити налаштування за замовчуванням": "Restabilește setările implicite",
+    "Очистити кеш розв’язків": "Golește cache-ul solverului",
+    "Закрити": "Închide",
+    "Застосувати вибраний": "Aplică selecția",
+    "Сценарій": "Scenariu",
+    "Типів": "Dispuneri",
+    "Порушень": "Încălcări",
+    "Оцінка": "Scor",
+    "Рівень": "Nivel",
+    "Рядок": "Rând",
+    "Повідомлення": "Mesaj",
+    "Що зробити": "Acțiune",
+    "Потоків на аркуші (довга сторона)": "Benzi pe coală (latura lungă)",
+    "Деталей у потоці (коротка сторона)": "Piese pe bandă (latura scurtă)",
+    "Мінімум чистих аркушів одного типу": "Minimum de coli nete pe tip de dispunere",
+    "Мікс CMYK і Pantone на одному аркуші": "Amestecă CMYK și Pantone pe o coală",
+    "Мікс УФ-лаку з деталями без УФ": "Amestecă piese cu și fără lac UV",
+    "Debossing на аркуші": "Debosare pe o coală",
+    "Конгрев на аркуші": "Embosare pe o coală",
+    "Допуск угору, %": "Toleranță în plus, %",
+    "Допуск униз, %": "Toleranță în minus, %",
+    "Допуск діє не більше ніж для N деталей": "Aplică toleranța pentru cel mult N piese",
+    "Враховувати норми приладки": "Folosește normele de reglaj",
+    "Закуповувати додаткові кліше тиснення фольгою": "Permite achiziția de clișee suplimentare pentru folie",
+    "Неповний залишковий аркуш (порожні позиції)": "Coală reziduală parțială (poziții goale)",
+    "Деталі на склад: без ліміту допуску вгору": "Piese de stoc: fără limită de toleranță în plus",
+    "Деталі на склад (перелік)": "Piese de stoc (listă)",
+    "Кеш розв’язків": "Cache-ul solverului",
+    "Разом із деталями без Debossing": "Poate fi amestecat cu piese fără debosare",
+    "У стовпці лише один елемент": "Un element de folie pe bandă",
+    "Один елемент і деталі без фольги": "Un element de folie și piese fără folie",
+    "Різні елементи фольги + елементи без фольги": "Elemente de folie diferite și piese fără folie",
+    "Скасовано користувачем.": "Anulat de utilizator.",
+    "Розрахунок скасовано": "Calcul anulat",
+    "Помилка": "Eroare",
+    "Калькулятор розкладки\nверсія 3.8.0": "Calculator de planificare a tipăririi\nVersiunea 3.8.0",
+    "Доступне оновлення": "Actualizare disponibilă",
+    "Автооновлення": "Actualizări automate",
+    "У вас установлена актуальна версія.": "Aveți cea mai recentă versiune.",
+    "Автооновлення доступне у portable EXE-збірці.": "Actualizările automate sunt disponibile în versiunea portabilă EXE.",
+    "Доступна нова версія програми.": "Este disponibilă o versiune nouă.",
+    "Поточна версія:": "Versiunea curentă:",
+    "Зміни:": "Modificări:",
+    "Зменшити масштаб (Ctrl + −)": "Micșorare (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Mărire (Ctrl + +)",
+    "Стандартні ліміти": "Limite implicite",
+    "Оновити перелік з вхідного файла": "Reîmprospătează lista din registrul de intrare",
+    "Що буде застосовано": "Modificări de aplicat",
+    "Поточний результат": "Rezultatul curent",
+    "Основний результат": "Rezultatul principal",
+    "Варіанти: паралельних процесів (0 = авто)": "Variante: procese paralele (0 = automat)",
+    "Варіанти: пар перемикачів, не більше": "Variante: număr maxim de perechi de comutatoare",
+    "Альтернативних розкладок (на групу)": "Dispuneri alternative pe grup",
+    "Альтернативи: аркушів не більше ніж +%": "Alternative: maximum de coli suplimentare, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Variante de calcul: limită de timp pe grup, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "„Ce împiedică acest lucru?”: limită de timp pe verificare, s",
+    "Пул розкладок і головна модель вибору": "Bazinul de dispuneri și modelul principal de selecție",
+    "Аналіз «Що заважає»": "Analiza „Ce împiedică acest lucru?”",
+    "Ядер процесора: ": "Nuclee CPU: ",
+    "Різні кольори в одному потоці — заборонено.": "Elementele de folie de culori diferite pe aceeași bandă nu sunt permise.",
+    "Від 1 до 7": "De la 1 la 7",
+    "Введіть числа секунд": "Introduceți valorile de timp în secunde",
+    "Наприклад": "De exemplu",
+    "0 = без обмеження": "0 = nelimitat",
+    "«Варіанти розрахунку»:": "„Variante de calcul”:",
+    "Варіанти: пошук мінімального N / допуску": "Variante: căutarea minimului N / toleranței",
+    "с": "s",
+    "наприклад 15 або 0,5": "de exemplu 15 sau 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Indisponibil: „Dispuneri alternative” este setat la 0",
+    "Тьмяне": "Indisponibil",
+    "Потік = стовпець": "O bandă este o coloană",
+    "Виберіть рядок.": "Selectați un rând.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Selectați exact două fișiere (Ctrl+clic).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Verificați datele de intrare. Detalii găsiți în jurnale și în raport.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF-ul nu a fost încă creat. Efectuați mai întâi un calcul.",
+    "Не вдалося записати user_settings.json": "Nu s-a putut salva user_settings.json",
+    "Файл не знайдено: ": "Fișierul nu a fost găsit: ",
+    "Вибір файла": "Selectați un fișier",
+    "Файл результату": "Registrul cu rezultate",
+    "Виберіть ДВА файли результату": "Selectați DOUĂ registre cu rezultate",
+    "Шаблон вхідного файлу": "Șablon de intrare",
+    "PDF схем": "PDF cu scheme",
+    "Обробку зупинено": "Procesare oprită",
+    "Мої налаштування": "Setările mele",
+    "Зберегти settings.json": "Salvează settings.json",
+    "Перевірка вхідного файла": "Verificarea registrului de intrare",
+    "Калькулятор прочитав": "Calculatorul a citit",
+    "Відновлено налаштування за замовчуванням.": "Setările implicite au fost restabilite.",
+    "Зупинка розрахунку…": "Se oprește calculul…",
+    "Результат: ": "Rezultat: ",
+    "Метод: ": "Metodă: ",
+    "Порівняння: ": "Comparație: ",
+    "Виберіть папку результату.": "Selectați un dosar de ieșire.",
+    "Застосуйте параметри варіанта": "Aplică setările alternativei",
+    "Файл: ": "Fișier: ",
+    "Порівняти результати": "Compară rezultatele",
+    "Правила останнього запуску": "Regulile ultimei rulări",
+    "Розрахунок триває": "Calcul în curs",
+    "Створено два файли:\n": "Au fost create două fișiere:\n",
+    "\nПапка: ": "\nDosar: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row trebuie să fie un număr întreg mai mare sau egal cu 1",
+    "Не заповнено: ": "Lipsesc valori obligatorii: ",
+    "Введіть число": "Introduceți un număr",
+    "неможливе за поточних параметрів — ": "nu este posibil cu setările curente — ",
+    "вибрано: ": "selectat: ",
+    " (не діє: «Деталі на склад» = Ні)": " (inactiv: „Piese de stoc” = Nu)",
+    "до ~": "până la ~",
+    " на кожну групу деталей + доуточнення ": " pe grup de piese + rafinare ",
+    "; варіанти — до ~": "; variante — până la ~",
+    " на групу у сценарії": " pe grup în fiecare scenariu",
+    "Типів аркушів: ": "Tipuri de dispunere: ",
+    " (нижня межа ": " (limită inferioară ",
+    "; мінімум доведено: ": "; minim demonstrat: ",
+    ") · чистих аркушів: ": ") · coli nete: ",
+    " · порушень: ": " · încălcări: ",
+    " типів, ": " dispuneri, ",
+    "Час: ": "Durate: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · apeluri CP-SAT: ",
+    ", ліміт вичерпано: ": ", limita de timp atinsă: ",
+    "Відтворюваний результат (детермінований режим)": "Rezultat reproductibil (mod determinist)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Nu trimiteți la tipar — vedeți foaia „Autoverificare”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Descărcați și instalați acum actualizarea? Aplicația va reporni; setările, șabloanele, datele de intrare/ieșire și jurnalele vor fi păstrate.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Așteptați terminarea calculului înainte de a instala actualizarea.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Instalarea este disponibilă numai în versiunea portabilă EXE pentru Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Nu s-a putut determina EXE-ul aplicației care trebuie repornit.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Trebuie să extrageți din nou întregul pachet al aplicației.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Revenire la 100% (Ctrl + 0). Folosiți Ctrl + rotița mouse-ului pentru zoom.\nScara și tema se salvează când „Ține minte setările mele” este activat.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Oprește calculul în orice etapă. Fișierele scrise parțial în această rulare sunt șterse.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Numărul de dispuneri, de încălcări și cele mai bune alternative vor apărea aici după calcul.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Verificare rapidă fără calcul: nume duplicate, tiraje goale, lacuri sau folii suspecte și prea multe culori.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Selectați un rând din foaia „Variante de calcul” pentru a-i copia setările în fila Parametri.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Selectați două fișiere PrintPlan_*.xlsx pentru a compara tipurile de dispunere, tirajele și amplasarea pieselor.",
+    "Різні елементи фольги, крім деталей без фольги": "Elemente de folie diferite; fără piese fără folie",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Număr maxim de cerneluri pe coală (fără lac pe bază de apă; max. 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Amestecă piese față-verso cu piese doar pe față",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Amestecă piese cu și fără lac pe bază de apă în a doua trecere",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Lac pe bază de apă în a doua trecere. Interzis (implicit): fiecare piesă de pe o coală trebuie să folosească același lac de a doua trecere sau niciunul. Permis: doar unele piese pot cere a doua trecere, dar două lacuri diferite de a doua trecere rămân incompatibile.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "În Colors, în ambele coloane de lac pe bază de apă și în Lacquer_UF, textul de după „+” descrie verso-ul. Permis implicit: piesele tipărite pe verso pot împărți coala cu piese doar pe față.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Amestecă piese cu și fără ștanțare cu folie pe o coală",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Materiale de folie diferite (argintiu + auriu) pe o coală",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Elemente de folie (clișee) pe o bandă (coloană)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Număr maxim de tipuri de dispunere pe piesă (0 = nelimitat)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Procese de lucru CP-SAT (fixe în modul determinist)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Calculul principal: limită de timp pe grup de piese, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Consilierul „Elimină un tip de dispunere”: limită de timp pe opțiune, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Variante: rafinează numărul de coli după minimizarea tipurilor de dispunere, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "„Costul tipului de dispunere”: limită de timp pe număr de dispuneri, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Rafinează 2–3 tipuri de dispunere: limită de timp pe grup, s (0 = oprit)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "PC slab (până la 4 nuclee, 8 GB RAM): limite mai scurte și 4 procese de lucru. Variantele rulează în continuare în paralel. Bazinul de dispuneri și rafinarea sunt activate, deci numărul de tipuri de dispunere este de obicei același ca în modul Mediu; numărul de coli poate fi puțin mai mare.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "PC de birou obișnuit (4–8 nuclee): setări echilibrate. Implicit.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "PC performant (8+ nuclee, 16+ GB): limite mai lungi, 16 procese de lucru, mai multă rafinare, 3 alternative și mai multe perechi de comutatoare pentru rezultate mai bune și mai multe opțiuni; calculele durează de câteva ori mai mult.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Setați manual toate limitele și numerele (câmpurile de mai jos devin editabile).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Presetările Ușor / Mediu / Greu stabilesc limitele de timp, procesele de lucru CP-SAT, alternativele și perechile de comutatoare (câmpurile de mai jos sunt doar pentru citire). În modul Manual, editați câmpurile de mai jos.\nModul nu depinde de numărul de nuclee ale CPU, deci același mod dă același rezultat pe orice PC; PC-urile mai lente durează mai mult. Recomandarea bazată pe nuclee apare în dreapta.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Limite de timp pentru solverele exacte. O limită mai mare poate îmbunătăți rezultatul (mai puține coli de emis),\ndar durează mai mult. Numărul de tipuri de dispunere se dovedește de obicei în câteva secunde.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Piese de stoc (bifați piesele din registrul de intrare):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Selectați piesele de stoc care pot fi tipărite peste tirajul comandat fără limită de toleranță în plus (surplusul merge în stoc). Se aplică atunci când „Piese de stoc” este setat la Da.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Caută minimul N și toleranța minimă în plus/în minus care elimină încălcările sau un tip de dispunere.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "În registrul de intrare, „+” în Colors / lac pe bază de apă trecerea 1 / lac pe bază de apă trecerea 2 / Lacquer_UF separă fața (înainte de „+”) de verso (după „+”).\nLimitele de cerneluri, CMYK/Pantone, fiecare trecere de lac pe bază de apă și lacul UV se verifică separat pentru fiecare parte.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Da (implicit): aceleași date de intrare și setări dau același rezultat pe orice PC, cu un număr fix de procese de lucru CP-SAT și limite de timp deterministe. Nu: mai rapid pe PC-uri cu mai multe nuclee, dar rezultatele pot varia ușor între rulări.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Implicit: Nu (v3.6.3). Rezultatele depind numai de registrul de intrare și de setări. Da: cele mai bune dispuneri sunt salvate în dosarul cache de lângă aplicație și folosite ca punct de plecare pentru următorul calcul al aceleiași comenzi (chiar și după schimbarea setărilor, dacă dispunerea rămâne validă).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Da: toate dispunerile găsite de euristică, de modelul exact, din cache, din rulările pe piese individuale și pe perechi sunt strânse într-un bazin; un model separat alege cea mai bună combinație de tipuri de dispunere și tiraje.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Da: adaugă o foaie „Obstacole” care arată ce piesă sau regulă împiedică eliminarea unui tip de dispunere.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "De la 1 la 7. O coală nu poate conține mai mult de 7 cerneluri (lacul pe bază de apă are o secțiune separată).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Introduceți întotdeauna procente: 15 sau 15% înseamnă 15%; 0,5 înseamnă 0,5%. Până la 999.999.999% (practic nelimitat).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Introduceți întotdeauna un procent. 0 interzice tirajul în minus; 100 sau mai mult permite tipărirea până la 1 exemplar (o piesă nu poate avea tiraj zero).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Toleranța se aplică la cel mult N piese (le alege programul); toate celelalte piese se tipăresc în tirajul comandat exact.\nPentru sugestii vedeți foile „Rezerva de tipuri”, „Blocarea grupurilor” și „Costul tipurilor”.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Aranjează piesele pe coli. Registrul de intrare nu este modificat; rezultatele se salvează într-un fișier separat.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Da: piesele de stoc selectate pot fi tipărite peste tirajul comandat fără limită de toleranță în plus; surplusul merge în stoc și nu se numără în N.\nNu (implicit): pentru toate celelalte piese se aplică toleranța normală.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Nu (implicit): coloana „Poziții de clișee pentru folie” limitează la numărul de clișee numărul de poziții pe care le poate ocupa o piesă pe o coală.\nDa dezactivează această limită și permite achiziția de clișee suplimentare; numărul de cumpărat apare în coloana „Clișee pentru folie de cumpărat” din foaia „Rezumatul pieselor”.\nAceastă coloană se aplică numai pieselor cu folie (coloana „Culoarea foliei” sau coloana veche Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "O alternativă poate folosi până la acest procent de coli în plus (inclusiv reglajul) față de rezultatul principal.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "În registrul de intrare, „+” în Colors, în coloanele de lac pe bază de apă pentru prima și a doua trecere și în Lacquer_UF separă fața (înainte de „+”) de verso (după „+”).\nFiecare trecere de lac pe bază de apă, limita de cerneluri, CMYK/Pantone și lacul UV se verifică separat pentru fiecare parte.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Activat: setările dvs., limitele de timp, scara și tema sunt salvate în user_settings.json și au prioritate față de cele implicite (settings.json) data viitoare.\nDezactivat: aplicația pornește de fiecare dată cu setările implicite.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Restabilește toate câmpurile la valorile implicite (settings.json). Este necesară confirmarea.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Șterge dispunerile salvate din dosarul cache. Următorul calcul începe de la zero.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Creează în dosarul selectat un șablon de registru de intrare cu exemple de valori valide în fiecare coloană, plus un ghid al condițiilor (.md). Aceste fișiere pot fi date unui AI pentru a converti tabelele managerilor în formatul calculatorului.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Deschide dosarul aplicației și selectează fișierul de setări (user_settings.json sau settings.json) pentru a-l putea trimite altui utilizator în vederea comparării rezultatelor.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Coloana „Culoarea foliei” (sau coloana veche Foil). Nivel COALĂ: Permis lasă piesele cu și fără folie să împartă o coală; Interzis cere ca coala să conțină numai piese cu folie sau numai piese fără folie.\nDacă piesele fără folie pot împărți o bandă este controlat de „Elemente de folie pe o bandă”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Materialul foliei provine din coloana „Culoarea foliei” și este normalizat cu dicționarul de materiale (de exemplu Argintiu). O bandă folosește întotdeauna un singur material.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "O bandă este o coloană de-a lungul laturii mai lungi a colii. Culorile de folie diferite nu pot împărți niciodată o bandă.\n„Un element de folie pe bandă” permite doar același element.\n„Un element și piese fără folie” permite un element și piese fără folie.\n„Elemente de folie diferite; fără piese fără folie” permite elemente diferite, dar nicio piesă fără folie.\n„Elemente de folie diferite și piese fără folie” (implicit) permite totul laolaltă.\nDacă nu sunt destule clișee pentru a umple o bandă (primul și al treilea mod), cumpărați mai multe clișee sau permiteți o coală parțială.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Permite pieselor care folosesc doar cerneluri CMYK să împartă o coală cu piese Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Coloana Lacquer_UF. Două lacuri UV diferite nu pot fi folosite niciodată pe aceeași coală.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Coloana Embossing. Omogen: toate piesele folosesc același clișeu sau niciunul. Un element fără embosare: un clișeu poate fi combinat cu piese fără embosare. Orice amestec (implicit): clișee diferite și piese fără embosare pot împărți o coală.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Coloana Debossing. Omogen (implicit): toate piesele folosesc aceeași valoare de debosare sau niciuna. Modul mixt permite o singură valoare de debosare împreună cu piese fără debosare.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Normele de reglaj din registrul cu norme: un procent din tirajul dispunerii, în funcție de pasul tirajului și de numărul de culori.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Toleranța în plus/în minus se aplică la cel mult acest număr de piese din comandă. Toate celelalte piese se tipăresc exact în tirajul comandat. Aplicația alege ce piese primesc toleranța.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Numărul maxim de tipuri de dispunere diferite (T1, T2, …) pe care poate apărea aceeași piesă. 1 înseamnă că fiecare piesă apare pe un singur tip de dispunere; 0 înseamnă nelimitat; valoarea implicită este 2. Această restricție se aplică euristicii, modelului exact, variantelor și autoverificării (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Doar pentru o coală REZIDUALĂ: folosiți când o piesă nu poate umple singură o coală (de exemplu pentru că are doar două clișee pentru folie), iar o coală plină ar cere un tip de dispunere în plus sau ar încălca toleranța.\nDa permite un tip de dispunere parțial pe grup de piese compatibile; pozițiile goale sunt minimizate (în schemă apar ca „○ poziție goală”).\nNu (implicit): piesele compatibile umplu pozițiile rămase conform regulilor de toleranță (N piese cu toleranță și „Piese de stoc”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "„Coala reziduală parțială” se aplică numai unei piese rămase care nu poate umple singură o coală (vedeți sfatul câmpului).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "„Număr maxim de tipuri de dispunere pe piesă” limitează pe câte tipuri de dispunere diferite poate apărea aceeași piesă (0 înseamnă nelimitat).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Opriți calculul? Rezultatul acestei rulări nu va fi salvat.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Acest rezultat nu are variante (calculul a fost rulat fără variante).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Alegeți unde se salvează șablonul de intrare și ghidul condițiilor",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "„Piese de stoc” este Da, dar nu este selectată nicio piesă (vedeți fila „Tiraj, toleranță, reglaj”).",
+    "Мої налаштування збережено (user_settings.json).": "Setările mele au fost salvate (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "„Ține minte setările mele” este dezactivat; data viitoare se vor folosi valorile implicite.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Restabiliți la valorile implicite toți parametrii, limitele de timp și structura datelor?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Selectați un registru Excel existent (nu un fișier temporar ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Setările au fost aplicate în fila Parametri.\nRulați „Generează planul de tipărire” pentru a obține un rezultat complet cu aceste setări.",
+    "Правила для вибраного файла і поточних параметрів": "Reguli pentru registrul selectat și setările curente",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Calculul încă rulează. Îl anulați și închideți aplicația?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Setările curente diferă de cele implicite (settings.json).\n\nLe salvați în user_settings.json și afișați acel fișier? „Ține minte setările mele” va fi activat.\nNu — afișați settings.json implicit (NU corespunde setărilor curente).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nDați ambele fișiere AI-ului: șablonul arată formatul, ghidul explică regulile.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json nu a fost găsit; au fost aplicate setările implicite. Salvați-le cu butonul „Salvează settings.json”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: antet de coloană gol pentru ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: două coloane au același antet",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: numele foii cu piese (sheets → parts) nu poate fi gol",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "unități de timp deterministe (≈ secunde pe un PC cu 8 nuclee; mai mult pe un PC mai lent)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Cele mai bune alternative fără încălcări (vedeți foaia „Variante de calcul”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Pentru a aplica setările unei alternative, folosiți „Aplică alternativa…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nu au fost găsite alternative fără încălcări mai bune decât rezultatul principal.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " apeluri ale solverului au fost oprite de limita de timp real, nu de cea deterministă; această parte a rezultatului poate diferi pe alt PC (vedeți foaia „Durata etapelor”). Pentru CP-SAT setați settings.json → solver → det_wall_cap_sec = 0; pentru soluția de rezervă PuLP/HiGHS/CBC (fără CP-SAT) măriți limita de timp a consilierului.",
+    "так": "da",
+    "ні": "nu",
+    "наприклад 3": "de exemplu 3",
+    "Застосувати варіант": "Aplică varianta",
+    "введіть числа секунд": "introduceți secundele ca numere",
+    "Помилка автооновлення": "Eroare la actualizarea automată",
+    "очікувався JSON-об’єкт": "se aștepta un obiect JSON",
+    "Не вдалося запустити установник:\n\n": "Nu s-a putut porni programul de instalare:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Nu s-a putut pregăti actualizarea:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Nu s-a putut pregăti programul de instalare:\n\n",
+    "Не знайдено компонент установлення:\n": "Componenta de instalare nu a fost găsită:\n",
+    "Результат не пройшов самоперевірку: ": "Rezultatul nu a trecut autoverificarea: ",
+    "Не вдалося прибрати тимчасовий updater": "Nu s-a putut șterge programul temporar de actualizare",
+    "Не вдалося записати журнал автооновлення": "Nu s-a putut scrie jurnalul actualizării",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Nu s-a putut verifica dosarul de rețea cu actualizări:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nNu trimiteți la tipar — vedeți foaia „Autoverificare”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nSetările dvs. salvate vor fi suprascrise cu cele implicite.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Perechi de comutatoare care au schimbat cel mai mult rezultatul; 0 = nu se calculează.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automat: până la 4 procese, câte unul la 2 nuclee de CPU; 1 = secvențial.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Procese de lucru CP-SAT. În modul determinist, acest număr (nu nucleele PC-ului) determină rezultatul.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (pentru alt utilizator: puneți-l lângă program — are prioritate față de settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Câte alte dispuneri cu același număr de tipuri de dispunere se afișează (foaia „Dispuneri alternative”); 0 = nu se caută.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Pentru comparația cu alt PC: „Cache-ul solverului” = Da — pornirea calculului depinde de rulările anterioare de pe acest PC. Pentru rezultate identice pe ambele PC-uri setați „Cache-ul solverului” = Nu (fila „Solver și timp”) și recalculați.",
+    "Закуповувати додаткові кліше конгреву": "Permite achiziția de clișee suplimentare pentru embosare",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Nu (implicit): coloana „Poziții de clișee pentru embosare” limitează pozițiile unei piese pe coală la numărul de clișee pentru embosare.\nDa elimină această limită și permite cumpărarea de clișee; numărul de cumpărat apare în coloana „Clișee pentru embosare de cumpărat” din foaia „Rezumatul pieselor”.\nColoana se aplică doar pieselor cu embosare (Embossing).",
+    "Результат не пройшов самоперевірку:": "Rezultatul nu a trecut autoverificarea: :",
+    "Результат не пройшов самоперевірку": "Rezultatul nu a trecut autoverificarea: ",
+    "Наприклад 15 або 0,5": "de exemplu 15 sau 0,5",
+    " чистих аркушів": " coli nete",
+    "Увага: ": "avertisment: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Autoverificare",
+    "Деталей": "Piese",
+    "Деталь": "Piesă",
+    "Лак ВД 1-ий прогін": "Lac pe bază de apă, trecerea 1",
+    "Лак ВД 2-ий прогін": "Lac pe bază de apă, trecerea 2",
+    "№": "Nr.",
+    "Замовлено, шт": "Comandat, buc.",
+    "Надруковано, шт": "Tipărit, buc.",
+    "Статус": "Stare",
+    "Деталі на аркуші (№ назва:позицій)": "Piese pe coală (nr. nume:poziții)",
+    "Чистих аркушів": "Coli nete",
+    "Так": "Da",
+    "Ні": "Nu",
+    "Дозволено": "Permis",
+    "Заборонено": "Interzis",
+    "Ф:": "Fol.:",
+    "К:": "Emb.:",
+    "Деб:": "Deb.:",
+    "ВД 1:": "LA 1:",
+    "ВД 2:": "LA 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Dispunere",
+    "Тип": "Dispunere",
+    "УФ-лак": "Lac UV",
+    "порожня позиція": "poziție goală",
+    "без фольги": "fără folie",
+    "без фарб": "fără cerneluri",
+    "чистих аркушів": "coli nete",
+    "порожніх позицій": "poziții goale",
+    "фарб": "cerneluri",
+    "Сценарій": "Scenariu",
+    "Типів аркушів": "Dispuneri",
+    "Оцінка": "Scor",
+    "Рівень": "Nivel",
+    "Рядок": "Rând",
+    "Повідомлення": "Mesaj",
+    "Деталі на склад (перелік)": "Piese de stoc (listă)",
+    "Кеш розв’язків": "Cache-ul solverului",
+    "Є порушення": "Există încălcări",
+    "ПОМИЛКА": "EROARE",
+    "Помилка": "Eroare",
+    "немає": "fără",
+    "Проблем не виявлено": "Nu au fost găsite probleme",
+    "Не знайдено": "Negăsit",
+    "НЕПОВНИЙ": "INCOMPLET",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Dispunerile colilor: pozițiile pieselor rămân neschimbate pe tot parcursul tirajului. # = numărul piesei (vedeți legenda din dreapta).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fol.: — ștanțare cu folie la cald (umplere — culoarea foliei, cheie în antetul fiecărei coli și în legendă; alb — fără folie, violet — culoare nerecunoscută). Emb.: — embosare (clișeu). LA 1: / LA 2: — lacuri pe bază de apă pentru prima / a doua trecere pe față. UV: — lac UV pe față. Chenar albastru: continuu gros — UV față, întrerupt — UV doar pe verso, dublu — UV pe ambele fețe. CMYK: — culorile de cuadricromie ale piesei (o literă lipsă — culoarea lipsește). P: — Pantone. Verso: — culorile verso; Verso LA 1: / Verso LA 2: / Verso UV: — lacurile verso. Lacurile pe ambele fețe sunt afișate și în antetul colii.",
+    "Версія програми": "Versiunea aplicației",
+    "Кількість типів аркушів": "Numărul de tipuri de dispunere",
+    "Метод розрахунку": "Metoda de calcul",
+    "Розв’язувачі (доступні)": "Solvere disponibile",
+    "Розв’язувачі (недоступні)": "Solvere indisponibile",
+    "Ядер процесора": "Nuclee CPU",
+    "Відтворюваний результат (детермінований режим)": "Rezultat reproductibil (mod determinist)",
+    "Потоків CP-SAT": "Procese de lucru CP-SAT",
+    "Груп зі стартом із кешу": "Grupuri pornite din cache",
+    "Версії розв’язувачів": "Versiunile solverelor",
+    "Звірка з іншим ПК": "Comparație între PC-uri",
+    "Розкладок у пулі (усі групи)": "Dispuneri în bazin (toate grupurile)",
+    "Груп сумісних деталей": "Grupuri de piese compatibile",
+    "Нижня межа кількості типів (гарантована)": "Limita inferioară garantată a tipurilor de dispunere",
+    "Розрив до нижньої межі, типів": "Decalaj față de limita inferioară, dispuneri",
+    "Мінімум типів доведено глобально": "Minim global al numărului de dispuneri demonstrat",
+    "Типів у евристиці": "Numărul de dispuneri din euristică",
+    "Кількість порушень": "Numărul de încălcări",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Piese cu tirajul tipărit diferit de comandă (în toleranță)",
+    "Дозволено таких деталей (N)": "Numărul maxim de piese cărora li se permite să varieze (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Numărul maxim de dispuneri pentru o piesă (real)",
+    "Деталей з надлишком на склад": "Piese cu surplus trimis în stoc",
+    "Надлишок на склад, шт": "Surplus în stoc, buc.",
+    "Неповних типів аркушів (порожні позиції)": "Dispuneri parțiale (poziții goale)",
+    "Порожніх позицій усього": "Total poziții goale",
+    "Докупити кліше фольги усього, шт": "Clișee pentru folie de cumpărat, total",
+    "Надтираж усього, шт": "Surplus total, buc.",
+    "Недодрук усього, шт": "Deficit total, buc.",
+    "Перепідбір тиражів після злиття": "Redistribuirea tirajelor după unificare",
+    "Оброблено деталей": "Piese procesate",
+    "Контрольна сума вхідного файла (SHA-256)": "Suma de control a registrului de intrare (SHA-256)",
+    "Час розрахунку, с": "Timp de calcul, s",
+    "Орієнтація": "Orientare",
+    "Code:позицій": "Cod:poziții",
+    "New Item number:позицій": "Număr nou de articol:poziții",
+    "К-сть фарб": "Număr de cerneluri",
+    "Лаки": "Lacuri",
+    "Лак ВД 1-ий прогін: деталі": "Lac pe bază de apă, trecerea 1: piese",
+    "Лак ВД 2-ий прогін: деталі": "Lac pe bază de apă, trecerea 2: piese",
+    "УФ-лак: позицій": "Lac UV: poziții",
+    "УФ-лак: типи": "Lac UV: tipuri",
+    "УФ-лак: деталі": "Lac UV: piese",
+    "Фольга: позицій": "Folie: poziții",
+    "Фольга: матеріали": "Folie: materiale",
+    "Фольга: типи": "Folie: tipuri",
+    "Фольга: деталі": "Folie: piese",
+    "Потоків з фольгою": "Benzi de folie",
+    "Конгрев: позицій": "Embosare: poziții",
+    "Конгрев: типи": "Embosare: tipuri",
+    "Конгрев: деталі": "Embosare: piese",
+    "Зі зворотом: позицій": "Verso: poziții",
+    "Зворот: деталі": "Verso: piese",
+    "Debossing: позицій": "Debosare: poziții",
+    "Debossing: деталі": "Debosare: piese",
+    "Мінімум за допуском, шт": "Minim în toleranță, buc.",
+    "Максимум за допуском, шт": "Maxim în toleranță, buc.",
+    "Відхилення, шт": "Diferență, buc.",
+    "Відхилення, %": "Diferență, %",
+    "Допуск деталі, %": "Toleranța piesei, %",
+    "Типів аркушів з деталлю": "Dispuneri care conțin piesa",
+    "На типах аркушів": "Pe dispuneri",
+    "Кліше фольги (вхід)": "Clișee pentru folie (intrare)",
+    "Макс. позицій на одному типі": "Poziții maxime pe o dispunere",
+    "Докупити кліше": "Clișee de cumpărat",
+    "Група": "Grup",
+    "Тираж, шт": "Tiraj, buc.",
+    "Деталі (№)": "Piese (nr.)",
+    "Типів (евристика)": "Dispuneri (euristică)",
+    "Типів (результат)": "Dispuneri (rezultat)",
+    "Нижня межа (гарантована)": "Limita inferioară (garantată)",
+    "Мінімум групи (точна модель)": "Minimul grupului (model exact)",
+    "Мінімум доведено": "Minim demonstrat",
+    "Резерв до нижньої межі, типів": "Rezervă peste limita inferioară, dispuneri",
+    "Що визначає нижню межу": "Explicația limitei inferioare",
+    "Розкладок у пулі": "Dispuneri în bazin",
+    "Стан розрахунку": "Starea calculului",
+    "Що прибере тип (порадник)": "Ce ar putea elimina o dispunere (consilier)",
+    "Фаза B CP-SAT: ціль": "CP-SAT faza B: obiectiv",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT faza B: limita inferioară",
+    "Фаза B CP-SAT: розрив": "CP-SAT faza B: decalaj",
+    "Група A": "Grupul A",
+    "Група B": "Grupul B",
+    "Деталі A": "Piese A",
+    "Деталі B": "Piese B",
+    "Пар деталей": "Perechi de piese",
+    "Що блокує (пар: правило)": "Factor de blocare (pereche: regulă)",
+    "Перемикачі, що можуть зняти блокування": "Setări care pot elimina blocajul",
+    "Висновок": "Concluzie",
+    "Надтираж, шт": "Surplus, buc.",
+    "Різниця від основного, аркушів": "Diferență față de principal, coli",
+    "Аркушів за кожен прибраний тип": "Coli pe dispunerea eliminată",
+    "Розподіл типів по групах": "Dispuneri pe grupuri",
+    "Парето (серед знайдених)": "Pareto (dintre cele găsite)",
+    "Статус (v3.3.0)": "Stare (v3.3.0)",
+    "Альтернатива": "Alternativă",
+    "Порівняно з основним": "Comparat cu principalul",
+    "Типів у групі": "Dispuneri în grup",
+    "Деталь / правило": "Piesă / regulă",
+    "Без ліміту допуску вгору (на склад)": "Fără limită de toleranță în plus (stoc)",
+    "Без цієї деталі": "Fără această piesă",
+    "Причина / що змінити": "Motiv / modificare sugerată",
+    "Показник": "Indicator",
+    "Значення": "Valoare",
+    "Правило": "Regulă",
+    "Опис": "Descriere",
+    "Параметри запуску (внутрішні ключі)": "Parametrii rulării (chei interne)",
+    "Етап": "Etapă",
+    "Старт, с": "Început, s",
+    "Тривалість, с": "Durată, s",
+    "Час процесора, с": "Timp CPU, s",
+    "Процесор / тривалість": "CPU / durată",
+    "Викликів CP-SAT": "Apeluri CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Apeluri PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Limita de timp atinsă",
+    "Оптимум доведено": "Optim demonstrat",
+    "CP-SAT: детермінований час": "CP-SAT: timp determinist",
+    "CP-SAT: реальний час, с": "CP-SAT: timp real, s",
+    "Секунд на одиницю детермінованого часу": "Secunde pe unitate de timp determinist",
+    "Спрацював запобіжник реального часу": "Protecția de timp real declanșată",
+    "Кількість": "Număr",
+    "Примітка": "Notă",
+    "Змінено": "Modificat",
+    "Різниця від основного": "Diferență față de principal",
+    "Що змінилось": "Ce s-a schimbat",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Tipuri de dispunere ↔ coli nete (verde = cel mai bun, Pareto)",
+    "Найкращі (Парето)": "Cel mai bun (Pareto)",
+    "Інші": "Altele",
+    "Типи аркушів ↔ чисті аркуші": "Tipuri de dispunere ↔ coli nete",
+    "Лист «Що заважає»": "Foaia „Obstacole”",
+    "На склад": "Stoc",
+    "У допуску": "În toleranță",
+    "Недодрук понад допуск": "Deficit în afara toleranței",
+    "Надтираж понад допуск": "Surplus în afara toleranței",
+    "Не розміщено (див. «Проблеми»)": "Neamplasat (vedeți „Probleme”)",
+    "без обмеження": "nelimitat",
+    "Немає норм приладки для ": "Nu există norme de reglaj pentru ",
+    " фарб — взято групу ": " cerneluri; se folosește grupul de ",
+    " (індивідуальний)": " (individual)",
+    " · на склад: угору без обмеження": " · stoc: surplus nelimitat",
+    " · НЕПОВНИЙ: порожніх позицій ": " · PARȚIAL: poziții goale ",
+    ", потоки = стовпці ↓": ", alimentare pe coloane ↓",
+    ", потоки = ряди →": ", alimentare pe rânduri →",
+    "позиції незмінні протягом тиражу": "pozițiile rămân fixe pe tot parcursul tirajului",
+    "Правило:": "Regulă:",
+    "Закуповувати додаткові кліше конгреву": "Permite achiziția de clișee suplimentare pentru embosare",
+    "Кліше конгреву (вхід)": "Clișee pentru embosare (intrare)",
+    "Докупити кліше конгреву": "Clișee pentru embosare de cumpărat",
+    "Докупити кліше конгреву усього, шт": "Clișee pentru embosare de cumpărat, total",
+    "Немає": "fără",
+    "потоки = стовпці ↓": "alimentare pe coloane ↓",
+    "потоки = ряди →": "alimentare pe rânduri →",
+    "зворот": "verso",
+    "ВД 1-го прогону": "LA 1",
+    "ВД 2-го прогону": "LA 2",
+    "неповний": "PARȚIAL",
+    "Зв:": "Verso:",
+    "Зв ВД 1:": "VERSO LA 1:",
+    "Зв ВД 2:": "VERSO LA 2:",
+    "Зв УФ:": "VERSO UV:",
+    "Фарби": "Cerneluri",
+    "Порожніх позицій": "poziții goale",
+    "Колонки вхідного файла": "Coloane de intrare",
+    "Метод": "Metodă: ",
+    " фарб": " cerneluri",
+    "зворот: ": "verso: ",
+    "лице: ": "față: ",
+    "Параметри:": "Parametri:"
+  },
+  "template": {
+    "parts_sheet": "Piese",
+    "columns_sheet": "Ghidul coloanelor",
+    "rows_sheet": "Ghidul exemplelor",
+    "parsed_sheet": "Exemple interpretate",
+    "rules_sheet": "Condiții"
+  },
+  "columns": {
+    "PartName": "Piesă",
+    "SummaryPart": "Piesă",
+    "RequiredQty": "Tiraj solicitat",
+    "Colors": "Culori față",
+    "Lacquer_VD": "Lac pe bază de apă, trecerea 1",
+    "Lacquer_VD2": "Lac pe bază de apă, trecerea 2",
+    "Lacquer_UF": "Lac UV față",
+    "Foil": "Folie",
+    "Embossing": "Embosare",
+    "Debossing": "Debosare",
+    "FoilMax": "Poziții de clișee pentru folie",
+    "Code": "Cod",
+    "NewItem": "Număr nou de articol",
+    "FoilColor": "Culoarea foliei",
+    "FoilElement": "Elemente de ștanțare cu folie",
+    "PartTolPlusPct": "Toleranță în plus a piesei, %",
+    "PartTolMinusPct": "Toleranță în minus a piesei, %",
+    "SummaryNo": "Nr.",
+    "SummaryRequiredQty": "Comandat, buc.",
+    "SummaryPrintedQty": "Tipărit, buc.",
+    "SummaryStatus": "Stare",
+    "TypeParts": "Piese pe coală (nr. nume:poziții)",
+    "TypeNetSheets": "Coli nete",
+    "EmbossMax": "Poziții de clișee pentru embosare"
+  },
+  "glossary": {
+    "part": "Piesă",
+    "foil": "Folie",
+    "embossing": "Embosare",
+    "debossing": "Debosare",
+    "net_sheets": "Coli nete",
+    "sheet": "Coală",
+    "sheet_type": "Tip de coală",
+    "layout": "Dispunere",
+    "position": "Poziție",
+    "foil_material": "Material folie",
+    "foil_die": "Clișeu pentru folie",
+    "foil_lane": "Bandă de folie",
+    "aqueous_coating": "Lac pe bază de apă",
+    "uv_coating": "Lac UV",
+    "back_side": "Verso",
+    "makeready": "Reglaj",
+    "stock_parts": "Piese de stoc",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Nr.",
+      "Piesă",
+      "Cod",
+      "Număr nou de articol",
+      "Poziții",
+      "Folie (culoare)",
+      "Embosare / Debosare",
+      "Lac pe bază de apă, trecerea 1 (față)",
+      "Lac pe bază de apă, trecerea 2 (față)",
+      "Lac UV (față)",
+      "CMYK",
+      "Pantone",
+      "Verso: cerneluri; LA 1; LA 2; UV"
+    ],
+    "aqueous": "Lac pe bază de apă",
+    "uv": "Lac UV",
+    "title": "Schemele colilor",
+    "empty": "poziție goală",
+    "note": "Fol.: ștanțare cu folie la cald; Emb.: embosare; Deb.: debosare; LA 1 / LA 2: lacuri pe bază de apă pe treceri; UV: lac UV; VERSO: verso; PMS: culori Pantone. Pozițiile rămân neschimbate pe tot parcursul tirajului.",
+    "unknown_colour": "culoare nerecunoscută",
+    "no_foil": "fără folie",
+    "back": "Verso",
+    "front": "Față",
+    "no_inks": "fără cerneluri",
+    "flows_columns": "alimentare pe coloane ↓",
+    "flows_rows": "alimentare pe rânduri →",
+    "net_sheets": "coli nete",
+    "partial": "PARȚIAL",
+    "empty_positions": "poziții goale",
+    "colors": "cerneluri"
+  },
+  "template_text": {
+    "Деталь": "Piesă",
+    "ВД лак 1-ий прогін": "Lac pe bază de apă, trecerea 1",
+    "ВД-лак 2-ий прогін": "Lac pe bază de apă, trecerea 2",
+    "УФ лице": "Lac UV față",
+    "Конгрев": "Embosare",
+    "№": "Nr.",
+    "Рівень": "Nivel",
+    "Рядок": "Rând",
+    "Повідомлення": "Mesaj",
+    "Допуск + %": "Toleranță în plus, %",
+    "Допуск − %": "Toleranță în minus, %",
+    "ПОМИЛКА": "EROARE",
+    "немає": "fără",
+    "Виберіть рядок.": "Selectați un rând.",
+    "так": "da",
+    "ні": "nu",
+    "Внутрішній ключ": "Cheie internă",
+    "Заголовок у файлі": "Antetul din registru",
+    "Обов’язкова": "Obligatoriu",
+    "Рядок Excel": "Rând Excel",
+    "Що показує рядок": "Ce demonstrează acest exemplu",
+    "Повідомлення калькулятора": "Mesajul calculatorului",
+    "Тираж прочитано": "Tiraj citit",
+    "Фарби лице": "Cerneluri față",
+    "Фарби зворот": "Cerneluri verso",
+    "Лак ВД лице": "Lac pe bază de apă față",
+    "Лак ВД зворот": "Lac pe bază de apă verso",
+    "ВД лак 1-ий прогін лице": "Lac pe bază de apă trecerea 1, față",
+    "ВД лак 1-ий прогін зворот": "Lac pe bază de apă trecerea 1, verso",
+    "ВД-лак 2-ий прогін лице": "Lac pe bază de apă trecerea 2, față",
+    "ВД-лак 2-ий прогін зворот": "Lac pe bază de apă trecerea 2, verso",
+    "УФ зворот": "Lac UV verso",
+    "Колір фольги (у файлі)": "Culoarea foliei (ca introdusă)",
+    "Колір фольги (нормалізовано)": "Culoarea foliei (normalizată)",
+    "Елементи тиснення фольгою": "Elemente de ștanțare cu folie la cald",
+    "Фольга: елемент-кліше (колір + візерунок)": "Clișeu pentru folie (culoare + model)",
+    "Макс. позицій (кліше)": "Poziții maxime (clișee)",
+    "Колонка": "Coloană",
+    "Що писати": "Ce se introduce",
+    "Що буде при порушенні": "Ce se întâmplă dacă este nevalid",
+    "Колір": "Culoare",
+    "Ключові слова (початок слова; UA / EN)": "Cuvinte-cheie (începuturi de cuvânt; UK / EN)",
+    "Запис у клітинці": "Intrare în celulă",
+    "Як калькулятор прочитає": "Cum o citește calculatorul",
+    "Як писати правильно": "Format corect",
+    "Шаблон вхідного файлу Print Plan Solver ": "Șablon de intrare Print Plan Solver ",
+    " — опис умов формування": " — ghid de format și procesare",
+    "1. Завдання (для ШІ-конвертера)": "1. Sarcina pentru convertorul AI",
+    "2. Як сформовано цей шаблон": "2. Cum a fost construit acest șablon",
+    "3. Вимоги до файлу": "3. Cerințe pentru registru",
+    "4. Правила значень": "4. Reguli de introducere a datelor",
+    "4.1. Загальні": "4.1. General",
+    "4.2. По колонках": "4.2. Ghid al coloanelor",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Cum influențează fiecare coloană planul",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Dicționarul culorilor foliei (normalizare pentru „",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Date de intrare respinse (erori)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Acceptate cu avertismente (corectați la sursă când este posibil)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Intrări ambigue: acceptate, dar neinterpretate așa cum s-a intenționat",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Mesajele calculatorului afișate pentru acest șablon",
+    "10. Порядок роботи ШІ-конвертера": "10. Fluxul de conversie cu AI",
+    "Мінімальний рядок": "Rând minim",
+    "Тираж цілим числом": "Tiraj ca număr întreg",
+    "Тираж текстом із пробілом тисяч": "Tiraj ca text cu separator al miilor",
+    "Тираж з нерозривним пробілом": "Tiraj cu spațiu insecabil",
+    "Тираж текстом без пробілів": "Tiraj ca text fără separatori",
+    "Тираж із нульовою дробовою частиною": "Tiraj cu parte zecimală zero",
+    "Малий тираж": "Tiraj mic",
+    "Дуже великий тираж": "Tiraj foarte mare",
+    "Тираж нуль": "Tiraj zero",
+    "CMYK скорочено": "Prescurtare CMYK",
+    "CMYK розгорнуто": "CMYK dezvoltat",
+    "Одна фарба": "O singură cerneală",
+    "CMYK і один Pantone": "CMYK plus un Pantone",
+    "Pantone з повною назвою": "Nume complete Pantone",
+    "Сім фарб на лиці": "Șapte cerneluri pe față",
+    "Лише Pantone без CMYK": "Doar Pantone, fără CMYK",
+    "Довільний регістр і пробіли": "Majuscule amestecate și spații în plus",
+    "Те саме Pantone латиницею": "Același Pantone cu C latin",
+    "Фарби через кому": "Cerneluri separate prin virgule",
+    "Pantone числом у клітинці": "Pantone introdus ca număr",
+    "Без фарб, лише лак": "Fără cerneluri, doar lac",
+    "Зворот CMYK": "CMYK pe față și verso",
+    "Зворот з Pantone": "Verso cu Pantone",
+    "Зворот лише чорний": "Verso doar negru",
+    "Лише зворот": "Doar verso",
+    "Зворот на сім фарб": "Șapte cerneluri pe verso",
+    "Зайвий плюс": "Semn plus în plus",
+    "Лак ВД матовий": "Lac mat pe bază de apă",
+    "Лак ВД глянцевий": "Lac lucios pe bază de apă",
+    "Лак без «ВД»": "Numele lacului fără „pe bază de apă”",
+    "ВД лак обидва прогони": "Lac pe bază de apă în ambele treceri",
+    "Лак ВД на лиці і на звороті": "Lac pe bază de apă pe față și verso",
+    "Лак ВД лише на звороті": "Lac pe bază de apă doar pe verso",
+    "ВД-лак 2-ий прогін лише на звороті": "Lac pe bază de apă de trecerea a 2-a doar pe verso",
+    "Те саме лак з іншим написанням": "Același lac cu altă grafie",
+    "УФ-лак Glossy": "Lac UV: lucios",
+    "УФ-лак Matt": "Lac UV: mat",
+    "УФ-лак українською": "Lac UV introdus în ucraineană",
+    "УФ-лак лице і зворот": "Lac UV pe față și verso",
+    "УФ-лак лише на звороті": "Lac UV doar pe verso",
+    "УФ-лак з довільною назвою": "Lac UV cu nume personalizat",
+    "Лак ВД і УФ-лак разом": "Lac pe bază de apă și lac UV împreună",
+    "Лише конгрев": "Doar embosare",
+    "Лише Debossing": "Doar debosare",
+    "Конгрев і Debossing разом": "Embosare și debosare împreună",
+    "Конгрев з іншим написанням": "Embosare cu altă grafie",
+    "Ліміт кліше без фольги": "Limită de clișee pentru folie fără folie",
+    "Code текстом із нулями": "Cod ca text cu zerouri la început",
+    "Code буквено-цифровий": "Cod alfanumeric",
+    "Code числом без формату": "Cod ca număr fără formatare",
+    "Code і New Item порожні": "Cod și Articol nou goale",
+    "Допуск числами": "Toleranță ca numere",
+    "Допуск текстом із %": "Toleranță ca text cu semne de procent",
+    "Допуск з комою": "Toleranță cu virgulă zecimală",
+    "Допуск нуль": "Toleranță zero",
+    "Лише допуск угору": "Doar toleranță în plus",
+    "Дуже великий допуск угору": "Toleranță în plus foarte mare",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Toate coloanele: față, verso, lacuri, folie argintie",
+    "Золота фольга + Pantone + лак окремий прогін": "Folie aurie, Pantone și trecere separată de lac",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Folie verde, șapte cerneluri, lac UV doar pe verso",
+    "Лише зворот із лаком і Debossing": "Doar verso, cu lac și debosare",
+    "Голограма і конгрев без Pantone": "Folie holografică și embosare, fără Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Piesă de stoc: tiraj mare, fără toleranță",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Nu sunt disponibile alternative pentru acest rezultat (calculul a fost rulat fără alternative).",
+    "Конгрев з лімітом кліше": "Embosare cu limită de clișee",
+    "Ліміт кліше конгреву без конгреву": "Limită de clișee pentru embosare fără embosare",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Coloana „Poziții de clișee pentru embosare”: câte poziții ale piesei pot fi pe o coală (câte clișee pentru embosare există).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Numărul din coloana „Poziții de clișee pentru embosare” se aplică doar pieselor cu embosare; aici Embossing este gol, deci numărul este ignorat (mesaj informativ).",
+    "Макс. позицій (кліше конгреву)": "Poziții max. (clișee pentru embosare)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Poziții de clișee pentru embosare: câte poziții ale unei piese embosate sunt posibile pe un tip de coală."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Embosare",
+    "Колір фольги": "Culoarea foliei",
+    "Зворот": "Verso",
+    "немає": "fără",
+    "Шаблон вхідного файлу": "Șablon de intrare",
+    "так (може бути порожньою)": "da (poate fi gol)",
+    "Як калькулятор прочитає": "Cum o citește calculatorul",
+    "інформаційне повідомлення": "mesaj informativ",
+    "опис умов": "ghidul condițiilor",
+    "опис умов формування": "ghid de format și procesare",
+    "Створено ": "Generat ",
+    "рядків-прикладів": "rânduri de exemplu",
+    "лист «": "foaia „",
+    "кожен рядок показує": "fiecare rând arată",
+    "допустимий варіант запису": "un mod acceptat de introducere",
+    "Це не реальне замовлення": "Aceasta nu este o comandă reală",
+    "вигадані": "sintetic",
+    "Завдання": "Sarcină",
+    "Перетворити таблиці менеджерів": "Convertiți tabelele de producție",
+    "Калькулятор читає лише цей лист": "Calculatorul citește numai această foaie",
+    "порожня клітинка означає": "o celulă goală înseamnă",
+    "Одна деталь = один рядок": "O piesă pe rând",
+    "унікальна в межах файла": "trebuie să fie unic în registru",
+    "Тираж": "Tiraj",
+    "ціле число штук": "un număr întreg de bucăți",
+    "зазначте це у звіті конвертації": "notați acest lucru în raportul de conversie",
+    "лишайте порожнім": "lăsați gol",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Ieșirea trebuie să fie un fișier .xlsx care conține VALORI",
+    "помилок бути не повинно": "nu trebuie să existe erori",
+    "Кожна колонка покрита": "Fiecare coloană este acoperită",
+    "рядків-прикладів ": "rânduri de exemplu: ",
+    "калькулятор пропускає": "calculatorul sare peste",
+    "Кожен рядок позначено рівнем": "Fiecare rând are un nivel",
+    "писати саме так": "folosiți acest format",
+    "приймається": "acceptat",
+    "калькулятор лише повідомляє": "calculatorul raportează",
+    "калькулятор видає повідомлення": "calculatorul emite un mesaj",
+    "у розрахунок не потрапляє": "exclus din calcul",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Șablonul nu conține rânduri pe care calculatorul le-ar respinge",
+    "попереджень ": "avertismente: ",
+    "інформаційних ": "mesaje informative: ",
+    "Список повідомлень": "Vedeți mesajele",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "arată cum a citit calculatorul fiecare rând",
+    "Формул у шаблоні немає": "Șablonul nu conține formule",
+    "Довідник кольорів фольги": "Dicționarul culorilor foliei",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Șablonul este independent de setările curente de calcul",
+    "стандартними параметрами": "setări implicite",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Șablonul conține exemple DIVERSE, nu o comandă reală",
+    "це очікувано": "acest lucru este de așteptat",
+    "Вимоги до файлу": "Cerințe pentru registru",
+    "тимчасові файли": "fișiere temporare",
+    "рядок заголовків": "rândul de antet",
+    "помилка": "eroare",
+    "Заголовки колонок унікальні": "Antetele coloanelor trebuie să fie unice",
+    "Порядок колонок довільний": "Coloanele pot apărea în orice ordine",
+    "Обов’язкові колонки": "Coloane obligatorii",
+    "Необов’язкові": "Opțional",
+    "Повністю порожні рядки пропускаються": "Rândurile complet goale sunt sărite",
+    "Калькулятор вхідний файл не змінює": "Calculatorul nu modifică registrul de intrare",
+    "Правила значень": "Reguli de introducere a datelor",
+    "Порожньо =": "Gol înseamnă",
+    "Порожньо —": "Gol înseamnă",
+    "зайві/нерозривні стискаються до одного": "spațiile în plus și cele insecabile sunt comprimate",
+    "Регістр і кириличні/латинські двійники": "Majusculele și literele chirilice/latine asemănătoare",
+    "не роблять назви": "nu fac numele",
+    "різними": "diferite",
+    "Лице / зворот": "Față / verso",
+    "до першого «+» — лице": "înainte de primul „+” este fața",
+    "після нього — зворот": "tot ce urmează este verso",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Valorile toleranței sunt ÎNTOTDEAUNA procente",
+    "По колонках": "După coloană",
+    "Порожня назва": "Un nume gol",
+    "попередження": "avertisment",
+    "Ліміт кліше": "Limita clișeelor pentru folie",
+    "НЕ приймає": "NU acceptă",
+    "Що приймається з попередженням": "Acceptat cu un avertisment",
+    "Небезпечні записи": "Intrări ambigue",
+    "калькулятор прочитає": "calculatorul va citi",
+    "Повідомлення калькулятора": "Mesajele calculatorului",
+    "Порядок роботи": "Flux de lucru",
+    "Зберегти .xlsx зі значеннями": "Salvați un registru .xlsx care conține valori",
+    "Рядки: ": "Rânduri: ",
+    "Деталь:": "Piesă:",
+    "Фарби:": "Cerneluri:",
+    "Фольга:": "Folie:",
+    "Лаки:": "Lacuri:"
+  },
+  "parameter_values": {
+    "yes": "Da",
+    "no": "Nu",
+    "allow": "Permis",
+    "forbid": "Interzis",
+    "emb_same": "Doar coală omogenă",
+    "deb_same": "Doar coală omogenă",
+    "emb_one": "Un element fără embosare",
+    "emb_any": "Orice amestec",
+    "deb_mix": "Combinat cu piese fără debosare",
+    "fc_one": "Un singur element pe bandă",
+    "fc_plain": "Un element și piese fără folie",
+    "fc_mixed": "Elemente de folie diferite, fără piese simple",
+    "fc_any": "Elemente de folie diferite și piese simple",
+    "calc_light": "Ușor",
+    "calc_medium": "Mediu",
+    "calc_heavy": "Greu",
+    "calc_manual": "Manual"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Ușor",
+    "Середній": "Mediu",
+    "Важкий": "Greu",
+    "Ручний": "Manual",
+    "Ядер процесора: ": "Nuclee CPU: ",
+    "до ~": "până la ~",
+    "; варіанти — до ~": "; variante — până la ~",
+    " на групу у сценарії": " pe grup în fiecare scenariu",
+    "Типів аркушів: ": "Tipuri de dispunere: ",
+    " (нижня межа ": " (limită inferioară ",
+    " типів, ": " dispuneri, ",
+    "Час: ": "Durate: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · apeluri CP-SAT: ",
+    ", ліміт вичерпано: ": ", limita de timp atinsă: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "PC slab (până la 4 nuclee, 8 GB RAM): limite mai scurte și 4 procese de lucru. Variantele rulează în continuare în paralel. Bazinul de dispuneri și rafinarea sunt activate, deci numărul de tipuri de dispunere este de obicei același ca în modul Mediu; numărul de coli poate fi puțin mai mare.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "PC de birou obișnuit (4–8 nuclee): setări echilibrate. Implicit.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "PC performant (8+ nuclee, 16+ GB): limite mai lungi, 16 procese de lucru, mai multă rafinare, 3 alternative și mai multe perechi de comutatoare pentru rezultate mai bune și mai multe opțiuni; calculele durează de câteva ori mai mult.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Cele mai bune alternative fără încălcări (vedeți foaia „Variante de calcul”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Pentru a aplica setările unei alternative, folosiți „Aplică alternativa…”.",
+    "так": "da",
+    "ні": "nu",
+    "Не вдалося підготувати оновлення:\n\n": "Nu s-a putut pregăti actualizarea:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Nu s-a putut pregăti programul de instalare:\n\n",
+    " — рекомендовано: «": " — recomandat: “",
+    "». ": "”. ",
+    "Задає режим «": "Stabilit de modul “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Pentru a-l schimba, selectați „Manual”.",
+    "стандартно ": "implicit ",
+    "наприклад ": "de exemplu ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " s pe grup de piese + rafinare ",
+    "Від ": "De la ",
+    " до ": " to ",
+    " секунд. Стандартно ": " secunde. Implicit ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (nu este în registrul de intrare)",
+    "«Деталі на склад» = Ні": "„Piese de stoc” = Nu",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Constanta mașinii (settings.json → machine): numărul maxim de benzi de folie (inserții) = ",
+    "мінімум доведено: ": "minim demonstrat: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Nu s-a putut verifica dosarul partajat cu actualizări:\n\n",
+    "Не вдалося запустити установник:\n\n": "Nu s-a putut porni programul de instalare:\n\n",
+    "Не знайдено компонент установлення:\n": "Componenta programului de instalare nu a fost găsită:\n",
+    "чистих аркушів: ": "coli nete: ",
+    "порушень: ": "încălcări: ",
+    " чистих аркушів": " coli nete"
+  },
+  "schema_abbreviations": {
+    "foil": "Fol.:",
+    "emboss": "Emb.:",
+    "deboss": "Deb.:",
+    "aqueous_1": "LA 1:",
+    "aqueous_2": "LA 2:",
+    "uv": "UV:",
+    "back": "VERSO:",
+    "back_aqueous_1": "VERSO LA 1:",
+    "back_aqueous_2": "VERSO LA 2:",
+    "back_uv": "VERSO UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Holograma",
+    "rose_gold": "Aur roz",
+    "silver": "Argintiu",
+    "gold": "Auriu",
+    "copper": "Cupru",
+    "bronze": "Bronz",
+    "white": "Alb",
+    "black": "Negru",
+    "burgundy": "Vișiniu",
+    "red": "Roșu",
+    "raspberry": "Zmeuriu",
+    "pink": "Roz",
+    "orange": "Portocaliu",
+    "yellow": "Galben",
+    "amber": "Chihlimbar",
+    "green": "Verde",
+    "turquoise": "Turcoaz",
+    "light_blue": "Albastru deschis",
+    "blue": "Albastru",
+    "violet": "Violet",
+    "gray": "Gri",
+    "brown": "Maro",
+    "beige": "Bej",
+    "pearl": "Sidefat",
+    "transparent": "Transparent",
+    "unknown": "Culoare nerecunoscută"
+  },
+  "ui": {
+    "language": "Limbă",
+    "theme": "Temă",
+    "scale": "Scara interfeței"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "fără cerneluri",
+    "потоки = стовпці ↓": "alimentare pe coloane ↓",
+    "потоки = ряди →": "alimentare pe rânduri →",
+    "чистих аркушів": "coli nete",
+    "НЕПОВНИЙ": "PARȚIAL",
+    "порожніх позицій": "poziții goale",
+    "фарб": "cerneluri",
+    "немає": "fără",
+    "Синя рамка": "Chenar albastru",
+    "суцільна": "continuu",
+    "пунктирна": "întrerupt",
+    "подвійна": "dublu",
+    "лише звороту": "doar verso",
+    "обох сторін": "ambele fețe",
+    "позиції незмінні протягом тиражу": "pozițiile rămân neschimbate pe tot parcursul tirajului",
+    "Ф: ": "Fol.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Emb.: ",
+    "Деб: ": "Deb.: ",
+    "ВД 1: ": "LA 1: ",
+    "ВД 2: ": "LA 2: ",
+    "Зв: ": "Verso: ",
+    "Зв ВД 1: ": "VERSO LA 1: ",
+    "Зв ВД 2: ": "VERSO LA 2: ",
+    "Зв УФ: ": "VERSO UV: ",
+    "зворот:": "verso:",
+    "лак ВД 1-го прогону:": "lac pe bază de apă, trecerea 1:",
+    "лак ВД 2-го прогону:": "lac pe bază de apă, trecerea 2:",
+    "УФ-лак:": "Lac UV:",
+    "лице:": "față:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "poziții goale",
+    "не допомагає (доведено)": "nu ajută (demonstrat)",
+    "прибирає 1 тип": "elimină 1 dispunere",
+    "Пошук:": "Căutare:",
+    "Вхідний файл не знайдено: ": "Registrul de intrare nu a fost găsit: ",
+    "у допуску: ": "în toleranță: ",
+    "у допуску, але понад ": "în toleranță, dar peste ",
+    "тип., чистих аркушів ": "dispuneri, coli nete ",
+    "типів аркушів ": "tipuri de dispunere ",
+    "Фаза B": "Faza B",
+    "інформаційне повідомлення": "mesaj informativ",
+    "\"Так\"": "„Da”",
+    "\"Ні\"": "„Nu”",
+    "\"Дозволено\"": "„Permis”",
+    "\"Заборонено\"": "„Interzis”",
+    "\"Тільки однорідний аркуш\"": "„Doar coală omogenă”",
+    "\"Один елемент + без конгреву\"": "„Un element fără embosare”",
+    "\"Будь-який мікс\"": "„Orice amestec”",
+    "\"Разом із деталями без Debossing\"": "„Combinat cu piese fără debosare”",
+    "\"У стовпці лише один елемент\"": "„Un singur element pe bandă”",
+    "\"Один елемент і деталі без фольги\"": "„Un element și piese fără folie”",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "„Elemente de folie diferite, fără piese simple”",
+    "\"Різні елементи фольги + елементи без фольги\"": "„Elemente de folie diferite și piese simple”",
+    "\"Легкий\"": "„Ușor”",
+    "\"Середній\"": "„Mediu”",
+    "\"Важкий\"": "„Greu”",
+    "\"Ручний\"": "„Manual”",
+    " дет.": " piese",
+    "чистих аркушів ": "coli nete ",
+    "порожніх позицій ": "poziții goale "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Rezultat: ",
+    "Метод: ": "Metodă: ",
+    "вибрано: ": "selectat: ",
+    "Вхідний файл не знайдено: ": "Registrul de intrare nu a fost găsit: ",
+    "Звіт: ": "Raport: ",
+    "Самоперевірка: ПОМИЛКА (": "Autoverificare: EROARE (",
+    ") — див. лист «Самоперевірка»": ") — vedeți foaia „Autoverificare”",
+    "Самоперевірка OK (": "Autoverificare OK (",
+    "Статус: ": "Stare: ",
+    " · самоперевірка OK (": " · autoverificare OK (",
+    "Готово: ": "Gata: ",
+    " типів, чистих ": " dispuneri, nete ",
+    " аркушів, статус: ": " coli, stare: ",
+    ", самоперевірка: ": ", autoverificare: ",
+    "Шаблон вхідного файлу: помилка — ": "Șablonul de intrare a eșuat: ",
+    "Опис умов: ": "Ghidul condițiilor: ",
+    "Кеш розв’язків очищено (файлів: ": "Cache-ul solverului a fost golit (fișiere: ",
+    " (не діє: ": " (inactiv: ",
+    "Перевірка вхідного файла: ": "Verificarea registrului de intrare: ",
+    "Помилка: ": "eroare: ",
+    "Шаблон вхідного файлу: ": "Șablon de intrare: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "O coală conține {L} benzi × {S} poziții pe bandă = {POS}. O bandă este o linie în direcția de alimentare: {SPOS}. Fără folie grila este {PLAIN}; cu folie este {FOILG} (o bandă merge de-a lungul unei coloane pe latura mai lată a colii). Coala este alimentată cu latura lată înainte și nu se rotește. Fiecare poziție păstrează aceeași piesă pe tot tirajul. Schema și PDF-ul identifică fiecare poziție și arată folia, embosarea, lacul pe bază de apă/UV, cernelurile CMYK/Pantone și procesele de pe verso. Marginile celulelor arată pe ce parte este lacul UV; umplerile foliei arată materialul real al foliei (alb înseamnă fără folie; violet înseamnă necunoscut).",
+    "rule.sides": "În Colors, în ambele coloane de lac pe bază de apă și în Lacquer_UF, textul dinaintea „+” descrie fața, iar cel de după descrie verso-ul. Cele două coloane de lac pe bază de apă indică independent prima și a doua trecere. Folia nu se împarte pe părți. Limitele de cerneluri, compatibilitatea CMYK/Pantone și regulile de lac se verifică separat pentru fiecare parte; regulile pentru verso se aplică numai pieselor tipărite pe verso. Reglajul folosește numărul de cerneluri al părții mai mari. Rezultatele și schemele arată ambele treceri de lac pe bază de apă, lacul UV și cernelurile pe părți. Comutatorul care controlează dacă piesele tipărite pe verso pot fi amestecate cu piese doar pe față este activat implicit.",
+    "rule.colors": "Culorile din coloana de intrare sunt combinate pe coală și verificate separat pentru față și verso. Punctul și virgula este separatorul standard; virgulele sunt acceptate cu un avertisment. CMYK înseamnă Cyan, Magenta, Yellow și Black. Fiecare parte poate folosi cel mult limita de cerneluri configurată și niciodată mai mult de șapte cerneluri. O piesă care singură depășește limita nu poate fi amplasată. Numele cernelurilor sunt normalizate după majuscule, spații și litere chirilice/latine asemănătoare. O bară oblică, un ampersand, „și” sau echivalentul său ucrainean între nume nu este tratat ca separator și produce un avertisment.",
+    "rule.cmyk_pantone": "Când este permis, o piesă care folosește doar cerneluri CMYK poate împărți o coală cu o piesă care folosește cerneluri Pantone. Când este interzis, ele trebuie tipărite pe coli separate. Limita numărului de cerneluri se aplică întotdeauna.",
+    "rule.vd_lacquer": "Lacul pe bază de apă se introduce în coloane separate pentru prima și a doua trecere; „+” separă independent fața și verso în fiecare coloană. Pe fiecare parte, piesele trebuie să folosească același lac de prima trecere (sau toate să-l omită). Lacurile cu nume diferite din coloana celei de-a doua treceri nu pot împărți niciodată o coală. Implicit, piesele care cer a doua trecere nu pot fi amestecate cu cele care nu o cer; activarea comutatorului permite acest amestec de prezență/absență dacă lacul numit de a doua trecere este altfel același. Numele sunt normalizate după majuscule, spații în plus și litere chirilice/latine asemănătoare.",
+    "rule.uf_lacquer": "Când este permis, piesele cu lac UV pot împărți o coală cu piese fără lac UV. Când este interzis, o coală trebuie să conțină un singur tip comun de lac UV sau doar piese fără lac. Două tipuri diferite de lac UV nu pot împărți niciodată o coală.",
+    "rule.foil_none_mix": "O piesă este ștanțată cu folie când coloana Culoarea foliei (sau coloana veche Foil) este completată. Când este permis, piesele cu și fără folie pot împărți o coală. Când este interzis, o coală trebuie să conțină numai piese cu folie sau numai piese fără folie.",
+    "rule.foil_material_mix": "Materialul foliei este citit din Culoarea foliei și normalizat cu dicționarul materialelor de folie; de exemplu „Argintiu” și „folie argintie” se potrivesc cu argintiu. O valoare este recunoscută numai când întreaga celulă numește un singur material din dicționar; cuvintele în plus creează un material separat nerecunoscut și un avertisment. Valorile vechi Foil sunt normalizate după numele culorii, iar numele necunoscute rămân distincte. Cuvintele de poziție nu influențează identitatea materialului. Într-o singură bandă este permis un singur material de folie. Benzi diferite pot folosi materiale diferite numai dacă acest comutator este activat; altfel întreaga coală este limitată la un singur material. Benzile de folie parțial goale sunt acceptate numai de modurile aplicabile pentru elementele de folie.",
+    "rule.foil_cliche_mix": "O bandă este o coloană de-a lungul laturii mai late a colii. Un element de folie este materialul normalizat plus valoarea Elemente de ștanțare cu folie; un model gol înseamnă că elementul este doar materialul. În formatul vechi Foil, descriptori de poziție diferiți pot defini elemente diferite. O bandă nu poate amesteca niciodată materiale de folie. Cele patru moduri controlează dacă o bandă poate conține unul sau mai multe elemente de folie și dacă piesele fără folie o pot împărți. În modurile care cer o bandă de folie plină, lipsa clișeelor cere cumpărarea de clișee sau activarea unei coli reziduale parțiale; altfel piesa nu poate fi amplasată. Valorile vechi ale comutatoarelor sunt mapate pe modurile curente corespunzătoare.",
+    "rule.emboss": "O celulă Embossing completată identifică un clișeu de embosare. „Doar coală omogenă” cere ca toate piesele de pe o coală să aibă același element de embosare sau niciunul. „Un element fără embosare” permite un element împreună cu piese fără embosare. „Orice amestec” permite elemente diferite și piese fără embosare. Setările mai vechi EmbossNoneMix sunt convertite în modul curent echivalent, cu o notificare.",
+    "rule.deboss": "Coloana Debossing identifică procesul de debosare. În modul omogen implicit, o coală conține o singură valoare comună de debosare sau doar piese fără debosare. Modul mixt permite o singură valoare de debosare împreună cu piese fără ea. Valori diferite de debosare nu pot împărți niciodată o coală.",
+    "rule.foil_positions": "Poziții de clișee pentru folie este numărul maxim de poziții ale acestei piese pe un tip de coală. Valorile precum „10+10” se adună; fracțiile se rotunjesc în jos. Gol sau zero după rotunjire înseamnă nelimitat, cu o notificare pentru o fracție pozitivă care se rotunjește la zero. Limita este ignorată pentru piesele fără folie.",
+    "rule.foil_die_purchase": "Când achiziția de clișee suplimentare pentru folie este dezactivată (implicit), datele Poziții de clișee pentru folie limitează câte poziții ale unei piese pot apărea pe un tip de coală. Când este activată, limita este ridicată; rezumatul pieselor raportează pozițiile maxime și clișeele suplimentare de cumpărat. Limita de intrare se aplică numai pieselor cu o valoare Culoarea foliei (sau Foil vechi).",
+    "rule.partial_sheet": "Implicit, fiecare poziție a colii trebuie să conțină o piesă. Dacă o limită de clișee pentru folie lasă poziții necompletate, piesele compatibile le pot umple conform regulilor de toleranță și de stoc. Când coli reziduale parțiale sunt permise, modelul exact CP-SAT poate lăsa poziții goale pe cel mult un tip de coală per grup de compatibilitate, și numai când este necesar pentru a reduce numărul de tipuri sau a evita încălcări ale toleranței; pozițiile goale sunt minimizate. Euristica folosește coli parțiale numai când altfel o piesă nu poate fi amplasată. Pozițiile goale sunt marcate în scheme și numărate în raportul despre tipurile de coli. Solverele de rezervă PuLP/HiGHS/CBC nu construiesc coli parțiale.",
+    "rule.stock": "Când modul de stoc este activat, piesele selectate pot fi tipărite peste tirajul comandat fără limită superioară de toleranță; surplusul este stoc și nu consumă rezerva comună pentru piesele tipărite în toleranță. Producția în minus se numără în continuare în acea rezervă. Piesele de stoc pot ajuta la umplerea unei coli când o altă piesă nu o poate umple singură. Numele selectate care lipsesc din datele de intrare sunt ignorate cu o notificare.",
+    "rule.foil_flows": "Numărul de benzi de folie nu poate depăși cele {L} benzi ale dispunerii sau limita de {MF} stații de folie a mașinii. Limita efectivă pentru această rulare este {FF}. Utilizatorii nu pot modifica această constantă a mașinii. Schemele, legendele și PDF-urile acceptă orice număr configurat de benzi.",
+    "rule.tolerance": "Toleranțele în plus și în minus sunt întotdeauna procente. O piesă poate ieși din toleranță numai dacă se numără printre cele cel mult N piese care au voie să o folosească; toate celelalte piese trebuie să corespundă exact tirajului comandat. Solverul alege ce piese folosesc rezerva. Toleranța se verifică pe coli nete, nicio piesă nu poate avea producție zero, iar încălcările sunt raportate cu cauza lor. Rezumatul pieselor marchează tirajele exacte ca OK, iar piesele care folosesc toleranța separat.",
+    "rule.sheet_quantity": "Programul alege automat tirajul pentru fiecare tip de coală. Tirajul unui tip nu poate fi mai mic decât numărul minim configurat de coli nete.",
+    "rule.max_sheet_types_per_part": "O piesă poate apărea pe cel mult N tipuri de coli diferite. N = 1 păstrează tot tirajul ei pe o singură dispunere; N = 0 înseamnă nelimitat, iar valoarea implicită este 2. Această limită se aplică pe tot parcursul planificării, rezolvării exacte, analizei costurilor, sfaturilor și variantelor de calcul. Rezumatul pieselor arată numărul real și numele tipurilor; autoverificarea independentă verifică limita. O limită mai mică poate crește numărul de tipuri, surplusul sau încălcările toleranței.",
+    "rule.makeready": "Reglajul se calculează ca procent din colile nete ale unui tip de coală folosind templates/makeready_norms.xlsx. Intervalul aplicabil se alege după numărul de coli; grupul mașinii este cel mai mic număr de cerneluri acceptat care este cel puțin egal cu numărul de cerneluri al colii, iar din acel grup se folosește norma activă cea mai mare. Normele de mașină lipsă produc un avertisment. Modelul exact CP-SAT minimizează colile nete împreună cu reglajul, dar Excel-ul, schemele și PDF-ul livrate raportează numai coli nete.",
+    "rule.optimization_order": "Aceeași ordine de prioritate este folosită de modelul exact, bazinul de dispuneri, rafinare și planul final: nu se încalcă niciodată regulile stricte de compatibilitate sau ale mașinii; mai întâi se minimizează piesele în afara toleranței și mărimea fiecărei abateri; apoi piesele care depășesc rezerva comună N; apoi tipurile de coli; cu colile parțiale activate, se minimizează pozițiile goale; apoi numărul de piese care folosesc toleranța, totalul colilor nete plus reglajul și, în final, dispersia tirajelor. N este comun pentru întreaga comandă, deci solverul evaluează combinații între grupurile de compatibilitate în loc să consume rezerva în ordinea procesării. Euristica rulează prima, apoi piesele compatibile sunt rezolvate grup cu grup. Solverele se încearcă în ordinea: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, apoi euristica. CP-SAT acceptă tiraje arbitrare de coli și poate demonstra un minim global; solverele de rezervă folosesc tiraje candidate. Dacă o limită de timp împiedică demonstrarea minimului, solverul exact testează și dacă este posibil un tip în minus. Rezultatul este acceptat numai dacă îmbunătățește euristica; apoi dispunerile și tirajele duplicate sunt rafinate, iar ieșirea este verificată independent.",
+    "rule.solver_time_limits": "Limitele de timp ale solverelor se configurează în aplicație sau în settings.json. Limite separate se aplică rezolvării principale pe grup de compatibilitate, consilierului pe sugestie, variantelor de calcul pe grup, rafinării numărului de coli și analizei costului tipurilor pe număr candidat de tipuri. Limitele mai mari pot îmbunătăți rezultatul, dar durează mai mult; o căutare a numărului de coli limitată în timp poate folosi întreaga rezervă. Valorile nevalide sau în afara intervalului opresc procesarea cu o eroare explicativă.",
+    "rule.type_reserve_advisor": "Raportul Rezerva de tipuri arată pentru fiecare grup de compatibilitate piesele, tirajele, numărul de tipuri din euristică și cel final, limita inferioară garantată, minimul demonstrat, rezerva și sugestiile consilierului. Sugestiile testează cele mai mici concesii individuale de toleranță sau modificări ale comutatoarelor care ar putea elimina un tip, apoi sunt verificate în Variante de calcul. CP-SAT folosește o limită de timp deterministă când este disponibilă; rezultatele disting între găsit, demonstrat imposibil și nestabilit în limită. Obiectivul, limita inferioară și decalajul fazei B sunt raportate când sunt disponibile.",
+    "rule.group_blocking": "Raportul Blocarea grupurilor explică ce regulă împiedică fiecare pereche de grupuri de compatibilitate să împartă o coală — de exemplu limite de cerneluri, CMYK/Pantone, lac, folie sau embosare — și dacă un comutator ar putea elimina conflictul.",
+    "rule.type_cost": "Analiza costului tipurilor testează numere totale de tipuri de la limita inferioară garantată până la două peste rezultat. Pentru fiecare candidat raportează colile nete ale celui mai bun plan, cu reglajul inclus în funcția obiectiv, și surplusul. Indicatorul Pareto identifică rândurile care nu sunt dominate simultan la numărul de tipuri, coli și surplus. Starea distinge un minim demonstrat de cel mai bun rezultat găsit în limita de timp.",
+    "rule.layout_pool": "Dispunerile fezabile găsite de euristică, de solverul exact, din cache sau prin generare sunt strânse într-un bazin. Un model CP-SAT separat alege o combinație de dispuneri din bazin și tiraje cu aceleași reguli de toleranță, N comun, tipuri pe piesă și reglaj. Rezultatul din bazin este acceptat numai dacă îmbunătățește planul curent; dimensiunea lui apare în raportul Rezerva de tipuri.",
+    "rule.lower_bound_sheet_types": "Limita inferioară garantată pentru un grup de compatibilitate este maximul dintre cel mai mare subansamblu de piese incompatibile două câte două, numărul minim de tipuri necesar pentru a încăpea toate piesele și numărul minim de tipuri cerut de limitele benzilor de folie. Raportul Rezerva de tipuri explică ce restricție determină limita. Modelul exact încearcă apoi să demonstreze că mai puține tipuri sunt imposibile.",
+    "rule.reproducibility_cache": "Cu modul reproductibil activat, aceleași date de intrare, setări și versiuni de solver dau același rezultat pe computere diferite; un computer mai lent poate dura mai mult. O limită de siguranță opțională în timp real poate opri o rulare și este înregistrată în Durata etapelor. Cache-ul soluțiilor poate refolosi dispuneri valide din rulări anterioare, deci dezactivați-l pe ambele computere când comparați rezultate. Fișierele de ieșire sunt publicate numai după autoverificare; anularea unei rulări șterge numai fișierele acelei rulări.",
+    "rule.layout_refinement": "După rezolvarea exactă și selecția din bazin, rafinarea locală fixează majoritatea dispunerilor și rezolvă din nou piesele pe grupuri selectate de două sau trei dispuneri. Acceptă o modificare numai când se îmbunătățește întreaga funcție obiectiv și se repetă până la atingerea limitei de rafinare. Rafinarea poate îmbunătăți un plan, dar nu demonstrează numărul minim de tipuri. Progresul și câștigurile apar în raportul Rezerva de tipuri.",
+    "rule.calculation_modes": "Modurile Ușor, Mediu și Greu stabilesc limitele de timp ale solverelor, procesele de lucru CP-SAT, efortul de rafinare, alternativele și testele cu perechi de comutatoare; modul Manual lasă aceste setări utilizatorului. Modul ales nu depinde de numărul de nuclee ale computerului. În modul reproductibil, același mod dă același rezultat, deși un computer mai lent poate dura mai mult. O recomandare de mod este disponibilă în setările Solver și timp.",
+    "rule.conflicting_switches": "Aplicația dezactivează sau avertizează asupra setărilor care intră în conflict cu alte alegeri. De exemplu, interzicerea amestecului de folie și piese simple face indisponibile modurile care cer piese simple pe o bandă de folie. O limită zero de piese cu toleranță dezactivează câmpurile de toleranță; toleranța zero în plus și în minus dezactivează limita N; cererea de zero alternative dezactivează rezerva lor de coli. Setările vechi aflate în conflict sunt corectate cu o notificare.",
+    "rule.alternative_layouts": "Pentru cele mai mari grupuri eligibile, solverul poate găsi planuri suplimentare cu același număr de tipuri, fără încălcări și cu totalul colilor (reglaj inclus) în procentul configurat față de planul principal. Fiecare alternativă diferă prin cel puțin o pereche de piese care împart o coală. Alternativele trec prin aceleași verificări independente de fezabilitate ca planul principal.",
+    "rule.blockers": "Pentru grupurile peste limita lor inferioară, consilierul testează fiecare piesă eliminându-i limita superioară de toleranță și eliminând piesa, prin rezolvări exacte scurte. Raportează dacă aceasta demonstrează posibilă o reducere cu un tip, o demonstrează imposibilă sau nu poate stabili nici una în limita de timp. CP-SAT poate identifica un nucleu de piese responsabile de infezabilitate și poate evita verificările redundante. Un raport separat listează modificările de reguli care ar putea elimina un tip; rezultatele nedemonstrate nu sunt prezentate niciodată ca imposibile.",
+    "rule.part_tolerance": "Coloanele opționale PartTolPlusPct și PartTolMinusPct stabilesc toleranțele în plus și în minus ale unei piese individuale ca procente (de exemplu 15 înseamnă 15%). Celulele goale folosesc toleranța globală. Limita comună privind numărul de piese care folosesc toleranța se aplică și acestor piese.",
+    "rule.stage_timing": "Fiecare rulare înregistrează timpul scurs și timpul CPU pentru citirea datelor de intrare, euristică, rezolvarea exactă, consilier, analiza costului tipurilor, alternative, analiza obstacolelor, variante, Excel, PDF și autoverificare. Raportul include apelurile solverului, limitele de timp atinse, optimele demonstrate, timpul determinist și costul său aproximativ specific mașinii. Duratele nu influențează planificarea. Scenariile reproductibile echivalente sunt calculate o singură dată și refolosite.",
+    "rule.selfcheck": "După planificare, aplicația validează independent registrul, schemele și PDF-ul. Verificările acoperă toleranțele și N comun, tirajele și reglajul, cernelurile și lacurile pe părți, folia și embosarea, capacitățile colilor, grupurile, rezervele, dispunerile duplicate, integritatea fișierului de intrare, variantele și rezultatele consilierului, limitele de tipuri pe piesă și coerența rapoartelor. Rezultatele apar în foaia Autoverificare; orice verificare eșuată marchează starea generală ca eroare.",
+    "rule.variants": "Variantele de calcul compară planul principal cu setările standard, un plan doar euristic, modificări individuale de parametri, combinații de comutatoare, setări de toleranță, numere minime de coli și combinații selectate. Setările care nu pot afecta comanda sunt raportate fără recalculare. Căutările binare pot găsi cel mai mic N sau cea mai mică toleranță care elimină încălcările sau un tip. Raportul arată modificările, diferențele de coli nete, dacă minimul este demonstrat, recomandările și calitatea Pareto; graficul reprezintă tipurile în funcție de colile nete. Scenariile pot rula în paralel, iar o variantă selectată poate fi aplicată în aplicație.",
+    "rule.input_values": "Numele pieselor trebuie să fie unice; numele duplicate sunt o eroare de intrare și trebuie combinate. Tirajele trebuie să fie numere întregi mai mari sau egale cu zero; rândurile cu tiraj zero sunt sărite. Celulele goale și o liniuță înseamnă fără valoare. Tirajele, toleranțele și numerele minime de coli negative nu sunt permise. Spațiile din numere precum „10 000” sunt ignorate. Formulele nu sunt recalculate, codurile păstrează zerourile de la început, iar registrul de intrare nu este modificat niciodată; rezultatele se scriu într-un fișier nou.",
+    "rule.app_settings_only": "Toate setările de planificare se configurează în aplicație și se salvează în settings.json. O foaie Parametri în registrul de intrare nu este necesară și este ignorată cu o notificare. Numele foii de intrare, rândul de antet și numele coloanelor se configurează în settings.json. Dacă registrul nu are foaia Piese și conține o singură foaie, se folosește acea foaie. Folosiți comanda pentru șablonul de intrare pentru a obține un registru cu valori acceptate și explicații.",
+    "rule.emboss_positions": "Poziții de clișee pentru embosare este numărul maxim de poziții ale acestei piese pe un tip de coală (câte clișee pentru embosare există). Același format ca la pozițiile de clișee pentru folie: „10+10” = 20; zecimalele se rotunjesc în jos; gol sau zero înseamnă fără limită. Se aplică doar pieselor cu valoare Embossing. Pentru o piesă cu folie și embosare se aplică cea mai mică dintre cele două limite.",
+    "rule.emboss_die_purchase": "Când achiziția de clișee suplimentare pentru embosare este dezactivată (implicit), intrarea Poziții de clișee pentru embosare limitează câte poziții ale unei piese pot apărea pe un tip de coală. Când este activată, limita dispare; rezumatul pieselor arată clișeele pentru embosare de la intrare și cele de cumpărat (= poziții maxime pe o dispunere − clișee pentru embosare de la intrare). Achiziția de clișee pentru embosare nu elimină limita clișeelor pentru folie și invers."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "da",
+      "Text (celulele numerice sunt citite și ele ca text). Trebuie să fie unic; se face distincție între majuscule și minuscule, iar spațiile în plus sunt comprimate.",
+      "Un nume gol într-un rând nevid sau un nume duplicat este o EROARE; combinați rândurile aceleiași piese."
+    ],
+    "RequiredQty": [
+      "da",
+      "Număr întreg >= 0: o celulă numerică, un text precum „10 000” sau „5000,0” cu parte fracționară zero. Zero sare peste rând.",
+      "Gol, text nenumeric, tiraj fracționar, valoare negativă sau formulă fără valoare în cache este o EROARE."
+    ],
+    "Colors": [
+      "da (poate fi gol)",
+      "Separați cernelurile cu punct și virgulă; virgulele sunt acceptate cu un avertisment. CMYK înseamnă Cyan, Magenta, Yellow și Black. Folosiți „+” pentru a separa fața și verso. Fiecare parte este limitată la maximul configurat (niciodată peste 7).",
+      "Depășirea limitei de cerneluri este o EROARE. Virgulele în loc de punct și virgulă și semnele plus în plus sunt acceptate cu un avertisment."
+    ],
+    "Lacquer_VD": [
+      "da (poate fi gol)",
+      "Lac pe bază de apă, prima trecere. Folosiți „+” pentru a separa fața și verso.",
+      "O valoare fără cuvânt-cheie de lac ({keywords}) produce un avertisment, deoarece poate fi o notă."
+    ],
+    "Lacquer_VD2": [
+      "da (poate fi gol)",
+      "Lac pe bază de apă, a doua trecere. Folosiți „+” pentru a separa fața și verso. Cele două treceri sunt independente.",
+      "O valoare fără cuvânt-cheie de lac ({keywords}) produce un avertisment, deoarece poate fi o notă."
+    ],
+    "Lacquer_UF": [
+      "da (poate fi gol)",
+      "Numele lacului UV; folosiți „+” pentru a separa fața și verso.",
+      "Aceeași verificare a cuvintelor-cheie de lac ca la lacul pe bază de apă; cuvintele-cheie acceptate includ {keywords}."
+    ],
+    "Embossing": [
+      "da (poate fi gol)",
+      "Numele clișeului de embosare. Gol înseamnă fără embosare.",
+      "—"
+    ],
+    "FoilColor": [
+      "nu (gol înseamnă fără folie)",
+      "Introduceți doar materialul foliei, de exemplu Argintiu sau Auriu. Materialul este normalizat cu dicționarul din secțiunea 5.",
+      "Culorile necunoscute sau cuvintele în plus sunt acceptate ca material separat, cu un avertisment."
+    ],
+    "FoilElement": [
+      "nu",
+      "Modelul sau elementul clișeului pentru folie, de exemplu „__/__” sau „Frunză”. Clișeul este materialul plus modelul; un model gol înseamnă doar materialul.",
+      "Un element fără culoarea foliei este o EROARE. Notele sau datele din element produc un avertisment."
+    ],
+    "FoilLegacy": [
+      "nu",
+      "Format vechi folosit înainte de versiunea 3.7.0, cu material și element într-o singură valoare (de exemplu „Argintiu __/__”). Încă acceptat, dar nefolosit în acest șablon.",
+      "Completarea acesteia împreună cu noile coloane de culoare sau element al foliei în același rând este o EROARE."
+    ],
+    "Debossing": [
+      "nu",
+      "Procesul sau numele clișeului de debosare. Gol înseamnă niciunul.",
+      "—"
+    ],
+    "FoilMax": [
+      "nu",
+      "Numărul maxim de poziții ale acestei piese pe o coală. Număr întreg, zecimal rotunjit în jos sau sumă precum „10+10”. Gol sau zero înseamnă nelimitat; se aplică numai pieselor cu folie.",
+      "Un text nevalid sau o valoare negativă este o EROARE. O valoare pentru o piesă fără folie este ignorată cu un mesaj informativ."
+    ],
+    "Code": [
+      "nu",
+      "Text; zerourile de la început sunt păstrate (de exemplu „00123456”). O celulă numerică este citită ca cifrele ei; vedeți secțiunea 8 pentru avertismentele privind formatul numerelor.",
+      "—"
+    ],
+    "NewItem": [
+      "nu",
+      "Text sau număr. Afișat lângă piesă în rezultat.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "nu",
+      "Toleranța în plus specifică piesei, în procente. Gol folosește toleranța globală a aplicației.",
+      "Valorile negative, textul nenumeric sau valorile peste 999.999.999 sunt o EROARE."
+    ],
+    "PartTolMinusPct": [
+      "nu",
+      "Toleranța în minus specifică piesei, în procente. Gol folosește toleranța globală a aplicației.",
+      "La fel ca toleranța în plus."
+    ],
+    "EmbossMax": [
+      "nu",
+      "Numărul maxim de poziții ale acestei piese pe o coală (câte clișee pentru embosare există). Întreg, zecimal rotunjit în jos sau sumă precum \"10+10\". Gol sau zero înseamnă fără limită; se aplică doar pieselor cu embosare.",
+      "Textul nevalid sau o valoare negativă este o EROARE. O valoare pentru o piesă fără embosare este ignorată cu un mesaj informativ."
+    ]
+  },
+  "template_values": {
+    "так": "da",
+    "ні": "nu",
+    "Рекомендовано": "Recomandat",
+    "Приймається, інформаційне повідомлення": "Acceptat; mesaj informativ",
+    "Приймається з попередженням": "Acceptat cu avertisment",
+    "Рядок пропускається": "Rând sărit",
+    "Конгрев CCR": "Embosare CCR",
+    "Конгрев A": "Embosare A",
+    "Конгрев B signature": "Embosare cu semnătura B",
+    "Конгрев": "Embosare",
+    "Лак матовий": "Lac mat",
+    "ВД лак матовий": "Pe bază de apă mat",
+    "ВД лак глянцевий": "Pe bază de apă lucios",
+    "УФ лак глянцевий": "UV lucios",
+    "Листок": "Frunză",
+    "Квітка": "Floare",
+    "Логотип": "Logo",
+    "Низ Листок": "Frunză jos",
+    "Листок верх": "Frunză sus"
+  },
+  "variant_text": {
+    "без порушень": "fără încălcări",
+    "гірше за всіма показниками": "mai rău la toți indicatorii",
+    "краще за всіма показниками": "mai bine la toți indicatorii",
+    "найкращий (Парето)": "cel mai bun (Pareto)",
+    "розкладка та сама": "aceeași dispunere",
+    "є порушення допуску — без поступок не застосовувати": "încălcări ale toleranței — a nu se aplica fără concesii",
+    "не є параметром програми": "nu este un parametru al aplicației",
+    "немає значень для застосування": "nu există valori de aplicat",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "toleranța specifică piesei se setează în coloanele de intrare PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "planul principal",
+    "без змін": "fără modificări",
+    "допуск: ": "toleranță: ",
+    "точно в кількість: ": "tiraj exact: ",
+    "нові пари на аркуші: ": "perechi noi pe coală: ",
+    "розділено пар: ": "perechi separate: ",
+    "гірший за №": "mai rău decât nr.",
+    "тип. за +": "dispuneri pentru +",
+    " чистих аркушів (": " coli nete (",
+    " аркушів на тип)": " coli pe dispunere)",
+    "та сама кількість типів, −": "același număr de dispuneri, −",
+    "та сама кількість типів, +": "același număr de dispuneri, +",
+    " чистих аркушів — гірше": " coli nete — mai rău",
+    "тип. за −": "dispuneri pentru −",
+    "−1 типу": "cu o dispunere mai puțin",
+    "мінімальне N деталей з допуском без порушень": "cel mai mic N de piese cu toleranță permisă fără încălcări",
+    "найменше достатнє N деталей з допуском": "cel mai mic N suficient de piese cu toleranță permisă",
+    "мінімальний допуск угору": "toleranță minimă în plus",
+    "мінімальний допуск униз": "toleranță minimă în minus",
+    "Пошук:": "Căutare:",
+    "Закуповувати додаткові кліше конгреву": "Permite achiziția de clișee suplimentare pentru embosare"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} poziție",
+      "few": "{count} poziții",
+      "other": "{count} de poziții"
+    },
+    "column": {
+      "one": "{count} coloană",
+      "few": "{count} coloane",
+      "other": "{count} de coloane"
+    },
+    "row": {
+      "one": "{count} rând",
+      "few": "{count} rânduri",
+      "other": "{count} de rânduri"
+    },
+    "flow": {
+      "one": "{count} bandă de folie",
+      "few": "{count} benzi de folie",
+      "other": "{count} de benzi de folie"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nCoală: {sheet}\nColoane de intrare: {columns}\n{description}",
+    "active_settings": "\nSetări active: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Căutare euristică: varianta {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Model exact: grupul {0}/{1} ({2} piese)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Gata: {0} dispuneri, {1} coli nete, stare: {2}, autoverificare: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "umplere: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — opus"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= implicit)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Da"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Nu"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "EROARE: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "EROARE {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "N comun: grupul {0} — varianta „tiraj exact”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Dispuneri alternative: grupul {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Ce împiedică îmbunătățirea: grupul {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Costul dispunerilor: grupul {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} dispunere"
+    ],
+    [
+      "{0} типи",
+      "{0} dispuneri"
+    ],
+    [
+      "{0} типів",
+      "{0} dispuneri"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Rafinare: pasul {0} (dispuneri {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Variante: {0}/{1} (procese: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Variante: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Perechi și căutare: {0}/{1} (procese: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Perechi și căutare: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Rezultat: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Metodă: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Comparație: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Eroare: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Raport: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Anulat de utilizator. Fișiere incomplete șterse: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Stare: {0} · autoverificare OK ({1}/{2}) · dispuneri: {3} (limită inferioară {4}) · coli nete: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Autoverificare: EROARE ({0}) — vedeți foaia „Autoverificare”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Rezultatul nu a trecut autoverificarea: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Dispuneri: {0} (limită inferioară {1}; minim demonstrat: {2}) · coli nete: {3} · încălcări: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. nr. {1} {2} — {3} dispuneri, {4} coli nete"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Timp: {0} · apeluri CP-SAT: {1}, limita de timp atinsă: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Avertisment: {0} apeluri ale solverului au fost oprite de timpul real, nu de limita deterministă — această parte a rezultatului poate diferi pe alt PC (foaia „Durata etapelor”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; soluția de rezervă PuLP/HiGHS/CBC (doar fără CP-SAT): măriți limita de timp a consilierului."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Verificarea registrului de intrare: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Varianta nr. {0} „{1}” aplicată: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Fișier: {0}. Selectați un rând și faceți clic pe „Aplică selecția”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Calculator de dispuneri • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Cache-ul solverului a fost golit (fișiere: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "selectat: {0} (inactiv: „Piese de stoc” = Nu)"
+    ],
+    [
+      "вибрано: {0}",
+      "selectat: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Șablon de intrare: eroare — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parametrii conțin o eroare: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Fișierul nu a fost găsit: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Fișierul de setări: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json este deteriorat ({0}) — au fost aplicate setările implicite. Fișierul nu a fost modificat."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json este deteriorat ({0}) — au fost aplicate setările implicite."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Setările mele (user_settings.json) conțin o eroare: {0} — au fost aplicate valorile implicite."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, implicit {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "De la {0} la {1} secunde. Implicit {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Stabilit de modul „{0}” ({1}). Pentru a-l schimba, selectați modul „Manual”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Nuclee CPU: {0} — recomandat: „{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "până la ~{0} {1} pe grup de piese + rafinare {2}; variante — până la ~{3} pe grup în fiecare scenariu"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Constanta mașinii (doar settings.json → machine): numărul maxim de benzi de folie (inserții) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "„{0}”: „{1}” nu este posibil cu setările curente — „{2}” selectat."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "„{0}” estompat: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "„{0}” inactiv: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Istoricul complet al modificărilor este în CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "versiunea {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Șablon de intrare: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Ghidul condițiilor: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Rânduri de exemplu: {0}; mesajele calculatorului pentru șablon: erori {1}, avertismente {2} (intenționate — vedeți foaia „Ghidul rândurilor”)."
+    ],
+    [
+      "Папка: {0}",
+      "Dosar: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (nu este în registrul de intrare)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Necompletat: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Model exact (OR-Tools CP-SAT) pe grup (euristică: {0} → {1} dispuneri)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Model exact ({0}) pe grup (euristică: {1} → {2} dispuneri)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → euristică (doar rezervă)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: încărcarea highspy a eșuat: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Dispuneri înainte/după: {0} → {1}; în afara toleranței: {2}; peste N cu toleranță: {3}; coli nete: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "LA 1: {0}; LA 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "față — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "verso — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: cu {0} piese mai multe cu toleranță decât este permis — măriți „{1}” sau permiteți amestecuri"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "N comun distribuit între grupuri (nu ajunge pentru toate): grupul — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "limita inferioară atinsă ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Pentru a obține {0} în loc de {1}: varianta A — doar surplus: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Varianta B — doar deficit: {0}. Toleranță specifică piesei — coloanele PartTolPlusPct / PartTolMinusPct sau modul „minim de dispuneri”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Varianta B — doar deficit: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "imposibil chiar și cu concesii de până la {0} % din tiraj (demonstrat)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "imposibil chiar și cu concesii de până la {0} % din tiraj (nestabilit în limita de timp)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "„{0}” = Permis: +{1} perechi în grup, +{2} perechi cu alte grupuri (vedeți „Variante de calcul” și „Blocarea grupurilor”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Mai puțin de {0} este imposibil: atâtea piese ale grupului sunt incompatibile două câte două (cerneluri, lacuri, folie, embosare)."
+    ],
+    [
+      "зворот: {0}",
+      "verso: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} cerneluri împreună > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Eliminat de comutator: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr. {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "cu același număr de dispuneri, fără încălcări și cu cel mult +{0} % coli — negăsit în limita de timp a consilierului; grupurile cu încălcări ale toleranței sau cu coală parțială nu sunt luate în considerare"
+    ],
+    [
+      "так: −{0} тип",
+      "da: −{0} dispunere"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} dispuneri, coli nete {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "În toleranță, dar peste {0} piese: tipărit {1}, permis {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "În toleranță, dar peste {0} piese"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Tirajul este în toleranță, dar mai multe piese decât este permis diferă de tirajul comandat ({0}) — măriți N sau permiteți amestecuri"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Folia este introdusă în formatul vechi „Foil” (culoare și element într-un singur nume; rânduri: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Nu există norme de reglaj pentru {0} cerneluri — s-a folosit grupul de {1} cerneluri"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: tipărit {1}, permis {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Piese: {0}, tiraj: {1} buc., grupuri compatibile: {2}, dispuneri cel puțin: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Erori: {0}, avertismente: {1}. Registrul poate fi calculat."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Erori: {0}, avertismente: {1}. Corectați erorile din registrul de intrare înainte de calcul."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "„Elemente de ștanțare cu folie la cald” = „{0}”: conține o notă / dată „{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "„Poziții de clișee pentru folie” = {0} → 0 după rotunjirea în jos — fără limită"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "„Poziții de clișee pentru folie” = {0}, dar nu este indicată folie — numărul este ignorat și nu limitează amplasarea"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "„Culoarea foliei” = „{0}”: culoare nerecunoscută"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "„Culoarea foliei” = „{0}”: seamănă cu „{1}”, dar are cuvinte în plus „{2}” — acceptat ca material separat (rolă de folie) „{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "„Culoarea foliei” = „{0}”: seamănă cu „{1}”, dar are cuvinte în plus „{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Mai mult de un „+” în cerneluri / lacuri (rânduri: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Elemente de ștanțare cu folie la cald: nume identice cu grafii diferite unificate: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Culoarea foliei (ca în fișier): nume identice cu grafii diferite unificate: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Embosare: nume identice cu grafii diferite unificate: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Cerneluri identice cu grafii diferite unificate: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: nume identice cu grafii diferite unificate: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Păstrați în coloană doar culoarea; modelul / clișeul merge în „Elemente de ștanțare cu folie la cald”. Altfel este un material separat „{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: „{1}” nu seamănă cu numele unui lac"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Cerneluri separate prin virgule — citite ca cerneluri separate (rânduri: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Folia „{0}”: material nerecunoscut — acceptat ca material separat „{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Folia „{0}”: numele conține o notă / dată „{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Registrul de intrare nu a fost găsit: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "dispuneri {0}, coli nete {1}, surplus {2} buc."
+    ],
+    [
+      "гірший за №{0}",
+      "mai rău decât nr. {0}"
+    ],
+    [
+      "допуск: {0}",
+      "toleranță: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "tiraj exact: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "perechi noi pe o coală: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "perechi separate: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} dispuneri pentru +{1} coli nete ({2} coli pe dispunere)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} dispuneri pentru −{1} coli nete"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "același număr de dispuneri, −{0} coli nete"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "același număr de dispuneri, +{0} coli nete — mai rău"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ cea mai avantajoasă reducere a dispunerilor: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Embosare pe coală: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Elemente de folie pe o bandă: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Debosare pe coală: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Toleranță în plus {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Toleranță în minus {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minimum de coli pe dispunere {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Toleranță pentru {0} piese"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "O piesă pe cel mult {0} dispuneri"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Amestec CMYK și Pantone permis + toleranță în plus {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Amestec CMYK și Pantone permis + toleranță pentru {0} piese"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Pereche: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Căutare: toleranță minimă în plus {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Căutare: toleranță minimă în minus {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (acum {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "valori verificate: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "stare: nestabilit — negăsit în {0} în limita scurtă de timp"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Sfat pentru grupul {0}, varianta {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "nr. {0} peste {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "nr. {0} sub {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Nu sunt setări ale programului: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "parțial: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minim {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "intrare {0}, rezumat {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Fiecare piesă în toleranță (+{0} % / −{1} %, toleranțe specifice pieselor)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Fiecare piesă în toleranță (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Cerneluri pe fiecare parte ≤ {0} și „Număr de cerneluri” = partea mai mare"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Schemă: un singur material de folie pe bandă{0}; limita benzilor de folie"
+    ],
+    [
+      "статус {0}",
+      "stare {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "grupuri {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplicate"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Piese cu tiraj ≠ comandat ≤ N ({0}); „În toleranță” din „Rezumatul pieselor” = numărătoare independentă"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "cu toleranță: {0}, permis: {1}, „În toleranță”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "pagini {0}, dispuneri {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "sfaturi verificate: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "grilă {0} col., legendă de la {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "„Reguli”: geometria colii = parametrii rulării ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Fiecare piesă pe cel mult „Număr maxim de tipuri de dispunere pe piesă” ({0}) dispuneri; coloanele din „Rezumatul pieselor” = numărătoare independentă"
+    ],
+    [
+      "найбільше: {0}",
+      "maxim: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "elemente scurte: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Grupul {0} ({1} piese)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Grupul {0} ({1} piese) — „tiraj exact” (N comun)"
+    ],
+    [
+      "типів: {0}",
+      "dispuneri: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "pași acceptați: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "grupul {0}: nucleu de infezabilitate, calcule {1}, în nucleu {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "grupul {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "procese: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "scenarii recalculate: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "identice după parametri (rezultat preluat de la primul): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "timpul total al proceselor de lucru {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "„Poziții de clișee pentru embosare” = {0} → 0 după rotunjirea în jos — fără limită"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "„Poziții de clișee pentru embosare” = {0}, dar nu este indicată embosare — numărul este ignorat și nu limitează amplasarea"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Nu este necesară nicio acțiune; dacă piesa are embosare, completați „{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "„Permite achiziția de clișee suplimentare pentru embosare” = {0}: limita „Poziții de clișee pentru embosare” nu se aplică"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Piesa poate ocupa cel mult {0} poziții pe coală („Poziții de clișee pentru embosare”) și nu există piese compatibile pentru celelalte {1} poziții: activați „Permite achiziția de clișee suplimentare pentru embosare”, schimbați „Embosare pe o coală” sau măriți valoarea din coloană"
+    ]
+  ]
+}

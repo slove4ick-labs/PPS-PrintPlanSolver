@@ -1,0 +1,732 @@
+263 Kalkulator planowania druku\nWersja 3.8.0
+276 Bieżący wynik
+277 Wynik główny
+278 Warianty: procesy równoległe (0 = automatycznie)
+279 Warianty: maksymalna liczba par przełączników
+280 Alternatywne rozkłady na grupę
+281 Alternatywy: maksymalna liczba dodatkowych arkuszy, %
+282 Warianty obliczeń: limit czasu na grupę, s
+283 „Co to utrudnia?”: limit czasu na kontrolę, s
+284 Pula rozkładów i model wyboru głównego
+285 Analiza „Co to utrudnia?”
+286 Rdzenie procesora: 
+288 Od 1 do 7
+289 Wpisz wartości czasu w sekundach
+290 Na przykład
+297 Niedostępne
+298 Pas to kolumna
+305 Nie znaleziono pliku: 
+313 Zapisz settings.json
+315 Kalkulator odczytał
+322 Zastosuj ustawienia alternatywy
+323 Plik: 
+327 Utworzono dwa pliki:\n
+328 \nFolder: 
+332 jest niemożliwe przy bieżących ustawieniach — 
+333 wybrano: 
+335 do ok. 
+336 na grupę elementów + dopracowanie 
+337 ; warianty — do ok. 
+338 na grupę w każdym scenariuszu
+339 Typy rozkładu: 
+340  (dolna granica 
+341 ; minimum udowodnione: 
+342 ) · arkusze netto: 
+343  · naruszenia: 
+344  rozkładów, 
+348  s (
+350  · wywołania CP-SAT: 
+351 , osiągnięto limit czasu: 
+353 Nie znaleziono problemów
+354 Nie znaleziono
+358 NIEPEŁNY
+367 Schematy arkuszy: pozycje elementów pozostają niezmienne przez cały nakład. #nr = numer elementu (legenda po prawej).
+368 Fol.: — foliowanie na gorąco (wypełnienie — kolor folii, objaśnienie w nagłówku każdego arkusza i w legendzie; biały — bez folii, fioletowy — kolor nierozpoznany). Tł.: — tłoczenie wypukłe (klisza). LW 1: / LW 2: — lakier wodny 1. / 2. przejścia na awersie. UV: — lakier UV awersu. Niebieska ramka: ciągła — UV na awersie, przerywana — UV tylko na rewersie, podwójna — UV po obu stronach. CMYK: — farby CMYK elementu (brak litery — brak farby). P: — Pantone. REWERS: — farby rewersu; REWERS LW 1: / REWERS LW 2: / REWERS UV: — lakiery rewersu. Lakiery obu stron podano też w nagłówku arkusza.
+369 Wersja programu
+370 Liczba typów rozkładu
+371 Metoda obliczeń
+372 Dostępne solwery
+373 Niedostępne solwery
+374 Rdzenie procesora
+375 Powtarzalny wynik (tryb deterministyczny)
+376 Wątki CP-SAT
+377 Grupy uruchomione z pamięci podręcznej
+378 Wersje solwerów
+379 Porównanie między komputerami
+380 Rozkłady w puli (wszystkie grupy)
+381 Zgodne grupy elementów
+382 Gwarantowana dolna granica liczby typów rozkładu
+383 Różnica względem dolnej granicy, typy
+384 Udowodniono globalne minimum liczby typów
+385 Liczba typów z heurystyki
+386 Liczba naruszeń
+387 Elementy z nakładem różnym od zamówionego (w tolerancji)
+388 Maksymalna liczba elementów z odchyleniem (N)
+389 Maksymalna liczba rozkładów dla jednego elementu (faktyczna)
+390 Elementy z nadwyżką przekazaną do magazynu
+391 Nadwyżka do magazynu, szt.
+392 Rozkłady częściowe (puste pozycje)
+393 Puste pozycje łącznie
+394 Klisze do foliowania do zakupu łącznie
+395 Nadwyżka łącznie, szt.
+396 Niedobór łącznie, szt.
+397 Ponowny podział nakładów po scaleniu
+398 Przetworzone elementy
+399 Suma kontrolna skoroszytu wejściowego (SHA-256)
+400 Czas obliczeń, s
+401 Orientacja
+402 Code:pozycje
+403 New Item number:pozycje
+404 Liczba farb
+406 Lakiery
+407 Lakier wodny, 1. przejście: elementy
+408 Lakier wodny, 2. przejście: elementy
+409 Lakier UV: pozycje
+410 Lakier UV: typy
+411 Lakier UV: elementy
+412 Folia: pozycje
+413 Folia: materiały
+414 Folia: typy
+415 Folia: elementy
+416 Pasy folii
+417 Tłoczenie wypukłe: pozycje
+418 Tłoczenie wypukłe: typy
+419 Tłoczenie wypukłe: elementy
+420 Rewers: pozycje
+421 Rewers: elementy
+422 Tłoczenie wklęsłe: pozycje
+423 Tłoczenie wklęsłe: elementy
+425 Minimum w tolerancji, szt.
+426 Maksimum w tolerancji, szt.
+427 Różnica, szt.
+428 Różnica, %
+429 Tolerancja elementu, %
+430 Rozkłady zawierające element
+431 Na rozkładach
+432 Klisze do foliowania (wejście)
+433 Maks. pozycji na jednym rozkładzie
+434 Klisze do zakupu
+435 Grupa
+436 Nakład, szt.
+437 Elementy (nr)
+438 Rozkłady (heurystyka)
+439 Rozkłady (wynik)
+440 Dolna granica (gwarantowana)
+441 Minimum grupy (model dokładny)
+442 Udowodnione minimum
+443 Rezerwa ponad dolną granicą, rozkłady
+444 Wyjaśnienie dolnej granicy
+445 Rozkłady w puli
+446 Status obliczeń
+447 Co mogłoby usunąć rozkład (doradca)
+448 CP-SAT faza B: cel
+449 CP-SAT faza B: dolna granica
+450 CP-SAT faza B: różnica
+451 Grupa A
+452 Grupa B
+453 Elementy A
+454 Elementy B
+455 Pary elementów
+456 Czynnik blokujący (para: reguła)
+457 Ustawienia, które mogą usunąć blokadę
+458 Wniosek
+459 Nadwyżka, szt.
+460 Różnica względem wyniku głównego, arkusze
+461 Arkusze na usunięty rozkład
+462 Rozkłady według grup
+463 Pareto (wśród znalezionych)
+464 Status (v3.3.0)
+465 Alternatywa
+466 W porównaniu z wynikiem głównym
+467 Rozkłady w grupie
+468 Element / reguła
+469 Bez limitu tolerancji nadwyżki (magazyn)
+470 Bez tego elementu
+471 Przyczyna / sugerowana zmiana
+472 Wskaźnik
+473 Wartość
+474 Reguła
+476 Opis
+477 Parametry uruchomienia (klucze wewnętrzne)
+478 Etap
+479 Start, s
+480 Czas trwania, s
+481 Czas procesora, s
+482 Procesor / czas trwania
+483 Wywołania CP-SAT
+484 Wywołania PuLP (HiGHS / CBC)
+485 Osiągnięto limit czasu
+486 Udowodniono optimum
+487 CP-SAT: czas deterministyczny
+488 CP-SAT: czas rzeczywisty, s
+489 Sekundy na jednostkę czasu deterministycznego
+490 Uruchomiono zabezpieczenie czasu rzeczywistego
+491 Liczba
+492 Uwaga
+493 Zmieniono
+495 Różnica względem wyniku głównego
+496 Co się zmieniło
+497 Typy rozkładu ↔ arkusze netto (zielone = najlepsze, Pareto)
+498 Najlepsze (Pareto)
+499 Pozostałe
+500 Typy rozkładu ↔ arkusze netto
+501 Arkusz „Przeszkody”
+502 Magazyn
+503 W tolerancji
+504 Niedobór poza tolerancją
+505 Nadwyżka poza tolerancją
+506 Nie umieszczono (zobacz „Problemy”)
+507 bez ograniczeń
+508 Brak norm przygotowania maszyny dla 
+509  farb; użyto grupy 
+511  (indywidualnie)
+512  · magazyn: nadwyżka bez ograniczeń
+515  · CZĘŚCIOWY: puste pozycje 
+516 , podawanie wzdłuż kolumn ↓
+517 , podawanie wzdłuż wierszy →
+518 pozycje pozostają niezmienne przez cały nakład
+519 Reguła:
+836  (różne elementy i elementy bez folii dozwolone)
+837  (różne elementy, bez elementów bez folii)
+838  i jeden element folii (elementy bez folii dozwolone)
+839  i jeden element folii bez elementów bez folii
+841 1 Odczyt danych wejściowych i norm
+842 10 Wynik Excel
+843 11 PDF schematów
+844 12 Autokontrola V01–V54
+845 2 Heurystyka
+846 3 Model dokładny według grup
+847 4 Doradca „co usunie rozkład”
+848 5 Blokowanie grup
+849 6 Koszt rozkładu
+850 7 Alternatywne rozkłady
+851 8 Co utrudnia poprawę
+852 9 Warianty obliczeń
+853 CMYK i Pantone
+854 CP-SAT: najpierw minimum rozkładów, potem arkuszy
+855 Tłoczenie wklęsłe i brak
+856 OR-Tools CP-SAT: minimum udowodnione globalnie
+857 PDF schematów istnieje, stron = rozkładów
+858 „Alternatywne rozkłady” (pełna kontrola v3.3.0): każdy rozkład pełny; farby, lakiery, CMYK/Pantone, tłoczenie, tłoczenie wklęsłe, zgodność, klisze, pasy folii; limit rozkładów na element; wszystkie elementy grupy pokryte; tolerancja i wspólne N; arkusze z przygotowaniem maszyny najwyżej +% względem wyniku głównego
+859 „Klisze do zakupu” = maks. pozycji na jednym rozkładzie − klisze z wejścia; bez zakupu — 0
+860 „Pozycje klisz do foliowania”: pozycje elementu na rozkładzie nie przekraczają tej wartości
+861 „Rezerwa typów” jest obecna
+862 „Rezerwa typów”: suma rozkładów = wynik; granica ≤ rozkłady; suma granic = „Kontrola”; grupy = niezależne zliczenie
+863 „Typy arkuszy”: Code i New Item number — te same elementy, kolejność i pozycje co w „Elementy na arkuszu”; każdy w nowym wierszu
+864 „Typy arkuszy”: oba przejścia lakieru wodnego / lakier UV / folia / tłoczenie — pozycje na arkuszu; „Lakiery” — według stron; „…: elementy” — „#nr:pozycje” każdego elementu
+865 „Koszt typów”: „Pareto = tak” tylko dla wierszy niezdominowanych; wiersz wyniku głównego = wynik
+866 Tolerancje indywidualne: „Tolerancja elementu, %” = wartości wejściowe
+867 Info
+868 Informacyjnie — żadne działanie nie jest potrzebne
+869 Informacyjnie — wielkość liter, zbędne spacje i podobne litery cyrylicy/łaciny nie czynią lakieru ani folii innymi
+870 Informacyjnie: 0 lub puste = liczba pozycji elementu na arkuszu nie jest ograniczona
+871 Informacyjnie: obliczono jak w 3.6.7. Zalecane są kolumny „Kolor folii” i „Elementy foliowania na gorąco” (konwersja: tools/convert_foil_columns.py)
+872 Informacyjnie; wpisz nakład, jeśli element jest potrzebny
+873 Nie znaleziono innych rozkładów
+876 Bez norm przygotowania maszyny
+877 Bez modelu dokładnego (tylko heurystyka)
+878 Lakier wodny, 1. przejście (rewers)
+879 Lakier wodny 2. przejścia i brak
+880 Lakier wodny, 2. przejście (rewers)
+881 Warianty: „Różnica arkuszy netto” = netto − netto wyniku głównego; „najlepszy (Pareto)” = niezdominowany; wniosek według arkuszy netto
+882 Warianty: „ustawienia domyślne” obliczone tą samą metodą co wynik główny
+883 Warianty: metoda wiersza domyślnego
+884 Warianty: pierwszy wiersz = wynik główny
+885 Warianty: różnica arkuszy netto, Pareto, wniosek
+886 Nie znaleziono wariantów bez naruszeń lepszych od wyniku głównego.
+888 Skoroszyt wejściowy niezmieniony (SHA-256 przed = po)
+889 Różnica i różnica % obliczone poprawnie
+890 Element na dowolnej liczbie rozkładów
+891 Element umieszczony na arkuszu nie ma komunikatu „nie można umieścić”; element folii, którego klisze nie wypełniają pasa, jest umieszczany tylko przy zakupie klisz lub na arkuszu częściowym (pas zawiera tylko jego i puste pozycje)
+892 Elementy magazynowe: tylko wybrane elementy nie mają limitu nadwyżki; nadwyżka nie wlicza się do N; status „Magazyn”
+893 Elementy z awersem i rewersem razem z elementami tylko z awersem
+894 Elementy z rewersem i bez rewersu — zgodnie z przełącznikiem
+895 Elementy z różnych grup zgodności nigdy nie dzielą arkusza
+896 Przed pierwszym „+” jest awers, wszystko po nim to rewers. Sprawdź arkusz „Elementy”
+897 Dodaj słowo kluczowe w settings.json → foil_materials lub popraw kolor (srebrny / złoty …)
+898 Dodaj słowo kluczowe w settings.json → foil_materials lub popraw nazwę (srebrny / złoty …)
+899 Tolerancja nadwyżki elementu, %
+900 Tolerancja niedoboru elementu, %
+901 Dopracowanie 2–3 rozkładów
+902 Żadne działanie nie jest potrzebne; jeśli element ma folię, wypełnij „Kolor folii”
+903 Heurystyka (solwery dokładne wyłączone lub niezainstalowane)
+904 Elementy folii w jednym pasie
+905 Żaden element nie ma 0 szt. (poza niezależnie potwierdzonymi „nie można umieścić” z przyczyną w „Problemach”)
+906 Z normami przygotowania maszyny
+907 Aby zastosować ustawienia wariantu, użyj „Zastosuj wariant…”.
+908 Kalkulator rozkładu
+909 Każdy rozkład: pozycje elementów + puste = pozycje arkusza; puste tylko jeśli dozwolony jest arkusz niepełny
+910 Brak kolumn i wierszy „Przygotowanie maszyny” / „Arkusze do wydania” w wyniku; brak ukrytych kolumn
+911 Kolor folii (jak w pliku)
+912 Maks. pozycji na arkuszu (folia)
+913 Macierz rozmieszczenia = pozycje × arkusze
+914 Mieszanie CMYK i Pantone
+915 Folia i elementy bez folii na jednym arkuszu
+916 Elementy z lakierem wodnym 2. przejścia i bez niego
+917 Wydrukowano = suma po rozkładach
+918 Najlepsze warianty bez naruszeń (arkusz „Warianty obliczeń”):
+925 Niedobór, szt.
+926 Brak dwóch jednakowych rozkładów (zostałyby scalone)
+927 Brak elementów
+928 Brak elementu z nakładem większym od zera
+929 Brak pliku norm
+930 Wybrano
+931 Jednakowe elementy z różnymi uwagami są traktowane jako różne klisze — usuń uwagę, jeśli to ta sama klisza
+932 Szacunek przy bieżących ustawieniach; dokładne minimum będzie znane po obliczeniach
+933 Pary przełączników i szukanie N / tolerancji
+934 Sprawdź wartość — to może być uwaga, a nie lakier (elementy z różnymi „lakierami” nie trafią na jeden arkusz)
+935 Sprawdź liczbę farb w arkuszu „Elementy”; standardowy separator to „;”
+936 Przekaż oba pliki AI: szablon pokazuje format, a opis — warunki.
+937 Doradca: zastosowana rada usuwa rozkład
+938 Doradca: zastosowana rada naprawdę usuwa rozkład
+939 Naruszenia tolerancji
+940 Szukanie: minimalne N elementów z tolerancją bez naruszeń
+941 Szukanie: najmniejsze wystarczające N elementów z tolerancją
+942 Reguły pierwszego i drugiego przejścia lakieru wodnego na każdej stronie
+943 Reguła CMYK / Pantone (awers i rewers osobno)
+944 Reguła różnych materiałów folii
+945 Reguła: folia i elementy bez folii na jednym arkuszu
+946 Pominięto: nakład = 0
+947 Pula rozkładów: model główny
+948 Pula rozkładów: zbieranie
+949 Sumy „Kontroli” = sumy po rozkładach
+950 Podsumowanie
+952 Różnica arkuszy netto
+953 Różne materiały folii
+954 Żaden pojedynczy element ani żadna reguła nie usunęły rozkładu
+955 Ustawienia domyślne (ta sama metoda, krótki limit czasu)
+956 Status zgodny z naruszeniami
+957 Utworzono dwa pliki:
+958 Dla każdego rozkładu jest schemat
+959 Schemat: liczba farb w nagłówku = „Typy arkuszy”
+960 Schemat: oznaczenia Fol. / Tł. / Wkl. / LW 1 / LW 2 / UV / CMYK / P / Rewers odpowiadają elementowi (awers i rewers)
+961 Schemat: jeden materiał folii na pas; limit pasów folii
+962 Schemat: wszystkie komórki, numery elementów = pozycje rozkładu
+963 Schematy (Excel) bez „wydaj … arkuszy”; nagłówki schematów pokazują tylko arkusze netto
+964 Schematy: Code, New Item number i „Folia (kolor)” w legendzie = skoroszyt wejściowy
+965 Schematy: legenda jest po prawej stronie siatki, za pustą kolumną, i nie nakłada się na schemat
+966 Scenariusze z jednym parametrem
+967 Tak — globalnie
+968 Termin „Arkusze netto” jest używany w całym wyniku (starego terminu brak)
+969 Rozkłady ↔ arkusze netto (zielone — najlepsze, Pareto)
+970 Nakład = 0 — wiersz zostanie pominięty
+971 Nakład każdego rozkładu ≥ minimum
+972 UV i brak UV
+973 Lakier UV (rewers)
+974 Lakier UV: najwyżej jeden rodzaj na stronę; reguła mieszania
+975 Lakier UV: pozycje w „Typach arkuszy” = pozycje elementów z UV
+976 Uwaga
+977 Wszystkie elementy wejścia są w podsumowaniu, nakłady się zgadzają
+978 Wszystkie arkusze wyniku są obecne
+979 Wszystkie mieszanki dozwolone
+980 Wszystkie mieszanki zabronione
+981 Plik .variants.json (przycisk „Zastosuj wariant”) = arkusz „Warianty obliczeń”
+982 Plik .variants.json = arkusz „Warianty obliczeń”
+983 Farby (rewers)
+984 Farby (awers)
+985 Folia (element klisze)
+986 Folia i tłoczenie: pozycje w „Typach arkuszy” = elementy
+987 Tego wariantu nie można zastosować jako ustawień programu
+988 Koszt rozkładu (rozkłady ↔ arkusze)
+989 Częściowo przełącznikiem; pozostałe pary blokują farby / lakiery (reguły stałe)
+990 Co zrobić
+991 Jeśli to ten sam kolor — zostaw w kolumnie tylko kolor, a wzór / kliszę przenieś do „Elementy foliowania na gorąco”; jeśli to inna folia (wykończenie, marka) — dodaj ją w settings.json → foil_materials
+993 bez zmian
+994 bez naruszeń
+996 szaroniebieski
+999 liliowy
+1002 biały — bez folii
+1004 warianty wyłączone
+1005 wyłączono
+1006 gorzej we wszystkich wskaźnikach
+1007 dla −1 rozkładu
+1008 heurystyka (tylko rezerwa)
+1010 zakup klisz: nie
+1011 zakup klisz: tak
+1012 jak w bieżących ustawieniach
+1014 z rewersem i bez rewersu
+1015 kolor nierozpoznany
+1016 tłoczenie i brak tłoczenia
+1018 lepiej we wszystkich wskaźnikach
+1019 bladoniebieski
+1020 cytrynowy
+1022 minimum arkuszy udowodnione
+1023 najlepszy wynik znaleziony w limicie czasu (nieudowodniony)
+1024 najlepszy (Pareto)
+1025 nie wpływa na to zamówienie: żadna para elementów nie zmienia zgodności
+1026 nie ustalono (limit czasu)
+1027 nie ustalono — zwiększ limit „Co utrudnia poprawę” i przelicz ponownie
+1028 nie pomaga (udowodniono)
+1029 nie jest przeszkodą: plan z jednym rozkładem mniej istnieje nawet bez ustępstw
+1030 nie przeliczano
+1031 brak wartości do sprawdzenia
+1032 niezgodne elementy
+1033 nie (udowodniono)
+1034 nie (może być mniej)
+1035 identyczny wynik jest gwarantowany tylko przy tym samym skoroszycie wejściowym, pliku ustawień, wersjach solwerów i „Pamięć podręczna rozwiązań” = Nie (lub wyczyszczonej pamięci) na obu komputerach
+1036 pomarańczowobrązowy
+1037 wynik główny
+1040 pasy folii
+1041 szukanie bez wyniku
+1042 reguła
+1043 usuwa 1 rozkład
+1045 ten sam rozkład
+1046 różne tłoczenia wklęsłe
+1047 różne lakiery UV
+1048 różne klisze tłoczenia
+1049 różne lakiery wodne
+1050 różne lakiery wodne 2. przejścia
+1051 różne materiały folii
+1052 jasnoróżowy
+1053 jasnoszary
+1054 średnioszary
+1056 stary format osobnego przejścia ze zwykłym lakierem wodnym
+1057 status: znaleziono w limicie — mniejsza wartość nie zadziałała w krótkim limicie czasu, ale niemożliwość nie jest udowodniona
+1059 ciemnoszary
+1060 folia i brak folii
+1062 to NIE dowodzi, że taka tolerancja jest niewystarczająca (zwiększ limit wariantów)
+1064 naruszenia tolerancji — nie stosować bez ustępstw
+1065 pojemność arkusza
+1067 tolerancja indywidualna — kolumny PartTolPlusPct / PartTolMinusPct w skoroszycie wejściowym
+1068 brak arkusza
+1069 to nie jest parametr aplikacji
+1070 brak wartości do zastosowania
+1071 tolerancję indywidualną ustawia się w kolumnach wejściowych PartTolPlusPct / PartTolMinusPct
+1072 plan główny
+1073 bez zmian
+1074 tolerancja: 
+1075 dokładna ilość: 
+1076 nowe pary na arkuszu: 
+1077 rozdzielone pary: 
+1078 gorszy niż #
+1079 rozkładów za +
+1080  arkuszy netto (
+1081  arkuszy na rozkład)
+1082 ta sama liczba rozkładów, −
+1083 ta sama liczba rozkładów, +
+1084  arkuszy netto — gorzej
+1085 rozkładów za −
+1086 o jeden rozkład mniej
+1087 najmniejsze N elementów z dozwoloną tolerancją bez naruszeń
+1088 najmniejsze wystarczające N elementów z dozwoloną tolerancją
+1089 minimalna tolerancja nadwyżki
+1090 minimalna tolerancja niedoboru
+1091 Szukanie:
+1092 Opis kolumn
+1093 Opis przykładów
+1094 Odczytane przykłady
+1095 Warunki
+1096 Nie znaleziono skoroszytu wejściowego: 
+1097 w tolerancji: 
+1098 w tolerancji, ale ponad 
+1101 rozkładów, arkuszy netto 
+1102 typów rozkładu 
+1104 Faza B
+1105 komunikat informacyjny
+1106 "Tak"
+1107 "Nie"
+1108 "Dozwolone"
+1109 "Zabronione"
+1110 "Tylko arkusz jednorodny"
+1111 "Jeden element i bez tłoczenia"
+1112 "Dowolna mieszanka"
+1113 "Razem z elementami bez tłoczenia wklęsłego"
+1114 "Tylko jeden element w pasie"
+1115 "Jeden element i elementy bez folii"
+1116 "Różne elementy folii bez zwykłych elementów"
+1117 "Różne elementy folii i zwykłe elementy"
+1118 "Lekki"
+1119 "Średni"
+1120 "Ciężki"
+1121 "Ręczny"
+1124 Raport: 
+1125 Autokontrola: BŁĄD (
+1126 ) — zobacz arkusz „Autokontrola”
+1127 Autokontrola OK (
+1128 Status: 
+1129  · autokontrola OK (
+1130 Gotowe: 
+1131  rozkładów, netto 
+1132  arkuszy, status: 
+1133 , autokontrola: 
+1134 Szablon wejściowy nie przeszedł kontroli: 
+1136 Opis warunków: 
+1137 Wyczyszczono pamięć podręczną rozwiązań (pliki: 
+1138  (nieaktywne: 
+1139  — zalecane: „
+1140 ”. 
+1141 Ustawione przez tryb „
+1142 ” (
+1143 ). Aby zmienić, wybierz „Ręczny”.
+1144 domyślnie 
+1145 na przykład 
+1146  lub 
+1147  s na grupę elementów + dopracowanie 
+1148 Od 
+1149  do 
+1150  sekund. Domyślnie 
+1151  s.
+1152  (brak w skoroszycie wejściowym)
+1153 „Elementy magazynowe” = Nie
+1154 Stała maszyny (tylko settings.json → machine): maksymalna liczba pasów folii (wkładek) = 
+1155 minimum udowodnione: 
+1158 Nie udało się sprawdzić udziału aktualizacji:\n\n
+1159 Nie udało się uruchomić instalatora:\n\n
+1160 Nie znaleziono składnika instalatora:\n
+1161 Fol.: 
+1166 UV: 
+1176 opis warunków
+1177 opis formatu i przetwarzania
+1178 Wygenerowano 
+1179 przykładowe wiersze
+1180 arkusz „
+1181 każdy wiersz pokazuje
+1182 jeden obsługiwany sposób wpisania
+1183 To nie jest prawdziwe zamówienie
+1184 syntetyczne
+1185 Zadanie
+1186 Konwersja arkuszy produkcyjnych
+1187 Kalkulator czyta tylko ten arkusz
+1188 pusta komórka oznacza
+1189 Jeden element na wiersz
+1190 musi być unikalna w skoroszycie
+1191 Nakład
+1192 liczba całkowita sztuk
+1193 odnotuj to w raporcie z konwersji
+1194 zostaw puste
+1195 Wynikiem musi być plik .xlsx zawierający WARTOŚCI
+1196 nie powinno być błędów
+1197 Uwzględniono każdą kolumnę
+1198 przykładowe wiersze: 
+1199 kalkulator pomija
+1200 Każdy wiersz ma poziom
+1201 użyj tego formatu
+1202 akceptowane
+1203 kalkulator zgłasza
+1204 kalkulator wyświetla komunikat
+1205 wyłączone z obliczeń
+1206 Szablon nie zawiera wierszy, które kalkulator by odrzucił
+1207 ostrzeżenia: 
+1208 komunikaty informacyjne: 
+1209 Zobacz komunikaty
+1210 pokazuje, jak kalkulator odczytał każdy wiersz
+1211 Szablon nie zawiera formuł
+1212 Słownik kolorów folii
+1213 Szablon nie zależy od bieżących ustawień obliczeń
+1214 ustawienia domyślne
+1215 Szablon zawiera RÓŻNORODNE przykłady, a nie prawdziwe zamówienie
+1216 to jest oczekiwane
+1217 Wymagania dotyczące skoroszytu
+1218 pliki tymczasowe
+1219 wiersz nagłówków
+1220 błąd
+1221 Nagłówki kolumn muszą być unikalne
+1222 Kolumny mogą występować w dowolnej kolejności
+1223 Wymagane kolumny
+1224 Opcjonalne
+1225 Całkowicie puste wiersze są pomijane
+1226 Kalkulator nie modyfikuje skoroszytu wejściowego
+1227 Zasady wprowadzania danych
+1228 Puste oznacza
+1229 zbędne i twarde spacje są scalane
+1230 Wielkość liter i podobne litery cyrylicy/łaciny
+1231 nie czynią nazw
+1232 różnymi
+1233 Awers / rewers
+1234 przed pierwszym „+” jest awers
+1235 wszystko po nim to rewers
+1236 Wartości tolerancji to ZAWSZE procenty
+1237 Według kolumny
+1238 Pusta nazwa
+1239 ostrzeżenie
+1240 Limit klisz do foliowania
+1241 NIE akceptuje
+1242 Akceptowane z ostrzeżeniem
+1243 Niejednoznaczne wpisy
+1244 kalkulator odczyta jako
+1245 Komunikaty kalkulatora
+1246 Przebieg
+1247 Zapisz skoroszyt .xlsx z wartościami
+1248 Wiersze: 
+1249 Element:
+1250 Farby:
+1251 Folia:
+1252 Lakiery:
+1258 {0} — przeciwne
+1259 {0} (= domyślne)
+1260 {0}: Tak
+1261 {0}: Nie
+1262 BŁĄD: {0}
+1263 BŁĄD {0}
+1264 Wspólne N: grupa {0} — wariant „dokładna ilość”
+1265 Alternatywne rozkłady: grupa {0}
+1266 Co utrudnia poprawę: grupa {0}
+1267 Koszt rozkładu: grupa {0}, {1}
+1268 {0} rozkład
+1269 {0} rozkładów
+1270 Dopracowanie: krok {0} (rozkłady {1})
+1271 Warianty: {0}/{1} (procesy: {2})
+1272 Warianty: {0}/{1}
+1273 Pary i szukanie: {0}/{1} (procesy: {2})
+1274 Pary i szukanie: {0}/{1}
+1276 Wynik: {0}
+1277 Metoda: {0}
+1278 Porównanie: {0}
+1279 Błąd: {0}
+1280 Raport: {0}
+1281 Anulowano przez użytkownika. Usunięto niekompletne pliki: {0}
+1282 Status: {0} · autokontrola OK ({1}/{2}) · rozkłady: {3} (dolna granica {4}) · arkusze netto: {5} · {6} s
+1283 Autokontrola: BŁĄD ({0}) — zobacz arkusz „Autokontrola”
+1284 Wynik nie przeszedł autokontroli: {0}
+1285 Rozkłady: {0} (dolna granica {1}; minimum udowodnione: {2}) · arkusze netto: {3} · naruszenia: {4}
+1286   {0}. #{1} {2} — {3} rozkładów, {4} arkuszy netto
+1287 Czas: {0} · wywołania CP-SAT: {1}, osiągnięto limit czasu: {2}
+1288 {0} — {1} s ({2} %)
+1289 Uwaga: {0} wywołań solwera zatrzymano po limicie czasu rzeczywistego, a nie deterministycznym — ta część wyniku może się różnić na innym komputerze (arkusz „Czasy etapów”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; zapasowy PuLP/HiGHS/CBC (tylko bez CP-SAT): zwiększ limit czasu doradcy.
+1290 Sprawdzenie skoroszytu wejściowego: {0}
+1291 Zastosowano wariant #{0} „{1}”: {2}
+1292 Plik: {0}. Wybierz wiersz i kliknij „Zastosuj wybrany”.
+1293 Kalkulator rozkładu • Print Plan Solver {0}
+1294 Wyczyszczono pamięć podręczną rozwiązań (pliki: {0}).
+1295 wybrano: {0} (nieaktywne: „Elementy magazynowe” = Nie)
+1296 wybrano: {0}
+1297 Szablon wejściowy: błąd — {0}
+1298 Parametry zawierają błąd: {0}
+1299 Nie znaleziono pliku: {0}
+1300 Plik ustawień: {0}
+1301 settings.json jest uszkodzony ({0}) — zastosowano ustawienia domyślne. Plik nie został zmieniony.
+1302 user_settings.json jest uszkodzony ({0}) — zastosowano ustawienia domyślne.
+1303 Moje ustawienia (user_settings.json) zawierają błąd: {0} — zastosowano domyślne.
+1304 {0}–{1}, domyślnie {2}
+1305 Od {0} do {1} sekund. Domyślnie {2} s.
+1306 Ustawione przez tryb „{0}” ({1}). Aby zmienić, wybierz tryb „Ręczny”.
+1307 Rdzenie procesora: {0} — zalecane: „{1}”. {2}
+1308 do ok. {0} {1} na grupę elementów + dopracowanie {2}; warianty — do ok. {3} na grupę w każdym scenariuszu
+1309 Stała maszyny (tylko settings.json → machine): maksymalna liczba pasów folii (wkładek) = {0}.
+1310 „{0}”: „{1}” jest niemożliwe przy bieżących ustawieniach — wybrano „{2}”.
+1311 Przygaszone „{0}”: {1}.
+1312 Nieaktywne „{0}”: {1}.
+1313 Print Plan Solver {0}. Pełna historia zmian jest w pliku CHANGELOG.md.
+1314 wersja {0}
+1315 Szablon wejściowy: {0}
+1316 Opis warunków: {0}
+1317 Wiersze przykładowe: {0}; komunikaty kalkulatora dla szablonu: błędy {1}, ostrzeżenia {2} (zamierzone — zobacz arkusz „Opis przykładów”).
+1318 Folder: {0}
+1319 #{0}: {1}
+1320 {0} (brak w skoroszycie wejściowym)
+1321 Nie wypełniono: {0}
+1322 Model dokładny (OR-Tools CP-SAT) według grup (heurystyka: {0} → {1} rozkładów)
+1323 Model dokładny ({0}) według grup (heurystyka: {1} → {2} rozkładów)
+1324 {0} → heurystyka (tylko rezerwa)
+1325 PuLP/HiGHS: nie udało się załadować highspy: {0}
+1326 Rozkłady przed/po: {0} → {1}; poza tolerancją: {2}; ponad N z tolerancją: {3}; arkusze netto: {4}
+1327 OK ({0}/{1})
+1328 LW 1: {0}; LW 2: {1}; UV: {2}
+1329 awers — {0}
+1330 rewers — {0}
+1331 {0} — {1}
+1332 OR-Tools CP-SAT: o {0} elementów z tolerancją więcej, niż dozwolono — zwiększ „{1}” lub dopuść mieszanki
+1333 wspólne N rozdzielono między grupy (nie wystarczyło dla wszystkich): grupa — {0}
+1334 osiągnięto dolną granicę ({0})
+1335 Aby uzyskać {0} zamiast {1}: wariant A — tylko nadwyżka: {2}
+1336 Wariant B — tylko niedobór: {0}. Tolerancja indywidualna — kolumny PartTolPlusPct / PartTolMinusPct lub tryb „minimum rozkładów”.
+1337 Wariant B — tylko niedobór: {0}
+1338 niemożliwe nawet z ustępstwami do {0} % nakładu (udowodniono)
+1339 niemożliwe nawet z ustępstwami do {0} % nakładu (nie ustalono w limicie czasu)
+1340 „{0}” = Dozwolone: +{1} par w grupie, +{2} par z innymi grupami (zobacz „Warianty obliczeń” i „Blokowanie grup”)
+1341 Mniej niż {0} jest niemożliwe: tyle elementów grupy jest parami niezgodnych (farby, lakiery, folia, tłoczenie).
+1342 rewers: {0}
+1343 razem {0} farb > {1}
+1344 {0}: {1}
+1345 Usuwa to przełącznik: {0}
+1346 gr.{0}: {1}
+1347 z taką samą liczbą rozkładów, bez naruszeń i z arkuszami najwyżej +{0} % — nie znaleziono w limicie czasu doradcy; grupy z naruszeniami tolerancji lub arkuszem częściowym nie są rozważane
+1348 tak: −{0} rozkład
+1349 {0} rozkładów, arkusze netto {1}
+1350 W tolerancji, ale ponad {0} elementów: wydrukowano {1}, dozwolono {2}
+1351 W tolerancji, ale ponad {0} elementów
+1352 Nakład mieści się w tolerancji, ale więcej elementów, niż dozwolono, różni się od zamówionej ilości ({0}) — zwiększ N lub dopuść mieszanki
+1353 Folię wpisano w starym formacie „Foil” (kolor i element w jednej nazwie; wiersze: {0})
+1354 Brak norm przygotowania maszyny dla {0} farb — użyto grupy {1} farb
+1355 {0}: wydrukowano {1}, dozwolono {2}
+1356 Elementy: {0}, nakład: {1} szt., zgodne grupy: {2}, rozkładów co najmniej: {3}
+1357 Błędy: {0}, ostrzeżenia: {1}. Skoroszyt można obliczyć.
+1358 Błędy: {0}, ostrzeżenia: {1}. Popraw błędy w skoroszycie wejściowym przed obliczeniem.
+1359 „Elementy foliowania na gorąco” = „{0}”: zawiera uwagę / datę „{1}”
+1360 „Pozycje klisz do foliowania” = {0} → 0 po zaokrągleniu w dół — bez ograniczeń
+1361 „Pozycje klisz do foliowania” = {0}, ale nie podano folii — liczba jest ignorowana i nie ogranicza rozmieszczenia
+1362 „Kolor folii” = „{0}”: kolor nierozpoznany
+1363 „Kolor folii” = „{0}”: przypomina „{1}”, ale zawiera dodatkowe słowa „{2}” — przyjęto jako osobny materiał (rolkę) „{3}”
+1364 „Kolor folii” = „{0}”: przypomina „{1}”, ale zawiera dodatkowe słowa „{2}”
+1365 Więcej niż jeden „+” w farbach / lakierach (wiersze: {0})
+1366 Elementy foliowania na gorąco: jednakowe nazwy o różnej pisowni scalono: {0}
+1367 Kolor folii (jak w pliku): jednakowe nazwy o różnej pisowni scalono: {0}
+1368 Tłoczenie: jednakowe nazwy o różnej pisowni scalono: {0}
+1369 Jednakowe farby o różnej pisowni scalono: {0}
+1370 {0}: jednakowe nazwy o różnej pisowni scalono: {1}
+1371 Zostaw w kolumnie tylko kolor; wzór / kliszę wpisz w „Elementy foliowania na gorąco”. W przeciwnym razie to osobny materiał „{0}”
+1372 {0}: „{1}” nie wygląda na nazwę lakieru
+1373 Farby oddzielone przecinkami — odczytano jako osobne farby (wiersze: {0})
+1374 Folia „{0}”: materiał nierozpoznany — przyjęto jako osobny materiał „{1}”
+1375 Folia „{0}”: nazwa zawiera uwagę / datę „{1}”
+1376 Nie znaleziono skoroszytu wejściowego: {0}
+1377 rozkładów {0}, arkuszy netto {1}, nadwyżka {2} szt.
+1378 gorszy niż #{0}
+1379 tolerancja: {0}
+1380 dokładna ilość: {0}
+1381 nowe pary na arkuszu: {0}
+1382 rozdzielone pary: {0}
+1383 −{0} rozkładów za +{1} arkuszy netto ({2} arkuszy na rozkład)
+1384 +{0} rozkładów za −{1} arkuszy netto
+1385 ta sama liczba rozkładów, −{0} arkuszy netto
+1386 ta sama liczba rozkładów, +{0} arkuszy netto — gorzej
+1387 ★ najkorzystniejsza redukcja rozkładów: {0}
+1388 Tłoczenie na arkuszu: {0}
+1389 Elementy folii w jednym pasie: {0}
+1390 Tłoczenie wklęsłe na arkuszu: {0}
+1391 Tolerancja nadwyżki {0} %
+1392 Tolerancja niedoboru {0} %
+1393 Minimum arkuszy na rozkład {0}
+1394 Tolerancja dla {0} elementów
+1395 Element na najwyżej {0} rozkładach
+1396 Mieszanie CMYK i Pantone dozwolone + tolerancja nadwyżki {0} %
+1397 Mieszanie CMYK i Pantone dozwolone + tolerancja dla {0} elementów
+1398 Para: {0} + {1}
+1399 Szukanie: minimalna tolerancja nadwyżki {0}
+1400 Szukanie: minimalna tolerancja niedoboru {0}
+1401 {0} = {1} (obecnie {2})
+1402 sprawdzone wartości: {0}
+1403 status: nie ustalono — nie znaleziono w zakresie {0} w krótkim limicie czasu
+1404 Porada dla grupy {0}, opcja {1}: {2}
+1405 #{0} nadwyżka {1} %
+1406 #{0} niedobór {1} %
+1407 To nie są parametry programu: {0}
+1408 częściowych: {0}
+1409 minimum {0}
+1410 wejście {0}, podsumowanie {1}
+1411 Każdy element w tolerancji (+{0} % / −{1} %, tolerancje indywidualne)
+1412 Każdy element w tolerancji (+{0} % / −{1} %)
+1413 Farb na każdej stronie ≤ {0}, a „Liczba farb” = większa strona
+1414 Schemat: jeden materiał folii na pas{0}; limit pasów folii
+1415 status {0}
+1416 grup {0} / {1}
+1417 {0} duplikatów
+1418 Elementy z nakładem ≠ zamówionemu ≤ N ({0}); „W tolerancji” w „Podsumowaniu elementów” = niezależne zliczenie
+1419 z tolerancją: {0}, dozwolono: {1}, „W tolerancji”: {2}
+1420 stron {0}, rozkładów {1}
+1421 sprawdzone porady: {0}
+1422 siatka {0} kol., legenda od {1}
+1423 „Reguły”: geometria arkusza = parametry uruchomienia ({0} × {1} = {2})
+1424 Każdy element na najwyżej „Maksymalnej liczbie typów rozkładu na element” ({0}) rozkładach; kolumny „Podsumowania elementów” = niezależne zliczenie
+1425 maksimum: {0}
+1426 za mało klisz: {0}
+1427 Grupa {0} ({1} elementów)
+1428 Grupa {0} ({1} elementów) — „dokładna ilość” (wspólne N)
+1429 rozkładów: {0}
+1430 przyjęte kroki: {0}
+1431 grupa {0}: jądro niewykonalności, obliczeń {1}, w jądrze {2}
+1432 grupa {0}: {1}
+1433 procesów: {0}
+1434 przeliczone scenariusze: {0}
+1435 identyczne pod względem parametrów (wynik wzięto z pierwszego): {0}
+1436 łączny czas procesów roboczych {0} s

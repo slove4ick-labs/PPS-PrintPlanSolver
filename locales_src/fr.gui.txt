@@ -1,0 +1,67 @@
+264 Mise à jour disponible
+265 Mises à jour automatiques
+266 Vous disposez de la dernière version.
+267 Les mises à jour automatiques sont disponibles dans la version EXE portable.
+268 Une nouvelle version est disponible.
+269 Version actuelle :
+270 Modifications :
+271 Réduire l’échelle (Ctrl + −)
+272 Agrandir l’échelle (Ctrl + +)
+273 Limites par défaut
+274 Actualiser la liste depuis le classeur d’entrée
+275 Modifications à appliquer
+287 Des dorures de couleurs différentes ne peuvent pas être sur la même piste.
+291 0 = illimité
+292 « Variantes de calcul » :
+293 Variantes : recherche du N / de la tolérance minimal(e)
+294 s
+295 par exemple 15 ou 0,5
+296 Indisponible : « Montages alternatifs » est à 0
+300 Sélectionnez une ligne.
+301 Sélectionnez exactement deux fichiers (Ctrl + clic).
+302 Vérifiez les données d’entrée. Détails dans les journaux et le rapport.\n\n
+303 Le PDF n’a pas encore été créé. Lancez d’abord un calcul.
+304 Impossible d’enregistrer user_settings.json
+306 Sélectionner un fichier
+307 Classeur de résultats
+308 Sélectionnez DEUX classeurs de résultats
+309 Modèle d’entrée
+310 PDF des schémas
+311 Traitement arrêté
+312 Mes paramètres
+314 Contrôle du classeur d’entrée
+316 Paramètres par défaut rétablis.
+317 Arrêt du calcul…
+318 Résultat : 
+319 Méthode : 
+320 Comparaison : 
+321 Sélectionnez un dossier de résultats.
+324 Comparer les résultats
+325 Règles de la dernière exécution
+326 Calcul en cours
+329 settings.json : header_row doit être un entier supérieur ou égal à 1
+330 Valeurs obligatoires manquantes : 
+331 Saisissez un nombre
+334  (inactif : « Pièces en stock » = Non)
+346 Durée : 
+815 par exemple 3
+816 Appliquer la variante
+817 saisissez les secondes sous forme de nombres
+818 Erreur de mise à jour automatique
+819 un objet JSON était attendu
+820 Impossible de lancer le programme d’installation :\n\n
+821 Impossible de préparer la mise à jour :\n\n
+822 Impossible de préparer le programme d’installation :\n\n
+823 Le composant d’installation est introuvable :\n
+824 Le résultat n’a pas passé l’autocontrôle : 
+825 Impossible de supprimer le programme de mise à jour temporaire
+826 Impossible d’écrire le journal de mise à jour
+827 Impossible de vérifier le dossier réseau des mises à jour :\n\n
+828 \nNe l’envoyez pas à l’impression — voir la feuille « Autocontrôle ».
+829 \nVos paramètres enregistrés seront remplacés par les valeurs par défaut.
+830 Paires de commutateurs qui ont le plus modifié le résultat ; 0 = ne pas calculer.
+831 0 = auto : jusqu’à 4 processus, un par 2 cœurs de processeur ; 1 = séquentiel.
+832 Threads CP-SAT. En mode déterministe, c’est ce nombre (et non les cœurs du PC) qui détermine le résultat.
+833   (pour un autre utilisateur : placez-le à côté du programme — il prime sur settings.json)
+834 Combien d’autres montages ayant le même nombre de types afficher (feuille « Montages alternatifs ») ; 0 = ne pas chercher.
+835 Pour comparer avec un autre PC : « Cache du solveur » = Oui — le départ du calcul dépend des exécutions précédentes sur ce PC. Pour obtenir des résultats identiques sur les deux PC, réglez « Cache du solveur » = Non (onglet « Solveur et durée ») et recalculez.

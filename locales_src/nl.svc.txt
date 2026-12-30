@@ -1,0 +1,723 @@
+263 Calculator voor drukplanning\nVersie 3.8.0
+276 Huidig resultaat
+277 Hoofdresultaat
+278 Varianten: parallelle processen (0 = automatisch)
+279 Varianten: maximaal aantal schakelaarparen
+280 Alternatieve indelingen per groep
+281 Alternatieven: maximaal extra vellen, %
+282 Berekeningsvarianten: tijdslimiet per groep, s
+283 “Wat belemmert dit?”: tijdslimiet per controle, s
+284 Indelingspool en hoofdselectiemodel
+285 Analyse “Wat belemmert dit?”
+286 CPU-kernen: 
+288 Van 1 tot 7
+289 Voer tijdwaarden in seconden in
+290 Bijvoorbeeld
+297 Niet beschikbaar
+298 Een baan is een kolom
+305 Bestand niet gevonden: 
+313 settings.json opslaan
+315 De calculator heeft gelezen
+322 De instellingen van het alternatief toepassen
+323 Bestand: 
+327 Er zijn twee bestanden gemaakt:\n
+328 \nMap: 
+332 is niet mogelijk met de huidige instellingen — 
+333 geselecteerd: 
+335 tot ~
+336  per onderdelengroep + verfijning 
+337 ; varianten — tot ~
+338  per groep in elk scenario
+339 Indelingstypen: 
+340  (ondergrens 
+341 ; minimum bewezen: 
+342 ) · netto vellen: 
+343  · overtredingen: 
+344  indelingen, 
+348  s (
+350  · CP-SAT-aanroepen: 
+351 , tijdslimiet bereikt: 
+353 Geen problemen gevonden
+354 Niet gevonden
+358 ONVOLLEDIG
+367 Velindelingen: de posities van onderdelen blijven tijdens de hele oplage ongewijzigd. # = onderdeelnummer (zie de legenda rechts).
+368 Fol.: — warmtefolie (vulling — foliekleur, sleutel in de kop van elk vel en in de legenda; wit — geen folie, paars — kleur niet herkend). Rel.: — reliëf (cliché). WL 1: / WL 2: — waterlakken voor de eerste / tweede doorgang op de voorzijde. UV: — UV-lak voorzijde. Blauwe rand: doorlopend dik — UV voorzijde, gestippeld — alleen UV achterzijde, dubbel — UV op beide zijden. CMYK: — proceskleuren van het onderdeel (een ontbrekende letter — die kleur ontbreekt). P: — Pantone. Achter: — kleuren achterzijde; Achter WL 1: / Achter WL 2: / Achter UV: — lakken achterzijde. Lakken op beide zijden staan ook in de kop van het vel.
+369 Versie van de toepassing
+370 Aantal indelingstypen
+371 Berekeningsmethode
+372 Beschikbare solvers
+373 Niet-beschikbare solvers
+374 CPU-kernen
+375 Reproduceerbaar resultaat (deterministische modus)
+376 CP-SAT-workers
+377 Groepen gestart vanuit de cache
+378 Solverversies
+379 Vergelijking tussen pc’s
+380 Indelingen in de pool (alle groepen)
+381 Compatibele onderdelengroepen
+382 Gegarandeerde ondergrens voor indelingstypen
+383 Kloof met de ondergrens, indelingen
+384 Globaal minimum aantal indelingen bewezen
+385 Aantal indelingen van de heuristiek
+386 Aantal overtredingen
+387 Onderdelen met gedrukte oplage afwijkend van de bestelling (binnen tolerantie)
+388 Maximaal aantal onderdelen dat mag afwijken (N)
+389 Maximaal aantal indelingen voor één onderdeel (werkelijk)
+390 Onderdelen met teveel naar voorraad
+391 Teveel naar voorraad, st.
+392 Gedeeltelijke indelingen (lege posities)
+393 Totaal aantal lege posities
+394 Aan te kopen foliecliché’s, totaal
+395 Totale meerdruk, st.
+396 Totale minderdruk, st.
+397 Herverdeling van oplagen na samenvoegen
+398 Verwerkte onderdelen
+399 Controlesom van de invoerwerkmap (SHA-256)
+400 Rekentijd, s
+401 Oriëntatie
+402 Code:posities
+403 Nieuw artikelnummer:posities
+404 Aantal inkten
+406 Lakken
+407 Waterlak, 1e doorgang: onderdelen
+408 Waterlak, 2e doorgang: onderdelen
+409 UV-lak: posities
+410 UV-lak: typen
+411 UV-lak: onderdelen
+412 Folie: posities
+413 Folie: materialen
+414 Folie: typen
+415 Folie: onderdelen
+416 Foliebanen
+417 Reliëf: posities
+418 Reliëf: typen
+419 Reliëf: onderdelen
+420 Achterzijde: posities
+421 Achterzijde: onderdelen
+422 Negatief reliëf: posities
+423 Negatief reliëf: onderdelen
+425 Minimum binnen tolerantie, st.
+426 Maximum binnen tolerantie, st.
+427 Verschil, st.
+428 Verschil, %
+429 Tolerantie onderdeel, %
+430 Indelingen met het onderdeel
+431 Op indelingen
+432 Foliecliché’s (invoer)
+433 Max. posities op één indeling
+434 Aan te kopen cliché’s
+435 Groep
+436 Oplage, st.
+437 Onderdelen (nr.)
+438 Indelingen (heuristiek)
+439 Indelingen (resultaat)
+440 Ondergrens (gegarandeerd)
+441 Groepsminimum (exact model)
+442 Minimum bewezen
+443 Reserve boven de ondergrens, indelingen
+444 Toelichting op de ondergrens
+445 Indelingen in de pool
+446 Berekeningsstatus
+447 Wat een indeling zou kunnen verwijderen (adviseur)
+448 CP-SAT fase B: doelfunctie
+449 CP-SAT fase B: ondergrens
+450 CP-SAT fase B: kloof
+451 Groep A
+452 Groep B
+453 Onderdelen A
+454 Onderdelen B
+455 Onderdeelparen
+456 Blokkerende factor (paar: regel)
+457 Instellingen die de blokkade kunnen opheffen
+458 Conclusie
+459 Meerdruk, st.
+460 Verschil met hoofdresultaat, vellen
+461 Vellen per verwijderde indeling
+462 Indelingen per groep
+463 Pareto (onder de gevonden)
+464 Status (v3.3.0)
+465 Alternatief
+466 Vergeleken met het hoofdresultaat
+467 Indelingen in de groep
+468 Onderdeel / regel
+469 Geen limiet voor meerdruktolerantie (voorraad)
+470 Zonder dit onderdeel
+471 Reden / voorgestelde wijziging
+472 Maat
+473 Waarde
+474 Regel
+476 Beschrijving
+477 Runparameters (interne sleutels)
+478 Stap
+479 Start, s
+480 Duur, s
+481 CPU-tijd, s
+482 CPU / duur
+483 CP-SAT-aanroepen
+484 PuLP-aanroepen (HiGHS / CBC)
+485 Tijdslimiet bereikt
+486 Optimum bewezen
+487 CP-SAT: deterministische tijd
+488 CP-SAT: kloktijd, s
+489 Seconden per eenheid deterministische tijd
+490 Kloktijdbeveiliging geactiveerd
+491 Aantal
+492 Opmerking
+493 Gewijzigd
+495 Verschil met hoofdresultaat
+496 Wat is gewijzigd
+497 Indelingstypen ↔ netto vellen (groen = beste, Pareto)
+498 Beste (Pareto)
+499 Overig
+500 Indelingstypen ↔ netto vellen
+501 Blad “Belemmeringen”
+502 Voorraad
+503 Binnen tolerantie
+504 Minderdruk buiten tolerantie
+505 Meerdruk buiten tolerantie
+506 Niet geplaatst (zie “Problemen”)
+507 onbeperkt
+508 Geen normen voor machine-instelling voor 
+509  inkten; de groep met 
+511  (individueel)
+512  · voorraad: onbeperkte meerdruk
+515  · GEDEELTELIJK: lege posities 
+516 , invoer langs kolommen ↓
+517 , invoer langs rijen →
+518 posities blijven tijdens de hele oplage ongewijzigd
+519 Regel:
+836  (verschillende elementen en onderdelen zonder folie toegestaan)
+837  (verschillende elementen, geen onderdelen zonder folie)
+838  en één folie-element (onderdelen zonder folie toegestaan)
+839  en één folie-element zonder onderdelen zonder folie
+841 1 Invoer en normen lezen
+842 10 Excel-resultaat
+843 11 Schema-PDF
+844 12 Zelfcontrole V01–V54
+845 2 Heuristiek
+846 3 Exact model per groep
+847 4 Adviseur “wat verwijdert een indeling”
+848 5 Groepsblokkering
+849 6 Indelingskosten
+850 7 Alternatieve indelingen
+851 8 Wat verbetering belemmert
+852 9 Berekeningsvarianten
+853 CMYK en Pantone
+854 CP-SAT: minimaal aantal indelingen, daarna vellen
+855 Negatief reliëf en geen
+856 OR-Tools CP-SAT: minimum globaal bewezen
+857 Schema-PDF bestaat, pagina’s = indelingen
+858 “Alternatieve indelingen” (volledige controle v3.3.0): elke indeling volledig; inkten, lakken, CMYK/Pantone, reliëf, negatief reliëf, compatibiliteit, cliché’s, foliebanen; indelingslimiet per onderdeel; alle onderdelen van de groep gedekt; tolerantie en gedeelde N; vellen incl. machine-instelling hooguit +% ten opzichte van het hoofdresultaat
+859 “Aan te kopen cliché’s” = max. posities op één indeling − invoercliché’s; zonder aankoop — 0
+860 “Posities van foliecliché’s”: de posities van het onderdeel op een indeling overschrijden dit niet
+861 “Typereserve” is aanwezig
+862 “Typereserve”: som van indelingen = resultaat; ondergrens ≤ indelingen; som van ondergrenzen = “Controle”; groepen = onafhankelijk aantal
+863 “Veltypen”: Code en Nieuw artikelnummer — dezelfde onderdelen, volgorde en posities als in “Onderdelen op vel”; elk op een nieuwe regel
+864 “Veltypen”: beide waterlakdoorgangen / UV-lak / Folie / Reliëf — posities op het vel; “Lakken” — per zijde; “…: onderdelen” — “#Nr:posities” van elk onderdeel
+865 “Indelingskosten”: “Pareto = ja” alleen voor niet-gedomineerde rijen; de rij van het hoofdresultaat = het resultaat
+866 Onderdeelspecifieke toleranties: “Tolerantie onderdeel, %” = invoerwaarden
+867 Info
+868 Informatief — geen actie nodig
+869 Informatief — hoofdletters, extra spaties en Cyrillische/Latijnse look-alikes maken een lak of folie niet anders
+870 Informatief: 0 of leeg = het aantal posities van het onderdeel op een vel is niet beperkt
+871 Informatief: berekend zoals in 3.6.7. De kolommen “Foliekleur” en “Warmtefolie-stempelelementen” worden aanbevolen (conversie: tools/convert_foil_columns.py)
+872 Informatief; voer een oplage in als het onderdeel nodig is
+873 Geen andere indelingen gevonden
+876 Zonder normen voor machine-instelling
+877 Zonder het exacte model (alleen heuristiek)
+878 Waterlak, 1e doorgang (achterzijde)
+879 Waterlak 2e doorgang en geen
+880 Waterlak, 2e doorgang (achterzijde)
+881 Varianten: “Verschil in netto vellen” = netto − netto van het hoofdresultaat; “beste (Pareto)” = niet gedomineerd; conclusie op basis van netto vellen
+882 Varianten: “standaardinstellingen” berekend met dezelfde methode als het hoofdresultaat
+883 Varianten: methode van de standaardrij
+884 Varianten: eerste rij = hoofdresultaat
+885 Varianten: verschil in netto vellen, Pareto, conclusie
+886 Er zijn geen varianten zonder overtredingen gevonden die beter zijn dan het hoofdresultaat.
+888 Invoerwerkmap ongewijzigd (SHA-256 voor = na)
+889 Verschil en % verschil zijn correct berekend
+890 Een onderdeel op een willekeurig aantal indelingen
+891 Een onderdeel dat op een vel is geplaatst heeft geen melding “kan niet worden geplaatst”; een folie-element waarvan de cliché’s een baan niet vullen, wordt alleen geplaatst met aankoop van cliché’s of een gedeeltelijk vel (de baan bevat alleen dat element en lege posities)
+892 Voorraadonderdelen: alleen de geselecteerde onderdelen hebben geen meerdruklimiet; het teveel telt niet mee voor N; status “Voorraad”
+893 Onderdelen met voor- en achterzijde samen met onderdelen met alleen voorzijde
+894 Onderdelen met en zonder achterzijde — volgens de schakelaar
+895 Onderdelen uit verschillende compatibiliteitsgroepen delen nooit een vel
+896 Vóór de eerste “+” staat de voorzijde, alles daarna is de achterzijde. Controleer het blad “Onderdelen”
+897 Voeg een trefwoord toe in settings.json → foil_materials of corrigeer de kleur (zilver / goud …)
+898 Voeg een trefwoord toe in settings.json → foil_materials of corrigeer de naam (zilver / goud …)
+899 Meerdruktolerantie onderdeel, %
+900 Minderdruktolerantie onderdeel, %
+901 2–3 indelingen verfijnen
+902 Geen actie nodig; vul “Foliekleur” in als het onderdeel folie heeft
+903 Heuristiek (exacte solvers uitgeschakeld of niet geïnstalleerd)
+904 Folie-elementen op één baan
+905 Geen enkel onderdeel heeft 0 st. (behalve onafhankelijk bevestigd “kan niet worden geplaatst” met een reden in “Problemen”)
+906 Met normen voor machine-instelling
+907 Gebruik “Variant toepassen…” om de instellingen van een variant toe te passen.
+908 Indelingscalculator
+909 Elke indeling: posities van onderdelen + leeg = velposities; leeg alleen als een gedeeltelijk vel is toegestaan
+910 Geen kolommen of rijen “Machine-instelling” / “Uit te geven vellen” in het resultaat; geen verborgen kolommen
+911 Foliekleur (zoals in het bestand)
+912 Max. posities op een vel (folie)
+913 Verdelingsmatrix = posities × vellen
+914 Mix van CMYK en Pantone
+915 Onderdelen met en zonder folie op één vel
+916 Onderdelen met en zonder waterlak in de 2e doorgang
+917 Gedrukt = som over de indelingen
+918 Beste varianten zonder overtredingen (blad “Berekeningsvarianten”):
+925 Minderdruk, st.
+926 Geen twee identieke indelingen (ze zouden zijn samengevoegd)
+927 Er zijn geen onderdelen
+928 Er is geen onderdeel met een oplage groter dan nul
+929 Geen normenbestand
+930 Geselecteerd
+931 Identieke elementen met verschillende opmerkingen tellen als verschillende cliché’s — verwijder de opmerking als het hetzelfde cliché is
+932 Schatting met de huidige instellingen; het exacte minimum is bekend na de berekening
+933 Schakelaarparen en zoeken naar N / tolerantie
+934 Controleer de waarde — het kan een notitie zijn en geen lak (onderdelen met verschillende “lakken” delen geen vel)
+935 Controleer het aantal inkten op het blad “Onderdelen”; het standaardscheidingsteken is “;”
+936 Geef beide bestanden aan de AI: het sjabloon toont het formaat, de gids de voorwaarden.
+937 Adviseur: een toegepast advies verwijdert een indeling
+938 Adviseur: een toegepast advies verwijdert echt een indeling
+939 Toleratieoverschrijdingen
+940 Zoeken: minimale N onderdelen met tolerantie zonder overtredingen
+941 Zoeken: kleinste voldoende N onderdelen met tolerantie
+942 Regels voor de eerste en tweede waterlakdoorgang op elke zijde
+943 CMYK-/Pantone-regel (voor- en achterzijde afzonderlijk)
+944 Regel voor verschillende foliematerialen
+945 Regel: onderdelen met en zonder folie op één vel
+946 Overgeslagen: oplage = 0
+947 Indelingspool: hoofdmodel
+948 Indelingspool: verzameling
+949 Totalen in “Controle” = sommen over indelingen
+950 Samenvatting
+952 Verschil in netto vellen
+953 Verschillende foliematerialen
+954 Geen enkel onderdeel of regel kon een indeling verwijderen
+955 Standaardinstellingen (zelfde methode, korte tijdslimiet)
+956 Status komt overeen met de overtredingen
+957 Er zijn twee bestanden gemaakt:
+958 Er is een schema voor elke indeling
+959 Schema: aantal inkten in de kop = “Veltypen”
+960 Schema: labels Fol. / Rel. / Neg. / WL 1 / WL 2 / UV / CMYK / P / Achter komen overeen met het onderdeel (voor- en achterzijde)
+961 Schema: één foliemateriaal per baan; limiet voor foliebanen
+962 Schema: alle cellen, onderdeelnummers = indelingsposities
+963 Schema’s (Excel) zonder “uitgifte … vellen”; schemakoppen tonen alleen netto vellen
+964 Schema’s: Code, Nieuw artikelnummer en “Folie (kleur)” in de legenda = invoerwerkmap
+965 Schema’s: de legenda staat rechts van het raster na een lege kolom en overlapt het schema niet
+966 Scenario’s met één parameter
+967 Ja — globaal
+968 De term “Netto vellen” wordt in het hele resultaat gebruikt (oude term afwezig)
+969 Indelingen ↔ netto vellen (groen — beste, Pareto)
+970 Oplage = 0 — de rij wordt overgeslagen
+971 Oplage van elke indeling ≥ minimum
+972 UV en geen UV
+973 UV-lak (achterzijde)
+974 UV-lak: maximaal één type per zijde; mixregel
+975 UV-lak: posities in “Veltypen” = posities van UV-onderdelen
+976 Let op
+977 Alle invoeronderdelen staan in het overzicht, oplagen komen overeen
+978 Alle resultaatbladen zijn aanwezig
+979 Alle mixen toegestaan
+980 Alle mixen verboden
+981 Het bestand .variants.json (knop “Variant toepassen”) = het blad “Berekeningsvarianten”
+982 Het bestand .variants.json = het blad “Berekeningsvarianten”
+983 Inkten (achterzijde)
+984 Inkten (voorzijde)
+985 Folie (cliché-element)
+986 Folie en reliëf: posities in “Veltypen” = onderdelen
+987 Deze variant kan niet als programma-instelling worden toegepast
+988 Indelingskosten (indelingen ↔ vellen)
+989 Gedeeltelijk door een schakelaar; de overige paren worden geblokkeerd door inkten / lakken (vaste regels)
+990 Wat te doen
+991 Als het dezelfde kleur is, houd dan alleen de kleur in de kolom en verplaats het patroon / cliché naar “Warmtefolie-stempelelementen”; als het een andere folie is (afwerking, merk), voeg die toe aan settings.json → foil_materials
+993 geen wijziging
+994 zonder overtredingen
+996 blauwgrijs
+999 lila
+1004 varianten uitgeschakeld
+1005 uitgeschakeld
+1006 slechter op alle punten
+1007 voor −1 indeling
+1008 heuristiek (alleen terugval)
+1010 aankoop van cliché’s: nee
+1011 aankoop van cliché’s: ja
+1012 gelijk aan de huidige instellingen
+1014 met en zonder achterzijde
+1015 kleur niet herkend
+1016 reliëf en geen reliëf
+1018 beter op alle punten
+1019 lichtblauw
+1020 citroen
+1022 minimum aantal vellen bewezen
+1023 beste gevonden binnen de tijdslimiet (niet bewezen)
+1024 beste (Pareto)
+1025 heeft geen effect op deze opdracht: geen enkel paar onderdelen verandert van compatibiliteit
+1026 niet vastgesteld (tijdslimiet)
+1027 niet vastgesteld — verhoog de limiet van “Wat verbetering belemmert” en bereken opnieuw
+1028 helpt niet (bewezen)
+1029 geen belemmering: er bestaat een plan met 1 indeling minder, ook zonder concessies
+1030 niet opnieuw berekend
+1031 geen waarden om te controleren
+1032 onverenigbare onderdelen
+1033 nee (bewezen)
+1034 nee (kan minder zijn)
+1035 een identiek resultaat is alleen gegarandeerd met dezelfde invoerwerkmap, hetzelfde instellingenbestand, dezelfde solverversies en “Solvercache” = Nee (of een leeggemaakte cache) op beide pc’s
+1036 oranjebruin
+1037 hoofdresultaat
+1040 foliebanen
+1041 zoekopdracht zonder resultaat
+1042 regel
+1043 verwijdert 1 indeling
+1045 dezelfde indeling
+1046 ander negatief reliëf
+1047 verschillende UV-lakken
+1048 verschillende reliëfcliché’s
+1049 verschillende waterlakken
+1050 verschillende waterlakken in de 2e doorgang
+1051 verschillende foliematerialen
+1052 lichtroze
+1053 lichtgrijs
+1054 middengrijs
+1056 oud formaat met aparte doorgangen en gewone waterlak
+1057 status: gevonden binnen de limiet — een kleinere waarde lukte niet binnen de korte tijdslimiet, maar onmogelijkheid is niet bewezen
+1059 donkergrijs
+1060 folie en geen folie
+1062 dit bewijst NIET dat zo’n tolerantie ontoereikend is (verhoog de limiet voor varianten)
+1064 toleratieoverschrijdingen — niet toepassen zonder concessies
+1065 velcapaciteit
+1067 onderdeelspecifieke tolerantie — kolommen PartTolPlusPct / PartTolMinusPct in de invoerwerkmap
+1068 geen vel
+1069 geen parameter van de toepassing
+1070 geen waarden om toe te passen
+1071 de onderdeelspecifieke tolerantie wordt ingesteld in de invoerkolommen PartTolPlusPct / PartTolMinusPct
+1072 hoofdplan
+1073 geen wijzigingen
+1074 tolerantie: 
+1075 exacte oplage: 
+1076 nieuwe paren op het vel: 
+1077 gesplitste paren: 
+1078 slechter dan nr.
+1079 indelingen voor +
+1080  netto vellen (
+1081  vellen per indeling)
+1082 zelfde aantal indelingen, −
+1083 zelfde aantal indelingen, +
+1084  netto vellen — slechter
+1085 indelingen voor −
+1086 één indeling minder
+1087 de kleinste N onderdelen met tolerantie zonder overtredingen
+1088 de kleinste voldoende N onderdelen met tolerantie
+1089 minimale meerdruktolerantie
+1090 minimale minderdruktolerantie
+1091 Zoeken:
+1092 Kolomgids
+1093 Voorbeeldgids
+1094 Gelezen voorbeelden
+1095 Voorwaarden
+1096 Invoerwerkmap niet gevonden: 
+1097 binnen tolerantie: 
+1098 binnen tolerantie, maar boven 
+1101 indelingen, netto vellen 
+1102 indelingstypen 
+1104 Fase B
+1105 informatief bericht
+1106 “Ja”
+1107 “Nee”
+1108 “Toegestaan”
+1109 “Verboden”
+1110 “Alleen homogeen vel”
+1111 “Eén element zonder reliëf”
+1112 “Elke combinatie”
+1113 “Te combineren met onderdelen zonder negatief reliëf”
+1114 “Slechts één element per baan”
+1115 “Eén element en onderdelen zonder folie”
+1116 “Verschillende folie-elementen zonder gewone onderdelen”
+1117 “Verschillende folie-elementen plus gewone onderdelen”
+1118 “Licht”
+1119 “Gemiddeld”
+1120 “Zwaar”
+1121 “Handmatig”
+1124 Rapport: 
+1125 Zelfcontrole: FOUT (
+1126 ) — zie het blad “Zelfcontrole”
+1127 Zelfcontrole OK (
+1128 Status: 
+1129  · zelfcontrole OK (
+1130 Klaar: 
+1131  indelingen, netto 
+1132  vellen, status: 
+1133 , zelfcontrole: 
+1134 Invoersjabloon mislukt: 
+1136 Gids met voorwaarden: 
+1137 Solvercache gewist (bestanden: 
+1138  (inactief: 
+1139  — aanbevolen: “
+1141 Ingesteld door modus “
+1143 ). Selecteer “Handmatig” om dit te wijzigen.
+1144 standaard 
+1145 bijvoorbeeld 
+1147  s per onderdelengroep + verfijning 
+1148 Van 
+1150  seconden. Standaard 
+1152  (niet in de invoerwerkmap)
+1153 “Voorraadonderdelen” = Nee
+1154 Machineconstante (settings.json → machine): maximaal aantal foliebanen (inzetstukken) = 
+1155 minimum bewezen: 
+1158 Kan de updatemap niet controleren:\n\n
+1159 Kan het installatieprogramma niet starten:\n\n
+1160 Het installatieonderdeel is niet gevonden:\n
+1161 Fol.: 
+1166 UV: 
+1176 gids met voorwaarden
+1177 gids voor formaat en verwerking
+1178 Gegenereerd 
+1179 voorbeeldrijen
+1180 blad “
+1181 elke rij toont
+1182 een ondersteunde manier om in te voeren
+1183 Dit is geen echte opdracht
+1184 synthetisch
+1185 Opdracht
+1186 Zet productiespreadsheets om
+1187 De calculator leest alleen dit blad
+1188 een lege cel betekent
+1189 Eén onderdeel per rij
+1190 moet uniek zijn in de werkmap
+1191 Oplage
+1192 een geheel aantal stuks
+1193 leg dit vast in het conversierapport
+1194 laat leeg
+1195 De uitvoer moet een .xlsx-bestand met WAARDEN zijn
+1196 er mogen geen fouten zijn
+1197 Elke kolom is gedekt
+1198 voorbeeldrijen: 
+1199 de calculator slaat over
+1200 Elke rij heeft een niveau
+1201 gebruik dit formaat
+1202 geaccepteerd
+1203 de calculator meldt
+1204 de calculator geeft een bericht
+1205 uitgesloten van de berekening
+1206 Het sjabloon bevat geen rijen die de calculator zou weigeren
+1207 waarschuwingen: 
+1208 informatieve berichten: 
+1209 Zie de berichten
+1210 toont hoe de calculator elke rij heeft gelezen
+1211 Het sjabloon bevat geen formules
+1212 Woordenboek van foliekleuren
+1213 Het sjabloon is onafhankelijk van de huidige berekeningsinstellingen
+1214 standaardinstellingen
+1215 Het sjabloon bevat DIVERSE voorbeelden, geen echte opdracht
+1216 dit is te verwachten
+1217 Vereisten voor de werkmap
+1218 tijdelijke bestanden
+1219 koprij
+1220 fout
+1221 Kolomkoppen moeten uniek zijn
+1222 Kolommen mogen in elke volgorde staan
+1223 Verplichte kolommen
+1224 Optioneel
+1225 Volledig lege rijen worden overgeslagen
+1226 De calculator wijzigt de invoerwerkmap niet
+1227 Regels voor gegevensinvoer
+1228 Leeg betekent
+1229 extra en niet-afbrekende spaties worden samengevoegd
+1230 Hoofdletters en Cyrillische/Latijnse look-alike letters
+1231 maken namen niet
+1232 verschillend
+1233 Voorzijde / achterzijde
+1234 vóór de eerste “+” staat de voorzijde
+1235 alles daarna is de achterzijde
+1236 Toleratiewaarden zijn ALTIJD percentages
+1237 Per kolom
+1238 Een lege naam
+1239 waarschuwing
+1240 Limiet voor foliecliché’s
+1241 accepteert NIET
+1242 Geaccepteerd met een waarschuwing
+1243 Dubbelzinnige invoer
+1244 de calculator zal lezen
+1245 Berichten van de calculator
+1246 Werkwijze
+1247 Sla een .xlsx-werkmap met waarden op
+1248 Rijen: 
+1249 Onderdeel:
+1250 Inkten:
+1251 Folie:
+1252 Lakken:
+1258 {0} — tegengesteld
+1259 {0} (= standaard)
+1260 {0}: Ja
+1261 {0}: Nee
+1262 FOUT: {0}
+1263 FOUT {0}
+1264 Gedeelde N: groep {0} — variant “exacte oplage”
+1265 Alternatieve indelingen: groep {0}
+1266 Wat verbetering belemmert: groep {0}
+1267 Indelingskosten: groep {0}, {1}
+1268 {0} indeling
+1269 {0} indelingen
+1270 Verfijning: stap {0} (indelingen {1})
+1271 Varianten: {0}/{1} (processen: {2})
+1272 Varianten: {0}/{1}
+1273 Paren en zoeken: {0}/{1} (processen: {2})
+1274 Paren en zoeken: {0}/{1}
+1276 Resultaat: {0}
+1277 Methode: {0}
+1278 Vergelijking: {0}
+1279 Fout: {0}
+1280 Rapport: {0}
+1281 Geannuleerd door de gebruiker. Onvolledige bestanden verwijderd: {0}
+1282 Status: {0} · zelfcontrole OK ({1}/{2}) · indelingen: {3} (ondergrens {4}) · netto vellen: {5} · {6} s
+1283 Zelfcontrole: FOUT ({0}) — zie het blad “Zelfcontrole”
+1284 Het resultaat heeft de zelfcontrole niet doorstaan: {0}
+1285 Indelingen: {0} (ondergrens {1}; minimum bewezen: {2}) · netto vellen: {3} · overtredingen: {4}
+1286   {0}. nr. {1} {2} — {3} indelingen, {4} netto vellen
+1287 Tijd: {0} · CP-SAT-aanroepen: {1}, tijdslimiet bereikt: {2}
+1288 {0} — {1} s ({2} %)
+1289 Waarschuwing: {0} solveraanroepen zijn gestopt door de kloktijd en niet door de deterministische limiet — dit deel van het resultaat kan op een andere pc afwijken (blad “Tijden per stap”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; terugval PuLP/HiGHS/CBC (alleen zonder CP-SAT): verhoog de tijdslimiet van de adviseur.
+1290 Controle van de invoerwerkmap: {0}
+1291 Variant nr. {0} “{1}” toegepast: {2}
+1292 Bestand: {0}. Selecteer een rij en klik op “Geselecteerde toepassen”.
+1293 Indelingscalculator • Print Plan Solver {0}
+1294 Solvercache gewist (bestanden: {0}).
+1295 geselecteerd: {0} (inactief: “Voorraadonderdelen” = Nee)
+1296 geselecteerd: {0}
+1297 Invoersjabloon: fout — {0}
+1298 De parameters bevatten een fout: {0}
+1299 Bestand niet gevonden: {0}
+1300 Instellingenbestand: {0}
+1301 settings.json is beschadigd ({0}) — de standaardinstellingen zijn toegepast. Het bestand is niet gewijzigd.
+1302 user_settings.json is beschadigd ({0}) — de standaardinstellingen zijn toegepast.
+1303 Mijn instellingen (user_settings.json) bevatten een fout: {0} — de standaardwaarden zijn toegepast.
+1304 {0}–{1}, standaard {2}
+1305 Van {0} tot {1} seconden. Standaard {2} s.
+1306 Ingesteld door de modus “{0}” ({1}). Selecteer de modus “Handmatig” om dit te wijzigen.
+1307 CPU-kernen: {0} — aanbevolen: “{1}”. {2}
+1308 tot ~{0} {1} per onderdelengroep + verfijning {2}; varianten — tot ~{3} per groep in elk scenario
+1309 Machineconstante (alleen settings.json → machine): maximaal aantal foliebanen (inzetstukken) = {0}.
+1310 “{0}”: “{1}” is niet mogelijk met de huidige instellingen — “{2}” geselecteerd.
+1311 Gedimd “{0}”: {1}.
+1312 Inactief “{0}”: {1}.
+1313 Print Plan Solver {0}. Het volledige wijzigingslogboek staat in CHANGELOG.md.
+1314 versie {0}
+1315 Invoersjabloon: {0}
+1316 Gids met voorwaarden: {0}
+1317 Voorbeeldrijen: {0}; berichten van de calculator voor het sjabloon: fouten {1}, waarschuwingen {2} (bedoeld — zie het blad “Rijgids”).
+1318 Map: {0}
+1320 {0} (niet in de invoerwerkmap)
+1321 Niet ingevuld: {0}
+1322 Exact model (OR-Tools CP-SAT) per groep (heuristiek: {0} → {1} indelingen)
+1323 Exact model ({0}) per groep (heuristiek: {1} → {2} indelingen)
+1324 {0} → heuristiek (alleen terugval)
+1325 PuLP/HiGHS: laden van highspy mislukt: {0}
+1326 Indelingen voor/na: {0} → {1}; buiten tolerantie: {2}; boven N met tolerantie: {3}; netto vellen: {4}
+1327 OK ({0}/{1})
+1328 WL 1: {0}; WL 2: {1}; UV: {2}
+1329 voorzijde — {0}
+1330 achterzijde — {0}
+1332 OR-Tools CP-SAT: {0} onderdelen meer met tolerantie dan toegestaan — verhoog “{1}” of sta mixen toe
+1333 gedeelde N verdeeld over groepen (niet genoeg voor alle): groep — {0}
+1334 ondergrens bereikt ({0})
+1335 Om {0} in plaats van {1} te krijgen: optie A — alleen meerdruk: {2}
+1336 Optie B — alleen minderdruk: {0}. Onderdeelspecifieke tolerantie — kolommen PartTolPlusPct / PartTolMinusPct, of de modus “minimaal aantal indelingen”.
+1337 Optie B — alleen minderdruk: {0}
+1338 onmogelijk, zelfs met concessies tot {0} % van de oplage (bewezen)
+1339 onmogelijk, zelfs met concessies tot {0} % van de oplage (niet vastgesteld binnen de tijdslimiet)
+1340 “{0}” = Toegestaan: +{1} paren in de groep, +{2} paren met andere groepen (zie “Berekeningsvarianten” en “Groepsblokkering”)
+1341 Minder dan {0} is onmogelijk: zoveel onderdelen van de groep zijn onderling onverenigbaar (inkten, lakken, folie, reliëf).
+1342 achterzijde: {0}
+1343 {0} inkten samen > {1}
+1345 Verwijderd door de schakelaar: {0}
+1346 gr. {0}: {1}
+1347 met hetzelfde aantal indelingen, zonder overtredingen en met hooguit +{0} % vellen — niet gevonden binnen de tijdslimiet van de adviseur; groepen met toleratieoverschrijdingen of een gedeeltelijk vel worden niet meegenomen
+1348 ja: −{0} indeling
+1349 {0} indelingen, netto vellen {1}
+1350 Binnen tolerantie, maar boven {0} onderdelen: gedrukt {1}, toegestaan {2}
+1351 Binnen tolerantie, maar boven {0} onderdelen
+1352 De oplage ligt binnen de tolerantie, maar meer onderdelen dan toegestaan wijken af van de bestelde oplage ({0}) — verhoog N of sta mixen toe
+1353 Folie is ingevoerd in het oude formaat “Foil” (kleur en element in één naam; rijen: {0})
+1354 Geen normen voor machine-instelling voor {0} inkten — de groep met {1} inkten is gebruikt
+1355 {0}: gedrukt {1}, toegestaan {2}
+1356 Onderdelen: {0}, oplage: {1} st., compatibele groepen: {2}, indelingen minimaal: {3}
+1357 Fouten: {0}, waarschuwingen: {1}. De werkmap kan worden berekend.
+1358 Fouten: {0}, waarschuwingen: {1}. Corrigeer de fouten in de invoerwerkmap voordat u berekent.
+1359 “Warmtefolie-stempelelementen” = “{0}”: bevat een notitie / datum “{1}”
+1360 “Posities van foliecliché’s” = {0} → 0 na naar beneden afronden — geen limiet
+1361 “Posities van foliecliché’s” = {0}, maar er is geen folie opgegeven — het getal wordt genegeerd en beperkt de plaatsing niet
+1362 “Foliekleur” = “{0}”: kleur niet herkend
+1363 “Foliekleur” = “{0}”: lijkt op “{1}”, maar bevat extra woorden “{2}” — geaccepteerd als afzonderlijk materiaal (foliereel) “{3}”
+1364 “Foliekleur” = “{0}”: lijkt op “{1}”, maar bevat extra woorden “{2}”
+1365 Meer dan één “+” in inkten / lakken (rijen: {0})
+1366 Warmtefolie-stempelelementen: identieke namen met verschillende spelling samengevoegd: {0}
+1367 Foliekleur (zoals in het bestand): identieke namen met verschillende spelling samengevoegd: {0}
+1368 Reliëf: identieke namen met verschillende spelling samengevoegd: {0}
+1369 Identieke inkten met verschillende spelling samengevoegd: {0}
+1370 {0}: identieke namen met verschillende spelling samengevoegd: {1}
+1371 Houd alleen de kleur in de kolom; het patroon / cliché komt in “Warmtefolie-stempelelementen”. Anders is het een afzonderlijk materiaal “{0}”
+1372 {0}: “{1}” lijkt niet op een laknaam
+1373 Inkten gescheiden door komma’s — gelezen als afzonderlijke inkten (rijen: {0})
+1374 Folie “{0}”: materiaal niet herkend — geaccepteerd als afzonderlijk materiaal “{1}”
+1375 Folie “{0}”: de naam bevat een notitie / datum “{1}”
+1376 Invoerwerkmap niet gevonden: {0}
+1377 indelingen {0}, netto vellen {1}, meerdruk {2} st.
+1378 slechter dan nr. {0}
+1379 tolerantie: {0}
+1380 exacte oplage: {0}
+1381 nieuwe paren op een vel: {0}
+1382 gesplitste paren: {0}
+1383 −{0} indelingen voor +{1} netto vellen ({2} vellen per indeling)
+1384 +{0} indelingen voor −{1} netto vellen
+1385 zelfde aantal indelingen, −{0} netto vellen
+1386 zelfde aantal indelingen, +{0} netto vellen — slechter
+1387 ★ voordeligste vermindering van indelingen: {0}
+1388 Reliëf op het vel: {0}
+1389 Folie-elementen op één baan: {0}
+1390 Negatief reliëf op het vel: {0}
+1391 Meerdruktolerantie {0} %
+1392 Minderdruktolerantie {0} %
+1393 Minimaal aantal vellen per indeling {0}
+1394 Tolerantie voor {0} onderdelen
+1395 Een onderdeel op hooguit {0} indelingen
+1396 Mix van CMYK en Pantone toegestaan + meerdruktolerantie {0} %
+1397 Mix van CMYK en Pantone toegestaan + tolerantie voor {0} onderdelen
+1398 Paar: {0} + {1}
+1399 Zoeken: minimale meerdruktolerantie {0}
+1400 Zoeken: minimale minderdruktolerantie {0}
+1401 {0} = {1} (nu {2})
+1402 gecontroleerde waarden: {0}
+1403 status: niet vastgesteld — niet gevonden binnen {0} in de korte tijdslimiet
+1404 Advies voor groep {0}, optie {1}: {2}
+1405 nr. {0} boven {1} %
+1406 nr. {0} onder {1} %
+1407 Geen programma-instellingen: {0}
+1408 gedeeltelijk: {0}
+1409 minimum {0}
+1410 invoer {0}, overzicht {1}
+1411 Elk onderdeel binnen tolerantie (+{0} % / −{1} %, onderdeelspecifieke toleranties)
+1412 Elk onderdeel binnen tolerantie (+{0} % / −{1} %)
+1413 Inkten op elke zijde ≤ {0} en “Aantal inkten” = de grootste zijde
+1414 Schema: één foliemateriaal per baan{0}; limiet voor foliebanen
+1415 status {0}
+1416 groepen {0} / {1}
+1417 {0} duplicaten
+1418 Onderdelen met oplage ≠ bestelde ≤ N ({0}); “Binnen tolerantie” in “Overzicht van onderdelen” = onafhankelijke telling
+1419 met tolerantie: {0}, toegestaan: {1}, “Binnen tolerantie”: {2}
+1420 pagina’s {0}, indelingen {1}
+1421 adviezen gecontroleerd: {0}
+1422 raster {0} kol., legenda vanaf {1}
+1423 “Regels”: velgeometrie = runparameters ({0} × {1} = {2})
+1424 Elk onderdeel op hooguit “Maximum aantal indelingen per onderdeel” ({0}) indelingen; kolommen in “Overzicht van onderdelen” = onafhankelijke telling
+1425 maximum: {0}
+1426 korte elementen: {0}
+1427 Groep {0} ({1} onderdelen)
+1428 Groep {0} ({1} onderdelen) — “exacte oplage” (gedeelde N)
+1429 indelingen: {0}
+1430 geaccepteerde stappen: {0}
+1431 groep {0}: onhaalbaarheidskern, berekeningen {1}, in de kern {2}
+1432 groep {0}: {1}
+1433 processen: {0}
+1434 opnieuw berekende scenario’s: {0}
+1435 identiek qua parameters (resultaat overgenomen van de eerste): {0}
+1436 totale tijd van workerprocessen {0} s

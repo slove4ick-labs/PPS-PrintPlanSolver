@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Klisjéposisjoner for preging
+1440 Posisjoner for en preget del på arket
+1441 Kjøp av pregeklisjeer
+1442 Tillat kjøp av ekstra pregeklisjeer
+1443 Pregeklisjeer (inndata)
+1444 Pregeklisjeer som skal kjøpes
+1445 Pregeklisjeer som skal kjøpes, totalt
+1446 Nei (standard): kolonnen «Klisjéposisjoner for preging» begrenser en dels posisjoner på arket til antallet pregeklisjeer.\nJa fjerner grensen og tillater kjøp; antallet som skal kjøpes, vises i kolonnen «Pregeklisjeer som skal kjøpes» på arket «Oversikt over deler».\nKolonnen gjelder bare deler med preging (Embossing).
+1447 Klisjéposisjoner for preging er høyeste antall posisjoner for delen på én arktype (så mange pregeklisjeer finnes). Samme format som for folieklisjeer: «10+10» = 20; desimaler rundes ned; tomt eller null betyr ubegrenset. Gjelder bare deler med en Embossing-verdi. For en del med folie og preging gjelder den minste av de to grensene.
+1448 Når kjøp av ekstra pregeklisjeer er slått av (standard), begrenser inndata Klisjéposisjoner for preging hvor mange posisjoner en del kan ha på én arktype. Når det er slått på, oppheves grensen; oversikten over deler viser innlagte pregeklisjeer og pregeklisjeer som skal kjøpes (= maks. posisjoner på ett oppsett − innlagte pregeklisjeer). Kjøp av pregeklisjeer opphever ikke grensen for folieklisjeer, og omvendt.
+1449 Høyeste antall posisjoner for delen på ett ark (så mange pregeklisjeer finnes). Heltall, desimal rundet ned eller en sum som "10+10". Tomt eller null betyr ubegrenset; gjelder bare deler med preging.
+1450 Ugyldig tekst eller en negativ verdi er en FEIL. En verdi for en del uten preging ignoreres med en informasjonsmelding.
+1451 Preging med klisjégrense
+1452 Grense for pregeklisjeer uten preging
+1453 Kolonnen «Klisjéposisjoner for preging»: hvor mange posisjoner av delen som kan stå på ett ark (så mange pregeklisjeer finnes).
+1454 Tallet i kolonnen «Klisjéposisjoner for preging» gjelder bare deler med preging; her er Embossing tom, så tallet ignoreres (informasjonsmelding).
+1455 Maks. posisjoner (pregeklisjeer)
+1456 Klisjéposisjoner for preging: hvor mange posisjoner av en preget del som er mulig på én arktype.
+1457 Maks. posisjoner på arket (preging)
+1458 Hvor mange pregeklisjeer som skal kjøpes: se kolonnen «Pregeklisjeer som skal kjøpes» på arket «Oversikt over deler»
+1459 «Klisjéposisjoner for preging»: delens posisjoner på et oppsett overstiger den ikke
+1460 «Pregeklisjeer som skal kjøpes» = maks. posisjoner på ett oppsett − innlagte pregeklisjeer; uten kjøp — 0
+1461 kjøp av pregeklisjeer: ja
+1462 kjøp av pregeklisjeer: nei
+1463 ingen kolonner «Pregeklisjeer som skal kjøpes»
+1464 «Klisjéposisjoner for preging» = {0} → 0 etter nedrunding — ingen grense
+1465 «Klisjéposisjoner for preging» = {0}, men ingen preging er oppgitt — tallet ignoreres og begrenser ikke plasseringen
+1466 Ingen handling nødvendig; hvis delen har preging, fyll ut «{0}»
+1467 «Tillat kjøp av ekstra pregeklisjeer» = {0}: grensen «Klisjéposisjoner for preging» gjelder ikke
+1468 Delen kan oppta høyst {0} posisjoner på arket («Klisjéposisjoner for preging»), og det finnes ingen kompatible deler for de resterende {1} posisjonene: slå på «Tillat kjøp av ekstra pregeklisjeer», endre «Preging på ett ark» eller øk verdien i kolonnen

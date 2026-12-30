@@ -1,0 +1,25 @@
+# Python / venv
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+venv_path.txt
+# PyInstaller
+build/
+dist/
+*.spec
+# Runtime data (only .keep tracked)
+output/*
+!output/.keep
+logs/*
+!logs/.keep
+user_settings.json
+cache/
+# Release artifacts
+*.zip
+*.sha256
+release-assets/
+# OS / editors
+Thumbs.db
+.DS_Store
+~$*.xlsx

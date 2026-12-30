@@ -1,0 +1,286 @@
+521 Non inviare in stampa — vedi il foglio «Autocontrollo»
+523 Scaricare e installare ora l’aggiornamento? L’applicazione verrà riavviata; impostazioni, modelli, dati di ingresso/uscita e registri verranno conservati.
+524 Attendi la fine del calcolo prima di installare l’aggiornamento.
+525 L’installazione è disponibile solo nella build portatile EXE per Windows.
+526 Impossibile determinare l’EXE dell’applicazione da riavviare.
+527 Occorre estrarre di nuovo l’intero pacchetto dell’applicazione.
+528 Ripristina al 100% (Ctrl + 0). Usa Ctrl + rotellina del mouse per lo zoom.\nScala e tema vengono salvati quando «Ricorda le mie impostazioni» è attivo.
+529 Interrompe il calcolo in qualsiasi fase. I file scritti parzialmente in questa esecuzione vengono eliminati.
+530 Il numero di impaginazioni, le violazioni e le migliori alternative compariranno qui dopo il calcolo.
+531 Controllo rapido senza eseguire il calcolo: nomi duplicati, quantità vuote, vernici o lamine sospette e troppi colori.
+532 Seleziona una riga del foglio «Varianti di calcolo» per copiarne le impostazioni nella scheda Parametri.
+533 Seleziona due file PrintPlan_*.xlsx per confrontare i tipi di impaginazione, le quantità e la disposizione dei pezzi.
+534 Elementi di lamina diversi; nessun pezzo senza lamina
+535 Numero massimo di inchiostri per foglio (esclusa la vernice acquosa; max 7)
+536 Mescola pezzi fronte-retro con pezzi solo fronte
+537 Mescola pezzi con e senza vernice acquosa nella seconda passata
+538 Vernice acquosa nella seconda passata. Vietato (predefinito): ogni pezzo su un foglio deve usare la stessa vernice di seconda passata oppure nessuna. Consentito: solo alcuni pezzi possono richiedere la seconda passata, ma due vernici diverse di seconda passata restano incompatibili.
+539 In Colors, in entrambe le colonne della vernice acquosa e in Lacquer_UF, il testo dopo «+» descrive il retro. Consentito per impostazione predefinita: i pezzi stampati sul retro possono condividere il foglio con pezzi solo fronte.
+540 Mescola pezzi con stampa a caldo e senza su un foglio
+541 Materiali di lamina diversi (argento + oro) su un foglio
+542 Elementi di lamina (cliché) su una pista (colonna)
+543 Numero massimo di tipi di impaginazione per pezzo (0 = illimitato)
+544 Worker di CP-SAT (fissi in modalità deterministica)
+545 Calcolo principale: limite di tempo per gruppo di pezzi, s
+546 Consulente «Elimina un tipo di impaginazione»: limite di tempo per opzione, s
+547 Varianti: affina il numero di fogli dopo la minimizzazione dei tipi di impaginazione, s
+548 «Costo del tipo di impaginazione»: limite di tempo per numero di impaginazioni, s
+549 Affina 2–3 tipi di impaginazione: limite di tempo per gruppo, s (0 = disattivato)
+550 PC di fascia bassa (fino a 4 core, 8 GB di RAM): limiti più brevi e 4 worker. Le varianti vengono comunque eseguite in parallelo. L’insieme delle impaginazioni e l’affinamento sono attivi, quindi il numero di tipi di impaginazione di solito coincide con quello della modalità Media; il numero di fogli può essere leggermente maggiore.
+551 PC da ufficio tipico (4–8 core): impostazioni equilibrate. Predefinito.
+552 PC ad alte prestazioni (8+ core, 16+ GB): limiti più lunghi, 16 worker, più affinamento, 3 alternative e più coppie di interruttori per risultati migliori e più opzioni; i calcoli richiedono tempi molto più lunghi.
+553 Imposta manualmente tutti i limiti e i conteggi (i campi sottostanti diventano modificabili).
+554 I preset Leggero / Medio / Pesante impostano i limiti di tempo, i worker di CP-SAT, le alternative e le coppie di interruttori (i campi sottostanti sono di sola lettura). In modalità Manuale modifica i campi sottostanti.\nLa modalità non dipende dal numero di core della CPU, quindi la stessa modalità dà lo stesso risultato su qualsiasi PC; i PC più lenti impiegano più tempo. La raccomandazione basata sui core è mostrata a destra.
+555 Limiti di tempo dei risolutori esatti. Un limite più alto può migliorare il risultato (meno fogli da emettere),\nma richiede più tempo. Il numero di tipi di impaginazione di solito viene dimostrato in pochi secondi.
+556 Pezzi a magazzino (seleziona i pezzi della cartella di lavoro di ingresso):
+557 Seleziona i pezzi a magazzino che possono essere stampati oltre la quantità ordinata senza limite di tolleranza in più (l’eccedenza va a magazzino). Vale quando «Pezzi a magazzino» è impostato su Sì.
+558 Cerca il minimo N e la minima tolleranza in più/in meno che eliminano le violazioni o un tipo di impaginazione.
+559 Nella cartella di lavoro di ingresso, «+» in Colors / vernice acquosa 1ª passata / vernice acquosa 2ª passata / Lacquer_UF separa il fronte (prima di «+») dal retro (dopo «+»).\nI limiti di inchiostri, CMYK/Pantone, ogni passata di vernice acquosa e la vernice UV vengono controllati separatamente per ciascun lato.
+560 Sì (predefinito): lo stesso ingresso e le stesse impostazioni producono lo stesso risultato su qualsiasi PC, con un numero fisso di worker di CP-SAT e limiti di tempo deterministici. No: più veloce sui PC multi-core, ma i risultati possono variare leggermente da un’esecuzione all’altra.
+561 Predefinito: No (v3.6.3). I risultati dipendono solo dalla cartella di lavoro di ingresso e dalle impostazioni. Sì: le migliori impaginazioni vengono salvate nella cartella cache accanto all’applicazione e usate come punto di partenza per il calcolo successivo dello stesso ordine (anche dopo la modifica delle impostazioni, se l’impaginazione resta valida).
+562 Sì: tutte le impaginazioni trovate dall’euristica, dal modello esatto, dalla cache, dalle esecuzioni per singolo pezzo e per coppie vengono raccolte in un insieme; un modello separato sceglie la migliore combinazione di tipi di impaginazione e quantità.
+563 Sì: aggiunge un foglio «Ostacoli» che mostra quale pezzo o regola impedisce di eliminare un tipo di impaginazione.
+564 Da 1 a 7. Un foglio non può contenere più di 7 inchiostri (la vernice acquosa ha una sezione separata).
+565 Inserisci sempre percentuali: 15 o 15% significa 15%; 0,5 significa 0,5%. Fino a 999.999.999% (di fatto illimitato).
+566 Inserisci sempre una percentuale. 0 vieta le quantità in meno; 100 o più consente di stampare fino a 1 copia (un pezzo non può avere quantità zero).
+567 La tolleranza si applica al massimo a N pezzi (li sceglie il programma); tutti gli altri pezzi vengono stampati nella quantità esatta ordinata.\nPer i suggerimenti vedi i fogli «Riserva di tipi», «Blocco dei gruppi» e «Costo dei tipi».
+568 Dispone i pezzi sui fogli. La cartella di lavoro di ingresso non viene modificata; i risultati vengono salvati in un file separato.
+570 Sì: i pezzi a magazzino selezionati possono essere stampati oltre la quantità ordinata senza limite di tolleranza in più; l’eccedenza va a magazzino e non conta per N.\nNo (predefinito): per tutti gli altri pezzi vale la tolleranza normale.
+571 No (predefinito): la colonna «Posizioni dei cliché per stampa a caldo» limita al numero di cliché il numero di posizioni che un pezzo può occupare su un foglio.\nSì disattiva questo limite e consente di acquistare cliché aggiuntivi; il numero da acquistare compare nella colonna «Cliché per lamina da acquistare» del foglio «Riepilogo dei pezzi».\nQuesta colonna vale solo per i pezzi con lamina (colonna «Colore della lamina» o colonna Foil precedente).
+572 Un’alternativa può usare fino a questa percentuale di fogli in più (avviamento incluso) rispetto al risultato principale.
+573 Nella cartella di lavoro di ingresso, «+» in Colors, nelle colonne della vernice acquosa di prima e seconda passata e in Lacquer_UF separa il fronte (prima di «+») dal retro (dopo «+»).\nOgni passata di vernice acquosa, il limite di inchiostri, CMYK/Pantone e la vernice UV vengono controllati separatamente per ciascun lato.
+574 Attivo: le tue impostazioni, i limiti di tempo, la scala e il tema vengono salvati in user_settings.json e hanno la precedenza sui valori predefiniti (settings.json) al prossimo avvio.\nDisattivo: l’app si avvia ogni volta con le impostazioni predefinite.
+575 Ripristina tutti i campi ai valori predefiniti (settings.json). È richiesta una conferma.
+576 Elimina le impaginazioni salvate dalla cartella cache. Il calcolo successivo ricomincia da zero.
+577 Crea nella cartella selezionata un modello di cartella di lavoro di ingresso con esempi di valori validi per ogni colonna, più una guida alle condizioni (.md). Questi file possono essere dati a un’IA per convertire i fogli di calcolo dei responsabili nel formato del calcolatore.
+578 Apre la cartella dell’app e seleziona il file delle impostazioni (user_settings.json o settings.json) così da poterlo condividere con un altro utente per confrontare i risultati.
+579 La colonna «Colore della lamina» (o la colonna Foil precedente). Livello FOGLIO: Consentito permette a pezzi con e senza lamina di condividere un foglio; Vietato richiede che il foglio contenga solo pezzi con lamina oppure solo pezzi senza lamina.\nSe i pezzi senza lamina possano condividere una pista è controllato da «Elementi di lamina su una pista».
+580 Il materiale della lamina proviene dalla colonna «Colore della lamina» e viene normalizzato con il dizionario dei materiali (ad esempio Argento). Una pista usa sempre un solo materiale.
+581 Una pista è una colonna lungo il lato più lungo del foglio. Colori di lamina diversi non possono mai condividere una pista.\n«Un elemento di lamina per pista» consente solo lo stesso elemento.\n«Un elemento di lamina e pezzi senza lamina» consente un elemento e pezzi senza lamina.\n«Elementi di lamina diversi; nessun pezzo senza lamina» consente elementi diversi ma nessun pezzo senza lamina.\n«Elementi di lamina diversi e pezzi senza lamina» (predefinito) consente tutti insieme.\nSe i cliché non bastano a riempire una pista (primo e terzo modo), acquista altri cliché o consenti un foglio parziale.
+582 Consente a pezzi che usano solo inchiostri CMYK di condividere un foglio con pezzi Pantone.
+583 La colonna Lacquer_UF. Due vernici UV diverse non possono mai essere usate sullo stesso foglio.
+584 La colonna Embossing. Omogeneo: tutti i pezzi usano lo stesso cliché oppure nessuno. Un elemento senza rilievo: un cliché può essere combinato con pezzi senza rilievo. Qualsiasi combinazione (predefinito): cliché diversi e pezzi senza rilievo possono condividere un foglio.
+585 La colonna Debossing. Omogeneo (predefinito): tutti i pezzi usano lo stesso valore di contro-rilievo oppure nessuno. La modalità mista consente un valore di contro-rilievo insieme a pezzi senza contro-rilievo.
+586 Norme di avviamento dalla cartella delle norme: una percentuale della quantità dell’impaginazione, in base all’incremento di quantità e al numero di colori.
+587 La tolleranza in più/in meno si applica al massimo a questo numero di pezzi dell’ordine. Tutti gli altri pezzi vengono stampati esattamente nella quantità ordinata. L’app sceglie quali pezzi ricevono la tolleranza.
+588 Il numero massimo di tipi di impaginazione diversi (T1, T2, …) in cui può comparire lo stesso pezzo. 1 significa che ogni pezzo compare in un solo tipo di impaginazione; 0 significa illimitato; il valore predefinito è 2. Questo vincolo vale per l’euristica, il modello esatto, le varianti e l’autocontrollo (V49).
+589 Solo per un foglio RESIDUO: da usare quando un pezzo non riesce a riempire da solo un foglio (ad esempio perché ha solo due cliché per lamina) e un foglio pieno richiederebbe un tipo di impaginazione in più o violerebbe la tolleranza.\nSì consente un tipo di impaginazione parziale per ogni gruppo di pezzi compatibili; le posizioni vuote vengono minimizzate (nello schema compaiono come «○ posizione vuota»).\nNo (predefinito): i pezzi compatibili riempiono le posizioni rimanenti secondo le regole di tolleranza (N pezzi con tolleranza e «Pezzi a magazzino»).
+590 Il «Foglio residuo parziale» si applica solo a un pezzo rimasto che non riesce a riempire da solo un foglio (vedi la descrizione del campo).
+591 «Numero massimo di tipi di impaginazione per pezzo» limita in quanti tipi di impaginazione diversi può comparire lo stesso pezzo (0 significa illimitato).
+592 Interrompere il calcolo? Il risultato di questa esecuzione non verrà salvato.
+593 Questo risultato non ha varianti (il calcolo è stato eseguito senza varianti).
+594 Scegli dove salvare il modello di ingresso e la guida alle condizioni
+595 «Pezzi a magazzino» è Sì, ma non è selezionato alcun pezzo (vedi la scheda «Quantità, tolleranza, avviamento»).
+596 Le mie impostazioni sono state salvate (user_settings.json).
+597 «Ricorda le mie impostazioni» è disattivato; al prossimo avvio verranno usati i valori predefiniti.
+598 Ripristinare ai valori predefiniti tutti i parametri, i limiti di tempo e la struttura dei dati?
+599 Seleziona una cartella di lavoro Excel esistente (non un file temporaneo ~$…).
+600 Le impostazioni sono state applicate nella scheda Parametri.\nEsegui «Crea piano di stampa» per generare un risultato completo con queste impostazioni.
+601 Regole per la cartella di lavoro selezionata e le impostazioni attuali
+602 Il calcolo è ancora in corso. Annullarlo e chiudere l’applicazione?
+603 Le impostazioni attuali differiscono da quelle predefinite (settings.json).\n\nSalvarle in user_settings.json e mostrare quel file? «Ricorda le mie impostazioni» verrà attivato.\nNo — mostra il settings.json predefinito (NON corrisponde alle impostazioni attuali).
+604 \nDai entrambi i file all’IA: il modello mostra il formato, la guida spiega le regole.
+605 settings.json non è stato trovato; sono state applicate le impostazioni predefinite. Salvale con il pulsante «Salva settings.json».
+606 settings.json: intestazione di colonna vuota per 
+607 settings.json: due colonne hanno la stessa intestazione
+608 settings.json: il nome del foglio dei pezzi (sheets → parts) non può essere vuoto
+609 unità di tempo deterministiche (≈ secondi su un PC a 8 core; di più su un PC più lento)
+610 Migliori alternative senza violazioni (vedi il foglio «Varianti di calcolo»):
+611 Per applicare le impostazioni di un’alternativa usa «Applica alternativa…».
+612 Non sono state trovate alternative senza violazioni migliori del risultato principale.
+613  chiamate del risolutore sono state interrotte dal limite di tempo reale e non da quello deterministico; questa parte del risultato può differire su un altro PC (vedi il foglio «Tempi delle fasi»). Per CP-SAT imposta settings.json → solver → det_wall_cap_sec = 0; per il ripiego PuLP/HiGHS/CBC (senza CP-SAT) aumenta il limite di tempo del consulente.
+614 Un foglio contiene {L} piste × {S} posizioni per pista = {POS}. Una pista è una linea nella direzione di alimentazione: {SPOS}. Senza lamina la griglia è {PLAIN}; con la lamina è {FOILG} (una pista scorre lungo una colonna sul lato più largo del foglio). Il foglio viene alimentato con il lato largo in avanti e non viene ruotato. Ogni posizione mantiene lo stesso pezzo per tutta la tiratura. Lo schema e il PDF identificano ogni posizione e mostrano lamina, rilievo, vernice acquosa/UV, inchiostri CMYK/Pantone e lavorazioni sul retro. I bordi delle celle indicano su quale lato c’è la vernice UV; i riempimenti della lamina mostrano il materiale reale (bianco significa senza lamina; viola significa sconosciuto).
+615 In Colors, in entrambe le colonne della vernice acquosa e in Lacquer_UF, il testo prima di «+» descrive il fronte e il testo dopo descrive il retro. Le due colonne della vernice acquosa indicano in modo indipendente la prima e la seconda passata. La lamina non è divisa per lato. I limiti di inchiostri, la compatibilità CMYK/Pantone e le regole delle vernici vengono controllati separatamente per ciascun lato; le regole del retro valgono solo per i pezzi con stampa sul retro. L’avviamento usa il numero di inchiostri del lato maggiore. Risultati e schemi mostrano entrambe le passate acquose, la vernice UV e gli inchiostri per lato. L’interruttore che controlla se i pezzi stampati sul retro possono essere mescolati con pezzi solo fronte è attivo per impostazione predefinita.
+616 I colori della colonna di ingresso vengono combinati sul foglio e controllati separatamente per fronte e retro. Il punto e virgola è il separatore standard; la virgola è accettata con un avviso. CMYK significa Cyan, Magenta, Yellow e Black. Ogni lato può usare al massimo il limite di inchiostri configurato e mai più di sette inchiostri. Un pezzo che da solo supera il limite non può essere collocato. I nomi degli inchiostri vengono normalizzati rispetto a maiuscole, spazi e lettere cirilliche/latine simili. Una barra, una «e commerciale», «e» o il suo equivalente ucraino tra i nomi non è considerato un separatore e genera un avviso.
+617 Se consentito, un pezzo che usa solo inchiostri CMYK può condividere un foglio con un pezzo che usa inchiostri Pantone. Se vietato, devono essere stampati su fogli separati. Il limite del numero di inchiostri si applica sempre.
+618 La vernice acquosa si inserisce in colonne separate per la prima e la seconda passata; «+» separa fronte e retro in modo indipendente in ogni colonna. Su ciascun lato i pezzi devono usare la stessa vernice di prima passata (o tutti ometterla). Vernici con nomi diversi nella colonna della seconda passata non possono mai condividere un foglio. Per impostazione predefinita i pezzi che richiedono una seconda passata non possono essere mescolati con quelli che non la richiedono; attivando l’interruttore si consente questa miscela di presenza/assenza purché la vernice di seconda passata indicata sia per il resto la stessa. I nomi vengono normalizzati rispetto a maiuscole, spazi superflui e lettere cirilliche/latine simili.
+619 Se consentito, i pezzi con vernice UV possono condividere un foglio con pezzi senza vernice UV. Se vietato, un foglio deve contenere un solo tipo di vernice UV condiviso oppure solo pezzi senza vernice. Due tipi di vernice UV diversi non possono mai condividere un foglio.
+620 Un pezzo è stampato a caldo quando la sua colonna Colore della lamina (o la colonna Foil precedente) è compilata. Se consentito, pezzi con e senza stampa a caldo possono condividere un foglio. Se vietato, un foglio deve contenere solo pezzi con stampa a caldo oppure solo pezzi senza lamina.
+621 Il materiale della lamina viene letto da Colore della lamina e normalizzato con il dizionario dei materiali; ad esempio «Argento» e «lamina argento» corrispondono ad argento. Un valore è riconosciuto solo se l’intera cella indica un solo materiale del dizionario; parole in più creano un materiale separato non riconosciuto e un avviso. I valori Foil precedenti vengono normalizzati per nome del colore, mentre i nomi sconosciuti restano distinti. Le parole di posizione non influiscono sull’identità del materiale. All’interno di una singola pista è ammesso un solo materiale di lamina. Piste diverse possono usare materiali diversi solo se questo interruttore è attivo; altrimenti l’intero foglio è limitato a un solo materiale. Le piste di lamina parzialmente vuote sono supportate solo dai modi degli elementi di lamina applicabili.
+622 Una pista è una colonna lungo il lato più largo del foglio. Un elemento di lamina è il materiale normalizzato più il valore degli Elementi di stampa a caldo; un motivo vuoto significa che l’elemento è solo il materiale. Nel formato Foil precedente, descrittori di posizione diversi possono definire elementi diversi. Una pista non può mai mescolare materiali di lamina. I quattro modi controllano se una pista può contenere uno o più elementi di lamina e se pezzi senza lamina possono condividerla. Nei modi che richiedono una pista di lamina piena, se i cliché non bastano occorre acquistarne altri o attivare un foglio residuo parziale; altrimenti il pezzo non può essere collocato. I valori degli interruttori precedenti vengono mappati sui modi attuali corrispondenti.
+623 Una cella Embossing compilata identifica un cliché di rilievo. «Solo foglio omogeneo» richiede che tutti i pezzi di un foglio abbiano lo stesso elemento di rilievo oppure nessuno. «Un elemento senza rilievo» consente un elemento insieme a pezzi senza rilievo. «Qualsiasi combinazione» consente elementi diversi e pezzi senza rilievo. Le vecchie impostazioni EmbossNoneMix vengono convertite nel modo attuale equivalente con una notifica.
+624 La colonna Debossing identifica la lavorazione di contro-rilievo. Nel modo omogeneo predefinito un foglio contiene un solo valore di contro-rilievo condiviso oppure solo pezzi senza contro-rilievo. La modalità mista consente un valore di contro-rilievo insieme a pezzi che ne sono privi. Valori di contro-rilievo diversi non possono mai condividere un foglio.
+625 Posizioni dei cliché per lamina è il numero massimo di posizioni di questo pezzo su un tipo di foglio. Valori come «10+10» vengono sommati; i valori frazionari vengono arrotondati per difetto. Vuoto o zero dopo l’arrotondamento significa illimitato, con una notifica per una frazione positiva che si arrotonda a zero. Il limite viene ignorato per i pezzi senza lamina.
+626 Quando l’acquisto di cliché per lamina aggiuntivi è disattivato (predefinito), il valore Posizioni dei cliché per lamina limita quante posizioni di un pezzo possono comparire su un tipo di foglio. Quando è attivo, questo limite viene rimosso; il riepilogo dei pezzi riporta le posizioni massime e i cliché aggiuntivi da acquistare. Il limite di ingresso si applica solo ai pezzi con un valore di Colore della lamina (o Foil precedente).
+627 Per impostazione predefinita ogni posizione del foglio deve contenere un pezzo. Se un limite di cliché per lamina lascia posizioni non riempite, i pezzi compatibili possono riempirle secondo le regole di tolleranza e di magazzino. Quando i fogli residui parziali sono consentiti, il modello esatto CP-SAT può lasciare posizioni vuote al massimo su un tipo di foglio per gruppo di compatibilità, e solo se necessario per ridurre il numero di tipi o evitare violazioni della tolleranza; le posizioni vuote vengono minimizzate. L’euristica usa fogli parziali solo quando altrimenti un pezzo non potrebbe essere collocato. Le posizioni vuote sono segnalate negli schemi e contate nel rapporto sui tipi di foglio. I risolutori di riserva PuLP/HiGHS/CBC non costruiscono fogli parziali.
+628 Quando la modalità magazzino è attiva, i pezzi selezionati possono essere stampati oltre la quantità ordinata senza limite superiore di tolleranza; l’eccedenza è magazzino e non consuma la quota condivisa per i pezzi stampati entro la tolleranza. La produzione in meno continua invece a contare in tale quota. I pezzi a magazzino possono aiutare a riempire un foglio quando un altro pezzo non riesce a riempirlo da solo. I nomi selezionati assenti dall’ingresso vengono ignorati con una notifica.
+629 Il numero di piste di lamina non può superare le {L} piste dell’impaginazione né il limite di {MF} stazioni di lamina della macchina. Il limite effettivo per questa esecuzione è {FF}. Gli utenti non possono modificare questa costante della macchina. Schemi, legende e PDF supportano qualsiasi numero di piste configurato.
+630 Le tolleranze in più e in meno sono sempre percentuali. Un pezzo può uscire dalla tolleranza solo se è tra i massimo N pezzi autorizzati a usarla; tutti gli altri pezzi devono corrispondere esattamente alla quantità ordinata. Il risolutore sceglie quali pezzi usano la quota. La tolleranza viene verificata sui fogli netti, nessun pezzo può avere una produzione pari a zero e le violazioni vengono riportate con la causa. Il riepilogo dei pezzi indica le quantità esatte come OK e i pezzi che usano la tolleranza separatamente.
+631 Il programma sceglie automaticamente la quantità di stampa per ogni tipo di foglio. La quantità di un tipo non può essere inferiore al numero minimo di fogli netti configurato.
+632 Un pezzo può comparire in non più di N tipi di foglio diversi. N = 1 mantiene l’intera tiratura su una sola impaginazione; N = 0 significa illimitato e il valore predefinito è 2. Questo limite vale per tutta la pianificazione, la risoluzione esatta, l’analisi dei costi, i consigli e le varianti di calcolo. Il riepilogo dei pezzi mostra il numero effettivo e i nomi dei tipi; l’autocontrollo indipendente verifica il limite. Un limite più basso può aumentare il numero di tipi, l’eccedenza o le violazioni della tolleranza.
+633 L’avviamento è calcolato come percentuale dei fogli netti di un tipo di foglio usando templates/makeready_norms.xlsx. L’intervallo applicabile è scelto in base alla quantità di fogli; il gruppo di macchina è il più piccolo numero di inchiostri supportato che sia almeno pari a quello del foglio, e si usa la norma attiva più alta di quel gruppo. La mancanza di norme per la macchina genera un avviso. Il modello esatto CP-SAT minimizza i fogli netti insieme all’avviamento, ma l’Excel, gli schemi e il PDF consegnati riportano solo i fogli netti.
+634 Lo stesso ordine di priorità è usato dal modello esatto, dall’insieme delle impaginazioni, dall’affinamento e dal piano finale: non violare mai le regole rigide di compatibilità o della macchina; prima minimizzare i pezzi fuori tolleranza e l’entità di ogni scostamento; poi minimizzare i pezzi che superano la quota condivisa N; poi minimizzare i tipi di foglio; con i fogli parziali attivi, minimizzare le posizioni vuote; poi minimizzare il numero di pezzi che usano la tolleranza, il totale dei fogli netti più l’avviamento e infine la dispersione delle quantità di stampa. N è condiviso sull’intero ordine, quindi il risolutore valuta le combinazioni tra i gruppi di compatibilità invece di consumare la quota nell’ordine di elaborazione. Prima viene eseguita l’euristica, poi i pezzi compatibili vengono risolti gruppo per gruppo. I risolutori vengono provati in quest’ordine: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, poi l’euristica. CP-SAT supporta quantità di fogli arbitrarie e può dimostrare un minimo globale; i risolutori di riserva usano quantità candidate. Se un limite di tempo impedisce di dimostrare il minimo, il risolutore esatto verifica anche se è possibile un tipo in meno. Il risultato è accettato solo se migliora l’euristica; quindi le impaginazioni e le quantità duplicate vengono affinate e l’output viene controllato in modo indipendente.
+635 I limiti di tempo dei risolutori sono configurati nell’app o in settings.json. Limiti separati si applicano alla risoluzione principale per gruppo di compatibilità, al consulente per suggerimento, alle varianti di calcolo per gruppo, all’affinamento del numero di fogli e all’analisi del costo dei tipi per numero candidato di tipi. Limiti più alti possono migliorare il risultato ma richiedono più tempo; una ricerca delle quantità di fogli limitata nel tempo può usare l’intero margine. Valori non validi o fuori intervallo interrompono l’elaborazione con un errore esplicativo.
+636 Il rapporto Riserva di tipi mostra per ogni gruppo di compatibilità i pezzi, le quantità, il numero di tipi dell’euristica e finale, il limite inferiore garantito, il minimo dimostrato, la riserva e i suggerimenti del consulente. I suggerimenti verificano le più piccole concessioni di tolleranza individuali o le modifiche degli interruttori che potrebbero eliminare un tipo, poi vengono controllati in Varianti di calcolo. CP-SAT usa un limite di tempo deterministico quando disponibile; i risultati distinguono trovato, impossibile dimostrato e non stabilito entro il limite. Se disponibili, vengono riportati l’obiettivo della fase B, il limite inferiore e la diagnostica dello scarto.
+637 Il rapporto Blocco dei gruppi spiega quale regola impedisce a ogni coppia di gruppi di compatibilità di condividere un foglio — ad esempio limiti di inchiostri, CMYK/Pantone, vernici, lamina o rilievo — e se un interruttore potrebbe eliminare il conflitto.
+638 L’analisi del costo dei tipi verifica i numeri totali di tipi dal limite inferiore garantito fino a due sopra il risultato. Per ogni candidato riporta i fogli netti del miglior piano, con l’avviamento incluso nell’obiettivo, e l’eccedenza. Il flag Pareto identifica le righe non dominate contemporaneamente per numero di tipi, fogli ed eccedenza. Lo stato distingue un minimo dimostrato dal miglior risultato trovato entro il limite di tempo.
+639 Le impaginazioni ammissibili trovate dall’euristica, dal risolutore esatto, dalla cache o dalla generazione vengono raccolte in un insieme. Un modello CP-SAT separato sceglie una combinazione di impaginazioni dell’insieme e di quantità di stampa con le stesse regole di tolleranza, N condiviso, tipi per pezzo e avviamento. Il risultato dell’insieme è accettato solo se migliora il piano attuale; la sua dimensione è mostrata nel rapporto Riserva di tipi.
+640 Il limite inferiore garantito per un gruppo di compatibilità è il massimo tra il suo più grande sottoinsieme di pezzi a due a due incompatibili, il numero minimo di tipi necessario per contenere tutti i pezzi e il numero minimo di tipi richiesto dai limiti delle piste di lamina. Il rapporto Riserva di tipi spiega quale vincolo determina il limite. Il modello esatto tenta poi di dimostrare che meno tipi sono impossibili.
+641 Con la modalità riproducibile attiva, lo stesso ingresso, le stesse impostazioni e le stesse versioni dei risolutori producono lo stesso risultato su computer diversi; un computer più lento può impiegare più tempo. Un limite di sicurezza facoltativo in tempo reale può interrompere un’esecuzione ed è registrato in Tempi delle fasi. La cache delle soluzioni può riutilizzare impaginazioni valide di esecuzioni precedenti, quindi disattivala su entrambi i computer quando confronti i risultati. I file di output vengono pubblicati solo dopo l’autocontrollo; l’annullamento di un’esecuzione elimina solo i file di quell’esecuzione.
+642 Dopo la risoluzione esatta e la scelta dall’insieme, l’affinamento locale fissa la maggior parte delle impaginazioni e risolve di nuovo i pezzi su gruppi selezionati di due o tre impaginazioni. Accetta una modifica solo se migliora l’intero obiettivo e si ripete fino al raggiungimento del limite di affinamento. L’affinamento può migliorare un piano ma non dimostra il numero minimo di tipi. I progressi e i miglioramenti sono mostrati nel rapporto Riserva di tipi.
+643 Le modalità Leggero, Medio e Pesante impostano i limiti di tempo dei risolutori, i worker di CP-SAT, l’impegno di affinamento, le alternative e le prove con coppie di interruttori; la modalità Manuale lascia queste impostazioni all’utente. La modalità scelta non dipende dal numero di core del computer. In modalità riproducibile la stessa modalità dà lo stesso risultato, anche se un computer più lento può impiegare più tempo. Una raccomandazione sulla modalità è disponibile nelle impostazioni Risolutore e tempo.
+644 L’app disattiva o segnala le impostazioni in conflitto con altre scelte. Ad esempio, vietare la mescolanza di lamina e pezzi semplici rende non disponibili i modi che richiedono pezzi semplici in una pista di lamina. Un limite zero di pezzi con tolleranza disattiva i campi di tolleranza; una tolleranza in più e in meno pari a zero disattiva il limite N; richiedere nessuna alternativa disattiva il loro margine di fogli. Le impostazioni precedenti in conflitto vengono corrette con una notifica.
+645 Per i gruppi idonei più grandi, il risolutore può trovare piani aggiuntivi con lo stesso numero di tipi, senza violazioni e con fogli totali (avviamento incluso) entro la percentuale configurata rispetto al piano principale. Ogni alternativa differisce per almeno una coppia di pezzi che condivide un foglio. Le alternative superano gli stessi controlli di ammissibilità indipendenti del piano principale.
+646 Per i gruppi sopra il loro limite inferiore, il consulente verifica ogni pezzo rimuovendone il limite superiore di tolleranza e rimuovendo il pezzo, con brevi risoluzioni esatte. Riporta se ciò dimostra possibile una riduzione di un tipo, la dimostra impossibile oppure non riesce a stabilire nessuna delle due cose entro il limite di tempo. CP-SAT può individuare un nucleo di pezzi responsabili dell’infattibilità ed evitare controlli ridondanti. Un rapporto separato elenca le modifiche alle regole che potrebbero eliminare un tipo; i risultati non dimostrati non vengono mai presentati come impossibili.
+647 Le colonne facoltative PartTolPlusPct e PartTolMinusPct impostano le tolleranze in più e in meno del singolo pezzo come percentuali (ad esempio 15 significa 15%). Le celle vuote usano la tolleranza globale. Anche a questi pezzi si applica il limite condiviso sul numero di pezzi che usano la tolleranza.
+648 Ogni esecuzione registra il tempo trascorso e il tempo CPU per lettura dell’ingresso, euristica, risoluzione esatta, consulente, analisi del costo dei tipi, alternative, analisi degli ostacoli, varianti, Excel, PDF e autocontrollo. Il rapporto include le chiamate al risolutore, i limiti di tempo raggiunti, gli ottimi dimostrati, il tempo deterministico e il suo costo approssimativo specifico della macchina. I tempi non influiscono sulla pianificazione. Gli scenari riproducibili equivalenti vengono calcolati una sola volta e riutilizzati.
+649 Dopo la pianificazione l’app convalida in modo indipendente la cartella di lavoro, gli schemi e il PDF. I controlli riguardano tolleranze e N condiviso, quantità e avviamento, inchiostri e vernici per lato, lamina e rilievo, capacità dei fogli, gruppi, riserve, impaginazioni duplicate, integrità del file di ingresso, varianti e risultati del consulente, limiti di tipi per pezzo e coerenza dei rapporti. I risultati compaiono nel foglio Autocontrollo; qualsiasi controllo non superato contrassegna lo stato complessivo come errore.
+650 Le varianti di calcolo confrontano il piano principale con le impostazioni standard, un piano solo euristico, singole modifiche ai parametri, combinazioni di interruttori, impostazioni di tolleranza, quantità minime di fogli e combinazioni selezionate. Le impostazioni che non possono influire sull’ordine vengono segnalate senza ricalcolo. Le ricerche binarie possono trovare il più piccolo N o la più piccola tolleranza che elimina le violazioni o un tipo. Il rapporto mostra modifiche, differenze di fogli netti, se il minimo è dimostrato, raccomandazioni e qualità Pareto; il grafico mette in relazione i tipi con i fogli netti. Gli scenari possono essere eseguiti in parallelo e una variante selezionata può essere applicata nell’app.
+651 I nomi dei pezzi devono essere univoci; i nomi duplicati sono un errore di ingresso e vanno uniti. Le quantità devono essere numeri interi maggiori o uguali a zero; le righe con quantità zero vengono saltate. Le celle vuote e il trattino indicano nessun valore. Quantità, tolleranze e numeri minimi di fogli negativi non sono ammessi. Gli spazi nei numeri come «10 000» vengono ignorati. Le formule non vengono ricalcolate, i codici mantengono gli zeri iniziali e la cartella di lavoro di ingresso non viene mai modificata; i risultati vengono scritti in un nuovo file.
+652 Tutte le impostazioni di pianificazione si configurano nell’app e si salvano in settings.json. Un foglio Parametri nella cartella di lavoro di ingresso non è necessario e viene ignorato con una notifica. Il nome del foglio di ingresso, la riga di intestazione e i nomi delle colonne si configurano in settings.json. Se la cartella di lavoro non ha un foglio Pezzi e contiene un solo foglio, viene usato quel foglio. Usa il comando del modello di ingresso per ottenere una cartella di lavoro con i valori supportati e le spiegazioni.
+653 sì
+654 Testo (anche le celle numeriche sono lette come testo). Deve essere univoco; le maiuscole contano e gli spazi superflui vengono compressi.
+655 Un nome vuoto in una riga non vuota o un nome duplicato è un ERRORE; unisci le righe dello stesso pezzo.
+656 Numero intero >= 0: una cella numerica, un testo come «10 000» oppure «5000,0» con parte frazionaria zero. Zero salta la riga.
+657 Vuoto, testo non numerico, quantità frazionaria, valore negativo o formula senza valore in cache è un ERRORE.
+658 sì (può essere vuoto)
+659 Separa gli inchiostri con il punto e virgola; la virgola è accettata con un avviso. CMYK significa Cyan, Magenta, Yellow e Black. Usa «+» per separare fronte e retro. Ogni lato è limitato al massimo configurato (mai oltre 7).
+660 Superare il limite di inchiostri è un ERRORE. Virgole al posto del punto e virgola e segni più in eccesso sono accettati con un avviso.
+661 Vernice acquosa di prima passata. Usa «+» per separare fronte e retro.
+662 Un valore senza parola chiave di vernice ({keywords}) genera un avviso perché potrebbe essere una nota.
+663 Vernice acquosa di seconda passata. Usa «+» per separare fronte e retro. Le due passate sono indipendenti.
+664 Nome della vernice UV; usa «+» per separare fronte e retro.
+665 Stesso controllo delle parole chiave di vernice della vernice acquosa; le parole chiave accettate includono {keywords}.
+666 no (vuoto significa senza lamina)
+667 Inserisci solo il materiale della lamina, ad esempio Argento od Oro. Il materiale viene normalizzato con il dizionario della sezione 5.
+668 Colori sconosciuti o parole in più sono accettati come materiale separato con un avviso.
+669 no
+670 Motivo o elemento del cliché per lamina, ad esempio «__/__» o «Foglia». Il cliché è il materiale più il motivo; un motivo vuoto significa solo il materiale.
+671 Un elemento senza colore della lamina è un ERRORE. Note o date nell’elemento generano un avviso.
+672 Formato precedente usato prima della versione 3.7.0, con materiale ed elemento in un solo valore (ad esempio «Argento __/__»). Ancora accettato, ma non usato in questo modello.
+673 Compilarlo insieme alle nuove colonne del colore o dell’elemento della lamina nella stessa riga è un ERRORE.
+674 Nome del cliché di rilievo. Vuoto significa nessun rilievo.
+676 Lavorazione o nome del cliché di contro-rilievo. Vuoto significa nessuno.
+677 Numero massimo di posizioni di questo pezzo su un foglio. Intero, decimale arrotondato per difetto o somma come «10+10». Vuoto o zero significa illimitato; vale solo per i pezzi con lamina.
+678 Testo non valido o valore negativo è un ERRORE. Un valore per un pezzo senza lamina viene ignorato con un messaggio informativo.
+679 Testo; gli zeri iniziali vengono conservati (ad esempio «00123456»). Una cella numerica è letta come le sue cifre; vedi la sezione 8 per le avvertenze sul formato dei numeri.
+680 Testo o numero. Mostrato accanto al pezzo nel risultato.
+681 Tolleranza in più specifica del pezzo, in percentuale. Vuoto usa la tolleranza globale dell’applicazione.
+682 Valori negativi, testo non numerico o valori superiori a 999.999.999 sono un ERRORE.
+683 Tolleranza in meno specifica del pezzo, in percentuale. Vuoto usa la tolleranza globale dell’applicazione.
+684 Come per la tolleranza in più.
+685 Chiave interna
+686 Intestazione della cartella di lavoro
+687 Obbligatorio
+688 Riga di Excel
+689 Che cosa dimostra questo esempio
+690 Messaggio del calcolatore
+691 Quantità interpretata
+692 Inchiostri fronte
+693 Inchiostri retro
+694 Vernice acquosa fronte
+695 Vernice acquosa retro
+696 Vernice acquosa 1ª passata, fronte
+697 Vernice acquosa 1ª passata, retro
+698 Vernice acquosa 2ª passata, fronte
+699 Vernice acquosa 2ª passata, retro
+700 Vernice UV retro
+701 Colore della lamina (come inserito)
+702 Colore della lamina (normalizzato)
+703 Elementi di stampa a caldo
+704 Cliché per lamina (colore + motivo)
+705 Posizioni massime (cliché)
+706 Colonna
+707 Che cosa inserire
+708 Che cosa succede se non è valido
+709 Colore
+710 Parole chiave (inizi di parola; UK / EN)
+711 Voce nella cella
+712 Come la legge il calcolatore
+713 Formato corretto
+714 Modello di ingresso di Print Plan Solver 
+715  — guida al formato e all’elaborazione
+716 1. Compito per il convertitore IA
+717 2. Come è stato costruito questo modello
+718 3. Requisiti della cartella di lavoro
+719 4. Regole di inserimento dei dati
+720 4.1. Generale
+721 4.2. Guida alle colonne
+722 4.3. Come ogni colonna influisce sul piano
+723 5. Dizionario dei colori della lamina (normalizzazione per «
+724 6. Ingresso rifiutato (errori)
+725 7. Accettato con avvisi (correggi alla fonte quando possibile)
+726 8. Voci ambigue: accettate, ma non interpretate come previsto
+727 9. Messaggi del calcolatore mostrati per questo modello
+728 10. Flusso di conversione con l’IA
+729 Riga minima
+730 Quantità come numero intero
+731 Quantità come testo con separatore delle migliaia
+732 Quantità con spazio non separabile
+733 Quantità come testo senza separatori
+734 Quantità con parte decimale zero
+735 Quantità piccola
+736 Quantità molto grande
+737 Quantità zero
+738 CMYK in forma abbreviata
+739 CMYK per esteso
+740 Inchiostro singolo
+741 CMYK più un Pantone
+742 Nomi completi Pantone
+743 Sette inchiostri sul fronte
+744 Solo Pantone, senza CMYK
+745 Maiuscole miste e spazi in eccesso
+746 Stesso Pantone con C latina
+747 Inchiostri separati da virgole
+748 Pantone inserito come numero
+749 Nessun inchiostro, solo vernice
+750 CMYK su fronte e retro
+751 Retro con Pantone
+752 Retro solo nero
+753 Solo retro
+754 Sette inchiostri sul retro
+755 Segno più in eccesso
+756 Vernice acquosa opaca
+757 Vernice acquosa lucida
+758 Nome della vernice senza «acquosa»
+759 Vernice acquosa in entrambe le passate
+760 Vernice acquosa su fronte e retro
+761 Vernice acquosa solo sul retro
+762 Vernice acquosa di 2ª passata solo sul retro
+763 Stessa vernice con grafia diversa
+764 Vernice UV: lucida
+765 Vernice UV: opaca
+766 Vernice UV inserita in ucraino
+767 Vernice UV su fronte e retro
+768 Vernice UV solo sul retro
+769 Vernice UV con nome personalizzato
+770 Vernici acquosa e UV insieme
+771 Solo rilievo
+772 Solo contro-rilievo
+773 Rilievo e contro-rilievo insieme
+774 Rilievo con grafia diversa
+775 Limite dei cliché senza lamina
+776 Codice come testo con zeri iniziali
+777 Codice alfanumerico
+778 Codice come numero senza formattazione
+779 Codice e Nuovo articolo vuoti
+780 Tolleranza come numeri
+781 Tolleranza come testo con segni di percentuale
+782 Tolleranza con virgola decimale
+783 Tolleranza zero
+784 Solo tolleranza in più
+785 Tolleranza in più molto grande
+786 Tutte le colonne: fronte, retro, vernici, lamina argento
+787 Lamina oro, Pantone e passata di vernice separata
+788 Lamina verde, sette inchiostri, vernice UV solo sul retro
+789 Solo retro, con vernice e contro-rilievo
+790 Lamina olografica e rilievo, senza Pantone
+791 Pezzo a magazzino: quantità grande, senza tolleranza
+792 Non sono disponibili alternative per questo risultato (il calcolo è stato eseguito senza alternative).
+793 Consigliato
+794 Accettato; messaggio informativo
+795 Accettato con avviso
+796 Riga saltata
+801 Rilievo CCR
+802 Rilievo A
+803 Firma a rilievo B
+804 Rilievo
+805 Vernice opaca
+806 Acquosa opaca
+807 Acquosa lucida
+808 UV lucida
+809 Foglia
+810 Fiore
+811 Logo
+812 Foglia inferiore
+813 Foglia superiore

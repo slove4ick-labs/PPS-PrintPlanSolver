@@ -1,0 +1,267 @@
+!name=Türkçe
+!fallback=en
+!lacquer_keywords=vernik,mat,parlak,sulu,uv,sedef,glitter,simli,yapı,doku,kum,metalik,astar
+001 Tabaka türleri
+002 Şemalar
+003 Dağılım matrisi
+004 Parça özeti
+005 Kontrol
+006 Otomatik kontrol
+007 Hesaplama varyantları
+008 Sorunlar
+009 Parçalar
+010 Kurallar
+011 Tür rezervi
+012 Grup engelleme
+013 Tür maliyeti
+014 Alternatif dizilimler
+015 Engeller
+016 Aşama süreleri
+017 Varyant grafiği
+018 Parça
+019 İstenen adet
+020 Ön yüz renkleri
+021 Sulu vernik, 1. geçiş
+022 Sulu vernik, 2. geçiş
+023 Ön yüz UV vernik
+024 Folyo
+025 Kabartma
+026 Çukur kabartma
+027 Folyo klişe konumları
+028 Kod
+029 Yeni ürün numarası
+030 Folyo rengi
+031 Folyo baskı öğeleri
+032 Parça fazla adet toleransı, %
+033 Parça eksik adet toleransı, %
+034 No
+035 Sipariş, adet
+036 Basılan, adet
+037 Durum
+038 Tabakadaki parçalar (no ad:konumlar)
+039 Net tabaka
+040 Evet
+041 Hayır
+042 İzin verilir
+043 Yasak
+044 Yalnızca homojen tabaka
+045 Bir öğe, kabartmasız
+046 Herhangi bir karışım
+047 Çukur kabartması olmayan parçalarla birlikte
+048 Şeritte yalnızca bir öğe
+049 Bir öğe ve folyosuz parçalar
+050 Farklı folyo öğeleri, düz parçalar olmadan
+051 Farklı folyo öğeleri ve düz parçalar
+052 Hafif
+053 Orta
+054 Ağır
+055 Manuel
+056 Girdi ve normlar
+057 Sezgisel yöntem
+058 Gruplara göre kesin model
+059 Tür azaltma danışmanı
+060 Dizilim türü maliyeti
+061 Excel sonucu
+062 PDF şemaları
+063 Fol:
+064 Kab:
+065 Çuk:
+066 SV 1:
+067 SV 2:
+068 UV:
+069 ARKA:
+070 ARKA SV 1:
+071 ARKA SV 2:
+072 ARKA UV:
+073 PMS:
+074 Hologram
+075 Roze altın
+076 Gümüş
+077 Altın
+078 Bakır
+079 Bronz
+080 Beyaz
+081 Siyah
+082 Bordo
+083 Kırmızı
+084 Ahududu
+085 Pembe
+086 Turuncu
+087 Sarı
+088 Kehribar
+089 Yeşil
+090 Turkuaz
+091 Açık mavi
+092 Mavi
+093 Mor
+094 Gri
+095 Kahverengi
+096 Bej
+097 Sedefli
+098 Şeffaf
+099 Tanınmayan renk
+100 Tabaka
+101 Tabaka türü
+102 Dizilim
+103 Konum
+104 Folyo malzemesi
+105 Folyo klişesi
+106 Folyo şeridi
+107 Sulu vernik
+108 UV vernik
+109 Arka yüz
+110 Makine hazırlığı
+111 Stok parçalar
+112 Pantone
+113 Tabaka geometrisi
+114 Ön ve arka yüz
+115 Renk sayısı ve adları
+116 Bir tabakada CMYK ve Pantone karışımı
+117 UV vernikli parçaların UV'siz parçalarla karışımı
+118 Bir tabakada folyolu ve folyosuz parçalar
+119 Bir tabakada farklı folyo malzemeleri
+120 Bir şeritte folyo öğeleri
+121 Tabakada kabartma
+122 Tabakada çukur kabartma
+123 Kısmi artık tabaka
+124 Baskı adedi toleransı
+125 Makine hazırlık normları
+126 Tabakada parça başına folyo konumları
+127 Folyo klişesi satın alma
+128 Folyo şeritleri (makine sınırı)
+129 Tabaka sayısı (otomatik)
+130 Parça başına en fazla dizilim türü
+131 Optimizasyon sırası ve çözücüler
+132 Çözücü süre sınırları
+133 Tür rezervi ve danışman
+134 Dizilim maliyeti
+135 Dizilim havuzu
+136 Dizilim türleri alt sınırı
+137 Tekrarlanabilirlik ve önbellek
+138 İki veya üç dizilimin iyileştirilmesi
+139 Hesaplama modları
+140 Çakışan anahtarlar
+141 İyileştirmeyi engelleyenler
+142 Parçaya özel tolerans
+143 Adet, vernikler ve boş değerler
+144 Yalnızca uygulamada ayarlanan parametreler
+145 Dil
+146 Tema
+147 Arayüz ölçeği
+148 Tabaka şemaları
+149 boş konum
+150 Fol: sıcak folyo baskı; Kab: kabartma; Çuk: çukur kabartma; SV 1 / SV 2: geçişe göre sulu vernikler; UV: UV vernik; ARKA: arka yüz; PMS: Pantone renkleri. Konumlar baskı boyunca değişmez.
+151 tanınmayan renk
+152 folyosuz
+153 Arka
+154 Ön
+155 mürekkepsiz
+156 besleme sütunlar boyunca ↓
+157 besleme satırlar boyunca →
+158 net tabaka
+159 KISMİ
+160 boş konum
+161 mürekkep
+162 Konumlar
+163 Folyo (renk)
+164 Kabartma / Çukur kabartma
+165 Sulu vernik, 1. geçiş (ön)
+166 Sulu vernik, 2. geçiş (ön)
+167 UV vernik (ön)
+168 CMYK
+169 Arka: mürekkepler; SV 1; SV 2; UV
+170 Tabaka:
+171 Girdi sütunları:
+172 Etkin ayarlar:
+173 Güncellemeleri denetle
+174 Sistem
+175 Koyu
+176 Hesaplama
+177 Parametreler
+178 Yenilikler
+179 Baskı planlama hesaplayıcısı
+180 Sürüm
+181 Girdi çalışma kitabı
+182 Makine hazırlık normları dosyası
+183 Sonuç klasörü
+184 Gözat
+185 Baskı planı oluştur
+186 Hesaplamayı iptal et
+187 Durduruluyor…
+188 Son hesaplama özeti
+189 Girdi çalışma kitabını denetle
+190 Alternatifi uygula…
+191 Sonuçları karşılaştır…
+192 Girdi dosyası şablonu…
+193 İşleme kuralları
+194 Sonucu aç
+195 Şema PDF’sini aç
+196 Sonuç klasörünü aç
+197 Günlükleri aç
+198 Ayar dosyası
+199 Günlük
+200 Mürekkepler ve vernikler
+201 Folyo ve kabartma
+202 Adet, tolerans, makine hazırlığı
+203 Çözücü ve süre
+204 Hesaplama modu
+205 Tahmin
+206 İptal
+207 Ayarlarımı hatırla
+208 Varsayılan ayarları geri yükle
+209 Çözücü önbelleğini temizle
+210 Kapat
+211 Seçileni uygula
+212 Senaryo
+213 Dizilimler
+214 İhlaller
+215 Puan
+216 Düzey
+217 Satır
+218 İleti
+219 Eylem
+220 Tabaka başına şerit (uzun kenar)
+221 Şerit başına parça (kısa kenar)
+222 Dizilim türü başına en az net tabaka
+223 Bir tabakada CMYK ve Pantone karıştır
+224 UV vernikli ve verniksiz parçaları karıştır
+225 Tabakada çukur kabartma
+226 Tabakada kabartma
+227 Fazla adet toleransı, %
+228 Eksik adet toleransı, %
+229 Toleransı en fazla N parçaya uygula
+230 Makine hazırlık normlarını kullan
+231 Ek folyo klişesi satın almaya izin ver
+232 Kısmi artık tabaka (boş konumlar)
+233 Stok parçalar: fazla adet toleransı sınırı yok
+234 Stok parçalar (liste)
+235 Çözücü önbelleği
+236 Çukur kabartması olmayan parçalarla karıştırılabilir
+237 Şeritte bir folyo öğesi
+238 Bir folyo öğesi ve folyosuz parçalar
+239 Farklı folyo öğeleri ve folyosuz parçalar
+240 Veriler okunuyor ve denetleniyor
+241 Sonucun otomatik kontrolü
+242 Kullanıcı tarafından iptal edildi.
+243 Hesaplama iptal edildi
+244 Hesaplama durduruluyor…
+245 İhlaller var
+246 HATA
+247 Hata
+248 Uyarı
+249 Sezgisel arama: varyant {0}/{1}
+250 Kesin model: grup {0}/{1} ({2} parça)
+251 Tamamlandı: {0} dizilim, {1} net tabaka, durum: {2}, otomatik kontrol: {3}
+252 yok
+253 Mavi çerçeve
+254 düz
+255 kesikli
+256 çift
+257 yalnızca arka yüz
+258 her iki yüz
+259 konumlar baskı boyunca değişmez
+260 dolgu: {0}
+@position one={count} konum | other={count} konum
+@column one={count} sütun | other={count} sütun
+@row one={count} satır | other={count} satır
+@flow one={count} folyo şeridi | other={count} folyo şeridi

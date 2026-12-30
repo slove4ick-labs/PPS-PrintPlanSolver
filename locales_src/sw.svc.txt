@@ -1,0 +1,723 @@
+263 Kikokotoo cha kupanga uchapishaji\nToleo 3.8.0
+276 Matokeo ya sasa
+277 Matokeo kuu
+278 Njia mbadala: michakato sambamba (0 = kiotomatiki)
+279 Njia mbadala: idadi ya juu ya jozi za swichi
+280 Mipangilio mbadala kwa kila kikundi
+281 Njia mbadala: karatasi za ziada za juu kabisa, %
+282 Njia mbadala za hesabu: kikomo cha muda kwa kila kikundi, sek
+283 “Nini kinazuia hili?”: kikomo cha muda kwa kila ukaguzi, sek
+284 Hazina ya mipangilio na modeli kuu ya uteuzi
+285 Uchambuzi wa “Nini kinazuia hili?”
+286 Kori za CPU: 
+288 Kuanzia 1 hadi 7
+289 Weka thamani za muda kwa sekunde
+290 Kwa mfano
+297 Haipatikani
+298 Njia ni safu wima
+305 Faili haikupatikana: 
+313 Hifadhi settings.json
+315 Kikokotoo kilisoma
+322 Tumia mipangilio ya njia mbadala
+323 Faili: 
+327 Faili mbili zimeundwa:\n
+328 \nFolda: 
+332 haiwezekani kwa mipangilio ya sasa — 
+333 imechaguliwa: 
+335 hadi ~
+336  kwa kila kikundi cha sehemu + uboreshaji 
+337 ; njia mbadala — hadi ~
+338  kwa kila kikundi katika kila tukio
+339 Aina za mpangilio: 
+340  (kikomo cha chini 
+341 ; kiwango cha chini kilichothibitishwa: 
+342 ) · karatasi halisi: 
+343  · ukiukaji: 
+344  mipangilio, 
+348  sek (
+350  · miito ya CP-SAT: 
+351 , kikomo cha muda kimefikiwa: 
+353 Hakuna matatizo yaliyopatikana
+354 Haikupatikana
+358 HAIJAKAMILIKA
+367 Mipangilio ya karatasi: nafasi za sehemu hubaki zisizobadilika katika uchapishaji wote. # = nambari ya sehemu (tazama maelezo ya alama upande wa kulia).
+368 Foili: — ugongaji wa foili moto (kujaza — rangi ya foili, ufunguo katika kichwa cha kila karatasi na katika maelezo ya alama; nyeupe — hakuna foili, zambarau — rangi haijatambuliwa). Emb.: — embossing (kalibu). VM 1: / VM 2: — vanishi za maji za mzunguko wa kwanza / wa pili upande wa mbele. UV: — vanishi ya UV ya mbele. Mpaka wa buluu: mnene thabiti — UV ya mbele, yenye vistari — UV ya nyuma pekee, maradufu — UV pande zote mbili. CMYK: — rangi za msingi za sehemu (herufi inayokosekana — hakuna rangi hiyo). P: — Pantone. Nyuma: — rangi za nyuma; Nyuma VM 1: / Nyuma VM 2: / Nyuma UV: — vanishi za nyuma. Vanishi za pande zote mbili pia zinaonyeshwa katika kichwa cha karatasi.
+369 Toleo la programu
+370 Idadi ya aina za mpangilio
+371 Njia ya hesabu
+372 Vitatuzi vinavyopatikana
+373 Vitatuzi visivyopatikana
+374 Kori za CPU
+375 Matokeo yanayoweza kurudiwa (hali ya kuamua mapema)
+376 Wafanyakazi wa CP-SAT
+377 Vikundi vilivyoanzishwa kutoka akiba
+378 Matoleo ya vitatuzi
+379 Ulinganisho kati ya kompyuta
+380 Mipangilio katika hazina (vikundi vyote)
+381 Vikundi vya sehemu zinazoendana
+382 Kikomo cha chini kilichohakikishwa cha aina za mpangilio
+383 Pengo hadi kikomo cha chini, mipangilio
+384 Idadi ya chini kabisa ya jumla ya mipangilio imethibitishwa
+385 Idadi ya mipangilio ya heuristiki
+386 Idadi ya ukiukaji
+387 Sehemu zenye idadi iliyochapishwa tofauti na agizo (ndani ya ustahimilivu)
+388 Idadi ya juu ya sehemu zinazoruhusiwa kutofautiana (N)
+389 Idadi ya juu ya mipangilio kwa sehemu moja (halisi)
+390 Sehemu zenye ziada iliyotumwa akibani
+391 Ziada kwenda akibani, vipande
+392 Mipangilio ya sehemu (nafasi tupu)
+393 Jumla ya nafasi tupu
+394 Kalibu za foili za kununua, jumla
+395 Ziada ya jumla, vipande
+396 Upungufu wa jumla, vipande
+397 Kupanga upya idadi baada ya kuunganisha
+398 Sehemu zilizochakatwa
+399 Checksum ya kitabu cha kazi cha ingizo (SHA-256)
+400 Muda wa hesabu, sek
+401 Mwelekeo
+402 Msimbo:nafasi
+403 Kipengee kipya:nafasi
+404 Idadi ya wino
+406 Vanishi
+407 Vanishi ya maji, mzunguko wa 1: sehemu
+408 Vanishi ya maji, mzunguko wa 2: sehemu
+409 Vanishi ya UV: nafasi
+410 Vanishi ya UV: aina
+411 Vanishi ya UV: sehemu
+412 Foili: nafasi
+413 Foili: malighafi
+414 Foili: aina
+415 Foili: sehemu
+416 Njia za foili
+417 Embossing: nafasi
+418 Embossing: aina
+419 Embossing: sehemu
+420 Upande wa nyuma: nafasi
+421 Upande wa nyuma: sehemu
+422 Debossing: nafasi
+423 Debossing: sehemu
+425 Kiwango cha chini ndani ya ustahimilivu, vipande
+426 Kiwango cha juu ndani ya ustahimilivu, vipande
+427 Tofauti, vipande
+428 Tofauti, %
+429 Ustahimilivu wa sehemu, %
+430 Mipangilio yenye sehemu
+431 Katika mipangilio
+432 Kalibu za foili (ingizo)
+433 Nafasi za juu katika mpangilio mmoja
+434 Kalibu za kununua
+435 Kikundi
+436 Idadi, vipande
+437 Sehemu (na.)
+438 Mipangilio (heuristiki)
+439 Mipangilio (matokeo)
+440 Kikomo cha chini (kilichohakikishwa)
+441 Kiwango cha chini cha kikundi (modeli kamili)
+442 Kiwango cha chini kilichothibitishwa
+443 Akiba juu ya kikomo cha chini, mipangilio
+444 Maelezo ya kikomo cha chini
+445 Mipangilio katika hazina
+446 Hali ya hesabu
+447 Kinachoweza kuondoa mpangilio (mshauri)
+448 CP-SAT Awamu B: lengo
+449 CP-SAT Awamu B: kikomo cha chini
+450 CP-SAT Awamu B: pengo
+451 Kikundi A
+452 Kikundi B
+453 Sehemu A
+454 Sehemu B
+455 Jozi za sehemu
+456 Kipengele cha kuzuia (jozi: kanuni)
+457 Mipangilio inayoweza kuondoa kizuizi
+458 Hitimisho
+459 Ziada, vipande
+460 Tofauti na matokeo kuu, karatasi
+461 Karatasi kwa kila mpangilio ulioondolewa
+462 Mipangilio kwa kila kikundi
+463 Pareto (kati ya zilizopatikana)
+464 Hali (v3.3.0)
+465 Njia mbadala
+466 Ikilinganishwa na matokeo kuu
+467 Mipangilio katika kikundi
+468 Sehemu / kanuni
+469 Hakuna kikomo cha ustahimilivu wa ziada (akiba)
+470 Bila sehemu hii
+471 Sababu / badiliko lililopendekezwa
+472 Kipimo
+473 Thamani
+474 Kanuni
+476 Maelezo
+477 Vigezo vya utekelezaji (funguo za ndani)
+478 Hatua
+479 Mwanzo, sek
+480 Muda, sek
+481 Muda wa CPU, sek
+482 CPU / muda
+483 Miito ya CP-SAT
+484 Miito ya PuLP (HiGHS / CBC)
+485 Kikomo cha muda kimefikiwa
+486 Ubora umethibitishwa
+487 CP-SAT: muda wa kuamua mapema
+488 CP-SAT: muda halisi, sek
+489 Sekunde kwa kila kipimo cha muda wa kuamua mapema
+490 Kinga ya muda halisi imeanzishwa
+491 Idadi
+492 Dokezo
+493 Imebadilishwa
+495 Tofauti na matokeo kuu
+496 Nini kimebadilika
+497 Aina za mpangilio ↔ karatasi halisi (kijani = bora, Pareto)
+498 Bora (Pareto)
+499 Nyingine
+500 Aina za mpangilio ↔ karatasi halisi
+501 Ukurasa wa “Vikwazo”
+502 Akiba
+503 Ndani ya ustahimilivu
+504 Upungufu zaidi ya ustahimilivu
+505 Ziada zaidi ya ustahimilivu
+506 Haijawekwa (tazama “Matatizo”)
+507 bila kikomo
+508 Hakuna viwango vya maandalizi ya mashine kwa 
+509  wino; kundi la 
+511  (mmoja mmoja)
+512  · akiba: ziada isiyo na kikomo
+515  · SEHEMU: nafasi tupu 
+516 , ulishaji kando ya safu wima ↓
+517 , ulishaji kando ya safu mlalo →
+518 nafasi hubaki zisizobadilika katika uchapishaji wote
+519 Kanuni:
+836  (vipengele tofauti na sehemu zisizo na foili zinaruhusiwa)
+837  (vipengele tofauti, hakuna sehemu zisizo na foili)
+838  na kipengele kimoja cha foili (sehemu zisizo na foili zinaruhusiwa)
+839  na kipengele kimoja cha foili bila sehemu zisizo na foili
+841 1 Kusoma ingizo na viwango
+842 10 Matokeo ya Excel
+843 11 PDF ya michoro
+844 12 Ukaguzi wa ndani V01–V54
+845 2 Heuristiki
+846 3 Modeli kamili kwa kila kikundi
+847 4 Mshauri “nini kinaondoa mpangilio”
+848 5 Kuzuia vikundi
+849 6 Gharama ya mipangilio
+850 7 Mipangilio mbadala
+851 8 Nini kinazuia uboreshaji
+852 9 Njia mbadala za hesabu
+853 CMYK na Pantone
+854 CP-SAT: mipangilio ya chini kabisa, kisha karatasi
+855 Debossing na hakuna
+856 OR-Tools CP-SAT: kiwango cha chini kimethibitishwa kwa jumla
+857 PDF ya michoro ipo, kurasa = mipangilio
+858 “Mipangilio mbadala” (ukaguzi kamili v3.3.0): kila mpangilio kamili; wino, vanishi, CMYK/Pantone, embossing, debossing, uendanaji, kalibu, njia za foili; kikomo cha mipangilio kwa kila sehemu; sehemu zote za kikundi zimefunikwa; ustahimilivu na N iliyoshirikiwa; karatasi pamoja na maandalizi ya mashine zisizozidi +% ya matokeo kuu
+859 “Kalibu za kununua” = nafasi za juu katika mpangilio mmoja − kalibu za ingizo; bila ununuzi — 0
+860 “Nafasi za kalibu ya foili”: nafasi za sehemu katika mpangilio hazizidi kiwango hicho
+861 “Akiba ya aina” ipo
+862 “Akiba ya aina”: jumla ya mipangilio = matokeo; kikomo ≤ mipangilio; jumla ya mipaka = “Ukaguzi”; vikundi = idadi huru
+863 “Aina za karatasi”: Msimbo na Kipengee kipya — sehemu, mpangilio na nafasi zilezile kama katika “Sehemu kwenye karatasi”; kila moja kwenye mstari mpya
+864 “Aina za karatasi”: mizunguko yote miwili ya vanishi ya maji / vanishi ya UV / Foili / Embossing — nafasi kwenye karatasi; “Vanishi” — kwa kila upande; “…: sehemu” — “#Na.:nafasi” ya kila sehemu
+865 “Gharama ya mipangilio”: “Pareto = ndiyo” kwa safu mlalo zisizoshindwa tu; safu mlalo ya matokeo kuu = matokeo
+866 Ustahimilivu mahususi wa sehemu: “Ustahimilivu wa sehemu, %” = thamani za ingizo
+867 Taarifa
+868 Taarifa — hakuna hatua inayohitajika
+869 Taarifa — herufi kubwa/ndogo, nafasi za ziada na herufi za Kisirilliki/Kilatini zinazofanana kwa sura hazifanyi vanishi au foili kuwa tofauti
+870 Taarifa: 0 au tupu = idadi ya nafasi za sehemu kwenye karatasi haina kikomo
+871 Taarifa: imehesabiwa kama katika 3.6.7. Safu za “Rangi ya foili” na “Vipengele vya kugonga foili moto” zinapendekezwa (ubadilishaji: tools/convert_foil_columns.py)
+872 Taarifa; weka idadi ikiwa sehemu inahitajika
+873 Hakuna mipangilio mingine iliyopatikana
+876 Bila viwango vya maandalizi ya mashine
+877 Bila modeli kamili (heuristiki pekee)
+878 Vanishi ya maji, mzunguko wa 1 (nyuma)
+879 Vanishi ya maji ya mzunguko wa 2 na hakuna
+880 Vanishi ya maji, mzunguko wa 2 (nyuma)
+881 Njia mbadala: “Tofauti ya karatasi halisi” = halisi − halisi ya matokeo kuu; “bora (Pareto)” = haishindwi; hitimisho kwa karatasi halisi
+882 Njia mbadala: “mipangilio chaguomsingi” huhesabiwa kwa njia ileile kama matokeo kuu
+883 Njia mbadala: njia ya safu mlalo chaguomsingi
+884 Njia mbadala: safu mlalo ya kwanza = matokeo kuu
+885 Njia mbadala: tofauti ya karatasi halisi, Pareto, hitimisho
+886 Hakuna njia mbadala zisizo na ukiukaji zilizo bora kuliko matokeo kuu zilizopatikana.
+888 Kitabu cha kazi cha ingizo hakijabadilika (SHA-256 kabla = baada)
+889 Tofauti na tofauti ya % zimehesabiwa kwa usahihi
+890 Sehemu katika idadi yoyote ya mipangilio
+891 Sehemu iliyowekwa kwenye karatasi haina ujumbe “haiwezi kuwekwa”; kipengele cha foili ambacho kalibu zake hazijazi njia huwekwa tu kwa ununuzi wa kalibu au karatasi ya sehemu (njia ina kipengele hicho na nafasi tupu pekee)
+892 Sehemu za akiba: sehemu zilizochaguliwa tu hazina kikomo cha ziada; ziada haihesabiwi katika N; hali “Akiba”
+893 Sehemu zenye mbele na nyuma pamoja na sehemu za mbele tu
+894 Sehemu zenye na zisizo na upande wa nyuma — kulingana na swichi
+895 Sehemu za vikundi tofauti vya uendanaji hazishiriki kamwe karatasi
+896 Kabla ya “+” ya kwanza ni mbele, kila kitu baada yake ni nyuma. Kagua ukurasa wa “Sehemu”
+897 Ongeza neno kuu katika settings.json → foil_materials au sahihisha rangi (fedha / dhahabu …)
+898 Ongeza neno kuu katika settings.json → foil_materials au sahihisha jina (fedha / dhahabu …)
+899 Ustahimilivu wa ziada wa sehemu, %
+900 Ustahimilivu wa upungufu wa sehemu, %
+901 Kuboresha mipangilio 2–3
+902 Hakuna hatua inayohitajika; ikiwa sehemu ina foili, jaza “Rangi ya foili”
+903 Heuristiki (vitatuzi kamili vimezimwa au havijasakinishwa)
+904 Vipengele vya foili katika njia moja
+905 Hakuna sehemu yenye vipande 0 (isipokuwa “haiwezi kuwekwa” iliyothibitishwa kwa kujitegemea yenye sababu katika “Matatizo”)
+906 Pamoja na viwango vya maandalizi ya mashine
+907 Ili kutumia mipangilio ya njia mbadala, tumia “Tumia njia mbadala…”.
+908 Kikokotoo cha mipangilio
+909 Kila mpangilio: nafasi za sehemu + tupu = nafasi za karatasi; tupu tu ikiwa karatasi ya sehemu inaruhusiwa
+910 Hakuna safu wima au safu mlalo za “Maandalizi ya mashine” / “Karatasi za kutoa” katika matokeo; hakuna safu zilizofichwa
+911 Rangi ya foili (kama ilivyo kwenye faili)
+912 Nafasi za juu kwenye karatasi (foili)
+913 Jedwali la usambazaji = nafasi × karatasi
+914 Mchanganyiko wa CMYK na Pantone
+915 Sehemu zenye na zisizo na foili kwenye karatasi moja
+916 Sehemu zenye na zisizo na vanishi ya maji ya mzunguko wa 2
+917 Zilizochapishwa = jumla katika mipangilio
+918 Njia mbadala bora zisizo na ukiukaji (ukurasa wa “Njia mbadala za hesabu”):
+925 Upungufu, vipande
+926 Hakuna mipangilio miwili inayofanana (ingeunganishwa)
+927 Hakuna sehemu
+928 Hakuna sehemu yenye idadi kubwa kuliko sifuri
+929 Hakuna faili ya viwango
+930 Imechaguliwa
+931 Vipengele vinavyofanana vyenye maelezo tofauti huhesabiwa kama kalibu tofauti — ondoa maelezo ikiwa ni kalibu ileile
+932 Makadirio kwa mipangilio ya sasa; kiwango cha chini kamili kinajulikana baada ya hesabu
+933 Jozi za swichi na utafutaji wa N / ustahimilivu
+934 Kagua thamani — inaweza kuwa dokezo si vanishi (sehemu zenye “vanishi” tofauti hazitashiriki karatasi)
+935 Kagua idadi ya wino katika ukurasa wa “Sehemu”; kitenganishi cha kawaida ni “;”
+936 Pa AI faili zote mbili: kiolezo kinaonyesha muundo, mwongozo unaeleza masharti.
+937 Mshauri: ushauri uliotumika huondoa mpangilio
+938 Mshauri: ushauri uliotumika kweli huondoa mpangilio
+939 Ukiukaji wa ustahimilivu
+940 Utafutaji: N ya chini kabisa ya sehemu zenye ustahimilivu bila ukiukaji
+941 Utafutaji: N ndogo zaidi inayotosha ya sehemu zenye ustahimilivu
+942 Kanuni za mzunguko wa kwanza na wa pili wa vanishi ya maji kwa kila upande
+943 Kanuni ya CMYK / Pantone (mbele na nyuma kando)
+944 Kanuni ya malighafi tofauti za foili
+945 Kanuni: sehemu zenye na zisizo na foili kwenye karatasi moja
+946 Imerukwa: idadi = 0
+947 Hazina ya mipangilio: modeli kuu
+948 Hazina ya mipangilio: ukusanyaji
+949 Jumla za “Ukaguzi” = jumla katika mipangilio
+950 Muhtasari
+952 Tofauti ya karatasi halisi
+953 Malighafi tofauti za foili
+954 Hakuna sehemu au kanuni moja iliyoweza kuondoa mpangilio
+955 Mipangilio chaguomsingi (njia ileile, kikomo kifupi cha muda)
+956 Hali inalingana na ukiukaji
+957 Faili mbili zimeundwa:
+958 Kuna mchoro kwa kila mpangilio
+959 Mchoro: idadi ya wino katika kichwa = “Aina za karatasi”
+960 Mchoro: lebo Foili / Emb. / Deb. / VM 1 / VM 2 / UV / CMYK / P / Nyuma zinalingana na sehemu (mbele na nyuma)
+961 Mchoro: malighafi moja ya foili kwa kila njia; kikomo cha njia za foili
+962 Mchoro: seli zote, nambari za sehemu = nafasi za mpangilio
+963 Michoro (Excel) bila “utoaji wa … karatasi”; vichwa vya michoro vinaonyesha karatasi halisi pekee
+964 Michoro: Msimbo, Kipengee kipya na “Foili (rangi)” katika maelezo ya alama = kitabu cha kazi cha ingizo
+965 Michoro: maelezo ya alama yako kulia kwa gridi baada ya safu tupu na hayapishani na mchoro
+966 Matukio ya kigezo kimoja
+967 Ndiyo — kwa jumla
+968 Neno “Karatasi halisi” linatumika katika matokeo yote (neno la zamani halipo)
+969 Mipangilio ↔ karatasi halisi (kijani — bora, Pareto)
+970 Idadi = 0 — safu mlalo itarukwa
+971 Idadi ya kila mpangilio ≥ kiwango cha chini
+972 UV na bila UV
+973 Vanishi ya UV (nyuma)
+974 Vanishi ya UV: aina moja tu kwa kila upande; kanuni ya mchanganyiko
+975 Vanishi ya UV: nafasi katika “Aina za karatasi” = nafasi za sehemu za UV
+976 Makini
+977 Sehemu zote za ingizo ziko katika muhtasari, idadi zinalingana
+978 Kurasa zote za matokeo zipo
+979 Michanganyiko yote inaruhusiwa
+980 Michanganyiko yote imekatazwa
+981 Faili ya .variants.json (kitufe cha “Tumia njia mbadala”) = ukurasa wa “Njia mbadala za hesabu”
+982 Faili ya .variants.json = ukurasa wa “Njia mbadala za hesabu”
+983 Wino (nyuma)
+984 Wino (mbele)
+985 Foili (kipengele cha kalibu)
+986 Foili na embossing: nafasi katika “Aina za karatasi” = sehemu
+987 Njia hii mbadala haiwezi kutumika kama mpangilio wa programu
+988 Gharama ya mipangilio (mipangilio ↔ karatasi)
+989 Kwa sehemu kupitia swichi; jozi zilizobaki zimezuiwa na wino / vanishi (kanuni zisizobadilika)
+990 Cha kufanya
+991 Ikiwa ni rangi ileile, acha rangi pekee kwenye safu na hamishia muundo / kalibu kwenye “Vipengele vya kugonga foili moto”; ikiwa ni foili tofauti (umaliziaji, chapa), iongeze kwenye settings.json → foil_materials
+993 hakuna badiliko
+994 bila ukiukaji
+996 kijivu-buluu
+999 lilaki
+1004 njia mbadala zimezimwa
+1005 imezimwa
+1006 mbaya zaidi kwa vipimo vyote
+1007 kwa mpangilio −1
+1008 heuristiki (mbadala pekee)
+1010 ununuzi wa kalibu: hapana
+1011 ununuzi wa kalibu: ndiyo
+1012 sawa na mipangilio ya sasa
+1014 na bila upande wa nyuma
+1015 rangi haijatambuliwa
+1016 embossing na bila embossing
+1018 bora zaidi kwa vipimo vyote
+1019 buluu hafifu
+1020 ndimu
+1022 idadi ya chini ya karatasi imethibitishwa
+1023 bora iliyopatikana ndani ya kikomo cha muda (haijathibitishwa)
+1024 bora (Pareto)
+1025 haina athari kwa agizo hili: hakuna jozi ya sehemu inayobadilisha uendanaji
+1026 haijathibitishwa (kikomo cha muda)
+1027 haijathibitishwa — ongeza kikomo cha “Nini kinazuia uboreshaji” na uhesabu upya
+1028 haisaidii (imethibitishwa)
+1029 si kizuizi: mpango wenye mpangilio 1 pungufu upo hata bila makubaliano
+1030 haikuhesabiwa upya
+1031 hakuna thamani za kukagua
+1032 sehemu zisizoendana
+1033 hapana (imethibitishwa)
+1034 hapana (zinaweza kuwa chache zaidi)
+1035 matokeo yanayofanana yanahakikishwa tu kwa kitabu cha kazi cha ingizo kilekile, faili ya mipangilio ileile, matoleo ya vitatuzi yaleyale na “Akiba ya kitatuzi” = Hapana (au akiba iliyofutwa) kwenye kompyuta zote mbili
+1036 rangi ya machungwa-kahawia
+1037 matokeo kuu
+1040 njia za foili
+1041 utafutaji bila matokeo
+1042 kanuni
+1043 huondoa mpangilio 1
+1045 mpangilio uleule
+1046 debossing tofauti
+1047 vanishi tofauti za UV
+1048 kalibu tofauti za embossing
+1049 vanishi tofauti za maji
+1050 vanishi tofauti za maji za mzunguko wa 2
+1051 malighafi tofauti za foili
+1052 waridi hafifu
+1053 kijivu hafifu
+1054 kijivu cha kati
+1056 muundo wa zamani wa mizunguko tofauti wenye vanishi ya kawaida ya maji
+1057 hali: imepatikana ndani ya kikomo — thamani ndogo zaidi haikufaulu ndani ya kikomo kifupi cha muda, lakini kutowezekana hakujathibitishwa
+1059 kijivu iliyokolea
+1060 foili na bila foili
+1062 hii HAITHIBITISHI kwamba ustahimilivu kama huo hautoshi (ongeza kikomo cha njia mbadala)
+1064 ukiukaji wa ustahimilivu — usitumie bila makubaliano
+1065 uwezo wa karatasi
+1067 ustahimilivu mahususi wa sehemu — safu za PartTolPlusPct / PartTolMinusPct katika kitabu cha kazi cha ingizo
+1068 hakuna karatasi
+1069 si kigezo cha programu
+1070 hakuna thamani za kutumia
+1071 ustahimilivu mahususi wa sehemu huwekwa katika safu za ingizo PartTolPlusPct / PartTolMinusPct
+1072 mpango mkuu
+1073 hakuna mabadiliko
+1074 ustahimilivu: 
+1075 idadi kamili: 
+1076 jozi mpya kwenye karatasi: 
+1077 jozi zilizotenganishwa: 
+1078 mbaya kuliko na.
+1079 mipangilio kwa +
+1080  karatasi halisi (
+1081  karatasi kwa kila mpangilio)
+1082 idadi ileile ya mipangilio, −
+1083 idadi ileile ya mipangilio, +
+1084  karatasi halisi — mbaya zaidi
+1085 mipangilio kwa −
+1086 mpangilio mmoja pungufu
+1087 N ndogo zaidi ya sehemu zinazoruhusiwa ustahimilivu bila ukiukaji
+1088 N ndogo zaidi inayotosha ya sehemu zinazoruhusiwa ustahimilivu
+1089 ustahimilivu wa chini kabisa wa ziada
+1090 ustahimilivu wa chini kabisa wa upungufu
+1091 Utafutaji:
+1092 Mwongozo wa safu
+1093 Mwongozo wa mifano
+1094 Mifano iliyotafsiriwa
+1095 Masharti
+1096 Kitabu cha kazi cha ingizo hakikupatikana: 
+1097 ndani ya ustahimilivu: 
+1098 ndani ya ustahimilivu, lakini zaidi ya 
+1101 mipangilio, karatasi halisi 
+1102 aina za mpangilio 
+1104 Awamu B
+1105 ujumbe wa taarifa
+1106 “Ndiyo”
+1107 “Hapana”
+1108 “Inaruhusiwa”
+1109 “Imekatazwa”
+1110 “Karatasi sawa tu”
+1111 “Kipengele kimoja bila embossing”
+1112 “Mchanganyiko wowote”
+1113 “Pamoja na sehemu zisizo na debossing”
+1114 “Kipengele kimoja tu kwa kila njia”
+1115 “Kipengele kimoja na sehemu zisizo na foili”
+1116 “Vipengele tofauti vya foili bila sehemu za kawaida”
+1117 “Vipengele tofauti vya foili na sehemu za kawaida”
+1118 “Nyepesi”
+1119 “Wastani”
+1120 “Nzito”
+1121 “Mwongozo”
+1124 Ripoti: 
+1125 Ukaguzi wa ndani: HITILAFU (
+1126 ) — tazama ukurasa wa “Ukaguzi wa ndani”
+1127 Ukaguzi wa ndani SAWA (
+1128 Hali: 
+1129  · ukaguzi wa ndani SAWA (
+1130 Imekamilika: 
+1131  mipangilio, halisi 
+1132  karatasi, hali: 
+1133 , ukaguzi wa ndani: 
+1134 Kiolezo cha ingizo kimeshindwa: 
+1136 Mwongozo wa masharti: 
+1137 Akiba ya kitatuzi imefutwa (faili: 
+1138  (haitumiki: 
+1139  — inapendekezwa: “
+1141 Imewekwa na hali “
+1143 ). Ili kubadilisha, chagua “Mwongozo”.
+1144 chaguomsingi 
+1145 kwa mfano 
+1147  sek kwa kila kikundi cha sehemu + uboreshaji 
+1148 Kuanzia 
+1150  sekunde. Chaguomsingi 
+1152  (haipo kwenye kitabu cha kazi cha ingizo)
+1153 “Sehemu za akiba” = Hapana
+1154 Kiwango cha mashine (settings.json → machine): idadi ya juu ya njia za foili (vipachiko) = 
+1155 kiwango cha chini kimethibitishwa: 
+1158 Imeshindwa kukagua folda ya sasisho iliyoshirikiwa:\n\n
+1159 Imeshindwa kuanzisha kisakinishi:\n\n
+1160 Sehemu ya kisakinishi haikupatikana:\n
+1161 Foili: 
+1166 UV: 
+1176 mwongozo wa masharti
+1177 mwongozo wa muundo na uchakataji
+1178 Imetengenezwa 
+1179 safu mlalo za mfano
+1180 ukurasa “
+1181 kila safu mlalo inaonyesha
+1182 njia inayoungwa mkono ya kuingiza
+1183 Hili si agizo halisi
+1184 bandia
+1185 Kazi
+1186 Badilisha lahajedwali za uzalishaji
+1187 Kikokotoo husoma ukurasa huu pekee
+1188 seli tupu inamaanisha
+1189 Sehemu moja kwa kila safu mlalo
+1190 lazima iwe ya kipekee katika kitabu cha kazi
+1191 Idadi
+1192 idadi kamili ya vipande
+1193 rekodi hili katika ripoti ya ubadilishaji
+1194 acha tupu
+1195 Matokeo lazima yawe faili ya .xlsx yenye THAMANI
+1196 hakuna hitilafu zinazopaswa kuwepo
+1197 Kila safu imefunikwa
+1198 safu mlalo za mfano: 
+1199 kikokotoo huruka
+1200 Kila safu mlalo ina kiwango
+1201 tumia muundo huu
+1202 imekubaliwa
+1203 kikokotoo huripoti
+1204 kikokotoo hutoa ujumbe
+1205 imeondolewa kwenye hesabu
+1206 Kiolezo hakina safu mlalo ambazo kikokotoo kingekataa
+1207 maonyo: 
+1208 jumbe za taarifa: 
+1209 Tazama jumbe
+1210 inaonyesha jinsi kikokotoo kilivyosoma kila safu mlalo
+1211 Kiolezo hakina fomula
+1212 Kamusi ya rangi za foili
+1213 Kiolezo hakitegemei mipangilio ya sasa ya hesabu
+1214 mipangilio chaguomsingi
+1215 Kiolezo kina mifano TOFAUTI, si agizo halisi
+1216 hili linatarajiwa
+1217 Mahitaji ya kitabu cha kazi
+1218 faili za muda
+1219 safu mlalo ya vichwa
+1220 hitilafu
+1221 Vichwa vya safu lazima viwe vya kipekee
+1222 Safu zinaweza kuwa kwa mpangilio wowote
+1223 Safu zinazohitajika
+1224 Hiari
+1225 Safu mlalo tupu kabisa huruka
+1226 Kikokotoo hakibadilishi kitabu cha kazi cha ingizo
+1227 Kanuni za kuingiza data
+1228 Tupu inamaanisha
+1229 nafasi za ziada na zisizovunjika hufupishwa
+1230 Herufi kubwa/ndogo na herufi za Kisirilliki/Kilatini zinazofanana kwa sura
+1231 hazifanyi majina
+1232 tofauti
+1233 Mbele / nyuma
+1234 kabla ya “+” ya kwanza ni mbele
+1235 kila kitu baada yake ni nyuma
+1236 Thamani za ustahimilivu DAIMA ni asilimia
+1237 Kwa kila safu
+1238 Jina tupu
+1239 onyo
+1240 Kikomo cha kalibu za foili
+1241 HAIKUBALI
+1242 Imekubaliwa kwa onyo
+1243 Ingizo lenye utata
+1244 kikokotoo kitasoma
+1245 Jumbe za kikokotoo
+1246 Mtiririko wa kazi
+1247 Hifadhi kitabu cha kazi cha .xlsx chenye thamani
+1248 Safu mlalo: 
+1249 Sehemu:
+1250 Wino:
+1251 Foili:
+1252 Vanishi:
+1258 {0} — kinyume
+1259 {0} (= chaguomsingi)
+1260 {0}: Ndiyo
+1261 {0}: Hapana
+1262 HITILAFU: {0}
+1263 HITILAFU {0}
+1264 N iliyoshirikiwa: kikundi {0} — njia mbadala ya “idadi kamili”
+1265 Mipangilio mbadala: kikundi {0}
+1266 Nini kinazuia uboreshaji: kikundi {0}
+1267 Gharama ya mipangilio: kikundi {0}, {1}
+1268 mpangilio {0}
+1269 mipangilio {0}
+1270 Uboreshaji: hatua {0} (mipangilio {1})
+1271 Njia mbadala: {0}/{1} (michakato: {2})
+1272 Njia mbadala: {0}/{1}
+1273 Jozi na utafutaji: {0}/{1} (michakato: {2})
+1274 Jozi na utafutaji: {0}/{1}
+1276 Matokeo: {0}
+1277 Njia: {0}
+1278 Ulinganisho: {0}
+1279 Hitilafu: {0}
+1280 Ripoti: {0}
+1281 Imeghairiwa na mtumiaji. Faili zisizokamilika zimeondolewa: {0}
+1282 Hali: {0} · ukaguzi wa ndani SAWA ({1}/{2}) · mipangilio: {3} (kikomo cha chini {4}) · karatasi halisi: {5} · sek {6}
+1283 Ukaguzi wa ndani: HITILAFU ({0}) — tazama ukurasa wa “Ukaguzi wa ndani”
+1284 Matokeo hayakufaulu ukaguzi wa ndani: {0}
+1285 Mipangilio: {0} (kikomo cha chini {1}; kiwango cha chini kilichothibitishwa: {2}) · karatasi halisi: {3} · ukiukaji: {4}
+1286   {0}. na. {1} {2} — mipangilio {3}, karatasi halisi {4}
+1287 Muda: {0} · miito ya CP-SAT: {1}, kikomo cha muda kimefikiwa: {2}
+1288 {0} — sek {1} ({2} %)
+1289 Onyo: miito {0} ya kitatuzi ilisimamishwa na muda halisi na si kikomo cha kuamua mapema — sehemu hii ya matokeo inaweza kutofautiana kwenye kompyuta nyingine (ukurasa wa “Muda wa kila hatua”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; mbadala wa PuLP/HiGHS/CBC (bila CP-SAT tu): ongeza kikomo cha muda cha mshauri.
+1290 Ukaguzi wa kitabu cha kazi cha ingizo: {0}
+1291 Njia mbadala na. {0} “{1}” imetumika: {2}
+1292 Faili: {0}. Chagua safu mlalo na ubofye “Tumia iliyochaguliwa”.
+1293 Kikokotoo cha mipangilio • Print Plan Solver {0}
+1294 Akiba ya kitatuzi imefutwa (faili: {0}).
+1295 imechaguliwa: {0} (haitumiki: “Sehemu za akiba” = Hapana)
+1296 imechaguliwa: {0}
+1297 Kiolezo cha ingizo: hitilafu — {0}
+1298 Vigezo vina hitilafu: {0}
+1299 Faili haikupatikana: {0}
+1300 Faili ya mipangilio: {0}
+1301 settings.json imeharibika ({0}) — mipangilio chaguomsingi imetumika. Faili haikubadilishwa.
+1302 user_settings.json imeharibika ({0}) — mipangilio chaguomsingi imetumika.
+1303 Mipangilio yangu (user_settings.json) ina hitilafu: {0} — thamani chaguomsingi zimetumika.
+1304 {0}–{1}, chaguomsingi {2}
+1305 Kuanzia {0} hadi {1} sekunde. Chaguomsingi {2} sek.
+1306 Imewekwa na hali ya “{0}” ({1}). Ili kubadilisha, chagua hali ya “Mwongozo”.
+1307 Kori za CPU: {0} — inapendekezwa: “{1}”. {2}
+1308 hadi ~{0} {1} kwa kila kikundi cha sehemu + uboreshaji {2}; njia mbadala — hadi ~{3} kwa kila kikundi katika kila tukio
+1309 Kiwango cha mashine (settings.json → machine pekee): idadi ya juu ya njia za foili (vipachiko) = {0}.
+1310 “{0}”: “{1}” haiwezekani kwa mipangilio ya sasa — “{2}” imechaguliwa.
+1311 Imefifishwa “{0}”: {1}.
+1312 Haitumiki “{0}”: {1}.
+1313 Print Plan Solver {0}. Kumbukumbu kamili ya mabadiliko iko katika CHANGELOG.md.
+1314 toleo {0}
+1315 Kiolezo cha ingizo: {0}
+1316 Mwongozo wa masharti: {0}
+1317 Safu mlalo za mfano: {0}; jumbe za kikokotoo kwa kiolezo: hitilafu {1}, maonyo {2} (kwa makusudi — tazama ukurasa wa “Mwongozo wa safu mlalo”).
+1318 Folda: {0}
+1320 {0} (haipo kwenye kitabu cha kazi cha ingizo)
+1321 Haijajazwa: {0}
+1322 Modeli kamili (OR-Tools CP-SAT) kwa kila kikundi (heuristiki: {0} → mipangilio {1})
+1323 Modeli kamili ({0}) kwa kila kikundi (heuristiki: {1} → mipangilio {2})
+1324 {0} → heuristiki (mbadala pekee)
+1325 PuLP/HiGHS: highspy imeshindwa kupakiwa: {0}
+1326 Mipangilio kabla/baada: {0} → {1}; nje ya ustahimilivu: {2}; juu ya N yenye ustahimilivu: {3}; karatasi halisi: {4}
+1327 SAWA ({0}/{1})
+1328 VM mzunguko 1: {0}; VM mzunguko 2: {1}; UV: {2}
+1329 mbele — {0}
+1330 nyuma — {0}
+1332 OR-Tools CP-SAT: sehemu {0} zaidi zenye ustahimilivu kuliko inavyoruhusiwa — ongeza “{1}” au ruhusu michanganyiko
+1333 N iliyoshirikiwa imegawanywa kati ya vikundi (haitoshi kwa vyote): kikundi — {0}
+1334 kikomo cha chini kimefikiwa ({0})
+1335 Ili kupata {0} badala ya {1}: chaguo A — ziada pekee: {2}
+1336 Chaguo B — upungufu pekee: {0}. Ustahimilivu mahususi wa sehemu — safu za PartTolPlusPct / PartTolMinusPct, au hali ya “mipangilio ya chini kabisa”.
+1337 Chaguo B — upungufu pekee: {0}
+1338 haiwezekani hata kwa makubaliano hadi {0} % ya idadi (imethibitishwa)
+1339 haiwezekani hata kwa makubaliano hadi {0} % ya idadi (haijathibitishwa ndani ya kikomo cha muda)
+1340 “{0}” = Inaruhusiwa: jozi +{1} katika kikundi, jozi +{2} na vikundi vingine (tazama “Njia mbadala za hesabu” na “Kuzuia vikundi”)
+1341 Chini ya {0} haiwezekani: sehemu nyingi hivyo za kikundi haziendani kwa jozi (wino, vanishi, foili, embossing).
+1342 nyuma: {0}
+1343 wino {0} pamoja > {1}
+1345 Imeondolewa na swichi: {0}
+1346 kik. {0}: {1}
+1347 kwa idadi ileile ya mipangilio, bila ukiukaji na karatasi zisizozidi +{0} % — haikupatikana ndani ya kikomo cha muda cha mshauri; vikundi vyenye ukiukaji wa ustahimilivu au karatasi ya sehemu havizingatiwi
+1348 ndiyo: mpangilio −{0}
+1349 mipangilio {0}, karatasi halisi {1}
+1350 Ndani ya ustahimilivu, lakini zaidi ya sehemu {0}: zilizochapishwa {1}, zinazoruhusiwa {2}
+1351 Ndani ya ustahimilivu, lakini zaidi ya sehemu {0}
+1352 Idadi iko ndani ya ustahimilivu, lakini sehemu nyingi kuliko zinazoruhusiwa zinatofautiana na idadi iliyoagizwa ({0}) — ongeza N au ruhusu michanganyiko
+1353 Foili imewekwa katika muundo wa zamani wa “Foil” (rangi na kipengele katika jina moja; safu mlalo: {0})
+1354 Hakuna viwango vya maandalizi ya mashine kwa wino {0} — kundi la wino {1} lilitumika
+1355 {0}: zilizochapishwa {1}, zinazoruhusiwa {2}
+1356 Sehemu: {0}, idadi: vipande {1}, vikundi vinavyoendana: {2}, mipangilio angalau: {3}
+1357 Hitilafu: {0}, maonyo: {1}. Kitabu cha kazi kinaweza kuhesabiwa.
+1358 Hitilafu: {0}, maonyo: {1}. Rekebisha hitilafu katika kitabu cha kazi cha ingizo kabla ya kuhesabu.
+1359 “Vipengele vya kugonga foili moto” = “{0}”: ina dokezo / tarehe “{1}”
+1360 “Nafasi za kalibu ya foili” = {0} → 0 baada ya kushusha — hakuna kikomo
+1361 “Nafasi za kalibu ya foili” = {0}, lakini hakuna foili iliyobainishwa — nambari inapuuzwa na haizuii uwekaji
+1362 “Rangi ya foili” = “{0}”: rangi haijatambuliwa
+1363 “Rangi ya foili” = “{0}”: inafanana na “{1}”, lakini ina maneno ya ziada “{2}” — imekubaliwa kama malighafi tofauti (roli ya foili) “{3}”
+1364 “Rangi ya foili” = “{0}”: inafanana na “{1}”, lakini ina maneno ya ziada “{2}”
+1365 Zaidi ya “+” moja katika wino / vanishi (safu mlalo: {0})
+1366 Vipengele vya kugonga foili moto: majina yanayofanana yenye tahajia tofauti yameunganishwa: {0}
+1367 Rangi ya foili (kama ilivyo kwenye faili): majina yanayofanana yenye tahajia tofauti yameunganishwa: {0}
+1368 Embossing: majina yanayofanana yenye tahajia tofauti yameunganishwa: {0}
+1369 Wino zinazofanana zenye tahajia tofauti zimeunganishwa: {0}
+1370 {0}: majina yanayofanana yenye tahajia tofauti yameunganishwa: {1}
+1371 Acha rangi pekee kwenye safu; muundo / kalibu huenda kwenye “Vipengele vya kugonga foili moto”. Vinginevyo ni malighafi tofauti “{0}”
+1372 {0}: “{1}” haifanani na jina la vanishi
+1373 Wino zilizotenganishwa kwa koma — zimesomwa kama wino tofauti (safu mlalo: {0})
+1374 Foili “{0}”: malighafi haijatambuliwa — imekubaliwa kama malighafi tofauti “{1}”
+1375 Foili “{0}”: jina lina dokezo / tarehe “{1}”
+1376 Kitabu cha kazi cha ingizo hakikupatikana: {0}
+1377 mipangilio {0}, karatasi halisi {1}, ziada vipande {2}
+1378 mbaya kuliko na. {0}
+1379 ustahimilivu: {0}
+1380 idadi kamili: {0}
+1381 jozi mpya kwenye karatasi: {0}
+1382 jozi zilizotenganishwa: {0}
+1383 mipangilio −{0} kwa karatasi halisi +{1} (karatasi {2} kwa kila mpangilio)
+1384 mipangilio +{0} kwa karatasi halisi −{1}
+1385 idadi ileile ya mipangilio, karatasi halisi −{0}
+1386 idadi ileile ya mipangilio, karatasi halisi +{0} — mbaya zaidi
+1387 ★ upunguzaji wenye faida zaidi wa mipangilio: {0}
+1388 Embossing kwenye karatasi: {0}
+1389 Vipengele vya foili katika njia moja: {0}
+1390 Debossing kwenye karatasi: {0}
+1391 Ustahimilivu wa ziada {0} %
+1392 Ustahimilivu wa upungufu {0} %
+1393 Karatasi za chini kwa kila mpangilio {0}
+1394 Ustahimilivu kwa sehemu {0}
+1395 Sehemu katika mipangilio isiyozidi {0}
+1396 Mchanganyiko wa CMYK na Pantone umeruhusiwa + ustahimilivu wa ziada {0} %
+1397 Mchanganyiko wa CMYK na Pantone umeruhusiwa + ustahimilivu kwa sehemu {0}
+1398 Jozi: {0} + {1}
+1399 Utafutaji: ustahimilivu wa chini kabisa wa ziada {0}
+1400 Utafutaji: ustahimilivu wa chini kabisa wa upungufu {0}
+1401 {0} = {1} (sasa {2})
+1402 thamani zilizokaguliwa: {0}
+1403 hali: haijathibitishwa — haikupatikana ndani ya {0} katika kikomo kifupi cha muda
+1404 Ushauri wa kikundi {0}, chaguo {1}: {2}
+1405 na. {0} juu ya {1} %
+1406 na. {0} chini ya {1} %
+1407 Si mipangilio ya programu: {0}
+1408 sehemu: {0}
+1409 kiwango cha chini {0}
+1410 ingizo {0}, muhtasari {1}
+1411 Kila sehemu ndani ya ustahimilivu (+{0} % / −{1} %, ustahimilivu mahususi wa sehemu)
+1412 Kila sehemu ndani ya ustahimilivu (+{0} % / −{1} %)
+1413 Wino kwa kila upande ≤ {0} na “Idadi ya wino” = upande mkubwa zaidi
+1414 Mchoro: malighafi moja ya foili kwa kila njia{0}; kikomo cha njia za foili
+1415 hali {0}
+1416 vikundi {0} / {1}
+1417 {0} zinazojirudia
+1418 Sehemu zenye idadi ≠ iliyoagizwa ≤ N ({0}); “Ndani ya ustahimilivu” katika “Muhtasari wa sehemu” = hesabu huru
+1419 kwa ustahimilivu: {0}, zinazoruhusiwa: {1}, “Ndani ya ustahimilivu”: {2}
+1420 kurasa {0}, mipangilio {1}
+1421 ushauri uliokaguliwa: {0}
+1422 gridi safu {0}, maelezo ya alama kuanzia {1}
+1423 “Kanuni”: jiometri ya karatasi = vigezo vya utekelezaji ({0} × {1} = {2})
+1424 Kila sehemu katika mipangilio isiyozidi “Idadi ya juu ya mipangilio kwa kila sehemu” ({0}); safu za “Muhtasari wa sehemu” = hesabu huru
+1425 kiwango cha juu: {0}
+1426 vipengele vifupi: {0}
+1427 Kikundi {0} (sehemu {1})
+1428 Kikundi {0} (sehemu {1}) — “idadi kamili” (N iliyoshirikiwa)
+1429 mipangilio: {0}
+1430 hatua zilizokubaliwa: {0}
+1431 kikundi {0}: kiini cha kutowezekana, hesabu {1}, katika kiini {2}
+1432 kikundi {0}: {1}
+1433 michakato: {0}
+1434 matukio yaliyohesabiwa upya: {0}
+1435 yanayofanana kwa vigezo (matokeo yamechukuliwa kutoka la kwanza): {0}
+1436 jumla ya muda wa michakato ya wafanyakazi sek {0}

@@ -1,0 +1,2434 @@
+{
+  "locale": "hu",
+  "name": "Magyar",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lakk",
+      "matt",
+      "fényes",
+      "vizes",
+      "uv",
+      "gyöngyház",
+      "glitter",
+      "textúra",
+      "struktúra",
+      "homok",
+      "metál",
+      "alapozó"
+    ]
+  },
+  "sheets": {
+    "types": "Ívtípusok",
+    "schemes": "Sémák",
+    "matrix": "Elosztási mátrix",
+    "summary": "Alkatrészek összesítése",
+    "check": "Ellenőrzés",
+    "selfcheck": "Önellenőrzés",
+    "variants": "Számítási változatok",
+    "problems": "Problémák",
+    "parts": "Alkatrészek",
+    "rules": "Szabályok",
+    "reserve": "Típustartalék",
+    "blocking": "Csoportok blokkolása",
+    "price": "Típusköltség",
+    "alts": "Alternatív elrendezések",
+    "blockers": "Akadályok",
+    "timing": "Lépések időtartama",
+    "variant_chart": "Változatok diagramja"
+  },
+  "common_text": {
+    "Перевірка": "Ellenőrzés",
+    "Деталі": "Alkatrészek",
+    "ВД лак 1-ий прогін": "Vizes lakk, 1. menet",
+    "ВД-лак 2-ий прогін": "Vizes lakk, 2. menet",
+    "Конгрев": "Dombornyomás",
+    "Код": "Kód",
+    "Чистих аркушів": "Nettó ívek",
+    "Так": "Igen",
+    "Ні": "Nem",
+    "Дозволено": "Engedélyezett",
+    "Заборонено": "Tiltott",
+    "Тільки однорідний аркуш": "Csak homogén ív",
+    "Один елемент + без конгреву": "Egy elem dombornyomás nélkül",
+    "Будь-який мікс": "Bármilyen keverék",
+    "Разом із деталями без Debossing": "Mélynyomás nélküli alkatrészekkel együtt",
+    "У стовпці лише один елемент": "Csak egy elem egy sávban",
+    "Один елемент і деталі без фольги": "Egy elem és fólia nélküli alkatrészek",
+    "Різні елементи фольги, крім деталей без фольги": "Különböző fóliaelemek sima alkatrészek nélkül",
+    "Різні елементи фольги + елементи без фольги": "Különböző fóliaelemek és sima alkatrészek",
+    "Легкий": "Könnyű",
+    "Середній": "Közepes",
+    "Важкий": "Nehéz",
+    "Ручний": "Kézi",
+    "Матеріал фольги": "Fólia anyaga",
+    "Мікс УФ-лаку з деталями без УФ": "UV-lakk keverése UV nélküli alkatrészekkel",
+    "Конгрев на аркуші": "Dombornyomás az íven",
+    "Debossing на аркуші": "Mélynyomás az íven",
+    "Резерв типів і порадник": "Típustartalék és tanácsadó",
+    "УФ-лак (лице)": "UV-lakk (előoldal)",
+    "Вхідний файл": "Bemeneti munkafüzet",
+    "Скасувати розрахунок": "Számítás megszakítása",
+    "Зупинка…": "Leállítás…",
+    "Файл налаштуваннь": "Beállításfájl",
+    "Застосувати вибраний": "A kijelöltek alkalmazása",
+    "Типів аркушів": "Elrendezések",
+    "Рівень": "Szint",
+    "Рядок": "Sor",
+    "Повідомлення": "Üzenet",
+    "Читання та перевірка даних": "Adatok beolvasása és ellenőrzése",
+    "Самоперевірка результату": "Az eredmény önellenőrzése",
+    "Скасовано користувачем.": "A felhasználó megszakította.",
+    "Розрахунок скасовано": "A számítás megszakítva",
+    "Зупинка розрахунку…": "A számítás leállítása…",
+    "Є порушення": "Szabálysértések vannak",
+    "ПОМИЛКА": "HIBA",
+    "Помилка": "Hiba",
+    "Попередження": "Figyelmeztetés",
+    "Основний результат": "Fő eredmény",
+    "Проблем не виявлено": "Nem találtunk problémát",
+    "Етап": "Lépés",
+    "Старт, с": "Kezdés, mp",
+    "Тривалість, с": "Időtartam, mp",
+    "Час процесора, с": "Processzoridő, mp",
+    "Процесор / тривалість": "Processzor / időtartam",
+    "Викликів CP-SAT": "CP-SAT-hívások",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-hívások (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Időkorlát elérve",
+    "Оптимум доведено": "Optimum igazolva",
+    "Кількість": "Darabszám",
+    "Примітка": "Megjegyzés",
+    "Найкращі (Парето)": "Legjobb (Pareto)",
+    "Інші": "Egyéb",
+    "так": "igen",
+    "ні": "nem",
+    "Елементи тиснення фольгою": "Forró fóliázás elemei",
+    "Застосувати варіант": "Változat alkalmazása",
+    "введіть числа секунд": "adja meg a másodperceket számként",
+    "Помилка автооновлення": "Hiba az automatikus frissítésnél",
+    "очікувався JSON-об’єкт": "JSON-objektumot vártunk",
+    "Не вдалося прибрати тимчасовий updater": "Az ideiglenes frissítő nem távolítható el",
+    "Не вдалося записати журнал автооновлення": "A frissítési napló nem írható",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "A kapcsolópárok, amelyek a legjobban megváltoztatták az eredményt; 0 = ne számoljon.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatikus: legfeljebb 4 folyamat, 2 processzormagonként egy; 1 = egymás után.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT munkaszálak. Determinisztikus módban az eredményt ez a szám (nem a gép magjai) határozza meg.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hány másik elrendezést mutasson ugyanannyi elrendezéstípussal („Alternatív elrendezések” lap); 0 = ne keressen.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Másik géppel való összehasonlításhoz: „A megoldó gyorsítótára” = Igen — a számítás kezdete ezen a gépen a korábbi futtatásoktól függ. Mindkét gépen azonos eredményhez állítsa „A megoldó gyorsítótára” = Nem („Megoldó és idő” fül), és számolja újra.",
+    " (різні елементи і деталі без фольги дозволені)": " (különböző elemek és fólia nélküli alkatrészek engedélyezettek)",
+    " (різні елементи, без деталей без фольги)": " (különböző elemek, fólia nélküli alkatrészek nélkül)",
+    " і один елемент фольги (деталі без фольги дозволені)": " és egy fóliaelem (fólia nélküli alkatrészek engedélyezettek)",
+    " і один елемент фольги без деталей без фольги": " és egy fóliaelem fólia nélküli alkatrészek nélkül",
+    "1 Читання входу і норм": "1 A bemenet és a normák beolvasása",
+    "10 Excel-результат": "10 Excel-eredmény",
+    "11 PDF схем": "11 PDF-sémák",
+    "12 Самоперевірка V01–V54": "12 Önellenőrzés V01–V54",
+    "2 Евристика": "2 Heurisztika",
+    "3 Точна модель по групах": "3 Pontos modell csoportonként",
+    "4 Порадник «що прибере тип»": "4 Tanácsadó „mi szüntet meg egy elrendezést”",
+    "5 Блокування груп": "5 Csoportok blokkolása",
+    "6 Ціна типів": "6 Az elrendezés költsége",
+    "7 Альтернативні розкладки": "7 Alternatív elrendezések",
+    "8 Що заважає": "8 Mi akadályozza a javítást",
+    "9 Варіанти розрахунку": "9 Számítási változatok",
+    "CMYK і Pantone": "CMYK és Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: először a legkevesebb elrendezés, utána az ívek",
+    "Debossing і без": "Mélynyomás és anélkül",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: a minimum globálisan igazolva",
+    "PDF схем існує, сторінок = типів": "A PDF-sémák léteznek, oldalak = elrendezések",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "„Alternatív elrendezések” (teljes ellenőrzés v3.3.0): minden elrendezés teljes; festékek, lakkok, CMYK/Pantone, dombornyomás, mélynyomás, összeférhetőség, klisék, fóliasávok; alkatrészenkénti elrendezéskorlát; a csoport minden alkatrésze lefedve; tűrés és közös N; a gépbeállítással együtt számolt ívek legfeljebb +% a fő eredményhez képest",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "„Megvásárlandó klisék” = legnagyobb pozíciószám egy elrendezésen − a bemenet klisei; vásárlás nélkül — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "„Fóliaklisé pozíciók”: az alkatrész pozíciói az elrendezésen nem haladják meg",
+    "«Резерв типів» присутній": "A „Típustartalék” jelen van",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "„Típustartalék”: az elrendezések összege = eredmény; korlát ≤ elrendezések; a korlátok összege = „Ellenőrzés”; csoportok = független számlálás",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "„Ívtípusok”: Code és New Item number — ugyanazok az alkatrészek, sorrend és pozíciók, mint az „Alkatrészek az íven” lapon; mindegyik új sorban",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "„Ívtípusok”: mindkét vizes lakk menet / UV-lakk / fólia / dombornyomás — pozíciók az íven; „Lakkok” — oldalanként; „…: alkatrészek” — az egyes alkatrészek „#sz.:pozíciók” adata",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "„Típusköltség”: „Pareto = igen” csak a nem dominált soroknál; a fő eredmény sora = az eredmény",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Alkatrészspecifikus tűrések: „Az alkatrész tűrése, %” = bemeneti értékek",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Tájékoztatás — nincs teendő",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Tájékoztatás — a kis- és nagybetű, a felesleges szóközök és a cirill/latin hasonmás betűk nem teszik mássá a lakkot vagy a fóliát",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Tájékoztatás: 0 vagy üres = az alkatrész pozícióinak száma az íven nem korlátozott",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Tájékoztatás: a 3.6.7-hez hasonlóan számolva. Ajánlott a „Fólia színe” és a „Forró fóliázás elemei” oszlop (átalakítás: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Tájékoztatás; adja meg a példányszámot, ha az alkatrészre szükség van",
+    "Інших розкладок не знайдено": "Nem találtunk más elrendezést",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Gépbeállítási normák nélkül",
+    "Без точної моделі (лише евристика)": "Pontos modell nélkül (csak heurisztika)",
+    "ВД лак 1-ий прогін (зворот)": "Vizes lakk, 1. menet (hátoldal)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "2. menetű vizes lakk és anélkül",
+    "ВД-лак 2-ий прогін (зворот)": "Vizes lakk, 2. menet (hátoldal)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Változatok: „Nettó ívek különbsége” = nettó − a fő eredmény nettója; „legjobb (Pareto)” = nem dominált; a következtetés a nettó ívek alapján",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Változatok: az „alapértelmezett beállítások” ugyanazzal a módszerrel számolva, mint a fő eredmény",
+    "Варіанти: метод стандартного рядка": "Változatok: az alapértelmezett sor módszere",
+    "Варіанти: перший рядок = основний результат": "Változatok: az első sor = a fő eredmény",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Változatok: a nettó ívek különbsége, Pareto, következtetés",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nem találtunk a fő eredménynél jobb, szabálysértésmentes változatot.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "A bemeneti munkafüzet változatlan (SHA-256 előtte = utána)",
+    "Відхилення і % відхилення пораховані правильно": "A különbség és a különbség % helyesen van kiszámítva",
+    "Деталь на будь-якій кількості типів аркушів": "Egy alkatrész tetszőleges számú elrendezésen",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Az íven elhelyezett alkatrésznél nincs „nem helyezhető el” üzenet; az a fóliaelem, amelynek klisei nem töltik ki a sávot, csak klisévásárlással vagy részleges ívvel helyezhető el (a sávban csak ő és üres pozíciók vannak)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Raktári alkatrészek: csak a kiválasztott alkatrészeknek nincs többletkorlátja; a többlet nem számít bele az N-be; állapot: „Raktár”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Két oldalon nyomtatott és csak előoldalon nyomtatott alkatrészek együtt",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Hátoldallal és hátoldal nélküli alkatrészek — a kapcsoló szerint",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Különböző összeférhetőségi csoportok alkatrészei soha nem osztoznak íven",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Az első „+” előtt az előoldal, utána minden a hátoldal. Ellenőrizze az „Alkatrészek” lapot",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Adjon kulcsszót a settings.json → foil_materials részhez, vagy javítsa a színt (ezüst / arany …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Adjon kulcsszót a settings.json → foil_materials részhez, vagy javítsa a nevet (ezüst / arany …)",
+    "Допуск угору деталі, %": "Alkatrész többlet-tűrése, %",
+    "Допуск униз деталі, %": "Alkatrész hiány-tűrése, %",
+    "Доуточнення 2–3 типів": "2–3 elrendezés finomítása",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Nincs teendő; ha az alkatrész fóliás, töltse ki a „Fólia színe” mezőt",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heurisztika (a pontos megoldók ki vannak kapcsolva vagy nincsenek telepítve)",
+    "Елементи фольги в одному потоці": "Fóliaelemek egy sávban",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Egyetlen alkatrész sem 0 db (kivéve a független módon megerősített „nem helyezhető el” eseteket, indoklással a „Problémák” lapon)",
+    "З нормами приладки": "Gépbeállítási normákkal",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Egy változat beállításainak alkalmazásához használja a „Változat alkalmazása…” parancsot.",
+    "Калькулятор розкладки": "Elrendezésszámoló",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Minden elrendezés: alkatrészpozíciók + üres = az ív pozíciói; üres csak akkor, ha részleges ív megengedett",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Az eredményben nincs „Gépbeállítás” / „Kiadandó ívek” oszlop vagy sor; nincsenek rejtett oszlopok",
+    "Колір фольги (як у файлі)": "Fólia színe (ahogy a fájlban van)",
+    "Макс. позицій на аркуші (фольга)": "Legnagyobb pozíciószám egy íven (fólia)",
+    "Матриця розподілу = позицій × аркушів": "Elosztási mátrix = pozíciók × ívek",
+    "Мікс CMYK і Pantone": "CMYK és Pantone keverése",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Fólia és fólia nélküli alkatrészek egy íven",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "2. menetű vizes lakkos és anélküli alkatrészek",
+    "Надруковано = сума по типах": "Nyomtatott = az elrendezések összege",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "A legjobb szabálysértésmentes változatok („Számítási változatok” lap):",
+    "Недодрук, шт": "Hiány, db",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Nincs két azonos elrendezés (összevonásra kerültek volna)",
+    "Немає жодної деталі": "Nincsenek alkatrészek",
+    "Немає жодної деталі з тиражем більше нуля": "Nincs nullánál nagyobb példányszámú alkatrész",
+    "Немає файла норм": "Nincs normafájl",
+    "Обрано": "Kiválasztva",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Az eltérő megjegyzésű azonos elemek különböző klisének számítanak — ha ugyanaz a klisé, törölje a megjegyzést",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Becslés az aktuális beállításokkal; a pontos minimum a számítás után derül ki",
+    "Пари перемикачів і пошук N / допуску": "Kapcsolópárok és N / tűrés keresése",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Ellenőrizze az értéket — lehet, hogy megjegyzés, nem lakk (a különböző „lakkú” alkatrészek nem kerülnek egy ívre)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Ellenőrizze a festékek számát az „Alkatrészek” lapon; a szabványos elválasztó a „;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Adja át mindkét fájlt az MI-nek: a sablon a formátumot, a leírás a feltételeket mutatja.",
+    "Порадник: застосована порада прибирає тип": "Tanácsadó: az alkalmazott tanács megszüntet egy elrendezést",
+    "Порадник: застосована порада справді прибирає тип": "Tanácsadó: az alkalmazott tanács valóban megszüntet egy elrendezést",
+    "Порушень допуску": "Tűrésszabálysértések",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Keresés: a tűrést használó alkatrészek legkisebb N-je szabálysértés nélkül",
+    "Пошук: найменше достатнє N деталей з допуском": "Keresés: a tűrést használó alkatrészek legkisebb elegendő N-je",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "A vizes lakk 1. és 2. menetének szabályai oldalanként",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "CMYK / Pantone szabály (elő- és hátoldal külön)",
+    "Правило різних матеріалів фольги": "A különböző fóliaanyagok szabálya",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Szabály: fólia és fólia nélküli alkatrészek egy íven",
+    "Пропущено: тираж = 0": "Kihagyva: példányszám = 0",
+    "Пул розкладок: головна модель": "Elrendezéskészlet: fő modell",
+    "Пул розкладок: збір": "Elrendezéskészlet: gyűjtés",
+    "Підсумки «Перевірки» = сумам по типах": "Az „Ellenőrzés” összegei = az elrendezések összegei",
+    "Підсумок": "Összegzés",
+    "Різниця чистих аркушів": "Nettó ívek különbsége",
+    "Різні матеріали фольги": "Különböző fóliaanyagok",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Egyetlen alkatrész vagy szabály sem szüntetett meg elrendezést",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Alapértelmezett beállítások (ugyanaz a módszer, rövid időkorlát)",
+    "Статус відповідає порушенням": "Az állapot megfelel a szabálysértéseknek",
+    "Створено два файли:": "Két fájl jött létre:",
+    "Схема є для кожного типу": "Minden elrendezéshez van séma",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Séma: a fejlécben a festékek száma = „Ívtípusok”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Séma: a Fól. / Domb. / Mély. / VL 1 / VL 2 / UV / CMYK / P / Hátoldal jelölések megfelelnek az alkatrésznek (elő- és hátoldal)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Séma: egy fóliaanyag sávonként; a fóliasávok korlátja",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Séma: minden cella, az alkatrészszámok = az elrendezés pozíciói",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Sémák (Excel) „kiadandó … ív” nélkül; a sémák fejlécei csak nettó íveket mutatnak",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Sémák: a jelmagyarázatban a Code, a New Item number és a „Fólia (szín)” = a bemeneti munkafüzet",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Sémák: a jelmagyarázat a rács jobb oldalán, egy üres oszlop után van, és nem fedi át a sémát",
+    "Сценарії по одному параметру": "Egyparaméteres forgatókönyvek",
+    "Так — глобально": "Igen — globálisan",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "A „Nettó ívek” kifejezés az egész eredményben használatos (a régi kifejezés hiányzik)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Elrendezések ↔ nettó ívek (zöld — legjobb, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Példányszám = 0 — a sor ki lesz hagyva",
+    "Тираж кожного типу ≥ мінімуму": "Minden elrendezés példányszáma ≥ minimum",
+    "УФ і без УФ": "UV és UV nélkül",
+    "УФ-лак (зворот)": "UV-lakk (hátoldal)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV-lakk: oldalanként legfeljebb egy típus; keverési szabály",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV-lakk: az „Ívtípusok” pozíciói = az UV-s alkatrészek pozíciói",
+    "Увага": "Figyelem",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "A bemenet minden alkatrésze szerepel az összegzésben, a példányszámok egyeznek",
+    "Усі листи результату присутні": "Az eredmény minden lapja jelen van",
+    "Усі мікси дозволені": "Minden keverés engedélyezett",
+    "Усі мікси заборонені": "Minden keverés tiltott",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "A .variants.json fájl („Változat alkalmazása” gomb) = a „Számítási változatok” lap",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "A .variants.json fájl = a „Számítási változatok” lap",
+    "Фарби (зворот)": "Festékek (hátoldal)",
+    "Фарби (лице)": "Festékek (előoldal)",
+    "Фольга (елемент-кліше)": "Fólia (klisé-elem)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Fólia és dombornyomás: az „Ívtípusok” pozíciói = alkatrészek",
+    "Цей варіант не можна застосувати як параметри програми": "Ez a változat nem alkalmazható a program beállításaiként",
+    "Ціна типів (типи ↔ аркуші)": "Az elrendezés költsége (elrendezések ↔ ívek)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Részben kapcsolóval; a többi párt a festékek / lakkok blokkolják (rögzített szabályok)",
+    "Що зробити": "Teendő",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Ha ugyanaz a szín, hagyja az oszlopban csak a színt, a mintát / kliséet pedig vigye át a „Forró fóliázás elemei” oszlopba; ha más fólia (kivitel, márka), adja hozzá a settings.json → foil_materials részhez",
+    "без змін": "nincs változás",
+    "без порушень": "szabálysértések nélkül",
+    "блакитно-сірий": "kékesszürke",
+    "бузковий": "orgona",
+    "білий — без фольги": "fehér — fólia nélkül",
+    "варіанти вимкнено": "a változatok ki vannak kapcsolva",
+    "вимкнено": "kikapcsolva",
+    "гірше за всіма показниками": "minden mutatóban rosszabb",
+    "для −1 типу": "−1 elrendezéshez",
+    "евристика (лише резерв)": "heurisztika (csak tartalék)",
+    "закупівля кліше: ні": "klisévásárlás: nem",
+    "закупівля кліше: так": "klisévásárlás: igen",
+    "збігається з поточними параметрами": "megegyezik az aktuális beállításokkal",
+    "зі зворотом і без звороту": "hátoldallal és anélkül",
+    "колір не розпізнано": "fel nem ismert szín",
+    "конгрев і без конгреву": "dombornyomás és anélkül",
+    "краще за всіма показниками": "minden mutatóban jobb",
+    "ледь блакитний": "halványkék",
+    "лимонний": "citromsárga",
+    "мінімум аркушів доведено": "a minimális ívszám igazolva",
+    "найкраще знайдене за ліміт часу (не доведено)": "az időkorláton belül talált legjobb (nem igazolt)",
+    "найкращий (Парето)": "legjobb (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "nincs hatással erre a megrendelésre: egyetlen alkatrészpár összeférhetősége sem változik",
+    "не встановлено (ліміт часу)": "nem megállapított (időkorlát)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "nem megállapított — növelje a „Mi akadályozza a javítást” korlátot, és számolja újra",
+    "не допомагає (доведено)": "nem segít (igazolva)",
+    "не заважає: план на 1 тип менше існує і без поступок": "nem akadály: eggyel kevesebb elrendezésű terv engedmények nélkül is létezik",
+    "не перераховувався": "nem lett újraszámolva",
+    "немає значень для перевірки": "nincs ellenőrizendő érték",
+    "несумісні деталі": "összeférhetetlen alkatrészek",
+    "ні (доведено)": "nem (igazolva)",
+    "ні (може бути менше)": "nem (lehet kevesebb)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "azonos eredmény csak akkor garantált, ha mindkét gépen ugyanaz a bemeneti munkafüzet, beállításfájl, megoldóverzió, és a „A megoldó gyorsítótára” = Nem (vagy törölt gyorsítótár)",
+    "оранжево-коричневий": "narancsbarna",
+    "основний результат": "fő eredmény",
+    "потоки фольги": "fóliasávok",
+    "пошук без результату": "keresés eredmény nélkül",
+    "правило": "szabály",
+    "прибирає 1 тип": "megszüntet 1 elrendezést",
+    "розкладка та сама": "ugyanaz az elrendezés",
+    "різні Debossing": "különböző mélynyomások",
+    "різні УФ-лаки": "különböző UV-lakkok",
+    "різні кліше конгреву": "különböző dombornyomó klisék",
+    "різні лаки ВД": "különböző vizes lakkok",
+    "різні лаки ВД 2-го прогону": "különböző 2. menetű vizes lakkok",
+    "різні матеріали фольги": "különböző fóliaanyagok",
+    "світло-рожевий": "világos rózsaszín",
+    "світло-сірий": "világosszürke",
+    "середньо-сірий": "középszürke",
+    "старий формат окремого прогону зі звичайним лаком ВД": "régi formátumú külön menet normál vizes lakkal",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "állapot: az időkorláton belül megtalálva — kisebb érték a rövid időkorláton belül nem működött, de a lehetetlenség nincs igazolva",
+    "темно-сірий": "sötétszürke",
+    "фольга і без фольги": "fólia és fólia nélkül",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "ez NEM bizonyítja, hogy ez a tűrés nem elegendő (növelje a változatok korlátját)",
+    "є порушення допуску — без поступок не застосовувати": "tűrésszabálysértések — engedmények nélkül ne alkalmazza",
+    "ємність аркуша": "az ív kapacitása",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "alkatrészspecifikus tűrés — a PartTolPlusPct / PartTolMinusPct oszlopok a bemeneti munkafüzetben",
+    "немає листа": "nincs lap",
+    "Закуповувати додаткові кліше конгреву": "További dombornyomó klisék vásárlásának engedélyezése",
+    "Макс. позицій на аркуші (конгрев)": "Max. pozíció az íven (dombornyomás)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Hány dombornyomó klisét kell vásárolni: lásd a „Megvásárlandó dombornyomó klisék” oszlopot az „Alkatrészek összesítése” lapon",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "„Dombornyomó klisé pozíciók”: az alkatrész pozíciói egy elrendezésen nem lépik túl",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "„Megvásárlandó dombornyomó klisék” = legnagyobb pozíciószám egy elrendezésen − bemeneti dombornyomó klisék; vásárlás nélkül — 0",
+    "закупівля кліше конгреву: так": "dombornyomó klisék vásárlása: igen",
+    "закупівля кліше конгреву: ні": "dombornyomó klisék vásárlása: nem",
+    "немає колонок «Докупити кліше конгреву»": "nincsenek „Megvásárlandó dombornyomó klisék” oszlopok",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (másik felhasználónak: tegye a program mellé — elsőbbséget élvez a settings.json fájllal szemben)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nA mentett beállításait az alapértelmezettek váltják fel.",
+    "Не вдалося запустити установник:": "A telepítő nem indítható el:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "A hálózati frissítési mappa nem ellenőrizhető:\n\n:",
+    "Не вдалося підготувати оновлення:": "A frissítés nem készíthető elő:\n\n:",
+    "Не вдалося підготувати установник:": "A telepítő nem készíthető elő:\n\n:",
+    "Не знайдено компонент установлення:": "A telepítőösszetevő nem található:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nNe küldje nyomtatásra — lásd az „Önellenőrzés” lapot.",
+    "Результат": "Eredmény: ",
+    "бежевий": "bézs",
+    "блакитний": "világoskék",
+    "бордовий": "bordó",
+    "бронзовий": "bronz",
+    "бурштиновий": "borostyán",
+    "білий": "fehér",
+    "бірюзовий": "türkiz",
+    "жовтий": "sárga",
+    "зелений": "zöld",
+    "коричневий": "barna",
+    "малиновий": "málna",
+    "перламутровий": "gyöngyházfényű",
+    "помаранчевий": "narancs",
+    "рожевий": "rózsaszín",
+    "синій": "kék",
+    "сірий": "szürke",
+    "фіолетовий": "lila",
+    "червоний": "piros",
+    "індивідуальний допуск": "alkatrészspecifikus tűrés"
+  },
+  "timing_stages": {
+    "selfcheck": "Önellenőrzés",
+    "calculation_variants": "Számítási változatok",
+    "group_blocking": "Csoportok blokkolása",
+    "alternative_layouts": "Alternatív elrendezések",
+    "blockers": "Akadályok",
+    "input_and_norms": "Bemenet és normák",
+    "heuristic": "Heurisztika",
+    "exact_model": "Pontos modell csoportonként",
+    "type_removal_advisor": "Típuscsökkentési tanácsadó",
+    "type_cost": "Az elrendezéstípus költsége",
+    "excel_result": "Excel-eredmény",
+    "pdf_export": "PDF-sémák"
+  },
+  "rules": {
+    "rule.selfcheck": "Önellenőrzés",
+    "rule.variants": "Számítási változatok",
+    "rule.group_blocking": "Csoportok blokkolása",
+    "rule.alternative_layouts": "Alternatív elrendezések",
+    "rule.stage_timing": "Lépések időtartama",
+    "rule.vd_lacquer": "Vizes lakk",
+    "rule.stock": "Raktári alkatrészek",
+    "rule.sheet_geometry": "Ívgeometria",
+    "rule.sides": "Előoldal és hátoldal",
+    "rule.colors": "Színek száma és neve",
+    "rule.cmyk_pantone": "CMYK és Pantone keverése egy íven",
+    "rule.uf_lacquer": "UV-lakk keverése UV nélküli alkatrészekkel",
+    "rule.foil_none_mix": "Fólia és fólia nélküli alkatrészek egy íven",
+    "rule.foil_material_mix": "Különböző fóliaanyagok egy íven",
+    "rule.foil_cliche_mix": "Fóliaelemek egy sávban",
+    "rule.emboss": "Dombornyomás az íven",
+    "rule.deboss": "Mélynyomás az íven",
+    "rule.partial_sheet": "Részleges maradék ív",
+    "rule.tolerance": "Példányszám-tűrés",
+    "rule.makeready": "Gépbeállítási normák",
+    "rule.foil_positions": "Fólia-pozíciók alkatrészenként egy íven",
+    "rule.foil_die_purchase": "Fóliaklisék vásárlása",
+    "rule.foil_flows": "Fóliasávok (gépkorlát)",
+    "rule.sheet_quantity": "Ívek száma (automatikus)",
+    "rule.max_sheet_types_per_part": "Alkatrészenkénti elrendezéstípusok maximális száma",
+    "rule.optimization_order": "Optimalizálási sorrend és megoldók",
+    "rule.solver_time_limits": "A megoldó időkorlátai",
+    "rule.type_reserve_advisor": "Típustartalék és tanácsadó",
+    "rule.type_cost": "Az elrendezés költsége",
+    "rule.layout_pool": "Elrendezéskészlet",
+    "rule.lower_bound_sheet_types": "Az elrendezéstípusok alsó korlátja",
+    "rule.reproducibility_cache": "Reprodukálhatóság és gyorsítótár",
+    "rule.layout_refinement": "Két vagy három elrendezés finomítása",
+    "rule.calculation_modes": "Számítási módok",
+    "rule.conflicting_switches": "Ütköző kapcsolók",
+    "rule.blockers": "Mi akadályozza a javítást",
+    "rule.part_tolerance": "Alkatrészspecifikus tűrés",
+    "rule.input_values": "Példányszám, lakkok és üres értékek",
+    "rule.app_settings_only": "Csak az alkalmazásban beállítható paraméterek",
+    "rule.emboss_positions": "Dombornyomott alkatrész pozíciói az íven",
+    "rule.emboss_die_purchase": "Dombornyomó klisék vásárlása"
+  },
+  "ui_text": {
+    "Самоперевірка": "Önellenőrzés",
+    "Деталь": "Alkatrész",
+    "№": "Sz.",
+    "Чистих аркушів": "Nettó ívek",
+    "Так": "Igen",
+    "Ні": "Nem",
+    "Дозволено": "Engedélyezett",
+    "Заборонено": "Tiltott",
+    "Тільки однорідний аркуш": "Csak homogén ív",
+    "Один елемент + без конгреву": "Egy elem dombornyomás nélkül",
+    "Будь-який мікс": "Bármilyen keverék",
+    "Світла": "Könnyű",
+    "Легкий": "Könnyű",
+    "Середній": "Közepes",
+    "Важкий": "Nehéz",
+    "Ручний": "Kézi",
+    "Аркуш": "Ív",
+    "Мова": "Nyelv",
+    "Тема": "Téma",
+    "Масштаб інтерфейсу": "Felület méretaránya",
+    "Перевірити оновлення": "Frissítések keresése",
+    "Перевірка оновлень": "Frissítések keresése",
+    "Як у системі": "Rendszer",
+    "Темна": "Sötét",
+    "Розрахунок": "Számítás",
+    "Параметри": "Paraméterek",
+    "Що змінено": "Újdonságok",
+    "Калькулятор розкладки": "Nyomtatástervező kalkulátor",
+    "версія": "Verzió",
+    "Вхідний Excel": "Bemeneti munkafüzet",
+    "Вхідний файл": "Bemeneti munkafüzet",
+    "Файл норм приладки": "Gépbeállítási normák fájlja",
+    "Папка результату": "Eredménymappa",
+    "Вибрати": "Tallózás",
+    "Побудувати план друку": "Nyomtatási terv készítése",
+    "Скасувати розрахунок": "Számítás megszakítása",
+    "Зупинка…": "Leállítás…",
+    "Підсумок останнього розрахунку": "Az utolsó számítás összegzése",
+    "Перевірити вхідний файл": "Bemeneti munkafüzet ellenőrzése",
+    "Застосувати варіант…": "Alternatíva alkalmazása…",
+    "Порівняти результати…": "Eredmények összehasonlítása…",
+    "Шаблон вхідного файлу…": "Bemeneti fájl sablonja…",
+    "Опис умов обробки": "Feldolgozási szabályok",
+    "Відкрити результат": "Eredmény megnyitása",
+    "Відкрити PDF схем": "Sémák PDF-jének megnyitása",
+    "Відкрити output": "Eredménymappa megnyitása",
+    "Відкрити logs": "Naplók megnyitása",
+    "Файл налаштувань": "Beállításfájl",
+    "Журнал": "Napló",
+    "Фарби і лаки": "Festékek és lakkok",
+    "Фольга і тиснення": "Fólia és dombornyomás",
+    "Тираж, допуск, приладка": "Példányszám, tűrés, gépbeállítás",
+    "Розв’язувач і час": "Megoldó és idő",
+    "Режим розрахунку": "Számítási mód",
+    "Орієнтовно": "Becslés",
+    "Скасувати": "Mégse",
+    "Зберігати мої налаштування": "Beállításaim megjegyzése",
+    "Відновити налаштування за замовчуванням": "Alapértelmezett beállítások visszaállítása",
+    "Очистити кеш розв’язків": "A megoldó gyorsítótárának törlése",
+    "Закрити": "Bezárás",
+    "Застосувати вибраний": "A kijelöltek alkalmazása",
+    "Сценарій": "Forgatókönyv",
+    "Типів": "Elrendezések",
+    "Порушень": "Szabálysértések",
+    "Оцінка": "Pontszám",
+    "Рівень": "Szint",
+    "Рядок": "Sor",
+    "Повідомлення": "Üzenet",
+    "Що зробити": "Teendő",
+    "Потоків на аркуші (довга сторона)": "Sávok ívenként (hosszú oldal)",
+    "Деталей у потоці (коротка сторона)": "Alkatrészek sávonként (rövid oldal)",
+    "Мінімум чистих аркушів одного типу": "Nettó ívek minimuma elrendezéstípusonként",
+    "Мікс CMYK і Pantone на одному аркуші": "CMYK és Pantone keverése egy íven",
+    "Мікс УФ-лаку з деталями без УФ": "UV-lakkozott és UV nélküli alkatrészek keverése",
+    "Debossing на аркуші": "Mélynyomás egy íven",
+    "Конгрев на аркуші": "Dombornyomás egy íven",
+    "Допуск угору, %": "Többlet-tűrés, %",
+    "Допуск униз, %": "Hiány-tűrés, %",
+    "Допуск діє не більше ніж для N деталей": "A tűrés legfeljebb N alkatrészre érvényes",
+    "Враховувати норми приладки": "Gépbeállítási normák használata",
+    "Закуповувати додаткові кліше тиснення фольгою": "További fóliaklisék vásárlásának engedélyezése",
+    "Неповний залишковий аркуш (порожні позиції)": "Részleges maradék ív (üres pozíciók)",
+    "Деталі на склад: без ліміту допуску вгору": "Raktári alkatrészek: nincs többlet-tűrési korlát",
+    "Деталі на склад (перелік)": "Raktári alkatrészek (lista)",
+    "Кеш розв’язків": "A megoldó gyorsítótára",
+    "Разом із деталями без Debossing": "Keverhető mélynyomás nélküli alkatrészekkel",
+    "У стовпці лише один елемент": "Egy fóliaelem sávonként",
+    "Один елемент і деталі без фольги": "Egy fóliaelem és fólia nélküli alkatrészek",
+    "Різні елементи фольги + елементи без фольги": "Különböző fóliaelemek és fólia nélküli alkatrészek",
+    "Скасовано користувачем.": "A felhasználó megszakította.",
+    "Розрахунок скасовано": "A számítás megszakítva",
+    "Помилка": "Hiba",
+    "Калькулятор розкладки\nверсія 3.8.0": "Nyomtatástervező kalkulátor\n3.8.0 verzió",
+    "Доступне оновлення": "Frissítés érhető el",
+    "Автооновлення": "Automatikus frissítések",
+    "У вас установлена актуальна версія.": "A legújabb verziót használja.",
+    "Автооновлення доступне у portable EXE-збірці.": "Az automatikus frissítések a hordozható EXE-verzióban érhetők el.",
+    "Доступна нова версія програми.": "Új verzió érhető el.",
+    "Поточна версія:": "Jelenlegi verzió:",
+    "Зміни:": "Változások:",
+    "Зменшити масштаб (Ctrl + −)": "Kicsinyítés (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Nagyítás (Ctrl + +)",
+    "Стандартні ліміти": "Alapértelmezett korlátok",
+    "Оновити перелік з вхідного файла": "Lista frissítése a bemeneti munkafüzetből",
+    "Що буде застосовано": "Alkalmazandó változások",
+    "Поточний результат": "Aktuális eredmény",
+    "Основний результат": "Fő eredmény",
+    "Варіанти: паралельних процесів (0 = авто)": "Változatok: párhuzamos folyamatok (0 = automatikus)",
+    "Варіанти: пар перемикачів, не більше": "Változatok: kapcsolópárok legnagyobb száma",
+    "Альтернативних розкладок (на групу)": "Alternatív elrendezések csoportonként",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatívák: legfeljebb további ívek, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Számítási változatok: időkorlát csoportonként, mp",
+    "«Що заважає»: ліміт на одну перевірку, с": "„Mi akadályozza?”: időkorlát ellenőrzésenként, mp",
+    "Пул розкладок і головна модель вибору": "Elrendezéskészlet és fő kiválasztási modell",
+    "Аналіз «Що заважає»": "„Mi akadályozza?” elemzés",
+    "Ядер процесора: ": "Processzormagok: ",
+    "Різні кольори в одному потоці — заборонено.": "Különböző színű fóliák nem lehetnek ugyanabban a sávban.",
+    "Від 1 до 7": "1 és 7 között",
+    "Введіть числа секунд": "Az időértékeket másodpercben adja meg",
+    "Наприклад": "Például",
+    "0 = без обмеження": "0 = korlátlan",
+    "«Варіанти розрахунку»:": "„Számítási változatok”:",
+    "Варіанти: пошук мінімального N / допуску": "Változatok: a legkisebb N / tűrés keresése",
+    "с": "mp",
+    "наприклад 15 або 0,5": "például 15 vagy 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Nem érhető el: az „Alternatív elrendezések” értéke 0",
+    "Тьмяне": "Nem érhető el",
+    "Потік = стовпець": "A sáv egy oszlop",
+    "Виберіть рядок.": "Válasszon egy sort.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Pontosan két fájlt válasszon (Ctrl + kattintás).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Ellenőrizze a bemeneti adatokat. A részleteket lásd a naplókban és a jelentésben.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "A PDF még nem készült el. Először futtassa a számítást.",
+    "Не вдалося записати user_settings.json": "A user_settings.json nem menthető",
+    "Файл не знайдено: ": "A fájl nem található: ",
+    "Вибір файла": "Fájl kiválasztása",
+    "Файл результату": "Eredménymunkafüzet",
+    "Виберіть ДВА файли результату": "Válasszon KÉT eredménymunkafüzetet",
+    "Шаблон вхідного файлу": "Bemeneti sablon",
+    "PDF схем": "PDF-sémák",
+    "Обробку зупинено": "A feldolgozás leállt",
+    "Мої налаштування": "Beállításaim",
+    "Зберегти settings.json": "settings.json mentése",
+    "Перевірка вхідного файла": "A bemeneti munkafüzet ellenőrzése",
+    "Калькулятор прочитав": "A számológép beolvasta",
+    "Відновлено налаштування за замовчуванням.": "Az alapértelmezett beállítások visszaállítva.",
+    "Зупинка розрахунку…": "A számítás leállítása…",
+    "Результат: ": "Eredmény: ",
+    "Метод: ": "Módszer: ",
+    "Порівняння: ": "Összehasonlítás: ",
+    "Виберіть папку результату.": "Válasszon eredménymappát.",
+    "Застосуйте параметри варіанта": "Az alternatíva beállításainak alkalmazása",
+    "Файл: ": "Fájl: ",
+    "Порівняти результати": "Eredmények összehasonlítása",
+    "Правила останнього запуску": "Az utolsó futtatás szabályai",
+    "Розрахунок триває": "A számítás folyamatban van",
+    "Створено два файли:\n": "Két fájl jött létre:\n",
+    "\nПапка: ": "\nMappa: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: a header_row értéke legalább 1 egész szám kell legyen",
+    "Не заповнено: ": "Hiányzó kötelező értékek: ",
+    "Введіть число": "Adjon meg egy számot",
+    "неможливе за поточних параметрів — ": "az aktuális beállításokkal nem lehetséges — ",
+    "вибрано: ": "kiválasztva: ",
+    " (не діє: «Деталі на склад» = Ні)": " (nem aktív: a „Raktári alkatrészek” értéke Nem)",
+    "до ~": "legfeljebb kb.",
+    " на кожну групу деталей + доуточнення ": " alkatrészcsoportonként + finomítás ",
+    "; варіанти — до ~": "; változatok — legfeljebb kb.",
+    " на групу у сценарії": " csoportonként minden forgatókönyvben",
+    "Типів аркушів: ": "Elrendezéstípusok: ",
+    " (нижня межа ": " (alsó korlát ",
+    "; мінімум доведено: ": "; igazolt minimum: ",
+    ") · чистих аркушів: ": ") · nettó ívek: ",
+    " · порушень: ": " · szabálysértések: ",
+    " типів, ": " elrendezés, ",
+    "Час: ": "Idő: ",
+    " — ": " — ",
+    " с (": " mp (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · CP-SAT-hívások: ",
+    ", ліміт вичерпано: ": ", időkorlát elérve: ",
+    "Відтворюваний результат (детермінований режим)": "Reprodukálható eredmény (determinisztikus mód)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Ne küldje nyomtatásra — lásd az „Önellenőrzés” lapot",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Letölti és telepíti most a frissítést? Az alkalmazás újraindul; a beállítások, sablonok, bemeneti/kimeneti adatok és naplók megmaradnak.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "A frissítés telepítése előtt várja meg a számítás befejezését.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "A telepítés csak a Windowsos hordozható EXE-verzióban érhető el.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Nem sikerült megállapítani az újraindítandó EXE-fájlt.",
+    "Потрібно повторно розпакувати повний пакет програми.": "A teljes alkalmazáscsomagot újra ki kell csomagolni.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Visszaállítás 100%-ra (Ctrl + 0). A Ctrl + egérgörgő a nagyítást módosítja.\nA nagyítás és a téma mentésre kerül, ha a „Beállításaim megjegyzése” be van kapcsolva.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "A számítást bármely szakaszban leállítja. Az ehhez a futtatáshoz részben kiírt fájlok törlődnek.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Számítás után itt jelenik meg az elrendezéstípusok száma, a szabálysértések és a legjobb alternatívák.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Gyors ellenőrzés számítás nélkül: ismétlődő nevek, üres példányszámok, gyanús lakkok vagy fólia és túl sok szín.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Válasszon egy sort a „Számítási változatok” lapról, hogy a beállításai átkerüljenek a Paraméterek fülre.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Válasszon két PrintPlan_*.xlsx fájlt az elrendezéstípusok, példányszámok és alkatrész-elhelyezések összehasonlításához.",
+    "Різні елементи фольги, крім деталей без фольги": "Különböző fóliaelemek; fólia nélküli alkatrészek nélkül",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Legfeljebb ennyi festék íveként (a vizes lakk nélkül; legfeljebb 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Két oldalon nyomtatott és csak előoldalon nyomtatott alkatrészek keverése",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Második menetű vizes lakkos és anélküli alkatrészek keverése",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Vizes lakk, 2. menet. Tiltott (alapértelmezés): az íven lévő minden alkatrésznek ugyanazt a 2. menetű lakkot kell használnia, vagy egyiknek sem. Engedélyezett: csak egyes alkatrészeknek lehet szüksége a 2. menetre, de két különböző 2. menetű lakk továbbra is összeférhetetlen.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "A Colors, a két vizes lakk oszlop és a Lacquer_UF oszlopban a „+” utáni szöveg a hátoldalt írja le. Alapértelmezés szerint engedélyezett: a hátoldalon is nyomtatott alkatrészek osztozhatnak íven a csak előoldalon nyomtatottakkal.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Fóliázott és fólia nélküli alkatrészek keverése az íven",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Különböző fóliaanyagok (ezüst + arany) egy íven",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Fóliaelemek (klisék) egy sávban (oszlopban)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Alkatrészenként legfeljebb ennyi elrendezéstípus (0 = korlátlan)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "CP-SAT munkaszálak (determinisztikus módban rögzített)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Fő számítás: időkorlát alkatrészcsoportonként, mp",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "„Elrendezéstípus eltávolítása” tanácsadó: időkorlát lehetőségenként, mp",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Változatok: az ívszám finomítása az elrendezéstípusok minimalizálása után, mp",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "„Elrendezéstípus költsége”: időkorlát típusszámonként, mp",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "2–3 elrendezéstípus finomítása: időkorlát csoportonként, mp (0 = ki)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Gyenge gép (legfeljebb 4 mag, 8 GB RAM): rövidebb korlátok és 4 munkaszál. A változatok továbbra is párhuzamosan futnak. Az elrendezéskészlet és a finomítás be van kapcsolva, ezért az elrendezéstípusok száma általában ugyanannyi, mint a Közepes módban; az ívek száma kissé nagyobb lehet.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Tipikus irodai gép (4–8 mag): kiegyensúlyozott beállítások. Alapértelmezett.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Nagy teljesítményű gép (8+ mag, 16+ GB): hosszabb korlátok, 16 munkaszál, több finomítás, 3 alternatíva és több kapcsolópár a jobb eredményekért és több lehetőségért; a számítás többszörösen tovább tart.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Minden korlát és darabszám kézi beállítása (az alábbi mezők szerkeszthetővé válnak).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "A Könnyű / Közepes / Nehéz előbeállítások az időkorlátokat, a CP-SAT munkaszálakat, az alternatívákat és a kapcsolópárokat határozzák meg (az alábbi mezők csak olvashatók). Kézi módban az alábbi mezők szerkeszthetők.\nA mód nem függ a processzormagok számától, ezért ugyanaz a mód bármely gépen ugyanazt az eredményt adja; a lassabb gép tovább számol. A magszám alapján javasolt mód a jobb oldalon látható.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "A pontos megoldók időkorlátai. A magasabb korlát javíthat az eredményen (kevesebb kiadandó ív),\nde tovább tart. Az elrendezéstípusok számát általában másodpercek alatt igazolja.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Raktári alkatrészek (jelölje be a bemeneti munkafüzet alkatrészeit):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Válassza ki azokat a raktári alkatrészeket, amelyek a megrendelt mennyiség felett, többlet-tűrési korlát nélkül nyomtathatók (a többlet a raktárba kerül). Akkor érvényes, ha a „Raktári alkatrészek” értéke Igen.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Megkeresi a legkisebb N-t és a legkisebb többlet-/hiánytűrést, amely megszünteti a szabálysértéseket vagy egy elrendezéstípust.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "A bemeneti munkafüzetben a „+” a Colors / vizes lakk 1. menet / vizes lakk 2. menet / Lacquer_UF oszlopokban elválasztja az előoldalt („+” előtt) és a hátoldalt („+” után).\nA festékkorlátokat, a CMYK/Pantone-t, a vizes lakk minden menetét és az UV-lakkot oldalanként külön ellenőrzi.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Igen (alapértelmezés): ugyanaz a bemenet és beállítás bármely gépen ugyanazt az eredményt adja, rögzített számú CP-SAT munkaszállal és determinisztikus időkorlátokkal. Nem: többmagos gépen gyorsabb, de az eredmények futtatásonként kissé eltérhetnek.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Alapértelmezés: Nem (v3.6.3). Az eredmény csak a bemeneti munkafüzettől és a beállításoktól függ. Igen: a legjobb elrendezések az alkalmazás melletti cache mappába kerülnek, és ugyanannak a megrendelésnek a következő számításához kiindulópontként szolgálnak (a beállítások módosítása után is, ha az elrendezés még érvényes).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Igen: a heurisztika, a pontos modell, a gyorsítótár, az egyes alkatrészek és a párok futtatása során talált összes elrendezés egy készletbe kerül; egy külön modell választja ki az elrendezéstípusok és mennyiségek legjobb kombinációját.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Igen: hozzáad egy „Akadályok” lapot, amely megmutatja, melyik alkatrész vagy szabály akadályozza egy elrendezéstípus eltávolítását.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "1 és 7 között. Egy íven legfeljebb 7 festék lehet (a vizes lakknak külön szakasza van).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "A megadás mindig százalékban történik: a 15 vagy 15% 15%-ot jelent; a 0,5 0,5%-ot. Legfeljebb 999 999 999% (gyakorlatilag korlátlan).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "A megadás mindig százalékban történik. A 0 tiltja a hiányt; a 100 vagy több megengedi akár 1 példányig csökkentést is (egy alkatrész példányszáma nem lehet nulla).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "A tűrés legfeljebb N alkatrészre érvényes (a program választja ki, melyekre); az összes többi alkatrész pontosan a megrendelt mennyiségben készül.\nJavaslatokért lásd a „Típustartalék”, a „Csoportok blokkolása” és a „Típusköltség” lapot.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Az alkatrészeket ívekre rendezi. A bemeneti munkafüzet nem módosul — az eredmény külön fájlba kerül.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Igen: a kiválasztott raktári alkatrészek a megrendelt mennyiség felett, többlet-tűrési korlát nélkül nyomtathatók; a többlet a raktárba kerül, és nem számít bele az N-be.\nNem (alapértelmezés): a többi alkatrészre a szokásos tűrés érvényes.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Nem (alapértelmezés): a „Fóliaklisé pozíciók” oszlop az alkatrész íven elfoglalható pozícióinak számát a klisék számára korlátozza.\nAz Igen megszünteti ezt a korlátot, és lehetővé teszi további klisék vásárlását; a megvásárlandó mennyiség az „Alkatrészek összesítése” lap „Fóliaklisék vásárlása” oszlopában jelenik meg.\nEz az oszlop csak a fóliás alkatrészekre vonatkozik (a „Fólia színe” oszlop vagy a régi Foil oszlop).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Egy alternatíva legfeljebb ennyi százalékkal több ívet (a gépbeállítással együtt) használhat, mint a fő eredmény.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "A bemeneti munkafüzetben a „+” a Colors, az 1. és 2. menetű vizes lakk oszlopokban és a Lacquer_UF oszlopban elválasztja az előoldalt („+” előtt) és a hátoldalt („+” után).\nA vizes lakk minden menetét, a festékkorlátot, a CMYK/Pantone-t és az UV-lakkot oldalanként külön ellenőrzi.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Bekapcsolva: a beállításai, időkorlátai, nagyítása és témája a user_settings.json fájlba kerül, és legközelebb elsőbbséget élvez az alapértelmezésekkel (settings.json) szemben.\nKikapcsolva: az alkalmazás mindig az alapértelmezett beállításokkal indul.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Minden mezőt visszaállít az alapértelmezett értékre (settings.json). Megerősítés szükséges.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Törli a mentett elrendezéseket a cache mappából. A következő számítás nulláról indul.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "A kiválasztott mappában létrehoz egy bemeneti munkafüzet-sablont, amely minden oszlophoz érvényes értékek példáit tartalmazza, valamint egy feltételleírást (.md). Ezek a fájlok átadhatók egy MI-nek, hogy a vezetők táblázatait a számológép formátumára alakítsa.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Megnyitja az alkalmazás mappáját, és kijelöli a beállításfájlt (user_settings.json vagy settings.json), hogy átadhassa egy másik felhasználónak az eredmények összehasonlításához.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "A „Fólia színe” oszlop (vagy a régi Foil oszlop). ÍV szintje: az Engedélyezett lehetővé teszi, hogy fóliás és fólia nélküli alkatrészek osszanak meg egy ívet; a Tiltott esetén az íven csak fóliás vagy csak fólia nélküli alkatrészek lehetnek.\nAzt, hogy a fólia nélküli alkatrészek osztozhatnak-e egy sávon, a „Fóliaelemek egy sávban” szabályozza.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "A fóliaanyag a „Fólia színe” oszlopból származik, és az anyagszótár alapján normalizálódik (például ezüst). Egy sáv mindig egy anyagot használ.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "A sáv az ív hosszabb oldala mentén futó oszlop. Különböző színű fóliák soha nem osztozhatnak egy sávon.\nAz „Egy fóliaelem sávonként” csak ugyanazt az elemet engedi.\nAz „Egy fóliaelem és fólia nélküli alkatrészek” egy elemet és fólia nélküli alkatrészeket engedélyez.\nA „Különböző fóliaelemek; fólia nélküli alkatrészek nélkül” különböző elemeket engedélyez, de fólia nélküli alkatrészeket nem.\nA „Különböző fóliaelemek és fólia nélküli alkatrészek” (alapértelmezett) mindent együtt engedélyez.\nHa a klisék nem elegendők egy sáv kitöltéséhez (az első és a harmadik mód), vásároljon további klisékat, vagy engedélyezzen részleges ívet.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Lehetővé teszi, hogy a csak CMYK festéket használó alkatrészek íven osztozzanak Pantone-t használó alkatrészekkel.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "A Lacquer_UF oszlop. Két különböző UV-lakk soha nem használható ugyanazon az íven.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Az Embossing oszlop. Egységes: minden alkatrész ugyanazt a klisét használja, vagy egyik sem. Egy elem + dombornyomás nélkül: egy klisé kombinálható dombornyomás nélküli alkatrészekkel. Bármilyen keverék (alapértelmezett): különböző klisék és dombornyomás nélküli alkatrészek osztozhatnak egy íven.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "A Debossing oszlop. Egységes (alapértelmezett): minden alkatrésznek ugyanaz a Debossing értéke, vagy egyiknek sincs. A vegyes mód egy Debossing értéket engedélyez Debossing nélküli alkatrészekkel együtt.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "A gépbeállítási normák a normafájlból: az elrendezés példányszámának százaléka, a példányszám-lépcső és a színek száma alapján.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "A többlet-/hiánytűrés a megrendelés legfeljebb ennyi alkatrészére vonatkozik. Az összes többi alkatrész pontosan a megrendelt mennyiségben készül. Hogy mely alkatrészek kapnak tűrést, azt az alkalmazás választja.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Azon különböző elrendezéstípusok (T1, T2, …) legnagyobb száma, amelyeken ugyanaz az alkatrész szerepelhet. Az 1 azt jelenti, hogy minden alkatrész egy elrendezéstípuson szerepel; a 0 korlátlant jelent; az alapértelmezés 2. Ez a megkötés a heurisztikára, a pontos modellre, a változatokra és az önellenőrzésre (V49) vonatkozik.",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Csak MARADÉK ívhez: akkor használja, ha egy alkatrész önmagában nem tud ívet kitölteni (például mert csak két fóliaklisé van hozzá), és egy teljes ívhez extra elrendezéstípus kellene, vagy sérülne a tűrés.\nAz Igen csoportonként egy részleges elrendezéstípust engedélyez az összeférhető alkatrészeknél; az üres pozíciók minimalizálódnak (a sémán „○ üres pozíció”).\nNem (alapértelmezett): az összeférhető alkatrészek a tűrési szabályok szerint (N tűrést használó alkatrész és a „Raktári alkatrészek”) töltik ki a maradék pozíciókat.",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "A „Részleges maradék ív” csak olyan maradék alkatrészre vonatkozik, amely önmagában nem tud ívet kitölteni (lásd a mező súgóját).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "Az „Alkatrészenkénti elrendezéstípusok maximális száma” azt korlátozza, hogy ugyanaz az alkatrész hány különböző elrendezéstípuson szerepelhet (0 = korlátlan).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Leállítja a számítást? Ennek a futtatásnak az eredménye nem kerül mentésre.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Ennek az eredménynek nincsenek változatai (a számítást változatok nélkül futtatták).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Válassza ki, hová mentse a bemeneti sablont és a feltételleírást",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "A „Raktári alkatrészek” értéke Igen, de nincs kijelölt alkatrész (lásd a „Példányszám, tűrés, gépbeállítás” fület).",
+    "Мої налаштування збережено (user_settings.json).": "A beállításaim mentve (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "A „Beállításaim megjegyzése” ki van kapcsolva; legközelebb az alapértelmezett beállítások lesznek használatban.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Visszaállítja az összes paramétert, időkorlátot és adatstruktúrát az alapértelmezett értékekre?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Válasszon egy létező Excel-munkafüzetet (nem ideiglenes ~$… fájlt).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "A beállítások alkalmazva a Paraméterek fülön.\nFuttassa a „Nyomtatási terv készítése” parancsot, hogy ezekkel a beállításokkal teljes eredményt kapjon.",
+    "Правила для вибраного файла і поточних параметрів": "A kiválasztott munkafüzet és az aktuális beállítások szabályai",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "A számítás még fut. Megszakítja, és kilép az alkalmazásból?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Az aktuális beállítások eltérnek az alapértelmezettektől (settings.json).\n\nMenti őket a user_settings.json fájlba, és megjeleníti azt a fájlt? A „Beállításaim megjegyzése” bekapcsol.\nNem — az alapértelmezett settings.json megjelenítése (NEM egyezik az aktuális beállításokkal).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nAdja át mindkét fájlt az MI-nek: a sablon a formátumot mutatja, a leírás a szabályokat magyarázza.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "A settings.json nem található; az alapértelmezett beállítások lettek alkalmazva. Mentse őket a „settings.json mentése” gombbal.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: üres oszlopfejléc ehhez: ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: két oszlopnak ugyanaz a fejléce",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: az alkatrészek lapjának neve (sheets → parts) nem lehet üres",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "determinisztikus időegységek (≈ másodperc egy 8 magos gépen; lassabb gépen hosszabb)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "A legjobb szabálysértésmentes alternatívák (lásd a „Számítási változatok” lapot):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Egy alternatíva beállításainak alkalmazásához használja az „Alternatíva alkalmazása…” parancsot.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nem találhatók a fő eredménynél jobb, szabálysértésmentes alternatívák.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " megoldóhívás állt le a valós idejű, nem a determinisztikus korlátnál; az eredménynek ez a része eltérhet egy másik gépen (lásd a „Lépések időtartama” lapot). CP-SAT esetén állítsa be: settings.json → solver → det_wall_cap_sec = 0; a PuLP/HiGHS/CBC tartalékmegoldóhoz (CP-SAT nélkül) növelje a tanácsadó időkorlátját.",
+    "так": "igen",
+    "ні": "nem",
+    "наприклад 3": "például 3",
+    "Застосувати варіант": "Változat alkalmazása",
+    "введіть числа секунд": "adja meg a másodperceket számként",
+    "Помилка автооновлення": "Hiba az automatikus frissítésnél",
+    "очікувався JSON-об’єкт": "JSON-objektumot vártunk",
+    "Не вдалося запустити установник:\n\n": "A telepítő nem indítható el:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "A frissítés nem készíthető elő:\n\n",
+    "Не вдалося підготувати установник:\n\n": "A telepítő nem készíthető elő:\n\n",
+    "Не знайдено компонент установлення:\n": "A telepítőösszetevő nem található:\n",
+    "Результат не пройшов самоперевірку: ": "Az eredmény nem felelt meg az önellenőrzésnek: ",
+    "Не вдалося прибрати тимчасовий updater": "Az ideiglenes frissítő nem távolítható el",
+    "Не вдалося записати журнал автооновлення": "A frissítési napló nem írható",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "A hálózati frissítési mappa nem ellenőrizhető:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nNe küldje nyomtatásra — lásd az „Önellenőrzés” lapot.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nA mentett beállításait az alapértelmezettek váltják fel.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "A kapcsolópárok, amelyek a legjobban megváltoztatták az eredményt; 0 = ne számoljon.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatikus: legfeljebb 4 folyamat, 2 processzormagonként egy; 1 = egymás után.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT munkaszálak. Determinisztikus módban az eredményt ez a szám (nem a gép magjai) határozza meg.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (másik felhasználónak: tegye a program mellé — elsőbbséget élvez a settings.json fájllal szemben)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hány másik elrendezést mutasson ugyanannyi elrendezéstípussal („Alternatív elrendezések” lap); 0 = ne keressen.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Másik géppel való összehasonlításhoz: „A megoldó gyorsítótára” = Igen — a számítás kezdete ezen a gépen a korábbi futtatásoktól függ. Mindkét gépen azonos eredményhez állítsa „A megoldó gyorsítótára” = Nem („Megoldó és idő” fül), és számolja újra.",
+    "Закуповувати додаткові кліше конгреву": "További dombornyomó klisék vásárlásának engedélyezése",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Nem (alapértelmezett): a „Dombornyomó klisé pozíciók” oszlop az alkatrész íven lévő pozícióit a dombornyomó klisék számára korlátozza.\nIgen esetén a korlát megszűnik, és klisé vásárolható; a megvásárlandó mennyiség a „Megvásárlandó dombornyomó klisék” oszlopban látható az „Alkatrészek összesítése” lapon.\nAz oszlop csak dombornyomott (Embossing) alkatrészekre vonatkozik.",
+    "Результат не пройшов самоперевірку:": "Az eredmény nem felelt meg az önellenőrzésnek: :",
+    "Результат не пройшов самоперевірку": "Az eredmény nem felelt meg az önellenőrzésnek: ",
+    "Наприклад 15 або 0,5": "például 15 vagy 0,5",
+    " чистих аркушів": " nettó ív",
+    "Увага: ": "figyelmeztetés: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Önellenőrzés",
+    "Деталей": "Alkatrészek",
+    "Деталь": "Alkatrész",
+    "Лак ВД 1-ий прогін": "Vizes lakk, 1. menet",
+    "Лак ВД 2-ий прогін": "Vizes lakk, 2. menet",
+    "№": "Sz.",
+    "Замовлено, шт": "Megrendelt, db",
+    "Надруковано, шт": "Nyomtatott, db",
+    "Статус": "Állapot",
+    "Деталі на аркуші (№ назва:позицій)": "Alkatrészek az íven (sz. név:pozíciók)",
+    "Чистих аркушів": "Nettó ívek",
+    "Так": "Igen",
+    "Ні": "Nem",
+    "Дозволено": "Engedélyezett",
+    "Заборонено": "Tiltott",
+    "Ф:": "Fól.:",
+    "К:": "Domb.:",
+    "Деб:": "Mély.:",
+    "ВД 1:": "VL 1:",
+    "ВД 2:": "VL 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Elrendezés",
+    "Тип": "Elrendezés",
+    "УФ-лак": "UV-lakk",
+    "порожня позиція": "üres pozíció",
+    "без фольги": "fólia nélkül",
+    "без фарб": "festék nélkül",
+    "чистих аркушів": "nettó ív",
+    "порожніх позицій": "üres pozíció",
+    "фарб": "festék",
+    "Сценарій": "Forgatókönyv",
+    "Типів аркушів": "Elrendezések",
+    "Оцінка": "Pontszám",
+    "Рівень": "Szint",
+    "Рядок": "Sor",
+    "Повідомлення": "Üzenet",
+    "Деталі на склад (перелік)": "Raktári alkatrészek (lista)",
+    "Кеш розв’язків": "A megoldó gyorsítótára",
+    "Є порушення": "Szabálysértések vannak",
+    "ПОМИЛКА": "HIBA",
+    "Помилка": "Hiba",
+    "немає": "nincs",
+    "Проблем не виявлено": "Nem találtunk problémát",
+    "Не знайдено": "Nem található",
+    "НЕПОВНИЙ": "NEM TELJES",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Ívsémák: az alkatrészek pozíciói a teljes példányszám alatt változatlanok maradnak. #sz. = az alkatrész száma (jelmagyarázat jobbra).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fól.: — forró fóliázás (kitöltés — a fólia színe, magyarázat minden ív fejlécében és a jelmagyarázatban; fehér — fólia nélkül, lila — fel nem ismert szín). Domb.: — dombornyomás (klisé). VL 1: / VL 2: — előoldali vizes lakk 1. / 2. menet. UV: — előoldali UV-lakk. Kék keret: folytonos — UV az előoldalon, szaggatott — UV csak a hátoldalon, dupla — UV mindkét oldalon. CMYK: — az alkatrész CMYK festékei (hiányzó betű — nincs festék). P: — Pantone. HÁTOLDAL: — hátoldali festékek; HÁTOLDAL VL 1: / HÁTOLDAL VL 2: / HÁTOLDAL UV: — hátoldali lakkok. Mindkét oldal lakkjai az ív fejlécében is megjelennek.",
+    "Версія програми": "A program verziója",
+    "Кількість типів аркушів": "Az elrendezéstípusok száma",
+    "Метод розрахунку": "Számítási módszer",
+    "Розв’язувачі (доступні)": "Elérhető megoldók",
+    "Розв’язувачі (недоступні)": "Nem elérhető megoldók",
+    "Ядер процесора": "Processzormagok",
+    "Відтворюваний результат (детермінований режим)": "Reprodukálható eredmény (determinisztikus mód)",
+    "Потоків CP-SAT": "CP-SAT munkaszálak",
+    "Груп зі стартом із кешу": "Gyorsítótárból indított csoportok",
+    "Версії розв’язувачів": "A megoldók verziói",
+    "Звірка з іншим ПК": "Gépek közötti összehasonlítás",
+    "Розкладок у пулі (усі групи)": "Elrendezések a készletben (minden csoport)",
+    "Груп сумісних деталей": "Összeférhető alkatrészcsoportok",
+    "Нижня межа кількості типів (гарантована)": "Az elrendezéstípusok garantált alsó korlátja",
+    "Розрив до нижньої межі, типів": "Eltérés az alsó korláttól, típusok",
+    "Мінімум типів доведено глобально": "A típusok globális minimuma igazolva",
+    "Типів у евристиці": "A heurisztika típusainak száma",
+    "Кількість порушень": "A szabálysértések száma",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "A megrendeltől eltérő példányszámú alkatrészek (tűrésen belül)",
+    "Дозволено таких деталей (N)": "Az eltérhető alkatrészek legnagyobb száma (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Egy alkatrész legnagyobb elrendezésszáma (tényleges)",
+    "Деталей з надлишком на склад": "Raktárba kerülő többletű alkatrészek",
+    "Надлишок на склад, шт": "Többlet raktárba, db",
+    "Неповних типів аркушів (порожні позиції)": "Részleges elrendezések (üres pozíciók)",
+    "Порожніх позицій усього": "Üres pozíciók összesen",
+    "Докупити кліше фольги усього, шт": "Megvásárlandó fóliaklisék összesen",
+    "Надтираж усього, шт": "Többlet összesen, db",
+    "Недодрук усього, шт": "Hiány összesen, db",
+    "Перепідбір тиражів після злиття": "A mennyiségek újraelosztása az összevonás után",
+    "Оброблено деталей": "Feldolgozott alkatrészek",
+    "Контрольна сума вхідного файла (SHA-256)": "A bemeneti munkafüzet ellenőrző összege (SHA-256)",
+    "Час розрахунку, с": "A számítás ideje, mp",
+    "Орієнтація": "Tájolás",
+    "Code:позицій": "Code:pozíciók",
+    "New Item number:позицій": "New Item number:pozíciók",
+    "К-сть фарб": "Festékek száma",
+    "Лаки": "Lakkok",
+    "Лак ВД 1-ий прогін: деталі": "Vizes lakk, 1. menet: alkatrészek",
+    "Лак ВД 2-ий прогін: деталі": "Vizes lakk, 2. menet: alkatrészek",
+    "УФ-лак: позицій": "UV-lakk: pozíciók",
+    "УФ-лак: типи": "UV-lakk: típusok",
+    "УФ-лак: деталі": "UV-lakk: alkatrészek",
+    "Фольга: позицій": "Fólia: pozíciók",
+    "Фольга: матеріали": "Fólia: anyagok",
+    "Фольга: типи": "Fólia: típusok",
+    "Фольга: деталі": "Fólia: alkatrészek",
+    "Потоків з фольгою": "Fóliasávok",
+    "Конгрев: позицій": "Dombornyomás: pozíciók",
+    "Конгрев: типи": "Dombornyomás: típusok",
+    "Конгрев: деталі": "Dombornyomás: alkatrészek",
+    "Зі зворотом: позицій": "Hátoldal: pozíciók",
+    "Зворот: деталі": "Hátoldal: alkatrészek",
+    "Debossing: позицій": "Mélynyomás: pozíciók",
+    "Debossing: деталі": "Mélynyomás: alkatrészek",
+    "Мінімум за допуском, шт": "Minimum a tűrésen belül, db",
+    "Максимум за допуском, шт": "Maximum a tűrésen belül, db",
+    "Відхилення, шт": "Különbség, db",
+    "Відхилення, %": "Különbség, %",
+    "Допуск деталі, %": "Az alkatrész tűrése, %",
+    "Типів аркушів з деталлю": "Az alkatrészt tartalmazó elrendezések",
+    "На типах аркушів": "Elrendezéseken",
+    "Кліше фольги (вхід)": "Fóliaklisék (bemenet)",
+    "Макс. позицій на одному типі": "Legnagyobb pozíciószám egy elrendezésen",
+    "Докупити кліше": "Megvásárlandó klisék",
+    "Група": "Csoport",
+    "Тираж, шт": "Példányszám, db",
+    "Деталі (№)": "Alkatrészek (sz.)",
+    "Типів (евристика)": "Elrendezések (heurisztika)",
+    "Типів (результат)": "Elrendezések (eredmény)",
+    "Нижня межа (гарантована)": "Alsó korlát (garantált)",
+    "Мінімум групи (точна модель)": "A csoport minimuma (pontos modell)",
+    "Мінімум доведено": "Igazolt minimum",
+    "Резерв до нижньої межі, типів": "Tartalék az alsó korlát fölött, elrendezések",
+    "Що визначає нижню межу": "Az alsó korlát magyarázata",
+    "Розкладок у пулі": "Elrendezések a készletben",
+    "Стан розрахунку": "A számítás állapota",
+    "Що прибере тип (порадник)": "Mi szüntethetne meg egy elrendezést (tanácsadó)",
+    "Фаза B CP-SAT: ціль": "CP-SAT B fázis: cél",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT B fázis: alsó korlát",
+    "Фаза B CP-SAT: розрив": "CP-SAT B fázis: hézag",
+    "Група A": "A csoport",
+    "Група B": "B csoport",
+    "Деталі A": "A alkatrészek",
+    "Деталі B": "B alkatrészek",
+    "Пар деталей": "Alkatrészpárok",
+    "Що блокує (пар: правило)": "Blokkoló tényező (pár: szabály)",
+    "Перемикачі, що можуть зняти блокування": "A blokkolást megszüntethető kapcsolók",
+    "Висновок": "Következtetés",
+    "Надтираж, шт": "Többlet, db",
+    "Різниця від основного, аркушів": "Eltérés a fő eredménytől, ívek",
+    "Аркушів за кожен прибраний тип": "Ívek eltávolított elrendezésenként",
+    "Розподіл типів по групах": "Elrendezések csoportonként",
+    "Парето (серед знайдених)": "Pareto (a talált megoldások között)",
+    "Статус (v3.3.0)": "Állapot (v3.3.0)",
+    "Альтернатива": "Alternatíva",
+    "Порівняно з основним": "Összehasonlítás a fő eredménnyel",
+    "Типів у групі": "Elrendezések a csoportban",
+    "Деталь / правило": "Alkatrész / szabály",
+    "Без ліміту допуску вгору (на склад)": "Nincs többlettűrési korlát (raktár)",
+    "Без цієї деталі": "Enélkül az alkatrész nélkül",
+    "Причина / що змінити": "Ok / javasolt változtatás",
+    "Показник": "Mutató",
+    "Значення": "Érték",
+    "Правило": "Szabály",
+    "Опис": "Leírás",
+    "Параметри запуску (внутрішні ключі)": "A futtatás paraméterei (belső kulcsok)",
+    "Етап": "Lépés",
+    "Старт, с": "Kezdés, mp",
+    "Тривалість, с": "Időtartam, mp",
+    "Час процесора, с": "Processzoridő, mp",
+    "Процесор / тривалість": "Processzor / időtartam",
+    "Викликів CP-SAT": "CP-SAT-hívások",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-hívások (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Időkorlát elérve",
+    "Оптимум доведено": "Optimum igazolva",
+    "CP-SAT: детермінований час": "CP-SAT: determinisztikus idő",
+    "CP-SAT: реальний час, с": "CP-SAT: valós idő, mp",
+    "Секунд на одиницю детермінованого часу": "Másodperc determinisztikus időegységenként",
+    "Спрацював запобіжник реального часу": "A valós idejű védelem működésbe lépett",
+    "Кількість": "Darabszám",
+    "Примітка": "Megjegyzés",
+    "Змінено": "Módosítva",
+    "Різниця від основного": "Eltérés a fő eredménytől",
+    "Що змінилось": "Mi változott",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Elrendezéstípusok ↔ nettó ívek (zöld = legjobb, Pareto)",
+    "Найкращі (Парето)": "Legjobb (Pareto)",
+    "Інші": "Egyéb",
+    "Типи аркушів ↔ чисті аркуші": "Elrendezéstípusok ↔ nettó ívek",
+    "Лист «Що заважає»": "„Akadályok” lap",
+    "На склад": "Raktár",
+    "У допуску": "Tűrésen belül",
+    "Недодрук понад допуск": "Tűrésen túli hiány",
+    "Надтираж понад допуск": "Tűrésen túli többlet",
+    "Не розміщено (див. «Проблеми»)": "Nem lett elhelyezve (lásd „Problémák”)",
+    "без обмеження": "korlátlan",
+    "Немає норм приладки для ": "Nincsenek gépbeállítási normák ennyi festékre: ",
+    " фарб — взято групу ": " festék; használt csoport: ",
+    " (індивідуальний)": " (egyéni)",
+    " · на склад: угору без обмеження": " · raktár: korlátlan többlet",
+    " · НЕПОВНИЙ: порожніх позицій ": " · RÉSZLEGES: üres pozíciók ",
+    ", потоки = стовпці ↓": ", adagolás oszlopok mentén ↓",
+    ", потоки = ряди →": ", adagolás sorok mentén →",
+    "позиції незмінні протягом тиражу": "a pozíciók a teljes példányszám alatt változatlanok maradnak",
+    "Правило:": "Szabály:",
+    "Закуповувати додаткові кліше конгреву": "További dombornyomó klisék vásárlásának engedélyezése",
+    "Кліше конгреву (вхід)": "Dombornyomó klisék (bemenet)",
+    "Докупити кліше конгреву": "Megvásárlandó dombornyomó klisék",
+    "Докупити кліше конгреву усього, шт": "Megvásárlandó dombornyomó klisék, összesen",
+    "Немає": "nincs",
+    "потоки = стовпці ↓": "adagolás oszlopok mentén ↓",
+    "потоки = ряди →": "adagolás sorok mentén →",
+    "зворот": "hátoldal",
+    "ВД 1-го прогону": "VL 1",
+    "ВД 2-го прогону": "VL 2",
+    "неповний": "RÉSZLEGES",
+    "Зв:": "Hátoldal:",
+    "Зв ВД 1:": "HÁTOLDAL VL 1:",
+    "Зв ВД 2:": "HÁTOLDAL VL 2:",
+    "Зв УФ:": "HÁTOLDAL UV:",
+    "Фарби": "Festékek",
+    "Порожніх позицій": "üres pozíció",
+    "Колонки вхідного файла": "Bemeneti oszlopok",
+    "Метод": "Módszer: ",
+    " фарб": " festékek",
+    "зворот: ": "hátoldal: ",
+    "лице: ": "előoldal: ",
+    "Параметри:": "Paraméterek:"
+  },
+  "template": {
+    "parts_sheet": "Alkatrészek",
+    "columns_sheet": "Oszlopleírás",
+    "rows_sheet": "Példaleírás",
+    "parsed_sheet": "Beolvasott példák",
+    "rules_sheet": "Feltételek"
+  },
+  "columns": {
+    "PartName": "Alkatrész",
+    "SummaryPart": "Alkatrész",
+    "RequiredQty": "Szükséges példányszám",
+    "Colors": "Előoldali színek",
+    "Lacquer_VD": "Vizes lakk, 1. menet",
+    "Lacquer_VD2": "Vizes lakk, 2. menet",
+    "Lacquer_UF": "Előoldali UV-lakk",
+    "Foil": "Fólia",
+    "Embossing": "Dombornyomás",
+    "Debossing": "Mélynyomás (süllyesztett)",
+    "FoilMax": "Fóliaklisé pozíciók",
+    "Code": "Kód",
+    "NewItem": "Új cikkszám",
+    "FoilColor": "Fólia színe",
+    "FoilElement": "Fóliázási elemek",
+    "PartTolPlusPct": "Alkatrész többlet-tűrése, %",
+    "PartTolMinusPct": "Alkatrész hiány-tűrése, %",
+    "SummaryNo": "Sz.",
+    "SummaryRequiredQty": "Megrendelt, db",
+    "SummaryPrintedQty": "Nyomtatott, db",
+    "SummaryStatus": "Állapot",
+    "TypeParts": "Alkatrészek az íven (sz. név:pozíciók)",
+    "TypeNetSheets": "Nettó ívek",
+    "EmbossMax": "Dombornyomó klisé pozíciók"
+  },
+  "glossary": {
+    "part": "Alkatrész",
+    "foil": "Fólia",
+    "embossing": "Dombornyomás",
+    "debossing": "Mélynyomás (süllyesztett)",
+    "net_sheets": "Nettó ívek",
+    "sheet": "Ív",
+    "sheet_type": "Ívtípus",
+    "layout": "Elrendezés",
+    "position": "Pozíció",
+    "foil_material": "Fólia anyaga",
+    "foil_die": "Fóliaklisé",
+    "foil_lane": "Fóliasáv",
+    "aqueous_coating": "Vizes lakk",
+    "uv_coating": "UV-lakk",
+    "back_side": "Hátoldal",
+    "makeready": "Gépbeállítás",
+    "stock_parts": "Raktári alkatrészek",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Sz.",
+      "Alkatrész",
+      "Kód",
+      "Új cikkszám",
+      "Pozíciók",
+      "Fólia (szín)",
+      "Dombornyomás / Mélynyomás",
+      "Vizes lakk, 1. menet (előoldal)",
+      "Vizes lakk, 2. menet (előoldal)",
+      "UV-lakk (előoldal)",
+      "CMYK",
+      "Pantone",
+      "Hátoldal: festékek; VL 1; VL 2; UV"
+    ],
+    "aqueous": "Vizes lakk",
+    "uv": "UV-lakk",
+    "title": "Ívsémák",
+    "empty": "üres pozíció",
+    "note": "Fól.: forró fóliázás; Domb.: dombornyomás; Mély.: mélynyomás; VL 1 / VL 2: vizes lakkok menetek szerint; UV: UV-lakk; HÁTOLDAL: hátoldal; PMS: Pantone színek. A pozíciók a teljes példányszám alatt változatlanok maradnak.",
+    "unknown_colour": "fel nem ismert szín",
+    "no_foil": "fólia nélkül",
+    "back": "Hátoldal",
+    "front": "Előoldal",
+    "no_inks": "festék nélkül",
+    "flows_columns": "adagolás oszlopok mentén ↓",
+    "flows_rows": "adagolás sorok mentén →",
+    "net_sheets": "nettó ív",
+    "partial": "RÉSZLEGES",
+    "empty_positions": "üres pozíció",
+    "colors": "festék"
+  },
+  "template_text": {
+    "Деталь": "Alkatrész",
+    "ВД лак 1-ий прогін": "Vizes lakk, 1. menet",
+    "ВД-лак 2-ий прогін": "Vizes lakk, 2. menet",
+    "УФ лице": "Előoldali UV-lakk",
+    "Конгрев": "Dombornyomás",
+    "№": "Sz.",
+    "Рівень": "Szint",
+    "Рядок": "Sor",
+    "Повідомлення": "Üzenet",
+    "Допуск + %": "Többlet-tűrés, %",
+    "Допуск − %": "Hiány-tűrés, %",
+    "ПОМИЛКА": "HIBA",
+    "немає": "nincs",
+    "Виберіть рядок.": "Válasszon egy sort.",
+    "так": "igen",
+    "ні": "nem",
+    "Внутрішній ключ": "Belső kulcs",
+    "Заголовок у файлі": "Munkafüzet-fejléc",
+    "Обов’язкова": "Kötelező",
+    "Рядок Excel": "Excel-sor",
+    "Що показує рядок": "Amit ez a példa bemutat",
+    "Повідомлення калькулятора": "Számológép-üzenet",
+    "Тираж прочитано": "Beolvasott példányszám",
+    "Фарби лице": "Előoldali festékek",
+    "Фарби зворот": "Hátoldali festékek",
+    "Лак ВД лице": "Előoldali vizes lakk",
+    "Лак ВД зворот": "Hátoldali vizes lakk",
+    "ВД лак 1-ий прогін лице": "Vizes lakk 1. menet, előoldal",
+    "ВД лак 1-ий прогін зворот": "Vizes lakk 1. menet, hátoldal",
+    "ВД-лак 2-ий прогін лице": "Vizes lakk 2. menet, előoldal",
+    "ВД-лак 2-ий прогін зворот": "Vizes lakk 2. menet, hátoldal",
+    "УФ зворот": "Hátoldali UV-lakk",
+    "Колір фольги (у файлі)": "Fólia színe (ahogy megadták)",
+    "Колір фольги (нормалізовано)": "Fólia színe (normalizált)",
+    "Елементи тиснення фольгою": "Forró fóliázás elemei",
+    "Фольга: елемент-кліше (колір + візерунок)": "Fóliaklisé (szín + minta)",
+    "Макс. позицій (кліше)": "Legnagyobb pozíciószám (klisék)",
+    "Колонка": "Oszlop",
+    "Що писати": "Mit kell megadni",
+    "Що буде при порушенні": "Mi történik érvénytelen érték esetén",
+    "Колір": "Szín",
+    "Ключові слова (початок слова; UA / EN)": "Kulcsszavak (szókezdetek; UK / EN)",
+    "Запис у клітинці": "Cellabejegyzés",
+    "Як калькулятор прочитає": "Hogyan olvassa a számológép",
+    "Як писати правильно": "Helyes formátum",
+    "Шаблон вхідного файлу Print Plan Solver ": "Print Plan Solver bemeneti sablon ",
+    " — опис умов формування": " — formátum- és feldolgozási útmutató",
+    "1. Завдання (для ШІ-конвертера)": "1. Feladat az MI-átalakító számára",
+    "2. Як сформовано цей шаблон": "2. Hogyan épült ez a sablon",
+    "3. Вимоги до файлу": "3. A munkafüzet követelményei",
+    "4. Правила значень": "4. Az adatbevitel szabályai",
+    "4.1. Загальні": "4.1. Általános",
+    "4.2. По колонках": "4.2. Oszlopleírás",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Hogyan befolyásolja az egyes oszlopok a tervet",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Fóliaszín-szótár (normalizálás ehhez: „",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Elutasított bemenet (hibák)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Figyelmeztetéssel elfogadott (ha lehet, javítsa a forrásban)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Félreérthető bejegyzések: elfogadott, de nem a szándékolt módon értelmezett",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Ehhez a sablonhoz megjelenő számológép-üzenetek",
+    "10. Порядок роботи ШІ-конвертера": "10. Az MI-átalakítás menete",
+    "Мінімальний рядок": "Minimális sor",
+    "Тираж цілим числом": "Példányszám egész számként",
+    "Тираж текстом із пробілом тисяч": "Példányszám ezreselválasztós szövegként",
+    "Тираж з нерозривним пробілом": "Példányszám nem törhető szóközzel",
+    "Тираж текстом без пробілів": "Példányszám elválasztó nélküli szövegként",
+    "Тираж із нульовою дробовою частиною": "Példányszám nulla tizedes résszel",
+    "Малий тираж": "Kis példányszám",
+    "Дуже великий тираж": "Nagyon nagy példányszám",
+    "Тираж нуль": "Nulla példányszám",
+    "CMYK скорочено": "CMYK rövidítés",
+    "CMYK розгорнуто": "CMYK kibontva",
+    "Одна фарба": "Egyetlen festék",
+    "CMYK і один Pantone": "CMYK plusz egy Pantone",
+    "Pantone з повною назвою": "Pantone teljes nevek",
+    "Сім фарб на лиці": "Hét előoldali festék",
+    "Лише Pantone без CMYK": "Csak Pantone, CMYK nélkül",
+    "Довільний регістр і пробіли": "Vegyes kis- és nagybetű, felesleges szóközök",
+    "Те саме Pantone латиницею": "Ugyanaz a Pantone latin C-vel",
+    "Фарби через кому": "Vesszővel elválasztott festékek",
+    "Pantone числом у клітинці": "Számként megadott Pantone",
+    "Без фарб, лише лак": "Festék nélkül, csak lakk",
+    "Зворот CMYK": "CMYK elő- és hátoldalon",
+    "Зворот з Pantone": "Hátoldal Pantone-nal",
+    "Зворот лише чорний": "Csak fekete hátoldal",
+    "Лише зворот": "Csak hátoldal",
+    "Зворот на сім фарб": "Hét hátoldali festék",
+    "Зайвий плюс": "Felesleges plusz jel",
+    "Лак ВД матовий": "Matt vizes lakk",
+    "Лак ВД глянцевий": "Fényes vizes lakk",
+    "Лак без «ВД»": "Lakknév a „vizes” szó nélkül",
+    "ВД лак обидва прогони": "Vizes lakk mindkét menetben",
+    "Лак ВД на лиці і на звороті": "Vizes lakk elő- és hátoldalon",
+    "Лак ВД лише на звороті": "Vizes lakk csak a hátoldalon",
+    "ВД-лак 2-ий прогін лише на звороті": "2. menetű vizes lakk csak a hátoldalon",
+    "Те саме лак з іншим написанням": "Ugyanaz a lakk eltérő írásmóddal",
+    "УФ-лак Glossy": "UV-lakk: fényes",
+    "УФ-лак Matt": "UV-lakk: matt",
+    "УФ-лак українською": "Ukránul megadott UV-lakk",
+    "УФ-лак лице і зворот": "UV-lakk elő- és hátoldalon",
+    "УФ-лак лише на звороті": "UV-lakk csak a hátoldalon",
+    "УФ-лак з довільною назвою": "UV-lakk egyedi névvel",
+    "Лак ВД і УФ-лак разом": "Vizes és UV-lakk együtt",
+    "Лише конгрев": "Csak dombornyomás",
+    "Лише Debossing": "Csak mélynyomás",
+    "Конгрев і Debossing разом": "Dombornyomás és mélynyomás együtt",
+    "Конгрев з іншим написанням": "Dombornyomás eltérő írásmóddal",
+    "Ліміт кліше без фольги": "Klisékorlát fólia nélkül",
+    "Code текстом із нулями": "Kód szövegként kezdő nullákkal",
+    "Code буквено-цифровий": "Alfanumerikus kód",
+    "Code числом без формату": "Kód formázatlan számként",
+    "Code і New Item порожні": "Üres Code és New Item",
+    "Допуск числами": "Tűrés számként",
+    "Допуск текстом із %": "Tűrés százalékjeles szövegként",
+    "Допуск з комою": "Tűrés tizedesvesszővel",
+    "Допуск нуль": "Nulla tűrés",
+    "Лише допуск угору": "Csak többlettűrés",
+    "Дуже великий допуск угору": "Nagyon nagy többlettűrés",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Minden oszlop: előoldal, hátoldal, lakkok, ezüst fólia",
+    "Золота фольга + Pantone + лак окремий прогін": "Arany fólia, Pantone és külön lakkmenet",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Zöld fólia, hét festék, UV-lakk csak a hátoldalon",
+    "Лише зворот із лаком і Debossing": "Csak hátoldal, lakkal és mélynyomással",
+    "Голограма і конгрев без Pantone": "Hologramfólia és dombornyomás, Pantone nélkül",
+    "Ходова деталь: великий тираж, без допуску": "Raktári alkatrész: nagy példányszám, tűrés nélkül",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Ehhez az eredményhez nincsenek alternatívák (a számítást alternatívák nélkül futtatták).",
+    "Конгрев з лімітом кліше": "Dombornyomás klisékorláttal",
+    "Ліміт кліше конгреву без конгреву": "Dombornyomó klisékorlát dombornyomás nélkül",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "A „Dombornyomó klisé pozíciók” oszlop: az alkatrész hány pozíciója lehet egy íven (ennyi dombornyomó klisé áll rendelkezésre).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "A „Dombornyomó klisé pozíciók” oszlop száma csak dombornyomott alkatrészekre vonatkozik; itt az Embossing üres, ezért a számot figyelmen kívül hagyjuk (tájékoztató üzenet).",
+    "Макс. позицій (кліше конгреву)": "Max. pozíció (dombornyomó klisék)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Dombornyomó klisé pozíciók: egy dombornyomott alkatrész hány pozíciója lehetséges egy ívtípuson."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Dombornyomás",
+    "Колір фольги": "Fólia színe",
+    "Зворот": "Hátoldal",
+    "немає": "nincs",
+    "Шаблон вхідного файлу": "Bemeneti sablon",
+    "так (може бути порожньою)": "igen (lehet üres)",
+    "Як калькулятор прочитає": "Hogyan olvassa a számológép",
+    "інформаційне повідомлення": "tájékoztató üzenet",
+    "опис умов": "feltételleírás",
+    "опис умов формування": "formátum- és feldolgozási útmutató",
+    "Створено ": "Létrehozva: ",
+    "рядків-прикладів": "példasorok",
+    "лист «": "„",
+    "кожен рядок показує": "minden sor bemutatja",
+    "допустимий варіант запису": "a megadás egy támogatott módját",
+    "Це не реальне замовлення": "Ez nem valódi megrendelés",
+    "вигадані": "szintetikus",
+    "Завдання": "Feladat",
+    "Перетворити таблиці менеджерів": "Gyártási táblázatok átalakítása",
+    "Калькулятор читає лише цей лист": "A számológép csak ezt a lapot olvassa",
+    "порожня клітинка означає": "az üres cella jelentése",
+    "Одна деталь = один рядок": "Soronként egy alkatrész",
+    "унікальна в межах файла": "egyedinek kell lennie a munkafüzetben",
+    "Тираж": "Példányszám",
+    "ціле число штук": "egész darabszám",
+    "зазначте це у звіті конвертації": "rögzítse ezt az átalakítási jelentésben",
+    "лишайте порожнім": "hagyja üresen",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "A kimenet VALUES értékeket tartalmazó .xlsx legyen",
+    "помилок бути не повинно": "nem lehetnek hibák",
+    "Кожна колонка покрита": "Minden oszlop le van fedve",
+    "рядків-прикладів ": "példasorok: ",
+    "калькулятор пропускає": "a számológép kihagyja",
+    "Кожен рядок позначено рівнем": "Minden sornak van szintje",
+    "писати саме так": "használja ezt a formátumot",
+    "приймається": "elfogadott",
+    "калькулятор лише повідомляє": "a számológép jelenti",
+    "калькулятор видає повідомлення": "a számológép üzenetet ad",
+    "у розрахунок не потрапляє": "kizárva a számításból",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "A sablon nem tartalmaz olyan sort, amelyet a számológép elutasítana",
+    "попереджень ": "figyelmeztetések: ",
+    "інформаційних ": "tájékoztató üzenetek: ",
+    "Список повідомлень": "Lásd az üzeneteket",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "megmutatja, hogyan értelmezte a számológép az egyes sorokat",
+    "Формул у шаблоні немає": "A sablon nem tartalmaz képleteket",
+    "Довідник кольорів фольги": "Fóliaszín-szótár",
+    "Шаблон не залежить від поточних параметрів розрахунку": "A sablon független az aktuális számítási beállításoktól",
+    "стандартними параметрами": "alapértelmezett beállítások",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "A sablon VÁLTOZATOS példákat tartalmaz, nem valódi megrendelést",
+    "це очікувано": "ez várt viselkedés",
+    "Вимоги до файлу": "A munkafüzet követelményei",
+    "тимчасові файли": "ideiglenes fájlok",
+    "рядок заголовків": "fejlécsor",
+    "помилка": "hiba",
+    "Заголовки колонок унікальні": "Az oszlopfejléceknek egyedinek kell lenniük",
+    "Порядок колонок довільний": "Az oszlopok tetszőleges sorrendben szerepelhetnek",
+    "Обов’язкові колонки": "Kötelező oszlopok",
+    "Необов’язкові": "Opcionális",
+    "Повністю порожні рядки пропускаються": "A teljesen üres sorokat kihagyja",
+    "Калькулятор вхідний файл не змінює": "A számológép nem módosítja a bemeneti munkafüzetet",
+    "Правила значень": "Az adatbevitel szabályai",
+    "Порожньо =": "Az üres jelentése",
+    "Порожньо —": "Az üres jelentése",
+    "зайві/нерозривні стискаються до одного": "a felesleges és nem törhető szóközöket összevonja",
+    "Регістр і кириличні/латинські двійники": "A kis- és nagybetű, valamint a cirill/latin hasonmás betűk",
+    "не роблять назви": "nem teszik a neveket",
+    "різними": "különbözővé",
+    "Лице / зворот": "Előoldal / hátoldal",
+    "до першого «+» — лице": "az első „+” előtt az előoldal",
+    "після нього — зворот": "minden, ami utána van, a hátoldal",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "A tűrésértékek MINDIG százalékok",
+    "По колонках": "Oszloponként",
+    "Порожня назва": "Üres név",
+    "попередження": "figyelmeztetés",
+    "Ліміт кліше": "Klisékorlát",
+    "НЕ приймає": "NEM fogadja el",
+    "Що приймається з попередженням": "Figyelmeztetéssel elfogadott",
+    "Небезпечні записи": "Félreérthető bejegyzések",
+    "калькулятор прочитає": "a számológép így olvassa",
+    "Повідомлення калькулятора": "Számológép-üzenetek",
+    "Порядок роботи": "Munkafolyamat",
+    "Зберегти .xlsx зі значеннями": "Mentsen el egy értékeket tartalmazó .xlsx munkafüzetet",
+    "Рядки: ": "Sorok: ",
+    "Деталь:": "Alkatrész:",
+    "Фарби:": "Festékek:",
+    "Фольга:": "Fólia:",
+    "Лаки:": "Lakkok:"
+  },
+  "parameter_values": {
+    "yes": "Igen",
+    "no": "Nem",
+    "allow": "Engedélyezett",
+    "forbid": "Tiltott",
+    "emb_same": "Csak homogén ív",
+    "deb_same": "Csak homogén ív",
+    "emb_one": "Egy elem dombornyomás nélkül",
+    "emb_any": "Bármilyen keverék",
+    "deb_mix": "Mélynyomás nélküli alkatrészekkel együtt",
+    "fc_one": "Csak egy elem egy sávban",
+    "fc_plain": "Egy elem és fólia nélküli alkatrészek",
+    "fc_mixed": "Különböző fóliaelemek sima alkatrészek nélkül",
+    "fc_any": "Különböző fóliaelemek és sima alkatrészek",
+    "calc_light": "Könnyű",
+    "calc_medium": "Közepes",
+    "calc_heavy": "Nehéz",
+    "calc_manual": "Kézi"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Könnyű",
+    "Середній": "Közepes",
+    "Важкий": "Nehéz",
+    "Ручний": "Kézi",
+    "Ядер процесора: ": "Processzormagok: ",
+    "до ~": "legfeljebb kb.",
+    "; варіанти — до ~": "; változatok — legfeljebb kb.",
+    " на групу у сценарії": " csoportonként minden forgatókönyvben",
+    "Типів аркушів: ": "Elrendezéstípusok: ",
+    " (нижня межа ": " (alsó korlát ",
+    " типів, ": " elrendezés, ",
+    "Час: ": "Idő: ",
+    " с (": " mp (",
+    " · CP-SAT викликів: ": " · CP-SAT-hívások: ",
+    ", ліміт вичерпано: ": ", időkorlát elérve: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Gyenge gép (legfeljebb 4 mag, 8 GB RAM): rövidebb korlátok és 4 munkaszál. A változatok továbbra is párhuzamosan futnak. Az elrendezéskészlet és a finomítás be van kapcsolva, ezért az elrendezéstípusok száma általában ugyanannyi, mint a Közepes módban; az ívek száma kissé nagyobb lehet.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Tipikus irodai gép (4–8 mag): kiegyensúlyozott beállítások. Alapértelmezett.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Nagy teljesítményű gép (8+ mag, 16+ GB): hosszabb korlátok, 16 munkaszál, több finomítás, 3 alternatíva és több kapcsolópár a jobb eredményekért és több lehetőségért; a számítás többszörösen tovább tart.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "A legjobb szabálysértésmentes alternatívák (lásd a „Számítási változatok” lapot):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Egy alternatíva beállításainak alkalmazásához használja az „Alternatíva alkalmazása…” parancsot.",
+    "так": "igen",
+    "ні": "nem",
+    "Не вдалося підготувати оновлення:\n\n": "A frissítés nem készíthető elő:\n\n",
+    "Не вдалося підготувати установник:\n\n": "A telepítő nem készíthető elő:\n\n",
+    " — рекомендовано: «": " — ajánlott: „",
+    "». ": "”. ",
+    "Задає режим «": "A(z) „",
+    "» (": "” mód állítja be (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). A módosításhoz válassza a „Kézi” módot.",
+    "стандартно ": "alapértelmezés ",
+    "наприклад ": "például ",
+    "або ": "vagy ",
+    " с на кожну групу деталей + доуточнення ": " mp alkatrészcsoportonként + finomítás ",
+    "Від ": " ",
+    " до ": " – ",
+    " секунд. Стандартно ": " másodperc. Alapértelmezés ",
+    " с.": " mp.",
+    " (немає у вхідному файлі)": " (nincs a bemeneti munkafüzetben)",
+    "«Деталі на склад» = Ні": "„Raktári alkatrészek” = Nem",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Gépállandó (csak settings.json → machine): a fóliasávok (betétek) legnagyobb száma = ",
+    "мінімум доведено: ": "igazolt minimum: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "A frissítési megosztás nem ellenőrizhető:\n\n",
+    "Не вдалося запустити установник:\n\n": "A telepítő nem indítható el:\n\n",
+    "Не знайдено компонент установлення:\n": "A telepítő összetevője nem található:\n",
+    "чистих аркушів: ": "nettó ív: ",
+    "порушень: ": "szabálysértések: ",
+    " чистих аркушів": " nettó ív"
+  },
+  "schema_abbreviations": {
+    "foil": "Fól.:",
+    "emboss": "Domb.:",
+    "deboss": "Mély.:",
+    "aqueous_1": "VL 1:",
+    "aqueous_2": "VL 2:",
+    "uv": "UV:",
+    "back": "HÁTOLDAL:",
+    "back_aqueous_1": "HÁTOLDAL VL 1:",
+    "back_aqueous_2": "HÁTOLDAL VL 2:",
+    "back_uv": "HÁTOLDAL UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Rózsaarany",
+    "silver": "Ezüst",
+    "gold": "Arany",
+    "copper": "Réz",
+    "bronze": "Bronz",
+    "white": "Fehér",
+    "black": "Fekete",
+    "burgundy": "Bordó",
+    "red": "Piros",
+    "raspberry": "Málna",
+    "pink": "Rózsaszín",
+    "orange": "Narancs",
+    "yellow": "Sárga",
+    "amber": "Borostyán",
+    "green": "Zöld",
+    "turquoise": "Türkiz",
+    "light_blue": "Világoskék",
+    "blue": "Kék",
+    "violet": "Lila",
+    "gray": "Szürke",
+    "brown": "Barna",
+    "beige": "Bézs",
+    "pearl": "Gyöngyházfényű",
+    "transparent": "Átlátszó",
+    "unknown": "Fel nem ismert szín"
+  },
+  "ui": {
+    "language": "Nyelv",
+    "theme": "Téma",
+    "scale": "Felület méretaránya"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "festék nélkül",
+    "потоки = стовпці ↓": "adagolás oszlopok mentén ↓",
+    "потоки = ряди →": "adagolás sorok mentén →",
+    "чистих аркушів": "nettó ív",
+    "НЕПОВНИЙ": "RÉSZLEGES",
+    "порожніх позицій": "üres pozíció",
+    "фарб": "festék",
+    "немає": "nincs",
+    "Синя рамка": "Kék keret",
+    "суцільна": "folytonos",
+    "пунктирна": "szaggatott",
+    "подвійна": "dupla",
+    "лише звороту": "csak hátoldal",
+    "обох сторін": "mindkét oldal",
+    "позиції незмінні протягом тиражу": "a pozíciók a teljes példányszám alatt változatlanok maradnak",
+    "Ф: ": "Fól.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Domb.: ",
+    "Деб: ": "Mély.: ",
+    "ВД 1: ": "VL 1: ",
+    "ВД 2: ": "VL 2: ",
+    "Зв: ": "Hátoldal: ",
+    "Зв ВД 1: ": "HÁTOLDAL VL 1: ",
+    "Зв ВД 2: ": "HÁTOLDAL VL 2: ",
+    "Зв УФ: ": "HÁTOLDAL UV: ",
+    "зворот:": "hátoldal:",
+    "лак ВД 1-го прогону:": "vizes lakk, 1. menet:",
+    "лак ВД 2-го прогону:": "vizes lakk, 2. menet:",
+    "УФ-лак:": "UV-lakk:",
+    "лице:": "előoldal:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "üres pozíció",
+    "не допомагає (доведено)": "nem segít (igazolva)",
+    "прибирає 1 тип": "megszüntet 1 elrendezést",
+    "Пошук:": "Keresés:",
+    "Вхідний файл не знайдено: ": "A bemeneti munkafüzet nem található: ",
+    "у допуску: ": "tűrésen belül: ",
+    "у допуску, але понад ": "tűrésen belül, de fölötte ",
+    "тип., чистих аркушів ": "elrendezés, nettó ív ",
+    "типів аркушів ": "elrendezéstípus ",
+    "Фаза B": "B fázis",
+    "інформаційне повідомлення": "tájékoztató üzenet",
+    "\"Так\"": "„Igen”",
+    "\"Ні\"": "„Nem”",
+    "\"Дозволено\"": "„Engedélyezett”",
+    "\"Заборонено\"": "„Tiltott”",
+    "\"Тільки однорідний аркуш\"": "„Csak egységes ív”",
+    "\"Один елемент + без конгреву\"": "„Egy elem dombornyomás nélkül”",
+    "\"Будь-який мікс\"": "„Bármilyen keverék”",
+    "\"Разом із деталями без Debossing\"": "„Mélynyomás nélküli alkatrészekkel együtt”",
+    "\"У стовпці лише один елемент\"": "„Csak egy elem egy sávban”",
+    "\"Один елемент і деталі без фольги\"": "„Egy elem és fólia nélküli alkatrészek”",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "„Különböző fóliaelemek sima alkatrészek nélkül”",
+    "\"Різні елементи фольги + елементи без фольги\"": "„Különböző fóliaelemek és sima alkatrészek”",
+    "\"Легкий\"": "„Könnyű”",
+    "\"Середній\"": "„Közepes”",
+    "\"Важкий\"": "„Nehéz”",
+    "\"Ручний\"": "„Kézi”",
+    " дет.": " alkatrészek",
+    "чистих аркушів ": "nettó ív ",
+    "порожніх позицій ": "üres pozíció "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Eredmény: ",
+    "Метод: ": "Módszer: ",
+    "вибрано: ": "kiválasztva: ",
+    "Вхідний файл не знайдено: ": "A bemeneti munkafüzet nem található: ",
+    "Звіт: ": "Jelentés: ",
+    "Самоперевірка: ПОМИЛКА (": "Önellenőrzés: HIBA (",
+    ") — див. лист «Самоперевірка»": ") — lásd az „Önellenőrzés” lapot",
+    "Самоперевірка OK (": "Önellenőrzés rendben (",
+    "Статус: ": "Állapot: ",
+    " · самоперевірка OK (": " · önellenőrzés rendben (",
+    "Готово: ": "Kész: ",
+    " типів, чистих ": " elrendezés, nettó ",
+    " аркушів, статус: ": " ív, állapot: ",
+    ", самоперевірка: ": ", önellenőrzés: ",
+    "Шаблон вхідного файлу: помилка — ": "A bemeneti sablon nem ment át az ellenőrzésen: ",
+    "Опис умов: ": "Feltételleírás: ",
+    "Кеш розв’язків очищено (файлів: ": "A megoldó gyorsítótára törölve (fájlok: ",
+    " (не діє: ": " (inaktív: ",
+    "Перевірка вхідного файла: ": "A bemeneti munkafüzet ellenőrzése: ",
+    "Помилка: ": "hiba: ",
+    "Шаблон вхідного файлу: ": "Bemeneti sablon: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Egy íven {L} sáv × sávonként {S} pozíció = {POS} található. A sáv a továbbítási irány mentén futó sor: {SPOS}. Fólia nélkül a rács {PLAIN}; fóliával {FOILG} (a sáv az ív szélesebb oldala mentén egy oszlopban fut lefelé). Az ívet a széles éle felől vezetik be, és nem forgatják. Minden pozíció a teljes példányszám alatt ugyanazt az alkatrészt tartja. A séma és a PDF azonosítja az egyes pozíciókat, és mutatja a fóliát, a dombornyomást, a vizes/UV-lakkot, a CMYK/Pantone festékeket és a hátoldali műveleteket. A cellák szegélye jelzi, melyik oldalon van UV-lakk; a fólia kitöltése a tényleges fóliaanyagot mutatja (a fehér fólia nélkülit, a lila ismeretlent jelent).",
+    "rule.sides": "A Colors, a két vizes lakk oszlop és a Lacquer_UF oszlopban a „+” előtti szöveg az előoldalt, az utána lévő a hátoldalt írja le. A két vizes lakk oszlop az 1. és 2. menetet egymástól függetlenül adja meg. A fóliát nem osztja oldalakra. A festékkorlátokat, a CMYK/Pantone-összeférhetőséget és a lakkszabályokat oldalanként külön ellenőrzi; a hátoldali szabályok csak a hátoldalon is nyomtatott alkatrészekre vonatkoznak. A gépbeállítás a nagyobb oldal festékszámát használja. Az eredmények és sémák oldalanként mutatják mindkét vizes menetet, az UV-lakkot és a festékeket. A kapcsoló, amely szabályozza, hogy a hátoldalon is nyomtatott alkatrészek keverhetők-e a csak előoldalon nyomtatottakkal, alapértelmezés szerint be van kapcsolva.",
+    "rule.colors": "A bemeneti oszlop színeit az ív egészén összevonja, és az előoldalra és hátoldalra külön ellenőrzi. A szabványos elválasztó a pontosvessző; a vessző figyelmeztetéssel elfogadott. A CMYK jelentése Cyan, Magenta, Yellow és Black. Minden oldal legfeljebb a beállított festékkorlátot használhatja, és soha nem többet hétnél. Az az alkatrész, amely önmagában túllépi a korlátot, nem helyezhető el. A festéknevek normalizálódnak a kis- és nagybetűk, a szóközök és a gyakori cirill/latin hasonmás betűk tekintetében. A nevek közötti perjel, és-jel, az „and” vagy annak ukrán megfelelője nem számít elválasztónak, és figyelmeztetést vált ki.",
+    "rule.cmyk_pantone": "Engedélyezéskor a csak CMYK festéket használó alkatrész osztozhat íven Pantone festéket használó alkatrésszel. Tiltáskor külön íveken kell nyomtatni őket. A festékszám-korlát mindig érvényes.",
+    "rule.vd_lacquer": "A vizes lakkot külön 1. és 2. menetű oszlopban kell megadni; mindkét oszlopban a „+” egymástól függetlenül választja el az előoldalt és a hátoldalt. Minden oldalon az alkatrészeknek ugyanazt az 1. menetű lakkot kell használniuk (vagy mind elhagyják). A 2. menetű oszlopban különböző nevesített lakkok soha nem osztozhatnak íven. Alapértelmezés szerint a 2. menetet igénylő alkatrészek nem keverhetők az azt nem igénylőkkel; a kapcsoló bekapcsolása engedélyezi ezt a megléti/hiányi keveredést, ha a nevesített 2. menetű lakk egyébként azonos. A nevek normalizálódnak a kis- és nagybetűk, a felesleges szóközök és a gyakori cirill/latin hasonmás betűk tekintetében.",
+    "rule.uf_lacquer": "Engedélyezéskor az UV-lakkos alkatrészek osztozhatnak íven UV-lakk nélküli alkatrészekkel. Tiltáskor az íven vagy egyetlen közös UV-lakktípus, vagy csak lakkozatlan alkatrészek lehetnek. Két különböző UV-lakktípus soha nem osztozhat íven.",
+    "rule.foil_none_mix": "Egy alkatrész fóliázott, ha a Fólia színe (vagy a régi Foil) oszlopa ki van töltve. Engedélyezéskor fóliázott és fólia nélküli alkatrészek osztozhatnak íven. Tiltáskor az íven vagy csak fóliázott, vagy csak fólia nélküli alkatrészek lehetnek.",
+    "rule.foil_material_mix": "A fóliaanyagot a Fólia színe oszlopból olvassa, és a fóliaanyag-szótár alapján normalizálja; például az „Silver” és az „ezüst fólia” ezüstként értelmeződik. Az érték csak akkor ismerhető fel, ha a teljes cella egyetlen szótárbeli anyagot nevez meg; a további szavak külön, fel nem ismert anyagot és figyelmeztetést eredményeznek. A régi Foil értékek a színnév alapján normalizálódnak, az ismeretlen nevek pedig külön maradnak. A pozícióra utaló szavak nem befolyásolják az anyag azonosságát. Egyetlen sávon belül egy fóliaanyag engedélyezett. Különböző sávok csak akkor használhatnak különböző anyagokat, ha ez a kapcsoló be van kapcsolva; ellenkező esetben az egész ív egyetlen anyagra korlátozódik. A részben üres fóliasávokat csak az erre vonatkozó fóliaelem-módok támogatják.",
+    "rule.foil_cliche_mix": "A sáv az ív szélesebb oldala mentén lefelé futó oszlop. A fóliaelem a normalizált anyag és a Fóliázási elemek értéke; az üres minta azt jelenti, hogy az elem maga az anyag. A régi Foil formátumban a különböző pozíciókifejezések különböző elemeket határozhatnak meg. Egy sáv soha nem keverhet fóliaanyagokat. A négy mód szabályozza, hogy egy sáv egy vagy több fóliaelemet tartalmazhat-e, és hogy fólia nélküli alkatrészek osztozhatnak-e rajta. A teljes fóliasávot igénylő módokban a kevés klisé további klisék vásárlását vagy a részleges maradék ív engedélyezését teszi szükségessé; ellenkező esetben az alkatrész nem helyezhető el. A régi kapcsolóértékek a megfelelő mai módokra képeződnek le.",
+    "rule.emboss": "Egy kitöltött Embossing cella dombornyomó klisét jelöl. Az „Csak egységes ív” megköveteli, hogy az íven minden alkatrésznek ugyanaz a dombornyomási eleme legyen, vagy egyiknek se. Az „Egy elem + dombornyomás nélkül” egy elemet enged a dombornyomás nélküli alkatrészekkel együtt. A „Bármilyen keverék” különböző elemeket és dombornyomás nélküli alkatrészeket enged. A régebbi EmbossNoneMix beállítások értesítéssel a megfelelő mai módra alakulnak.",
+    "rule.deboss": "A Debossing oszlop a mélynyomási műveletet azonosítja. Az alapértelmezett egységes módban az íven vagy egy közös Debossing érték, vagy csak Debossing nélküli alkatrészek vannak. A vegyes mód egy Debossing értéket enged az azt nem tartalmazó alkatrészekkel együtt. Különböző Debossing értékek soha nem osztozhatnak íven.",
+    "rule.foil_positions": "A Fóliaklisé pozíciók az alkatrész legnagyobb pozíciószáma egy ívtípuson. Az olyan értékeket, mint „10+10”, összeadja; a törtértékeket lefelé kerekíti. Az üres vagy kerekítés után nulla érték korlátlant jelent, értesítéssel a nullára kerekedő pozitív törtre. A korlátot a fólia nélküli alkatrészeknél figyelmen kívül hagyja.",
+    "rule.foil_die_purchase": "Ha a további fóliaklisék vásárlása ki van kapcsolva (alapértelmezés), a bemeneti Fóliaklisé pozíciók korlátozzák, hogy egy alkatrész hány pozícióban szerepelhet egy ívtípuson. Bekapcsolva ez a korlát megszűnik; az alkatrészösszesítés jelzi a legnagyobb pozíciószámot és a megvásárlandó további klisék számát. A bemeneti korlát csak a Fólia színe (vagy régi Foil) értékkel rendelkező alkatrészekre vonatkozik.",
+    "rule.partial_sheet": "Alapértelmezés szerint az ív minden pozíciójának tartalmaznia kell egy alkatrészt. Ha a klisékorlát miatt pozíciók maradnak kitöltetlenül, az összeférhető alkatrészek a tűrési és raktári szabályok szerint kitölthetik őket. Ha a részleges maradék ívek engedélyezettek, a pontos CP-SAT modell összeférhetőségi csoportonként legfeljebb egy ívtípuson hagyhat üres pozíciókat, és csak akkor, ha ez szükséges a típusok számának csökkentéséhez vagy a tűrés megsértésének elkerüléséhez; az üres pozíciók minimalizálódnak. A heurisztika csak akkor használ részleges íveket, ha az alkatrész másképp nem helyezhető el. Az üres pozíciókat a sémák jelölik, és az ívtípusok jelentése számolja. A tartalék PuLP/HiGHS/CBC megoldók nem építenek részleges íveket.",
+    "rule.stock": "Raktári mód bekapcsolásakor a kiválasztott alkatrészek a rendelési mennyiségük felett, felső tűrési korlát nélkül nyomtathatók; a többlet raktárkészlet, és nem emészti fel a tűrésen belül nyomtatott alkatrészek közös keretét. A hiány továbbra is beleszámít ebbe a keretbe. A raktári alkatrészek segíthetnek ívet kitölteni, ha más alkatrész önmagában nem tudja. A bemenetben nem szereplő kiválasztott neveket értesítéssel figyelmen kívül hagyja.",
+    "rule.foil_flows": "A fóliasávok száma nem haladhatja meg az elrendezés {L} sávját vagy a gép {MF} fóliaállomás-korlátját. Ennek a futtatásnak a tényleges korlátja {FF}. A felhasználók nem módosíthatják ezt a gépállandót. A sémák, jelmagyarázatok és PDF-ek bármely beállított sávszámot támogatnak.",
+    "rule.tolerance": "A többlet- és hiánytűrés mindig százalék. Egy alkatrész csak akkor lehet a tűrésen kívül, ha a tűrést használhatók legfeljebb N alkatrésze között van; az összes többi alkatrésznek pontosan egyeznie kell a megrendelt mennyiséggel. A megoldó választja ki, mely alkatrészek használják a keretet. A tűrést a nettó íveken ellenőrzi, egy alkatrész kimenete sem lehet nulla, a szabálysértéseket okukkal együtt jelenti. Az alkatrészösszesítés a pontos mennyiségeket OK-ként, a tűrést használó alkatrészeket külön jelöli.",
+    "rule.sheet_quantity": "A program automatikusan választja ki az egyes ívtípusok nyomtatási mennyiségét. Egy típus mennyisége nem lehet kisebb a beállított minimális nettó ívszámnál.",
+    "rule.max_sheet_types_per_part": "Egy alkatrész legfeljebb N különböző ívtípuson szerepelhet. Az N = 1 a teljes példányszámot egyetlen elrendezésen tartja; az N = 0 korlátlant jelent, az alapértelmezés 2. A korlát a tervezés, a pontos megoldás, a költségelemzés, a tanácsok és a számítási változatok során mindenütt érvényes. Az alkatrészösszesítés a típusok tényleges számát és nevét mutatja; a független önellenőrzés ellenőrzi a korlátot. Alacsonyabb korlát növelheti a típusok számát, a többletet vagy a tűrés megsértését.",
+    "rule.makeready": "A gépbeállítást az ívtípus nettó íveinek százalékaként számítja a templates/makeready_norms.xlsx alapján. Az alkalmazandó tartományt az ívmennyiség választja ki; a gépcsoport a legkisebb támogatott festékszám, amely legalább akkora, mint az ív festékszáma, és az adott csoport legmagasabb aktív normáját használja. A hiányzó gépnormák figyelmeztetést okoznak. A pontos CP-SAT modell a nettó íveket a gépbeállítással együtt minimalizálja, de a kiadott Excel, a sémák és a PDF csak a nettó íveket jelentik.",
+    "rule.optimization_order": "A pontos modell, az elrendezéskészlet, a finomítás és a végső terv ugyanazt a prioritási sorrendet használja: soha ne sértse a kemény összeférhetőségi vagy gépszabályokat; először a tűrésen kívüli alkatrészek számát és az egyes eltérések nagyságát minimalizálja; majd a közös N keretet meghaladó alkatrészeket; majd az ívtípusokat; részleges ívek engedélyezésekor az üres pozíciókat; majd a tűrést használó alkatrészek számát, az összes nettó ívet plusz a gépbeállítást, végül a nyomtatási mennyiségek szórását. Az N az egész megrendelésre közös, ezért a megoldó az összeférhetőségi csoportok közötti kombinációkat értékeli, ahelyett hogy a keretet a feldolgozási sorrendben használná fel. Először a heurisztika fut, majd az összeférhető alkatrészeket csoportonként oldja meg. A megoldókat sorrendben próbálja: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, majd a heurisztika. A CP-SAT tetszőleges ívmennyiségeket támogat, és globális minimumot tud igazolni; a tartalékmegoldók jelölt mennyiségeket használnak. Ha az időkorlát megakadályozza a minimum igazolását, a pontos megoldó azt is ellenőrzi, hogy eggyel kevesebb típus megvalósítható-e. Az eredményt csak akkor fogadja el, ha javít a heurisztikán, majd a duplikált elrendezéseket és mennyiségeket finomítja, és a kimenetet függetlenül ellenőrzi.",
+    "rule.solver_time_limits": "A megoldók időkorlátait az alkalmazásban vagy a settings.json fájlban kell beállítani. Külön korlátok vonatkoznak az összeférhetőségi csoportonkénti fő megoldásra, a tanácsadóra javaslatonként, a számítási változatokra csoportonként, az ívmennyiség-finomításra és a típusköltség-elemzésre jelölt típusszámonként. A magasabb korlátok javíthatják az eredményt, de tovább tartanak; az időkorlátos ívmennyiség-keresés a teljes keretet felhasználhatja. Az érvénytelen vagy tartományon kívüli értékek magyarázó hibával leállítják a feldolgozást.",
+    "rule.type_reserve_advisor": "A Típustartalék jelentés minden összeférhetőségi csoporthoz megmutatja az alkatrészeket, mennyiségeket, a heurisztikus és a végső típusszámot, a garantált alsó korlátot, az igazolt minimumot, a tartalékot és a tanácsadó javaslatait. A javaslatok a legkisebb egyéni tűrési engedményeket vagy kapcsolóváltásokat tesztelik, amelyek eltávolíthatnának egy típust, majd a Számítási változatokban ellenőrzi őket. A CP-SAT determinisztikus időkorlátot használ, ha elérhető; az eredmények megkülönböztetik: megtalálva, igazoltan lehetetlen és a korláton belül nem megállapítható. A B fázis célértékének, alsó korlátjának és hézagának diagnosztikája elérhetősége esetén jelentésre kerül.",
+    "rule.group_blocking": "A Csoportok blokkolása jelentés megmagyarázza, melyik szabály akadályozza az összeférhetőségi csoportok egyes párjait az ívmegosztásban — például festékkorlátok, CMYK/Pantone, lakk, fólia vagy dombornyomás —, és hogy egy kapcsoló feloldhatná-e az ütközést.",
+    "rule.type_cost": "A típusköltség-elemzés a garantált alsó korláttól az eredmény fölötti kettőig teszteli az összes típusszámot. Minden jelöltnél jelenti a legjobb terv nettó íveit, a gépbeállítást a célfüggvényben szerepeltetve, és a többletet. A Pareto-jelző azokat a sorokat azonosítja, amelyeket a típusszám, az ívek és a többlet szerint egyidejűleg nem előz meg másik. Az állapot megkülönbözteti az igazolt minimumot az időkorláton belül talált legjobb eredménytől.",
+    "rule.layout_pool": "A heurisztika, a pontos megoldó, a gyorsítótár vagy a generálás által talált megvalósítható elrendezések egy készletbe gyűlnek. Egy külön CP-SAT modell választja ki a készlet elrendezéseinek és nyomtatási mennyiségeinek kombinációját ugyanazokkal a tűrési, közös N, alkatrészenkénti típus- és gépbeállítási szabályokkal. A készlet eredményét csak akkor fogadja el, ha javítja az aktuális tervet; mérete a Típustartalék jelentésben látható.",
+    "rule.lower_bound_sheet_types": "Egy összeférhetőségi csoport garantált alsó korlátja a következők maximuma: a páronként összeférhetetlen alkatrészek legnagyobb részhalmaza, az összes alkatrész elhelyezéséhez szükséges minimális típusszám, valamint a fóliasáv-korlátok által megkívánt minimális típusszám. A Típustartalék jelentés megmagyarázza, melyik megkötés határozza meg a korlátot. A pontos modell ezután megpróbálja igazolni, hogy kevesebb típus lehetetlen.",
+    "rule.reproducibility_cache": "Reprodukálható mód mellett ugyanaz a bemenet, beállítás és megoldóverzió ugyanazt az eredményt adja a különböző számítógépeken; a lassabb gép tovább számolhat. Egy opcionális valós idejű biztonsági korlát leállíthatja a futást, és a Lépések időtartama lapon rögzítésre kerül. A megoldásgyorsítótár újra felhasználhat korábbi futások érvényes elrendezéseit, ezért eredmények összehasonlításakor kapcsolja ki mindkét számítógépen. A kimeneti fájlok csak az önellenőrzés után jelennek meg; a futás megszakítása csak az adott futás fájljait törli.",
+    "rule.layout_refinement": "A pontos megoldás és a készletből való választás után a helyi finomítás a legtöbb elrendezést rögzíti, és két vagy három elrendezésből álló kiválasztott csoportokon újra megoldja az alkatrészeket. Csak akkor fogad el módosítást, ha a teljes célfüggvény javul, és addig ismétli, amíg el nem éri a finomítási korlátot. A finomítás javíthatja a tervet, de nem igazolja a típusok minimális számát. Az előrehaladás és a nyereség a Típustartalék jelentésben látható.",
+    "rule.calculation_modes": "A Könnyű, Közepes és Nehéz mód beállítja a megoldó időkorlátait, a CP-SAT munkaszálakat, a finomítási erőfeszítést, az alternatívákat és a kapcsolópár-teszteket; a Kézi mód ezeket a beállításokat a felhasználóra bízza. A kiválasztott mód nem függ a számítógép magjainak számától. Reprodukálható módban ugyanaz a mód ugyanazt az eredményt adja, bár a lassabb számítógép tovább számolhat. A módajánlás a Megoldó és idő beállításokban érhető el.",
+    "rule.conflicting_switches": "Az alkalmazás letiltja vagy jelzi azokat a beállításokat, amelyek ütköznek más választásokkal. Például a fóliás/sima alkatrészek keverésének tiltása elérhetetlenné teszi azokat a módokat, amelyek sima alkatrészeket igényelnek a fóliasávban. A tűrést használó alkatrészek nulla korlátja letiltja a tűrésmezőket; a nulla többlet- és hiánytűrés letiltja az N korlátot; ha nem kér alternatívát, letiltja azok ívszám-keretét. A régi ütköző beállítások értesítéssel javításra kerülnek.",
+    "rule.alternative_layouts": "A legnagyobb jogosult csoportoknál a megoldó további terveket találhat, amelyek típusszáma ugyanannyi, szabálysértést nem tartalmaznak, és összes ívszámuk (a gépbeállítással együtt) a fő terv beállított százalékán belül van. Minden alternatíva legalább egy íven osztozó alkatrészpárban különbözik. Az alternatívák ugyanazokon a független megvalósíthatósági ellenőrzéseken esnek át, mint az elsődleges terv.",
+    "rule.blockers": "Az alsó korlát feletti csoportoknál a tanácsadó rövid pontos megoldásokkal minden alkatrészt kipróbál a felső tűrési korlátjának eltávolításával és az alkatrész eltávolításával. Jelenti, hogy ez igazolja-e egy típus csökkentésének lehetőségét, igazolja-e a lehetetlenséget, vagy az időkorláton belül egyik sem állapítható meg. A CP-SAT azonosíthatja a megvalósíthatatlanságért felelős alkatrészek magját, és elkerülheti a felesleges ellenőrzéseket. Egy külön jelentés felsorolja azokat a szabályváltoztatásokat, amelyek eltávolíthatnának egy típust; az igazolatlan eredményeket soha nem mutatja lehetetlenként.",
+    "rule.part_tolerance": "Az opcionális PartTolPlusPct és PartTolMinusPct oszlopok egy alkatrész egyéni többlet- és hiánytűrését adják meg százalékban (például a 15 15%-ot jelent). Az üres cellák a globális tűrést használják. A tűrést használó alkatrészek számára vonatkozó közös korlát ezekre az alkatrészekre is érvényes.",
+    "rule.stage_timing": "Minden futás rögzíti az eltelt időt és a processzoridőt a bemenet olvasására, a heurisztikára, a pontos megoldásra, a tanácsadóra, a típusköltség-elemzésre, az alternatívákra, az akadályelemzésre, a változatokra, az Excelre, a PDF-re és az önellenőrzésre. A jelentés tartalmazza a megoldóhívásokat, az időkorlát-találatokat, az igazolt optimumokat, a determinisztikus időt és annak hozzávetőleges, géptől függő költségét. Az időzítések nem befolyásolják a tervezést. Az egyenértékű reprodukálható forgatókönyveket egyszer számolja ki, és újra felhasználja.",
+    "rule.selfcheck": "A tervezés után az alkalmazás függetlenül ellenőrzi a munkafüzetet, a sémákat és a PDF-et. Az ellenőrzések kiterjednek a tűrésekre és a közös N-re, a mennyiségekre és a gépbeállításra, a festékekre és lakkokra oldalanként, a fóliára és a dombornyomásra, az ívkapacitásokra, a csoportokra, a tartalékokra, a duplikált elrendezésekre, a bemeneti fájl épségére, a változatok és a tanácsadó eredményeire, az alkatrészenkénti típuskorlátokra és a jelentések következetességére. Az eredmények az Önellenőrzés lapon jelennek meg; bármely sikertelen ellenőrzés hibára állítja az általános állapotot.",
+    "rule.variants": "A számítási változatok a fő tervet összehasonlítják a szabványos beállításokkal, egy csak heurisztikus tervvel, az egyes paraméterváltozásokkal, kapcsolókombinációkkal, tűrésbeállításokkal, minimális ívmennyiségekkel és kiválasztott kombinációkkal. A megrendelést nem befolyásoló beállításokat újraszámolás nélkül jelenti. A bináris keresés megtalálhatja a legkisebb N-t vagy tűrést, amely megszünteti a szabálysértéseket vagy egy típust. A jelentés megmutatja a változásokat, a nettó ívek különbségét, hogy igazolt-e a minimum, az ajánlásokat és a Pareto-minőséget; a diagram a típusokat ábrázolja a nettó ívek függvényében. A forgatókönyvek futhatnak párhuzamosan, és a kiválasztott változat alkalmazható az alkalmazásban.",
+    "rule.input_values": "Az alkatrésznevek egyediek kell legyenek; az ismétlődő nevek bemeneti hibák, és össze kell vonni őket. A példányszámok nullánál nagyobb vagy azzal egyenlő egész számok lehetnek; a nulla példányszámú sorokat kihagyja. Az üres cellák és a gondolatjel értéknélküliséget jelentenek. A negatív példányszám, tűrés és minimális ívszám nem megengedett. A „10 000” típusú számokban a szóközöket figyelmen kívül hagyja. A képleteket nem számolja újra, a kódok megőrzik a kezdő nullákat, és a bemeneti munkafüzet soha nem módosul; az eredmények új fájlba kerülnek.",
+    "rule.app_settings_only": "Az összes tervezési beállítást az alkalmazásban kell megadni, és a settings.json fájlba kerülnek. A bemeneti munkafüzet Paraméterek lapja szükségtelen, és értesítéssel figyelmen kívül marad. A bemeneti lap nevét, a fejlécsort és az oszlopneveket a settings.json adja meg. Ha a munkafüzetben nincs Alkatrészek lap, és csak egy lapot tartalmaz, azt a lapot használja. A támogatott értékeket és magyarázatokat tartalmazó munkafüzethez használja a bemeneti sablon parancsot.",
+    "rule.emboss_positions": "A Dombornyomó klisé pozíciók az alkatrész legnagyobb pozíciószáma egy ívtípuson (ennyi dombornyomó klisé áll rendelkezésre). A formátum ugyanaz, mint a fóliaklisé pozícióknál: „10+10” = 20; a tizedes értékeket lefelé kerekítjük; üres vagy nulla korlátlant jelent. Csak Embossing értékkel rendelkező alkatrészekre vonatkozik. Fóliás és dombornyomott alkatrésznél a két korlát közül a kisebb érvényes.",
+    "rule.emboss_die_purchase": "Ha a további dombornyomó klisék vásárlása ki van kapcsolva (alapértelmezett), a Dombornyomó klisé pozíciók bemenet korlátozza, hány pozíciója lehet egy alkatrésznek egy ívtípuson. Bekapcsolva a korlát megszűnik; az alkatrészek összesítése megmutatja a bemeneti dombornyomó kliséket és a megvásárlandókat (= legnagyobb pozíciószám egy elrendezésen − bemeneti dombornyomó klisék). A dombornyomó klisék vásárlása nem szünteti meg a fóliaklisé-korlátot, és fordítva."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "igen",
+      "Szöveg (a számcellákat is szövegként olvassa). Egyedinek kell lennie; a kis- és nagybetű számít, a felesleges szóközöket összevonja.",
+      "Üres név egy nem üres sorban vagy ismétlődő név HIBA; vonja össze ugyanazon alkatrész sorait."
+    ],
+    "RequiredQty": [
+      "igen",
+      "Nullánál nem kisebb egész szám: számcella, olyan szöveg, mint „10 000”, vagy „5000,0” nulla törtrésszel. A nulla kihagyja a sort.",
+      "Üres, nem számszerű szöveg, tört példányszám, negatív érték vagy gyorsítótárazott érték nélküli képlet HIBA."
+    ],
+    "Colors": [
+      "igen (lehet üres)",
+      "A festékeket pontosvesszővel válassza el; a vessző figyelmeztetéssel elfogadott. A CMYK jelentése Cyan, Magenta, Yellow és Black. A „+” választja el az előoldalt és a hátoldalt. Minden oldal a beállított maximumra korlátozott (soha nem több 7-nél).",
+      "A festékkorlát túllépése HIBA. A pontosvessző helyett vessző és a felesleges plusz jelek figyelmeztetéssel elfogadottak."
+    ],
+    "Lacquer_VD": [
+      "igen (lehet üres)",
+      "Vizes lakk, 1. menet. A „+” választja el az előoldalt és a hátoldalt.",
+      "A lakk-kulcsszó ({keywords}) nélküli érték figyelmeztetést okoz, mert megjegyzés is lehet."
+    ],
+    "Lacquer_VD2": [
+      "igen (lehet üres)",
+      "Vizes lakk, 2. menet. A „+” választja el az előoldalt és a hátoldalt. A két menet független.",
+      "A lakk-kulcsszó ({keywords}) nélküli érték figyelmeztetést okoz, mert megjegyzés is lehet."
+    ],
+    "Lacquer_UF": [
+      "igen (lehet üres)",
+      "UV-lakk neve; a „+” választja el az előoldalt és a hátoldalt.",
+      "Ugyanaz a lakk-kulcsszó-ellenőrzés, mint a vizes lakknál; az elfogadott kulcsszavak közé tartozik: {keywords}."
+    ],
+    "Embossing": [
+      "igen (lehet üres)",
+      "A dombornyomó klisé neve. Az üres dombornyomás nélkülit jelent.",
+      "—"
+    ],
+    "FoilColor": [
+      "nem (az üres fólia nélkülit jelent)",
+      "Csak a fóliaanyagot adja meg, például Silver vagy Gold. Az anyag az 5. szakasz szótára alapján normalizálódik.",
+      "Az ismeretlen színek vagy további szavak külön anyagként, figyelmeztetéssel elfogadottak."
+    ],
+    "FoilElement": [
+      "nem",
+      "A fóliaklisé mintája vagy eleme, például „__/__” vagy „Leaf”. A klisé az anyag plusz a minta; az üres minta csak az anyagot jelenti.",
+      "Fóliaszín nélküli elem HIBA. Az elemben lévő megjegyzések vagy dátumok figyelmeztetést okoznak."
+    ],
+    "FoilLegacy": [
+      "nem",
+      "A 3.7.0 verzió előtt használt régi formátum, amelyben az anyag és az elem egy értékben szerepel (például „Silver __/__”). Továbbra is elfogadott, de ez a sablon nem használja.",
+      "Ennek az oszlopnak a kitöltése az új fóliaszín- vagy elemoszlopokkal együtt ugyanabban a sorban HIBA."
+    ],
+    "Debossing": [
+      "nem",
+      "A mélynyomási művelet vagy klisé neve. Az üres semmit jelent.",
+      "—"
+    ],
+    "FoilMax": [
+      "nem",
+      "Az alkatrész legnagyobb pozíciószáma egy íven. Egész szám, lefelé kerekített tört vagy összeg, például „10+10”. Az üres vagy nulla korlátlant jelent; csak fóliás alkatrészekre vonatkozik.",
+      "Érvénytelen szöveg vagy negatív érték HIBA. A fólia nélküli alkatrészhez megadott értéket tájékoztató üzenettel figyelmen kívül hagyja."
+    ],
+    "Code": [
+      "nem",
+      "Szöveg; a kezdő nullák megmaradnak (például „00123456”). A számcellát a számjegyei szerint olvassa; a számformátumokkal kapcsolatos megjegyzéseket lásd a 8. szakaszban.",
+      "—"
+    ],
+    "NewItem": [
+      "nem",
+      "Szöveg vagy szám. Az eredményben az alkatrész mellett jelenik meg.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "nem",
+      "Alkatrészspecifikus többlettűrés százalékban. Az üres az alkalmazás globális tűrését használja.",
+      "A negatív értékek, a nem számszerű szöveg vagy a 999 999 999 feletti értékek HIBÁK."
+    ],
+    "PartTolMinusPct": [
+      "nem",
+      "Alkatrészspecifikus hiánytűrés százalékban. Az üres az alkalmazás globális tűrését használja.",
+      "Ugyanaz, mint a többlettűrés."
+    ],
+    "EmbossMax": [
+      "nem",
+      "Az alkatrész legnagyobb pozíciószáma egy íven (ennyi dombornyomó klisé áll rendelkezésre). Egész szám, lefelé kerekített tizedes vagy összeg, pl. \"10+10\". Üres vagy nulla korlátlant jelent; csak dombornyomott alkatrészekre vonatkozik.",
+      "Érvénytelen szöveg vagy negatív érték HIBA. Dombornyomás nélküli alkatrész értékét tájékoztató üzenettel figyelmen kívül hagyjuk."
+    ]
+  },
+  "template_values": {
+    "так": "igen",
+    "ні": "nem",
+    "Рекомендовано": "Ajánlott",
+    "Приймається, інформаційне повідомлення": "Elfogadott; tájékoztató üzenet",
+    "Приймається з попередженням": "Elfogadott figyelmeztetéssel",
+    "Рядок пропускається": "Sor kihagyva",
+    "Конгрев CCR": "Dombornyomás CCR",
+    "Конгрев A": "Dombornyomás A",
+    "Конгрев B signature": "Dombornyomás B aláírás",
+    "Конгрев": "Dombornyomás",
+    "Лак матовий": "Matt lakk",
+    "ВД лак матовий": "Vizes matt",
+    "ВД лак глянцевий": "Vizes fényes",
+    "УФ лак глянцевий": "UV fényes",
+    "Листок": "Levél",
+    "Квітка": "Virág",
+    "Логотип": "Logó",
+    "Низ Листок": "Alsó levél",
+    "Листок верх": "Felső levél"
+  },
+  "variant_text": {
+    "без порушень": "szabálysértések nélkül",
+    "гірше за всіма показниками": "minden mutatóban rosszabb",
+    "краще за всіма показниками": "minden mutatóban jobb",
+    "найкращий (Парето)": "legjobb (Pareto)",
+    "розкладка та сама": "ugyanaz az elrendezés",
+    "є порушення допуску — без поступок не застосовувати": "tűrésszabálysértések — engedmények nélkül ne alkalmazza",
+    "не є параметром програми": "nem alkalmazásparaméter",
+    "немає значень для застосування": "nincs alkalmazható érték",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "az alkatrészspecifikus tűrést a PartTolPlusPct / PartTolMinusPct bemeneti oszlopok adják meg",
+    "основний результат": "fő terv",
+    "без змін": "nincs változás",
+    "допуск: ": "tűrés: ",
+    "точно в кількість: ": "pontos mennyiség: ",
+    "нові пари на аркуші: ": "új párok az íven: ",
+    "розділено пар: ": "szétválasztott párok: ",
+    "гірший за №": "rosszabb, mint #",
+    "тип. за +": "elrendezés ennyiért: +",
+    " чистих аркушів (": " nettó ív (",
+    " аркушів на тип)": " ív elrendezésenként)",
+    "та сама кількість типів, −": "ugyanannyi elrendezés, −",
+    "та сама кількість типів, +": "ugyanannyi elrendezés, +",
+    " чистих аркушів — гірше": " nettó ív — rosszabb",
+    "тип. за −": "elrendezés ennyiért: −",
+    "−1 типу": "eggyel kevesebb elrendezés",
+    "мінімальне N деталей з допуском без порушень": "a tűrést használható alkatrészek legkisebb N-je szabálysértés nélkül",
+    "найменше достатнє N деталей з допуском": "a tűrést használható alkatrészek legkisebb elegendő N-je",
+    "мінімальний допуск угору": "legkisebb többlettűrés",
+    "мінімальний допуск униз": "legkisebb hiánytűrés",
+    "Пошук:": "Keresés:",
+    "Закуповувати додаткові кліше конгреву": "További dombornyomó klisék vásárlásának engedélyezése"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} pozíció",
+      "other": "{count} pozíció"
+    },
+    "column": {
+      "one": "{count} oszlop",
+      "other": "{count} oszlop"
+    },
+    "row": {
+      "one": "{count} sor",
+      "other": "{count} sor"
+    },
+    "flow": {
+      "one": "{count} fóliasáv",
+      "other": "{count} fóliasáv"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nÍv: {sheet}\nBemeneti oszlopok: {columns}\n{description}",
+    "active_settings": "\nAktív beállítások: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heurisztikus keresés: {0}/{1}. változat"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Pontos modell: {0}/{1}. csoport ({2} alkatrész)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Kész: {0} elrendezés, {1} nettó ív, állapot: {2}, önellenőrzés: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "kitöltés: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — ellenkezője"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= alapértelmezett)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Igen"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Nem"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "HIBA: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "HIBA {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Közös N: {0}. csoport — „pontos mennyiség” változat"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternatív elrendezések: {0}. csoport"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Mi akadályozza a javítást: {0}. csoport"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Az elrendezés költsége: {0}. csoport, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} elrendezés"
+    ],
+    [
+      "{0} типи",
+      "{0} elrendezés"
+    ],
+    [
+      "{0} типів",
+      "{0} elrendezés"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Finomítás: {0}. lépés ({1} elrendezés)"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Változatok: {0}/{1} (folyamatok: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Változatok: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Párok és keresés: {0}/{1} (folyamatok: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Párok és keresés: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Eredmény: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Módszer: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Összehasonlítás: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Hiba: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Jelentés: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "A felhasználó megszakította. A befejezetlen fájlok törölve: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Állapot: {0} · önellenőrzés rendben ({1}/{2}) · elrendezések: {3} (alsó korlát {4}) · nettó ívek: {5} · {6} mp"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Önellenőrzés: HIBA ({0}) — lásd az „Önellenőrzés” lapot"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Az eredmény nem felelt meg az önellenőrzésnek: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Elrendezések: {0} (alsó korlát {1}; igazolt minimum: {2}) · nettó ívek: {3} · szabálysértések: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. #{1} {2} — {3} elrendezés, {4} nettó ív"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Idő: {0} · CP-SAT-hívások: {1}, időkorlát elérve: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} mp ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Figyelem: {0} megoldóhívás állt le a valós idejű, nem a determinisztikus korlátnál — az eredménynek ez a része eltérhet egy másik gépen (lásd a „Lépések időtartama” lapot). CP-SAT esetén állítsa be: settings.json → solver → det_wall_cap_sec = 0; a PuLP/HiGHS/CBC tartalékmegoldóhoz (CP-SAT nélkül) növelje a tanácsadó időkorlátját."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "A bemeneti munkafüzet ellenőrzése: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Alkalmazott változat: #{0} „{1}”: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Fájl: {0}. Válasszon egy sort, és kattintson a „Kijelöltek alkalmazása” gombra."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Elrendezésszámoló • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "A megoldó gyorsítótára törölve (fájlok: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "kiválasztva: {0} (inaktív: „Raktári alkatrészek” = Nem)"
+    ],
+    [
+      "вибрано: {0}",
+      "kiválasztva: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Bemeneti sablon: hiba — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "A paraméterek hibát tartalmaznak: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "A fájl nem található: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Beállításfájl: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "A settings.json sérült ({0}) — az alapértelmezett beállítások lettek alkalmazva. A fájl nem módosult."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "A user_settings.json sérült ({0}) — az alapértelmezett beállítások lettek alkalmazva."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "A beállításaim (user_settings.json) hibát tartalmaznak: {0} — az alapértelmezettek lettek alkalmazva."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, alapértelmezés {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "{0} és {1} másodperc között. Alapértelmezés {2} mp."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "A(z) „{0}” mód állítja be ({1}). A módosításhoz válassza a „Kézi” módot."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Processzormagok: {0} — ajánlott: „{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "legfeljebb kb. {0} {1} alkatrészcsoportonként + finomítás {2}; változatok — legfeljebb kb. {3} csoportonként minden forgatókönyvben"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Gépállandó (csak settings.json → machine): a fóliasávok (betétek) legnagyobb száma = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "„{0}”: a(z) „{1}” az aktuális beállításokkal nem lehetséges — „{2}” lett kiválasztva."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Elhalványított „{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Inaktív „{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. A teljes változásnapló a CHANGELOG.md fájlban található."
+    ],
+    [
+      "версія {0}",
+      "{0}. verzió"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Bemeneti sablon: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Feltételleírás: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Példasorok: {0}; számológép-üzenetek a sablonra: hibák {1}, figyelmeztetések {2} (szándékos — lásd a „Példaleírás” lapot)."
+    ],
+    [
+      "Папка: {0}",
+      "Mappa: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (nincs a bemeneti munkafüzetben)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Nincs kitöltve: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Pontos modell (OR-Tools CP-SAT) csoportonként (heurisztika: {0} → {1} elrendezés)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Pontos modell ({0}) csoportonként (heurisztika: {1} → {2} elrendezés)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heurisztika (csak tartalék)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: a highspy nem töltődött be: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Elrendezések előtte/utána: {0} → {1}; tűrésen kívül: {2}; N fölött tűréssel: {3}; nettó ívek: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "Rendben ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "VL 1: {0}; VL 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "előoldal — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "hátoldal — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: a tűrést használó alkatrészek száma {0}-val több a megengedettnél — növelje a(z) „{1}” értékét, vagy engedélyezze a keverést"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "a közös N a csoportok között lett elosztva (nem volt elég mindenkinek): csoport — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "az alsó korlát elérve ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "{0} elérése {1} helyett: A változat — csak többlet: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "B változat — csak hiány: {0}. Alkatrészspecifikus tűrés — PartTolPlusPct / PartTolMinusPct oszlopok, vagy a „legkevesebb elrendezés” mód."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "B változat — csak hiány: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "a példányszám {0} %-áig tartó engedményekkel is lehetetlen (igazolva)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "a példányszám {0} %-áig tartó engedményekkel is lehetetlen (az időkorláton belül nem megállapított)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "„{0}” = Engedélyezett: +{1} pár a csoportban, +{2} pár más csoportokkal (lásd a „Számítási változatok” és a „Csoportok blokkolása” lapot)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "{0}-nél kevesebb lehetetlen: a csoport ennyi alkatrésze páronként összeférhetetlen (festékek, lakkok, fólia, dombornyomás)."
+    ],
+    [
+      "зворот: {0}",
+      "hátoldal: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "összesen {0} festék > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Kapcsolóval megszüntethető: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "cs.{0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "ugyanannyi elrendezéssel, szabálysértés nélkül és legfeljebb +{0} % ívvel — a tanácsadó időkorlátján belül nem található; a tűrésszabálysértéssel vagy részleges ívvel rendelkező csoportokat nem vizsgálja"
+    ],
+    [
+      "так: −{0} тип",
+      "igen: −{0} elrendezés"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} elrendezés, nettó ívek {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Tűrésen belül, de {0} alkatrész felett: nyomtatott {1}, megengedett {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Tűrésen belül, de {0} alkatrész felett"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "A példányszám a tűrésen belül van, de a megengedettnél ({0}) több alkatrész tér el a megrendelt mennyiségtől — növelje az N-t, vagy engedélyezze a keverést"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "A fólia a régi „Foil” formátumban van megadva (szín és elem egy névben; sorok: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Nincsenek gépbeállítási normák {0} festékre — a(z) {1} festékes csoport lett használva"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: nyomtatott {1}, megengedett {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Alkatrészek: {0}, példányszám: {1} db, összeférhető csoportok: {2}, elrendezések legalább: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Hibák: {0}, figyelmeztetések: {1}. A munkafüzet kiszámolható."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Hibák: {0}, figyelmeztetések: {1}. A számítás előtt javítsa a bemeneti munkafüzet hibáit."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "„Forró fóliázás elemei” = „{0}”: megjegyzést / dátumot tartalmaz: „{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "„Fóliaklisé pozíciók” = {0} → lefelé kerekítve 0 — nincs korlát"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "„Fóliaklisé pozíciók” = {0}, de nincs megadva fólia — a szám figyelmen kívül marad, és nem korlátozza az elhelyezést"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "„Fólia színe” = „{0}”: fel nem ismert szín"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "„Fólia színe” = „{0}”: hasonlít a(z) „{1}” színre, de további szavakat tartalmaz: „{2}” — külön anyagként (fóliatekercsként) elfogadva: „{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "„Fólia színe” = „{0}”: hasonlít a(z) „{1}” színre, de további szavakat tartalmaz: „{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Egynél több „+” a festékekben / lakkokban (sorok: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Forró fóliázás elemei: az eltérő írásmódú azonos nevek összevonva: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Fólia színe (ahogy a fájlban van): az eltérő írásmódú azonos nevek összevonva: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Dombornyomás: az eltérő írásmódú azonos nevek összevonva: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Az eltérő írásmódú azonos festékek összevonva: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: az eltérő írásmódú azonos nevek összevonva: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Az oszlopban csak a szín maradjon; a minta / klisé a „Forró fóliázás elemei” oszlopba kerüljön. Egyébként külön anyag: „{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: a(z) „{1}” nem tűnik lakknévnek"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "A festékek vesszővel vannak elválasztva — külön festékekként olvasva (sorok: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "„{0}” fólia: az anyag nem ismerhető fel — külön anyagként elfogadva: „{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "„{0}” fólia: a név megjegyzést / dátumot tartalmaz: „{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "A bemeneti munkafüzet nem található: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "elrendezések {0}, nettó ívek {1}, többlet {2} db"
+    ],
+    [
+      "гірший за №{0}",
+      "rosszabb, mint #{0}"
+    ],
+    [
+      "допуск: {0}",
+      "tűrés: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "pontos mennyiség: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "új párok az íven: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "szétválasztott párok: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} elrendezés +{1} nettó ívért ({2} ív elrendezésenként)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} elrendezés −{1} nettó ívért"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "ugyanannyi elrendezés, −{0} nettó ív"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "ugyanannyi elrendezés, +{0} nettó ív — rosszabb"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ a legkifizetődőbb elrendezéscsökkentés: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Dombornyomás az íven: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Fóliaelemek egy sávban: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Mélynyomás az íven: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Többlettűrés {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Hiánytűrés {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minimum ívek elrendezésenként {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Tűrés {0} alkatrészre"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Egy alkatrész legfeljebb {0} elrendezésen"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "CMYK és Pantone keverése engedélyezett + többlettűrés {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "CMYK és Pantone keverése engedélyezett + tűrés {0} alkatrészre"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Pár: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Keresés: legkisebb többlettűrés {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Keresés: legkisebb hiánytűrés {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (jelenleg {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "ellenőrzött értékek: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "állapot: nem megállapított — {0} tartományban a rövid időkorláton belül nem található"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "{0}. csoport tanácsa, {1}. lehetőség: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "#{0} többlet {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "#{0} hiány {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Nem programbeállítások: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "részleges: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "bemenet {0}, összegzés {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Minden alkatrész a tűrésen belül (+{0} % / −{1} %, alkatrészspecifikus tűrések)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Minden alkatrész a tűrésen belül (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Festékek minden oldalon ≤ {0}, és a „Festékek száma” = a nagyobb oldal"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Séma: egy fóliaanyag sávonként{0}; a fóliasávok korlátja"
+    ],
+    [
+      "статус {0}",
+      "állapot {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "csoportok {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplikátum"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Alkatrészek, amelyek példányszáma ≠ megrendelt, ≤ N ({0}); az „Alkatrészek összesítése” lap „Tűrésen belül” oszlopa = független számlálás"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "tűréssel: {0}, megengedett: {1}, „Tűrésen belül”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "oldalak {0}, elrendezések {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "ellenőrzött tanácsok: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "rács {0} oszlop, jelmagyarázat innen: {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "„Szabályok”: ívgeometria = futtatási paraméterek ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Minden alkatrész legfeljebb az „Alkatrészenkénti elrendezéstípusok maximális száma” ({0}) elrendezésen; az „Alkatrészek összesítése” oszlopai = független számlálás"
+    ],
+    [
+      "найбільше: {0}",
+      "legfeljebb: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "kevés klisé: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "{0}. csoport ({1} alkatrész)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "{0}. csoport ({1} alkatrész) — „pontos mennyiség” (közös N)"
+    ],
+    [
+      "типів: {0}",
+      "elrendezések: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "elfogadott lépések: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "{0}. csoport: a lehetetlenség magja, számítások {1}, a magban {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "{0}. csoport: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "folyamatok: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "újraszámolt forgatókönyvek: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "paraméterekben azonosak (az eredmény az elsőből átvéve): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "a munkafolyamatok teljes ideje {0} mp"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "„Dombornyomó klisé pozíciók” = {0} → 0 lefelé kerekítés után — nincs korlát"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "„Dombornyomó klisé pozíciók” = {0}, de nincs megadva dombornyomás — a számot figyelmen kívül hagyjuk, és nem korlátozza az elhelyezést"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Nincs teendő; ha az alkatrész dombornyomott, töltse ki: „{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "„További dombornyomó klisék vásárlásának engedélyezése” = {0}: a „Dombornyomó klisé pozíciók” korlát nem érvényes"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Az alkatrész legfeljebb {0} pozíciót foglalhat el az íven („Dombornyomó klisé pozíciók”), és nincs kompatibilis alkatrész a maradék {1} pozícióhoz: kapcsolja be a „További dombornyomó klisék vásárlásának engedélyezése” lehetőséget, módosítsa a „Dombornyomás egy íven” beállítást, vagy növelje az oszlop értékét"
+    ]
+  ]
+}

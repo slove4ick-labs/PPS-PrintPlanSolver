@@ -1,0 +1,2 @@
+# Build-only (not copied into the EXE)
+pyinstaller>=6.15,<7

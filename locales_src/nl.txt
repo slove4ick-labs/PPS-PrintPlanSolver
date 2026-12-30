@@ -1,0 +1,267 @@
+!name=Nederlands
+!fallback=en
+!lacquer_keywords=lak,mat,glans,glanz,waterlak,uv,parelmoer,glitter,structuur,textuur,zand,metallic,primer
+001 Veltypen
+002 Schema’s
+003 Verdelingsmatrix
+004 Overzicht van onderdelen
+005 Controle
+006 Zelfcontrole
+007 Berekeningsvarianten
+008 Problemen
+009 Onderdelen
+010 Regels
+011 Typereserve
+012 Groepsblokkering
+013 Typekosten
+014 Alternatieve indelingen
+015 Belemmeringen
+016 Tijden per stap
+017 Variantengrafiek
+018 Onderdeel
+019 Gevraagde oplage
+020 Kleuren voorzijde
+021 Waterlak, 1e doorgang
+022 Waterlak, 2e doorgang
+023 UV-lak voorzijde
+024 Folie
+025 Reliëf
+026 Negatief reliëf
+027 Posities van foliecliché’s
+028 Code
+029 Nieuw artikelnummer
+030 Foliekleur
+031 Foliestempelelementen
+032 Tolerantie meerdruk onderdeel, %
+033 Tolerantie minderdruk onderdeel, %
+034 Nr.
+035 Besteld, st.
+036 Gedrukt, st.
+037 Status
+038 Onderdelen op vel (nr. naam:posities)
+039 Netto vellen
+040 Ja
+041 Nee
+042 Toegestaan
+043 Verboden
+044 Alleen homogeen vel
+045 Eén element zonder reliëf
+046 Elke combinatie
+047 Te combineren met onderdelen zonder negatief reliëf
+048 Slechts één element per baan
+049 Eén element en onderdelen zonder folie
+050 Verschillende folie-elementen zonder gewone onderdelen
+051 Verschillende folie-elementen plus gewone onderdelen
+052 Licht
+053 Gemiddeld
+054 Zwaar
+055 Handmatig
+056 Invoer en normen
+057 Heuristiek
+058 Exact model per groep
+059 Adviseur typereductie
+060 Kosten van het indelingstype
+061 Excel-resultaat
+062 PDF-schema’s
+063 Fol.:
+064 Rel.:
+065 Neg.:
+066 WL 1:
+067 WL 2:
+068 UV:
+069 ACHTER:
+070 ACHTER WL 1:
+071 ACHTER WL 2:
+072 ACHTER UV:
+073 PMS:
+074 Hologram
+075 Roségoud
+076 Zilver
+077 Goud
+078 Koper
+079 Brons
+080 Wit
+081 Zwart
+082 Bordeaux
+083 Rood
+084 Framboos
+085 Roze
+086 Oranje
+087 Geel
+088 Amber
+089 Groen
+090 Turkoois
+091 Lichtblauw
+092 Blauw
+093 Violet
+094 Grijs
+095 Bruin
+096 Beige
+097 Parelmoer
+098 Transparant
+099 Niet-herkende kleur
+100 Vel
+101 Veltype
+102 Indeling
+103 Positie
+104 Foliemateriaal
+105 Foliecliché
+106 Foliebaan
+107 Waterlak
+108 UV-lak
+109 Achterzijde
+110 Instellen van de machine
+111 Voorraadonderdelen
+112 Pantone
+113 Velgeometrie
+114 Voor- en achterzijde
+115 Aantal en namen van kleuren
+116 Mix van CMYK en Pantone op één vel
+117 UV-lak gemengd met onderdelen zonder UV
+118 Folie en onderdelen zonder folie op één vel
+119 Verschillende foliematerialen op één vel
+120 Folie-elementen in één baan
+121 Reliëf op het vel
+122 Negatief reliëf op het vel
+123 Gedeeltelijk restvel
+124 Oplagetolerantie
+125 Normen voor machine-instelling
+126 Folieposities per onderdeel op een vel
+127 Aankoop van foliecliché’s
+128 Foliebanen (machinelimiet)
+129 Aantal vellen (automatisch)
+130 Maximum aantal indelingstypen per onderdeel
+131 Optimalisatievolgorde en solvers
+132 Tijdslimieten van de solver
+133 Typereserve en adviseur
+134 Indelingskosten
+135 Indelingspool
+136 Ondergrens voor indelingstypen
+137 Reproduceerbaarheid en cache
+138 Verfijning van twee of drie indelingen
+139 Berekeningsmodi
+140 Conflicterende schakelaars
+141 Wat verbetering belemmert
+142 Onderdeelspecifieke tolerantie
+143 Oplage, lakken en lege waarden
+144 Parameters die alleen in de app worden ingesteld
+145 Taal
+146 Thema
+147 Interfaceschaal
+148 Velschema’s
+149 lege positie
+150 Fol.: warmtefolie; Rel.: reliëf; Neg.: negatief reliëf; WL 1 / WL 2: waterlakken per doorgang; UV: UV-lak; ACHTER: achterzijde; PMS: Pantone-kleuren. De posities blijven tijdens de hele oplage ongewijzigd.
+151 niet-herkende kleur
+152 geen folie
+153 Achter
+154 Voor
+155 geen inkten
+156 invoer langs kolommen ↓
+157 invoer langs rijen →
+158 netto vellen
+159 GEDEELTELIJK
+160 lege posities
+161 inkten
+162 Posities
+163 Folie (kleur)
+164 Reliëf / Negatief reliëf
+165 Waterlak, 1e doorgang (voor)
+166 Waterlak, 2e doorgang (voor)
+167 UV-lak (voor)
+168 CMYK
+169 Achter: inkten; WL 1; WL 2; UV
+170 Vel:
+171 Invoerkolommen:
+172 Actieve instellingen:
+173 Controleren op updates
+174 Systeem
+175 Donker
+176 Berekening
+177 Parameters
+178 Wat is er nieuw
+179 Rekenhulp voor drukplanning
+180 Versie
+181 Invoerwerkmap
+182 Bestand met machine-instellingsnormen
+183 Resultatenmap
+184 Bladeren
+185 Drukplan maken
+186 Berekening annuleren
+187 Stoppen…
+188 Samenvatting van de laatste berekening
+189 Invoerwerkmap controleren
+190 Alternatief toepassen…
+191 Resultaten vergelijken…
+192 Sjabloon voor invoerbestand…
+193 Verwerkingsregels
+194 Resultaat openen
+195 Schema-PDF openen
+196 Resultatenmap openen
+197 Logboeken openen
+198 Instellingenbestand
+199 Logboek
+200 Inkten en lakken
+201 Folie en reliëf
+202 Oplage, tolerantie, machine-instelling
+203 Solver en tijd
+204 Berekeningsmodus
+205 Schatting
+206 Annuleren
+207 Mijn instellingen onthouden
+208 Standaardinstellingen herstellen
+209 Solvercache wissen
+210 Sluiten
+211 Selectie toepassen
+212 Scenario
+213 Indelingen
+214 Overtredingen
+215 Score
+216 Niveau
+217 Rij
+218 Bericht
+219 Actie
+220 Banen per vel (lange zijde)
+221 Onderdelen per baan (korte zijde)
+222 Minimum netto vellen per indelingstype
+223 CMYK en Pantone mengen op één vel
+224 Onderdelen met en zonder UV-lak mengen
+225 Negatief reliëf op een vel
+226 Reliëf op een vel
+227 Tolerantie meerdruk, %
+228 Tolerantie minderdruk, %
+229 Tolerantie toepassen op maximaal N onderdelen
+230 Normen voor machine-instelling gebruiken
+231 Aankoop van extra foliecliché’s toestaan
+232 Gedeeltelijk restvel (lege posities)
+233 Voorraadonderdelen: geen limiet voor meerdruktolerantie
+234 Voorraadonderdelen (lijst)
+235 Solvercache
+236 Kan worden gemengd met onderdelen zonder negatief reliëf
+237 Eén folie-element per baan
+238 Eén folie-element en onderdelen zonder folie
+239 Verschillende folie-elementen en onderdelen zonder folie
+240 Gegevens lezen en controleren
+241 Zelfcontrole van het resultaat
+242 Geannuleerd door de gebruiker.
+243 Berekening geannuleerd
+244 Berekening wordt gestopt…
+245 Er zijn overtredingen
+246 FOUT
+247 Fout
+248 Waarschuwing
+249 Heuristisch zoeken: variant {0}/{1}
+250 Exact model: groep {0}/{1} ({2} onderdelen)
+251 Klaar: {0} indelingen, {1} netto vellen, status: {2}, zelfcontrole: {3}
+252 geen
+253 Blauwe rand
+254 doorlopend
+255 gestippeld
+256 dubbel
+257 alleen achterzijde
+258 beide zijden
+259 de posities blijven tijdens de hele oplage ongewijzigd
+260 vulling: {0}
+@position one={count} positie | other={count} posities
+@column one={count} kolom | other={count} kolommen
+@row one={count} rij | other={count} rijen
+@flow one={count} foliebaan | other={count} foliebanen

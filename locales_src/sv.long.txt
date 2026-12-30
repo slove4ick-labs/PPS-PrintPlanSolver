@@ -1,0 +1,286 @@
+521 Skicka inte till tryck — se bladet ”Självkontroll”
+523 Ladda ned och installera uppdateringen nu? Appen startas om; inställningar, mallar, indata och utdata samt loggar bevaras.
+524 Vänta tills beräkningen är klar innan du installerar uppdateringen.
+525 Installation är endast tillgänglig i den portabla EXE-versionen för Windows.
+526 Det gick inte att avgöra vilken EXE-fil för programmet som ska startas om.
+527 Du måste packa upp hela programpaketet igen.
+528 Återställ till 100 % (Ctrl + 0). Använd Ctrl + mushjulet för att zooma.\nSkala och tema sparas när ”Kom ihåg mina inställningar” är aktiverat.
+529 Stoppar beräkningen i valfritt skede. Delvis skrivna filer från den här körningen tas bort.
+530 Antal upplägg, överträdelser och de bästa alternativen visas här efter beräkningen.
+531 Snabbkontroll utan beräkning: dubblettnamn, tomma upplagor, misstänkta lacker eller folier och för många färger.
+532 Välj en rad i bladet ”Beräkningsvarianter” för att kopiera dess inställningar till fliken Parametrar.
+533 Välj två PrintPlan_*.xlsx-filer för att jämföra uppläggtyper, upplagor och placeringen av detaljer.
+534 Olika folieelement; inga detaljer utan folie
+535 Högsta antal färger per ark (exklusive vattenbaserad lack; högst 7)
+536 Blanda detaljer med fram- och baksida med detaljer med endast framsida
+537 Blanda detaljer med och utan vattenbaserad lack i andra passet
+538 Vattenbaserad lack i andra passet. Förbjudet (standard): alla detaljer på ett ark måste använda samma lack i andra passet eller ingen alls. Tillåtet: bara vissa detaljer får kräva andra passet, men två olika lacker i andra passet är fortfarande oförenliga.
+539 I Colors, båda kolumnerna för vattenbaserad lack och Lacquer_UF beskriver texten efter ”+” baksidan. Tillåtet som standard: detaljer med tryck på baksidan får dela ark med detaljer med endast framsida.
+540 Blanda detaljer med och utan varmfolieprägling på ett ark
+541 Olika foliematerial (silver + guld) på ett ark
+542 Folieelement (klichéer) i en bana (kolumn)
+543 Högsta antal uppläggtyper per detalj (0 = obegränsat)
+544 CP-SAT-arbetare (fasta i deterministiskt läge)
+545 Huvudberäkning: tidsgräns per detaljgrupp, s
+546 Rådgivaren ”Ta bort en uppläggtyp”: tidsgräns per alternativ, s
+547 Varianter: förfina antalet ark efter minimering av uppläggtyper, s
+548 ”Kostnad för uppläggtypen”: tidsgräns per antal upplägg, s
+549 Förfina 2–3 uppläggtyper: tidsgräns per grupp, s (0 = av)
+550 Svag dator (upp till 4 kärnor, 8 GB RAM): kortare gränser och 4 arbetare. Varianter körs fortfarande parallellt. Uppläggpoolen och förfiningen är aktiverade, så antalet uppläggtyper är vanligtvis detsamma som i läget Medel; antalet ark kan bli något högre.
+551 Typisk kontorsdator (4–8 kärnor): balanserade inställningar. Standard.
+552 Kraftfull dator (8+ kärnor, 16+ GB): längre gränser, 16 arbetare, mer förfining, 3 alternativ och fler omkopplarpar för bättre resultat och fler alternativ; beräkningarna tar flera gånger längre tid.
+553 Ställ in alla gränser och antal manuellt (fälten nedan blir redigerbara).
+554 Förinställningarna Lätt / Medel / Tung styr tidsgränserna, CP-SAT-arbetarna, alternativen och omkopplarparen (fälten nedan är skrivskyddade). I läget Manuell redigerar du fälten nedan.\nLäget är oberoende av antalet processorkärnor, så samma läge ger samma resultat på varje dator; långsammare datorer tar längre tid. Rekommendationen utifrån kärnantal visas till höger.
+555 Tidsgränser för de exakta lösarna. En högre gräns kan förbättra resultatet (färre ark att leverera),\nmen tar längre tid. Antalet uppläggtyper bevisas vanligtvis inom några sekunder.
+556 Lagerdetaljer (markera detaljerna från indataarbetsboken):
+557 Välj lagerdetaljer som får tryckas över den beställda upplagan utan gräns för överskottstolerans (överskottet går till lager). Gäller när ”Lagerdetaljer” är inställt på Ja.
+558 Söker efter minsta N och minsta överskotts-/underskottstolerans som tar bort överträdelser eller en uppläggtyp.
+559 I indataarbetsboken skiljer ”+” i Colors / vattenbaserad lack 1:a passet / vattenbaserad lack 2:a passet / Lacquer_UF framsidan (före ”+”) från baksidan (efter ”+”).\nFärggränser, CMYK/Pantone, varje pass med vattenbaserad lack och UV-lack kontrolleras separat för varje sida.
+560 Ja (standard): samma indata och inställningar ger samma resultat på varje dator, med ett fast antal CP-SAT-arbetare och deterministiska tidsgränser. Nej: snabbare på flerkärniga datorer, men resultaten kan variera något mellan körningar.
+561 Standard: Nej (v3.6.3). Resultaten beror bara på indataarbetsboken och inställningarna. Ja: de bästa uppläggen lagras i cachemappen bredvid programmet och används som utgångspunkt för nästa beräkning av samma order (även efter att inställningar ändrats, om upplägget fortfarande är giltigt).
+562 Ja: alla upplägg som hittats av heuristiken, den exakta modellen, cachen, körningar för enskilda detaljer och par samlas i en pool; en separat modell väljer den bästa kombinationen av uppläggtyper och upplagor.
+563 Ja: lägger till ett blad ”Hinder” som visar vilken detalj eller regel som hindrar att en uppläggtyp tas bort.
+564 Från 1 till 7. Ett ark får inte innehålla fler än 7 färger (vattenbaserad lack har ett separat avsnitt).
+565 Ange alltid procent: 15 eller 15 % betyder 15 %; 0,5 betyder 0,5 %. Upp till 999 999 999 % (i praktiken obegränsat).
+566 Ange alltid en procentsats. 0 förbjuder underskott; 100 eller mer tillåter tryck ned till 1 exemplar (en detalj kan inte ha upplagan noll).
+567 Toleransen gäller för högst N detaljer (programmet väljer vilka); alla andra detaljer trycks i exakt beställd upplaga.\nSe bladen ”Typreserv”, ”Gruppblockering” och ”Typkostnad” för förslag.
+568 Placerar detaljer på ark. Indataarbetsboken ändras inte; resultaten sparas i en separat fil.
+570 Ja: valda lagerdetaljer får tryckas över den beställda upplagan utan gräns för överskottstolerans; överskottet går till lager och räknas inte mot N.\nNej (standard): normal tolerans gäller för alla andra detaljer.
+571 Nej (standard): kolumnen ”Klichépositioner för folie” begränsar antalet positioner som en detalj får uppta på ett ark till antalet klichéer.\nJa stänger av denna gräns och tillåter inköp av ytterligare klichéer; antalet som ska köpas visas i kolumnen ”Foliekliché att köpa” i bladet ”Sammanställning av detaljer”.\nDen här kolumnen gäller endast detaljer med folie (kolumnen ”Folies färg” eller den äldre kolumnen Foil).
+572 Ett alternativ får använda upp till denna procentandel fler ark (inklusive maskininställning) än huvudresultatet.
+573 I indataarbetsboken skiljer ”+” i Colors, kolumnerna för vattenbaserad lack i första och andra passet och Lacquer_UF framsidan (före ”+”) från baksidan (efter ”+”).\nVarje pass med vattenbaserad lack, färggränsen, CMYK/Pantone och UV-lack kontrolleras separat för varje sida.
+574 Aktiverat: dina inställningar, tidsgränser, skala och tema sparas i user_settings.json och har företräde framför standardvärdena (settings.json) nästa gång.\nAvaktiverat: programmet startar med standardinställningarna varje gång.
+575 Återställer alla fält till standardvärdena (settings.json). Bekräftelse krävs.
+576 Tar bort sparade upplägg från cachemappen. Nästa beräkning börjar från början.
+577 Skapar en mall för indataarbetsboken med exempel på giltiga värden i varje kolumn, plus en villkorsguide (.md), i den valda mappen. Filerna kan ges till en AI för att konvertera chefers kalkylblad till kalkylatorns format.
+578 Öppnar programmappen och markerar inställningsfilen (user_settings.json eller settings.json) så att du kan dela den med en annan användare för att jämföra resultat.
+579 Kolumnen ”Folies färg” (eller den äldre kolumnen Foil). ARK-nivå: Tillåtet låter detaljer med och utan folie dela ark; Förbjudet kräver att arket bara innehåller detaljer med folie eller bara detaljer utan folie.\nOm detaljer utan folie får dela en bana styrs av ”Folieelement i en bana”.
+580 Foliematerialet kommer från kolumnen ”Folies färg” och normaliseras med materialordlistan (till exempel Silver). En bana använder alltid ett material.
+581 En bana är en kolumn längs arkets längre sida. Olika foliefärger kan aldrig dela en bana.\n”Ett folieelement per bana” tillåter bara samma element.\n”Ett folieelement och detaljer utan folie” tillåter ett element och detaljer utan folie.\n”Olika folieelement; inga detaljer utan folie” tillåter olika element men inga detaljer utan folie.\n”Olika folieelement och detaljer utan folie” (standard) tillåter allt tillsammans.\nOm klichéerna inte räcker för att fylla en bana (första och tredje läget) köper du fler klichéer eller tillåter ett delvis ark.
+582 Låter detaljer som endast använder CMYK-färger dela ark med Pantone-detaljer.
+583 Kolumnen Lacquer_UF. Två olika UV-lacker kan aldrig användas på samma ark.
+584 Kolumnen Embossing. Homogent: alla detaljer använder samma kliché eller ingen gör det. Ett element utan prägling: en kliché får kombineras med detaljer utan prägling. Valfri blandning (standard): olika klichéer och detaljer utan prägling får dela ark.
+585 Kolumnen Debossing. Homogent (standard): alla detaljer använder samma värde för fördjupad prägling eller ingen gör det. Det blandade läget tillåter ett värde för fördjupad prägling tillsammans med detaljer utan fördjupad prägling.
+586 Normer för maskininställning från normarbetsboken: en procentandel av uppläggets upplaga, baserad på upplagesteget och antalet färger.
+587 Överskotts-/underskottstoleransen gäller för högst så här många detaljer i ordern. Alla andra detaljer trycks i exakt beställd upplaga. Programmet väljer vilka detaljer som får toleransen.
+588 Det största antalet olika uppläggtyper (T1, T2, …) som samma detalj får förekomma i. 1 betyder att varje detalj förekommer i en uppläggtyp; 0 betyder obegränsat; standardvärdet är 2. Begränsningen gäller för heuristiken, den exakta modellen, varianterna och självkontrollen (V49).
+589 Endast för ett RESTARK: använd när en detalj inte kan fylla ett ark själv (till exempel för att den bara har två foliekliché) och ett fullt ark skulle kräva ytterligare en uppläggtyp eller bryta mot toleransen.\nJa tillåter en delvis uppläggtyp per grupp av kompatibla detaljer; tomma positioner minimeras (visas som ”○ tom position” i schemat).\nNej (standard): kompatibla detaljer fyller de återstående positionerna enligt toleransreglerna (N detaljer med tolerans och ”Lagerdetaljer”).
+590 ”Delvis restark” gäller bara en kvarvarande detalj som inte kan fylla ett ark själv (se fältets verktygstips).
+591 ”Högsta antal uppläggtyper per detalj” begränsar hur många olika uppläggtyper som får innehålla samma detalj (0 betyder obegränsat).
+592 Stoppa beräkningen? Resultatet av den här körningen sparas inte.
+593 Det här resultatet har inga varianter (beräkningen kördes utan varianter).
+594 Välj var indatamallen och villkorsguiden ska sparas
+595 ”Lagerdetaljer” är Ja, men inga detaljer är valda (se fliken ”Upplaga, tolerans, maskininställning”).
+596 Mina inställningar har sparats (user_settings.json).
+597 ”Kom ihåg mina inställningar” är avstängt; standardvärden används nästa gång.
+598 Återställa alla parametrar, tidsgränser och datastrukturen till standardvärdena?
+599 Välj en befintlig Excel-arbetsbok (inte en tillfällig ~$…-fil).
+600 Inställningarna har tillämpats på fliken Parametrar.\nKör ”Skapa tryckplan” för att generera ett fullständigt resultat med de här inställningarna.
+601 Regler för den valda arbetsboken och aktuella inställningar
+602 Beräkningen pågår fortfarande. Avbryta den och avsluta programmet?
+603 De aktuella inställningarna skiljer sig från standardvärdena (settings.json).\n\nSpara dem i user_settings.json och visa den filen? ”Kom ihåg mina inställningar” aktiveras.\nNej — visa standardfilen settings.json (den motsvarar INTE de aktuella inställningarna).
+604 \nGe båda filerna till AI:n: mallen visar formatet och guiden förklarar reglerna.
+605 settings.json hittades inte; standardinställningar tillämpades. Spara dem med knappen ”Spara settings.json”.
+606 settings.json: tom kolumnrubrik för 
+607 settings.json: två kolumner har samma rubrik
+608 settings.json: namnet på detaljbladet (sheets → parts) får inte vara tomt
+609 deterministiska tidsenheter (≈ sekunder på en dator med 8 kärnor; längre på en långsammare dator)
+610 Bästa alternativ utan överträdelser (se bladet ”Beräkningsvarianter”):
+611 Använd ”Tillämpa alternativ…” för att tillämpa ett alternativs inställningar.
+612 Inga alternativ utan överträdelser som är bättre än huvudresultatet hittades.
+613  lösaranrop stoppades av gränsen för verklig tid i stället för den deterministiska gränsen; den här delen av resultatet kan skilja sig på en annan dator (se bladet ”Tid per steg”). Ställ in settings.json → solver → det_wall_cap_sec = 0 för CP-SAT; för reservlösaren PuLP/HiGHS/CBC (utan CP-SAT) höjer du rådgivarens tidsgräns.
+614 Ett ark rymmer {L} banor × {S} positioner per bana = {POS}. En bana är en linje i matningsriktningen: {SPOS}. Utan folie är rutnätet {PLAIN}; med folie är det {FOILG} (en bana löper längs en kolumn på arkets bredare sida). Arket matas med bredsidan först och roteras inte. Varje position behåller samma detalj under hela upplagan. Schemat och PDF-filen identifierar varje position och visar folie, prägling, vattenbaserad lack/UV-lack, CMYK-/Pantone-färger och processer på baksidan. Cellkanterna visar vilken sida som har UV-lack; foliefyllningarna visar det faktiska foliematerialet (vitt betyder ingen folie; lila betyder okänt).
+615 I Colors, båda kolumnerna för vattenbaserad lack och Lacquer_UF beskriver texten före ”+” framsidan och texten efter det baksidan. De två kolumnerna för vattenbaserad lack anger första och andra passet oberoende av varandra. Folie delas inte upp per sida. Färggränser, CMYK-/Pantone-kompatibilitet och lackregler kontrolleras separat för varje sida; regler för baksidan gäller endast detaljer med tryck på baksidan. Maskininställningen använder färgantalet på den större sidan. Resultat och scheman visar båda passen med vattenbaserad lack, UV-lack och färger per sida. Omkopplaren som styr om detaljer med tryck på baksidan får blandas med detaljer med endast framsida är på som standard.
+616 Färgerna från indatakolumnen kombineras över arket och kontrolleras separat för framsida och baksida. Semikolon är standardavgränsaren; kommatecken accepteras med en varning. CMYK betyder Cyan, Magenta, Yellow och Black. Varje sida får använda högst den inställda färggränsen och aldrig fler än sju färger. En detalj som ensam överskrider gränsen kan inte placeras. Färgnamn normaliseras med avseende på versaler/gemener, mellanslag och vanliga kyrilliska/latinska lookalikes. Ett snedstreck, ett &-tecken, ”och” eller dess ukrainska motsvarighet mellan namn behandlas inte som avgränsare och ger en varning.
+617 När det är tillåtet får en detalj som endast använder CMYK-färger dela ark med en detalj som använder Pantone-färger. När det är förbjudet måste de tryckas på separata ark. Gränsen för antalet färger gäller alltid.
+618 Vattenbaserad lack anges i separata kolumner för första och andra passet; ”+” skiljer framsida och baksida oberoende av varandra i varje kolumn. På varje sida måste detaljerna använda samma lack i första passet (eller alla utelämna den). Olika namngivna lacker i kolumnen för andra passet kan aldrig dela ark. Som standard får detaljer som kräver ett andra pass inte blandas med detaljer som inte gör det; om omkopplaren aktiveras tillåts denna blandning av förekomst/avsaknad när den namngivna lacken i andra passet i övrigt är densamma. Namn normaliseras med avseende på versaler/gemener, extra mellanslag och vanliga kyrilliska/latinska lookalikes.
+619 När det är tillåtet får detaljer med UV-lack dela ark med detaljer utan UV-lack. När det är förbjudet måste ett ark innehålla antingen en gemensam typ av UV-lack eller endast olackerade detaljer. Två olika typer av UV-lack får aldrig dela ark.
+620 En detalj är folieprägad när kolumnen Folies färg (eller den äldre kolumnen Foil) är ifylld. När det är tillåtet får folieprägade detaljer och detaljer utan folie dela ark. När det är förbjudet måste ett ark innehålla antingen endast folieprägade detaljer eller endast detaljer utan folie.
+621 Foliematerialet läses från Folies färg och normaliseras med foliematerialordlistan; till exempel tolkas ”Silver” och ”silverfolie” som silver. Ett värde känns bara igen när hela cellen anger ett enda material i ordlistan; extra ord skapar ett separat, okänt material och en varning. Äldre Foil-värden normaliseras efter färgnamn, medan okända namn förblir särskilda. Positionsord påverkar inte materialets identitet. Ett foliematerial är tillåtet inom en enskild bana. Olika banor får bara använda olika material när den här omkopplaren är aktiverad; annars är hela arket begränsat till ett material. Delvis tomma foliebanor stöds endast av tillämpliga lägen för folieelement.
+622 En bana är en kolumn som löper längs arkets bredare sida. Ett folieelement är det normaliserade materialet plus värdet för Folieelement; ett tomt mönster betyder att elementet bara är materialet. I det äldre Foil-formatet kan olika positionsbeskrivningar definiera olika element. En bana får aldrig blanda foliematerial. De fyra lägena styr om en bana får innehålla ett eller flera folieelement och om detaljer utan folie får dela den. I lägen som kräver en full foliebana innebär för få klichéer att fler klichéer måste köpas eller att ett delvis restark måste aktiveras; annars kan detaljen inte placeras. Äldre omkopplarvärden mappas till motsvarande aktuella lägen.
+623 En ifylld Embossing-cell identifierar en präglingskliché. ”Endast homogent ark” kräver att alla detaljer på ett ark har samma präglingselement eller att ingen har det. ”Ett element utan prägling” tillåter ett element tillsammans med opräglade detaljer. ”Valfri blandning” tillåter olika element och opräglade detaljer. Äldre EmbossNoneMix-inställningar konverteras till motsvarande aktuellt läge med ett meddelande.
+624 Kolumnen Debossing identifierar processen för fördjupad prägling. I det homogena standardläget innehåller ett ark antingen ett gemensamt värde för fördjupad prägling eller endast detaljer utan fördjupad prägling. Det blandade läget tillåter ett värde för fördjupad prägling tillsammans med detaljer utan den. Olika värden för fördjupad prägling får aldrig dela ark.
+625 Klichépositioner för folie är det största antalet positioner för den här detaljen på en arktyp. Värden som ”10+10” läggs ihop; bråktal avrundas nedåt. Tomt eller noll efter avrundning betyder obegränsat, med ett meddelande för ett positivt bråktal som avrundas till noll. Gränsen ignoreras för detaljer utan folie.
+626 När inköp av ytterligare foliekliché är avstängt (standard) begränsar indata för Klichépositioner för folie hur många positioner av en detalj som får förekomma på en arktyp. När det är aktiverat hävs den gränsen; sammanställningen av detaljer rapporterar största antalet positioner och ytterligare klichéer att köpa. Indatagränsen gäller endast detaljer med ett värde för Folies färg (eller äldre Foil).
+627 Som standard måste varje arkposition innehålla en detalj. Om en gräns för foliekliché lämnar positioner ofyllda får kompatibla detaljer fylla dem enligt tolerans- och lagerreglerna. När delvisa restark är tillåtna kan den exakta CP-SAT-modellen lämna positioner tomma på högst en arktyp per kompatibilitetsgrupp, och bara när det behövs för att minska antalet typer eller undvika toleransöverträdelser; tomma positioner minimeras. Heuristiken använder delvisa ark endast när en detalj annars inte kan placeras. Tomma positioner markeras i scheman och räknas i rapporten om arktyper. Reservlösarna PuLP/HiGHS/CBC bygger inte delvisa ark.
+628 När lagerläget är aktiverat får valda detaljer tryckas över sin beställda upplaga utan övre toleransgräns; överskottet är lager och förbrukar inte den gemensamma kvoten för detaljer som trycks inom toleransen. Underproduktion räknas fortfarande mot den kvoten. Lagerdetaljer kan hjälpa till att fylla ett ark när en annan detalj inte kan fylla det ensam. Valda namn som saknas i indata ignoreras med ett meddelande.
+629 Antalet foliebanor får inte överstiga uppläggets {L} banor eller maskinens gräns på {MF} foliestationer. Den gällande gränsen för den här körningen är {FF}. Användare kan inte ändra den här maskinkonstanten. Scheman, förklaringar och PDF-filer stöder vilket inställt antal banor som helst.
+630 Överskotts- och underskottstoleranser är alltid procent. En detalj får vara utanför toleransen endast när den är en av de högst N detaljer som får använda tolerans; alla andra detaljer måste exakt motsvara den beställda upplagan. Lösaren väljer vilka detaljer som använder kvoten. Toleransen kontrolleras på nettoark, ingen detalj får ha noll i produktion och överträdelser rapporteras med orsak. Sammanställningen av detaljer markerar exakta upplagor som OK och detaljer som använder tolerans separat.
+631 Programmet väljer tryckupplagan för varje arktyp automatiskt. En typs upplaga får inte vara lägre än det inställda minsta antalet nettoark.
+632 En detalj får förekomma i högst N olika arktyper. N = 1 håller hela dess upplaga på ett upplägg; N = 0 betyder obegränsat och standardvärdet är 2. Gränsen gäller under hela planeringen, den exakta lösningen, kostnadsanalysen, råden och beräkningsvarianterna. Sammanställningen av detaljer visar det faktiska antalet och namnen på typerna; den oberoende självkontrollen verifierar gränsen. En lägre gräns kan öka antalet typer, överproduktionen eller toleransöverträdelserna.
+633 Maskininställningen beräknas som en procentandel av en arktyps nettoark med hjälp av templates/makeready_norms.xlsx. Det tillämpliga intervallet väljs efter arkantalet; maskingruppen är det minsta stödda färgantalet som är minst lika stort som arkets färgantal, och den högsta aktiva normen i den gruppen används. Saknade maskinnormer ger en varning. Den exakta CP-SAT-modellen minimerar nettoark tillsammans med maskininställningen, men den levererade Excel-filen, schemana och PDF-filen rapporterar endast nettoark.
+634 Samma prioritetsordning används av den exakta modellen, uppläggpoolen, förfiningen och den slutliga planen: bryt aldrig mot hårda kompatibilitets- eller maskinregler; minimera först detaljer utanför toleransen och storleken på varje avvikelse; minimera sedan detaljer som överskrider den gemensamma kvoten N; minimera sedan arktyper; med delvisa ark aktiverade minimeras tomma positioner; minimera sedan antalet detaljer som använder tolerans, totalt antal nettoark plus maskininställning och slutligen spridningen i tryckupplagorna. N delas över hela ordern, så lösaren utvärderar kombinationer över kompatibilitetsgrupper i stället för att förbruka kvoten i bearbetningsordning. Heuristiken körs först, därefter löses kompatibla detaljer grupp för grupp. Lösarna prövas i ordningen: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, sedan heuristiken. CP-SAT stöder godtyckliga arkantal och kan bevisa ett globalt minimum; reservlösarna använder kandidatantal. Om en tidsgräns hindrar att minimum bevisas testar den exakta lösaren också om en typ färre är möjlig. Resultatet accepteras bara när det förbättrar heuristiken; därefter förfinas dubblerade upplägg och upplagor och utdata kontrolleras oberoende.
+635 Lösarnas tidsgränser ställs in i programmet eller i settings.json. Separata gränser gäller för huvudlösningen per kompatibilitetsgrupp, rådgivaren per förslag, beräkningsvarianter per grupp, förfining av arkantal och analys av typkostnad per kandidatantal typer. Högre gränser kan förbättra resultatet men tar längre tid; en tidsbegränsad sökning efter arkantal kan använda hela kvoten. Ogiltiga värden eller värden utanför intervallet stoppar bearbetningen med ett förklarande fel.
+636 Rapporten Typreserv visar för varje kompatibilitetsgrupp detaljer, upplagor, antal typer enligt heuristiken och slutligt antal, garanterad nedre gräns, bevisat minimum, reserv och rådgivarens förslag. Förslagen testar de minsta enskilda toleransmedgivandena eller omkopplarändringarna som skulle kunna ta bort en typ och kontrolleras sedan i Beräkningsvarianter. CP-SAT använder en deterministisk tidsgräns när den är tillgänglig; resultaten skiljer mellan funnet, bevisat omöjligt och ej fastställt inom gränsen. Mål, nedre gräns och gap för fas B rapporteras när de finns.
+637 Rapporten Gruppblockering förklarar vilken regel som hindrar varje par av kompatibilitetsgrupper från att dela ark — till exempel färggränser, CMYK/Pantone, lack, folie eller prägling — och om en omkopplare skulle kunna ta bort konflikten.
+638 Typkostnadsanalysen testar totala typantal från den garanterade nedre gränsen upp till två över resultatet. För varje kandidat rapporterar den nettoark för den bästa planen, med maskininställning inkluderad i målfunktionen, och överproduktion. Pareto-flaggan identifierar rader som inte är dominerade samtidigt i fråga om antal typer, ark och överproduktion. Statusen skiljer ett bevisat minimum från det bästa resultatet som hittats inom tidsgränsen.
+639 Genomförbara upplägg som hittats av heuristiken, den exakta lösaren, cachen eller genereringen samlas i en pool. En separat CP-SAT-modell väljer en kombination av upplägg i poolen och tryckupplagor med samma regler för tolerans, gemensamt N, typer per detalj och maskininställning. Poolresultatet accepteras bara om det förbättrar den aktuella planen; dess storlek visas i rapporten Typreserv.
+640 Den garanterade nedre gränsen för en kompatibilitetsgrupp är det största av dess största delmängd av parvis oförenliga detaljer, det minsta antal typer som behövs för att rymma alla detaljer och det minsta antal typer som foliebanegränserna kräver. Rapporten Typreserv förklarar vilket villkor som avgör gränsen. Den exakta modellen försöker sedan bevisa att färre typer är omöjliga.
+641 Med reproducerbart läge aktiverat ger samma indata, inställningar och lösarversioner samma resultat på olika datorer; en långsammare dator kan ta längre tid. En valfri säkerhetsgräns i verklig tid kan stoppa en körning och registreras i Tid per steg. Lösningscachen kan återanvända giltiga upplägg från tidigare körningar, så stäng av den på båda datorerna när du jämför resultat. Utdatafiler publiceras först efter självkontrollen; om en körning avbryts tas bara den körningens filer bort.
+642 Efter den exakta lösningen och urvalet ur poolen fäster den lokala förfiningen de flesta upplägg och löser detaljerna på nytt för valda grupper av två eller tre upplägg. Den godtar en ändring endast när hela målfunktionen förbättras och upprepas tills förfiningsgränsen nås. Förfining kan förbättra en plan men bevisar inte det minsta antalet typer. Framsteg och vinster visas i rapporten Typreserv.
+643 Lägena Lätt, Medel och Tung styr lösarnas tidsgränser, CP-SAT-arbetare, förfiningsinsats, alternativ och tester av omkopplarpar; läget Manuell överlåter dessa inställningar åt användaren. Det valda läget är oberoende av datorns kärnantal. I reproducerbart läge ger samma läge samma resultat, även om en långsammare dator kan ta längre tid. En lägesrekommendation finns i inställningarna Lösare och tid.
+644 Programmet inaktiverar eller varnar för inställningar som står i konflikt med andra val. Om man till exempel förbjuder blandning av folie och enkla detaljer blir lägen som kräver enkla detaljer i en foliebana otillgängliga. En gräns på noll för detaljer med tolerans inaktiverar toleransfälten; noll överskotts- och underskottstolerans inaktiverar N-gränsen; om inga alternativ begärs inaktiveras deras arkkvot. Äldre inställningar som står i konflikt korrigeras med ett meddelande.
+645 För de största berättigade grupperna kan lösaren hitta ytterligare planer med samma antal typer, utan överträdelser och med totalt antal ark (inklusive maskininställning) inom den inställda procentandelen av huvudplanen. Varje alternativ skiljer sig åt i minst ett par detaljer som delar ark. Alternativen genomgår samma oberoende genomförbarhetskontroller som huvudplanen.
+646 För grupper över sin nedre gräns testar rådgivaren varje detalj genom att ta bort dess övre toleransgräns och genom att ta bort detaljen, med korta exakta lösningar. Den rapporterar om detta bevisar att en minskning med en typ är möjlig, bevisar att den är omöjlig eller inte kan avgöra något av dem inom tidsgränsen. CP-SAT kan identifiera en kärna av detaljer som orsakar att något är omöjligt och undvika överflödiga kontroller. En separat rapport listar regeländringar som skulle kunna ta bort en typ; obevisade resultat presenteras aldrig som omöjliga.
+647 De valfria kolumnerna PartTolPlusPct och PartTolMinusPct anger en enskild detaljs överskotts- och underskottstoleranser i procent (till exempel betyder 15 15 %). Tomma celler använder den globala toleransen. Den gemensamma gränsen för antalet detaljer som använder tolerans gäller även dessa detaljer.
+648 Varje körning registrerar förfluten tid och processortid för inläsning av indata, heuristik, exakt lösning, rådgivare, typkostnadsanalys, alternativ, hinderanalys, varianter, Excel, PDF och självkontroll. Rapporten innehåller lösaranrop, nådda tidsgränser, bevisade optimum, deterministisk tid och dess ungefärliga maskinspecifika kostnad. Tiderna påverkar inte planeringen. Likvärdiga reproducerbara scenarier beräknas en gång och återanvänds.
+649 Efter planeringen validerar programmet arbetsboken, scheman och PDF-filen oberoende. Kontrollerna omfattar toleranser och gemensamt N, upplagor och maskininställning, färger och lacker per sida, folie och prägling, arkens kapacitet, grupper, reserver, dubblerade upplägg, indatafilens integritet, varianter och rådgivarens resultat, gränser för typer per detalj och rapporternas konsekvens. Resultaten visas i bladet Självkontroll; varje misslyckad kontroll markerar den övergripande statusen som fel.
+650 Beräkningsvarianter jämför huvudplanen med standardinställningar, en plan med endast heuristik, enskilda parameterändringar, omkopplarkombinationer, toleransinställningar, minsta arkantal och valda kombinationer. Inställningar som inte kan påverka ordern rapporteras utan omberäkning. Binära sökningar kan hitta det minsta N eller den minsta tolerans som tar bort överträdelser eller en typ. Rapporten visar ändringar, skillnader i nettoark, om minimum är bevisat, rekommendationer och Pareto-kvalitet; diagrammet sätter typer i relation till nettoark. Scenarier kan köras parallellt och en vald variant kan tillämpas i programmet.
+651 Detaljnamn måste vara unika; dubblettnamn är ett indatafel och bör slås ihop. Upplagor måste vara heltal som är större än eller lika med noll; rader med upplaga noll hoppas över. Tomma celler och ett bindestreck betyder inget värde. Negativa upplagor, toleranser och minsta arkantal är inte tillåtna. Mellanslag i tal som ”10 000” ignoreras. Formler beräknas inte om, koder behåller inledande nollor och indataarbetsboken ändras aldrig; resultaten skrivs till en ny fil.
+652 Alla planeringsinställningar konfigureras i programmet och sparas i settings.json. Ett blad Parametrar i indataarbetsboken behövs inte och ignoreras med ett meddelande. Indatabladets namn, rubrikraden och kolumnnamnen konfigureras i settings.json. Om arbetsboken saknar bladet Detaljer och bara innehåller ett blad används det bladet. Använd kommandot för indatamallen för att få en arbetsbok med värden som stöds och förklaringar.
+653 ja
+654 Text (numeriska celler läses också som text). Måste vara unik; versaler/gemener spelar roll och extra mellanslag slås ihop.
+655 Ett tomt namn i en icke-tom rad eller ett dubblettnamn är ett FEL; slå ihop raderna för samma detalj.
+656 Heltal >= 0: en numerisk cell, text som ”10 000” eller ”5000,0” med noll som decimaldel. Noll hoppar över raden.
+657 Tomt, icke-numerisk text, en bråkdelsupplaga, ett negativt värde eller en formel utan cachat värde är ett FEL.
+658 ja (kan vara tomt)
+659 Avgränsa färger med semikolon; kommatecken accepteras med en varning. CMYK betyder Cyan, Magenta, Yellow och Black. Använd ”+” för att skilja framsida och baksida. Varje sida är begränsad till det inställda maxvärdet (aldrig över 7).
+660 Att överskrida färggränsen är ett FEL. Kommatecken i stället för semikolon och extra plustecken accepteras med en varning.
+661 Vattenbaserad lack i första passet. Använd ”+” för att skilja framsida och baksida.
+662 Ett värde utan lacknyckelord ({keywords}) ger en varning eftersom det kan vara en anteckning.
+663 Vattenbaserad lack i andra passet. Använd ”+” för att skilja framsida och baksida. De två passen är oberoende.
+664 Namn på UV-lacken; använd ”+” för att skilja framsida och baksida.
+665 Samma kontroll av lacknyckelord som för vattenbaserad lack; accepterade nyckelord är bland annat {keywords}.
+666 nej (tomt betyder ingen folie)
+667 Ange bara foliematerialet, till exempel Silver eller Guld. Materialet normaliseras med ordlistan i avsnitt 5.
+668 Okända färger eller extra ord accepteras som ett separat material med en varning.
+669 nej
+670 Foliekliché-mönster eller -element, till exempel ”__/__” eller ”Blad”. Klichén är materialet plus mönstret; ett tomt mönster betyder bara materialet.
+671 Ett element utan foliefärg är ett FEL. Anteckningar eller datum i elementet ger en varning.
+672 Äldre format som användes före version 3.7.0, med material och element i ett värde (till exempel ”Silver __/__”). Accepteras fortfarande men används inte i den här mallen.
+673 Att fylla i detta tillsammans med de nya kolumnerna för foliefärg eller folieelement på samma rad är ett FEL.
+674 Namn på präglingsklichén. Tomt betyder ingen prägling.
+676 Process eller klichénamn för fördjupad prägling. Tomt betyder ingen.
+677 Högsta antal positioner för den här detaljen på ett ark. Heltal, decimaltal som avrundas nedåt eller en summa som ”10+10”. Tomt eller noll betyder obegränsat; gäller endast detaljer med folie.
+678 Ogiltig text eller ett negativt värde är ett FEL. Ett värde för en detalj utan folie ignoreras med ett informationsmeddelande.
+679 Text; inledande nollor bevaras (till exempel ”00123456”). En numerisk cell läses som sina siffror; se avsnitt 8 för förbehåll om talformat.
+680 Text eller tal. Visas bredvid detaljen i resultatet.
+681 Detaljspecifik överskottstolerans, i procent. Tomt använder programmets globala tolerans.
+682 Negativa värden, icke-numerisk text eller värden över 999 999 999 är ett FEL.
+683 Detaljspecifik underskottstolerans, i procent. Tomt använder programmets globala tolerans.
+684 Samma som överskottstoleransen.
+685 Intern nyckel
+686 Rubrik i arbetsboken
+687 Obligatoriskt
+688 Excel-rad
+689 Vad det här exemplet visar
+690 Kalkylatorns meddelande
+691 Tolkad upplaga
+692 Färger, framsida
+693 Färger, baksida
+694 Vattenbaserad lack, framsida
+695 Vattenbaserad lack, baksida
+696 Vattenbaserad lack 1:a passet, framsida
+697 Vattenbaserad lack 1:a passet, baksida
+698 Vattenbaserad lack 2:a passet, framsida
+699 Vattenbaserad lack 2:a passet, baksida
+700 UV-lack, baksida
+701 Folies färg (som angiven)
+702 Folies färg (normaliserad)
+703 Element för varmfolieprägling
+704 Foliekliché (färg + mönster)
+705 Högsta antal positioner (klichéer)
+706 Kolumn
+707 Vad som ska anges
+708 Vad som händer om det är ogiltigt
+709 Färg
+710 Nyckelord (ordbörjan; UK / EN)
+711 Cellens innehåll
+712 Hur kalkylatorn läser det
+713 Korrekt format
+714 Indatamall för Print Plan Solver 
+715  — guide till format och bearbetning
+716 1. Uppgift för AI-konverteraren
+717 2. Så här byggdes den här mallen
+718 3. Krav på arbetsboken
+719 4. Regler för datainmatning
+720 4.1. Allmänt
+721 4.2. Kolumnreferens
+722 4.3. Hur varje kolumn påverkar planen
+723 5. Ordlista över foliefärger (normalisering för ”
+724 6. Avvisade indata (fel)
+725 7. Accepterat med varningar (åtgärda vid källan när det är möjligt)
+726 8. Tvetydiga poster: accepteras, men tolkas inte som avsett
+727 9. Kalkylatorns meddelanden som visas för den här mallen
+728 10. Arbetsflöde för AI-konvertering
+729 Minimirad
+730 Upplaga som heltal
+731 Upplaga som text med tusentalsavgränsare
+732 Upplaga med hårt mellanslag
+733 Upplaga som text utan avgränsare
+734 Upplaga med noll som decimaldel
+735 Liten upplaga
+736 Mycket stor upplaga
+737 Upplaga noll
+738 CMYK i förkortad form
+739 CMYK utskrivet
+740 En enda färg
+741 CMYK plus en Pantone
+742 Pantones fullständiga namn
+743 Sju färger på framsidan
+744 Endast Pantone, ingen CMYK
+745 Blandade versaler/gemener och extra mellanslag
+746 Samma Pantone med latinskt C
+747 Färger avgränsade med kommatecken
+748 Pantone angiven som tal
+749 Inga färger, endast lack
+750 CMYK på fram- och baksida
+751 Baksida med Pantone
+752 Baksida endast svart
+753 Endast baksida
+754 Sju färger på baksidan
+755 Extra plustecken
+756 Matt vattenbaserad lack
+757 Blank vattenbaserad lack
+758 Lacknamn utan ”vattenbaserad”
+759 Vattenbaserad lack i båda passen
+760 Vattenbaserad lack på fram- och baksida
+761 Vattenbaserad lack endast på baksidan
+762 Vattenbaserad lack i 2:a passet endast på baksidan
+763 Samma lack med olika stavning
+764 UV-lack: blank
+765 UV-lack: matt
+766 UV-lack angiven på ukrainska
+767 UV-lack på fram- och baksida
+768 UV-lack endast på baksidan
+769 UV-lack med eget namn
+770 Vattenbaserad lack och UV-lack tillsammans
+771 Endast prägling
+772 Endast fördjupad prägling
+773 Prägling och fördjupad prägling tillsammans
+774 Prägling med olika stavning
+775 Klichégräns utan folie
+776 Kod som text med inledande nollor
+777 Alfanumerisk kod
+778 Kod som tal utan formatering
+779 Kod och Ny artikel tomma
+780 Tolerans som tal
+781 Tolerans som text med procenttecken
+782 Tolerans med decimalkomma
+783 Noll tolerans
+784 Endast överskottstolerans
+785 Mycket stor överskottstolerans
+786 Alla kolumner: framsida, baksida, lacker, silverfolie
+787 Guldfolie, Pantone och separat lackpass
+788 Grön folie, sju färger, UV-lack endast på baksidan
+789 Endast baksida, med lack och fördjupad prägling
+790 Holografisk folie och prägling, ingen Pantone
+791 Lagerdetalj: stor upplaga, ingen tolerans
+792 Inga alternativ är tillgängliga för det här resultatet (beräkningen kördes utan alternativ).
+793 Rekommenderas
+794 Accepterat; informationsmeddelande
+795 Accepterat med varning
+796 Raden hoppades över
+801 Prägling CCR
+802 Prägling A
+803 Prägling B-signatur
+804 Prägling
+805 Matt lack
+806 Vattenbaserad matt
+807 Vattenbaserad blank
+808 UV blank
+809 Blad
+810 Blomma
+811 Logotyp
+812 Nedre blad
+813 Övre blad

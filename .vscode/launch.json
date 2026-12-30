@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "PPS: GUI", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/src/main_gui.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+    { "name": "PPS: headless (run_process)", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/src/run_process.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" },
+    { "name": "PPS: автотести", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/tests/run_tests.py", "cwd": "${workspaceFolder}", "console": "integratedTerminal" }
+  ]
+}

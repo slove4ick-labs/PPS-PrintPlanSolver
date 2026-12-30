@@ -1,0 +1,67 @@
+264 Có bản cập nhật
+265 Cập nhật tự động
+266 Bạn đang dùng phiên bản mới nhất.
+267 Cập nhật tự động có trong bản EXE di động.
+268 Đã có phiên bản mới.
+269 Phiên bản hiện tại:
+270 Thay đổi:
+271 Thu nhỏ (Ctrl + −)
+272 Phóng to (Ctrl + +)
+273 Giới hạn mặc định
+274 Làm mới danh sách từ sổ làm việc đầu vào
+275 Các thay đổi sẽ áp dụng
+287 Không được dùng các màu ép kim khác nhau trên cùng một dải.
+291 0 = không giới hạn
+292 “Phương án tính toán”:
+293 Phương án: tìm N / dung sai tối thiểu
+294 giây
+295 ví dụ 15 hoặc 0,5
+296 Không khả dụng: “Cách sắp xếp thay thế” được đặt là 0
+300 Hãy chọn một dòng.
+301 Hãy chọn đúng hai tệp (Ctrl+nhấp).
+302 Hãy kiểm tra dữ liệu đầu vào. Xem chi tiết trong nhật ký và báo cáo.\n\n
+303 Chưa tạo PDF. Hãy chạy tính toán trước.
+304 Không thể lưu user_settings.json
+306 Chọn tệp
+307 Sổ làm việc kết quả
+308 Chọn HAI sổ làm việc kết quả
+309 Mẫu tệp đầu vào
+310 PDF sơ đồ
+311 Đã dừng xử lý
+312 Cài đặt của tôi
+314 Kiểm tra sổ làm việc đầu vào
+316 Đã khôi phục cài đặt mặc định.
+317 Đang dừng tính toán…
+318 Kết quả:
+319 Phương pháp:
+320 So sánh:
+321 Hãy chọn thư mục kết quả.
+324 So sánh kết quả
+325 Quy tắc của lần chạy gần nhất
+326 Đang tính toán
+329 settings.json: header_row phải là số nguyên lớn hơn hoặc bằng 1
+330 Thiếu các giá trị bắt buộc:
+331 Hãy nhập một số
+334 (không hoạt động: “Chi tiết tồn kho” = Không)
+346 Thời gian:
+815 ví dụ 3
+816 Áp dụng phương án
+817 nhập số giây bằng chữ số
+818 Lỗi cập nhật tự động
+819 cần một đối tượng JSON
+820 Không thể khởi động trình cài đặt:\n\n
+821 Không thể chuẩn bị bản cập nhật:\n\n
+822 Không thể chuẩn bị trình cài đặt:\n\n
+823 Không tìm thấy thành phần cài đặt:\n
+824 Kết quả không vượt qua bước tự kiểm tra:
+825 Không thể xóa trình cập nhật tạm thời
+826 Không thể ghi nhật ký cập nhật
+827 Không thể kiểm tra thư mục cập nhật trên mạng:\n\n
+828 \nKhông gửi đi in — xem trang tính “Tự kiểm tra”.
+829 \nCài đặt đã lưu của bạn sẽ bị ghi đè bằng giá trị mặc định.
+830 Các cặp công tắc làm thay đổi kết quả nhiều nhất; 0 = không tính.
+831 0 = tự động: tối đa 4 tiến trình, mỗi tiến trình ứng với 2 lõi CPU; 1 = tuần tự.
+832 Tiến trình CP-SAT. Ở chế độ xác định, con số này (chứ không phải số lõi của máy) quyết định kết quả.
+833 (dành cho người dùng khác: đặt cạnh chương trình — tệp này được ưu tiên hơn settings.json)
+834 Hiển thị bao nhiêu cách sắp xếp khác có cùng số loại sắp xếp (trang tính “Cách sắp xếp thay thế”); 0 = không tìm.
+835 Để so sánh với máy khác: “Bộ nhớ đệm của bộ giải” = Có — điểm bắt đầu tính toán phụ thuộc vào các lần chạy trước trên máy này. Để có kết quả giống hệt trên cả hai máy, hãy đặt “Bộ nhớ đệm của bộ giải” = Không (tab “Bộ giải và thời gian”) rồi tính lại.

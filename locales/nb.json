@@ -1,0 +1,2435 @@
+{
+  "locale": "nb",
+  "name": "Norsk bokmål",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lakk",
+      "matt",
+      "blank",
+      "glans",
+      "vannbasert",
+      "uv",
+      "perlemor",
+      "glitter",
+      "struktur",
+      "tekstur",
+      "sand",
+      "metallic",
+      "primer"
+    ]
+  },
+  "sheets": {
+    "types": "Arktyper",
+    "schemes": "Skjemaer",
+    "matrix": "Fordelingsmatrise",
+    "summary": "Oversikt over deler",
+    "check": "Kontroll",
+    "selfcheck": "Selvkontroll",
+    "variants": "Beregningsvarianter",
+    "problems": "Problemer",
+    "parts": "Deler",
+    "rules": "Regler",
+    "reserve": "Typereserve",
+    "blocking": "Gruppeblokkering",
+    "price": "Typekostnad",
+    "alts": "Alternative oppsett",
+    "blockers": "Hindringer",
+    "timing": "Tid per trinn",
+    "variant_chart": "Variantdiagram"
+  },
+  "common_text": {
+    "Перевірка": "Kontroll",
+    "Деталі": "Deler",
+    "ВД лак 1-ий прогін": "Vannbasert lakk, 1. gjennomgang",
+    "ВД-лак 2-ий прогін": "Vannbasert lakk, 2. gjennomgang",
+    "Конгрев": "Preging",
+    "Код": "Kode",
+    "Чистих аркушів": "Nettoark",
+    "Так": "Ja",
+    "Ні": "Nei",
+    "Дозволено": "Tillatt",
+    "Заборонено": "Forbudt",
+    "Тільки однорідний аркуш": "Bare homogent ark",
+    "Один елемент + без конгреву": "Ett element uten preging",
+    "Будь-який мікс": "Vilkårlig blanding",
+    "Разом із деталями без Debossing": "Sammen med deler uten fordypet preging",
+    "У стовпці лише один елемент": "Bare ett element per bane",
+    "Один елемент і деталі без фольги": "Ett element og deler uten folie",
+    "Різні елементи фольги, крім деталей без фольги": "Ulike folieelementer uten vanlige deler",
+    "Різні елементи фольги + елементи без фольги": "Ulike folieelementer og vanlige deler",
+    "Легкий": "Lett",
+    "Середній": "Middels",
+    "Важкий": "Tung",
+    "Ручний": "Manuell",
+    "Матеріал фольги": "Foliemateriale",
+    "Мікс УФ-лаку з деталями без УФ": "UV-lakk blandet med deler uten UV",
+    "Конгрев на аркуші": "Preging på arket",
+    "Debossing на аркуші": "Fordypet preging på arket",
+    "Резерв типів і порадник": "Typereserve og rådgiver",
+    "УФ-лак (лице)": "UV-lakk (forside)",
+    "Вхідний файл": "Inndataarbeidsbok",
+    "Скасувати розрахунок": "Avbryt beregning",
+    "Зупинка…": "Stopper…",
+    "Файл налаштуваннь": "Innstillingsfil",
+    "Застосувати вибраний": "Bruk valgte",
+    "Типів аркушів": "Oppsett",
+    "Рівень": "Nivå",
+    "Рядок": "Rad",
+    "Повідомлення": "Melding",
+    "Читання та перевірка даних": "Leser og kontrollerer data",
+    "Самоперевірка результату": "Selvkontroll av resultatet",
+    "Скасовано користувачем.": "Avbrutt av brukeren.",
+    "Розрахунок скасовано": "Beregningen ble avbrutt",
+    "Зупинка розрахунку…": "Stopper beregningen…",
+    "Є порушення": "Det finnes brudd",
+    "ПОМИЛКА": "FEIL",
+    "Помилка": "Feil",
+    "Попередження": "Advarsel",
+    "Основний результат": "Hovedresultat",
+    "Проблем не виявлено": "Ingen problemer funnet",
+    "Етап": "Trinn",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Varighet, s",
+    "Час процесора, с": "CPU-tid, s",
+    "Процесор / тривалість": "CPU / varighet",
+    "Викликів CP-SAT": "CP-SAT-kall",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-kall (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Tidsgrensen ble nådd",
+    "Оптимум доведено": "Optimum bevist",
+    "Кількість": "Antall",
+    "Примітка": "Merknad",
+    "Найкращі (Парето)": "Best (Pareto)",
+    "Інші": "Øvrige",
+    "так": "ja",
+    "ні": "nei",
+    "Елементи тиснення фольгою": "Elementer for varmfolieprint",
+    "Застосувати варіант": "Bruk variant",
+    "введіть числа секунд": "skriv inn sekunder som tall",
+    "Помилка автооновлення": "Feil ved automatisk oppdatering",
+    "очікувався JSON-об’єкт": "et JSON-objekt var forventet",
+    "Не вдалося прибрати тимчасовий updater": "Kunne ikke fjerne det midlertidige oppdateringsprogrammet",
+    "Не вдалося записати журнал автооновлення": "Kunne ikke skrive oppdateringsloggen",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Par av brytere som endret resultatet mest; 0 = ikke beregn.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatisk: opptil 4 prosesser, én per 2 CPU-kjerner; 1 = sekvensielt.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT-arbeidere. I deterministisk modus er det dette tallet (ikke datamaskinens kjerner) som avgjør resultatet.",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hvor mange andre oppsett med samme antall oppsettstyper som skal vises (arket «Alternative oppsett»); 0 = ikke søk.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "For sammenligning med en annen datamaskin: «Løserens hurtigbuffer» = Ja — beregningens start avhenger av tidligere kjøringer på denne datamaskinen. For identiske resultater på begge datamaskinene setter du «Løserens hurtigbuffer» = Nei (fanen «Løser og tid») og beregner på nytt.",
+    " (різні елементи і деталі без фольги дозволені)": " (ulike elementer og deler uten folie tillatt)",
+    " (різні елементи, без деталей без фольги)": " (ulike elementer, ingen deler uten folie)",
+    " і один елемент фольги (деталі без фольги дозволені)": " og ett folieelement (deler uten folie tillatt)",
+    " і один елемент фольги без деталей без фольги": " og ett folieelement uten deler uten folie",
+    "1 Читання входу і норм": "1 Innlesing av inndata og normer",
+    "10 Excel-результат": "10 Excel-resultat",
+    "11 PDF схем": "11 Skjema-PDF",
+    "12 Самоперевірка V01–V54": "12 Selvkontroll V01–V54",
+    "2 Евристика": "2 Heuristikk",
+    "3 Точна модель по групах": "3 Eksakt modell per gruppe",
+    "4 Порадник «що прибере тип»": "4 Rådgiver «hva som fjerner et oppsett»",
+    "5 Блокування груп": "5 Gruppeblokkering",
+    "6 Ціна типів": "6 Kostnad for oppsett",
+    "7 Альтернативні розкладки": "7 Alternative oppsett",
+    "8 Що заважає": "8 Hva som hindrer forbedring",
+    "9 Варіанти розрахунку": "9 Beregningsvarianter",
+    "CMYK і Pantone": "CMYK og Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: minste antall oppsett, deretter ark",
+    "Debossing і без": "Fordypet preging og ingen",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum bevist globalt",
+    "PDF схем існує, сторінок = типів": "Skjema-PDF finnes, sider = oppsett",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "«Alternative oppsett» (full kontroll v3.3.0): hvert oppsett fullstendig; farger, lakker, CMYK/Pantone, preging, fordypet preging, kompatibilitet, klisjeer, foliebaner; oppsettsgrense per del; alle deler i gruppen dekket; toleranse og felles N; ark inkl. maskinoppsett høyst +% av hovedresultatet",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "«Klisjeer som skal kjøpes» = maks. posisjoner på ett oppsett − inndataklisjeer; uten kjøp — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "«Klisjéposisjoner for folie»: delens posisjoner på et oppsett overstiger ikke dette",
+    "«Резерв типів» присутній": "«Typereserve» finnes",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "«Typereserve»: summen av oppsett = resultatet; grense ≤ oppsett; summen av grenser = «Kontroll»; grupper = uavhengig antall",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "«Arktyper»: Kode og Nytt artikkelnummer — samme deler, rekkefølge og posisjoner som i «Deler på arket»; hver på en ny linje",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "«Arktyper»: begge omgangene med vannbasert lakk / UV-lakk / Folie / Preging — posisjoner på arket; «Lakker» — per side; «…: deler» — «#Nr:posisjoner» for hver del",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "«Kostnad for oppsett»: «Pareto = ja» bare for ikke-dominerte rader; raden for hovedresultatet = resultatet",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Delspesifikke toleranser: «Delens toleranse, %» = inndataverdiene",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informasjon — ingen handling nødvendig",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informasjon — store/små bokstaver, ekstra mellomrom og kyrilliske/latinske lookalikes gjør ikke en lakk eller folie annerledes",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informasjon: 0 eller tomt = antall posisjoner for delen på et ark er ikke begrenset",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informasjon: beregnet som i 3.6.7. Kolonnene «Foliefarge» og «Elementer for varmfolieprint» anbefales (konvertering: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informasjon; angi et opplag hvis delen trengs",
+    "Інших розкладок не знайдено": "Ingen andre oppsett ble funnet",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Uten normer for maskinoppsett",
+    "Без точної моделі (лише евристика)": "Uten den eksakte modellen (bare heuristikk)",
+    "ВД лак 1-ий прогін (зворот)": "Vannbasert lakk, 1. omgang (bakside)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Vannbasert lakk i 2. omgang og ingen",
+    "ВД-лак 2-ий прогін (зворот)": "Vannbasert lakk, 2. omgang (bakside)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Varianter: «Forskjell i nettoark» = netto − hovedresultatets netto; «best (Pareto)» = ikke dominert; konklusjon ut fra nettoark",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Varianter: «standardinnstillinger» beregnes med samme metode som hovedresultatet",
+    "Варіанти: метод стандартного рядка": "Varianter: standardradens metode",
+    "Варіанти: перший рядок = основний результат": "Varianter: første rad = hovedresultatet",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Varianter: forskjell i nettoark, Pareto, konklusjon",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Det ble ikke funnet varianter uten brudd som er bedre enn hovedresultatet.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Inndataarbeidsboken er uendret (SHA-256 før = etter)",
+    "Відхилення і % відхилення пораховані правильно": "Forskjellen og forskjellen i % er beregnet riktig",
+    "Деталь на будь-якій кількості типів аркушів": "En del på et hvilket som helst antall oppsett",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "En del som er plassert på et ark, har ingen melding om at den ikke kan plasseres; et folieelement hvis klisjeer ikke fyller en bane, plasseres bare med kjøp av klisjeer eller et delvis ark (banen inneholder bare det og tomme posisjoner)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Lagerdeler: bare de valgte delene har ingen overskuddsgrense; overskuddet telles ikke med i N; status «Lager»",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Deler med for- og bakside sammen med deler med bare forside",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Deler med og uten bakside — etter bryteren",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Deler fra ulike kompatibilitetsgrupper deler aldri ark",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Før det første «+» står forsiden, alt etter det er baksiden. Kontroller arket «Deler»",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Legg til et nøkkelord i settings.json → foil_materials, eller rett fargen (sølv / gull …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Legg til et nøkkelord i settings.json → foil_materials, eller rett navnet (sølv / gull …)",
+    "Допуск угору деталі, %": "Delens overskuddstoleranse, %",
+    "Допуск униз деталі, %": "Delens underskuddstoleranse, %",
+    "Доуточнення 2–3 типів": "Finjustering av 2–3 oppsett",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Ingen handling nødvendig; hvis delen har folie, fyll ut «Foliefarge»",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heuristikk (eksakte løsere er slått av eller ikke installert)",
+    "Елементи фольги в одному потоці": "Folieelementer i én bane",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Ingen del har 0 stk. (unntatt uavhengig bekreftet «kan ikke plasseres» med en årsak i «Problemer»)",
+    "З нормами приладки": "Med normer for maskinoppsett",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Bruk «Bruk variant…» for å bruke en variants innstillinger.",
+    "Калькулятор розкладки": "Kalkulator for oppsett",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Hvert oppsett: delposisjoner + tomme = arkposisjoner; tomme bare hvis et delvis ark er tillatt",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Ingen kolonner eller rader for «Maskinoppsett» / «Ark som skal leveres» i resultatet; ingen skjulte kolonner",
+    "Колір фольги (як у файлі)": "Foliefarge (som i filen)",
+    "Макс. позицій на аркуші (фольга)": "Maks. posisjoner på et ark (folie)",
+    "Матриця розподілу = позицій × аркушів": "Fordelingsmatrise = posisjoner × ark",
+    "Мікс CMYK і Pantone": "Blanding av CMYK og Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Deler med og uten folie på ett ark",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Deler med og uten vannbasert lakk i 2. omgang",
+    "Надруковано = сума по типах": "Trykt = summen over oppsett",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Beste varianter uten brudd (arket «Beregningsvarianter»):",
+    "Недодрук, шт": "Underskudd, stk.",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Ingen to oppsett er identiske (de ville vært slått sammen)",
+    "Немає жодної деталі": "Det finnes ingen deler",
+    "Немає жодної деталі з тиражем більше нуля": "Det finnes ingen del med et opplag større enn null",
+    "Немає файла норм": "Ingen normfil",
+    "Обрано": "Valgt",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Identiske elementer med ulike merknader regnes som ulike klisjeer — fjern merknaden hvis det er den samme klisjeen",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Anslag med de gjeldende innstillingene; det eksakte minimum er kjent etter beregningen",
+    "Пари перемикачів і пошук N / допуску": "Bryterpar og søk etter N / toleranse",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Kontroller verdien — det kan være et notat og ikke en lakk (deler med ulike «lakker» deler ikke ark)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Kontroller antall farger i arket «Deler»; standard skilletegn er «;»",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Gi begge filene til AI-en: malen viser formatet, veiledningen betingelsene.",
+    "Порадник: застосована порада прибирає тип": "Rådgiver: et brukt råd fjerner et oppsett",
+    "Порадник: застосована порада справді прибирає тип": "Rådgiver: et brukt råd fjerner virkelig et oppsett",
+    "Порушень допуску": "Toleransebrudd",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Søk: minste N deler med toleranse uten brudd",
+    "Пошук: найменше достатнє N деталей з допуском": "Søk: minste tilstrekkelige N deler med toleranse",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Regler for første og andre omgang med vannbasert lakk på hver side",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "CMYK-/Pantone-regel (forside og bakside hver for seg)",
+    "Правило різних матеріалів фольги": "Regel for ulike foliematerialer",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Regel: deler med og uten folie på ett ark",
+    "Пропущено: тираж = 0": "Hoppet over: opplag = 0",
+    "Пул розкладок: головна модель": "Oppsettspulje: hovedmodell",
+    "Пул розкладок: збір": "Oppsettspulje: innsamling",
+    "Підсумки «Перевірки» = сумам по типах": "Totaler i «Kontroll» = summer over oppsett",
+    "Підсумок": "Oppsummering",
+    "Різниця чистих аркушів": "Forskjell i nettoark",
+    "Різні матеріали фольги": "Ulike foliematerialer",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Ingen enkelt del eller regel kunne fjerne et oppsett",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Standardinnstillinger (samme metode, kort tidsgrense)",
+    "Статус відповідає порушенням": "Statusen samsvarer med bruddene",
+    "Створено два файли:": "To filer er opprettet:",
+    "Схема є для кожного типу": "Det finnes et skjema for hvert oppsett",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Skjema: antall farger i overskriften = «Arktyper»",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Skjema: etikettene Fol. / Preg. / Ford. / VL 1 / VL 2 / UV / CMYK / P / Bakside samsvarer med delen (forside og bakside)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Skjema: ett foliemateriale per bane; grense for foliebaner",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Skjema: alle celler, delenumre = oppsettets posisjoner",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Skjemaer (Excel) uten «levering … ark»; skjemaoverskrifter viser bare nettoark",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Skjemaer: Kode, Nytt artikkelnummer og «Folie (farge)» i forklaringen = inndataarbeidsboken",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Skjemaer: forklaringen står til høyre for rutenettet etter en tom kolonne og overlapper ikke skjemaet",
+    "Сценарії по одному параметру": "Scenarier med én parameter",
+    "Так — глобально": "Ja — globalt",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Begrepet «Nettoark» brukes i hele resultatet (det gamle begrepet mangler)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Oppsett ↔ nettoark (grønn — best, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Opplag = 0 — raden hoppes over",
+    "Тираж кожного типу ≥ мінімуму": "Opplaget for hvert oppsett ≥ minimum",
+    "УФ і без УФ": "UV og ingen UV",
+    "УФ-лак (зворот)": "UV-lakk (bakside)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "UV-lakk: høyst én type per side; blandingsregel",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "UV-lakk: posisjoner i «Arktyper» = posisjonene for UV-deler",
+    "Увага": "Obs",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Alle inndatadeler er i oversikten, opplagene stemmer",
+    "Усі листи результату присутні": "Alle resultatark er til stede",
+    "Усі мікси дозволені": "Alle blandinger tillatt",
+    "Усі мікси заборонені": "Alle blandinger forbudt",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Filen .variants.json (knappen «Bruk variant») = arket «Beregningsvarianter»",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Filen .variants.json = arket «Beregningsvarianter»",
+    "Фарби (зворот)": "Farger (bakside)",
+    "Фарби (лице)": "Farger (forside)",
+    "Фольга (елемент-кліше)": "Folie (klisjéelement)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Folie og preging: posisjoner i «Arktyper» = deler",
+    "Цей варіант не можна застосувати як параметри програми": "Denne varianten kan ikke brukes som programinnstilling",
+    "Ціна типів (типи ↔ аркуші)": "Kostnad for oppsett (oppsett ↔ ark)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Delvis via en bryter; de gjenværende parene blokkeres av farger / lakker (faste regler)",
+    "Що зробити": "Hva du skal gjøre",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Hvis det er samme farge, beholder du bare fargen i kolonnen og flytter mønsteret / klisjeen til «Elementer for varmfolieprint»; hvis det er en annen folie (finish, merke), legger du den til i settings.json → foil_materials",
+    "без змін": "ingen endring",
+    "без порушень": "uten brudd",
+    "блакитно-сірий": "blågrå",
+    "бузковий": "lilla",
+    "варіанти вимкнено": "varianter slått av",
+    "вимкнено": "slått av",
+    "гірше за всіма показниками": "dårligere på alle punkter",
+    "для −1 типу": "for −1 oppsett",
+    "евристика (лише резерв)": "heuristikk (bare reserve)",
+    "закупівля кліше: ні": "kjøp av klisjeer: nei",
+    "закупівля кліше: так": "kjøp av klisjeer: ja",
+    "збігається з поточними параметрами": "samme som de gjeldende innstillingene",
+    "зі зворотом і без звороту": "med og uten bakside",
+    "колір не розпізнано": "fargen ble ikke gjenkjent",
+    "конгрев і без конгреву": "preging og ingen preging",
+    "краще за всіма показниками": "bedre på alle punkter",
+    "ледь блакитний": "lyseblå",
+    "лимонний": "sitron",
+    "мінімум аркушів доведено": "minste antall ark bevist",
+    "найкраще знайдене за ліміт часу (не доведено)": "best funnet innenfor tidsgrensen (ikke bevist)",
+    "найкращий (Парето)": "best (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "påvirker ikke denne ordren: ingen delpar endrer kompatibilitet",
+    "не встановлено (ліміт часу)": "ikke fastslått (tidsgrense)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "ikke fastslått — øk grensen for «Hva som hindrer forbedring», og beregn på nytt",
+    "не допомагає (доведено)": "hjelper ikke (bevist)",
+    "не заважає: план на 1 тип менше існує і без поступок": "ikke en hindring: en plan med 1 oppsett færre finnes også uten ettergivelser",
+    "не перераховувався": "ikke beregnet på nytt",
+    "немає значень для перевірки": "ingen verdier å kontrollere",
+    "несумісні деталі": "uforenlige deler",
+    "ні (доведено)": "nei (bevist)",
+    "ні (може бути менше)": "nei (kan være færre)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "et identisk resultat garanteres bare med samme inndataarbeidsbok, samme innstillingsfil, samme løserversjoner og «Løserens hurtigbuffer» = Nei (eller tømt hurtigbuffer) på begge datamaskinene",
+    "оранжево-коричневий": "oransjebrun",
+    "основний результат": "hovedresultat",
+    "потоки фольги": "foliebaner",
+    "пошук без результату": "søk uten resultat",
+    "правило": "regel",
+    "прибирає 1 тип": "fjerner 1 oppsett",
+    "розкладка та сама": "samme oppsett",
+    "різні Debossing": "annen fordypet preging",
+    "різні УФ-лаки": "ulike UV-lakker",
+    "різні кліше конгреву": "ulike pregeklisjeer",
+    "різні лаки ВД": "ulike vannbaserte lakker",
+    "різні лаки ВД 2-го прогону": "ulike vannbaserte lakker i 2. omgang",
+    "різні матеріали фольги": "ulike foliematerialer",
+    "світло-рожевий": "lyserosa",
+    "світло-сірий": "lysegrå",
+    "середньо-сірий": "mellomgrå",
+    "старий формат окремого прогону зі звичайним лаком ВД": "eldre format med separate omganger og vanlig vannbasert lakk",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "status: funnet innenfor grensen — en mindre verdi fungerte ikke innenfor den korte tidsgrensen, men umuligheten er ikke bevist",
+    "темно-сірий": "mørkegrå",
+    "фольга і без фольги": "folie og ingen folie",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "dette beviser IKKE at en slik toleranse er utilstrekkelig (øk grensen for varianter)",
+    "є порушення допуску — без поступок не застосовувати": "toleransebrudd — ikke bruk uten ettergivelser",
+    "ємність аркуша": "arkkapasitet",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "delspesifikk toleranse — kolonnene PartTolPlusPct / PartTolMinusPct i inndataarbeidsboken",
+    "немає листа": "ikke noe ark",
+    "Закуповувати додаткові кліше конгреву": "Tillat kjøp av ekstra pregeklisjeer",
+    "Макс. позицій на аркуші (конгрев)": "Maks. posisjoner på arket (preging)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Hvor mange pregeklisjeer som skal kjøpes: se kolonnen «Pregeklisjeer som skal kjøpes» på arket «Oversikt over deler»",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "«Klisjéposisjoner for preging»: delens posisjoner på et oppsett overstiger den ikke",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "«Pregeklisjeer som skal kjøpes» = maks. posisjoner på ett oppsett − innlagte pregeklisjeer; uten kjøp — 0",
+    "закупівля кліше конгреву: так": "kjøp av pregeklisjeer: ja",
+    "закупівля кліше конгреву: ні": "kjøp av pregeklisjeer: nei",
+    "немає колонок «Докупити кліше конгреву»": "ingen kolonner «Pregeklisjeer som skal kjøpes»",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (for en annen bruker: plasser den ved siden av programmet — den har forrang over settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nDe lagrede innstillingene dine overskrives med standardinnstillingene.",
+    "Не вдалося запустити установник:": "Kunne ikke starte installasjonsprogrammet:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Kunne ikke kontrollere oppdateringsmappen på nettverket:\n\n:",
+    "Не вдалося підготувати оновлення:": "Kunne ikke klargjøre oppdateringen:\n\n:",
+    "Не вдалося підготувати установник:": "Kunne ikke klargjøre installasjonsprogrammet:\n\n:",
+    "Не знайдено компонент установлення:": "Installasjonskomponenten ble ikke funnet:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nIkke send til trykk — se arket «Selvkontroll».",
+    "Результат": "Resultat: ",
+    "бежевий": "beige",
+    "блакитний": "lyseblå",
+    "бордовий": "burgunder",
+    "бронзовий": "bronse",
+    "бурштиновий": "rav",
+    "білий": "hvit",
+    "білий — без фольги": "hvit — uten folie",
+    "бірюзовий": "turkis",
+    "жовтий": "gul",
+    "зелений": "grønn",
+    "коричневий": "brun",
+    "малиновий": "bringebær",
+    "перламутровий": "perlemor",
+    "помаранчевий": "oransje",
+    "рожевий": "rosa",
+    "синій": "blå",
+    "сірий": "grå",
+    "фіолетовий": "fiolett",
+    "червоний": "rød",
+    "індивідуальний допуск": "delspesifikk toleranse"
+  },
+  "timing_stages": {
+    "selfcheck": "Selvkontroll",
+    "calculation_variants": "Beregningsvarianter",
+    "group_blocking": "Gruppeblokkering",
+    "alternative_layouts": "Alternative oppsett",
+    "blockers": "Hindringer",
+    "input_and_norms": "Inndata og normer",
+    "heuristic": "Heuristikk",
+    "exact_model": "Eksakt modell per gruppe",
+    "type_removal_advisor": "Rådgiver for typereduksjon",
+    "type_cost": "Kostnad for oppsettstypen",
+    "excel_result": "Excel-resultat",
+    "pdf_export": "PDF-skjemaer"
+  },
+  "rules": {
+    "rule.selfcheck": "Selvkontroll",
+    "rule.variants": "Beregningsvarianter",
+    "rule.group_blocking": "Gruppeblokkering",
+    "rule.alternative_layouts": "Alternative oppsett",
+    "rule.stage_timing": "Tid per trinn",
+    "rule.vd_lacquer": "Vannbasert lakk",
+    "rule.stock": "Lagerdeler",
+    "rule.sheet_geometry": "Arkgeometri",
+    "rule.sides": "Forside og bakside",
+    "rule.colors": "Antall og navn på farger",
+    "rule.cmyk_pantone": "Blanding av CMYK og Pantone på ett ark",
+    "rule.uf_lacquer": "UV-lakk blandet med deler uten UV",
+    "rule.foil_none_mix": "Folie og deler uten folie på ett ark",
+    "rule.foil_material_mix": "Ulike foliematerialer på ett ark",
+    "rule.foil_cliche_mix": "Folieelementer i én bane",
+    "rule.emboss": "Preging på arket",
+    "rule.deboss": "Fordypet preging på arket",
+    "rule.partial_sheet": "Delvis restark",
+    "rule.tolerance": "Opplagstoleranse",
+    "rule.makeready": "Normer for maskinoppsett",
+    "rule.foil_positions": "Folieposisjoner per del på et ark",
+    "rule.foil_die_purchase": "Kjøp av folieklisjeer",
+    "rule.foil_flows": "Folianbaner (maskingrense)",
+    "rule.sheet_quantity": "Antall ark (automatisk)",
+    "rule.max_sheet_types_per_part": "Maksimalt antall oppsettstyper per del",
+    "rule.optimization_order": "Optimaliseringsrekkefølge og løsere",
+    "rule.solver_time_limits": "Løserens tidsgrenser",
+    "rule.type_reserve_advisor": "Typereserve og rådgiver",
+    "rule.type_cost": "Oppsettskostnad",
+    "rule.layout_pool": "Oppsettspulje",
+    "rule.lower_bound_sheet_types": "Nedre grense for oppsettstyper",
+    "rule.reproducibility_cache": "Reproduserbarhet og hurtigbuffer",
+    "rule.layout_refinement": "Finjustering av to eller tre oppsett",
+    "rule.calculation_modes": "Beregningsmoduser",
+    "rule.conflicting_switches": "Motstridende brytere",
+    "rule.blockers": "Hva som hindrer forbedring",
+    "rule.part_tolerance": "Delspesifikk toleranse",
+    "rule.input_values": "Opplag, lakker og tomme verdier",
+    "rule.app_settings_only": "Parametere som bare angis i appen",
+    "rule.emboss_positions": "Posisjoner for en preget del på arket",
+    "rule.emboss_die_purchase": "Kjøp av pregeklisjeer"
+  },
+  "ui_text": {
+    "Самоперевірка": "Selvkontroll",
+    "Деталь": "Del",
+    "№": "Nr.",
+    "Чистих аркушів": "Nettoark",
+    "Так": "Ja",
+    "Ні": "Nei",
+    "Дозволено": "Tillatt",
+    "Заборонено": "Forbudt",
+    "Тільки однорідний аркуш": "Bare homogent ark",
+    "Один елемент + без конгреву": "Ett element uten preging",
+    "Будь-який мікс": "Vilkårlig blanding",
+    "Світла": "Lett",
+    "Легкий": "Lett",
+    "Середній": "Middels",
+    "Важкий": "Tung",
+    "Ручний": "Manuell",
+    "Аркуш": "Ark",
+    "Мова": "Språk",
+    "Тема": "Tema",
+    "Масштаб інтерфейсу": "Grensesnittskala",
+    "Перевірити оновлення": "Se etter oppdateringer",
+    "Перевірка оновлень": "Se etter oppdateringer",
+    "Як у системі": "System",
+    "Темна": "Mørk",
+    "Розрахунок": "Beregning",
+    "Параметри": "Parametere",
+    "Що змінено": "Nytt",
+    "Калькулятор розкладки": "Kalkulator for trykkplanlegging",
+    "версія": "Versjon",
+    "Вхідний Excel": "Inndataarbeidsbok",
+    "Вхідний файл": "Inndataarbeidsbok",
+    "Файл норм приладки": "Fil med normer for maskinoppsett",
+    "Папка результату": "Resultatmappe",
+    "Вибрати": "Bla gjennom",
+    "Побудувати план друку": "Lag trykkplan",
+    "Скасувати розрахунок": "Avbryt beregning",
+    "Зупинка…": "Stopper…",
+    "Підсумок останнього розрахунку": "Sammendrag av siste beregning",
+    "Перевірити вхідний файл": "Kontroller inndataarbeidsboken",
+    "Застосувати варіант…": "Bruk alternativ…",
+    "Порівняти результати…": "Sammenlign resultater…",
+    "Шаблон вхідного файлу…": "Mal for inndatafil…",
+    "Опис умов обробки": "Behandlingsregler",
+    "Відкрити результат": "Åpne resultat",
+    "Відкрити PDF схем": "Åpne PDF med skjemaer",
+    "Відкрити output": "Åpne resultatmappen",
+    "Відкрити logs": "Åpne logger",
+    "Файл налаштувань": "Innstillingsfil",
+    "Журнал": "Logg",
+    "Фарби і лаки": "Farger og lakker",
+    "Фольга і тиснення": "Folie og preging",
+    "Тираж, допуск, приладка": "Opplag, toleranse, maskinoppsett",
+    "Розв’язувач і час": "Løser og tid",
+    "Режим розрахунку": "Beregningsmodus",
+    "Орієнтовно": "Estimat",
+    "Скасувати": "Avbryt",
+    "Зберігати мої налаштування": "Husk innstillingene mine",
+    "Відновити налаштування за замовчуванням": "Gjenopprett standardinnstillinger",
+    "Очистити кеш розв’язків": "Tøm løserens hurtigbuffer",
+    "Закрити": "Lukk",
+    "Застосувати вибраний": "Bruk valgte",
+    "Сценарій": "Scenario",
+    "Типів": "Oppsett",
+    "Порушень": "Brudd",
+    "Оцінка": "Poengsum",
+    "Рівень": "Nivå",
+    "Рядок": "Rad",
+    "Повідомлення": "Melding",
+    "Що зробити": "Handling",
+    "Потоків на аркуші (довга сторона)": "Baner per ark (lang side)",
+    "Деталей у потоці (коротка сторона)": "Deler per bane (kort side)",
+    "Мінімум чистих аркушів одного типу": "Minimum nettoark per oppsettstype",
+    "Мікс CMYK і Pantone на одному аркуші": "Bland CMYK og Pantone på ett ark",
+    "Мікс УФ-лаку з деталями без УФ": "Bland deler med og uten UV-lakk",
+    "Debossing на аркуші": "Fordypet preging på ett ark",
+    "Конгрев на аркуші": "Preging på ett ark",
+    "Допуск угору, %": "Overskuddstoleranse, %",
+    "Допуск униз, %": "Underskuddstoleranse, %",
+    "Допуск діє не більше ніж для N деталей": "Bruk toleransen for høyst N deler",
+    "Враховувати норми приладки": "Bruk normer for maskinoppsett",
+    "Закуповувати додаткові кліше тиснення фольгою": "Tillat kjøp av ekstra folieklisjeer",
+    "Неповний залишковий аркуш (порожні позиції)": "Delvis restark (tomme posisjoner)",
+    "Деталі на склад: без ліміту допуску вгору": "Lagerdeler: ingen grense for overskuddstoleranse",
+    "Деталі на склад (перелік)": "Lagerdeler (liste)",
+    "Кеш розв’язків": "Løserens hurtigbuffer",
+    "Разом із деталями без Debossing": "Kan blandes med deler uten fordypet preging",
+    "У стовпці лише один елемент": "Ett folieelement per bane",
+    "Один елемент і деталі без фольги": "Ett folieelement og deler uten folie",
+    "Різні елементи фольги + елементи без фольги": "Ulike folieelementer og deler uten folie",
+    "Скасовано користувачем.": "Avbrutt av brukeren.",
+    "Розрахунок скасовано": "Beregningen ble avbrutt",
+    "Помилка": "Feil",
+    "Калькулятор розкладки\nверсія 3.8.0": "Kalkulator for trykkplanlegging\nVersjon 3.8.0",
+    "Доступне оновлення": "Oppdatering tilgjengelig",
+    "Автооновлення": "Automatiske oppdateringer",
+    "У вас установлена актуальна версія.": "Du har den nyeste versjonen.",
+    "Автооновлення доступне у portable EXE-збірці.": "Automatiske oppdateringer er tilgjengelige i den bærbare EXE-versjonen.",
+    "Доступна нова версія програми.": "En ny versjon er tilgjengelig.",
+    "Поточна версія:": "Gjeldende versjon:",
+    "Зміни:": "Endringer:",
+    "Зменшити масштаб (Ctrl + −)": "Zoom ut (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Zoom inn (Ctrl + +)",
+    "Стандартні ліміти": "Standardgrenser",
+    "Оновити перелік з вхідного файла": "Oppdater listen fra inndataarbeidsboken",
+    "Що буде застосовано": "Endringer som skal brukes",
+    "Поточний результат": "Gjeldende resultat",
+    "Основний результат": "Hovedresultat",
+    "Варіанти: паралельних процесів (0 = авто)": "Varianter: parallelle prosesser (0 = automatisk)",
+    "Варіанти: пар перемикачів, не більше": "Varianter: maksimalt antall bryterpar",
+    "Альтернативних розкладок (на групу)": "Alternative oppsett per gruppe",
+    "Альтернативи: аркушів не більше ніж +%": "Alternativer: maksimalt antall ekstra ark, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Beregningsvarianter: tidsgrense per gruppe, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "«Hva hindrer dette?»: tidsgrense per kontroll, s",
+    "Пул розкладок і головна модель вибору": "Oppsettspulje og hovedutvelgelsesmodell",
+    "Аналіз «Що заважає»": "Analyse «Hva hindrer dette?»",
+    "Ядер процесора: ": "CPU-kjerner: ",
+    "Різні кольори в одному потоці — заборонено.": "Ulike foliefarger i samme bane er ikke tillatt.",
+    "Від 1 до 7": "Fra 1 til 7",
+    "Введіть числа секунд": "Skriv inn tidsverdier i sekunder",
+    "Наприклад": "For eksempel",
+    "0 = без обмеження": "0 = ubegrenset",
+    "«Варіанти розрахунку»:": "«Beregningsvarianter»:",
+    "Варіанти: пошук мінімального N / допуску": "Varianter: søk etter minste N / toleranse",
+    "с": "s",
+    "наприклад 15 або 0,5": "for eksempel 15 eller 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Ikke tilgjengelig: «Alternative oppsett» er satt til 0",
+    "Тьмяне": "Ikke tilgjengelig",
+    "Потік = стовпець": "En bane er en kolonne",
+    "Виберіть рядок.": "Velg en rad.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Velg nøyaktig to filer (Ctrl+klikk).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Kontroller inndataene. Se loggene og rapporten for detaljer.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "PDF-filen er ikke opprettet ennå. Kjør en beregning først.",
+    "Не вдалося записати user_settings.json": "Kunne ikke lagre user_settings.json",
+    "Файл не знайдено: ": "Filen ble ikke funnet: ",
+    "Вибір файла": "Velg en fil",
+    "Файл результату": "Resultatarbeidsbok",
+    "Виберіть ДВА файли результату": "Velg TO resultatarbeidsbøker",
+    "Шаблон вхідного файлу": "Inndatamal",
+    "PDF схем": "Skjema-PDF",
+    "Обробку зупинено": "Behandlingen ble stoppet",
+    "Мої налаштування": "Mine innstillinger",
+    "Зберегти settings.json": "Lagre settings.json",
+    "Перевірка вхідного файла": "Kontroll av inndataarbeidsboken",
+    "Калькулятор прочитав": "Kalkulatoren tolket",
+    "Відновлено налаштування за замовчуванням.": "Standardinnstillingene er gjenopprettet.",
+    "Зупинка розрахунку…": "Stopper beregningen…",
+    "Результат: ": "Resultat: ",
+    "Метод: ": "Metode: ",
+    "Порівняння: ": "Sammenligning: ",
+    "Виберіть папку результату.": "Velg en utdatamappe.",
+    "Застосуйте параметри варіанта": "Bruk alternativets innstillinger",
+    "Файл: ": "Fil: ",
+    "Порівняти результати": "Sammenlign resultater",
+    "Правила останнього запуску": "Regler for siste kjøring",
+    "Розрахунок триває": "Beregning pågår",
+    "Створено два файли:\n": "To filer er opprettet:\n",
+    "\nПапка: ": "\nMappe: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row må være et heltall som er større enn eller lik 1",
+    "Не заповнено: ": "Obligatoriske verdier mangler: ",
+    "Введіть число": "Skriv inn et tall",
+    "неможливе за поточних параметрів — ": "er ikke mulig med de gjeldende innstillingene — ",
+    "вибрано: ": "valgt: ",
+    " (не діє: «Деталі на склад» = Ні)": " (inaktiv: «Lagerdeler» = Nei)",
+    "до ~": "opptil ~",
+    " на кожну групу деталей + доуточнення ": " per delgruppe + finjustering ",
+    "; варіанти — до ~": "; varianter — opptil ~",
+    " на групу у сценарії": " per gruppe i hvert scenario",
+    "Типів аркушів: ": "Oppsettstyper: ",
+    " (нижня межа ": " (nedre grense ",
+    "; мінімум доведено: ": "; minimum bevist: ",
+    ") · чистих аркушів: ": ") · nettoark: ",
+    " · порушень: ": " · brudd: ",
+    " типів, ": " oppsett, ",
+    "Час: ": "Tider: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · CP-SAT-kall: ",
+    ", ліміт вичерпано: ": ", tidsgrensen ble nådd: ",
+    "Відтворюваний результат (детермінований режим)": "Reproduserbart resultat (deterministisk modus)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Ikke send til trykk — se arket «Selvkontroll»",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Laste ned og installere oppdateringen nå? Appen starter på nytt; innstillinger, maler, inn- og utdata og logger beholdes.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Vent til beregningen er ferdig før du installerer oppdateringen.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Installasjon er bare tilgjengelig i den bærbare EXE-versjonen for Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Kunne ikke avgjøre hvilken EXE-fil for programmet som skal startes på nytt.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Du må pakke ut hele programpakken på nytt.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Tilbakestill til 100 % (Ctrl + 0). Bruk Ctrl + musehjulet for å zoome.\nSkala og tema lagres når «Husk innstillingene mine» er slått på.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Stopper beregningen på et hvilket som helst trinn. Delvis skrevne filer fra denne kjøringen fjernes.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Antall oppsett, brudd og de beste alternativene vises her etter beregningen.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Hurtigkontroll uten å kjøre en beregning: dupliserte navn, tomme opplag, mistenkelige lakker eller folier og for mange farger.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Velg en rad i arket «Beregningsvarianter» for å kopiere innstillingene til fanen Parametere.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Velg to PrintPlan_*.xlsx-filer for å sammenligne oppsettstyper, opplag og plassering av deler.",
+    "Різні елементи фольги, крім деталей без фольги": "Ulike folieelementer; ingen deler uten folie",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Maksimalt antall farger per ark (unntatt vannbasert lakk; maks 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Bland deler med for- og bakside med deler med bare forside",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Bland deler med og uten vannbasert lakk i andre omgang",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Vannbasert lakk i andre omgang. Forbudt (standard): alle delene på et ark må bruke samme lakk i andre omgang, eller ingen. Tillatt: bare enkelte deler kan kreve andre omgang, men to ulike lakker i andre omgang er fortsatt uforenlige.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "I Colors, begge kolonnene for vannbasert lakk og Lacquer_UF beskriver teksten etter «+» baksiden. Tillatt som standard: deler med trykk på baksiden kan dele ark med deler med bare forside.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Bland deler med og uten varmfolieprint på ett ark",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Ulike foliematerialer (sølv + gull) på ett ark",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Folieelementer (klisjeer) i én bane (kolonne)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Maksimalt antall oppsettstyper per del (0 = ubegrenset)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "CP-SAT-arbeidere (faste i deterministisk modus)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Hovedberegning: tidsgrense per delgruppe, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Rådgiveren «Fjern en oppsettstype»: tidsgrense per alternativ, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Varianter: finjuster antall ark etter minimering av oppsettstyper, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "«Kostnad for oppsettstypen»: tidsgrense per antall oppsett, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Finjuster 2–3 oppsettstyper: tidsgrense per gruppe, s (0 = av)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Svak datamaskin (opptil 4 kjerner, 8 GB RAM): kortere grenser og 4 arbeidere. Variantene kjøres fortsatt parallelt. Oppsettspuljen og finjusteringen er aktivert, så antall oppsettstyper er vanligvis det samme som i modusen Middels; antall ark kan bli litt høyere.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Typisk kontormaskin (4–8 kjerner): balanserte innstillinger. Standard.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Kraftig datamaskin (8+ kjerner, 16+ GB): lengre grenser, 16 arbeidere, mer finjustering, 3 alternativer og flere bryterpar for bedre resultater og flere alternativer; beregningene tar flere ganger lengre tid.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Angi alle grenser og antall manuelt (feltene nedenfor blir redigerbare).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Forhåndsinnstillingene Lett / Middels / Tung angir tidsgrenser, CP-SAT-arbeidere, alternativer og bryterpar (feltene nedenfor er skrivebeskyttet). I modusen Manuell redigerer du feltene nedenfor.\nModusen er uavhengig av antall CPU-kjerner, så samme modus gir samme resultat på enhver datamaskin; tregere datamaskiner bruker lengre tid. Anbefalingen basert på kjerner vises til høyre.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Tidsgrenser for de eksakte løserne. En høyere grense kan forbedre resultatet (færre ark å levere),\nmen tar lengre tid. Antall oppsettstyper bevises vanligvis i løpet av få sekunder.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Lagerdeler (merk delene fra inndataarbeidsboken):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Velg lagerdeler som kan trykkes over det bestilte opplaget uten grense for overskuddstoleranse (overskuddet går til lager). Gjelder når «Lagerdeler» er satt til Ja.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Søker etter minste N og minste overskudds-/underskuddstoleranse som fjerner brudd eller en oppsettstype.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "I inndataarbeidsboken skiller «+» i Colors / vannbasert lakk 1. omgang / vannbasert lakk 2. omgang / Lacquer_UF forsiden (før «+») fra baksiden (etter «+»).\nFargegrenser, CMYK/Pantone, hver omgang med vannbasert lakk og UV-lakk kontrolleres separat for hver side.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Ja (standard): samme inndata og innstillinger gir samme resultat på enhver datamaskin, med et fast antall CP-SAT-arbeidere og deterministiske tidsgrenser. Nei: raskere på flerkjernede datamaskiner, men resultatene kan variere litt mellom kjøringer.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Standard: Nei (v3.6.3). Resultatene avhenger bare av inndataarbeidsboken og innstillingene. Ja: de beste oppsettene lagres i hurtigbuffermappen ved siden av appen og brukes som utgangspunkt for neste beregning av den samme ordren (også etter at innstillinger er endret, hvis oppsettet fortsatt er gyldig).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Ja: alle oppsett som er funnet av heuristikken, den eksakte modellen, hurtigbufferen, kjøringer for enkeltdeler og par samles i en pulje; en egen modell velger den beste kombinasjonen av oppsettstyper og opplag.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Ja: legger til et ark «Hindringer» som viser hvilken del eller regel som hindrer at en oppsettstype fjernes.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Fra 1 til 7. Et ark kan ikke inneholde mer enn 7 farger (vannbasert lakk har en egen del).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Skriv alltid inn prosent: 15 eller 15 % betyr 15 %; 0,5 betyr 0,5 %. Opptil 999 999 999 % (i praksis ubegrenset).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Skriv alltid inn en prosentsats. 0 forbyr underskudd; 100 eller mer tillater trykking ned til 1 eksemplar (en del kan ikke ha opplaget null).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Toleransen gjelder for høyst N deler (programmet velger hvilke); alle andre deler trykkes i nøyaktig bestilt opplag.\nSe arkene «Typereserve», «Gruppeblokkering» og «Typekostnad» for forslag.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Plasserer deler på ark. Inndataarbeidsboken endres ikke; resultatene lagres i en egen fil.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Ja: valgte lagerdeler kan trykkes over det bestilte opplaget uten grense for overskuddstoleranse; overskuddet går til lager og telles ikke med i N.\nNei (standard): normal toleranse gjelder for alle andre deler.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Nei (standard): kolonnen «Klisjéposisjoner for folie» begrenser antall posisjoner en del kan oppta på et ark til antall klisjeer.\nJa opphever denne grensen og tillater kjøp av ekstra klisjeer; antallet som skal kjøpes, vises i kolonnen «Folieklisjeer som skal kjøpes» i arket «Oversikt over deler».\nDenne kolonnen gjelder bare deler med folie (kolonnen «Foliefarge» eller den eldre kolonnen Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Et alternativ kan bruke inntil denne prosentandelen flere ark (inkludert maskinoppsett) enn hovedresultatet.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "I inndataarbeidsboken skiller «+» i Colors, kolonnene for vannbasert lakk i første og andre omgang og Lacquer_UF forsiden (før «+») fra baksiden (etter «+»).\nHver omgang med vannbasert lakk, fargegrensen, CMYK/Pantone og UV-lakk kontrolleres separat for hver side.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Slått på: innstillingene dine, tidsgrensene, skalaen og temaet lagres i user_settings.json og har forrang over standardverdiene (settings.json) neste gang.\nSlått av: appen starter med standardinnstillingene hver gang.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Tilbakestiller alle felt til standardverdiene (settings.json). Bekreftelse kreves.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Sletter lagrede oppsett fra hurtigbuffermappen. Neste beregning starter fra bunnen av.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Oppretter i den valgte mappen en mal for inndataarbeidsboken med eksempler på gyldige verdier i hver kolonne, pluss en betingelsesveiledning (.md). Disse filene kan gis til en AI for å konvertere lederes regneark til kalkulatorens format.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Åpner programmappen og merker innstillingsfilen (user_settings.json eller settings.json) slik at du kan dele den med en annen bruker for å sammenligne resultater.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Kolonnen «Foliefarge» (eller den eldre kolonnen Foil). ARK-nivå: Tillatt lar deler med og uten folie dele ark; Forbudt krever at arket bare inneholder deler med folie eller bare deler uten folie.\nOm deler uten folie kan dele en bane, styres av «Folieelementer i én bane».",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Foliematerialet kommer fra kolonnen «Foliefarge» og normaliseres med materialordlisten (for eksempel Sølv). En bane bruker alltid ett materiale.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "En bane er en kolonne langs arkets lengste side. Ulike foliefarger kan aldri dele en bane.\n«Ett folieelement per bane» tillater bare det samme elementet.\n«Ett folieelement og deler uten folie» tillater ett element og deler uten folie.\n«Ulike folieelementer; ingen deler uten folie» tillater ulike elementer, men ingen deler uten folie.\n«Ulike folieelementer og deler uten folie» (standard) tillater alt sammen.\nHvis det ikke er nok klisjeer til å fylle en bane (første og tredje modus), kjøper du flere klisjeer eller tillater et delvis ark.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Lar deler som bare bruker CMYK-farger, dele ark med Pantone-deler.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Kolonnen Lacquer_UF. To ulike UV-lakker kan aldri brukes på samme ark.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Kolonnen Embossing. Homogent: alle deler bruker samme klisjé, eller ingen gjør det. Ett element uten preging: én klisjé kan kombineres med deler uten preging. Vilkårlig blanding (standard): ulike klisjeer og deler uten preging kan dele ark.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Kolonnen Debossing. Homogent (standard): alle deler bruker samme verdi for fordypet preging, eller ingen gjør det. Den blandede modusen tillater én verdi for fordypet preging sammen med deler uten fordypet preging.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Normer for maskinoppsett fra normarbeidsboken: en prosentandel av oppsettets opplag, basert på opplagstrinnet og antall farger.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Overskudds-/underskuddstoleransen gjelder for høyst så mange deler i ordren. Alle andre deler trykkes i nøyaktig bestilt opplag. Appen velger hvilke deler som får toleransen.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Det største antallet ulike oppsettstyper (T1, T2, …) den samme delen kan inngå i. 1 betyr at hver del inngår i én oppsettstype; 0 betyr ubegrenset; standardverdien er 2. Denne begrensningen gjelder for heuristikken, den eksakte modellen, variantene og selvkontrollen (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Bare for et RESTARK: bruk det når en del ikke kan fylle et ark alene (for eksempel fordi den bare har to folieklisjeer) og et fullt ark ville kreve en ekstra oppsettstype eller bryte toleransen.\nJa tillater én delvis oppsettstype per gruppe av kompatible deler; tomme posisjoner minimeres (vises som «○ tom posisjon» i skjemaet).\nNei (standard): kompatible deler fyller de gjenværende posisjonene etter toleransereglene (N deler med toleranse og «Lagerdeler»).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "«Delvis restark» gjelder bare en gjenværende del som ikke kan fylle et ark alene (se feltets verktøytips).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "«Maksimalt antall oppsettstyper per del» begrenser hvor mange ulike oppsettstyper den samme delen kan inngå i (0 betyr ubegrenset).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Stoppe beregningen? Resultatet av denne kjøringen lagres ikke.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Dette resultatet har ingen varianter (beregningen ble kjørt uten varianter).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Velg hvor inndatamalen og betingelsesveiledningen skal lagres",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "«Lagerdeler» er Ja, men ingen deler er valgt (se fanen «Opplag, toleranse, maskinoppsett»).",
+    "Мої налаштування збережено (user_settings.json).": "Innstillingene mine er lagret (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "«Husk innstillingene mine» er slått av; standardverdiene brukes neste gang.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Tilbakestille alle parametere, tidsgrenser og datastrukturen til standardverdiene?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Velg en eksisterende Excel-arbeidsbok (ikke en midlertidig ~$…-fil).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Innstillingene er brukt på fanen Parametere.\nKjør «Lag trykkplan» for å generere et fullstendig resultat med disse innstillingene.",
+    "Правила для вибраного файла і поточних параметрів": "Regler for den valgte arbeidsboken og gjeldende innstillinger",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Beregningen kjører fortsatt. Avbryte den og avslutte programmet?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "De gjeldende innstillingene avviker fra standardverdiene (settings.json).\n\nLagre dem i user_settings.json og vise den filen? «Husk innstillingene mine» slås på.\nNei — vis standardfilen settings.json (den samsvarer IKKE med de gjeldende innstillingene).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nGi begge filene til AI-en: malen viser formatet, og veiledningen forklarer reglene.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "settings.json ble ikke funnet; standardinnstillinger ble brukt. Lagre dem med knappen «Lagre settings.json».",
+    "settings.json: порожній заголовок колонки для ": "settings.json: tom kolonneoverskrift for ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: to kolonner har samme overskrift",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: navnet på delarket (sheets → parts) kan ikke være tomt",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministiske tidsenheter (≈ sekunder på en datamaskin med 8 kjerner; lengre på en tregere datamaskin)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Beste alternativer uten brudd (se arket «Beregningsvarianter»):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Bruk «Bruk alternativ…» for å bruke innstillingene til et alternativ.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Det ble ikke funnet alternativer uten brudd som er bedre enn hovedresultatet.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " løserkall ble stoppet av grensen for reell tid og ikke av den deterministiske grensen; denne delen av resultatet kan avvike på en annen datamaskin (se arket «Tid per trinn»). For CP-SAT setter du settings.json → solver → det_wall_cap_sec = 0; for reserveløseren PuLP/HiGHS/CBC (uten CP-SAT) øker du rådgiverens tidsgrense.",
+    "так": "ja",
+    "ні": "nei",
+    "наприклад 3": "for eksempel 3",
+    "Застосувати варіант": "Bruk variant",
+    "введіть числа секунд": "skriv inn sekunder som tall",
+    "Помилка автооновлення": "Feil ved automatisk oppdatering",
+    "очікувався JSON-об’єкт": "et JSON-objekt var forventet",
+    "Не вдалося запустити установник:\n\n": "Kunne ikke starte installasjonsprogrammet:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Kunne ikke klargjøre oppdateringen:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Kunne ikke klargjøre installasjonsprogrammet:\n\n",
+    "Не знайдено компонент установлення:\n": "Installasjonskomponenten ble ikke funnet:\n",
+    "Результат не пройшов самоперевірку: ": "Resultatet besto ikke selvkontrollen: ",
+    "Не вдалося прибрати тимчасовий updater": "Kunne ikke fjerne det midlertidige oppdateringsprogrammet",
+    "Не вдалося записати журнал автооновлення": "Kunne ikke skrive oppdateringsloggen",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Kunne ikke kontrollere oppdateringsmappen på nettverket:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nIkke send til trykk — se arket «Selvkontroll».",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nDe lagrede innstillingene dine overskrives med standardinnstillingene.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Par av brytere som endret resultatet mest; 0 = ikke beregn.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatisk: opptil 4 prosesser, én per 2 CPU-kjerner; 1 = sekvensielt.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "CP-SAT-arbeidere. I deterministisk modus er det dette tallet (ikke datamaskinens kjerner) som avgjør resultatet.",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (for en annen bruker: plasser den ved siden av programmet — den har forrang over settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Hvor mange andre oppsett med samme antall oppsettstyper som skal vises (arket «Alternative oppsett»); 0 = ikke søk.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "For sammenligning med en annen datamaskin: «Løserens hurtigbuffer» = Ja — beregningens start avhenger av tidligere kjøringer på denne datamaskinen. For identiske resultater på begge datamaskinene setter du «Løserens hurtigbuffer» = Nei (fanen «Løser og tid») og beregner på nytt.",
+    "Закуповувати додаткові кліше конгреву": "Tillat kjøp av ekstra pregeklisjeer",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Nei (standard): kolonnen «Klisjéposisjoner for preging» begrenser en dels posisjoner på arket til antallet pregeklisjeer.\nJa fjerner grensen og tillater kjøp; antallet som skal kjøpes, vises i kolonnen «Pregeklisjeer som skal kjøpes» på arket «Oversikt over deler».\nKolonnen gjelder bare deler med preging (Embossing).",
+    "Результат не пройшов самоперевірку:": "Resultatet besto ikke selvkontrollen: :",
+    "Результат не пройшов самоперевірку": "Resultatet besto ikke selvkontrollen: ",
+    "Наприклад 15 або 0,5": "for eksempel 15 eller 0,5",
+    " чистих аркушів": " nettoark",
+    "Увага: ": "advarsel: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Selvkontroll",
+    "Деталей": "Deler",
+    "Деталь": "Del",
+    "Лак ВД 1-ий прогін": "Vannbasert lakk, 1. gjennomgang",
+    "Лак ВД 2-ий прогін": "Vannbasert lakk, 2. gjennomgang",
+    "№": "Nr.",
+    "Замовлено, шт": "Bestilt, stk.",
+    "Надруковано, шт": "Trykt, stk.",
+    "Статус": "Status",
+    "Деталі на аркуші (№ назва:позицій)": "Deler på arket (nr. navn:posisjoner)",
+    "Чистих аркушів": "Nettoark",
+    "Так": "Ja",
+    "Ні": "Nei",
+    "Дозволено": "Tillatt",
+    "Заборонено": "Forbudt",
+    "Ф:": "Fol.:",
+    "К:": "Preg.:",
+    "Деб:": "Ford.:",
+    "ВД 1:": "VL 1:",
+    "ВД 2:": "VL 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Oppsett",
+    "Тип": "Oppsett",
+    "УФ-лак": "UV-lakk",
+    "порожня позиція": "tom posisjon",
+    "без фольги": "uten folie",
+    "без фарб": "uten farger",
+    "чистих аркушів": "nettoark",
+    "порожніх позицій": "tomme posisjoner",
+    "фарб": "farger",
+    "Сценарій": "Scenario",
+    "Типів аркушів": "Oppsett",
+    "Оцінка": "Poengsum",
+    "Рівень": "Nivå",
+    "Рядок": "Rad",
+    "Повідомлення": "Melding",
+    "Деталі на склад (перелік)": "Lagerdeler (liste)",
+    "Кеш розв’язків": "Løserens hurtigbuffer",
+    "Є порушення": "Det finnes brudd",
+    "ПОМИЛКА": "FEIL",
+    "Помилка": "Feil",
+    "немає": "ingen",
+    "Проблем не виявлено": "Ingen problemer funnet",
+    "Не знайдено": "Ikke funnet",
+    "НЕПОВНИЙ": "UFULLSTENDIG",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Arkoppsett: delenes posisjoner er uendret gjennom hele opplaget. # = delenummer (se forklaringen til høyre).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fol.: — varmfolieprint (fylling — foliens farge, angis i hvert arks overskrift og i forklaringen; hvit — ingen folie, fiolett — fargen ble ikke gjenkjent). Preg.: — preging (klisjé). VL 1: / VL 2: — vannbaserte lakker for første / andre omgang på forsiden. UV: — UV-lakk på forsiden. Blå kant: heltrukket tykk — UV på forsiden, stiplet — UV bare på baksiden, dobbel — UV på begge sider. CMYK: — delens prosessfarger (en bokstav som mangler — fargen finnes ikke). P: — Pantone. Bakside: — farger på baksiden; Bakside VL 1: / Bakside VL 2: / Bakside UV: — lakker på baksiden. Lakker på begge sider vises også i arkets overskrift.",
+    "Версія програми": "Programversjon",
+    "Кількість типів аркушів": "Antall oppsettstyper",
+    "Метод розрахунку": "Beregningsmetode",
+    "Розв’язувачі (доступні)": "Tilgjengelige løsere",
+    "Розв’язувачі (недоступні)": "Utilgjengelige løsere",
+    "Ядер процесора": "CPU-kjerner",
+    "Відтворюваний результат (детермінований режим)": "Reproduserbart resultat (deterministisk modus)",
+    "Потоків CP-SAT": "CP-SAT-arbeidere",
+    "Груп зі стартом із кешу": "Grupper startet fra hurtigbufferen",
+    "Версії розв’язувачів": "Løserversjoner",
+    "Звірка з іншим ПК": "Sammenligning mellom datamaskiner",
+    "Розкладок у пулі (усі групи)": "Oppsett i puljen (alle grupper)",
+    "Груп сумісних деталей": "Kompatible delgrupper",
+    "Нижня межа кількості типів (гарантована)": "Garantert nedre grense for oppsettstyper",
+    "Розрив до нижньої межі, типів": "Avstand til nedre grense, oppsett",
+    "Мінімум типів доведено глобально": "Globalt minimum for antall oppsett bevist",
+    "Типів у евристиці": "Antall oppsett etter heuristikken",
+    "Кількість порушень": "Antall brudd",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Deler med trykt antall som avviker fra bestillingen (innenfor toleranse)",
+    "Дозволено таких деталей (N)": "Maksimalt antall deler som kan avvike (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Maksimalt antall oppsett for én del (faktisk)",
+    "Деталей з надлишком на склад": "Deler med overskudd sendt til lager",
+    "Надлишок на склад, шт": "Overskudd til lager, stk.",
+    "Неповних типів аркушів (порожні позиції)": "Delvise oppsett (tomme posisjoner)",
+    "Порожніх позицій усього": "Totalt antall tomme posisjoner",
+    "Докупити кліше фольги усього, шт": "Folieklisjeer som skal kjøpes, totalt",
+    "Надтираж усього, шт": "Totalt overskudd, stk.",
+    "Недодрук усього, шт": "Totalt underskudd, stk.",
+    "Перепідбір тиражів після злиття": "Omfordeling av opplag etter sammenslåing",
+    "Оброблено деталей": "Behandlede deler",
+    "Контрольна сума вхідного файла (SHA-256)": "Kontrollsum for inndataarbeidsboken (SHA-256)",
+    "Час розрахунку, с": "Beregningstid, s",
+    "Орієнтація": "Orientering",
+    "Code:позицій": "Kode:posisjoner",
+    "New Item number:позицій": "Nytt artikkelnummer:posisjoner",
+    "К-сть фарб": "Antall farger",
+    "Лаки": "Lakker",
+    "Лак ВД 1-ий прогін: деталі": "Vannbasert lakk, 1. omgang: deler",
+    "Лак ВД 2-ий прогін: деталі": "Vannbasert lakk, 2. omgang: deler",
+    "УФ-лак: позицій": "UV-lakk: posisjoner",
+    "УФ-лак: типи": "UV-lakk: typer",
+    "УФ-лак: деталі": "UV-lakk: deler",
+    "Фольга: позицій": "Folie: posisjoner",
+    "Фольга: матеріали": "Folie: materialer",
+    "Фольга: типи": "Folie: typer",
+    "Фольга: деталі": "Folie: deler",
+    "Потоків з фольгою": "Foliebaner",
+    "Конгрев: позицій": "Preging: posisjoner",
+    "Конгрев: типи": "Preging: typer",
+    "Конгрев: деталі": "Preging: deler",
+    "Зі зворотом: позицій": "Bakside: posisjoner",
+    "Зворот: деталі": "Bakside: deler",
+    "Debossing: позицій": "Fordypet preging: posisjoner",
+    "Debossing: деталі": "Fordypet preging: deler",
+    "Мінімум за допуском, шт": "Minimum innenfor toleranse, stk.",
+    "Максимум за допуском, шт": "Maksimum innenfor toleranse, stk.",
+    "Відхилення, шт": "Forskjell, stk.",
+    "Відхилення, %": "Forskjell, %",
+    "Допуск деталі, %": "Delens toleranse, %",
+    "Типів аркушів з деталлю": "Oppsett som inneholder delen",
+    "На типах аркушів": "På oppsett",
+    "Кліше фольги (вхід)": "Folieklisjeer (inndata)",
+    "Макс. позицій на одному типі": "Maks. posisjoner på ett oppsett",
+    "Докупити кліше": "Klisjeer som skal kjøpes",
+    "Група": "Gruppe",
+    "Тираж, шт": "Opplag, stk.",
+    "Деталі (№)": "Deler (nr.)",
+    "Типів (евристика)": "Oppsett (heuristikk)",
+    "Типів (результат)": "Oppsett (resultat)",
+    "Нижня межа (гарантована)": "Nedre grense (garantert)",
+    "Мінімум групи (точна модель)": "Gruppens minimum (eksakt modell)",
+    "Мінімум доведено": "Bevist minimum",
+    "Резерв до нижньої межі, типів": "Reserve over nedre grense, oppsett",
+    "Що визначає нижню межу": "Forklaring av nedre grense",
+    "Розкладок у пулі": "Oppsett i puljen",
+    "Стан розрахунку": "Beregningsstatus",
+    "Що прибере тип (порадник)": "Hva som kan fjerne et oppsett (rådgiver)",
+    "Фаза B CP-SAT: ціль": "CP-SAT fase B: mål",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT fase B: nedre grense",
+    "Фаза B CP-SAT: розрив": "CP-SAT fase B: gap",
+    "Група A": "Gruppe A",
+    "Група B": "Gruppe B",
+    "Деталі A": "Deler A",
+    "Деталі B": "Deler B",
+    "Пар деталей": "Delpar",
+    "Що блокує (пар: правило)": "Blokkerende faktor (par: regel)",
+    "Перемикачі, що можуть зняти блокування": "Innstillinger som kan fjerne blokkeringen",
+    "Висновок": "Konklusjon",
+    "Надтираж, шт": "Overskudd, stk.",
+    "Різниця від основного, аркушів": "Forskjell fra hovedresultatet, ark",
+    "Аркушів за кожен прибраний тип": "Ark per fjernet oppsett",
+    "Розподіл типів по групах": "Oppsett per gruppe",
+    "Парето (серед знайдених)": "Pareto (blant de funne)",
+    "Статус (v3.3.0)": "Status (v3.3.0)",
+    "Альтернатива": "Alternativ",
+    "Порівняно з основним": "Sammenlignet med hovedresultatet",
+    "Типів у групі": "Oppsett i gruppen",
+    "Деталь / правило": "Del / regel",
+    "Без ліміту допуску вгору (на склад)": "Ingen grense for overskuddstoleranse (lager)",
+    "Без цієї деталі": "Uten denne delen",
+    "Причина / що змінити": "Årsak / foreslått endring",
+    "Показник": "Mål",
+    "Значення": "Verdi",
+    "Правило": "Regel",
+    "Опис": "Beskrivelse",
+    "Параметри запуску (внутрішні ключі)": "Kjøringsparametere (interne nøkler)",
+    "Етап": "Trinn",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Varighet, s",
+    "Час процесора, с": "CPU-tid, s",
+    "Процесор / тривалість": "CPU / varighet",
+    "Викликів CP-SAT": "CP-SAT-kall",
+    "Викликів PuLP (HiGHS / CBC)": "PuLP-kall (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Tidsgrensen ble nådd",
+    "Оптимум доведено": "Optimum bevist",
+    "CP-SAT: детермінований час": "CP-SAT: deterministisk tid",
+    "CP-SAT: реальний час, с": "CP-SAT: reell tid, s",
+    "Секунд на одиницю детермінованого часу": "Sekunder per enhet deterministisk tid",
+    "Спрацював запобіжник реального часу": "Sikkerhetsgrensen for reell tid ble utløst",
+    "Кількість": "Antall",
+    "Примітка": "Merknad",
+    "Змінено": "Endret",
+    "Різниця від основного": "Forskjell fra hovedresultatet",
+    "Що змінилось": "Hva som er endret",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Oppsettstyper ↔ nettoark (grønn = best, Pareto)",
+    "Найкращі (Парето)": "Best (Pareto)",
+    "Інші": "Øvrige",
+    "Типи аркушів ↔ чисті аркуші": "Oppsettstyper ↔ nettoark",
+    "Лист «Що заважає»": "Arket «Hindringer»",
+    "На склад": "Lager",
+    "У допуску": "Innenfor toleranse",
+    "Недодрук понад допуск": "Underskudd utenfor toleransen",
+    "Надтираж понад допуск": "Overskudd utenfor toleransen",
+    "Не розміщено (див. «Проблеми»)": "Ikke plassert (se «Problemer»)",
+    "без обмеження": "ubegrenset",
+    "Немає норм приладки для ": "Ingen normer for maskinoppsett for ",
+    " фарб — взято групу ": " farger; gruppen med ",
+    " (індивідуальний)": " (enkeltvis)",
+    " · на склад: угору без обмеження": " · lager: ubegrenset overskudd",
+    " · НЕПОВНИЙ: порожніх позицій ": " · DELVIS: tomme posisjoner ",
+    ", потоки = стовпці ↓": ", mating langs kolonner ↓",
+    ", потоки = ряди →": ", mating langs rader →",
+    "позиції незмінні протягом тиражу": "posisjonene er faste gjennom hele opplaget",
+    "Правило:": "Regel:",
+    "Закуповувати додаткові кліше конгреву": "Tillat kjøp av ekstra pregeklisjeer",
+    "Кліше конгреву (вхід)": "Pregeklisjeer (inndata)",
+    "Докупити кліше конгреву": "Pregeklisjeer som skal kjøpes",
+    "Докупити кліше конгреву усього, шт": "Pregeklisjeer som skal kjøpes, totalt",
+    "Немає": "ingen",
+    "потоки = стовпці ↓": "mating langs kolonner ↓",
+    "потоки = ряди →": "mating langs rader →",
+    "зворот": "bakside",
+    "ВД 1-го прогону": "VL 1",
+    "ВД 2-го прогону": "VL 2",
+    "неповний": "DELVIS",
+    "Зв:": "Bakside:",
+    "Зв ВД 1:": "BAKSIDE VL 1:",
+    "Зв ВД 2:": "BAKSIDE VL 2:",
+    "Зв УФ:": "BAKSIDE UV:",
+    "Фарби": "Farger",
+    "Порожніх позицій": "tomme posisjoner",
+    "Колонки вхідного файла": "Inndatakolonner",
+    "Метод": "Metode: ",
+    " фарб": " farger",
+    "зворот: ": "bakside: ",
+    "лице: ": "forside: ",
+    "Параметри:": "Parametere:"
+  },
+  "template": {
+    "parts_sheet": "Deler",
+    "columns_sheet": "Kolonneveiledning",
+    "rows_sheet": "Eksempelveiledning",
+    "parsed_sheet": "Tolkede eksempler",
+    "rules_sheet": "Betingelser"
+  },
+  "columns": {
+    "PartName": "Del",
+    "SummaryPart": "Del",
+    "RequiredQty": "Påkrevd opplag",
+    "Colors": "Farger på forsiden",
+    "Lacquer_VD": "Vannbasert lakk, 1. gjennomgang",
+    "Lacquer_VD2": "Vannbasert lakk, 2. gjennomgang",
+    "Lacquer_UF": "UV-lakk på forsiden",
+    "Foil": "Folie",
+    "Embossing": "Preging",
+    "Debossing": "Fordypet preging",
+    "FoilMax": "Klisjéposisjoner for folie",
+    "Code": "Kode",
+    "NewItem": "Nytt varenummer",
+    "FoilColor": "Foliefarge",
+    "FoilElement": "Folieelementer",
+    "PartTolPlusPct": "Overskuddstoleranse for delen, %",
+    "PartTolMinusPct": "Underskuddstoleranse for delen, %",
+    "SummaryNo": "Nr.",
+    "SummaryRequiredQty": "Bestilt, stk.",
+    "SummaryPrintedQty": "Trykt, stk.",
+    "SummaryStatus": "Status",
+    "TypeParts": "Deler på arket (nr. navn:posisjoner)",
+    "TypeNetSheets": "Nettoark",
+    "EmbossMax": "Klisjéposisjoner for preging"
+  },
+  "glossary": {
+    "part": "Del",
+    "foil": "Folie",
+    "embossing": "Preging",
+    "debossing": "Fordypet preging",
+    "net_sheets": "Nettoark",
+    "sheet": "Ark",
+    "sheet_type": "Arktype",
+    "layout": "Oppsett",
+    "position": "Posisjon",
+    "foil_material": "Foliemateriale",
+    "foil_die": "Foliekliché",
+    "foil_lane": "Foliebane",
+    "aqueous_coating": "Vannbasert lakk",
+    "uv_coating": "UV-lakk",
+    "back_side": "Baksiden",
+    "makeready": "Maskinoppsett",
+    "stock_parts": "Lagerdeler",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Nr.",
+      "Del",
+      "Kode",
+      "Nytt varenummer",
+      "Posisjoner",
+      "Folie (farge)",
+      "Preging / Fordypet preging",
+      "Vannbasert lakk, 1. gjennomgang (forside)",
+      "Vannbasert lakk, 2. gjennomgang (forside)",
+      "UV-lakk (forside)",
+      "CMYK",
+      "Pantone",
+      "Bakside: farger; VL 1; VL 2; UV"
+    ],
+    "aqueous": "Vannbasert lakk",
+    "uv": "UV-lakk",
+    "title": "Arkskjemaer",
+    "empty": "tom posisjon",
+    "note": "Fol.: varmfoliepreging; Preg.: preging; Ford.: fordypet preging; VL 1 / VL 2: vannbaserte lakker per gjennomgang; UV: UV-lakk; BAKSIDE: bakside; PMS: Pantone-farger. Posisjonene endres ikke gjennom hele opplaget.",
+    "unknown_colour": "ukjent farge",
+    "no_foil": "uten folie",
+    "back": "Bakside",
+    "front": "Forside",
+    "no_inks": "uten farger",
+    "flows_columns": "mating langs kolonner ↓",
+    "flows_rows": "mating langs rader →",
+    "net_sheets": "nettoark",
+    "partial": "DELVIS",
+    "empty_positions": "tomme posisjoner",
+    "colors": "farger"
+  },
+  "template_text": {
+    "Деталь": "Del",
+    "ВД лак 1-ий прогін": "Vannbasert lakk, 1. gjennomgang",
+    "ВД-лак 2-ий прогін": "Vannbasert lakk, 2. gjennomgang",
+    "УФ лице": "UV-lakk på forsiden",
+    "Конгрев": "Preging",
+    "№": "Nr.",
+    "Рівень": "Nivå",
+    "Рядок": "Rad",
+    "Повідомлення": "Melding",
+    "Допуск + %": "Overskuddstoleranse, %",
+    "Допуск − %": "Underskuddstoleranse, %",
+    "ПОМИЛКА": "FEIL",
+    "немає": "ingen",
+    "Виберіть рядок.": "Velg en rad.",
+    "так": "ja",
+    "ні": "nei",
+    "Внутрішній ключ": "Intern nøkkel",
+    "Заголовок у файлі": "Overskrift i arbeidsboken",
+    "Обов’язкова": "Obligatorisk",
+    "Рядок Excel": "Excel-rad",
+    "Що показує рядок": "Hva dette eksemplet viser",
+    "Повідомлення калькулятора": "Kalkulatorens melding",
+    "Тираж прочитано": "Tolket opplag",
+    "Фарби лице": "Farger, forside",
+    "Фарби зворот": "Farger, bakside",
+    "Лак ВД лице": "Vannbasert lakk, forside",
+    "Лак ВД зворот": "Vannbasert lakk, bakside",
+    "ВД лак 1-ий прогін лице": "Vannbasert lakk 1. omgang, forside",
+    "ВД лак 1-ий прогін зворот": "Vannbasert lakk 1. omgang, bakside",
+    "ВД-лак 2-ий прогін лице": "Vannbasert lakk 2. omgang, forside",
+    "ВД-лак 2-ий прогін зворот": "Vannbasert lakk 2. omgang, bakside",
+    "УФ зворот": "UV-lakk, bakside",
+    "Колір фольги (у файлі)": "Foliefarge (som angitt)",
+    "Колір фольги (нормалізовано)": "Foliefarge (normalisert)",
+    "Елементи тиснення фольгою": "Elementer for varmfolieprint",
+    "Фольга: елемент-кліше (колір + візерунок)": "Folieklisjé (farge + mønster)",
+    "Макс. позицій (кліше)": "Maks. posisjoner (klisjeer)",
+    "Колонка": "Kolonne",
+    "Що писати": "Hva som skal angis",
+    "Що буде при порушенні": "Hva som skjer hvis det er ugyldig",
+    "Колір": "Farge",
+    "Ключові слова (початок слова; UA / EN)": "Nøkkelord (ordbegynnelser; UK / EN)",
+    "Запис у клітинці": "Celleinnhold",
+    "Як калькулятор прочитає": "Hvordan kalkulatoren leser det",
+    "Як писати правильно": "Riktig format",
+    "Шаблон вхідного файлу Print Plan Solver ": "Inndatamal for Print Plan Solver ",
+    " — опис умов формування": " — veiledning om format og behandling",
+    "1. Завдання (для ШІ-конвертера)": "1. Oppgave for AI-konverteren",
+    "2. Як сформовано цей шаблон": "2. Slik ble denne malen bygget",
+    "3. Вимоги до файлу": "3. Krav til arbeidsboken",
+    "4. Правила значень": "4. Regler for dataregistrering",
+    "4.1. Загальні": "4.1. Generelt",
+    "4.2. По колонках": "4.2. Kolonnereferanse",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Hvordan hver kolonne påvirker planen",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Ordliste over foliefarger (normalisering for «",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Avvist inndata (feil)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Godtatt med advarsler (rett ved kilden når det er mulig)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Tvetydige oppføringer: godtatt, men ikke tolket som tiltenkt",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Kalkulatorens meldinger vist for denne malen",
+    "10. Порядок роботи ШІ-конвертера": "10. Arbeidsflyt for AI-konvertering",
+    "Мінімальний рядок": "Minste rad",
+    "Тираж цілим числом": "Opplag som heltall",
+    "Тираж текстом із пробілом тисяч": "Opplag som tekst med tusenskilletegn",
+    "Тираж з нерозривним пробілом": "Opplag med hardt mellomrom",
+    "Тираж текстом без пробілів": "Opplag som tekst uten skilletegn",
+    "Тираж із нульовою дробовою частиною": "Opplag med null som desimaldel",
+    "Малий тираж": "Lite opplag",
+    "Дуже великий тираж": "Veldig stort opplag",
+    "Тираж нуль": "Opplag null",
+    "CMYK скорочено": "CMYK i forkortet form",
+    "CMYK розгорнуто": "CMYK utskrevet",
+    "Одна фарба": "Én enkelt farge",
+    "CMYK і один Pantone": "CMYK pluss én Pantone",
+    "Pantone з повною назвою": "Pantones fulle navn",
+    "Сім фарб на лиці": "Sju farger på forsiden",
+    "Лише Pantone без CMYK": "Bare Pantone, ingen CMYK",
+    "Довільний регістр і пробіли": "Blandede store/små bokstaver og ekstra mellomrom",
+    "Те саме Pantone латиницею": "Samme Pantone med latinsk C",
+    "Фарби через кому": "Farger atskilt med komma",
+    "Pantone числом у клітинці": "Pantone angitt som tall",
+    "Без фарб, лише лак": "Ingen farger, bare lakk",
+    "Зворот CMYK": "CMYK på for- og bakside",
+    "Зворот з Pantone": "Bakside med Pantone",
+    "Зворот лише чорний": "Bakside bare svart",
+    "Лише зворот": "Bare bakside",
+    "Зворот на сім фарб": "Sju farger på baksiden",
+    "Зайвий плюс": "Ekstra plusstegn",
+    "Лак ВД матовий": "Matt vannbasert lakk",
+    "Лак ВД глянцевий": "Blank vannbasert lakk",
+    "Лак без «ВД»": "Lakknavn uten «vannbasert»",
+    "ВД лак обидва прогони": "Vannbasert lakk i begge omganger",
+    "Лак ВД на лиці і на звороті": "Vannbasert lakk på for- og bakside",
+    "Лак ВД лише на звороті": "Vannbasert lakk bare på baksiden",
+    "ВД-лак 2-ий прогін лише на звороті": "Vannbasert lakk i 2. omgang bare på baksiden",
+    "Те саме лак з іншим написанням": "Samme lakk med annen skrivemåte",
+    "УФ-лак Glossy": "UV-lakk: blank",
+    "УФ-лак Matt": "UV-lakk: matt",
+    "УФ-лак українською": "UV-lakk angitt på ukrainsk",
+    "УФ-лак лице і зворот": "UV-lakk på for- og bakside",
+    "УФ-лак лише на звороті": "UV-lakk bare på baksiden",
+    "УФ-лак з довільною назвою": "UV-lakk med eget navn",
+    "Лак ВД і УФ-лак разом": "Vannbasert lakk og UV-lakk sammen",
+    "Лише конгрев": "Bare preging",
+    "Лише Debossing": "Bare fordypet preging",
+    "Конгрев і Debossing разом": "Preging og fordypet preging sammen",
+    "Конгрев з іншим написанням": "Preging med annen skrivemåte",
+    "Ліміт кліше без фольги": "Klisjégrense uten folie",
+    "Code текстом із нулями": "Kode som tekst med innledende nuller",
+    "Code буквено-цифровий": "Alfanumerisk kode",
+    "Code числом без формату": "Kode som tall uten formatering",
+    "Code і New Item порожні": "Kode og Nytt artikkelnummer tomme",
+    "Допуск числами": "Toleranse som tall",
+    "Допуск текстом із %": "Toleranse som tekst med prosenttegn",
+    "Допуск з комою": "Toleranse med desimalkomma",
+    "Допуск нуль": "Null toleranse",
+    "Лише допуск угору": "Bare overskuddstoleranse",
+    "Дуже великий допуск угору": "Veldig stor overskuddstoleranse",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Alle kolonner: forside, bakside, lakker, sølvfolie",
+    "Золота фольга + Pantone + лак окремий прогін": "Gullfolie, Pantone og separat lakkomgang",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Grønn folie, sju farger, UV-lakk bare på baksiden",
+    "Лише зворот із лаком і Debossing": "Bare bakside, med lakk og fordypet preging",
+    "Голограма і конгрев без Pantone": "Holografisk folie og preging, ingen Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Lagerdel: stort opplag, ingen toleranse",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Ingen alternativer er tilgjengelige for dette resultatet (beregningen ble kjørt uten alternativer).",
+    "Конгрев з лімітом кліше": "Preging med klisjégrense",
+    "Ліміт кліше конгреву без конгреву": "Grense for pregeklisjeer uten preging",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Kolonnen «Klisjéposisjoner for preging»: hvor mange posisjoner av delen som kan stå på ett ark (så mange pregeklisjeer finnes).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Tallet i kolonnen «Klisjéposisjoner for preging» gjelder bare deler med preging; her er Embossing tom, så tallet ignoreres (informasjonsmelding).",
+    "Макс. позицій (кліше конгреву)": "Maks. posisjoner (pregeklisjeer)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Klisjéposisjoner for preging: hvor mange posisjoner av en preget del som er mulig på én arktype."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Preging",
+    "Колір фольги": "Foliefarge",
+    "Зворот": "Bakside",
+    "немає": "ingen",
+    "Шаблон вхідного файлу": "Inndatamal",
+    "так (може бути порожньою)": "ja (kan være tomt)",
+    "Як калькулятор прочитає": "Hvordan kalkulatoren leser det",
+    "інформаційне повідомлення": "informasjonsmelding",
+    "опис умов": "betingelsesveiledning",
+    "опис умов формування": "veiledning om format og behandling",
+    "Створено ": "Generert ",
+    "рядків-прикладів": "eksempelrader",
+    "лист «": "arket «",
+    "кожен рядок показує": "hver rad viser",
+    "допустимий варіант запису": "en støttet måte å angi på",
+    "Це не реальне замовлення": "Dette er ikke en ekte ordre",
+    "вигадані": "syntetisk",
+    "Завдання": "Oppgave",
+    "Перетворити таблиці менеджерів": "Konverter produksjonsregneark",
+    "Калькулятор читає лише цей лист": "Kalkulatoren leser bare dette arket",
+    "порожня клітинка означає": "en tom celle betyr",
+    "Одна деталь = один рядок": "Én del per rad",
+    "унікальна в межах файла": "må være unik i arbeidsboken",
+    "Тираж": "Opplag",
+    "ціле число штук": "et helt antall stykker",
+    "зазначте це у звіті конвертації": "noter dette i konverteringsrapporten",
+    "лишайте порожнім": "la stå tomt",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Utdataene må være en .xlsx-fil med VERDIER",
+    "помилок бути не повинно": "det må ikke være noen feil",
+    "Кожна колонка покрита": "Hver kolonne er dekket",
+    "рядків-прикладів ": "eksempelrader: ",
+    "калькулятор пропускає": "kalkulatoren hopper over",
+    "Кожен рядок позначено рівнем": "Hver rad har et nivå",
+    "писати саме так": "bruk dette formatet",
+    "приймається": "godtatt",
+    "калькулятор лише повідомляє": "kalkulatoren rapporterer",
+    "калькулятор видає повідомлення": "kalkulatoren gir en melding",
+    "у розрахунок не потрапляє": "utelatt fra beregningen",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Malen inneholder ingen rader som kalkulatoren ville avvist",
+    "попереджень ": "advarsler: ",
+    "інформаційних ": "informasjonsmeldinger: ",
+    "Список повідомлень": "Se meldingene",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "viser hvordan kalkulatoren tolket hver rad",
+    "Формул у шаблоні немає": "Malen inneholder ingen formler",
+    "Довідник кольорів фольги": "Ordliste over foliefarger",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Malen er uavhengig av de gjeldende beregningsinnstillingene",
+    "стандартними параметрами": "standardinnstillinger",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Malen inneholder ULIKE eksempler, ikke en ekte ordre",
+    "це очікувано": "dette er forventet",
+    "Вимоги до файлу": "Krav til arbeidsboken",
+    "тимчасові файли": "midlertidige filer",
+    "рядок заголовків": "overskriftsrad",
+    "помилка": "feil",
+    "Заголовки колонок унікальні": "Kolonneoverskrifter må være unike",
+    "Порядок колонок довільний": "Kolonnene kan stå i en hvilken som helst rekkefølge",
+    "Обов’язкові колонки": "Obligatoriske kolonner",
+    "Необов’язкові": "Valgfritt",
+    "Повністю порожні рядки пропускаються": "Helt tomme rader hoppes over",
+    "Калькулятор вхідний файл не змінює": "Kalkulatoren endrer ikke inndataarbeidsboken",
+    "Правила значень": "Regler for dataregistrering",
+    "Порожньо =": "Tomt betyr",
+    "Порожньо —": "Tomt betyr",
+    "зайві/нерозривні стискаються до одного": "ekstra og harde mellomrom slås sammen",
+    "Регістр і кириличні/латинські двійники": "Store/små bokstaver og kyrilliske/latinske lookalike-bokstaver",
+    "не роблять назви": "gjør ikke navn",
+    "різними": "ulike",
+    "Лице / зворот": "Forside / bakside",
+    "до першого «+» — лице": "før det første «+» står forsiden",
+    "після нього — зворот": "alt etter det er baksiden",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Toleranseverdier er ALLTID prosent",
+    "По колонках": "Per kolonne",
+    "Порожня назва": "Et tomt navn",
+    "попередження": "advarsel",
+    "Ліміт кліше": "Klisjégrense for folie",
+    "НЕ приймає": "godtar IKKE",
+    "Що приймається з попередженням": "Godtas med en advarsel",
+    "Небезпечні записи": "Tvetydige oppføringer",
+    "калькулятор прочитає": "kalkulatoren vil lese",
+    "Повідомлення калькулятора": "Kalkulatorens meldinger",
+    "Порядок роботи": "Arbeidsflyt",
+    "Зберегти .xlsx зі значеннями": "Lagre en .xlsx-arbeidsbok med verdier",
+    "Рядки: ": "Rader: ",
+    "Деталь:": "Del:",
+    "Фарби:": "Farger:",
+    "Фольга:": "Folie:",
+    "Лаки:": "Lakker:"
+  },
+  "parameter_values": {
+    "yes": "Ja",
+    "no": "Nei",
+    "allow": "Tillatt",
+    "forbid": "Forbudt",
+    "emb_same": "Bare homogent ark",
+    "deb_same": "Bare homogent ark",
+    "emb_one": "Ett element uten preging",
+    "emb_any": "Vilkårlig blanding",
+    "deb_mix": "Sammen med deler uten fordypet preging",
+    "fc_one": "Bare ett element per bane",
+    "fc_plain": "Ett element og deler uten folie",
+    "fc_mixed": "Ulike folieelementer uten vanlige deler",
+    "fc_any": "Ulike folieelementer og vanlige deler",
+    "calc_light": "Lett",
+    "calc_medium": "Middels",
+    "calc_heavy": "Tung",
+    "calc_manual": "Manuell"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Lett",
+    "Середній": "Middels",
+    "Важкий": "Tung",
+    "Ручний": "Manuell",
+    "Ядер процесора: ": "CPU-kjerner: ",
+    "до ~": "opptil ~",
+    "; варіанти — до ~": "; varianter — opptil ~",
+    " на групу у сценарії": " per gruppe i hvert scenario",
+    "Типів аркушів: ": "Oppsettstyper: ",
+    " (нижня межа ": " (nedre grense ",
+    " типів, ": " oppsett, ",
+    "Час: ": "Tider: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · CP-SAT-kall: ",
+    ", ліміт вичерпано: ": ", tidsgrensen ble nådd: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Svak datamaskin (opptil 4 kjerner, 8 GB RAM): kortere grenser og 4 arbeidere. Variantene kjøres fortsatt parallelt. Oppsettspuljen og finjusteringen er aktivert, så antall oppsettstyper er vanligvis det samme som i modusen Middels; antall ark kan bli litt høyere.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Typisk kontormaskin (4–8 kjerner): balanserte innstillinger. Standard.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Kraftig datamaskin (8+ kjerner, 16+ GB): lengre grenser, 16 arbeidere, mer finjustering, 3 alternativer og flere bryterpar for bedre resultater og flere alternativer; beregningene tar flere ganger lengre tid.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Beste alternativer uten brudd (se arket «Beregningsvarianter»):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Bruk «Bruk alternativ…» for å bruke innstillingene til et alternativ.",
+    "так": "ja",
+    "ні": "nei",
+    "Не вдалося підготувати оновлення:\n\n": "Kunne ikke klargjøre oppdateringen:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Kunne ikke klargjøre installasjonsprogrammet:\n\n",
+    " — рекомендовано: «": " — anbefalt: “",
+    "». ": "”. ",
+    "Задає режим «": "Angitt av modusen “",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Velg «Manuell» for å endre det.",
+    "стандартно ": "standard ",
+    "наприклад ": "for eksempel ",
+    "або ": "or ",
+    " с на кожну групу деталей + доуточнення ": " s per delgruppe + finjustering ",
+    "Від ": "Fra ",
+    " до ": " to ",
+    " секунд. Стандартно ": " sekunder. Standard ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (ikke i inndataarbeidsboken)",
+    "«Деталі на склад» = Ні": "«Lagerdeler» = Nei",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Maskinkonstant (settings.json → machine): maksimalt antall foliebaner (innsatser) = ",
+    "мінімум доведено: ": "minimum bevist: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Kunne ikke kontrollere oppdateringsdelingen:\n\n",
+    "Не вдалося запустити установник:\n\n": "Kunne ikke starte installasjonsprogrammet:\n\n",
+    "Не знайдено компонент установлення:\n": "Installasjonsprogrammets komponent ble ikke funnet:\n",
+    "чистих аркушів: ": "nettoark: ",
+    "порушень: ": "brudd: ",
+    " чистих аркушів": " nettoark"
+  },
+  "schema_abbreviations": {
+    "foil": "Fol.:",
+    "emboss": "Preg.:",
+    "deboss": "Ford.:",
+    "aqueous_1": "VL 1:",
+    "aqueous_2": "VL 2:",
+    "uv": "UV:",
+    "back": "BAKSIDE:",
+    "back_aqueous_1": "BAKSIDE VL 1:",
+    "back_aqueous_2": "BAKSIDE VL 2:",
+    "back_uv": "BAKSIDE UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Rosegull",
+    "silver": "Sølv",
+    "gold": "Gull",
+    "copper": "Kobber",
+    "bronze": "Bronse",
+    "white": "Hvit",
+    "black": "Svart",
+    "burgundy": "Burgunder",
+    "red": "Rød",
+    "raspberry": "Bringebær",
+    "pink": "Rosa",
+    "orange": "Oransje",
+    "yellow": "Gul",
+    "amber": "Rav",
+    "green": "Grønn",
+    "turquoise": "Turkis",
+    "light_blue": "Lyseblå",
+    "blue": "Blå",
+    "violet": "Fiolett",
+    "gray": "Grå",
+    "brown": "Brun",
+    "beige": "Beige",
+    "pearl": "Perlemor",
+    "transparent": "Gjennomsiktig",
+    "unknown": "Ukjent farge"
+  },
+  "ui": {
+    "language": "Språk",
+    "theme": "Tema",
+    "scale": "Grensesnittskala"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "uten farger",
+    "потоки = стовпці ↓": "mating langs kolonner ↓",
+    "потоки = ряди →": "mating langs rader →",
+    "чистих аркушів": "nettoark",
+    "НЕПОВНИЙ": "DELVIS",
+    "порожніх позицій": "tomme posisjoner",
+    "фарб": "farger",
+    "немає": "ingen",
+    "Синя рамка": "Blå ramme",
+    "суцільна": "heltrukket",
+    "пунктирна": "stiplet",
+    "подвійна": "dobbel",
+    "лише звороту": "bare bakside",
+    "обох сторін": "begge sider",
+    "позиції незмінні протягом тиражу": "posisjonene endres ikke gjennom hele opplaget",
+    "Ф: ": "Fol.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Preg.: ",
+    "Деб: ": "Ford.: ",
+    "ВД 1: ": "VL 1: ",
+    "ВД 2: ": "VL 2: ",
+    "Зв: ": "Bakside: ",
+    "Зв ВД 1: ": "BAKSIDE VL 1: ",
+    "Зв ВД 2: ": "BAKSIDE VL 2: ",
+    "Зв УФ: ": "BAKSIDE UV: ",
+    "зворот:": "bakside:",
+    "лак ВД 1-го прогону:": "vannbasert lakk, 1. gjennomgang:",
+    "лак ВД 2-го прогону:": "vannbasert lakk, 2. gjennomgang:",
+    "УФ-лак:": "UV-lakk:",
+    "лице:": "forside:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "tomme posisjoner",
+    "не допомагає (доведено)": "hjelper ikke (bevist)",
+    "прибирає 1 тип": "fjerner 1 oppsett",
+    "Пошук:": "Søk:",
+    "Вхідний файл не знайдено: ": "Inndataarbeidsboken ble ikke funnet: ",
+    "у допуску: ": "innenfor toleranse: ",
+    "у допуску, але понад ": "innenfor toleranse, men over ",
+    "тип., чистих аркушів ": "oppsett, nettoark ",
+    "типів аркушів ": "oppsettstyper ",
+    "Фаза B": "Fase B",
+    "інформаційне повідомлення": "informasjonsmelding",
+    "\"Так\"": "«Ja»",
+    "\"Ні\"": "«Nei»",
+    "\"Дозволено\"": "«Tillatt»",
+    "\"Заборонено\"": "«Forbudt»",
+    "\"Тільки однорідний аркуш\"": "«Bare homogent ark»",
+    "\"Один елемент + без конгреву\"": "«Ett element uten preging»",
+    "\"Будь-який мікс\"": "«Vilkårlig blanding»",
+    "\"Разом із деталями без Debossing\"": "«Sammen med deler uten fordypet preging»",
+    "\"У стовпці лише один елемент\"": "«Bare ett element per bane»",
+    "\"Один елемент і деталі без фольги\"": "«Ett element og deler uten folie»",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "«Ulike folieelementer uten vanlige deler»",
+    "\"Різні елементи фольги + елементи без фольги\"": "«Ulike folieelementer og vanlige deler»",
+    "\"Легкий\"": "«Lett»",
+    "\"Середній\"": "«Middels»",
+    "\"Важкий\"": "«Tung»",
+    "\"Ручний\"": "«Manuell»",
+    " дет.": " deler",
+    "чистих аркушів ": "nettoark ",
+    "порожніх позицій ": "tomme posisjoner "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Resultat: ",
+    "Метод: ": "Metode: ",
+    "вибрано: ": "valgt: ",
+    "Вхідний файл не знайдено: ": "Inndataarbeidsboken ble ikke funnet: ",
+    "Звіт: ": "Rapport: ",
+    "Самоперевірка: ПОМИЛКА (": "Selvkontroll: FEIL (",
+    ") — див. лист «Самоперевірка»": ") — se arket «Selvkontroll»",
+    "Самоперевірка OK (": "Selvkontroll OK (",
+    "Статус: ": "Status: ",
+    " · самоперевірка OK (": " · selvkontroll OK (",
+    "Готово: ": "Ferdig: ",
+    " типів, чистих ": " oppsett, netto ",
+    " аркушів, статус: ": " ark, status: ",
+    ", самоперевірка: ": ", selvkontroll: ",
+    "Шаблон вхідного файлу: помилка — ": "Inndatamalen mislyktes: ",
+    "Опис умов: ": "Betingelsesveiledning: ",
+    "Кеш розв’язків очищено (файлів: ": "Løserens hurtigbuffer er tømt (filer: ",
+    " (не діє: ": " (inaktiv: ",
+    "Перевірка вхідного файла: ": "Kontroll av inndataarbeidsboken: ",
+    "Помилка: ": "feil: ",
+    "Шаблон вхідного файлу: ": "Inndatamal: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Et ark rommer {L} baner × {S} posisjoner per bane = {POS}. En bane er en linje i matingsretningen: {SPOS}. Uten folie er rutenettet {PLAIN}; med folie er det {FOILG} (en bane går langs en kolonne på arkets bredeste side). Arket mates med bredsiden først og roteres ikke. Hver posisjon beholder den samme delen gjennom hele opplaget. Skjemaet og PDF-filen identifiserer hver posisjon og viser folie, preging, vannbasert/UV-lakk, CMYK-/Pantone-farger og prosesser på baksiden. Cellekantene viser hvilken side som har UV-lakk; foliefyllingene viser det faktiske foliematerialet (hvit betyr ingen folie; lilla betyr ukjent).",
+    "rule.sides": "I Colors, begge kolonnene for vannbasert lakk og Lacquer_UF beskriver teksten før «+» forsiden og teksten etter den baksiden. De to kolonnene for vannbasert lakk angir første og andre omgang uavhengig av hverandre. Folie deles ikke opp etter side. Fargegrenser, CMYK-/Pantone-kompatibilitet og lakkregler kontrolleres separat for hver side; regler for baksiden gjelder bare deler med trykk på baksiden. Maskinoppsettet bruker fargeantallet på den største siden. Resultater og skjemaer viser begge omgangene med vannbasert lakk, UV-lakk og farger per side. Bryteren som styrer om deler med trykk på baksiden kan blandes med deler med bare forside, er på som standard.",
+    "rule.colors": "Fargene fra inndatakolonnen kombineres på tvers av arket og kontrolleres separat for forside og bakside. Semikolon er standard skilletegn; komma godtas med en advarsel. CMYK betyr Cyan, Magenta, Yellow og Black. Hver side kan bruke høyst den innstilte fargegrensen og aldri mer enn sju farger. En del som alene overskrider grensen, kan ikke plasseres. Fargenavn normaliseres med hensyn til store/små bokstaver, mellomrom og vanlige kyrilliske/latinske lookalikes. En skråstrek, et og-tegn, «og» eller dets ukrainske tilsvarende mellom navn behandles ikke som skilletegn og gir en advarsel.",
+    "rule.cmyk_pantone": "Når det er tillatt, kan en del som bare bruker CMYK-farger, dele ark med en del som bruker Pantone-farger. Når det er forbudt, må de trykkes på separate ark. Grensen for antall farger gjelder alltid.",
+    "rule.vd_lacquer": "Vannbasert lakk angis i separate kolonner for første og andre omgang; «+» skiller forside og bakside uavhengig i hver kolonne. På hver side må delene bruke den samme lakken i første omgang (eller alle utelate den). Ulike navngitte lakker i kolonnen for andre omgang kan aldri dele ark. Som standard kan deler som krever andre omgang, ikke blandes med deler som ikke gjør det; hvis bryteren slås på, tillates denne blandingen av tilstedeværelse/fravær når den navngitte lakken i andre omgang ellers er den samme. Navn normaliseres med hensyn til store/små bokstaver, ekstra mellomrom og vanlige kyrilliske/latinske lookalikes.",
+    "rule.uf_lacquer": "Når det er tillatt, kan deler med UV-lakk dele ark med deler uten UV-lakk. Når det er forbudt, må et ark inneholde enten én felles type UV-lakk eller bare ulakkerte deler. To ulike typer UV-lakk kan aldri dele ark.",
+    "rule.foil_none_mix": "En del er foliepreget når kolonnen Foliefarge (eller den eldre kolonnen Foil) er fylt ut. Når det er tillatt, kan foliepregede deler og deler uten folie dele ark. Når det er forbudt, må et ark inneholde enten bare foliepregede deler eller bare deler uten folie.",
+    "rule.foil_material_mix": "Foliematerialet leses fra Foliefarge og normaliseres med foliematerialordlisten; for eksempel gjenkjennes «Sølv» og «sølvfolie» som sølv. En verdi gjenkjennes bare når hele cellen angir ett enkelt materiale i ordlisten; ekstra ord gir et separat, ikke-gjenkjent materiale og en advarsel. Eldre Foil-verdier normaliseres etter fargenavn, mens ukjente navn forblir adskilte. Posisjonsord påvirker ikke materialets identitet. Ett foliemateriale er tillatt innenfor én enkelt bane. Ulike baner kan bare bruke ulike materialer når denne bryteren er slått på; ellers er hele arket begrenset til ett materiale. Delvis tomme foliebaner støttes bare av de aktuelle modusene for folieelementer.",
+    "rule.foil_cliche_mix": "En bane er en kolonne som går langs arkets bredeste side. Et folieelement er det normaliserte materialet pluss verdien for Folieelementer; et tomt mønster betyr at elementet bare er materialet. I det eldre Foil-formatet kan ulike posisjonsbeskrivelser definere ulike elementer. En bane kan aldri blande foliematerialer. De fire modusene styrer om en bane kan inneholde ett eller flere folieelementer og om deler uten folie kan dele den. I modusene som krever en full foliebane, innebærer for få klisjeer at flere klisjeer må kjøpes eller at et delvis restark må slås på; ellers kan ikke delen plasseres. Eldre bryterverdier tilordnes tilsvarende gjeldende moduser.",
+    "rule.emboss": "En utfylt Embossing-celle identifiserer en pregeklisjé. «Bare homogent ark» krever at alle delene på et ark har samme pregeelement, eller at ingen har det. «Ett element uten preging» tillater ett element sammen med upregede deler. «Vilkårlig blanding» tillater ulike elementer og upregede deler. Eldre EmbossNoneMix-innstillinger konverteres til tilsvarende gjeldende modus med en melding.",
+    "rule.deboss": "Kolonnen Debossing identifiserer prosessen for fordypet preging. I den homogene standardmodusen inneholder et ark enten én felles verdi for fordypet preging eller bare deler uten fordypet preging. Den blandede modusen tillater én verdi for fordypet preging sammen med deler uten den. Ulike verdier for fordypet preging kan aldri dele ark.",
+    "rule.foil_positions": "Klisjéposisjoner for folie er det største antallet posisjoner for denne delen på en arktype. Verdier som «10+10» legges sammen; brøker rundes ned. Tomt eller null etter avrunding betyr ubegrenset, med en melding for en positiv brøk som avrundes til null. Grensen ignoreres for deler uten folie.",
+    "rule.foil_die_purchase": "Når kjøp av ekstra folieklisjeer er slått av (standard), begrenser inndataene Klisjéposisjoner for folie hvor mange posisjoner av en del som kan forekomme på en arktype. Når det er slått på, oppheves grensen; oversikten over deler rapporterer det største antallet posisjoner og ekstra klisjeer som skal kjøpes. Inndatagrensen gjelder bare deler med en verdi for Foliefarge (eller eldre Foil).",
+    "rule.partial_sheet": "Som standard må hver arkposisjon inneholde en del. Hvis en grense for folieklisjeer lar posisjoner stå ufylt, kan kompatible deler fylle dem etter reglene for toleranse og lager. Når delvise restark er tillatt, kan den eksakte CP-SAT-modellen la posisjoner stå tomme på høyst én arktype per kompatibilitetsgruppe, og bare når det er nødvendig for å redusere antall typer eller unngå toleransebrudd; tomme posisjoner minimeres. Heuristikken bruker delvise ark bare når en del ellers ikke kan plasseres. Tomme posisjoner markeres i skjemaer og telles i rapporten om arktyper. Reserveløserne PuLP/HiGHS/CBC bygger ikke delvise ark.",
+    "rule.stock": "Når lagermodus er slått på, kan valgte deler trykkes over det bestilte opplaget uten øvre toleransegrense; overskuddet er lager og bruker ikke den felles kvoten for deler som trykkes innenfor toleransen. Underproduksjon teller fortsatt mot kvoten. Lagerdeler kan hjelpe til med å fylle et ark når en annen del ikke kan fylle det alene. Valgte navn som mangler i inndataene, ignoreres med en melding.",
+    "rule.foil_flows": "Antall foliebaner kan ikke overstige oppsettets {L} baner eller maskinens grense på {MF} foliestasjoner. Den gjeldende grensen for denne kjøringen er {FF}. Brukere kan ikke endre denne maskinkonstanten. Skjemaer, forklaringer og PDF-filer støtter ethvert innstilt antall baner.",
+    "rule.tolerance": "Overskudds- og underskuddstoleranser er alltid prosent. En del kan bare ligge utenfor toleransen når den er en av de høyst N delene som får bruke toleranse; alle andre deler må samsvare nøyaktig med det bestilte opplaget. Løseren velger hvilke deler som bruker kvoten. Toleransen kontrolleres på nettoark, ingen del kan ha null i produksjon, og brudd rapporteres med årsak. Oversikten over deler markerer nøyaktige opplag som OK og deler som bruker toleranse, separat.",
+    "rule.sheet_quantity": "Programmet velger trykkopplaget for hver arktype automatisk. En typens opplag kan ikke være lavere enn det innstilte minste antallet nettoark.",
+    "rule.max_sheet_types_per_part": "En del kan inngå i høyst N ulike arktyper. N = 1 holder hele opplaget på ett oppsett; N = 0 betyr ubegrenset, og standardverdien er 2. Denne grensen gjelder under hele planleggingen, den eksakte løsningen, kostnadsanalysen, rådene og beregningsvariantene. Oversikten over deler viser det faktiske antallet og navnene på typene; den uavhengige selvkontrollen verifiserer grensen. En lavere grense kan øke antall typer, overskuddet eller toleransebruddene.",
+    "rule.makeready": "Maskinoppsettet beregnes som en prosentandel av en arktypes nettoark ved hjelp av templates/makeready_norms.xlsx. Det aktuelle intervallet velges etter arkantallet; maskingruppen er det minste støttede fargeantallet som er minst like stort som arkets fargeantall, og den høyeste aktive normen i den gruppen brukes. Manglende maskinnormer gir en advarsel. Den eksakte CP-SAT-modellen minimerer nettoark sammen med maskinoppsettet, men den leverte Excel-filen, skjemaene og PDF-filen rapporterer bare nettoark.",
+    "rule.optimization_order": "Den samme prioriteringsrekkefølgen brukes av den eksakte modellen, oppsettspuljen, finjusteringen og den endelige planen: bryt aldri harde kompatibilitets- eller maskinregler; minimer først deler utenfor toleransen og størrelsen på hvert avvik; minimer deretter deler som overskrider den felles kvoten N; minimer deretter arktyper; med delvise ark slått på minimeres tomme posisjoner; minimer deretter antall deler som bruker toleranse, totalt antall nettoark pluss maskinoppsett og til slutt spredningen i trykkopplagene. N deles på tvers av hele ordren, så løseren vurderer kombinasjoner på tvers av kompatibilitetsgrupper i stedet for å bruke opp kvoten i behandlingsrekkefølge. Heuristikken kjører først, deretter løses kompatible deler gruppe for gruppe. Løserne prøves i rekkefølgen: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, deretter heuristikken. CP-SAT støtter vilkårlige arkantall og kan bevise et globalt minimum; reserveløserne bruker kandidatantall. Hvis en tidsgrense hindrer at minimum bevises, tester den eksakte løseren også om én type færre er mulig. Resultatet godtas bare når det forbedrer heuristikken; deretter finjusteres dupliserte oppsett og opplag, og utdataene kontrolleres uavhengig.",
+    "rule.solver_time_limits": "Løsernes tidsgrenser angis i appen eller i settings.json. Separate grenser gjelder for hovedløsningen per kompatibilitetsgruppe, rådgiveren per forslag, beregningsvarianter per gruppe, finjustering av arkantall og analyse av typekostnad per kandidatantall typer. Høyere grenser kan forbedre resultatet, men tar lengre tid; et tidsbegrenset søk etter arkantall kan bruke hele kvoten. Ugyldige verdier eller verdier utenfor området stopper behandlingen med en forklarende feil.",
+    "rule.type_reserve_advisor": "Rapporten Typereserve viser for hver kompatibilitetsgruppe deler, opplag, antall typer etter heuristikken og endelig antall, garantert nedre grense, bevist minimum, reserve og rådgiverens forslag. Forslagene tester de minste individuelle toleranseettergivelsene eller bryterendringene som kan fjerne en type, og kontrolleres deretter i Beregningsvarianter. CP-SAT bruker en deterministisk tidsgrense når den er tilgjengelig; resultatene skiller mellom funnet, bevist umulig og ikke fastslått innenfor grensen. Mål, nedre grense og gap for fase B rapporteres når de er tilgjengelige.",
+    "rule.group_blocking": "Rapporten Gruppeblokkering forklarer hvilken regel som hindrer hvert par av kompatibilitetsgrupper i å dele ark — for eksempel fargegrenser, CMYK/Pantone, lakk, folie eller preging — og om en bryter kan fjerne konflikten.",
+    "rule.type_cost": "Typekostnadsanalysen tester samlede typeantall fra den garanterte nedre grensen opp til to over resultatet. For hver kandidat rapporterer den nettoark for den beste planen, med maskinoppsett inkludert i målfunksjonen, og overskudd. Pareto-flagget identifiserer rader som ikke er dominert samtidig med hensyn til antall typer, ark og overskudd. Statusen skiller et bevist minimum fra det beste resultatet funnet innenfor tidsgrensen.",
+    "rule.layout_pool": "Gjennomførbare oppsett funnet av heuristikken, den eksakte løseren, hurtigbufferen eller genereringen samles i en pulje. En egen CP-SAT-modell velger en kombinasjon av oppsett i puljen og trykkopplag med de samme reglene for toleranse, felles N, typer per del og maskinoppsett. Puljeresultatet godtas bare hvis det forbedrer gjeldende plan; størrelsen vises i rapporten Typereserve.",
+    "rule.lower_bound_sheet_types": "Den garanterte nedre grensen for en kompatibilitetsgruppe er det største av dens største delmengde av parvis uforenlige deler, det minste antallet typer som trengs for å romme alle delene, og det minste antallet typer som grensene for foliebaner krever. Rapporten Typereserve forklarer hvilken begrensning som bestemmer grensen. Den eksakte modellen prøver deretter å bevise at færre typer er umulig.",
+    "rule.reproducibility_cache": "Med reproduserbar modus slått på gir samme inndata, innstillinger og løserversjoner samme resultat på ulike datamaskiner; en tregere datamaskin kan bruke lengre tid. En valgfri sikkerhetsgrense i reell tid kan stoppe en kjøring og registreres i Tid per trinn. Løsningsbufferen kan gjenbruke gyldige oppsett fra tidligere kjøringer, så slå den av på begge datamaskinene når du sammenligner resultater. Utdatafiler publiseres først etter selvkontrollen; avbrytes en kjøring, fjernes bare filene fra den kjøringen.",
+    "rule.layout_refinement": "Etter den eksakte løsningen og utvelgelsen fra puljen fester den lokale finjusteringen de fleste oppsettene og løser delene på nytt for utvalgte grupper på to eller tre oppsett. Den godtar en endring bare når hele målfunksjonen forbedres, og gjentas til finjusteringsgrensen er nådd. Finjustering kan forbedre en plan, men beviser ikke det minste antallet typer. Framgang og gevinster vises i rapporten Typereserve.",
+    "rule.calculation_modes": "Modusene Lett, Middels og Tung angir løsernes tidsgrenser, CP-SAT-arbeidere, finjusteringsinnsats, alternativer og tester av bryterpar; modusen Manuell overlater disse innstillingene til brukeren. Den valgte modusen er uavhengig av datamaskinens kjerneantall. I reproduserbar modus gir samme modus samme resultat, selv om en tregere datamaskin kan bruke lengre tid. En modusanbefaling finnes i innstillingene Løser og tid.",
+    "rule.conflicting_switches": "Appen deaktiverer eller advarer om innstillinger som er i konflikt med andre valg. Hvis du for eksempel forbyr blanding av folie og vanlige deler, blir moduser som krever vanlige deler i en foliebane, utilgjengelige. En grense på null for deler med toleranse deaktiverer toleransefeltene; null overskudds- og underskuddstoleranse deaktiverer N-grensen; hvis det ikke bes om noen alternativer, deaktiveres arkkvoten for dem. Eldre innstillinger i konflikt rettes med en melding.",
+    "rule.alternative_layouts": "For de største kvalifiserte gruppene kan løseren finne flere planer med samme antall typer, uten brudd og med totalt antall ark (inkludert maskinoppsett) innenfor den innstilte prosentandelen av hovedplanen. Hvert alternativ skiller seg i minst ett par deler som deler ark. Alternativene gjennomgår de samme uavhengige gjennomførbarhetskontrollene som hovedplanen.",
+    "rule.blockers": "For grupper over sin nedre grense tester rådgiveren hver del ved å fjerne dens øvre toleransegrense og ved å fjerne delen, med korte eksakte løsninger. Den rapporterer om dette beviser at en reduksjon med én type er mulig, beviser at den er umulig, eller ikke kan avgjøre noen av delene innenfor tidsgrensen. CP-SAT kan identifisere en kjerne av deler som er ansvarlige for at noe er umulig, og unngå overflødige kontroller. En egen rapport viser regelendringer som kan fjerne en type; ubeviste resultater presenteres aldri som umulige.",
+    "rule.part_tolerance": "De valgfrie kolonnene PartTolPlusPct og PartTolMinusPct angir en enkelt dels overskudds- og underskuddstoleranser i prosent (for eksempel betyr 15 15 %). Tomme celler bruker den globale toleransen. Den felles grensen for antall deler som bruker toleranse, gjelder også for disse delene.",
+    "rule.stage_timing": "Hver kjøring registrerer medgått tid og CPU-tid for innlesing av inndata, heuristikk, eksakt løsning, rådgiver, typekostnadsanalyse, alternativer, hindringsanalyse, varianter, Excel, PDF og selvkontroll. Rapporten inneholder løserkall, nådde tidsgrenser, beviste optima, deterministisk tid og dens omtrentlige maskinspesifikke kostnad. Tidene påvirker ikke planleggingen. Tilsvarende reproduserbare scenarier beregnes én gang og gjenbrukes.",
+    "rule.selfcheck": "Etter planleggingen validerer appen arbeidsboken, skjemaene og PDF-filen uavhengig. Kontrollene omfatter toleranser og felles N, opplag og maskinoppsett, farger og lakker per side, folie og preging, arkkapasiteter, grupper, reserver, dupliserte oppsett, inndatafilens integritet, varianter og rådgiverens resultater, grenser for typer per del og rapportenes konsistens. Resultatene vises i arket Selvkontroll; enhver mislykket kontroll markerer den samlede statusen som feil.",
+    "rule.variants": "Beregningsvarianter sammenligner hovedplanen med standardinnstillinger, en plan med bare heuristikk, enkeltstående parameterendringer, bryterkombinasjoner, toleranseinnstillinger, minste arkantall og utvalgte kombinasjoner. Innstillinger som ikke kan påvirke ordren, rapporteres uten ny beregning. Binære søk kan finne det minste N eller den minste toleransen som fjerner brudd eller én type. Rapporten viser endringer, forskjeller i nettoark, om minimum er bevist, anbefalinger og Pareto-kvalitet; diagrammet setter typer opp mot nettoark. Scenarier kan kjøres parallelt, og en valgt variant kan brukes i appen.",
+    "rule.input_values": "Delenavn må være unike; dupliserte navn er en inndatafeil og bør slås sammen. Opplag må være heltall som er større enn eller lik null; rader med opplag null hoppes over. Tomme celler og en bindestrek betyr ingen verdi. Negative opplag, toleranser og minste arkantall er ikke tillatt. Mellomrom i tall som «10 000» ignoreres. Formler beregnes ikke på nytt, koder beholder innledende nuller, og inndataarbeidsboken endres aldri; resultatene skrives til en ny fil.",
+    "rule.app_settings_only": "Alle planleggingsinnstillinger konfigureres i appen og lagres i settings.json. Et ark Parametere i inndataarbeidsboken er unødvendig og ignoreres med en melding. Navnet på inndataarket, overskriftsraden og kolonnenavnene konfigureres i settings.json. Hvis arbeidsboken ikke har et ark Deler og bare inneholder ett ark, brukes det arket. Bruk kommandoen for inndatamalen for å få en arbeidsbok med støttede verdier og forklaringer.",
+    "rule.emboss_positions": "Klisjéposisjoner for preging er høyeste antall posisjoner for delen på én arktype (så mange pregeklisjeer finnes). Samme format som for folieklisjeer: «10+10» = 20; desimaler rundes ned; tomt eller null betyr ubegrenset. Gjelder bare deler med en Embossing-verdi. For en del med folie og preging gjelder den minste av de to grensene.",
+    "rule.emboss_die_purchase": "Når kjøp av ekstra pregeklisjeer er slått av (standard), begrenser inndata Klisjéposisjoner for preging hvor mange posisjoner en del kan ha på én arktype. Når det er slått på, oppheves grensen; oversikten over deler viser innlagte pregeklisjeer og pregeklisjeer som skal kjøpes (= maks. posisjoner på ett oppsett − innlagte pregeklisjeer). Kjøp av pregeklisjeer opphever ikke grensen for folieklisjeer, og omvendt."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "ja",
+      "Tekst (numeriske celler leses også som tekst). Må være unik; det skilles mellom store og små bokstaver, og ekstra mellomrom slås sammen.",
+      "Et tomt navn i en ikke-tom rad eller et duplisert navn er en FEIL; slå sammen radene for den samme delen."
+    ],
+    "RequiredQty": [
+      "ja",
+      "Heltall >= 0: en numerisk celle, tekst som «10 000» eller «5000,0» med null som desimaldel. Null hopper over raden.",
+      "Tomt, ikke-numerisk tekst, et brøkopplag, en negativ verdi eller en formel uten bufret verdi er en FEIL."
+    ],
+    "Colors": [
+      "ja (kan være tomt)",
+      "Skill farger med semikolon; komma godtas med en advarsel. CMYK betyr Cyan, Magenta, Yellow og Black. Bruk «+» for å skille forside og bakside. Hver side er begrenset til det innstilte maksimum (aldri over 7).",
+      "Å overskride fargegrensen er en FEIL. Komma i stedet for semikolon og ekstra plusstegn godtas med en advarsel."
+    ],
+    "Lacquer_VD": [
+      "ja (kan være tomt)",
+      "Vannbasert lakk i første omgang. Bruk «+» for å skille forside og bakside.",
+      "En verdi uten lakknøkkelord ({keywords}) gir en advarsel fordi den kan være et notat."
+    ],
+    "Lacquer_VD2": [
+      "ja (kan være tomt)",
+      "Vannbasert lakk i andre omgang. Bruk «+» for å skille forside og bakside. De to omgangene er uavhengige.",
+      "En verdi uten lakknøkkelord ({keywords}) gir en advarsel fordi den kan være et notat."
+    ],
+    "Lacquer_UF": [
+      "ja (kan være tomt)",
+      "Navn på UV-lakken; bruk «+» for å skille forside og bakside.",
+      "Samme kontroll av lakknøkkelord som for vannbasert lakk; godtatte nøkkelord omfatter blant annet {keywords}."
+    ],
+    "Embossing": [
+      "ja (kan være tomt)",
+      "Navn på pregeklisjeen. Tomt betyr ingen preging.",
+      "—"
+    ],
+    "FoilColor": [
+      "nei (tomt betyr ingen folie)",
+      "Skriv bare inn foliematerialet, for eksempel Sølv eller Gull. Materialet normaliseres med ordlisten i avsnitt 5.",
+      "Ukjente farger eller ekstra ord godtas som et separat materiale med en advarsel."
+    ],
+    "FoilElement": [
+      "nei",
+      "Folieklisjé-mønster eller -element, for eksempel «__/__» eller «Blad». Klisjeen er materialet pluss mønsteret; et tomt mønster betyr bare materialet.",
+      "Et element uten foliefarge er en FEIL. Notater eller datoer i elementet gir en advarsel."
+    ],
+    "FoilLegacy": [
+      "nei",
+      "Eldre format brukt før versjon 3.7.0, med materiale og element i én verdi (for eksempel «Sølv __/__»). Godtas fortsatt, men brukes ikke i denne malen.",
+      "Å fylle ut dette sammen med de nye kolonnene for foliefarge eller folieelement på samme rad er en FEIL."
+    ],
+    "Debossing": [
+      "nei",
+      "Prosess eller klisjénavn for fordypet preging. Tomt betyr ingen.",
+      "—"
+    ],
+    "FoilMax": [
+      "nei",
+      "Maksimalt antall posisjoner for denne delen på ett ark. Heltall, desimaltall avrundet ned eller en sum som «10+10». Tomt eller null betyr ubegrenset; gjelder bare deler med folie.",
+      "Ugyldig tekst eller en negativ verdi er en FEIL. En verdi for en del uten folie ignoreres med en informasjonsmelding."
+    ],
+    "Code": [
+      "nei",
+      "Tekst; innledende nuller beholdes (for eksempel «00123456»). En numerisk celle leses som sifrene sine; se avsnitt 8 for forbehold om tallformater.",
+      "—"
+    ],
+    "NewItem": [
+      "nei",
+      "Tekst eller tall. Vises ved siden av delen i resultatet.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "nei",
+      "Delspesifikk overskuddstoleranse, i prosent. Tomt bruker programmets globale toleranse.",
+      "Negative verdier, ikke-numerisk tekst eller verdier over 999 999 999 er en FEIL."
+    ],
+    "PartTolMinusPct": [
+      "nei",
+      "Delspesifikk underskuddstoleranse, i prosent. Tomt bruker programmets globale toleranse.",
+      "Samme som overskuddstoleransen."
+    ],
+    "EmbossMax": [
+      "nei",
+      "Høyeste antall posisjoner for delen på ett ark (så mange pregeklisjeer finnes). Heltall, desimal rundet ned eller en sum som \"10+10\". Tomt eller null betyr ubegrenset; gjelder bare deler med preging.",
+      "Ugyldig tekst eller en negativ verdi er en FEIL. En verdi for en del uten preging ignoreres med en informasjonsmelding."
+    ]
+  },
+  "template_values": {
+    "так": "ja",
+    "ні": "nei",
+    "Рекомендовано": "Anbefalt",
+    "Приймається, інформаційне повідомлення": "Godtatt; informasjonsmelding",
+    "Приймається з попередженням": "Godtatt med advarsel",
+    "Рядок пропускається": "Raden ble hoppet over",
+    "Конгрев CCR": "Preging CCR",
+    "Конгрев A": "Preging A",
+    "Конгрев B signature": "Preging B-signatur",
+    "Конгрев": "Preging",
+    "Лак матовий": "Matt lakk",
+    "ВД лак матовий": "Vannbasert matt",
+    "ВД лак глянцевий": "Vannbasert blank",
+    "УФ лак глянцевий": "UV blank",
+    "Листок": "Blad",
+    "Квітка": "Blomst",
+    "Логотип": "Logo",
+    "Низ Листок": "Nederste blad",
+    "Листок верх": "Øverste blad"
+  },
+  "variant_text": {
+    "без порушень": "uten brudd",
+    "гірше за всіма показниками": "dårligere på alle punkter",
+    "краще за всіма показниками": "bedre på alle punkter",
+    "найкращий (Парето)": "best (Pareto)",
+    "розкладка та сама": "samme oppsett",
+    "є порушення допуску — без поступок не застосовувати": "toleransebrudd — ikke bruk uten ettergivelser",
+    "не є параметром програми": "ikke en programparameter",
+    "немає значень для застосування": "ingen verdier å bruke",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "delspesifikk toleranse angis i inndatakolonnene PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "hovedplan",
+    "без змін": "ingen endringer",
+    "допуск: ": "toleranse: ",
+    "точно в кількість: ": "nøyaktig opplag: ",
+    "нові пари на аркуші: ": "nye par på arket: ",
+    "розділено пар: ": "delte par: ",
+    "гірший за №": "dårligere enn nr.",
+    "тип. за +": "oppsett for +",
+    " чистих аркушів (": " nettoark (",
+    " аркушів на тип)": " ark per oppsett)",
+    "та сама кількість типів, −": "samme antall oppsett, −",
+    "та сама кількість типів, +": "samme antall oppsett, +",
+    " чистих аркушів — гірше": " nettoark — dårligere",
+    "тип. за −": "oppsett for −",
+    "−1 типу": "ett oppsett færre",
+    "мінімальне N деталей з допуском без порушень": "minste N deler med tillatt toleranse uten brudd",
+    "найменше достатнє N деталей з допуском": "minste tilstrekkelige N deler med tillatt toleranse",
+    "мінімальний допуск угору": "minste overskuddstoleranse",
+    "мінімальний допуск униз": "minste underskuddstoleranse",
+    "Пошук:": "Søk:",
+    "Закуповувати додаткові кліше конгреву": "Tillat kjøp av ekstra pregeklisjeer"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} posisjon",
+      "other": "{count} posisjoner"
+    },
+    "column": {
+      "one": "{count} kolonne",
+      "other": "{count} kolonner"
+    },
+    "row": {
+      "one": "{count} rad",
+      "other": "{count} rader"
+    },
+    "flow": {
+      "one": "{count} foliebane",
+      "other": "{count} foliebaner"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nArk: {sheet}\nInndatakolonner: {columns}\n{description}",
+    "active_settings": "\nAktive innstillinger: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Heuristisk søk: variant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Eksakt modell: gruppe {0}/{1} ({2} deler)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Ferdig: {0} oppsett, {1} nettoark, status: {2}, selvkontroll: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "fyll: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — motsatt"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= standard)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Ja"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Nei"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "FEIL: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "FEIL {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Felles N: gruppe {0} — varianten «nøyaktig opplag»"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternative oppsett: gruppe {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Hva som hindrer forbedring: gruppe {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Kostnad for oppsett: gruppe {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} oppsett"
+    ],
+    [
+      "{0} типи",
+      "{0} oppsett"
+    ],
+    [
+      "{0} типів",
+      "{0} oppsett"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Finjustering: trinn {0} (oppsett {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Varianter: {0}/{1} (prosesser: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Varianter: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Par og søk: {0}/{1} (prosesser: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Par og søk: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Resultat: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Metode: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Sammenligning: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Feil: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Rapport: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Avbrutt av brukeren. Ufullstendige filer fjernet: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Status: {0} · selvkontroll OK ({1}/{2}) · oppsett: {3} (nedre grense {4}) · nettoark: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Selvkontroll: FEIL ({0}) — se arket «Selvkontroll»"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Resultatet besto ikke selvkontrollen: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Oppsett: {0} (nedre grense {1}; minimum bevist: {2}) · nettoark: {3} · brudd: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. nr. {1} {2} — {3} oppsett, {4} nettoark"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Tid: {0} · CP-SAT-kall: {1}, tidsgrensen ble nådd: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Advarsel: {0} løserkall ble stoppet av reell tid og ikke av den deterministiske grensen — denne delen av resultatet kan avvike på en annen datamaskin (arket «Tid per trinn»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; reserve PuLP/HiGHS/CBC (bare uten CP-SAT): øk rådgiverens tidsgrense."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Kontroll av inndataarbeidsboken: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Variant nr. {0} «{1}» brukt: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Fil: {0}. Velg en rad og klikk på «Bruk valgt»."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Kalkulator for oppsett • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Løserens hurtigbuffer er tømt (filer: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "valgt: {0} (inaktiv: «Lagerdeler» = Nei)"
+    ],
+    [
+      "вибрано: {0}",
+      "valgt: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Inndatamal: feil — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parameterne inneholder en feil: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Filen ble ikke funnet: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Innstillingsfil: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json er skadet ({0}) — standardinnstillinger ble brukt. Filen ble ikke endret."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json er skadet ({0}) — standardinnstillinger ble brukt."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Innstillingene mine (user_settings.json) inneholder en feil: {0} — standardverdier ble brukt."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, standard {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Fra {0} til {1} sekunder. Standard {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Angitt av modusen «{0}» ({1}). Velg modusen «Manuell» for å endre det."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "CPU-kjerner: {0} — anbefalt: «{1}». {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "opptil ~{0} {1} per delgruppe + finjustering {2}; varianter — opptil ~{3} per gruppe i hvert scenario"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Maskinkonstant (bare settings.json → machine): maksimalt antall foliebaner (innsatser) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "«{0}»: «{1}» er ikke mulig med de gjeldende innstillingene — «{2}» ble valgt."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Nedtonet «{0}»: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Inaktiv «{0}»: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Den fullstendige endringsloggen finnes i CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "versjon {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Inndatamal: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Betingelsesveiledning: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Eksempelrader: {0}; kalkulatorens meldinger for malen: feil {1}, advarsler {2} (tilsiktet — se arket «Radveiledning»)."
+    ],
+    [
+      "Папка: {0}",
+      "Mappe: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (ikke i inndataarbeidsboken)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Ikke utfylt: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Eksakt modell (OR-Tools CP-SAT) per gruppe (heuristikk: {0} → {1} oppsett)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Eksakt modell ({0}) per gruppe (heuristikk: {1} → {2} oppsett)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heuristikk (bare reserve)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: highspy kunne ikke lastes: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Oppsett før/etter: {0} → {1}; utenfor toleranse: {2}; over N med toleranse: {3}; nettoark: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "VL omgang 1: {0}; VL omgang 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "forside — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "bakside — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: {0} flere deler med toleranse enn tillatt — øk «{1}», eller tillat blandinger"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "felles N fordelt mellom gruppene (rekker ikke til alle): gruppe — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "nedre grense nådd ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "For å få {0} i stedet for {1}: alternativ A — bare overskudd: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Alternativ B — bare underskudd: {0}. Delspesifikk toleranse — kolonnene PartTolPlusPct / PartTolMinusPct, eller modusen «minste antall oppsett»."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Alternativ B — bare underskudd: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "umulig selv med ettergivelser opptil {0} % av opplaget (bevist)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "umulig selv med ettergivelser opptil {0} % av opplaget (ikke fastslått innenfor tidsgrensen)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "«{0}» = Tillatt: +{1} par i gruppen, +{2} par med andre grupper (se «Beregningsvarianter» og «Gruppeblokkering»)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Færre enn {0} er umulig: så mange deler i gruppen er parvis uforenlige (farger, lakker, folie, preging)."
+    ],
+    [
+      "зворот: {0}",
+      "bakside: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "{0} farger sammen > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Fjernet av bryteren: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr. {0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "med samme antall oppsett, uten brudd og med høyst +{0} % ark — ble ikke funnet innenfor rådgiverens tidsgrense; grupper med toleransebrudd eller et delvis ark tas ikke i betraktning"
+    ],
+    [
+      "так: −{0} тип",
+      "ja: −{0} oppsett"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} oppsett, nettoark {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "Innenfor toleranse, men over {0} deler: trykt {1}, tillatt {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "Innenfor toleranse, men over {0} deler"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Opplaget er innenfor toleransen, men flere deler enn tillatt avviker fra det bestilte opplaget ({0}) — øk N, eller tillat blandinger"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Folie er angitt i det eldre formatet «Foil» (farge og element i ett navn; rader: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Ingen normer for maskinoppsett for {0} farger — gruppen med {1} farger ble brukt"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: trykt {1}, tillatt {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Deler: {0}, opplag: {1} stk., kompatible grupper: {2}, oppsett minst: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Feil: {0}, advarsler: {1}. Arbeidsboken kan beregnes."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Feil: {0}, advarsler: {1}. Rett feilene i inndataarbeidsboken før du beregner."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "«Elementer for varmfolieprint» = «{0}»: inneholder et notat / en dato «{1}»"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "«Klisjéposisjoner for folie» = {0} → 0 etter avrunding ned — ingen grense"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "«Klisjéposisjoner for folie» = {0}, men det er ikke angitt folie — tallet ignoreres og begrenser ikke plasseringen"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "«Foliefarge» = «{0}»: fargen ble ikke gjenkjent"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "«Foliefarge» = «{0}»: ligner «{1}», men har ekstra ord «{2}» — godtatt som et separat materiale (folierull) «{3}»"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "«Foliefarge» = «{0}»: ligner «{1}», men har ekstra ord «{2}»"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Mer enn ett «+» i farger / lakker (rader: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Elementer for varmfolieprint: identiske navn med ulik skrivemåte er slått sammen: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Foliefarge (som i filen): identiske navn med ulik skrivemåte er slått sammen: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Preging: identiske navn med ulik skrivemåte er slått sammen: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Identiske farger med ulik skrivemåte er slått sammen: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: identiske navn med ulik skrivemåte er slått sammen: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Behold bare fargen i kolonnen; mønsteret / klisjeen hører hjemme i «Elementer for varmfolieprint». Ellers er det et separat materiale «{0}»"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: «{1}» ser ikke ut som et lakknavn"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Farger atskilt med komma — lest som separate farger (rader: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Folie «{0}»: materialet ble ikke gjenkjent — godtatt som et separat materiale «{1}»"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Folie «{0}»: navnet inneholder et notat / en dato «{1}»"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Inndataarbeidsboken ble ikke funnet: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "oppsett {0}, nettoark {1}, overskudd {2} stk."
+    ],
+    [
+      "гірший за №{0}",
+      "dårligere enn nr. {0}"
+    ],
+    [
+      "допуск: {0}",
+      "toleranse: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "nøyaktig opplag: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "nye par på et ark: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "delte par: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} oppsett for +{1} nettoark ({2} ark per oppsett)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} oppsett for −{1} nettoark"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "samme antall oppsett, −{0} nettoark"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "samme antall oppsett, +{0} nettoark — dårligere"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ mest lønnsomme reduksjon av antall oppsett: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Preging på arket: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Folieelementer i én bane: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Fordypet preging på arket: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Overskuddstoleranse {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Underskuddstoleranse {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minste antall ark per oppsett {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Toleranse for {0} deler"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "En del på høyst {0} oppsett"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Blanding av CMYK og Pantone tillatt + overskuddstoleranse {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Blanding av CMYK og Pantone tillatt + toleranse for {0} deler"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Par: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Søk: minste overskuddstoleranse {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Søk: minste underskuddstoleranse {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (for øyeblikket {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "kontrollerte verdier: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "status: ikke fastslått — ikke funnet innenfor {0} i den korte tidsgrensen"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Råd for gruppe {0}, alternativ {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "nr. {0} over {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "nr. {0} under {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "Ikke programinnstillinger: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "delvis: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "inndata {0}, oversikt {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Hver del innenfor toleranse (+{0} % / −{1} %, delspesifikke toleranser)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Hver del innenfor toleranse (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Farger på hver side ≤ {0} og «Antall farger» = den største siden"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Skjema: ett foliemateriale per bane{0}; grense for foliebaner"
+    ],
+    [
+      "статус {0}",
+      "status {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "grupper {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplikater"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Deler med opplag ≠ bestilt ≤ N ({0}); «Innenfor toleranse» i «Oversikt over deler» = uavhengig telling"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "med toleranse: {0}, tillatt: {1}, «Innenfor toleranse»: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "sider {0}, oppsett {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "kontrollerte råd: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "rutenett {0} kol., forklaring fra {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "«Regler»: arkgeometri = kjøringsparametere ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Hver del på høyst «Maksimalt antall oppsett per del» ({0}) oppsett; kolonnene i «Oversikt over deler» = uavhengig telling"
+    ],
+    [
+      "найбільше: {0}",
+      "maksimum: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "korte elementer: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Gruppe {0} ({1} deler)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Gruppe {0} ({1} deler) — «nøyaktig opplag» (felles N)"
+    ],
+    [
+      "типів: {0}",
+      "oppsett: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "godtatte trinn: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "gruppe {0}: kjerne av umulighet, beregninger {1}, i kjernen {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "gruppe {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "prosesser: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "scenarier beregnet på nytt: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "identiske etter parametere (resultatet hentet fra det første): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "total tid for arbeidsprosesser {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "«Klisjéposisjoner for preging» = {0} → 0 etter nedrunding — ingen grense"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "«Klisjéposisjoner for preging» = {0}, men ingen preging er oppgitt — tallet ignoreres og begrenser ikke plasseringen"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Ingen handling nødvendig; hvis delen har preging, fyll ut «{0}»"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "«Tillat kjøp av ekstra pregeklisjeer» = {0}: grensen «Klisjéposisjoner for preging» gjelder ikke"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Delen kan oppta høyst {0} posisjoner på arket («Klisjéposisjoner for preging»), og det finnes ingen kompatible deler for de resterende {1} posisjonene: slå på «Tillat kjøp av ekstra pregeklisjeer», endre «Preging på ett ark» eller øk verdien i kolonnen"
+    ]
+  ]
+}

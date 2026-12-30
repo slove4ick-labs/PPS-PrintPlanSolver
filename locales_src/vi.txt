@@ -1,0 +1,267 @@
+!name=Tiếng Việt
+!fallback=en
+!lacquer_keywords=dầu bóng,bóng,mờ,gốc nước,uv,ngọc trai,kim tuyến,nhám,ánh kim,lớp lót
+001 Loại tờ in
+002 Sơ đồ
+003 Ma trận phân bổ
+004 Tóm tắt chi tiết
+005 Kiểm tra
+006 Tự kiểm tra
+007 Phương án tính toán
+008 Vấn đề
+009 Chi tiết
+010 Quy tắc
+011 Dự phòng loại
+012 Chặn nhóm
+013 Chi phí loại
+014 Cách sắp xếp thay thế
+015 Trở ngại
+016 Thời gian các bước
+017 Biểu đồ phương án
+018 Chi tiết
+019 Số lượng yêu cầu
+020 Màu mặt trước
+021 Dầu bóng gốc nước, lượt 1
+022 Dầu bóng gốc nước, lượt 2
+023 Dầu bóng UV mặt trước
+024 Ép kim
+025 Dập nổi
+026 Dập chìm
+027 Vị trí khuôn ép kim
+028 Mã
+029 Mã hàng mới
+030 Màu kim loại ép
+031 Phần tử ép kim
+032 Dung sai dư của chi tiết, %
+033 Dung sai thiếu của chi tiết, %
+034 STT
+035 Đặt hàng, cái
+036 Đã in, cái
+037 Trạng thái
+038 Chi tiết trên tờ (STT tên:vị trí)
+039 Tờ in thực
+040 Có
+041 Không
+042 Cho phép
+043 Cấm
+044 Chỉ tờ đồng nhất
+045 Một phần tử, không dập nổi
+046 Trộn tùy ý
+047 Kết hợp với chi tiết không dập chìm
+048 Chỉ một phần tử trên mỗi dải
+049 Một phần tử và chi tiết không ép kim
+050 Các phần tử ép kim khác nhau, không có chi tiết thường
+051 Các phần tử ép kim khác nhau và chi tiết thường
+052 Nhẹ
+053 Trung bình
+054 Nặng
+055 Thủ công
+056 Dữ liệu đầu vào và định mức
+057 Heuristic
+058 Mô hình chính xác theo nhóm
+059 Cố vấn giảm số loại
+060 Chi phí loại sắp xếp
+061 Kết quả Excel
+062 Sơ đồ PDF
+063 ÉK:
+064 DN:
+065 DC:
+066 DB1:
+067 DB2:
+068 UV:
+069 SAU:
+070 SAU DB1:
+071 SAU DB2:
+072 SAU UV:
+073 PMS:
+074 Hologram
+075 Vàng hồng
+076 Bạc
+077 Vàng
+078 Đồng đỏ
+079 Đồng thau
+080 Trắng
+081 Đen
+082 Đỏ rượu vang
+083 Đỏ
+084 Đỏ mâm xôi
+085 Hồng
+086 Cam
+087 Vàng chanh
+088 Hổ phách
+089 Xanh lá
+090 Xanh ngọc
+091 Xanh nhạt
+092 Xanh dương
+093 Tím
+094 Xám
+095 Nâu
+096 Be
+097 Ánh ngọc trai
+098 Trong suốt
+099 Màu không nhận dạng được
+100 Tờ in
+101 Loại tờ in
+102 Cách sắp xếp
+103 Vị trí
+104 Vật liệu ép kim
+105 Khuôn ép kim
+106 Dải ép kim
+107 Dầu bóng gốc nước
+108 Dầu bóng UV
+109 Mặt sau
+110 Chuẩn bị máy
+111 Chi tiết tồn kho
+112 Pantone
+113 Hình học tờ in
+114 Mặt trước và mặt sau
+115 Số lượng và tên màu
+116 Trộn CMYK và Pantone trên một tờ
+117 Dầu bóng UV trộn với chi tiết không UV
+118 Ép kim và chi tiết không ép kim trên một tờ
+119 Các vật liệu ép kim khác nhau trên một tờ
+120 Phần tử ép kim trong một dải
+121 Dập nổi trên tờ
+122 Dập chìm trên tờ
+123 Tờ dư một phần
+124 Dung sai số lượng in
+125 Định mức chuẩn bị máy
+126 Vị trí ép kim cho mỗi chi tiết trên một tờ
+127 Mua khuôn ép kim
+128 Dải ép kim (giới hạn của máy)
+129 Số lượng tờ (tự động)
+130 Số loại sắp xếp tối đa cho mỗi chi tiết
+131 Thứ tự tối ưu hóa và bộ giải
+132 Giới hạn thời gian của bộ giải
+133 Dự phòng loại và cố vấn
+134 Chi phí sắp xếp
+135 Kho các cách sắp xếp
+136 Cận dưới của số loại sắp xếp
+137 Khả năng tái lập và bộ nhớ đệm
+138 Tinh chỉnh hai hoặc ba cách sắp xếp
+139 Chế độ tính toán
+140 Công tắc xung đột
+141 Điều gì cản trở cải thiện
+142 Dung sai riêng của chi tiết
+143 Số lượng, dầu bóng và giá trị trống
+144 Tham số chỉ đặt trong ứng dụng
+145 Ngôn ngữ
+146 Giao diện
+147 Tỷ lệ giao diện
+148 Sơ đồ tờ in
+149 vị trí trống
+150 ÉK: ép kim nóng; DN: dập nổi; DC: dập chìm; DB1 / DB2: dầu bóng gốc nước theo lượt; UV: dầu bóng UV; SAU: mặt sau; PMS: màu Pantone. Các vị trí không đổi trong suốt quá trình in.
+151 màu không nhận dạng được
+152 không ép kim
+153 Sau
+154 Trước
+155 không mực
+156 cấp giấy theo cột ↓
+157 cấp giấy theo hàng →
+158 tờ in thực
+159 MỘT PHẦN
+160 vị trí trống
+161 mực
+162 Vị trí
+163 Ép kim (màu)
+164 Dập nổi / Dập chìm
+165 Dầu bóng gốc nước, lượt 1 (trước)
+166 Dầu bóng gốc nước, lượt 2 (trước)
+167 Dầu bóng UV (trước)
+168 CMYK
+169 Sau: mực; DB1; DB2; UV
+170 Tờ:
+171 Cột đầu vào:
+172 Cài đặt đang dùng:
+173 Kiểm tra cập nhật
+174 Hệ thống
+175 Tối
+176 Tính toán
+177 Tham số
+178 Có gì mới
+179 Công cụ tính kế hoạch in
+180 Phiên bản
+181 Sổ làm việc đầu vào
+182 Tệp định mức chuẩn bị máy
+183 Thư mục kết quả
+184 Duyệt
+185 Tạo kế hoạch in
+186 Hủy tính toán
+187 Đang dừng…
+188 Tóm tắt lần tính toán gần nhất
+189 Kiểm tra sổ làm việc đầu vào
+190 Áp dụng phương án thay thế…
+191 So sánh kết quả…
+192 Mẫu tệp đầu vào…
+193 Quy tắc xử lý
+194 Mở kết quả
+195 Mở PDF sơ đồ
+196 Mở thư mục kết quả
+197 Mở nhật ký
+198 Tệp cài đặt
+199 Nhật ký
+200 Mực và dầu bóng
+201 Ép kim và dập nổi
+202 Số lượng, dung sai, chuẩn bị máy
+203 Bộ giải và thời gian
+204 Chế độ tính toán
+205 Ước tính
+206 Hủy
+207 Ghi nhớ cài đặt của tôi
+208 Khôi phục cài đặt mặc định
+209 Xóa bộ nhớ đệm của bộ giải
+210 Đóng
+211 Áp dụng mục đã chọn
+212 Kịch bản
+213 Cách sắp xếp
+214 Vi phạm
+215 Điểm
+216 Mức
+217 Dòng
+218 Thông báo
+219 Hành động
+220 Số dải trên mỗi tờ (cạnh dài)
+221 Số chi tiết trên mỗi dải (cạnh ngắn)
+222 Số tờ in thực tối thiểu cho mỗi loại sắp xếp
+223 Trộn CMYK và Pantone trên một tờ
+224 Trộn chi tiết có và không có dầu bóng UV
+225 Dập chìm trên một tờ
+226 Dập nổi trên một tờ
+227 Dung sai dư, %
+228 Dung sai thiếu, %
+229 Áp dụng dung sai cho tối đa N chi tiết
+230 Dùng định mức chuẩn bị máy
+231 Cho phép mua thêm khuôn ép kim
+232 Tờ dư một phần (vị trí trống)
+233 Chi tiết tồn kho: không giới hạn dung sai dư
+234 Chi tiết tồn kho (danh sách)
+235 Bộ nhớ đệm của bộ giải
+236 Có thể trộn với chi tiết không dập chìm
+237 Một phần tử ép kim trên mỗi dải
+238 Một phần tử ép kim và chi tiết không ép kim
+239 Các phần tử ép kim khác nhau và chi tiết không ép kim
+240 Đang đọc và kiểm tra dữ liệu
+241 Tự kiểm tra kết quả
+242 Đã bị người dùng hủy.
+243 Đã hủy tính toán
+244 Đang dừng tính toán…
+245 Có vi phạm
+246 LỖI
+247 Lỗi
+248 Cảnh báo
+249 Tìm kiếm heuristic: phương án {0}/{1}
+250 Mô hình chính xác: nhóm {0}/{1} ({2} chi tiết)
+251 Xong: {0} cách sắp xếp, {1} tờ in thực, trạng thái: {2}, tự kiểm tra: {3}
+252 không có
+253 Viền xanh
+254 liền
+255 nét đứt
+256 đôi
+257 chỉ mặt sau
+258 cả hai mặt
+259 các vị trí không đổi trong suốt quá trình in
+260 tô màu: {0}
+@position other={count} vị trí
+@column other={count} cột
+@row other={count} hàng
+@flow other={count} dải ép kim

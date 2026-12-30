@@ -1,0 +1,67 @@
+264 Update dey available
+265 Automatic updates
+266 Di version wey you get na di latest one.
+267 Automatic updates dey for di portable EXE build.
+268 New version dey available.
+269 Current version:
+270 Wetin change:
+271 Make am small (Ctrl + −)
+272 Make am big (Ctrl + +)
+273 Default limits
+274 Refresh di list from di input workbook
+275 Changes wey go apply
+287 Dem no allow different foil colours for di same lane.
+291 0 = no limit
+292 “Different ways to calculate”:
+293 Different ways: search for di smallest N / tolerance
+294 sec
+295 for example 15 or 0.5
+296 E no dey available: “Other layouts” na 0
+300 Choose one row.
+301 Choose exactly two files (Ctrl+click).
+302 Check di input data. See di logs and di report for details.\n\n
+303 Dem never create di PDF. Run one calculation first.
+304 E no fit save user_settings.json
+306 Choose one file
+307 Result workbook
+308 Choose TWO result workbooks
+309 Input template
+310 PDF schemes
+311 Dem don stop di processing
+312 My settings
+314 Check of di input workbook
+316 Dem don put back di default settings.
+317 E dey stop di calculation…
+318 Result: 
+319 Method: 
+320 Comparison: 
+321 Choose one output folder.
+324 Compare results
+325 Rules for di last run
+326 Calculation dey go on
+329 settings.json: header_row must be whole number wey no small pass 1
+330 Some values wey dem need no dey: 
+331 Enter one number
+334  (no dey active: “Stock parts” = No)
+346 Timing: 
+815 for example 3
+816 Use di variant
+817 enter di seconds as numbers
+818 Automatic update error
+819 dem expect one JSON object
+820 E no fit start di installer:\n\n
+821 E no fit prepare di update:\n\n
+822 E no fit prepare di installer:\n\n
+823 Dem no find di installation component:\n
+824 Di result no pass di self-check: 
+825 E no fit remove di temporary updater
+826 E no fit write di update log
+827 E no fit check di network update folder:\n\n
+828 \nAbeg no send am go print — see di “Self-check” sheet.
+829 \nDem go replace your saved settings with di default ones.
+830 Pairs of switches wey change di result pass; 0 = no calculate.
+831 0 = auto: up to 4 processes, one for every 2 CPU cores; 1 = one after di other.
+832 CP-SAT workers. For deterministic mode, na dis number (no be di PC cores) dey decide di result.
+833   (for another user: put am near di program — e dey come before settings.json)
+834 How many other layouts wey get di same number of layout types make dem show (“Other layouts” sheet); 0 = no search.
+835 If you wan compare with another PC: “Solver cache” = Yes — how di calculation start dey depend on di earlier runs for dis PC. Make di results dey same for both PCs, set “Solver cache” = No (“Solver and time” tab) and calculate again.

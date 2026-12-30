@@ -1,0 +1,67 @@
+264 Frissítés érhető el
+265 Automatikus frissítések
+266 A legújabb verziót használja.
+267 Az automatikus frissítések a hordozható EXE-verzióban érhetők el.
+268 Új verzió érhető el.
+269 Jelenlegi verzió:
+270 Változások:
+271 Kicsinyítés (Ctrl + −)
+272 Nagyítás (Ctrl + +)
+273 Alapértelmezett korlátok
+274 Lista frissítése a bemeneti munkafüzetből
+275 Alkalmazandó változások
+287 Különböző színű fóliák nem lehetnek ugyanabban a sávban.
+291 0 = korlátlan
+292 „Számítási változatok”:
+293 Változatok: a legkisebb N / tűrés keresése
+294 mp
+295 például 15 vagy 0,5
+296 Nem érhető el: az „Alternatív elrendezések” értéke 0
+300 Válasszon egy sort.
+301 Pontosan két fájlt válasszon (Ctrl + kattintás).
+302 Ellenőrizze a bemeneti adatokat. A részleteket lásd a naplókban és a jelentésben.\n\n
+303 A PDF még nem készült el. Először futtassa a számítást.
+304 A user_settings.json nem menthető
+306 Fájl kiválasztása
+307 Eredménymunkafüzet
+308 Válasszon KÉT eredménymunkafüzetet
+309 Bemeneti sablon
+310 PDF-sémák
+311 A feldolgozás leállt
+312 Beállításaim
+314 A bemeneti munkafüzet ellenőrzése
+316 Az alapértelmezett beállítások visszaállítva.
+317 A számítás leállítása…
+318 Eredmény: 
+319 Módszer: 
+320 Összehasonlítás: 
+321 Válasszon eredménymappát.
+324 Eredmények összehasonlítása
+325 Az utolsó futtatás szabályai
+326 A számítás folyamatban van
+329 settings.json: a header_row értéke legalább 1 egész szám kell legyen
+330 Hiányzó kötelező értékek: 
+331 Adjon meg egy számot
+334  (nem aktív: a „Raktári alkatrészek” értéke Nem)
+346 Idő: 
+815 például 3
+816 Változat alkalmazása
+817 adja meg a másodperceket számként
+818 Hiba az automatikus frissítésnél
+819 JSON-objektumot vártunk
+820 A telepítő nem indítható el:\n\n
+821 A frissítés nem készíthető elő:\n\n
+822 A telepítő nem készíthető elő:\n\n
+823 A telepítőösszetevő nem található:\n
+824 Az eredmény nem felelt meg az önellenőrzésnek: 
+825 Az ideiglenes frissítő nem távolítható el
+826 A frissítési napló nem írható
+827 A hálózati frissítési mappa nem ellenőrizhető:\n\n
+828 \nNe küldje nyomtatásra — lásd az „Önellenőrzés” lapot.
+829 \nA mentett beállításait az alapértelmezettek váltják fel.
+830 A kapcsolópárok, amelyek a legjobban megváltoztatták az eredményt; 0 = ne számoljon.
+831 0 = automatikus: legfeljebb 4 folyamat, 2 processzormagonként egy; 1 = egymás után.
+832 CP-SAT munkaszálak. Determinisztikus módban az eredményt ez a szám (nem a gép magjai) határozza meg.
+833   (másik felhasználónak: tegye a program mellé — elsőbbséget élvez a settings.json fájllal szemben)
+834 Hány másik elrendezést mutasson ugyanannyi elrendezéstípussal („Alternatív elrendezések” lap); 0 = ne keressen.
+835 Másik géppel való összehasonlításhoz: „A megoldó gyorsítótára” = Igen — a számítás kezdete ezen a gépen a korábbi futtatásoktól függ. Mindkét gépen azonos eredményhez állítsa „A megoldó gyorsítótára” = Nem („Megoldó és idő” fül), és számolja újra.

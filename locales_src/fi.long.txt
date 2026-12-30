@@ -1,0 +1,286 @@
+521 Älä lähetä painoon — katso ”Itsetarkistus”-taulukko
+523 Ladataanko ja asennetaanko päivitys nyt? Sovellus käynnistyy uudelleen; asetukset, mallit, lähtö- ja tulostiedot sekä lokit säilyvät.
+524 Odota, että laskenta päättyy, ennen kuin asennat päivityksen.
+525 Asennus on käytettävissä vain Windowsin kannettavassa EXE-versiossa.
+526 Uudelleen käynnistettävää sovelluksen EXE-tiedostoa ei voitu määrittää.
+527 Koko sovelluspaketti on purettava uudelleen.
+528 Palauta 100 %:iin (Ctrl + 0). Zoomaa Ctrl + hiiren rulla -yhdistelmällä.\nMittakaava ja teema tallennetaan, kun ”Muista asetukseni” on käytössä.
+529 Pysäyttää laskennan missä tahansa vaiheessa. Tämän ajon osittain kirjoitetut tiedostot poistetaan.
+530 Asettelujen määrä, rikkomukset ja parhaat vaihtoehdot näkyvät tässä laskennan jälkeen.
+531 Nopea tarkistus ilman laskentaa: kaksoiskappaleet nimissä, tyhjät painosmäärät, epäilyttävät lakat tai folio ja liian monta väriä.
+532 Valitse rivi ”Laskentavaihtoehdot”-taulukosta kopioidaksesi sen asetukset Parametrit-välilehdelle.
+533 Valitse kaksi PrintPlan_*.xlsx-tiedostoa verrataksesi asettelutyyppejä, painosmääriä ja osien sijoittelua.
+534 Eri folioelementit; ei osia ilman foliota
+535 Värien enimmäismäärä arkkia kohden (ilman vesilakkaa; enintään 7)
+536 Sekoita etu- ja takapuolelta painettavat osat vain etupuolelta painettavien osien kanssa
+537 Sekoita osat, joissa on vesilakka toisella kierroksella, ja osat, joissa sitä ei ole
+538 Vesilakka toisella kierroksella. Kielletty (oletus): kaikkien arkin osien on käytettävä samaa toisen kierroksen lakkaa tai ei mitään. Sallittu: vain jotkin osat voivat vaatia toisen kierroksen, mutta kaksi eri toisen kierroksen lakkaa ovat edelleen yhteensopimattomia.
+539 Colors-, molemmissa vesilakkasarakkeissa ja Lacquer_UF-sarakkeessa ”+”-merkin jälkeinen teksti kuvaa takapuolta. Sallittu oletuksena: takapuolelta painetut osat voivat jakaa arkin vain etupuolelta painettavien osien kanssa.
+540 Sekoita kuumafoliopainetut ja ilman foliota olevat osat samalle arkille
+541 Eri foliomateriaalit (hopea + kulta) yhdellä arkilla
+542 Folioelementit (laatat) yhdellä kaistalla (sarakkeessa)
+543 Asettelutyyppien enimmäismäärä osaa kohti (0 = rajoittamaton)
+544 CP-SAT-työntekijät (kiinteät deterministisessä tilassa)
+545 Päälaskenta: aikaraja osaryhmää kohti, s
+546 ”Poista asettelutyyppi” -neuvoja: aikaraja vaihtoehtoa kohti, s
+547 Vaihtoehdot: tarkenna arkkimäärää asettelutyyppien minimoinnin jälkeen, s
+548 ”Asettelutyypin kustannus”: aikaraja asettelumäärää kohti, s
+549 Tarkenna 2–3 asettelutyyppiä: aikaraja ryhmää kohti, s (0 = pois)
+550 Heikko tietokone (enintään 4 ydintä, 8 Gt RAM-muistia): lyhyemmät rajat ja 4 työntekijää. Vaihtoehdot ajetaan edelleen rinnakkain. Asetteluvaranto ja tarkennus ovat käytössä, joten asettelutyyppien määrä on yleensä sama kuin Keskitaso-tilassa; arkkimäärä voi olla hieman suurempi.
+551 Tavallinen toimistotietokone (4–8 ydintä): tasapainotetut asetukset. Oletus.
+552 Tehokas tietokone (8+ ydintä, 16+ Gt): pidemmät rajat, 16 työntekijää, enemmän tarkennusta, 3 vaihtoehtoa ja enemmän kytkinpareja parempia tuloksia ja useampia vaihtoehtoja varten; laskenta kestää moninkertaisesti kauemmin.
+553 Aseta kaikki rajat ja määrät käsin (alla olevat kentät muuttuvat muokattaviksi).
+554 Esiasetukset Kevyt / Keskitaso / Raskas määrittävät aikarajat, CP-SAT-työntekijät, vaihtoehdot ja kytkinparit (alla olevat kentät ovat vain luku -tilassa). Manuaalinen-tilassa muokkaat alla olevia kenttiä.\nTila ei riipu suoritinytimien määrästä, joten sama tila antaa saman tuloksen millä tahansa tietokoneella; hitaammat tietokoneet kestävät kauemmin. Ytimiin perustuva suositus näkyy oikealla.
+555 Tarkkojen ratkaisijoiden aikarajat. Korkeampi raja voi parantaa tulosta (vähemmän luovutettavia arkkeja),\nmutta vie enemmän aikaa. Asettelutyyppien määrä todistetaan yleensä muutamassa sekunnissa.
+556 Varastoosat (merkitse osat lähtötietojen työkirjasta):
+557 Valitse varastoosat, joita saa painaa tilattua painosmäärää enemmän ilman ylitystoleranssin rajaa (ylijäämä menee varastoon). Koskee, kun ”Varastoosat” on Kyllä.
+558 Hakee pienimmän N:n sekä pienimmän ylitys-/alitustoleranssin, jotka poistavat rikkomukset tai yhden asettelutyypin.
+559 Lähtötietojen työkirjassa ”+” Colors- / vesilakka 1. kierros- / vesilakka 2. kierros- / Lacquer_UF-sarakkeissa erottaa etupuolen (ennen ”+”-merkkiä) takapuolesta (”+”-merkin jälkeen).\nVärirajat, CMYK/Pantone, kukin vesilakkakierros ja UV-lakka tarkistetaan erikseen kummallekin puolelle.
+560 Kyllä (oletus): samat lähtötiedot ja asetukset antavat saman tuloksen millä tahansa tietokoneella, kiinteällä määrällä CP-SAT-työntekijöitä ja deterministisillä aikarajoilla. Ei: nopeampi monituumaisilla tietokoneilla, mutta tulokset voivat vaihdella hieman ajojen välillä.
+561 Oletus: Ei (v3.6.3). Tulokset riippuvat vain lähtötietojen työkirjasta ja asetuksista. Kyllä: parhaat asettelut tallennetaan sovelluksen vieressä olevaan välimuistikansioon ja niitä käytetään lähtökohtana saman tilauksen seuraavassa laskennassa (myös asetusten muuttamisen jälkeen, jos asettelu on edelleen kelvollinen).
+562 Kyllä: kaikki heuristiikan, tarkan mallin, välimuistin, yksittäisten osien ajojen ja parien löytämät asettelut kerätään varantoon; erillinen malli valitsee parhaan asettelutyyppien ja painosmäärien yhdistelmän.
+563 Kyllä: lisää ”Esteet”-taulukon, joka näyttää, mikä osa tai sääntö estää asettelutyypin poistamisen.
+564 1–7. Arkki ei voi sisältää yli 7 väriä (vesilakalla on oma osionsa).
+565 Anna aina prosentteina: 15 tai 15 % tarkoittaa 15 %; 0,5 tarkoittaa 0,5 %. Enintään 999 999 999 % (käytännössä rajoittamaton).
+566 Anna aina prosenttiluku. 0 estää alitukset; 100 tai enemmän sallii painamisen alas 1 kappaleeseen (osan painosmäärä ei voi olla nolla).
+567 Toleranssi koskee enintään N osaa (ohjelma valitsee, mitkä); kaikki muut osat painetaan täsmälleen tilattuna painosmääränä.\nEhdotuksia on ”Tyyppivaraus”-, ”Ryhmien esto”- ja ”Tyyppien kustannus” -taulukoissa.
+568 Sijoittaa osat arkeille. Lähtötietojen työkirjaa ei muuteta; tulokset tallennetaan erilliseen tiedostoon.
+570 Kyllä: valitut varastoosat voidaan painaa tilattua painosmäärää enemmän ilman ylitystoleranssin rajaa; ylijäämä menee varastoon eikä sitä lasketa N:ään.\nEi (oletus): kaikkiin muihin osiin sovelletaan normaalia toleranssia.
+571 Ei (oletus): ”Foliolaattojen paikat” -sarake rajoittaa osan arkilla viemien paikkojen määrän laattojen määrään.\nKyllä poistaa tämän rajan ja sallii lisälaattojen oston; ostettava määrä näkyy ”Osien yhteenveto” -taulukon sarakkeessa ”Ostettavat foliolaatat”.\nTämä sarake koskee vain osia, joissa on folio (”Folion väri” -sarake tai vanha Foil-sarake).
+572 Vaihtoehto voi käyttää enintään tämän prosenttiosuuden verran enemmän arkkeja (koneen asetus mukaan lukien) kuin päätulos.
+573 Lähtötietojen työkirjassa ”+” Colors-, ensimmäisen ja toisen kierroksen vesilakkasarakkeissa ja Lacquer_UF-sarakkeessa erottaa etupuolen (ennen ”+”-merkkiä) takapuolesta (”+”-merkin jälkeen).\nKukin vesilakkakierros, värieraja, CMYK/Pantone ja UV-lakka tarkistetaan erikseen kummallekin puolelle.
+574 Käytössä: asetuksesi, aikarajat, mittakaava ja teema tallennetaan user_settings.json-tiedostoon, ja niillä on etusija oletuksiin (settings.json) nähden seuraavalla kerralla.\nEi käytössä: sovellus käynnistyy joka kerta oletusasetuksilla.
+575 Palauttaa kaikki kentät oletusarvoihinsa (settings.json). Vahvistus vaaditaan.
+576 Poistaa tallennetut asettelut välimuistikansiosta. Seuraava laskenta alkaa alusta.
+577 Luo valittuun kansioon lähtötietojen työkirjan mallin, jossa on esimerkkejä kelvollisista arvoista kussakin sarakkeessa, sekä ehto-oppaan (.md). Nämä tiedostot voi antaa tekoälylle, jotta se muuntaa esimiesten taulukot laskimen muotoon.
+578 Avaa sovelluksen kansion ja valitsee asetustiedoston (user_settings.json tai settings.json), jotta voit jakaa sen toiselle käyttäjälle tulosten vertailua varten.
+579 ”Folion väri” -sarake (tai vanha Foil-sarake). ARKKI-taso: Sallittu antaa foliollisten ja foliottomien osien jakaa arkin; Kielletty edellyttää, että arkki sisältää vain foliollisia osia tai vain foliottomia osia.\nVoivatko foliottomat osat jakaa kaistan, määräytyy asetuksesta ”Folioelementit yhdellä kaistalla”.
+580 Foliomateriaali tulee ”Folion väri” -sarakkeesta, ja se normalisoidaan materiaalisanakirjalla (esimerkiksi Hopea). Kaista käyttää aina yhtä materiaalia.
+581 Kaista on arkin pitemmän sivun suuntainen sarake. Eri folionvärit eivät voi koskaan jakaa kaistaa.\n”Yksi folioelementti kaistalla” sallii vain saman elementin.\n”Yksi folioelementti ja osat ilman foliota” sallii yhden elementin ja foliottomat osat.\n”Eri folioelementit; ei osia ilman foliota” sallii eri elementit mutta ei foliottomia osia.\n”Eri folioelementit ja osat ilman foliota” (oletus) sallii kaikki yhdessä.\nJos laattoja ei ole tarpeeksi kaistan täyttämiseen (ensimmäinen ja kolmas tila), osta lisää laattoja tai salli osittainen arkki.
+582 Sallii vain CMYK-värejä käyttävien osien jakaa arkin Pantone-osien kanssa.
+583 Lacquer_UF-sarake. Kahta eri UV-lakkaa ei voi koskaan käyttää samalla arkilla.
+584 Embossing-sarake. Homogeeninen: kaikki osat käyttävät samaa laattaa tai mikään ei käytä. Yksi elementti ilman kohokuviointia: yksi laatta voidaan yhdistää osiin, joissa ei ole kohokuviointia. Mikä tahansa yhdistelmä (oletus): eri laatat ja kohokuvioimattomat osat voivat jakaa arkin.
+585 Debossing-sarake. Homogeeninen (oletus): kaikki osat käyttävät samaa painokuviointiarvoa tai mikään ei käytä. Sekatila sallii yhden painokuviointiarvon osien kanssa, joissa ei ole painokuviointia.
+586 Koneen asetusnormit normityökirjasta: prosenttiosuus asettelun painosmäärästä painosmäärän askeleen ja värien määrän mukaan.
+587 Ylitys-/alitustoleranssi koskee enintään näin monta tilauksen osaa. Kaikki muut osat painetaan täsmälleen tilattuna painosmääränä. Sovellus valitsee, mitkä osat saavat toleranssin.
+588 Eri asettelutyyppien (T1, T2, …) enimmäismäärä, joissa sama osa voi esiintyä. 1 tarkoittaa, että kukin osa esiintyy yhdessä asettelutyypissä; 0 tarkoittaa rajoittamatonta; oletus on 2. Tämä rajoite koskee heuristiikkaa, tarkkaa mallia, vaihtoehtoja ja itsetarkistusta (V49).
+589 Vain JÄÄNNÖSARKILLE: käytä, kun osa ei voi täyttää arkkia yksin (esimerkiksi koska sillä on vain kaksi foliolaattaa) ja täysi arkki vaatisi ylimääräisen asettelutyypin tai rikkoisi toleranssin.\nKyllä sallii yhden osittaisen asettelutyypin yhteensopivien osien ryhmää kohden; tyhjät paikat minimoidaan (kaaviossa ”○ tyhjä paikka”).\nEi (oletus): yhteensopivat osat täyttävät jäljellä olevat paikat toleranssisääntöjen mukaan (N osaa toleranssilla ja ”Varastoosat”).
+590 ”Osittainen jäännösarkki” koskee vain jäljelle jäänyttä osaa, joka ei voi täyttää arkkia yksin (katso kentän vihje).
+591 ”Asettelutyyppien enimmäismäärä osaa kohti” rajoittaa, kuinka monessa eri asettelutyypissä sama osa voi esiintyä (0 tarkoittaa rajoittamatonta).
+592 Pysäytetäänkö laskenta? Tämän ajon tulosta ei tallenneta.
+593 Tällä tuloksella ei ole vaihtoehtoja (laskenta ajettiin ilman vaihtoehtoja).
+594 Valitse, mihin lähtötietojen malli ja ehto-opas tallennetaan
+595 ”Varastoosat” on Kyllä, mutta osia ei ole valittu (katso ”Painosmäärä, toleranssi, koneen asetus” -välilehti).
+596 Omat asetukseni on tallennettu (user_settings.json).
+597 ”Muista asetukseni” on pois päältä; seuraavalla kerralla käytetään oletusarvoja.
+598 Palautetaanko kaikki parametrit, aikarajat ja tietorakenne oletusarvoihin?
+599 Valitse olemassa oleva Excel-työkirja (ei väliaikaista ~$…-tiedostoa).
+600 Asetukset on otettu käyttöön Parametrit-välilehdellä.\nSuorita ”Luo painosuunnitelma” saadaksesi täydellisen tuloksen näillä asetuksilla.
+601 Valitun työkirjan säännöt ja nykyiset asetukset
+602 Laskenta on edelleen käynnissä. Perutaanko se ja suljetaanko sovellus?
+603 Nykyiset asetukset poikkeavat oletuksista (settings.json).\n\nTallennetaanko ne user_settings.json-tiedostoon ja näytetäänkö kyseinen tiedosto? ”Muista asetukseni” otetaan käyttöön.\nEi — näytetään oletustiedosto settings.json (se EI vastaa nykyisiä asetuksia).
+604 \nAnna molemmat tiedostot tekoälylle: malli näyttää muodon ja opas selittää säännöt.
+605 settings.json-tiedostoa ei löytynyt; oletusasetukset otettiin käyttöön. Tallenna ne ”Tallenna settings.json” -painikkeella.
+606 settings.json: tyhjä sarakeotsikko kohteelle 
+607 settings.json: kahdella sarakkeella on sama otsikko
+608 settings.json: osataulukon nimi (sheets → parts) ei voi olla tyhjä
+609 deterministiset aikayksiköt (≈ sekuntia 8-ytimisellä tietokoneella; kauemmin hitaammalla)
+610 Parhaat rikkomuksettomat vaihtoehdot (katso ”Laskentavaihtoehdot”-taulukko):
+611 Käytä vaihtoehdon asetuksia valitsemalla ”Käytä vaihtoehtoa…”.
+612 Päätulosta parempia rikkomuksettomia vaihtoehtoja ei löytynyt.
+613  ratkaisijakutsua pysäytti todellisen ajan raja deterministisen rajan sijaan; tämä osa tuloksesta voi poiketa toisella tietokoneella (katso ”Vaiheiden kestot” -taulukko). CP-SAT: aseta settings.json → solver → det_wall_cap_sec = 0; PuLP/HiGHS/CBC-varavaihtoehdossa (ilman CP-SAT:ia) kasvata neuvojan aikarajaa.
+614 Arkilla on {L} kaistaa × {S} paikkaa kaistaa kohden = {POS}. Kaista on syöttösuunnan mukainen linja: {SPOS}. Ilman foliota ruudukko on {PLAIN}; foliolla se on {FOILG} (kaista kulkee sarakkeena arkin leveämmän sivun suuntaan). Arkki syötetään leveä reuna edellä, eikä sitä käännetä. Jokainen paikka säilyttää saman osan koko painosmäärän ajan. Kaavio ja PDF tunnistavat jokaisen paikan ja näyttävät folion, kohokuvioinnin, vesi-/UV-lakan, CMYK-/Pantone-värit ja takapuolen toimenpiteet. Solujen reunat osoittavat, kummalla puolella on UV-lakka; foliotäytöt näyttävät todellisen foliomateriaalin (valkoinen tarkoittaa, ettei foliota ole; violetti tarkoittaa tuntematonta).
+615 Colors-, molemmissa vesilakkasarakkeissa ja Lacquer_UF-sarakkeessa ”+”-merkkiä edeltävä teksti kuvaa etupuolta ja sen jälkeinen teksti takapuolta. Kaksi vesilakkasaraketta määrittävät ensimmäisen ja toisen kierroksen toisistaan riippumatta. Folioa ei jaeta puolten mukaan. Värirajat, CMYK-/Pantone-yhteensopivuus ja lakkasäännöt tarkistetaan erikseen kummallekin puolelle; takapuolen säännöt koskevat vain osia, joissa on takapuolen painatus. Koneen asetus käyttää suuremman puolen värien määrää. Tulokset ja kaaviot näyttävät molemmat vesilakkakierrokset, UV-lakan ja värit puolittain. Kytkin, joka määrää, voidaanko takapuolelta painettavia osia sekoittaa vain etupuolelta painettavien osien kanssa, on oletuksena päällä.
+616 Lähtötietosarakkeen värit yhdistetään arkin yli ja tarkistetaan erikseen etu- ja takapuolelle. Puolipiste on oletuserotin; pilkut hyväksytään varoituksella. CMYK tarkoittaa Cyan, Magenta, Yellow ja Black. Kukin puoli saa käyttää enintään määritetyn värirajan verran värejä eikä koskaan yli seitsemää. Osaa, joka yksin ylittää rajan, ei voida sijoittaa. Värien nimet normalisoidaan kirjainkoon, välilyöntien ja yleisten kyrillisten/latinalaisten samannäköisten merkkien suhteen. Nimien välissä oleva kauttaviiva, et-merkki, ”ja” tai sen ukrainankielinen vastine ei ole erotin, ja se aiheuttaa varoituksen.
+617 Kun se on sallittu, vain CMYK-värejä käyttävä osa voi jakaa arkin Pantone-värejä käyttävän osan kanssa. Kun se on kielletty, ne on painettava erillisille arkeille. Värien määrän raja koskee aina.
+618 Vesilakka annetaan erillisissä sarakkeissa ensimmäistä ja toista kierrosta varten; ”+” erottaa etu- ja takapuolen toisistaan riippumatta kussakin sarakkeessa. Kummallakin puolella osien on käytettävä samaa ensimmäisen kierroksen lakkaa (tai kaikkien on jätettävä se pois). Toisen kierroksen sarakkeen eri nimiset lakat eivät voi koskaan jakaa arkkia. Oletuksena toista kierrosta vaativia osia ei voi sekoittaa osiin, jotka eivät sitä vaadi; kytkimen ottaminen käyttöön sallii tämän läsnäolon/puuttumisen sekoituksen, kun nimetty toisen kierroksen lakka on muuten sama. Nimet normalisoidaan kirjainkoon, ylimääräisten välilyöntien ja yleisten kyrillisten/latinalaisten samannäköisten merkkien suhteen.
+619 Kun se on sallittu, UV-lakatut osat voivat jakaa arkin osien kanssa, joissa ei ole UV-lakkaa. Kun se on kielletty, arkilla on oltava joko yksi yhteinen UV-lakkatyyppi tai vain lakkaamattomia osia. Kaksi eri UV-lakkatyyppiä eivät voi koskaan jakaa arkkia.
+620 Osa on foliopainettu, kun sen ”Folion väri” -sarake (tai vanha Foil-sarake) on täytetty. Kun se on sallittu, foliopainetut ja foliottomat osat voivat jakaa arkin. Kun se on kielletty, arkilla on oltava joko vain foliopainettuja osia tai vain foliottomia osia.
+621 Foliomateriaali luetaan Folion väristä ja normalisoidaan foliomateriaalisanakirjalla; esimerkiksi ”Hopea” ja ”hopeafolio” tunnistetaan hopeaksi. Arvo tunnistetaan vain, kun koko solu nimeää yhden sanakirjan materiaalin; ylimääräiset sanat luovat erillisen, tunnistamattoman materiaalin ja varoituksen. Vanhat Foil-arvot normalisoidaan värin nimen mukaan, ja tuntemattomat nimet pysyvät erillisinä. Paikkasanat eivät vaikuta materiaalin identiteettiin. Yhdellä kaistalla sallitaan yksi foliomateriaali. Eri kaistat voivat käyttää eri materiaaleja vain, kun tämä kytkin on käytössä; muuten koko arkki rajoittuu yhteen materiaaliin. Osittain tyhjiä foliokaistoja tukevat vain soveltuvat folioelementtitilat.
+622 Kaista on sarake, joka kulkee arkin leveämmän sivun suuntaan. Folioelementti on normalisoitu materiaali sekä Foliopainatuksen elementit -arvo; tyhjä kuvio tarkoittaa, että elementti on pelkkä materiaali. Vanhassa Foil-muodossa eri paikkakuvaukset voivat määrittää eri elementtejä. Kaista ei voi koskaan sekoittaa foliomateriaaleja. Neljä tilaa määräävät, voiko kaista sisältää yhden vai useita folioelementtejä ja voivatko foliottomat osat jakaa sen. Tiloissa, jotka vaativat täyden foliokaistan, riittämättömät laatat edellyttävät lisälaattojen ostoa tai osittaisen jäännösarkin ottamista käyttöön; muuten osaa ei voida sijoittaa. Vanhat kytkinarvot kuvataan vastaaviin nykyisiin tiloihin.
+623 Täytetty Embossing-solu tunnistaa kohokuviointilaatan. ”Vain homogeeninen arkki” edellyttää, että kaikilla arkin osilla on sama kohokuviointielementti tai ei yhtään. ”Yksi elementti ilman kohokuviointia” sallii yhden elementin yhdessä kohokuvioimattomien osien kanssa. ”Mikä tahansa yhdistelmä” sallii eri elementit ja kohokuvioimattomat osat. Vanhemmat EmbossNoneMix-asetukset muunnetaan vastaavaan nykyiseen tilaan ilmoituksen kera.
+624 Debossing-sarake tunnistaa painokuviointiprosessin. Oletuksena homogeenisessa tilassa arkilla on joko yksi yhteinen painokuviointiarvo tai vain osia, joissa ei ole painokuviointia. Sekatila sallii yhden painokuviointiarvon yhdessä osien kanssa, joissa sitä ei ole. Eri painokuviointiarvot eivät voi koskaan jakaa arkkia.
+625 Foliolaattojen paikat on tämän osan paikkojen enimmäismäärä yhdellä arkkityypillä. ”10+10”-tyyppiset arvot lasketaan yhteen; murtoluvut pyöristetään alaspäin. Tyhjä tai nolla pyöristyksen jälkeen tarkoittaa rajoittamatonta, ja nollaan pyöristyvästä positiivisesta murtoluvusta annetaan ilmoitus. Raja ohitetaan osille, joissa ei ole foliota.
+626 Kun lisäfoliolaattojen osto on pois käytöstä (oletus), Foliolaattojen paikat -syöte rajoittaa, kuinka monta osan paikkaa voi esiintyä yhdellä arkkityypillä. Kun se on käytössä, raja poistuu; osien yhteenveto ilmoittaa paikkojen enimmäismäärän ja ostettavat lisälaatat. Syötteen raja koskee vain osia, joilla on Folion väri (tai vanha Foil) -arvo.
+627 Oletuksena jokaisen arkin paikan on sisällettävä osa. Jos foliolaattaraja jättää paikkoja täyttämättä, yhteensopivat osat voivat täyttää ne toleranssi- ja varastosääntöjen mukaan. Kun osittaiset jäännösarkit on sallittu, tarkka CP-SAT-malli voi jättää paikkoja tyhjiksi enintään yhdellä arkkityypillä yhteensopivuusryhmää kohden ja vain silloin, kun se on tarpeen tyyppien määrän vähentämiseksi tai toleranssirikkomusten välttämiseksi; tyhjät paikat minimoidaan. Heuristiikka käyttää osittaisia arkkeja vain, kun osaa ei muuten voida sijoittaa. Tyhjät paikat merkitään kaavioihin ja lasketaan arkkityyppiraportissa. PuLP/HiGHS/CBC-vararatkaisijat eivät rakenna osittaisia arkkeja.
+628 Kun varastotila on käytössä, valittuja osia voidaan painaa tilattua painosmäärää enemmän ilman toleranssin ylärajaa; ylijäämä on varastoa eikä kuluta toleranssin rajoissa painettavien osien yhteistä kiintiötä. Alituotanto lasketaan edelleen kyseiseen kiintiöön. Varastoosat voivat auttaa täyttämään arkin, kun toinen osa ei voi täyttää sitä yksin. Valitut nimet, joita ei ole lähtötiedoissa, ohitetaan ilmoituksen kera.
+629 Foliokaistojen määrä ei voi ylittää asettelun {L} kaistaa eikä koneen {MF} foliotelan rajaa. Tämän ajon voimassa oleva raja on {FF}. Käyttäjät eivät voi muuttaa tätä koneen vakiota. Kaaviot, selitteet ja PDF-tiedostot tukevat mitä tahansa määritettyä kaistojen määrää.
+630 Ylitys- ja alitustoleranssit ovat aina prosentteja. Osa voi olla toleranssin ulkopuolella vain, kun se on yksi enintään N osasta, joiden sallitaan käyttää toleranssia; kaikkien muiden osien on vastattava täsmälleen tilattua painosmäärää. Ratkaisija valitsee, mitkä osat käyttävät kiintiötä. Toleranssi tarkistetaan nettoarkeilla, minkään osan tuotanto ei voi olla nolla, ja rikkomukset ilmoitetaan syineen. Osien yhteenveto merkitsee täsmälliset painosmäärät OK:ksi ja toleranssia käyttävät osat erikseen.
+631 Ohjelma valitsee painosmäärän kullekin arkkityypille automaattisesti. Tyypin painosmäärä ei voi olla pienempi kuin määritetty nettoarkkien vähimmäismäärä.
+632 Osa voi esiintyä enintään N eri arkkityypissä. N = 1 pitää koko painosmäärän yhdessä asettelussa; N = 0 tarkoittaa rajoittamatonta, ja oletus on 2. Tämä raja koskee koko suunnittelua, tarkkaa ratkaisua, kustannusanalyysia, neuvoja ja laskentavaihtoehtoja. Osien yhteenveto näyttää tyyppien todellisen määrän ja nimet; riippumaton itsetarkistus varmistaa rajan. Matalampi raja voi lisätä tyyppien määrää, ylijäämää tai toleranssirikkomuksia.
+633 Koneen asetus lasketaan prosenttiosuutena arkkityypin nettoarkeista käyttäen templates/makeready_norms.xlsx-tiedostoa. Sovellettava väli valitaan arkkimäärän mukaan; koneryhmä on pienin tuettu värimäärä, joka on vähintään yhtä suuri kuin arkin värimäärä, ja kyseisen ryhmän korkeinta aktiivista normia käytetään. Puuttuvat konenormit aiheuttavat varoituksen. Tarkka CP-SAT-malli minimoi nettoarkit yhdessä koneen asetuksen kanssa, mutta toimitettu Excel, kaaviot ja PDF raportoivat vain nettoarkit.
+634 Tarkka malli, asetteluvaranto, tarkennus ja lopullinen suunnitelma käyttävät samaa tärkeysjärjestystä: älä koskaan riko kovia yhteensopivuus- tai konesääntöjä; minimoi ensin toleranssin ulkopuoliset osat ja kunkin poikkeaman suuruus; minimoi sitten yhteisen N-kiintiön ylittävät osat; minimoi sitten arkkityypit; kun osittaiset arkit ovat käytössä, minimoi tyhjät paikat; minimoi sitten toleranssia käyttävien osien määrä, nettoarkkien kokonaismäärä plus koneen asetus ja lopuksi painosmäärien hajonta. N on jaettu koko tilauksen yli, joten ratkaisija arvioi yhdistelmiä yhteensopivuusryhmien välillä sen sijaan, että kuluttaisi kiintiön käsittelyjärjestyksessä. Heuristiikka ajetaan ensin, minkä jälkeen yhteensopivat osat ratkaistaan ryhmä kerrallaan. Ratkaisijat kokeillaan tässä järjestyksessä: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, sitten heuristiikka. CP-SAT tukee mielivaltaisia arkkimääriä ja voi todistaa globaalin minimin; vararatkaisijat käyttävät ehdokasmääriä. Jos aikaraja estää minimin todistamisen, tarkka ratkaisija testaa myös, onko yksi tyyppi vähemmän mahdollinen. Tulos hyväksytään vain, kun se parantaa heuristiikkaa; sen jälkeen päällekkäiset asettelut ja painosmäärät tarkennetaan ja tulostus tarkistetaan riippumattomasti.
+635 Ratkaisijoiden aikarajat määritetään sovelluksessa tai settings.json-tiedostossa. Erilliset rajat koskevat pääratkaisua yhteensopivuusryhmää kohden, neuvojaa ehdotusta kohden, laskentavaihtoehtoja ryhmää kohden, arkkimäärän tarkennusta sekä tyyppikustannusanalyysia ehdokastyyppimäärää kohden. Korkeammat rajat voivat parantaa tulosta mutta vievät enemmän aikaa; aikarajoitettu arkkimäärän haku voi käyttää koko kiintiön. Virheelliset tai alueen ulkopuoliset arvot pysäyttävät käsittelyn selittävällä virheellä.
+636 Tyyppivaraus-raportti näyttää kustakin yhteensopivuusryhmästä osat, painosmäärät, heuristiikan ja lopulliset tyyppimäärät, taatun alarajan, todistetun minimin, varauksen ja neuvojan ehdotukset. Ehdotukset testaavat pienimmät yksittäiset toleranssiuhkaukset tai kytkinmuutokset, jotka voisivat poistaa tyypin, ja ne tarkistetaan sitten Laskentavaihtoehdoissa. CP-SAT käyttää determinististä aikarajaa, kun se on saatavilla; tulokset erottavat löydetyn, todistetusti mahdottoman ja rajan puitteissa selvittämättömän. B-vaiheen tavoite, alaraja ja rako ilmoitetaan, kun ne ovat saatavilla.
+637 Ryhmien esto -raportti selittää, mikä sääntö estää kutakin yhteensopivuusryhmäparia jakamasta arkkia — esimerkiksi värirajat, CMYK/Pantone, lakka, folio tai kohokuviointi — ja voisiko kytkin poistaa ristiriidan.
+638 Tyyppikustannusanalyysi testaa tyyppien kokonaismääriä taatusta alarajasta kahteen tuloksen yläpuolelle. Kustakin ehdokkaasta se ilmoittaa parhaan suunnitelman nettoarkit (koneen asetus mukana tavoitteessa) ja ylijäämän. Pareto-lippu tunnistaa rivit, joita ei dominoi mikään samanaikaisesti tyyppimäärän, arkkien ja ylijäämän suhteen. Tila erottaa todistetun minimin aikarajan puitteissa löydetystä parhaasta tuloksesta.
+639 Heuristiikan, tarkan ratkaisijan, välimuistin tai generoinnin löytämät toteuttamiskelpoiset asettelut kerätään varantoon. Erillinen CP-SAT-malli valitsee varannon asettelujen ja painosmäärien yhdistelmän samoilla toleranssi-, yhteinen N-, tyypit osaa kohti- ja koneen asetus -säännöillä. Varannon tulos hyväksytään vain, jos se parantaa nykyistä suunnitelmaa; sen koko näkyy Tyyppivaraus-raportissa.
+640 Yhteensopivuusryhmän taattu alaraja on suurin seuraavista: sen suurin pareittain yhteensopimattomien osien osajoukko, kaikkien osien mahtumiseen tarvittava tyyppien vähimmäismäärä ja foliokaistarajojen vaatima tyyppien vähimmäismäärä. Tyyppivaraus-raportti selittää, mikä rajoite määrää alarajan. Tarkka malli yrittää sitten todistaa, että vähemmän tyyppejä on mahdotonta.
+641 Kun toistettava tila on käytössä, samat lähtötiedot, asetukset ja ratkaisijaversiot tuottavat saman tuloksen eri tietokoneilla; hitaampi tietokone voi kestää kauemmin. Valinnainen todellisen ajan turvaraja voi pysäyttää ajon, ja se kirjataan Vaiheiden kestot -taulukkoon. Ratkaisuvälimuisti voi käyttää uudelleen aiempien ajojen kelvollisia asetteluja, joten poista se käytöstä molemmilla tietokoneilla verrattaessa tuloksia. Tulostiedostot julkaistaan vasta itsetarkistuksen jälkeen; ajon peruuttaminen poistaa vain kyseisen ajon tiedostot.
+642 Tarkan ratkaisun ja varannosta valinnan jälkeen paikallinen tarkennus lukitsee useimmat asettelut ja ratkaisee osat uudelleen valituissa kahden tai kolmen asettelun ryhmissä. Se hyväksyy muutoksen vain, kun koko tavoite paranee, ja toistuu, kunnes tarkennusraja saavutetaan. Tarkennus voi parantaa suunnitelmaa, mutta se ei todista tyyppien vähimmäismäärää. Edistyminen ja hyödyt näkyvät Tyyppivaraus-raportissa.
+643 Tilat Kevyt, Keskitaso ja Raskas määrittävät ratkaisijoiden aikarajat, CP-SAT-työntekijät, tarkennuksen panostuksen, vaihtoehdot ja kytkinparitestit; Manuaalinen-tila jättää nämä asetukset käyttäjälle. Valittu tila ei riipu tietokoneen ytimien määrästä. Toistettavassa tilassa sama tila antaa saman tuloksen, vaikka hitaampi tietokone voi kestää kauemmin. Tilasuositus on saatavilla Ratkaisija ja aika -asetuksissa.
+644 Sovellus poistaa käytöstä tai varoittaa asetuksista, jotka ovat ristiriidassa muiden valintojen kanssa. Esimerkiksi folion ja tavallisten osien sekoittamisen kieltäminen tekee tiloista, jotka vaativat tavallisia osia foliokaistalla, käytettävissä olemattomia. Toleranssiosien raja nolla poistaa toleranssikentät käytöstä; nolla ylitys- ja alitustoleranssi poistaa N-rajan käytöstä; vaihtoehtojen pyytämättä jättäminen poistaa niiden arkkikiintiön käytöstä. Vanhat ristiriitaiset asetukset korjataan ilmoituksen kera.
+645 Suurimmille kelvollisille ryhmille ratkaisija voi löytää lisäsuunnitelmia, joissa on sama tyyppimäärä, ei rikkomuksia ja arkkien kokonaismäärä (koneen asetus mukaan lukien) määritetyn prosenttiosuuden sisällä päätuloksesta. Kukin vaihtoehto eroaa vähintään yhdellä osaparilla, joka jakaa arkin. Vaihtoehdot läpäisevät samat riippumattomat toteutettavuustarkistukset kuin päätulos.
+646 Alarajansa yläpuolella oleville ryhmille neuvoja testaa jokaisen osan poistamalla sen toleranssin ylärajan ja poistamalla osan, lyhyillä tarkoilla ratkaisuilla. Se ilmoittaa, todistaako tämä yhden tyypin vähennyksen mahdolliseksi, todistaako se sen mahdottomaksi vai eikö kumpaakaan voida selvittää aikarajan puitteissa. CP-SAT voi tunnistaa mahdottomuudesta vastaavien osien ytimen ja välttää turhat tarkistukset. Erillinen raportti luettelee sääntömuutokset, jotka voisivat poistaa tyypin; todistamattomia tuloksia ei koskaan esitetä mahdottomina.
+647 Valinnaiset PartTolPlusPct- ja PartTolMinusPct-sarakkeet määrittävät yksittäisen osan ylitys- ja alitustoleranssit prosentteina (esimerkiksi 15 tarkoittaa 15 %). Tyhjät solut käyttävät yleistä toleranssia. Toleranssia käyttävien osien määrän yhteinen raja koskee myös näitä osia.
+648 Jokainen ajo kirjaa kuluneen ajan ja suoritinajan lähtötietojen lukemiselle, heuristiikalle, tarkalle ratkaisulle, neuvojalle, tyyppikustannusanalyysille, vaihtoehtoisille asetteluille, esteanalyysille, laskentavaihtoehdoille, Excelille, PDF:lle ja itsetarkistukselle. Raportti sisältää ratkaisijakutsut, saavutetut aikarajat, todistetut optimit, deterministisen ajan ja sen likimääräisen konekohtaisen kustannuksen. Ajat eivät vaikuta suunnitteluun. Vastaavat toistettavat skenaariot lasketaan kerran ja käytetään uudelleen.
+649 Suunnittelun jälkeen sovellus validoi työkirjan, kaaviot ja PDF:n riippumattomasti. Tarkistukset kattavat toleranssit ja yhteisen N:n, painosmäärät ja koneen asetuksen, värit ja lakat puolittain, folion ja kohokuvioinnin, arkkien kapasiteetit, ryhmät, varaukset, päällekkäiset asettelut, lähtötiedoston eheyden, vaihtoehdot ja neuvojan tulokset, tyyppirajat osaa kohti sekä raporttien johdonmukaisuuden. Tulokset näkyvät Itsetarkistus-taulukossa; mikä tahansa epäonnistunut tarkistus merkitsee kokonaistilan virheeksi.
+650 Laskentavaihtoehdot vertaavat päätulosta vakioasetuksiin, vain heuristiikkaa käyttävään suunnitelmaan, yksittäisiin parametrimuutoksiin, kytkinyhdistelmiin, toleranssiasetuksiin, arkkimäärien vähimmäismääriin ja valittuihin yhdistelmiin. Asetukset, jotka eivät voi vaikuttaa tilaukseen, ilmoitetaan ilman uudelleenlaskentaa. Binäärihaut voivat löytää pienimmän N:n tai toleranssin, joka poistaa rikkomukset tai yhden tyypin. Raportti näyttää muutokset, nettoarkkien erot, onko minimi todistettu, suositukset ja Pareto-laadun; kaavio esittää tyypit nettoarkkien funktiona. Skenaariot voivat ajautua rinnakkain, ja valittu vaihtoehto voidaan ottaa käyttöön sovelluksessa.
+651 Osien nimien on oltava yksilöllisiä; kaksoiskappaleet ovat lähtötietovirhe ja ne on yhdistettävä. Painosmäärien on oltava kokonaislukuja, jotka ovat vähintään nolla; rivit, joiden painosmäärä on nolla, ohitetaan. Tyhjät solut ja ajatusviiva tarkoittavat, ettei arvoa ole. Negatiiviset painosmäärät, toleranssit ja arkkien vähimmäismäärät eivät ole sallittuja. Välilyönnit luvuissa kuten ”10 000” ohitetaan. Kaavoja ei lasketa uudelleen, koodit säilyttävät etunollat, eikä lähtötietojen työkirjaa koskaan muuteta; tulokset kirjoitetaan uuteen tiedostoon.
+652 Kaikki suunnitteluasetukset määritetään sovelluksessa ja tallennetaan settings.json-tiedostoon. Parametrit-taulukkoa lähtötietojen työkirjassa ei tarvita, ja se ohitetaan ilmoituksen kera. Lähtötaulukon nimi, otsikkorivi ja sarakkeiden nimet määritetään settings.json-tiedostossa. Jos työkirjassa ei ole Osat-taulukkoa ja siinä on vain yksi taulukko, käytetään sitä taulukkoa. Käytä lähtötietomallin komentoa saadaksesi työkirjan, jossa on tuetut arvot ja selitykset.
+653 kyllä
+654 Teksti (numeeriset solut luetaan myös tekstinä). Oltava yksilöllinen; kirjainkoolla on merkitystä ja ylimääräiset välilyönnit supistetaan.
+655 Tyhjä nimi ei-tyhjällä rivillä tai kaksoiskappale nimestä on VIRHE; yhdistä saman osan rivit.
+656 Kokonaisluku >= 0: numeerinen solu, teksti kuten ”10 000” tai ”5000,0”, jonka murto-osa on nolla. Nolla ohittaa rivin.
+657 Tyhjä, ei-numeerinen teksti, murtopainosmäärä, negatiivinen arvo tai kaava ilman välimuistissa olevaa arvoa on VIRHE.
+658 kyllä (voi olla tyhjä)
+659 Erota värit puolipisteillä; pilkut hyväksytään varoituksella. CMYK tarkoittaa Cyan, Magenta, Yellow ja Black. Käytä ”+”-merkkiä etu- ja takapuolen erottamiseen. Kukin puoli on rajoitettu määritettyyn enimmäismäärään (ei koskaan yli 7).
+660 Värirajan ylittäminen on VIRHE. Pilkut puolipisteiden sijaan ja ylimääräiset plusmerkit hyväksytään varoituksella.
+661 Ensimmäisen kierroksen vesilakka. Käytä ”+”-merkkiä etu- ja takapuolen erottamiseen.
+662 Arvo, jossa ei ole lakkan avainsanaa ({keywords}), aiheuttaa varoituksen, koska se voi olla muistiinpano.
+663 Toisen kierroksen vesilakka. Käytä ”+”-merkkiä etu- ja takapuolen erottamiseen. Kaksi kierrosta ovat toisistaan riippumattomia.
+664 UV-lakan nimi; käytä ”+”-merkkiä etu- ja takapuolen erottamiseen.
+665 Sama lakan avainsanatarkistus kuin vesilakalle; hyväksyttyjä avainsanoja ovat muun muassa {keywords}.
+666 ei (tyhjä tarkoittaa, ettei foliota ole)
+667 Anna vain foliomateriaali, esimerkiksi Hopea tai Kulta. Materiaali normalisoidaan osion 5 sanakirjalla.
+668 Tuntemattomat värit tai ylimääräiset sanat hyväksytään erillisenä materiaalina varoituksella.
+669 ei
+670 Foliolaatan kuvio tai elementti, esimerkiksi ”__/__” tai ”Lehti”. Laatta on materiaali plus kuvio; tyhjä kuvio tarkoittaa pelkkää materiaalia.
+671 Elementti ilman folion väriä on VIRHE. Elementin muistiinpanot tai päivämäärät aiheuttavat varoituksen.
+672 Ennen versiota 3.7.0 käytetty vanha muoto, jossa materiaali ja elementti ovat yhdessä arvossa (esimerkiksi ”Hopea __/__”). Hyväksytään edelleen, mutta sitä ei käytetä tässä mallissa.
+673 Tämän täyttäminen yhdessä uusien folion värin tai elementin sarakkeiden kanssa samalla rivillä on VIRHE.
+674 Kohokuviointilaatan nimi. Tyhjä tarkoittaa, ettei kohokuviointia ole.
+676 Painokuviointiprosessi tai laatan nimi. Tyhjä tarkoittaa, ettei sitä ole.
+677 Tämän osan paikkojen enimmäismäärä yhdellä arkilla. Kokonaisluku, alaspäin pyöristetty desimaaliluku tai summa kuten ”10+10”. Tyhjä tai nolla tarkoittaa rajoittamatonta; koskee vain foliollisia osia.
+678 Virheellinen teksti tai negatiivinen arvo on VIRHE. Arvo osalle, jossa ei ole foliota, ohitetaan tiedoksiantoviestillä.
+679 Teksti; etunollat säilytetään (esimerkiksi ”00123456”). Numeerinen solu luetaan numeroinaan; lukumuotojen varoitukset ovat osiossa 8.
+680 Teksti tai luku. Näytetään osan vieressä tuloksessa.
+681 Osakohtainen ylitystoleranssi prosentteina. Tyhjä käyttää sovelluksen yleistä toleranssia.
+682 Negatiiviset arvot, ei-numeerinen teksti tai yli 999 999 999 olevat arvot ovat VIRHE.
+683 Osakohtainen alitustoleranssi prosentteina. Tyhjä käyttää sovelluksen yleistä toleranssia.
+684 Sama kuin ylitystoleranssi.
+685 Sisäinen avain
+686 Työkirjan otsikko
+687 Pakollinen
+688 Excel-rivi
+689 Mitä tämä esimerkki osoittaa
+690 Laskimen viesti
+691 Luettu painosmäärä
+692 Etupuolen värit
+693 Takapuolen värit
+694 Etupuolen vesilakka
+695 Takapuolen vesilakka
+696 Vesilakka 1. kierros, etupuoli
+697 Vesilakka 1. kierros, takapuoli
+698 Vesilakka 2. kierros, etupuoli
+699 Vesilakka 2. kierros, takapuoli
+700 Takapuolen UV-lakka
+701 Folion väri (kuten annettu)
+702 Folion väri (normalisoitu)
+703 Kuumafoliopainatuksen elementit
+704 Foliolaatta (väri + kuvio)
+705 Paikkojen enimmäismäärä (laatat)
+706 Sarake
+707 Mitä annetaan
+708 Mitä tapahtuu, jos arvo on virheellinen
+709 Väri
+710 Avainsanat (sanojen alut; UK / EN)
+711 Solun arvo
+712 Miten laskin lukee sen
+713 Oikea muoto
+714 Print Plan Solverin lähtötietojen malli 
+715  — muoto- ja käsittelyopas
+716 1. Tehtävä tekoälymuuntimelle
+717 2. Miten tämä malli on rakennettu
+718 3. Työkirjan vaatimukset
+719 4. Tietojen syöttösäännöt
+720 4.1. Yleistä
+721 4.2. Sarakeviite
+722 4.3. Miten kukin sarake vaikuttaa suunnitelmaan
+723 5. Folion värien sanakirja (normalisointi kohteelle ”
+724 6. Hylätyt lähtötiedot (virheet)
+725 7. Hyväksytty varoituksin (korjaa lähteessä, kun mahdollista)
+726 8. Monitulkintaiset syötteet: hyväksytty, mutta ei tulkita tarkoitetulla tavalla
+727 9. Tälle mallille näytetyt laskimen viestit
+728 10. Tekoälymuunnoksen työnkulku
+729 Pienin rivi
+730 Painosmäärä kokonaislukuna
+731 Painosmäärä tekstinä tuhaterottimella
+732 Painosmäärä sitovalla välilyönnillä
+733 Painosmäärä tekstinä ilman erottimia
+734 Painosmäärä, jonka desimaaliosa on nolla
+735 Pieni painosmäärä
+736 Erittäin suuri painosmäärä
+737 Painosmäärä nolla
+738 CMYK lyhenteenä
+739 CMYK kokonaan kirjoitettuna
+740 Yksi väri
+741 CMYK plus yksi Pantone
+742 Pantonen täydet nimet
+743 Seitsemän väriä etupuolella
+744 Vain Pantone, ei CMYK:ta
+745 Sekakirjoitus ja ylimääräiset välilyönnit
+746 Sama Pantone latinalaisella C:llä
+747 Pilkuilla erotetut värit
+748 Pantone annettu lukuna
+749 Ei värejä, vain lakka
+750 CMYK etu- ja takapuolella
+751 Takapuoli Pantonella
+752 Takapuoli vain mustalla
+753 Vain takapuoli
+754 Seitsemän väriä takapuolella
+755 Ylimääräinen plusmerkki
+756 Mattavesilakka
+757 Kiiltävä vesilakka
+758 Lakan nimi ilman sanaa ”vesi”
+759 Vesilakka molemmilla kierroksilla
+760 Vesilakka etu- ja takapuolella
+761 Vesilakka vain takapuolella
+762 2. kierroksen vesilakka vain takapuolella
+763 Sama lakka eri kirjoitusasulla
+764 UV-lakka: kiiltävä
+765 UV-lakka: matta
+766 UV-lakka annettu ukrainaksi
+767 UV-lakka etu- ja takapuolella
+768 UV-lakka vain takapuolella
+769 UV-lakka omalla nimellä
+770 Vesilakka ja UV-lakka yhdessä
+771 Vain kohokuviointi
+772 Vain painokuviointi
+773 Kohokuviointi ja painokuviointi yhdessä
+774 Kohokuviointi eri kirjoitusasulla
+775 Foliolaattaraja ilman foliota
+776 Koodi tekstinä etunollilla
+777 Aakkosnumeerinen koodi
+778 Koodi lukuna ilman muotoilua
+779 Koodi ja Uusi nimike tyhjiä
+780 Toleranssi lukuina
+781 Toleranssi tekstinä prosenttimerkein
+782 Toleranssi desimaalipilkulla
+783 Nollatoleranssi
+784 Vain ylitystoleranssi
+785 Erittäin suuri ylitystoleranssi
+786 Kaikki sarakkeet: etupuoli, takapuoli, lakat, hopeafolio
+787 Kultafolio, Pantone ja erillinen lakkakierros
+788 Vihreä folio, seitsemän väriä, UV-lakka vain takapuolella
+789 Vain takapuoli, lakalla ja painokuvioinnilla
+790 Hologrammifolio ja kohokuviointi, ei Pantonea
+791 Varastoosa: suuri painosmäärä, ei toleranssia
+792 Tälle tulokselle ei ole vaihtoehtoja (laskenta ajettiin ilman vaihtoehtoja).
+793 Suositeltu
+794 Hyväksytty; tiedoksiantoviesti
+795 Hyväksytty varoituksella
+796 Rivi ohitettiin
+801 Kohokuviointi CCR
+802 Kohokuviointi A
+803 Kohokuviointi B-allekirjoitus
+804 Kohokuviointi
+805 Mattalakka
+806 Vesilakka matta
+807 Vesilakka kiiltävä
+808 UV kiiltävä
+809 Lehti
+810 Kukka
+811 Logo
+812 Alalehti
+813 Ylälehti

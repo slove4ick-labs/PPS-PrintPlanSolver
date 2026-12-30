@@ -1,0 +1,293 @@
+{
+  "locale": "uk",
+  "sheets": {
+    "parts": "Parts"
+  },
+  "header_row": 1,
+  "columns": {
+    "PartName": "PartName",
+    "RequiredQty": "RequiredQty",
+    "Colors": "Colors",
+    "Lacquer_VD": "ВД лак 1-ий прогін",
+    "Lacquer_VD2": "ВД-лак 2-ий прогін",
+    "Lacquer_UF": "Lacquer_UF",
+    "FoilColor": "Колір фольги",
+    "FoilElement": "Елементи тиснення фольгою",
+    "Foil": "Foil",
+    "Embossing": "Embossing",
+    "Debossing": "Debossing",
+    "FoilMax": "К-сть елементів тиснення фольгою",
+    "EmbossMax": "К-сть кліше конгреву",
+    "Code": "Code",
+    "PartTolPlusPct": "PartTolPlusPct",
+    "PartTolMinusPct": "PartTolMinusPct"
+  },
+  "parameters": {
+    "LongSide": 7,
+    "ShortSide": 3,
+    "MaxColorsPerSheet": 7,
+    "MinSheetsPerType": 100,
+    "CMYKPantoneMix": "no",
+    "UFNoneMix": "yes",
+    "BackNoneMix": "yes",
+    "VDSeparateMix": "no",
+    "FoilNoneMix": "yes",
+    "FoilMaterialMix": "yes",
+    "FoilClicheMix": "fc_any",
+    "EmbossMode": "emb_any",
+    "DebossMode": "deb_same",
+    "TolerancePlusPct": 15,
+    "ToleranceMinusPct": 0,
+    "TolPartsMax": 3,
+    "UseMakereadyNorms": "yes",
+    "MaxTypesPerPart": 2,
+    "BuyFoilCliches": "no",
+    "BuyEmbossCliches": "no",
+    "AllowPartialSheet": "no",
+    "StockEnabled": "no",
+    "StockParts": []
+  },
+  "updates": {
+    "manifest_path": "",
+    "github_repository": "slove4ick-labs/PPS-PrintPlanSolver"
+  },
+  "machine": {
+    "MaxFoilFlows": 8,
+    "OrientationTrigger": "foil"
+  },
+  "solver": {
+    "enabled": true,
+    "backend": "auto",
+    "workers": 8,
+    "group_time_limit_sec": 30,
+    "advisor_time_limit_sec": 10,
+    "scenario_time_limit_sec": 15,
+    "scenario_phase_b_sec": 4,
+    "price_time_limit_sec": 10,
+    "price_table": true,
+    "scenario_processes": 0,
+    "pair_scenarios": 10,
+    "search_enabled": "yes",
+    "calc_mode": "calc_medium",
+    "lns_time_sec": 40,
+    "det_wall_cap_sec": 0,
+    "deterministic": "yes",
+    "use_cache": "Ні",
+    "use_pool": "yes",
+    "blockers_enabled": "yes",
+    "alt_count": 2,
+    "alt_tolerance_pct": 2,
+    "blockers_time_limit_sec": 10,
+    "implied_cuts": "yes"
+  },
+  "foil_materials": {
+    "hologram": [
+      "голог",
+      "holo",
+      "райдуж",
+      "rainbow",
+      "iridescent",
+      "перелив"
+    ],
+    "rose_gold": [
+      "рожеве золот",
+      "рожевого золот",
+      "rose gold",
+      "rosegold"
+    ],
+    "silver": [
+      "срібн",
+      "silver",
+      "хром",
+      "chrome",
+      "алюмін",
+      "aluminium",
+      "aluminum"
+    ],
+    "gold": [
+      "золот",
+      "gold"
+    ],
+    "copper": [
+      "мідн",
+      "copper"
+    ],
+    "bronze": [
+      "бронз",
+      "bronze"
+    ],
+    "white": [
+      "біл",
+      "white"
+    ],
+    "black": [
+      "чорн",
+      "black"
+    ],
+    "burgundy": [
+      "бордов",
+      "burgundy",
+      "bordeaux",
+      "марсал",
+      "maroon",
+      "вишнев",
+      "cherry"
+    ],
+    "red": [
+      "червон",
+      "red",
+      "scarlet",
+      "кармін"
+    ],
+    "raspberry": [
+      "малинов",
+      "raspberry",
+      "фуксі",
+      "fuchsia",
+      "magenta"
+    ],
+    "pink": [
+      "рожев",
+      "pink"
+    ],
+    "orange": [
+      "помаранч",
+      "оранж",
+      "orange",
+      "морквян"
+    ],
+    "yellow": [
+      "жовт",
+      "yellow",
+      "лимон",
+      "lemon"
+    ],
+    "amber": [
+      "бурштин",
+      "янтар",
+      "amber"
+    ],
+    "green": [
+      "зелен",
+      "green",
+      "салат",
+      "оливк",
+      "olive",
+      "смарагд",
+      "emerald",
+      "м’ят",
+      "м'ят",
+      "мят",
+      "mint",
+      "лайм",
+      "lime"
+    ],
+    "turquoise": [
+      "бірюз",
+      "turquoise",
+      "тіфані",
+      "tiffany",
+      "аквамарин",
+      "aqua"
+    ],
+    "light_blue": [
+      "блакит",
+      "голуб",
+      "light blue",
+      "sky blue",
+      "небесн"
+    ],
+    "blue": [
+      "син",
+      "blue",
+      "navy",
+      "ультрамарин",
+      "сапфір",
+      "кобальт",
+      "cobalt"
+    ],
+    "violet": [
+      "фіолет",
+      "violet",
+      "purple",
+      "бузков",
+      "лілов",
+      "lilac",
+      "лаванд",
+      "lavender",
+      "пурпур"
+    ],
+    "gray": [
+      "сір",
+      "grey",
+      "gray",
+      "графіт",
+      "graphite",
+      "антрацит"
+    ],
+    "brown": [
+      "коричн",
+      "brown",
+      "шоколад",
+      "chocolate",
+      "кавов"
+    ],
+    "beige": [
+      "беж",
+      "beige",
+      "кремов",
+      "cream",
+      "слонов",
+      "ivory",
+      "пісочн",
+      "sand"
+    ],
+    "pearl": [
+      "перламут",
+      "pearl"
+    ],
+    "transparent": [
+      "прозор",
+      "transparent",
+      "clear",
+      "безбарвн"
+    ]
+  },
+  "scenarios": true,
+  "export_pdf": true,
+  "limits": {
+    "max_parts": 300
+  },
+  "lacquer_keywords": [
+    "лак",
+    "glossy",
+    "gloss",
+    "глянц",
+    "mat",
+    "мат",
+    "soft",
+    "софт",
+    "touch",
+    "uv",
+    "уф",
+    "varnish",
+    "lacquer",
+    "перламут",
+    "pearl",
+    "глітер",
+    "glitter",
+    "spot",
+    "спот",
+    "структур",
+    "текстур",
+    "sand",
+    "пісок",
+    "гліт",
+    "металік",
+    "metallic",
+    "blister",
+    "блістер",
+    "праймер",
+    "primer"
+  ]
+}

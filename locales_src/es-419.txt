@@ -1,0 +1,11 @@
+!name=Español (Latinoamérica)
+!fallback=es
+005 Verificación
+006 Autoverificación
+124 Tolerancia de tiraje
+189 Verificar libro de entrada
+198 Archivo de configuración
+207 Recordar mi configuración
+208 Restablecer configuración predeterminada
+241 Autoverificación del resultado
+251 Listo: {0} distribuciones, {1} hojas netas, estado: {2}, autoverificación: {3}

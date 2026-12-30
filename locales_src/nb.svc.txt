@@ -1,0 +1,723 @@
+263 Kalkulator for trykkplanlegging\nVersjon 3.8.0
+276 Gjeldende resultat
+277 Hovedresultat
+278 Varianter: parallelle prosesser (0 = automatisk)
+279 Varianter: maksimalt antall bryterpar
+280 Alternative oppsett per gruppe
+281 Alternativer: maksimalt antall ekstra ark, %
+282 Beregningsvarianter: tidsgrense per gruppe, s
+283 «Hva hindrer dette?»: tidsgrense per kontroll, s
+284 Oppsettspulje og hovedutvelgelsesmodell
+285 Analyse «Hva hindrer dette?»
+286 CPU-kjerner: 
+288 Fra 1 til 7
+289 Skriv inn tidsverdier i sekunder
+290 For eksempel
+297 Ikke tilgjengelig
+298 En bane er en kolonne
+305 Filen ble ikke funnet: 
+313 Lagre settings.json
+315 Kalkulatoren tolket
+322 Bruk alternativets innstillinger
+323 Fil: 
+327 To filer er opprettet:\n
+328 \nMappe: 
+332 er ikke mulig med de gjeldende innstillingene — 
+333 valgt: 
+335 opptil ~
+336  per delgruppe + finjustering 
+337 ; varianter — opptil ~
+338  per gruppe i hvert scenario
+339 Oppsettstyper: 
+340  (nedre grense 
+341 ; minimum bevist: 
+342 ) · nettoark: 
+343  · brudd: 
+344  oppsett, 
+348  s (
+350  · CP-SAT-kall: 
+351 , tidsgrensen ble nådd: 
+353 Ingen problemer funnet
+354 Ikke funnet
+358 UFULLSTENDIG
+367 Arkoppsett: delenes posisjoner er uendret gjennom hele opplaget. # = delenummer (se forklaringen til høyre).
+368 Fol.: — varmfolieprint (fylling — foliens farge, angis i hvert arks overskrift og i forklaringen; hvit — ingen folie, fiolett — fargen ble ikke gjenkjent). Preg.: — preging (klisjé). VL 1: / VL 2: — vannbaserte lakker for første / andre omgang på forsiden. UV: — UV-lakk på forsiden. Blå kant: heltrukket tykk — UV på forsiden, stiplet — UV bare på baksiden, dobbel — UV på begge sider. CMYK: — delens prosessfarger (en bokstav som mangler — fargen finnes ikke). P: — Pantone. Bakside: — farger på baksiden; Bakside VL 1: / Bakside VL 2: / Bakside UV: — lakker på baksiden. Lakker på begge sider vises også i arkets overskrift.
+369 Programversjon
+370 Antall oppsettstyper
+371 Beregningsmetode
+372 Tilgjengelige løsere
+373 Utilgjengelige løsere
+374 CPU-kjerner
+375 Reproduserbart resultat (deterministisk modus)
+376 CP-SAT-arbeidere
+377 Grupper startet fra hurtigbufferen
+378 Løserversjoner
+379 Sammenligning mellom datamaskiner
+380 Oppsett i puljen (alle grupper)
+381 Kompatible delgrupper
+382 Garantert nedre grense for oppsettstyper
+383 Avstand til nedre grense, oppsett
+384 Globalt minimum for antall oppsett bevist
+385 Antall oppsett etter heuristikken
+386 Antall brudd
+387 Deler med trykt antall som avviker fra bestillingen (innenfor toleranse)
+388 Maksimalt antall deler som kan avvike (N)
+389 Maksimalt antall oppsett for én del (faktisk)
+390 Deler med overskudd sendt til lager
+391 Overskudd til lager, stk.
+392 Delvise oppsett (tomme posisjoner)
+393 Totalt antall tomme posisjoner
+394 Folieklisjeer som skal kjøpes, totalt
+395 Totalt overskudd, stk.
+396 Totalt underskudd, stk.
+397 Omfordeling av opplag etter sammenslåing
+398 Behandlede deler
+399 Kontrollsum for inndataarbeidsboken (SHA-256)
+400 Beregningstid, s
+401 Orientering
+402 Kode:posisjoner
+403 Nytt artikkelnummer:posisjoner
+404 Antall farger
+406 Lakker
+407 Vannbasert lakk, 1. omgang: deler
+408 Vannbasert lakk, 2. omgang: deler
+409 UV-lakk: posisjoner
+410 UV-lakk: typer
+411 UV-lakk: deler
+412 Folie: posisjoner
+413 Folie: materialer
+414 Folie: typer
+415 Folie: deler
+416 Foliebaner
+417 Preging: posisjoner
+418 Preging: typer
+419 Preging: deler
+420 Bakside: posisjoner
+421 Bakside: deler
+422 Fordypet preging: posisjoner
+423 Fordypet preging: deler
+425 Minimum innenfor toleranse, stk.
+426 Maksimum innenfor toleranse, stk.
+427 Forskjell, stk.
+428 Forskjell, %
+429 Delens toleranse, %
+430 Oppsett som inneholder delen
+431 På oppsett
+432 Folieklisjeer (inndata)
+433 Maks. posisjoner på ett oppsett
+434 Klisjeer som skal kjøpes
+435 Gruppe
+436 Opplag, stk.
+437 Deler (nr.)
+438 Oppsett (heuristikk)
+439 Oppsett (resultat)
+440 Nedre grense (garantert)
+441 Gruppens minimum (eksakt modell)
+442 Bevist minimum
+443 Reserve over nedre grense, oppsett
+444 Forklaring av nedre grense
+445 Oppsett i puljen
+446 Beregningsstatus
+447 Hva som kan fjerne et oppsett (rådgiver)
+448 CP-SAT fase B: mål
+449 CP-SAT fase B: nedre grense
+450 CP-SAT fase B: gap
+451 Gruppe A
+452 Gruppe B
+453 Deler A
+454 Deler B
+455 Delpar
+456 Blokkerende faktor (par: regel)
+457 Innstillinger som kan fjerne blokkeringen
+458 Konklusjon
+459 Overskudd, stk.
+460 Forskjell fra hovedresultatet, ark
+461 Ark per fjernet oppsett
+462 Oppsett per gruppe
+463 Pareto (blant de funne)
+464 Status (v3.3.0)
+465 Alternativ
+466 Sammenlignet med hovedresultatet
+467 Oppsett i gruppen
+468 Del / regel
+469 Ingen grense for overskuddstoleranse (lager)
+470 Uten denne delen
+471 Årsak / foreslått endring
+472 Mål
+473 Verdi
+474 Regel
+476 Beskrivelse
+477 Kjøringsparametere (interne nøkler)
+478 Trinn
+479 Start, s
+480 Varighet, s
+481 CPU-tid, s
+482 CPU / varighet
+483 CP-SAT-kall
+484 PuLP-kall (HiGHS / CBC)
+485 Tidsgrensen ble nådd
+486 Optimum bevist
+487 CP-SAT: deterministisk tid
+488 CP-SAT: reell tid, s
+489 Sekunder per enhet deterministisk tid
+490 Sikkerhetsgrensen for reell tid ble utløst
+491 Antall
+492 Merknad
+493 Endret
+495 Forskjell fra hovedresultatet
+496 Hva som er endret
+497 Oppsettstyper ↔ nettoark (grønn = best, Pareto)
+498 Best (Pareto)
+499 Øvrige
+500 Oppsettstyper ↔ nettoark
+501 Arket «Hindringer»
+502 Lager
+503 Innenfor toleranse
+504 Underskudd utenfor toleransen
+505 Overskudd utenfor toleransen
+506 Ikke plassert (se «Problemer»)
+507 ubegrenset
+508 Ingen normer for maskinoppsett for 
+509  farger; gruppen med 
+511  (enkeltvis)
+512  · lager: ubegrenset overskudd
+515  · DELVIS: tomme posisjoner 
+516 , mating langs kolonner ↓
+517 , mating langs rader →
+518 posisjonene er faste gjennom hele opplaget
+519 Regel:
+836  (ulike elementer og deler uten folie tillatt)
+837  (ulike elementer, ingen deler uten folie)
+838  og ett folieelement (deler uten folie tillatt)
+839  og ett folieelement uten deler uten folie
+841 1 Innlesing av inndata og normer
+842 10 Excel-resultat
+843 11 Skjema-PDF
+844 12 Selvkontroll V01–V54
+845 2 Heuristikk
+846 3 Eksakt modell per gruppe
+847 4 Rådgiver «hva som fjerner et oppsett»
+848 5 Gruppeblokkering
+849 6 Kostnad for oppsett
+850 7 Alternative oppsett
+851 8 Hva som hindrer forbedring
+852 9 Beregningsvarianter
+853 CMYK og Pantone
+854 CP-SAT: minste antall oppsett, deretter ark
+855 Fordypet preging og ingen
+856 OR-Tools CP-SAT: minimum bevist globalt
+857 Skjema-PDF finnes, sider = oppsett
+858 «Alternative oppsett» (full kontroll v3.3.0): hvert oppsett fullstendig; farger, lakker, CMYK/Pantone, preging, fordypet preging, kompatibilitet, klisjeer, foliebaner; oppsettsgrense per del; alle deler i gruppen dekket; toleranse og felles N; ark inkl. maskinoppsett høyst +% av hovedresultatet
+859 «Klisjeer som skal kjøpes» = maks. posisjoner på ett oppsett − inndataklisjeer; uten kjøp — 0
+860 «Klisjéposisjoner for folie»: delens posisjoner på et oppsett overstiger ikke dette
+861 «Typereserve» finnes
+862 «Typereserve»: summen av oppsett = resultatet; grense ≤ oppsett; summen av grenser = «Kontroll»; grupper = uavhengig antall
+863 «Arktyper»: Kode og Nytt artikkelnummer — samme deler, rekkefølge og posisjoner som i «Deler på arket»; hver på en ny linje
+864 «Arktyper»: begge omgangene med vannbasert lakk / UV-lakk / Folie / Preging — posisjoner på arket; «Lakker» — per side; «…: deler» — «#Nr:posisjoner» for hver del
+865 «Kostnad for oppsett»: «Pareto = ja» bare for ikke-dominerte rader; raden for hovedresultatet = resultatet
+866 Delspesifikke toleranser: «Delens toleranse, %» = inndataverdiene
+867 Info
+868 Informasjon — ingen handling nødvendig
+869 Informasjon — store/små bokstaver, ekstra mellomrom og kyrilliske/latinske lookalikes gjør ikke en lakk eller folie annerledes
+870 Informasjon: 0 eller tomt = antall posisjoner for delen på et ark er ikke begrenset
+871 Informasjon: beregnet som i 3.6.7. Kolonnene «Foliefarge» og «Elementer for varmfolieprint» anbefales (konvertering: tools/convert_foil_columns.py)
+872 Informasjon; angi et opplag hvis delen trengs
+873 Ingen andre oppsett ble funnet
+876 Uten normer for maskinoppsett
+877 Uten den eksakte modellen (bare heuristikk)
+878 Vannbasert lakk, 1. omgang (bakside)
+879 Vannbasert lakk i 2. omgang og ingen
+880 Vannbasert lakk, 2. omgang (bakside)
+881 Varianter: «Forskjell i nettoark» = netto − hovedresultatets netto; «best (Pareto)» = ikke dominert; konklusjon ut fra nettoark
+882 Varianter: «standardinnstillinger» beregnes med samme metode som hovedresultatet
+883 Varianter: standardradens metode
+884 Varianter: første rad = hovedresultatet
+885 Varianter: forskjell i nettoark, Pareto, konklusjon
+886 Det ble ikke funnet varianter uten brudd som er bedre enn hovedresultatet.
+888 Inndataarbeidsboken er uendret (SHA-256 før = etter)
+889 Forskjellen og forskjellen i % er beregnet riktig
+890 En del på et hvilket som helst antall oppsett
+891 En del som er plassert på et ark, har ingen melding om at den ikke kan plasseres; et folieelement hvis klisjeer ikke fyller en bane, plasseres bare med kjøp av klisjeer eller et delvis ark (banen inneholder bare det og tomme posisjoner)
+892 Lagerdeler: bare de valgte delene har ingen overskuddsgrense; overskuddet telles ikke med i N; status «Lager»
+893 Deler med for- og bakside sammen med deler med bare forside
+894 Deler med og uten bakside — etter bryteren
+895 Deler fra ulike kompatibilitetsgrupper deler aldri ark
+896 Før det første «+» står forsiden, alt etter det er baksiden. Kontroller arket «Deler»
+897 Legg til et nøkkelord i settings.json → foil_materials, eller rett fargen (sølv / gull …)
+898 Legg til et nøkkelord i settings.json → foil_materials, eller rett navnet (sølv / gull …)
+899 Delens overskuddstoleranse, %
+900 Delens underskuddstoleranse, %
+901 Finjustering av 2–3 oppsett
+902 Ingen handling nødvendig; hvis delen har folie, fyll ut «Foliefarge»
+903 Heuristikk (eksakte løsere er slått av eller ikke installert)
+904 Folieelementer i én bane
+905 Ingen del har 0 stk. (unntatt uavhengig bekreftet «kan ikke plasseres» med en årsak i «Problemer»)
+906 Med normer for maskinoppsett
+907 Bruk «Bruk variant…» for å bruke en variants innstillinger.
+908 Kalkulator for oppsett
+909 Hvert oppsett: delposisjoner + tomme = arkposisjoner; tomme bare hvis et delvis ark er tillatt
+910 Ingen kolonner eller rader for «Maskinoppsett» / «Ark som skal leveres» i resultatet; ingen skjulte kolonner
+911 Foliefarge (som i filen)
+912 Maks. posisjoner på et ark (folie)
+913 Fordelingsmatrise = posisjoner × ark
+914 Blanding av CMYK og Pantone
+915 Deler med og uten folie på ett ark
+916 Deler med og uten vannbasert lakk i 2. omgang
+917 Trykt = summen over oppsett
+918 Beste varianter uten brudd (arket «Beregningsvarianter»):
+925 Underskudd, stk.
+926 Ingen to oppsett er identiske (de ville vært slått sammen)
+927 Det finnes ingen deler
+928 Det finnes ingen del med et opplag større enn null
+929 Ingen normfil
+930 Valgt
+931 Identiske elementer med ulike merknader regnes som ulike klisjeer — fjern merknaden hvis det er den samme klisjeen
+932 Anslag med de gjeldende innstillingene; det eksakte minimum er kjent etter beregningen
+933 Bryterpar og søk etter N / toleranse
+934 Kontroller verdien — det kan være et notat og ikke en lakk (deler med ulike «lakker» deler ikke ark)
+935 Kontroller antall farger i arket «Deler»; standard skilletegn er «;»
+936 Gi begge filene til AI-en: malen viser formatet, veiledningen betingelsene.
+937 Rådgiver: et brukt råd fjerner et oppsett
+938 Rådgiver: et brukt råd fjerner virkelig et oppsett
+939 Toleransebrudd
+940 Søk: minste N deler med toleranse uten brudd
+941 Søk: minste tilstrekkelige N deler med toleranse
+942 Regler for første og andre omgang med vannbasert lakk på hver side
+943 CMYK-/Pantone-regel (forside og bakside hver for seg)
+944 Regel for ulike foliematerialer
+945 Regel: deler med og uten folie på ett ark
+946 Hoppet over: opplag = 0
+947 Oppsettspulje: hovedmodell
+948 Oppsettspulje: innsamling
+949 Totaler i «Kontroll» = summer over oppsett
+950 Oppsummering
+952 Forskjell i nettoark
+953 Ulike foliematerialer
+954 Ingen enkelt del eller regel kunne fjerne et oppsett
+955 Standardinnstillinger (samme metode, kort tidsgrense)
+956 Statusen samsvarer med bruddene
+957 To filer er opprettet:
+958 Det finnes et skjema for hvert oppsett
+959 Skjema: antall farger i overskriften = «Arktyper»
+960 Skjema: etikettene Fol. / Preg. / Ford. / VL 1 / VL 2 / UV / CMYK / P / Bakside samsvarer med delen (forside og bakside)
+961 Skjema: ett foliemateriale per bane; grense for foliebaner
+962 Skjema: alle celler, delenumre = oppsettets posisjoner
+963 Skjemaer (Excel) uten «levering … ark»; skjemaoverskrifter viser bare nettoark
+964 Skjemaer: Kode, Nytt artikkelnummer og «Folie (farge)» i forklaringen = inndataarbeidsboken
+965 Skjemaer: forklaringen står til høyre for rutenettet etter en tom kolonne og overlapper ikke skjemaet
+966 Scenarier med én parameter
+967 Ja — globalt
+968 Begrepet «Nettoark» brukes i hele resultatet (det gamle begrepet mangler)
+969 Oppsett ↔ nettoark (grønn — best, Pareto)
+970 Opplag = 0 — raden hoppes over
+971 Opplaget for hvert oppsett ≥ minimum
+972 UV og ingen UV
+973 UV-lakk (bakside)
+974 UV-lakk: høyst én type per side; blandingsregel
+975 UV-lakk: posisjoner i «Arktyper» = posisjonene for UV-deler
+976 Obs
+977 Alle inndatadeler er i oversikten, opplagene stemmer
+978 Alle resultatark er til stede
+979 Alle blandinger tillatt
+980 Alle blandinger forbudt
+981 Filen .variants.json (knappen «Bruk variant») = arket «Beregningsvarianter»
+982 Filen .variants.json = arket «Beregningsvarianter»
+983 Farger (bakside)
+984 Farger (forside)
+985 Folie (klisjéelement)
+986 Folie og preging: posisjoner i «Arktyper» = deler
+987 Denne varianten kan ikke brukes som programinnstilling
+988 Kostnad for oppsett (oppsett ↔ ark)
+989 Delvis via en bryter; de gjenværende parene blokkeres av farger / lakker (faste regler)
+990 Hva du skal gjøre
+991 Hvis det er samme farge, beholder du bare fargen i kolonnen og flytter mønsteret / klisjeen til «Elementer for varmfolieprint»; hvis det er en annen folie (finish, merke), legger du den til i settings.json → foil_materials
+993 ingen endring
+994 uten brudd
+996 blågrå
+999 lilla
+1004 varianter slått av
+1005 slått av
+1006 dårligere på alle punkter
+1007 for −1 oppsett
+1008 heuristikk (bare reserve)
+1010 kjøp av klisjeer: nei
+1011 kjøp av klisjeer: ja
+1012 samme som de gjeldende innstillingene
+1014 med og uten bakside
+1015 fargen ble ikke gjenkjent
+1016 preging og ingen preging
+1018 bedre på alle punkter
+1019 lyseblå
+1020 sitron
+1022 minste antall ark bevist
+1023 best funnet innenfor tidsgrensen (ikke bevist)
+1024 best (Pareto)
+1025 påvirker ikke denne ordren: ingen delpar endrer kompatibilitet
+1026 ikke fastslått (tidsgrense)
+1027 ikke fastslått — øk grensen for «Hva som hindrer forbedring», og beregn på nytt
+1028 hjelper ikke (bevist)
+1029 ikke en hindring: en plan med 1 oppsett færre finnes også uten ettergivelser
+1030 ikke beregnet på nytt
+1031 ingen verdier å kontrollere
+1032 uforenlige deler
+1033 nei (bevist)
+1034 nei (kan være færre)
+1035 et identisk resultat garanteres bare med samme inndataarbeidsbok, samme innstillingsfil, samme løserversjoner og «Løserens hurtigbuffer» = Nei (eller tømt hurtigbuffer) på begge datamaskinene
+1036 oransjebrun
+1037 hovedresultat
+1040 foliebaner
+1041 søk uten resultat
+1042 regel
+1043 fjerner 1 oppsett
+1045 samme oppsett
+1046 annen fordypet preging
+1047 ulike UV-lakker
+1048 ulike pregeklisjeer
+1049 ulike vannbaserte lakker
+1050 ulike vannbaserte lakker i 2. omgang
+1051 ulike foliematerialer
+1052 lyserosa
+1053 lysegrå
+1054 mellomgrå
+1056 eldre format med separate omganger og vanlig vannbasert lakk
+1057 status: funnet innenfor grensen — en mindre verdi fungerte ikke innenfor den korte tidsgrensen, men umuligheten er ikke bevist
+1059 mørkegrå
+1060 folie og ingen folie
+1062 dette beviser IKKE at en slik toleranse er utilstrekkelig (øk grensen for varianter)
+1064 toleransebrudd — ikke bruk uten ettergivelser
+1065 arkkapasitet
+1067 delspesifikk toleranse — kolonnene PartTolPlusPct / PartTolMinusPct i inndataarbeidsboken
+1068 ikke noe ark
+1069 ikke en programparameter
+1070 ingen verdier å bruke
+1071 delspesifikk toleranse angis i inndatakolonnene PartTolPlusPct / PartTolMinusPct
+1072 hovedplan
+1073 ingen endringer
+1074 toleranse: 
+1075 nøyaktig opplag: 
+1076 nye par på arket: 
+1077 delte par: 
+1078 dårligere enn nr.
+1079 oppsett for +
+1080  nettoark (
+1081  ark per oppsett)
+1082 samme antall oppsett, −
+1083 samme antall oppsett, +
+1084  nettoark — dårligere
+1085 oppsett for −
+1086 ett oppsett færre
+1087 minste N deler med tillatt toleranse uten brudd
+1088 minste tilstrekkelige N deler med tillatt toleranse
+1089 minste overskuddstoleranse
+1090 minste underskuddstoleranse
+1091 Søk:
+1092 Kolonneveiledning
+1093 Eksempelveiledning
+1094 Tolkede eksempler
+1095 Betingelser
+1096 Inndataarbeidsboken ble ikke funnet: 
+1097 innenfor toleranse: 
+1098 innenfor toleranse, men over 
+1101 oppsett, nettoark 
+1102 oppsettstyper 
+1104 Fase B
+1105 informasjonsmelding
+1106 «Ja»
+1107 «Nei»
+1108 «Tillatt»
+1109 «Forbudt»
+1110 «Bare homogent ark»
+1111 «Ett element uten preging»
+1112 «Vilkårlig blanding»
+1113 «Sammen med deler uten fordypet preging»
+1114 «Bare ett element per bane»
+1115 «Ett element og deler uten folie»
+1116 «Ulike folieelementer uten vanlige deler»
+1117 «Ulike folieelementer og vanlige deler»
+1118 «Lett»
+1119 «Middels»
+1120 «Tung»
+1121 «Manuell»
+1124 Rapport: 
+1125 Selvkontroll: FEIL (
+1126 ) — se arket «Selvkontroll»
+1127 Selvkontroll OK (
+1128 Status: 
+1129  · selvkontroll OK (
+1130 Ferdig: 
+1131  oppsett, netto 
+1132  ark, status: 
+1133 , selvkontroll: 
+1134 Inndatamalen mislyktes: 
+1136 Betingelsesveiledning: 
+1137 Løserens hurtigbuffer er tømt (filer: 
+1138  (inaktiv: 
+1139  — anbefalt: “
+1141 Angitt av modusen “
+1143 ). Velg «Manuell» for å endre det.
+1144 standard 
+1145 for eksempel 
+1147  s per delgruppe + finjustering 
+1148 Fra 
+1150  sekunder. Standard 
+1152  (ikke i inndataarbeidsboken)
+1153 «Lagerdeler» = Nei
+1154 Maskinkonstant (settings.json → machine): maksimalt antall foliebaner (innsatser) = 
+1155 minimum bevist: 
+1158 Kunne ikke kontrollere oppdateringsdelingen:\n\n
+1159 Kunne ikke starte installasjonsprogrammet:\n\n
+1160 Installasjonsprogrammets komponent ble ikke funnet:\n
+1161 Fol.: 
+1166 UV: 
+1176 betingelsesveiledning
+1177 veiledning om format og behandling
+1178 Generert 
+1179 eksempelrader
+1180 arket «
+1181 hver rad viser
+1182 en støttet måte å angi på
+1183 Dette er ikke en ekte ordre
+1184 syntetisk
+1185 Oppgave
+1186 Konverter produksjonsregneark
+1187 Kalkulatoren leser bare dette arket
+1188 en tom celle betyr
+1189 Én del per rad
+1190 må være unik i arbeidsboken
+1191 Opplag
+1192 et helt antall stykker
+1193 noter dette i konverteringsrapporten
+1194 la stå tomt
+1195 Utdataene må være en .xlsx-fil med VERDIER
+1196 det må ikke være noen feil
+1197 Hver kolonne er dekket
+1198 eksempelrader: 
+1199 kalkulatoren hopper over
+1200 Hver rad har et nivå
+1201 bruk dette formatet
+1202 godtatt
+1203 kalkulatoren rapporterer
+1204 kalkulatoren gir en melding
+1205 utelatt fra beregningen
+1206 Malen inneholder ingen rader som kalkulatoren ville avvist
+1207 advarsler: 
+1208 informasjonsmeldinger: 
+1209 Se meldingene
+1210 viser hvordan kalkulatoren tolket hver rad
+1211 Malen inneholder ingen formler
+1212 Ordliste over foliefarger
+1213 Malen er uavhengig av de gjeldende beregningsinnstillingene
+1214 standardinnstillinger
+1215 Malen inneholder ULIKE eksempler, ikke en ekte ordre
+1216 dette er forventet
+1217 Krav til arbeidsboken
+1218 midlertidige filer
+1219 overskriftsrad
+1220 feil
+1221 Kolonneoverskrifter må være unike
+1222 Kolonnene kan stå i en hvilken som helst rekkefølge
+1223 Obligatoriske kolonner
+1224 Valgfritt
+1225 Helt tomme rader hoppes over
+1226 Kalkulatoren endrer ikke inndataarbeidsboken
+1227 Regler for dataregistrering
+1228 Tomt betyr
+1229 ekstra og harde mellomrom slås sammen
+1230 Store/små bokstaver og kyrilliske/latinske lookalike-bokstaver
+1231 gjør ikke navn
+1232 ulike
+1233 Forside / bakside
+1234 før det første «+» står forsiden
+1235 alt etter det er baksiden
+1236 Toleranseverdier er ALLTID prosent
+1237 Per kolonne
+1238 Et tomt navn
+1239 advarsel
+1240 Klisjégrense for folie
+1241 godtar IKKE
+1242 Godtas med en advarsel
+1243 Tvetydige oppføringer
+1244 kalkulatoren vil lese
+1245 Kalkulatorens meldinger
+1246 Arbeidsflyt
+1247 Lagre en .xlsx-arbeidsbok med verdier
+1248 Rader: 
+1249 Del:
+1250 Farger:
+1251 Folie:
+1252 Lakker:
+1258 {0} — motsatt
+1259 {0} (= standard)
+1260 {0}: Ja
+1261 {0}: Nei
+1262 FEIL: {0}
+1263 FEIL {0}
+1264 Felles N: gruppe {0} — varianten «nøyaktig opplag»
+1265 Alternative oppsett: gruppe {0}
+1266 Hva som hindrer forbedring: gruppe {0}
+1267 Kostnad for oppsett: gruppe {0}, {1}
+1268 {0} oppsett
+1269 {0} oppsett
+1270 Finjustering: trinn {0} (oppsett {1})
+1271 Varianter: {0}/{1} (prosesser: {2})
+1272 Varianter: {0}/{1}
+1273 Par og søk: {0}/{1} (prosesser: {2})
+1274 Par og søk: {0}/{1}
+1276 Resultat: {0}
+1277 Metode: {0}
+1278 Sammenligning: {0}
+1279 Feil: {0}
+1280 Rapport: {0}
+1281 Avbrutt av brukeren. Ufullstendige filer fjernet: {0}
+1282 Status: {0} · selvkontroll OK ({1}/{2}) · oppsett: {3} (nedre grense {4}) · nettoark: {5} · {6} s
+1283 Selvkontroll: FEIL ({0}) — se arket «Selvkontroll»
+1284 Resultatet besto ikke selvkontrollen: {0}
+1285 Oppsett: {0} (nedre grense {1}; minimum bevist: {2}) · nettoark: {3} · brudd: {4}
+1286   {0}. nr. {1} {2} — {3} oppsett, {4} nettoark
+1287 Tid: {0} · CP-SAT-kall: {1}, tidsgrensen ble nådd: {2}
+1288 {0} — {1} s ({2} %)
+1289 Advarsel: {0} løserkall ble stoppet av reell tid og ikke av den deterministiske grensen — denne delen av resultatet kan avvike på en annen datamaskin (arket «Tid per trinn»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; reserve PuLP/HiGHS/CBC (bare uten CP-SAT): øk rådgiverens tidsgrense.
+1290 Kontroll av inndataarbeidsboken: {0}
+1291 Variant nr. {0} «{1}» brukt: {2}
+1292 Fil: {0}. Velg en rad og klikk på «Bruk valgt».
+1293 Kalkulator for oppsett • Print Plan Solver {0}
+1294 Løserens hurtigbuffer er tømt (filer: {0}).
+1295 valgt: {0} (inaktiv: «Lagerdeler» = Nei)
+1296 valgt: {0}
+1297 Inndatamal: feil — {0}
+1298 Parameterne inneholder en feil: {0}
+1299 Filen ble ikke funnet: {0}
+1300 Innstillingsfil: {0}
+1301 settings.json er skadet ({0}) — standardinnstillinger ble brukt. Filen ble ikke endret.
+1302 user_settings.json er skadet ({0}) — standardinnstillinger ble brukt.
+1303 Innstillingene mine (user_settings.json) inneholder en feil: {0} — standardverdier ble brukt.
+1304 {0}–{1}, standard {2}
+1305 Fra {0} til {1} sekunder. Standard {2} s.
+1306 Angitt av modusen «{0}» ({1}). Velg modusen «Manuell» for å endre det.
+1307 CPU-kjerner: {0} — anbefalt: «{1}». {2}
+1308 opptil ~{0} {1} per delgruppe + finjustering {2}; varianter — opptil ~{3} per gruppe i hvert scenario
+1309 Maskinkonstant (bare settings.json → machine): maksimalt antall foliebaner (innsatser) = {0}.
+1310 «{0}»: «{1}» er ikke mulig med de gjeldende innstillingene — «{2}» ble valgt.
+1311 Nedtonet «{0}»: {1}.
+1312 Inaktiv «{0}»: {1}.
+1313 Print Plan Solver {0}. Den fullstendige endringsloggen finnes i CHANGELOG.md.
+1314 versjon {0}
+1315 Inndatamal: {0}
+1316 Betingelsesveiledning: {0}
+1317 Eksempelrader: {0}; kalkulatorens meldinger for malen: feil {1}, advarsler {2} (tilsiktet — se arket «Radveiledning»).
+1318 Mappe: {0}
+1320 {0} (ikke i inndataarbeidsboken)
+1321 Ikke utfylt: {0}
+1322 Eksakt modell (OR-Tools CP-SAT) per gruppe (heuristikk: {0} → {1} oppsett)
+1323 Eksakt modell ({0}) per gruppe (heuristikk: {1} → {2} oppsett)
+1324 {0} → heuristikk (bare reserve)
+1325 PuLP/HiGHS: highspy kunne ikke lastes: {0}
+1326 Oppsett før/etter: {0} → {1}; utenfor toleranse: {2}; over N med toleranse: {3}; nettoark: {4}
+1327 OK ({0}/{1})
+1328 VL omgang 1: {0}; VL omgang 2: {1}; UV: {2}
+1329 forside — {0}
+1330 bakside — {0}
+1332 OR-Tools CP-SAT: {0} flere deler med toleranse enn tillatt — øk «{1}», eller tillat blandinger
+1333 felles N fordelt mellom gruppene (rekker ikke til alle): gruppe — {0}
+1334 nedre grense nådd ({0})
+1335 For å få {0} i stedet for {1}: alternativ A — bare overskudd: {2}
+1336 Alternativ B — bare underskudd: {0}. Delspesifikk toleranse — kolonnene PartTolPlusPct / PartTolMinusPct, eller modusen «minste antall oppsett».
+1337 Alternativ B — bare underskudd: {0}
+1338 umulig selv med ettergivelser opptil {0} % av opplaget (bevist)
+1339 umulig selv med ettergivelser opptil {0} % av opplaget (ikke fastslått innenfor tidsgrensen)
+1340 «{0}» = Tillatt: +{1} par i gruppen, +{2} par med andre grupper (se «Beregningsvarianter» og «Gruppeblokkering»)
+1341 Færre enn {0} er umulig: så mange deler i gruppen er parvis uforenlige (farger, lakker, folie, preging).
+1342 bakside: {0}
+1343 {0} farger sammen > {1}
+1345 Fjernet av bryteren: {0}
+1346 gr. {0}: {1}
+1347 med samme antall oppsett, uten brudd og med høyst +{0} % ark — ble ikke funnet innenfor rådgiverens tidsgrense; grupper med toleransebrudd eller et delvis ark tas ikke i betraktning
+1348 ja: −{0} oppsett
+1349 {0} oppsett, nettoark {1}
+1350 Innenfor toleranse, men over {0} deler: trykt {1}, tillatt {2}
+1351 Innenfor toleranse, men over {0} deler
+1352 Opplaget er innenfor toleransen, men flere deler enn tillatt avviker fra det bestilte opplaget ({0}) — øk N, eller tillat blandinger
+1353 Folie er angitt i det eldre formatet «Foil» (farge og element i ett navn; rader: {0})
+1354 Ingen normer for maskinoppsett for {0} farger — gruppen med {1} farger ble brukt
+1355 {0}: trykt {1}, tillatt {2}
+1356 Deler: {0}, opplag: {1} stk., kompatible grupper: {2}, oppsett minst: {3}
+1357 Feil: {0}, advarsler: {1}. Arbeidsboken kan beregnes.
+1358 Feil: {0}, advarsler: {1}. Rett feilene i inndataarbeidsboken før du beregner.
+1359 «Elementer for varmfolieprint» = «{0}»: inneholder et notat / en dato «{1}»
+1360 «Klisjéposisjoner for folie» = {0} → 0 etter avrunding ned — ingen grense
+1361 «Klisjéposisjoner for folie» = {0}, men det er ikke angitt folie — tallet ignoreres og begrenser ikke plasseringen
+1362 «Foliefarge» = «{0}»: fargen ble ikke gjenkjent
+1363 «Foliefarge» = «{0}»: ligner «{1}», men har ekstra ord «{2}» — godtatt som et separat materiale (folierull) «{3}»
+1364 «Foliefarge» = «{0}»: ligner «{1}», men har ekstra ord «{2}»
+1365 Mer enn ett «+» i farger / lakker (rader: {0})
+1366 Elementer for varmfolieprint: identiske navn med ulik skrivemåte er slått sammen: {0}
+1367 Foliefarge (som i filen): identiske navn med ulik skrivemåte er slått sammen: {0}
+1368 Preging: identiske navn med ulik skrivemåte er slått sammen: {0}
+1369 Identiske farger med ulik skrivemåte er slått sammen: {0}
+1370 {0}: identiske navn med ulik skrivemåte er slått sammen: {1}
+1371 Behold bare fargen i kolonnen; mønsteret / klisjeen hører hjemme i «Elementer for varmfolieprint». Ellers er det et separat materiale «{0}»
+1372 {0}: «{1}» ser ikke ut som et lakknavn
+1373 Farger atskilt med komma — lest som separate farger (rader: {0})
+1374 Folie «{0}»: materialet ble ikke gjenkjent — godtatt som et separat materiale «{1}»
+1375 Folie «{0}»: navnet inneholder et notat / en dato «{1}»
+1376 Inndataarbeidsboken ble ikke funnet: {0}
+1377 oppsett {0}, nettoark {1}, overskudd {2} stk.
+1378 dårligere enn nr. {0}
+1379 toleranse: {0}
+1380 nøyaktig opplag: {0}
+1381 nye par på et ark: {0}
+1382 delte par: {0}
+1383 −{0} oppsett for +{1} nettoark ({2} ark per oppsett)
+1384 +{0} oppsett for −{1} nettoark
+1385 samme antall oppsett, −{0} nettoark
+1386 samme antall oppsett, +{0} nettoark — dårligere
+1387 ★ mest lønnsomme reduksjon av antall oppsett: {0}
+1388 Preging på arket: {0}
+1389 Folieelementer i én bane: {0}
+1390 Fordypet preging på arket: {0}
+1391 Overskuddstoleranse {0} %
+1392 Underskuddstoleranse {0} %
+1393 Minste antall ark per oppsett {0}
+1394 Toleranse for {0} deler
+1395 En del på høyst {0} oppsett
+1396 Blanding av CMYK og Pantone tillatt + overskuddstoleranse {0} %
+1397 Blanding av CMYK og Pantone tillatt + toleranse for {0} deler
+1398 Par: {0} + {1}
+1399 Søk: minste overskuddstoleranse {0}
+1400 Søk: minste underskuddstoleranse {0}
+1401 {0} = {1} (for øyeblikket {2})
+1402 kontrollerte verdier: {0}
+1403 status: ikke fastslått — ikke funnet innenfor {0} i den korte tidsgrensen
+1404 Råd for gruppe {0}, alternativ {1}: {2}
+1405 nr. {0} over {1} %
+1406 nr. {0} under {1} %
+1407 Ikke programinnstillinger: {0}
+1408 delvis: {0}
+1409 minimum {0}
+1410 inndata {0}, oversikt {1}
+1411 Hver del innenfor toleranse (+{0} % / −{1} %, delspesifikke toleranser)
+1412 Hver del innenfor toleranse (+{0} % / −{1} %)
+1413 Farger på hver side ≤ {0} og «Antall farger» = den største siden
+1414 Skjema: ett foliemateriale per bane{0}; grense for foliebaner
+1415 status {0}
+1416 grupper {0} / {1}
+1417 {0} duplikater
+1418 Deler med opplag ≠ bestilt ≤ N ({0}); «Innenfor toleranse» i «Oversikt over deler» = uavhengig telling
+1419 med toleranse: {0}, tillatt: {1}, «Innenfor toleranse»: {2}
+1420 sider {0}, oppsett {1}
+1421 kontrollerte råd: {0}
+1422 rutenett {0} kol., forklaring fra {1}
+1423 «Regler»: arkgeometri = kjøringsparametere ({0} × {1} = {2})
+1424 Hver del på høyst «Maksimalt antall oppsett per del» ({0}) oppsett; kolonnene i «Oversikt over deler» = uavhengig telling
+1425 maksimum: {0}
+1426 korte elementer: {0}
+1427 Gruppe {0} ({1} deler)
+1428 Gruppe {0} ({1} deler) — «nøyaktig opplag» (felles N)
+1429 oppsett: {0}
+1430 godtatte trinn: {0}
+1431 gruppe {0}: kjerne av umulighet, beregninger {1}, i kjernen {2}
+1432 gruppe {0}: {1}
+1433 prosesser: {0}
+1434 scenarier beregnet på nytt: {0}
+1435 identiske etter parametere (resultatet hentet fra det første): {0}
+1436 total tid for arbeidsprosesser {0} s

@@ -1,0 +1,67 @@
+264 Uppdatering tillgänglig
+265 Automatiska uppdateringar
+266 Du har den senaste versionen.
+267 Automatiska uppdateringar finns i den portabla EXE-versionen.
+268 En ny version är tillgänglig.
+269 Aktuell version:
+270 Ändringar:
+271 Zooma ut (Ctrl + −)
+272 Zooma in (Ctrl + +)
+273 Standardgränser
+274 Uppdatera listan från indataarbetsboken
+275 Ändringar som ska tillämpas
+287 Olika foliefärger i samma bana är inte tillåtna.
+291 0 = obegränsat
+292 ”Beräkningsvarianter”:
+293 Varianter: sökning efter minsta N / tolerans
+294 s
+295 till exempel 15 eller 0,5
+296 Inte tillgängligt: ”Alternativa upplägg” är inställt på 0
+300 Välj en rad.
+301 Välj exakt två filer (Ctrl+klicka).
+302 Kontrollera indata. Se loggarna och rapporten för detaljer.\n\n
+303 PDF-filen har inte skapats än. Kör först en beräkning.
+304 Det gick inte att spara user_settings.json
+306 Välj en fil
+307 Resultatarbetsbok
+308 Välj TVÅ resultatarbetsböcker
+309 Indatamall
+310 Schema-PDF
+311 Bearbetningen avbröts
+312 Mina inställningar
+314 Kontroll av indataarbetsboken
+316 Standardinställningarna har återställts.
+317 Beräkningen stoppas…
+318 Resultat: 
+319 Metod: 
+320 Jämförelse: 
+321 Välj en utdatamapp.
+324 Jämför resultat
+325 Regler för senaste körningen
+326 Beräkning pågår
+329 settings.json: header_row måste vara ett heltal som är större än eller lika med 1
+330 Obligatoriska värden saknas: 
+331 Ange ett tal
+334  (inaktivt: ”Lagerdetaljer” = Nej)
+346 Tider: 
+815 till exempel 3
+816 Tillämpa variant
+817 ange sekunder som tal
+818 Fel vid automatisk uppdatering
+819 ett JSON-objekt förväntades
+820 Det gick inte att starta installationsprogrammet:\n\n
+821 Det gick inte att förbereda uppdateringen:\n\n
+822 Det gick inte att förbereda installationsprogrammet:\n\n
+823 Installationskomponenten hittades inte:\n
+824 Resultatet klarade inte självkontrollen: 
+825 Det gick inte att ta bort det tillfälliga uppdateringsprogrammet
+826 Det gick inte att skriva uppdateringsloggen
+827 Det gick inte att kontrollera uppdateringsmappen på nätverket:\n\n
+828 \nSkicka inte till tryck — se bladet ”Självkontroll”.
+829 \nDina sparade inställningar skrivs över med standardinställningarna.
+830 Par av omkopplare som ändrade resultatet mest; 0 = beräkna inte.
+831 0 = automatiskt: upp till 4 processer, en per 2 processorkärnor; 1 = i följd.
+832 CP-SAT-arbetare. I deterministiskt läge avgör detta antal (inte datorns kärnor) resultatet.
+833   (för en annan användare: placera den bredvid programmet — den har företräde framför settings.json)
+834 Hur många andra upplägg med samma antal uppläggtyper som ska visas (bladet ”Alternativa upplägg”); 0 = sök inte.
+835 För jämförelse med en annan dator: ”Lösarens cache” = Ja — beräkningens start beror på tidigare körningar på den här datorn. För identiska resultat på båda datorerna ställer du in ”Lösarens cache” = Nej (fliken ”Lösare och tid”) och beräknar om.

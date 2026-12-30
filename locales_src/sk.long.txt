@@ -1,0 +1,286 @@
+521 Neposielajte do tlače — pozrite si hárok „Autokontrola“
+523 Stiahnuť a nainštalovať aktualizáciu teraz? Aplikácia sa reštartuje; nastavenia, šablóny, vstupné/výstupné údaje a protokoly zostanú zachované.
+524 Pred inštaláciou aktualizácie počkajte na dokončenie výpočtu.
+525 Inštalácia je dostupná iba v prenosnej zostave EXE pre Windows.
+526 Nepodarilo sa určiť súbor EXE aplikácie na reštart.
+527 Celý balík aplikácie je potrebné znova rozbaliť.
+528 Obnoviť na 100 % (Ctrl + 0). Na zmenu mierky použite Ctrl + koliesko myši.\nMierka a motív sa ukladajú, keď je zapnuté „Pamätať si moje nastavenia“.
+529 Zastaví výpočet v ktorejkoľvek fáze. Čiastočne zapísané súbory tohto behu sa odstránia.
+530 Počet rozložení, porušení a najlepších alternatív sa tu zobrazí po výpočte.
+531 Rýchla kontrola bez spustenia výpočtu: duplicitné názvy, prázdne náklady, podozrivé laky alebo fólia a príliš veľa farieb.
+532 Vyberte riadok z hárka „Varianty výpočtu“, aby sa jeho nastavenia skopírovali na kartu Parametre.
+533 Vyberte dva súbory PrintPlan_*.xlsx na porovnanie typov rozloženia, nákladov a umiestnenia dielov.
+534 Rôzne prvky fólie; žiadne diely bez fólie
+535 Maximálny počet farieb na hárku (bez vodného laku; max. 7)
+536 Miešať diely s lícom a rubom s dielmi iba s lícom
+537 Miešať diely s vodným lakom a bez neho v druhom prechode
+538 Vodný lak v druhom prechode. Zakázané (predvolené): každý diel na hárku musí používať rovnaký lak druhého prechodu alebo žiadny. Povolené: druhý prechod môžu vyžadovať iba niektoré diely, ale dva rôzne laky druhého prechodu zostávajú nezlučiteľné.
+539 V stĺpcoch Colors, v oboch stĺpcoch vodného laku a v Lacquer_UF text za „+“ popisuje rub. Predvolene povolené: diely tlačené na rube môžu zdieľať hárok s dielmi iba s lícom.
+540 Miešať diely s razbou fólie a bez nej na jednom hárku
+541 Rôzne materiály fólie (striebro + zlato) na jednom hárku
+542 Prvky fólie (klišé) v jednom páse (stĺpci)
+543 Maximálny počet typov rozloženia na diel (0 = bez obmedzenia)
+544 Pracovné vlákna CP-SAT (pevné v deterministickom režime)
+545 Hlavný výpočet: časový limit na skupinu dielov, s
+546 Poradca „Odstrániť typ rozloženia“: časový limit na možnosť, s
+547 Varianty: spresniť počet hárkov po minimalizácii typov rozloženia, s
+548 „Náklady na typ rozloženia“: časový limit na počet rozložení, s
+549 Spresniť 2–3 typy rozloženia: časový limit na skupinu, s (0 = vypnuté)
+550 Slabší PC (do 4 jadier, 8 GB RAM): kratšie limity a 4 pracovné vlákna. Varianty sa stále počítajú paralelne. Zásobník rozložení a spresňovanie sú zapnuté, takže počet typov rozloženia je zvyčajne rovnaký ako v režime Stredný; počet hárkov môže byť mierne vyšší.
+551 Bežný kancelársky PC (4–8 jadier): vyvážené nastavenia. Predvolené.
+552 Výkonný PC (8+ jadier, 16+ GB): dlhšie limity, 16 pracovných vlákien, viac spresňovania, 3 alternatívy a viac dvojíc prepínačov pre lepšie výsledky a viac možností; výpočty trvajú niekoľkonásobne dlhšie.
+553 Všetky limity a počty nastavte ručne (polia nižšie sa stanú upraviteľnými).
+554 Predvoľby Ľahký / Stredný / Ťažký nastavujú časové limity, pracovné vlákna CP-SAT, alternatívy a dvojice prepínačov (polia nižšie sú iba na čítanie). V ručnom režime upravte polia nižšie.\nRežim nezávisí od počtu jadier CPU, takže rovnaký režim dáva rovnaký výsledok na akomkoľvek PC; pomalšie PC potrebujú viac času. Odporúčanie podľa počtu jadier sa zobrazuje vpravo.
+555 Časové limity presných riešičov. Vyšší limit môže zlepšiť výsledok (menej hárkov na vydanie),\nale trvá dlhšie. Počet typov rozloženia sa zvyčajne dokáže v priebehu sekúnd.
+556 Skladové diely (označte diely zo vstupného zošita):
+557 Vyberte skladové diely, ktoré možno vytlačiť nad objednaný náklad bez limitu tolerancie navyše (prebytok ide na sklad). Platí, ak je „Skladové diely“ nastavené na Áno.
+558 Hľadá minimálne N a minimálnu toleranciu navyše/menej, ktoré odstránia porušenia alebo jeden typ rozloženia.
+559 Vo vstupnom zošite „+“ v Colors / vodný lak 1. prechod / vodný lak 2. prechod / Lacquer_UF oddeľuje líc (pred „+“) od rubu (za „+“).\nLimity farieb, CMYK/Pantone, každý prechod vodného laku a UV lak sa kontrolujú samostatne pre každú stranu.
+560 Áno (predvolené): rovnaký vstup a nastavenia dávajú rovnaký výsledok na akomkoľvek PC, s pevným počtom pracovných vlákien CP-SAT a deterministickými časovými limitmi. Nie: rýchlejšie na viacjadrových PC, ale výsledky sa môžu medzi behmi mierne líšiť.
+561 Predvolené: Nie (v3.6.3). Výsledky závisia iba od vstupného zošita a nastavení. Áno: najlepšie rozloženia sa ukladajú do priečinka vyrovnávacej pamäte vedľa aplikácie a používajú sa ako východisko pre ďalší výpočet tej istej zákazky (aj po zmene nastavení, ak rozloženie zostáva platné).
+562 Áno: všetky rozloženia nájdené heuristikou, presným modelom, vyrovnávacou pamäťou, behmi pre jednotlivé diely a dvojice sa zhromaždia do zásobníka; samostatný model vyberie najlepšiu kombináciu typov rozloženia a nákladov.
+563 Áno: pridá hárok „Prekážky“, ktorý ukazuje, ktorý diel alebo pravidlo bráni odstráneniu typu rozloženia.
+564 Od 1 do 7. Hárok nemôže obsahovať viac ako 7 farieb (vodný lak má samostatnú sekciu).
+565 Vždy zadávajte percentá: 15 alebo 15 % znamená 15 %; 0,5 znamená 0,5 %. Do 999 999 999 % (prakticky neobmedzené).
+566 Vždy zadajte percento. 0 zakazuje tlač menej; 100 alebo viac umožňuje tlač až po 1 kus (diel nemôže mať nulový náklad).
+567 Tolerancia sa vzťahuje najviac na N dielov (vyberá ich program); všetky ostatné diely sa tlačia v presne objednanom množstve.\nNávrhy nájdete v hárkoch „Rezerva typov“, „Blokovanie skupín“ a „Náklady na typy“.
+568 Rozmiestni diely na hárky. Vstupný zošit sa nemení; výsledky sa ukladajú do samostatného súboru.
+570 Áno: vybrané skladové diely možno vytlačiť nad objednaný náklad bez limitu tolerancie navyše; prebytok ide na sklad a nezapočítava sa do N.\nNie (predvolené): pre všetky ostatné diely platí bežná tolerancia.
+571 Nie (predvolené): stĺpec „Pozície klišé na razbu fólie“ obmedzuje počet pozícií, ktoré môže diel zaberať na hárku, na počet klišé.\nÁno tento limit vypne a umožní nákup ďalších klišé; počet na nákup sa zobrazí v stĺpci „Klišé na fóliu na nákup“ na hárku „Prehľad dielov“.\nTento stĺpec platí iba pre diely s fóliou (stĺpec „Farba fólie“ alebo starý stĺpec Foil).
+572 Alternatíva môže použiť až o toto percento viac hárkov (vrátane prípravy stroja) než hlavný výsledok.
+573 Vo vstupnom zošite „+“ v Colors, v stĺpcoch vodného laku 1. a 2. prechodu a v Lacquer_UF oddeľuje líc (pred „+“) od rubu (za „+“).\nKaždý prechod vodného laku, limit farieb, CMYK/Pantone a UV lak sa kontrolujú samostatne pre každú stranu.
+574 Zapnuté: vaše nastavenia, časové limity, mierka a motív sa ukladajú do user_settings.json a pri ďalšom spustení majú prednosť pred predvolenými (settings.json).\nVypnuté: aplikácia sa vždy spustí s predvolenými nastaveniami.
+575 Obnoví všetky polia na predvolené hodnoty (settings.json). Vyžaduje sa potvrdenie.
+576 Odstráni uložené rozloženia z priečinka vyrovnávacej pamäte. Ďalší výpočet začne od nuly.
+577 Vytvorí vo vybranom priečinku šablónu vstupného zošita s príkladmi platných hodnôt v každom stĺpci a príručku podmienok (.md). Tieto súbory možno odovzdať AI na prevod tabuliek manažérov do formátu kalkulačky.
+578 Otvorí priečinok aplikácie a označí súbor nastavení (user_settings.json alebo settings.json), aby ste ho mohli zdieľať s iným používateľom na porovnanie výsledkov.
+579 Stĺpec „Farba fólie“ (alebo starý stĺpec Foil). Úroveň HÁRKA: Povolené umožňuje dielom s fóliou a bez nej zdieľať hárok; Zakázané vyžaduje, aby hárok obsahoval iba diely s fóliou alebo iba diely bez fólie.\nČi môžu diely bez fólie zdieľať pás, určuje „Prvky fólie v jednom páse“.
+580 Materiál fólie pochádza zo stĺpca „Farba fólie“ a normalizuje sa podľa slovníka materiálov (napríklad Strieborná). Pás vždy používa jeden materiál.
+581 Pás je stĺpec pozdĺž dlhšej strany hárka. Rôzne farby fólie nikdy nemôžu zdieľať pás.\n„Jeden prvok fólie v páse“ povoľuje iba ten istý prvok.\n„Jeden prvok fólie a diely bez fólie“ povoľuje jeden prvok a diely bez fólie.\n„Rôzne prvky fólie; žiadne diely bez fólie“ povoľuje rôzne prvky, ale žiadne diely bez fólie.\n„Rôzne prvky fólie a diely bez fólie“ (predvolené) povoľuje všetko spolu.\nAk nie je dosť klišé na vyplnenie pásu (prvý a tretí režim), dokúpte klišé alebo povoľte čiastočný hárok.
+582 Umožňuje dielom používajúcim iba farby CMYK zdieľať hárok s dielmi Pantone.
+583 Stĺpec Lacquer_UF. Dva rôzne UV laky sa nikdy nemôžu použiť na rovnakom hárku.
+584 Stĺpec Embossing. Homogénny: všetky diely používajú rovnaké klišé alebo žiadne. Jeden prvok bez razby: jedno klišé možno kombinovať s dielmi bez razby. Ľubovoľná zmes (predvolené): rôzne klišé a diely bez razby môžu zdieľať hárok.
+585 Stĺpec Debossing. Homogénny (predvolené): všetky diely používajú rovnakú hodnotu slepotlače alebo žiadnu. Zmiešaný režim povoľuje jednu hodnotu slepotlače spolu s dielmi bez slepotlače.
+586 Normy prípravy stroja zo zošita noriem: percento z množstva rozloženia podľa kroku množstva a počtu farieb.
+587 Tolerancia navyše/menej sa vzťahuje najviac na tento počet dielov v zákazke. Všetky ostatné diely sa tlačia v presne objednanom množstve. Aplikácia vyberie, ktoré diely dostanú toleranciu.
+588 Maximálny počet rôznych typov rozloženia (T1, T2, …), na ktorých sa môže objaviť ten istý diel. 1 znamená, že každý diel je na jednom type rozloženia; 0 znamená bez obmedzenia; predvolená hodnota je 2. Toto obmedzenie platí pre heuristiku, presný model, varianty a autokontrolu (V49).
+589 Iba pre ZVYŠKOVÝ hárok: použite, keď diel nedokáže sám vyplniť hárok (napríklad preto, že má iba dve klišé na fóliu) a plný hárok by vyžadoval ďalší typ rozloženia alebo by porušil toleranciu.\nÁno povoľuje jeden čiastočný typ rozloženia na skupinu zlučiteľných dielov; prázdne pozície sa minimalizujú (v schéme sa zobrazia ako „○ prázdna pozícia“).\nNie (predvolené): zlučiteľné diely vyplnia zostávajúce pozície podľa pravidiel tolerancie (N dielov s toleranciou a „Skladové diely“).
+590 „Čiastočný zvyškový hárok“ sa vzťahuje iba na zvyšný diel, ktorý nedokáže sám vyplniť hárok (pozrite popis poľa).
+591 „Maximálny počet typov rozloženia na diel“ obmedzuje, na koľkých rôznych typoch rozloženia sa môže objaviť ten istý diel (0 znamená bez obmedzenia).
+592 Zastaviť výpočet? Výsledok tohto behu sa neuloží.
+593 Tento výsledok nemá varianty (výpočet bol spustený bez variantov).
+594 Vyberte, kam sa uloží vstupná šablóna a príručka podmienok
+595 „Skladové diely“ je Áno, ale nie je vybraný žiadny diel (pozrite kartu „Náklad, tolerancia, príprava stroja“).
+596 Moje nastavenia boli uložené (user_settings.json).
+597 „Pamätať si moje nastavenia“ je vypnuté; nabudúce sa použijú predvolené hodnoty.
+598 Obnoviť všetky parametre, časové limity a štruktúru údajov na predvolené hodnoty?
+599 Vyberte existujúci zošit Excelu (nie dočasný súbor ~$…).
+600 Nastavenia boli použité na karte Parametre.\nSpustite „Vytvoriť tlačový plán“, aby sa s týmito nastaveniami vygeneroval úplný výsledok.
+601 Pravidlá pre vybraný zošit a aktuálne nastavenia
+602 Výpočet stále prebieha. Zrušiť ho a ukončiť aplikáciu?
+603 Aktuálne nastavenia sa líšia od predvolených (settings.json).\n\nUložiť ich do user_settings.json a zobraziť tento súbor? „Pamätať si moje nastavenia“ sa zapne.\nNie — zobraziť predvolený settings.json (NEZODPOVEDÁ aktuálnym nastaveniam).
+604 \nOdovzdajte AI oba súbory: šablóna ukazuje formát, príručka vysvetľuje pravidlá.
+605 settings.json sa nenašiel; použili sa predvolené nastavenia. Uložte ich tlačidlom „Uložiť settings.json“.
+606 settings.json: prázdna hlavička stĺpca pre 
+607 settings.json: dva stĺpce majú rovnakú hlavičku
+608 settings.json: názov hárka s dielmi (sheets → parts) nemôže byť prázdny
+609 deterministické časové jednotky (≈ sekundy na PC s 8 jadrami; dlhšie na pomalšom PC)
+610 Najlepšie alternatívy bez porušení (pozrite hárok „Varianty výpočtu“):
+611 Ak chcete použiť nastavenia alternatívy, použite „Použiť alternatívu…“.
+612 Nenašli sa žiadne alternatívy bez porušení, ktoré by boli lepšie ako hlavný výsledok.
+613  volaní riešiča bolo zastavených časovým limitom reálneho času, nie deterministickým limitom; táto časť výsledku sa môže na inom PC líšiť (pozrite hárok „Časy etáp“). Pre CP-SAT nastavte settings.json → solver → det_wall_cap_sec = 0; pre záložný PuLP/HiGHS/CBC (bez CP-SAT) zvýšte časový limit poradcu.
+614 Hárok obsahuje {L} pásov × {S} pozícií na pás = {POS}. Pás je línia v smere podávania: {SPOS}. Bez fólie je mriežka {PLAIN}; s fóliou je {FOILG} (pás prebieha po stĺpci pozdĺž širšej strany hárka). Hárok sa podáva širšou hranou dopredu a neotáča sa. Každá pozícia si počas celého nákladu zachováva ten istý diel. Schéma a PDF označujú každú pozíciu a zobrazujú fóliu, razbu, vodný/UV lak, farby CMYK/Pantone a procesy na rube. Okraje buniek označujú, na ktorej strane je UV lak; výplne fólie zobrazujú skutočný materiál fólie (biela znamená bez fólie; fialová znamená neznámy).
+615 V stĺpcoch Colors, v oboch stĺpcoch vodného laku a v Lacquer_UF text pred „+“ popisuje líc a text za ním rub. Dva stĺpce vodného laku nezávisle určujú prvý a druhý prechod. Fólia sa nedelí podľa strán. Limity farieb, zlučiteľnosť CMYK/Pantone a pravidlá lakov sa kontrolujú samostatne pre každú stranu; pravidlá rubu platia iba pre diely s tlačou na rube. Príprava stroja používa počet farieb väčšej strany. Výsledky a schémy zobrazujú oba prechody vodného laku, UV lak a farby podľa strán. Prepínač určujúci, či sa diely s tlačou na rube môžu miešať s dielmi iba s lícom, je predvolene zapnutý.
+616 Farby zo vstupného stĺpca sa kombinujú v rámci hárka a kontrolujú sa samostatne pre líc a rub. Štandardným oddeľovačom je bodkočiarka; čiarky sa akceptujú s upozornením. CMYK znamená Cyan, Magenta, Yellow a Black. Každá strana môže používať najviac nastavený limit farieb a nikdy viac ako sedem farieb. Diel, ktorý limit prekračuje sám, nemožno umiestniť. Názvy farieb sa normalizujú podľa veľkosti písmen, medzier a bežných podobných znakov azbuky/latinky. Lomka, ampersand, „a“ alebo jeho ukrajinský ekvivalent medzi názvami sa nepovažuje za oddeľovač a vyvolá upozornenie.
+617 Ak je to povolené, diel používajúci iba farby CMYK môže zdieľať hárok s dielom používajúcim farby Pantone. Ak je to zakázané, musia sa tlačiť na samostatných hárkoch. Limit počtu farieb platí vždy.
+618 Vodný lak sa zadáva v samostatných stĺpcoch pre prvý a druhý prechod; „+“ nezávisle oddeľuje líc a rub v každom stĺpci. Na každej strane musia diely používať rovnaký lak prvého prechodu (alebo ho všetky vynechať). Rôzne pomenované laky v stĺpci druhého prechodu nikdy nemôžu zdieľať hárok. Predvolene sa diely vyžadujúce druhý prechod nemôžu miešať s dielmi, ktoré ho nevyžadujú; zapnutím prepínača sa povolí toto miešanie prítomnosti/neprítomnosti, ak je pomenovaný lak druhého prechodu inak rovnaký. Názvy sa normalizujú podľa veľkosti písmen, nadbytočných medzier a bežných podobných znakov azbuky/latinky.
+619 Ak je to povolené, diely s UV lakom môžu zdieľať hárok s dielmi bez UV laku. Ak je to zakázané, hárok musí obsahovať jeden spoločný typ UV laku alebo iba diely bez laku. Dva rôzne typy UV laku nikdy nemôžu zdieľať hárok.
+620 Diel je razený fóliou, keď je vyplnený stĺpec Farba fólie (alebo starý stĺpec Foil). Ak je to povolené, diely s razbou fólie a bez nej môžu zdieľať hárok. Ak je to zakázané, hárok musí obsahovať iba diely s razbou fólie alebo iba diely bez fólie.
+621 Materiál fólie sa číta zo stĺpca Farba fólie a normalizuje sa podľa slovníka materiálov fólie; napríklad „Strieborná“ a „strieborná fólia“ sa zhodujú so striebrom. Hodnota sa rozpozná, iba ak celá bunka pomenúva jeden materiál zo slovníka; nadbytočné slová vytvoria samostatný nerozpoznaný materiál a upozornenie. Staré hodnoty Foil sa normalizujú podľa názvu farby, zatiaľ čo neznáme názvy zostávajú odlišné. Slová označujúce pozíciu neovplyvňujú identitu materiálu. V jednom páse je povolený jeden materiál fólie. Rôzne pásy môžu používať rôzne materiály, iba ak je tento prepínač zapnutý; inak je celý hárok obmedzený na jeden materiál. Čiastočne prázdne pásy fólie podporujú iba príslušné režimy prvkov fólie.
+622 Pás je stĺpec prebiehajúci pozdĺž širšej strany hárka. Prvok fólie je normalizovaný materiál plus hodnota Prvky razby fólie; prázdny vzor znamená, že prvkom je samotný materiál. Vo starom formáte Foil môžu rôzne označenia pozícií definovať rôzne prvky. Pás nikdy nesmie miešať materiály fólie. Štyri režimy určujú, či pás môže obsahovať jeden alebo viac prvkov fólie a či ho môžu zdieľať diely bez fólie. V režimoch vyžadujúcich plný pás fólie si nedostatok klišé vyžaduje dokúpenie klišé alebo zapnutie čiastočného zvyškového hárka; inak sa diel nedá umiestniť. Staré hodnoty prepínačov sa mapujú na zodpovedajúce aktuálne režimy.
+623 Vyplnená bunka Embossing identifikuje razbiace klišé. „Iba homogénny hárok“ vyžaduje, aby všetky diely na hárku mali rovnaký prvok razby alebo žiadny. „Jeden prvok bez razby“ povoľuje jeden prvok spolu s dielmi bez razby. „Ľubovoľná zmes“ povoľuje rôzne prvky a diely bez razby. Staršie nastavenia EmbossNoneMix sa s upozornením prevedú na ekvivalentný aktuálny režim.
+624 Stĺpec Debossing identifikuje proces slepotlače. V predvolenom homogénnom režime hárok obsahuje jednu spoločnú hodnotu slepotlače alebo iba diely bez slepotlače. Zmiešaný režim povoľuje jednu hodnotu slepotlače spolu s dielmi bez nej. Rôzne hodnoty slepotlače nikdy nemôžu zdieľať hárok.
+625 Pozície klišé na fóliu je maximálny počet pozícií tohto dielu na jednom type hárka. Hodnoty ako „10+10“ sa sčítajú; zlomky sa zaokrúhľujú nadol. Prázdna hodnota alebo nula po zaokrúhlení znamená bez obmedzenia, pričom kladný zlomok zaokrúhlený na nulu vyvolá upozornenie. Pri dieloch bez fólie sa limit ignoruje.
+626 Ak je nákup ďalších klišé na fóliu vypnutý (predvolené), vstup Pozície klišé na fóliu obmedzuje, koľko pozícií dielu sa môže objaviť na jednom type hárka. Keď je zapnutý, tento limit sa zruší; prehľad dielov uvádza maximálny počet pozícií a ďalšie klišé na nákup. Vstupný limit platí iba pre diely s hodnotou Farba fólie (alebo starý Foil).
+627 Predvolene musí každá pozícia hárka obsahovať diel. Ak limit klišé na fóliu zanechá pozície nevyplnené, zlučiteľné diely ich môžu vyplniť podľa pravidiel tolerancie a skladu. Ak sú povolené čiastočné zvyškové hárky, presný model CP-SAT môže ponechať pozície prázdne najviac na jednom type hárka na skupinu zlučiteľnosti, a to iba vtedy, keď je to potrebné na zníženie počtu typov alebo na vyhnutie sa porušeniu tolerancie; prázdne pozície sa minimalizujú. Heuristika používa čiastočné hárky iba vtedy, keď by sa diel inak nedal umiestniť. Prázdne pozície sú v schémach označené a započítané v správe o typoch hárkov. Záložné riešiče PuLP/HiGHS/CBC čiastočné hárky nevytvárajú.
+628 Keď je zapnutý skladový režim, vybrané diely možno vytlačiť nad ich objednaný náklad bez hornej hranice tolerancie; prebytok je sklad a nečerpá spoločnú rezervu pre diely vytlačené v rámci tolerancie. Podprodukcia sa do tejto rezervy stále počíta. Skladové diely môžu pomôcť vyplniť hárok, keď ho iný diel nedokáže vyplniť sám. Vybrané názvy chýbajúce vo vstupe sa ignorujú s upozornením.
+629 Počet pásov fólie nemôže prekročiť {L} pásov rozloženia ani limit {MF} staníc fólie stroja. Účinný limit pre tento beh je {FF}. Používatelia nemôžu túto konštantu stroja meniť. Schémy, legendy a PDF podporujú ľubovoľný nastavený počet pásov.
+630 Tolerancie navyše a menej sú vždy percentá. Diel môže byť mimo tolerancie, iba ak patrí medzi najviac N dielov, ktoré smú toleranciu použiť; všetky ostatné diely sa musia presne zhodovať s objednaným množstvom. Riešič vyberá, ktoré diely rezervu využijú. Tolerancia sa kontroluje na čistých hárkoch, žiadny diel nesmie mať nulový výstup a porušenia sa hlásia s príčinou. Prehľad dielov označuje presné množstvá ako OK a diely využívajúce toleranciu samostatne.
+631 Program automaticky vyberá tlačový náklad pre každý typ hárka. Množstvo typu nemôže byť nižšie ako nastavený minimálny počet čistých hárkov.
+632 Diel sa môže objaviť na najviac N rôznych typoch hárkov. N = 1 ponechá celý jeho náklad na jednom rozložení; N = 0 znamená bez obmedzenia a predvolená hodnota je 2. Tento limit platí počas celého plánovania, presného riešenia, analýzy nákladov, rád a variantov výpočtu. Prehľad dielov zobrazuje skutočný počet a názvy typov; nezávislá autokontrola limit overuje. Nižší limit môže zvýšiť počet typov, prebytok alebo porušenia tolerancie.
+633 Príprava stroja sa počíta ako percento z čistých hárkov typu hárka pomocou templates/makeready_norms.xlsx. Príslušný rozsah sa vyberá podľa množstva hárkov; skupina stroja je najmenší podporovaný počet farieb, ktorý je aspoň rovný počtu farieb hárka, a použije sa najvyššia aktívna norma v tejto skupine. Chýbajúce normy stroja vyvolajú upozornenie. Presný model CP-SAT minimalizuje čisté hárky spolu s prípravou stroja, ale dodaný Excel, schémy a PDF uvádzajú iba čisté hárky.
+634 Rovnaké poradie priorít používa presný model, zásobník rozložení, spresňovanie aj konečný plán: nikdy neporušovať tvrdé pravidlá zlučiteľnosti alebo stroja; najprv minimalizovať diely mimo tolerancie a veľkosť každej odchýlky; potom minimalizovať diely prekračujúce spoločnú rezervu N; potom minimalizovať typy hárkov; pri zapnutých čiastočných hárkoch minimalizovať prázdne pozície; potom minimalizovať počet dielov využívajúcich toleranciu, celkové čisté hárky plus prípravu stroja a nakoniec rozptyl tlačových nákladov. N je spoločné pre celú zákazku, takže riešič vyhodnocuje kombinácie naprieč skupinami zlučiteľnosti namiesto čerpania rezervy v poradí spracovania. Najprv beží heuristika, potom sa zlučiteľné diely riešia skupinu po skupine. Riešiče sa skúšajú v tomto poradí: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, potom heuristika. CP-SAT podporuje ľubovoľné množstvá hárkov a môže dokázať globálne minimum; záložné riešiče používajú kandidátske množstvá. Ak časový limit bráni dokázať minimum, presný riešič tiež otestuje, či je možný o jeden typ menej. Výsledok sa akceptuje, iba ak zlepší heuristiku; potom sa duplicitné rozloženia a množstvá spresnia a výstup sa nezávisle skontroluje.
+635 Časové limity riešičov sa nastavujú v aplikácii alebo v settings.json. Samostatné limity platia pre hlavné riešenie na skupinu zlučiteľnosti, poradcu na návrh, varianty výpočtu na skupinu, spresnenie počtu hárkov a analýzu nákladov na typy na kandidátsky počet typov. Vyššie limity môžu zlepšiť výsledok, ale trvajú dlhšie; časovo obmedzené hľadanie množstiev hárkov môže využiť celú rezervu. Neplatné hodnoty alebo hodnoty mimo rozsahu zastavia spracovanie s vysvetľujúcou chybou.
+636 Správa Rezerva typov zobrazuje pre každú skupinu zlučiteľnosti diely, množstvá, počty typov podľa heuristiky a konečné, zaručenú dolnú hranicu, dokázané minimum, rezervu a návrhy poradcu. Návrhy testujú najmenšie individuálne ústupky v tolerancii alebo zmeny prepínačov, ktoré by mohli odstrániť typ, a potom sa kontrolujú vo Variantoch výpočtu. CP-SAT používa deterministický časový limit, ak je k dispozícii; výsledky rozlišujú nájdené, dokázané ako nemožné a nezistené v rámci limitu. Cieľ fázy B, dolná hranica a diagnostika medzery sa uvádzajú, ak sú k dispozícii.
+637 Správa Blokovanie skupín vysvetľuje, ktoré pravidlo bráni každej dvojici skupín zlučiteľnosti zdieľať hárok — napríklad limity farieb, CMYK/Pantone, lak, fólia alebo razba — a či by konflikt mohol odstrániť prepínač.
+638 Analýza nákladov na typy testuje celkové počty typov od zaručenej dolnej hranice až po dva nad výsledok. Pre každého kandidáta uvádza čisté hárky najlepšieho plánu, s prípravou stroja zahrnutou v cieľovej funkcii, a prebytok. Príznak Pareto označuje riadky, ktoré nie sú dominované súčasne v počte typov, hárkoch a prebytku. Stav rozlišuje dokázané minimum od najlepšieho výsledku nájdeného v časovom limite.
+639 Prípustné rozloženia nájdené heuristikou, presným riešičom, vyrovnávacou pamäťou alebo generovaním sa zhromažďujú v zásobníku. Samostatný model CP-SAT vyberá kombináciu rozložení zo zásobníka a tlačových nákladov podľa rovnakých pravidiel tolerancie, spoločného N, typov na diel a prípravy stroja. Výsledok zo zásobníka sa akceptuje, iba ak zlepší aktuálny plán; jeho veľkosť je uvedená v správe Rezerva typov.
+640 Zaručená dolná hranica pre skupinu zlučiteľnosti je maximum z jej najväčšej podmnožiny navzájom nezlučiteľných dielov, minimálneho počtu typov potrebných na umiestnenie všetkých dielov a minimálneho počtu typov vyžadovaného limitmi pásov fólie. Správa Rezerva typov vysvetľuje, ktoré obmedzenie hranicu určuje. Presný model sa potom pokúsi dokázať, že menej typov je nemožných.
+641 Pri zapnutom reprodukovateľnom režime rovnaký vstup, nastavenia a verzie riešičov dávajú rovnaký výsledok na rôznych počítačoch; pomalší počítač môže trvať dlhšie. Voliteľný bezpečnostný limit reálneho času môže beh zastaviť a zaznamená sa v hárku Časy etáp. Vyrovnávacia pamäť riešení môže znovu použiť platné rozloženia z predchádzajúcich behov, preto ju pri porovnávaní výsledkov vypnite na oboch počítačoch. Výstupné súbory sa zverejňujú až po autokontrole; zrušenie behu odstráni iba súbory tohto behu.
+642 Po presnom riešení a výbere zo zásobníka lokálne spresňovanie zafixuje väčšinu rozložení a znova rieši diely na vybraných skupinách dvoch alebo troch rozložení. Zmenu akceptuje iba vtedy, keď sa zlepší celá cieľová funkcia, a opakuje sa až do dosiahnutia limitu spresňovania. Spresňovanie môže plán zlepšiť, ale nedokazuje minimálny počet typov. Priebeh a zisky sa zobrazujú v správe Rezerva typov.
+643 Režimy Ľahký, Stredný a Ťažký nastavujú časové limity riešičov, pracovné vlákna CP-SAT, úsilie spresňovania, alternatívy a testy dvojíc prepínačov; ručný režim ponecháva tieto nastavenia na používateľa. Zvolený režim nezávisí od počtu jadier počítača. V reprodukovateľnom režime dáva rovnaký režim rovnaký výsledok, hoci pomalší počítač môže trvať dlhšie. Odporúčanie režimu je dostupné v nastaveniach Riešič a čas.
+644 Aplikácia vypína nastavenia v konflikte s inými voľbami alebo na ne upozorňuje. Napríklad zákaz miešania fólie a jednoduchých dielov znemožní režimy vyžadujúce jednoduché diely v páse fólie. Nulový limit dielov s toleranciou vypne polia tolerancie; nulová tolerancia navyše aj menej vypne limit N; žiadosť o žiadne alternatívy vypne ich rezervu hárkov. Staré nastavenia v konflikte sa opravia s upozornením.
+645 Pre najväčšie vhodné skupiny môže riešič nájsť ďalšie plány s rovnakým počtom typov, bez porušení a s celkovým počtom hárkov (vrátane prípravy stroja) v nastavenom percente hlavného plánu. Každá alternatíva sa líši aspoň jednou dvojicou dielov zdieľajúcich hárok. Alternatívy prechádzajú rovnakými nezávislými kontrolami uskutočniteľnosti ako hlavný plán.
+646 Pre skupiny nad ich dolnou hranicou poradca testuje každý diel odstránením jeho hornej hranice tolerancie a odstránením dielu pomocou krátkych presných riešení. Uvádza, či to dokazuje možnosť zníženia o jeden typ, dokazuje jeho nemožnosť, alebo nedokáže zistiť ani jedno v časovom limite. CP-SAT môže identifikovať jadro dielov zodpovedných za nerealizovateľnosť a vyhnúť sa nadbytočným kontrolám. Samostatná správa uvádza zmeny pravidiel, ktoré by mohli odstrániť typ; nedokázané výsledky sa nikdy neprezentujú ako nemožné.
+647 Voliteľné stĺpce PartTolPlusPct a PartTolMinusPct nastavujú tolerancie navyše a menej jednotlivého dielu v percentách (napríklad 15 znamená 15 %). Prázdne bunky používajú globálnu toleranciu. Spoločný limit počtu dielov využívajúcich toleranciu platí aj pre tieto diely.
+648 Každý beh zaznamenáva uplynutý čas a čas CPU pre čítanie vstupu, heuristiku, presné riešenie, poradcu, analýzu nákladov na typy, alternatívy, analýzu prekážok, varianty, Excel, PDF a autokontrolu. Správa obsahuje volania riešiča, dosiahnuté časové limity, dokázané optimá, deterministický čas a jeho približné náklady špecifické pre stroj. Časy neovplyvňujú plánovanie. Ekvivalentné reprodukovateľné scenáre sa počítajú raz a znova používajú.
+649 Po plánovaní aplikácia nezávisle overí zošit, schémy a PDF. Kontroly zahŕňajú tolerancie a spoločné N, množstvá a prípravu stroja, farby a laky podľa strán, fóliu a razbu, kapacity hárkov, skupiny, rezervy, duplicitné rozloženia, integritu vstupného súboru, varianty a výsledky poradcu, limity typov na diel a konzistenciu správ. Výsledky sa zobrazujú na hárku Autokontrola; každá neúspešná kontrola označí celkový stav ako chybu.
+650 Varianty výpočtu porovnávajú hlavný plán so štandardnými nastaveniami, plánom iba heuristiky, jednotlivými zmenami parametrov, kombináciami prepínačov, nastaveniami tolerancie, minimálnymi množstvami hárkov a vybranými kombináciami. Nastavenia, ktoré nemôžu ovplyvniť zákazku, sa hlásia bez prepočtu. Binárne vyhľadávanie môže nájsť najmenšie N alebo toleranciu, ktorá odstráni porušenia alebo jeden typ. Správa zobrazuje zmeny, rozdiely v čistých hárkoch, či je minimum dokázané, odporúčania a kvalitu Pareto; graf znázorňuje typy voči čistým hárkom. Scenáre môžu bežať paralelne a vybraný variant možno použiť v aplikácii.
+651 Názvy dielov musia byť jedinečné; duplicitné názvy sú vstupná chyba a treba ich zlúčiť. Množstvá musia byť celé čísla väčšie alebo rovné nule; riadky s nulovým množstvom sa preskakujú. Prázdne bunky a pomlčka znamenajú žiadnu hodnotu. Záporné množstvá, tolerancie a minimálne počty hárkov nie sú povolené. Medzery v číslach ako „10 000“ sa ignorujú. Vzorce sa neprepočítavajú, kódy zachovávajú počiatočné nuly a vstupný zošit sa nikdy nemení; výsledky sa zapisujú do nového súboru.
+652 Všetky nastavenia plánovania sa nastavujú v aplikácii a ukladajú sa do settings.json. Hárok Parametre vo vstupnom zošite nie je potrebný a ignoruje sa s upozornením. Názov vstupného hárka, riadok hlavičky a názvy stĺpcov sa nastavujú v settings.json. Ak zošit nemá hárok Diely a obsahuje iba jeden hárok, použije sa tento hárok. Príkaz vstupnej šablóny vytvorí zošit s podporovanými hodnotami a vysvetleniami.
+653 áno
+654 Text (číselné bunky sa tiež čítajú ako text). Musí byť jedinečný; rozlišuje sa veľkosť písmen a nadbytočné medzery sa zlučujú.
+655 Prázdny názov v neprázdnom riadku alebo duplicitný názov je CHYBA; zlúčte riadky pre ten istý diel.
+656 Celé číslo >= 0: číselná bunka, text ako „10 000“ alebo „5000,0“ s nulovou desatinnou časťou. Nula riadok preskočí.
+657 Prázdna hodnota, nečíselný text, zlomkové množstvo, záporná hodnota alebo vzorec bez hodnoty vo vyrovnávacej pamäti je CHYBA.
+658 áno (môže byť prázdne)
+659 Farby oddeľujte bodkočiarkami; čiarky sa akceptujú s upozornením. CMYK znamená Cyan, Magenta, Yellow a Black. Na oddelenie líca a rubu použite „+“. Každá strana je obmedzená nastaveným maximom (nikdy nad 7).
+660 Prekročenie limitu farieb je CHYBA. Čiarky namiesto bodkočiarok a nadbytočné znamienka plus sa akceptujú s upozornením.
+661 Vodný lak prvého prechodu. Na oddelenie líca a rubu použite „+“.
+662 Hodnota bez kľúčového slova laku ({keywords}) vyvolá upozornenie, pretože môže ísť o poznámku.
+663 Vodný lak druhého prechodu. Na oddelenie líca a rubu použite „+“. Oba prechody sú nezávislé.
+664 Názov UV laku; na oddelenie líca a rubu použite „+“.
+665 Rovnaká kontrola kľúčových slov laku ako pri vodnom laku; akceptované kľúčové slová zahŕňajú {keywords}.
+666 nie (prázdne znamená bez fólie)
+667 Zadajte iba materiál fólie, napríklad Strieborná alebo Zlatá. Materiál sa normalizuje podľa slovníka v sekcii 5.
+668 Neznáme farby alebo nadbytočné slová sa akceptujú ako samostatný materiál s upozornením.
+669 nie
+670 Vzor alebo prvok klišé na fóliu, napríklad „__/__“ alebo „List“. Klišé je materiál plus vzor; prázdny vzor znamená samotný materiál.
+671 Prvok bez farby fólie je CHYBA. Poznámky alebo dátumy v prvku vyvolajú upozornenie.
+672 Starý formát používaný pred verziou 3.7.0, s materiálom a prvkom v jednej hodnote (napríklad „Strieborná __/__“). Stále sa akceptuje, ale v tejto šablóne sa nepoužíva.
+673 Vyplnenie spolu s novými stĺpcami farby alebo prvku fólie v jednom riadku je CHYBA.
+674 Názov razbiaceho klišé. Prázdne znamená bez razby.
+676 Proces alebo názov klišé slepotlače. Prázdne znamená žiadna.
+677 Maximálny počet pozícií tohto dielu na jednom hárku. Celé číslo, desatinné číslo zaokrúhlené nadol alebo súčet ako „10+10“. Prázdne alebo nula znamená bez obmedzenia; platí iba pre diely s fóliou.
+678 Neplatný text alebo záporná hodnota je CHYBA. Hodnota pri diele bez fólie sa ignoruje s informatívnou správou.
+679 Text; počiatočné nuly sa zachovajú (napríklad „00123456“). Číselná bunka sa číta ako jej číslice; formátovacie upozornenia pozrite v sekcii 8.
+680 Text alebo číslo. Zobrazuje sa vo výsledku vedľa dielu.
+681 Tolerancia navyše pre konkrétny diel v percentách. Prázdne používa globálnu toleranciu aplikácie.
+682 Záporné hodnoty, nečíselný text alebo hodnoty nad 999 999 999 sú CHYBA.
+683 Tolerancia menej pre konkrétny diel v percentách. Prázdne používa globálnu toleranciu aplikácie.
+684 Rovnako ako tolerancia navyše.
+685 Interný kľúč
+686 Hlavička v zošite
+687 Povinné
+688 Riadok Excelu
+689 Čo tento príklad ukazuje
+690 Správa kalkulačky
+691 Prečítané množstvo
+692 Farby líca
+693 Farby rubu
+694 Vodný lak líca
+695 Vodný lak rubu
+696 Vodný lak 1. prechod, líc
+697 Vodný lak 1. prechod, rub
+698 Vodný lak 2. prechod, líc
+699 Vodný lak 2. prechod, rub
+700 UV lak rubu
+701 Farba fólie (ako bola zadaná)
+702 Farba fólie (normalizovaná)
+703 Prvky razby fólie za tepla
+704 Klišé na fóliu (farba + vzor)
+705 Max. pozície (klišé)
+706 Stĺpec
+707 Čo zadať
+708 Čo sa stane pri neplatnej hodnote
+709 Farba
+710 Kľúčové slová (začiatky slov; UK / EN)
+711 Zápis v bunke
+712 Ako to kalkulačka číta
+713 Správny formát
+714 Vstupná šablóna Print Plan Solver 
+715  — príručka formátu a spracovania
+716 1. Úloha pre AI konvertor
+717 2. Ako bola táto šablóna vytvorená
+718 3. Požiadavky na zošit
+719 4. Pravidlá zadávania údajov
+720 4.1. Všeobecné
+721 4.2. Prehľad stĺpcov
+722 4.3. Ako každý stĺpec ovplyvňuje plán
+723 5. Slovník farieb fólie (normalizácia pre „
+724 6. Odmietnuté vstupy (chyby)
+725 7. Akceptované s upozorneniami (opravte pri zdroji, ak je to možné)
+726 8. Nejednoznačné zápisy: akceptované, ale nie interpretované tak, ako sa zamýšľalo
+727 9. Správy kalkulačky zobrazené pre túto šablónu
+728 10. Postup konverzie s AI
+729 Minimálny riadok
+730 Množstvo ako celé číslo
+731 Množstvo ako text s oddeľovačom tisícov
+732 Množstvo s nedeliteľnou medzerou
+733 Množstvo ako text bez oddeľovačov
+734 Množstvo s nulovou desatinnou časťou
+735 Malé množstvo
+736 Veľmi veľké množstvo
+737 Nulové množstvo
+738 Skratka CMYK
+739 CMYK rozpísané
+740 Jedna farba
+741 CMYK plus jedno Pantone
+742 Úplné názvy Pantone
+743 Sedem farieb na líci
+744 Iba Pantone, bez CMYK
+745 Zmiešané veľké a malé písmená a nadbytočné medzery
+746 To isté Pantone s latinským C
+747 Farby oddelené čiarkami
+748 Pantone zadané ako číslo
+749 Bez farieb, iba lak
+750 CMYK na líci a rube
+751 Rub s Pantone
+752 Rub iba čierny
+753 Iba rub
+754 Sedem farieb na rube
+755 Nadbytočné znamienko plus
+756 Matný vodný lak
+757 Lesklý vodný lak
+758 Názov laku bez slova „vodný“
+759 Vodný lak v oboch prechodoch
+760 Vodný lak na líci a rube
+761 Vodný lak iba na rube
+762 Vodný lak 2. prechodu iba na rube
+763 Rovnaký lak s iným pravopisom
+764 UV lak: lesklý
+765 UV lak: matný
+766 UV lak zadaný v ukrajinčine
+767 UV lak na líci a rube
+768 UV lak iba na rube
+769 UV lak s vlastným názvom
+770 Vodný a UV lak spolu
+771 Iba razba
+772 Iba slepotlač
+773 Razba a slepotlač spolu
+774 Razba s iným pravopisom
+775 Limit klišé na fóliu bez fólie
+776 Kód ako text s počiatočnými nulami
+777 Alfanumerický kód
+778 Kód ako číslo bez formátovania
+779 Kód a Nová položka prázdne
+780 Tolerancia ako čísla
+781 Tolerancia ako text so znakmi percenta
+782 Tolerancia s desatinnou čiarkou
+783 Nulová tolerancia
+784 Iba tolerancia navyše
+785 Veľmi veľká tolerancia navyše
+786 Všetky stĺpce: líc, rub, laky, strieborná fólia
+787 Zlatá fólia, Pantone a samostatný prechod laku
+788 Zelená fólia, sedem farieb, UV lak iba na rube
+789 Iba rub, s lakom a slepotlačou
+790 Hologramová fólia a razba, bez Pantone
+791 Skladový diel: veľké množstvo, bez tolerancie
+792 Pre tento výsledok nie sú k dispozícii žiadne alternatívy (výpočet bol spustený bez alternatív).
+793 Odporúčané
+794 Akceptované; informatívna správa
+795 Akceptované s upozornením
+796 Riadok preskočený
+801 Razba CCR
+802 Razba A
+803 Razba B s podpisom
+804 Razba
+805 Matný lak
+806 Vodný matný
+807 Vodný lesklý
+808 UV lesklý
+809 List
+810 Kvet
+811 Logo
+812 Spodný list
+813 Horný list

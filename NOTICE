@@ -1,0 +1,32 @@
+Print Plan Solver
+Copyright 2026 slove4ick-labs
+
+Print Plan Solver source code is licensed under the Apache License, Version 2.0.
+See LICENSE. Third-party components retain their own licenses; this notice does
+not relicense them.
+
+Solver components used by the application:
+
+* OR-Tools CP-SAT 9.15.6755 — Apache-2.0. OR-Tools is developed by Google and
+  contributors. License text: third_party_licenses/OR-Tools-Apache-2.0.txt.
+  Source: https://github.com/google/or-tools
+* PuLP 3.3.2 — MIT. Copyright (c) 2002-2005 Jean-Sebastien Roy; modifications
+  Copyright (c) 2007- Stuart Anthony Mitchell. License text:
+  third_party_licenses/PuLP-MIT.txt. Source: https://github.com/coin-or/pulp
+* HiGHS 1.15.1 — MIT. License text: third_party_licenses/HiGHS-MIT.txt.
+  Source: https://github.com/ERGO-Code/HiGHS
+* CBC — the CBC executable supplied with PuLP 3.3.2 is included in the
+  portable build. Its accompanying coin-license.txt identifies the license as
+  Eclipse Public License 1.0. License text:
+  third_party_licenses/CBC-EPL-1.0.txt. The package's coin-license.txt is
+  included with the executable under _internal/pulp/solverdir/cbc.
+  Source: https://github.com/coin-or/Cbc
+  Keep the EPL notice with the binary; the CBC executable is not relicensed
+  under this project's Apache-2.0 license.
+
+HiGHS and other runtime packages may contain additional third-party components;
+the HiGHS notices are also copied to
+third_party_licenses/HiGHS-THIRD-PARTY-NOTICES.md. Runtime package metadata
+contains its own license notices as well.
+PDF fonts under templates/fonts retain their respective licenses; see the
+license files in that directory.

@@ -1,0 +1,67 @@
+264 Actualización disponible
+265 Actualizaciones automáticas
+266 Tienes la última versión.
+267 Las actualizaciones automáticas están disponibles en la versión EXE portátil.
+268 Hay una nueva versión disponible.
+269 Versión actual:
+270 Cambios:
+271 Reducir escala (Ctrl + −)
+272 Aumentar escala (Ctrl + +)
+273 Límites predeterminados
+274 Actualizar la lista desde el libro de entrada
+275 Cambios que se aplicarán
+287 No se permiten foils de distintos colores en la misma pista.
+291 0 = sin límite
+292 «Variantes de cálculo»:
+293 Variantes: búsqueda de la N / tolerancia mínima
+294 s
+295 por ejemplo, 15 o 0,5
+296 No disponible: «Distribuciones alternativas» está en 0
+300 Selecciona una fila.
+301 Selecciona exactamente dos archivos (Ctrl + clic).
+302 Revisa los datos de entrada. Los detalles están en los registros y en el informe.\n\n
+303 El PDF aún no se ha creado. Ejecuta primero un cálculo.
+304 No se pudo guardar user_settings.json
+306 Seleccionar un archivo
+307 Libro de resultados
+308 Selecciona DOS libros de resultados
+309 Plantilla de entrada
+310 PDF de esquemas
+311 Procesamiento detenido
+312 Mis ajustes
+314 Comprobación del libro de entrada
+316 Se restablecieron los ajustes predeterminados.
+317 Deteniendo el cálculo…
+318 Resultado: 
+319 Método: 
+320 Comparación: 
+321 Selecciona una carpeta de resultados.
+324 Comparar resultados
+325 Reglas de la última ejecución
+326 Cálculo en curso
+329 settings.json: header_row debe ser un entero mayor o igual que 1
+330 Faltan valores obligatorios: 
+331 Introduce un número
+334  (inactivo: «Piezas de stock» = No)
+346 Tiempo: 
+815 por ejemplo, 3
+816 Aplicar variante
+817 introduce los segundos como números
+818 Error de actualización automática
+819 se esperaba un objeto JSON
+820 No se pudo iniciar el instalador:\n\n
+821 No se pudo preparar la actualización:\n\n
+822 No se pudo preparar el instalador:\n\n
+823 No se encontró el componente de instalación:\n
+824 El resultado no superó la autocomprobación: 
+825 No se pudo eliminar el actualizador temporal
+826 No se pudo escribir el registro de actualización
+827 No se pudo comprobar la carpeta de red de actualizaciones:\n\n
+828 \nNo lo envíes a imprimir — consulta la hoja «Autocomprobación».
+829 \nTus ajustes guardados se sustituirán por los predeterminados.
+830 Pares de interruptores que más cambiaron el resultado; 0 = no calcular.
+831 0 = auto: hasta 4 procesos, uno por cada 2 núcleos del procesador; 1 = secuencial.
+832 Hilos de CP-SAT. En modo determinista, este número (y no los núcleos del equipo) determina el resultado.
+833   (para otro usuario: colócalo junto al programa — tiene prioridad sobre settings.json)
+834 Cuántas otras distribuciones con el mismo número de tipos mostrar (hoja «Distribuciones alternativas»); 0 = no buscar.
+835 Para comparar con otro equipo: «Caché del solucionador» = Sí — el inicio del cálculo depende de ejecuciones anteriores en este equipo. Para obtener resultados idénticos en ambos equipos, establece «Caché del solucionador» = No (pestaña «Solucionador y tiempo») y vuelve a calcular.

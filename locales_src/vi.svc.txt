@@ -1,0 +1,723 @@
+263 Công cụ tính kế hoạch in\nPhiên bản 3.8.0
+276 Kết quả hiện tại
+277 Kết quả chính
+278 Phương án: số tiến trình song song (0 = tự động)
+279 Phương án: số cặp công tắc tối đa
+280 Số cách sắp xếp thay thế cho mỗi nhóm
+281 Phương án thay thế: số tờ in thêm tối đa, %
+282 Phương án tính toán: giới hạn thời gian cho mỗi nhóm, giây
+283 “Điều gì cản trở?”: giới hạn thời gian cho mỗi lần kiểm tra, giây
+284 Kho các cách sắp xếp và mô hình chọn chính
+285 Phân tích “Điều gì cản trở?”
+286 Lõi CPU:
+288 Từ 1 đến 7
+289 Nhập giá trị thời gian bằng giây
+290 Ví dụ
+297 Không khả dụng
+298 Dải là một cột
+305 Không tìm thấy tệp:
+313 Lưu settings.json
+315 Công cụ đã đọc
+322 Áp dụng cài đặt của phương án thay thế
+323 Tệp:
+327 Đã tạo hai tệp:\n
+328 \nThư mục:
+332 không thể thực hiện với cài đặt hiện tại —
+333 đã chọn:
+335 tối đa khoảng
+336 cho mỗi nhóm chi tiết + tinh chỉnh
+337 ; phương án — tối đa khoảng
+338 cho mỗi nhóm trong từng kịch bản
+339 Số loại sắp xếp:
+340 (cận dưới
+341 ; mức tối thiểu đã chứng minh:
+342 ) · tờ in thực:
+343 · vi phạm:
+344 cách sắp xếp,
+348 giây (
+350 · số lần gọi CP-SAT:
+351 , đạt giới hạn thời gian:
+353 Không phát hiện vấn đề
+354 Không tìm thấy
+358 CHƯA ĐẦY ĐỦ
+367 Sơ đồ sắp xếp trên tờ: vị trí các chi tiết được giữ cố định trong suốt quá trình in. # = số thứ tự chi tiết (xem chú giải bên phải).
+368 ÉK: — ép kim nóng (màu tô — màu ép kim, khóa nằm trong đầu mỗi tờ và trong chú giải; màu trắng — không ép kim, màu tím — không nhận dạng được màu). DN: — dập nổi (khuôn). DB1: / DB2: — dầu bóng gốc nước ở lượt 1 / lượt 2 của mặt trước. UV: — dầu bóng UV mặt trước. Viền xanh: nét liền đậm — UV mặt trước, nét đứt — chỉ UV mặt sau, nét đôi — UV cả hai mặt. CMYK: — các màu in chồng của chi tiết (thiếu chữ cái nghĩa là không có màu đó). P: — Pantone. SAU: — màu mặt sau; SAU DB1: / SAU DB2: / SAU UV: — dầu bóng mặt sau. Dầu bóng cả hai mặt cũng được hiển thị trong đầu tờ.
+369 Phiên bản ứng dụng
+370 Số loại sắp xếp
+371 Phương pháp tính toán
+372 Bộ giải khả dụng
+373 Bộ giải không khả dụng
+374 Lõi CPU
+375 Kết quả có thể tái lập (chế độ xác định)
+376 Tiến trình CP-SAT
+377 Số nhóm khởi động từ bộ nhớ đệm
+378 Phiên bản bộ giải
+379 So sánh giữa các máy tính
+380 Số cách sắp xếp trong kho (mọi nhóm)
+381 Các nhóm chi tiết tương thích
+382 Cận dưới đảm bảo của số loại sắp xếp
+383 Chênh lệch so với cận dưới, số cách sắp xếp
+384 Đã chứng minh số cách sắp xếp tối thiểu toàn cục
+385 Số cách sắp xếp theo heuristic
+386 Số vi phạm
+387 Số chi tiết có số lượng in khác với đơn hàng (trong dung sai)
+388 Số chi tiết tối đa được phép chênh lệch (N)
+389 Số cách sắp xếp tối đa cho một chi tiết (thực tế)
+390 Số chi tiết có phần dư chuyển vào kho
+391 Phần dư chuyển vào kho, cái
+392 Cách sắp xếp một phần (có vị trí trống)
+393 Tổng số vị trí trống
+394 Tổng số khuôn ép kim cần mua
+395 Tổng số dư, cái
+396 Tổng số thiếu, cái
+397 Phân bổ lại số lượng sau khi gộp
+398 Số chi tiết đã xử lý
+399 Mã kiểm tra sổ làm việc đầu vào (SHA-256)
+400 Thời gian tính toán, giây
+401 Hướng
+402 Mã:vị trí
+403 Mã hàng mới:vị trí
+404 Số lượng mực
+406 Dầu bóng
+407 Dầu bóng gốc nước, lượt 1: chi tiết
+408 Dầu bóng gốc nước, lượt 2: chi tiết
+409 Dầu bóng UV: vị trí
+410 Dầu bóng UV: loại
+411 Dầu bóng UV: chi tiết
+412 Ép kim: vị trí
+413 Ép kim: vật liệu
+414 Ép kim: loại
+415 Ép kim: chi tiết
+416 Dải ép kim
+417 Dập nổi: vị trí
+418 Dập nổi: loại
+419 Dập nổi: chi tiết
+420 Mặt sau: vị trí
+421 Mặt sau: chi tiết
+422 Dập chìm: vị trí
+423 Dập chìm: chi tiết
+425 Tối thiểu trong dung sai, cái
+426 Tối đa trong dung sai, cái
+427 Chênh lệch, cái
+428 Chênh lệch, %
+429 Dung sai của chi tiết, %
+430 Các cách sắp xếp chứa chi tiết
+431 Trên các cách sắp xếp
+432 Khuôn ép kim (đầu vào)
+433 Số vị trí tối đa trên một cách sắp xếp
+434 Khuôn cần mua
+435 Nhóm
+436 Số lượng, cái
+437 Chi tiết (STT)
+438 Cách sắp xếp (heuristic)
+439 Cách sắp xếp (kết quả)
+440 Cận dưới (đảm bảo)
+441 Mức tối thiểu của nhóm (mô hình chính xác)
+442 Mức tối thiểu đã chứng minh
+443 Phần dự phòng trên cận dưới, số cách sắp xếp
+444 Giải thích cận dưới
+445 Số cách sắp xếp trong kho
+446 Trạng thái tính toán
+447 Điều có thể loại bỏ một cách sắp xếp (cố vấn)
+448 CP-SAT giai đoạn B: hàm mục tiêu
+449 CP-SAT giai đoạn B: cận dưới
+450 CP-SAT giai đoạn B: khoảng cách
+451 Nhóm A
+452 Nhóm B
+453 Chi tiết A
+454 Chi tiết B
+455 Cặp chi tiết
+456 Yếu tố chặn (cặp: quy tắc)
+457 Cài đặt có thể gỡ bỏ rào cản
+458 Kết luận
+459 Số dư, cái
+460 Chênh lệch so với kết quả chính, tờ
+461 Số tờ cho mỗi cách sắp xếp bị loại bỏ
+462 Số cách sắp xếp theo nhóm
+463 Pareto (trong số đã tìm thấy)
+464 Trạng thái (v3.3.0)
+465 Phương án thay thế
+466 So với kết quả chính
+467 Số cách sắp xếp trong nhóm
+468 Chi tiết / quy tắc
+469 Không giới hạn dung sai dư (tồn kho)
+470 Không có chi tiết này
+471 Lý do / thay đổi đề xuất
+472 Chỉ số
+473 Giá trị
+474 Quy tắc
+476 Mô tả
+477 Tham số lần chạy (khóa nội bộ)
+478 Giai đoạn
+479 Bắt đầu, giây
+480 Thời lượng, giây
+481 Thời gian CPU, giây
+482 CPU / thời lượng
+483 Số lần gọi CP-SAT
+484 Số lần gọi PuLP (HiGHS / CBC)
+485 Đạt giới hạn thời gian
+486 Đã chứng minh tối ưu
+487 CP-SAT: thời gian xác định
+488 CP-SAT: thời gian thực, giây
+489 Số giây trên mỗi đơn vị thời gian xác định
+490 Cơ chế bảo vệ theo thời gian thực đã kích hoạt
+491 Số lượng
+492 Ghi chú
+493 Đã thay đổi
+495 Chênh lệch so với kết quả chính
+496 Điều gì đã thay đổi
+497 Loại sắp xếp ↔ tờ in thực (xanh lục = tốt nhất, Pareto)
+498 Tốt nhất (Pareto)
+499 Khác
+500 Loại sắp xếp ↔ tờ in thực
+501 Trang tính “Trở ngại”
+502 Tồn kho
+503 Trong dung sai
+504 Thiếu vượt dung sai
+505 Dư vượt dung sai
+506 Chưa được xếp (xem “Vấn đề”)
+507 không giới hạn
+508 Không có định mức chuẩn bị máy cho
+509 mực; dùng nhóm
+511 (riêng)
+512 · tồn kho: dư không giới hạn
+515 · MỘT PHẦN: vị trí trống
+516 , cấp giấy theo cột ↓
+517 , cấp giấy theo hàng →
+518 các vị trí được giữ cố định trong suốt quá trình in
+519 Quy tắc:
+836 (cho phép các phần tử khác nhau và chi tiết không ép kim)
+837 (các phần tử khác nhau, không có chi tiết không ép kim)
+838 và một phần tử ép kim (cho phép chi tiết không ép kim)
+839 và một phần tử ép kim, không có chi tiết không ép kim
+841 1 Đọc dữ liệu đầu vào và định mức
+842 10 Kết quả Excel
+843 11 PDF sơ đồ
+844 12 Tự kiểm tra V01–V54
+845 2 Heuristic
+846 3 Mô hình chính xác theo nhóm
+847 4 Cố vấn “điều gì loại bỏ một cách sắp xếp”
+848 5 Chặn nhóm
+849 6 Chi phí sắp xếp
+850 7 Cách sắp xếp thay thế
+851 8 Điều gì cản trở cải thiện
+852 9 Phương án tính toán
+853 CMYK và Pantone
+854 CP-SAT: số cách sắp xếp tối thiểu, sau đó đến số tờ
+855 Dập chìm và không có
+856 OR-Tools CP-SAT: đã chứng minh mức tối thiểu toàn cục
+857 Có PDF sơ đồ, số trang = số cách sắp xếp
+858 “Cách sắp xếp thay thế” (kiểm tra đầy đủ v3.3.0): mỗi cách sắp xếp đều đầy; mực, dầu bóng, CMYK/Pantone, dập nổi, Debossing, tính tương thích, khuôn, dải ép kim; giới hạn số cách sắp xếp cho mỗi chi tiết; mọi chi tiết của nhóm đều được bao phủ; dung sai và N chung; số tờ gồm cả chuẩn bị máy nhiều hơn kết quả chính tối đa +%
+859 “Khuôn cần mua” = số vị trí tối đa trên một cách sắp xếp − số khuôn đầu vào; nếu không mua — 0
+860 “Vị trí khuôn ép kim”: số vị trí chi tiết trên một cách sắp xếp không vượt quá giá trị này
+861 Có “Dự phòng loại”
+862 “Dự phòng loại”: tổng số cách sắp xếp = kết quả; cận dưới ≤ số cách sắp xếp; tổng các cận dưới = “Kiểm tra”; số nhóm = số lượng độc lập
+863 “Loại tờ in”: Mã và Mã hàng mới — cùng chi tiết, thứ tự và vị trí như trong “Chi tiết trên tờ”; mỗi mục trên một dòng mới
+864 “Loại tờ in”: cả hai lượt dầu bóng gốc nước / dầu bóng UV / Ép kim / Dập nổi — vị trí trên tờ; “Dầu bóng” — theo từng mặt; “…: chi tiết” — “#STT:vị trí” của từng chi tiết
+865 “Chi phí sắp xếp”: “Pareto = có” chỉ dành cho các dòng không bị vượt trội; dòng kết quả chính = kết quả
+866 Dung sai riêng của chi tiết: “Dung sai của chi tiết, %” = giá trị đầu vào
+867 Thông tin
+868 Thông tin — không cần hành động
+869 Thông tin — chữ hoa/thường, khoảng trắng thừa và các chữ Cyrillic/Latin giống nhau không làm cho dầu bóng hay ép kim khác đi
+870 Thông tin: 0 hoặc để trống = số vị trí của chi tiết trên một tờ không bị giới hạn
+871 Thông tin: được tính như trong 3.6.7. Nên dùng các cột “Màu kim loại ép” và “Phần tử ép kim nóng” (chuyển đổi: tools/convert_foil_columns.py)
+872 Thông tin; hãy nhập số lượng nếu cần chi tiết này
+873 Không tìm thấy cách sắp xếp nào khác
+876 Không có định mức chuẩn bị máy
+877 Không có mô hình chính xác (chỉ heuristic)
+878 Dầu bóng gốc nước, lượt 1 (sau)
+879 Dầu bóng gốc nước lượt 2 và không có
+880 Dầu bóng gốc nước, lượt 2 (sau)
+881 Phương án: “Chênh lệch số tờ in thực” = số tờ in thực − số tờ in thực của kết quả chính; “tốt nhất (Pareto)” = không bị vượt trội; kết luận dựa trên số tờ in thực
+882 Phương án: “cài đặt mặc định” được tính bằng cùng phương pháp với kết quả chính
+883 Phương án: phương pháp của dòng mặc định
+884 Phương án: dòng đầu tiên = kết quả chính
+885 Phương án: chênh lệch số tờ in thực, Pareto, kết luận
+886 Không tìm thấy phương án nào không vi phạm mà tốt hơn kết quả chính.
+888 Sổ làm việc đầu vào không thay đổi (SHA-256 trước = sau)
+889 Chênh lệch và chênh lệch % được tính đúng
+890 Một chi tiết trên số cách sắp xếp bất kỳ
+891 Chi tiết đã xếp lên tờ không có thông báo “không thể xếp”; phần tử ép kim có khuôn không đủ lấp đầy một dải chỉ được xếp khi mua thêm khuôn hoặc dùng tờ một phần (dải chỉ chứa phần tử đó và các vị trí trống)
+892 Chi tiết tồn kho: chỉ các chi tiết đã chọn không bị giới hạn số dư; phần dư không tính vào N; trạng thái “Tồn kho”
+893 Chi tiết in hai mặt cùng chi tiết chỉ in mặt trước
+894 Chi tiết có và không có mặt sau — theo công tắc
+895 Chi tiết thuộc các nhóm tương thích khác nhau không bao giờ dùng chung tờ
+896 Phần trước dấu “+” đầu tiên là mặt trước, mọi thứ sau đó là mặt sau. Hãy kiểm tra trang tính “Chi tiết”
+897 Hãy thêm từ khóa vào settings.json → foil_materials hoặc sửa màu (bạc / vàng …)
+898 Hãy thêm từ khóa vào settings.json → foil_materials hoặc sửa tên (bạc / vàng …)
+899 Dung sai in dư của chi tiết, %
+900 Dung sai in thiếu của chi tiết, %
+901 Tinh chỉnh 2–3 cách sắp xếp
+902 Không cần hành động; nếu chi tiết có ép kim, hãy điền “Màu kim loại ép”
+903 Heuristic (các bộ giải chính xác bị tắt hoặc chưa được cài)
+904 Phần tử ép kim trong một dải
+905 Không có chi tiết nào có 0 cái (trừ trường hợp “không thể xếp” đã được xác nhận độc lập, có lý do trong “Vấn đề”)
+906 Có định mức chuẩn bị máy
+907 Để áp dụng cài đặt của một phương án, hãy dùng “Áp dụng phương án…”.
+908 Công cụ tính cách sắp xếp
+909 Mỗi cách sắp xếp: vị trí chi tiết + vị trí trống = vị trí trên tờ; chỉ có vị trí trống khi cho phép tờ một phần
+910 Không có cột hoặc dòng “Chuẩn bị máy” / “Số tờ cần xuất” trong kết quả; không có cột ẩn
+911 Màu ép kim (như trong tệp)
+912 Số vị trí tối đa trên một tờ (ép kim)
+913 Ma trận phân bổ = vị trí × tờ
+914 Trộn CMYK và Pantone
+915 Chi tiết ép kim và không ép kim trên một tờ
+916 Chi tiết có và không có dầu bóng gốc nước lượt 2
+917 Đã in = tổng trên các cách sắp xếp
+918 Các phương án tốt nhất không vi phạm (trang tính “Phương án tính toán”):
+925 Thiếu, cái
+926 Không có hai cách sắp xếp giống hệt nhau (nếu có thì đã được gộp)
+927 Không có chi tiết nào
+928 Không có chi tiết nào có số lượng lớn hơn không
+929 Không có tệp định mức
+930 Đã chọn
+931 Các phần tử giống nhau nhưng có ghi chú khác nhau được tính là các khuôn khác nhau — hãy xóa ghi chú nếu đó là cùng một khuôn
+932 Ước tính với cài đặt hiện tại; mức tối thiểu chính xác chỉ biết sau khi tính toán
+933 Các cặp công tắc và tìm N / dung sai
+934 Hãy kiểm tra giá trị — có thể đó là ghi chú chứ không phải dầu bóng (các chi tiết có “dầu bóng” khác nhau sẽ không dùng chung tờ)
+935 Hãy kiểm tra số lượng mực trên trang tính “Chi tiết”; dấu phân cách chuẩn là “;”
+936 Hãy đưa cả hai tệp cho AI: mẫu cho biết định dạng, tài liệu hướng dẫn cho biết các điều kiện.
+937 Cố vấn: lời khuyên đã áp dụng loại bỏ một cách sắp xếp
+938 Cố vấn: lời khuyên đã áp dụng thực sự loại bỏ một cách sắp xếp
+939 Vi phạm dung sai
+940 Tìm kiếm: số chi tiết có dung sai N tối thiểu mà không vi phạm
+941 Tìm kiếm: số chi tiết có dung sai N nhỏ nhất đủ dùng
+942 Quy tắc cho lượt 1 và lượt 2 của dầu bóng gốc nước ở mỗi mặt
+943 Quy tắc CMYK / Pantone (mặt trước và mặt sau riêng biệt)
+944 Quy tắc cho các vật liệu ép kim khác nhau
+945 Quy tắc: chi tiết ép kim và không ép kim trên một tờ
+946 Bỏ qua: số lượng = 0
+947 Kho các cách sắp xếp: mô hình chính
+948 Kho các cách sắp xếp: thu thập
+949 Tổng “Kiểm tra” = tổng trên các cách sắp xếp
+950 Tóm tắt
+952 Chênh lệch số tờ in thực
+953 Các vật liệu ép kim khác nhau
+954 Không có chi tiết hay quy tắc đơn lẻ nào có thể loại bỏ một cách sắp xếp
+955 Cài đặt mặc định (cùng phương pháp, giới hạn thời gian ngắn)
+956 Trạng thái khớp với các vi phạm
+957 Đã tạo hai tệp:
+958 Có sơ đồ cho từng cách sắp xếp
+959 Sơ đồ: số mực trong đầu tờ = “Loại tờ in”
+960 Sơ đồ: các nhãn ÉK / DN / DC / DB1 / DB2 / UV / CMYK / P / SAU khớp với chi tiết (mặt trước và mặt sau)
+961 Sơ đồ: một vật liệu ép kim cho mỗi dải; giới hạn dải ép kim
+962 Sơ đồ: mọi ô, số thứ tự chi tiết = vị trí trong cách sắp xếp
+963 Sơ đồ (Excel) không có “xuất … tờ”; đầu sơ đồ chỉ hiển thị số tờ in thực
+964 Sơ đồ: Mã, Mã hàng mới và “Ép kim (màu)” trong chú giải = sổ làm việc đầu vào
+965 Sơ đồ: chú giải nằm bên phải lưới sau một cột trống và không chồng lên sơ đồ
+966 Các kịch bản một tham số
+967 Có — trên toàn cục
+968 Thuật ngữ “Tờ in thực” được dùng xuyên suốt kết quả (không còn thuật ngữ cũ)
+969 Cách sắp xếp ↔ tờ in thực (xanh lục — tốt nhất, Pareto)
+970 Số lượng = 0 — dòng sẽ bị bỏ qua
+971 Số lượng của mỗi cách sắp xếp ≥ mức tối thiểu
+972 UV và không UV
+973 Dầu bóng UV (sau)
+974 Dầu bóng UV: tối đa một loại cho mỗi mặt; quy tắc trộn
+975 Dầu bóng UV: vị trí trong “Loại tờ in” = vị trí của các chi tiết UV
+976 Chú ý
+977 Mọi chi tiết đầu vào đều có trong bảng tóm tắt, số lượng khớp nhau
+978 Có đủ tất cả các trang tính kết quả
+979 Cho phép mọi kiểu trộn
+980 Cấm mọi kiểu trộn
+981 Tệp .variants.json (nút “Áp dụng phương án”) = trang tính “Phương án tính toán”
+982 Tệp .variants.json = trang tính “Phương án tính toán”
+983 Mực (sau)
+984 Mực (trước)
+985 Ép kim (phần tử khuôn)
+986 Ép kim và dập nổi: vị trí trong “Loại tờ in” = chi tiết
+987 Không thể áp dụng phương án này làm cài đặt của chương trình
+988 Chi phí sắp xếp (cách sắp xếp ↔ tờ)
+989 Một phần nhờ công tắc; các cặp còn lại bị chặn bởi mực / dầu bóng (quy tắc cố định)
+990 Cần làm gì
+991 Nếu là cùng một màu, hãy chỉ giữ màu trong cột và chuyển mẫu / khuôn sang “Phần tử ép kim nóng”; nếu là loại ép kim khác (lớp hoàn thiện, nhãn hiệu), hãy thêm vào settings.json → foil_materials
+993 không thay đổi
+994 không vi phạm
+996 xanh xám
+999 tím hoa cà
+1004 phương án bị tắt
+1005 đã tắt
+1006 kém hơn về mọi mặt
+1007 cho −1 cách sắp xếp
+1008 heuristic (chỉ dự phòng)
+1010 mua khuôn: không
+1011 mua khuôn: có
+1012 giống cài đặt hiện tại
+1014 có và không có mặt sau
+1015 không nhận dạng được màu
+1016 dập nổi và không dập nổi
+1018 tốt hơn về mọi mặt
+1019 xanh lam nhạt
+1020 vàng chanh
+1022 đã chứng minh số tờ tối thiểu
+1023 tốt nhất tìm được trong giới hạn thời gian (chưa chứng minh)
+1024 tốt nhất (Pareto)
+1025 không ảnh hưởng đến đơn hàng này: không có cặp chi tiết nào thay đổi tính tương thích
+1026 chưa xác định được (giới hạn thời gian)
+1027 chưa xác định được — hãy tăng giới hạn “Điều gì cản trở cải thiện” rồi tính lại
+1028 không giúp ích (đã chứng minh)
+1029 không phải trở ngại: đã có kế hoạch ít hơn 1 cách sắp xếp ngay cả khi không nhượng bộ
+1030 không tính lại
+1031 không có giá trị để kiểm tra
+1032 các chi tiết không tương thích
+1033 không (đã chứng minh)
+1034 không (có thể ít hơn)
+1035 chỉ đảm bảo có kết quả giống hệt khi cùng sổ làm việc đầu vào, tệp cài đặt, phiên bản bộ giải và “Bộ nhớ đệm của bộ giải” = Không (hoặc đã xóa bộ nhớ đệm) trên cả hai máy
+1036 nâu cam
+1037 kết quả chính
+1040 dải ép kim
+1041 tìm kiếm không có kết quả
+1042 quy tắc
+1043 loại bỏ 1 cách sắp xếp
+1045 cùng một cách sắp xếp
+1046 Debossing khác nhau
+1047 dầu bóng UV khác nhau
+1048 khuôn dập nổi khác nhau
+1049 dầu bóng gốc nước khác nhau
+1050 dầu bóng gốc nước lượt 2 khác nhau
+1051 vật liệu ép kim khác nhau
+1052 hồng nhạt
+1053 xám nhạt
+1054 xám trung bình
+1056 định dạng lượt riêng cũ với dầu bóng gốc nước thông thường
+1057 trạng thái: tìm thấy trong giới hạn — giá trị nhỏ hơn không đạt được trong giới hạn thời gian ngắn nhưng chưa chứng minh được là không thể
+1059 xám đậm
+1060 ép kim và không ép kim
+1062 điều này KHÔNG chứng minh rằng dung sai như vậy là không đủ (hãy tăng giới hạn của các phương án)
+1064 vi phạm dung sai — không áp dụng nếu không có nhượng bộ
+1065 sức chứa của tờ
+1067 dung sai riêng của chi tiết — các cột PartTolPlusPct / PartTolMinusPct trong sổ làm việc đầu vào
+1068 không có tờ
+1069 không phải tham số của ứng dụng
+1070 không có giá trị để áp dụng
+1071 dung sai riêng của chi tiết được đặt trong các cột đầu vào PartTolPlusPct / PartTolMinusPct
+1072 kế hoạch chính
+1073 không có thay đổi
+1074 dung sai:
+1075 số lượng chính xác:
+1076 các cặp mới trên tờ:
+1077 các cặp bị tách:
+1078 kém hơn #
+1079 cách sắp xếp cho +
+1080 tờ in thực (
+1081 tờ cho mỗi cách sắp xếp)
+1082 cùng số cách sắp xếp, −
+1083 cùng số cách sắp xếp, +
+1084 tờ in thực — kém hơn
+1085 cách sắp xếp cho −
+1086 ít hơn một cách sắp xếp
+1087 số chi tiết N nhỏ nhất được phép dùng dung sai mà không vi phạm
+1088 số chi tiết N nhỏ nhất đủ dùng được phép dùng dung sai
+1089 dung sai in dư tối thiểu
+1090 dung sai in thiếu tối thiểu
+1091 Tìm kiếm:
+1092 Hướng dẫn cột
+1093 Hướng dẫn ví dụ
+1094 Ví dụ đã được phân tích
+1095 Điều kiện
+1096 Không tìm thấy sổ làm việc đầu vào:
+1097 trong dung sai:
+1098 trong dung sai nhưng vượt quá
+1101 cách sắp xếp, tờ in thực
+1102 loại sắp xếp
+1104 Giai đoạn B
+1105 thông báo mang tính thông tin
+1106 "Có"
+1107 "Không"
+1108 "Cho phép"
+1109 "Cấm"
+1110 "Chỉ tờ đồng nhất"
+1111 "Một phần tử, không dập nổi"
+1112 "Trộn tùy ý"
+1113 "Kết hợp với chi tiết không dập chìm"
+1114 "Chỉ một phần tử trên mỗi dải"
+1115 "Một phần tử và chi tiết không ép kim"
+1116 "Các phần tử ép kim khác nhau, không có chi tiết thường"
+1117 "Các phần tử ép kim khác nhau và chi tiết thường"
+1118 "Nhẹ"
+1119 "Trung bình"
+1120 "Nặng"
+1121 "Thủ công"
+1124 Báo cáo:
+1125 Tự kiểm tra: LỖI (
+1126 ) — xem trang tính “Tự kiểm tra”
+1127 Tự kiểm tra đạt (
+1128 Trạng thái:
+1129 · tự kiểm tra đạt (
+1130 Xong:
+1131 cách sắp xếp, số tờ in thực:
+1132 tờ, trạng thái:
+1133 , tự kiểm tra:
+1134 Tạo mẫu tệp đầu vào thất bại:
+1136 Tài liệu hướng dẫn điều kiện:
+1137 Đã xóa bộ nhớ đệm của bộ giải (số tệp:
+1138 (không hoạt động:
+1139 — khuyến nghị: “
+1141 Do chế độ “
+1143 ) đặt. Để thay đổi, hãy chọn “Thủ công”.
+1144 mặc định
+1145 ví dụ
+1147 giây cho mỗi nhóm chi tiết + tinh chỉnh
+1148 Từ
+1150 giây. Mặc định
+1152 (không có trong sổ làm việc đầu vào)
+1153 “Chi tiết tồn kho” = Không
+1154 Hằng số máy (settings.json → machine): số dải ép kim (phần chèn) tối đa =
+1155 mức tối thiểu đã chứng minh:
+1158 Không thể kiểm tra thư mục chia sẻ cập nhật:\n\n
+1159 Không thể chạy trình cài đặt:\n\n
+1160 Không tìm thấy thành phần trình cài đặt:\n
+1161 ÉK:
+1166 UV:
+1176 tài liệu hướng dẫn điều kiện
+1177 hướng dẫn định dạng và xử lý
+1178 Được tạo lúc
+1179 các dòng ví dụ
+1180 trang tính “
+1181 mỗi dòng minh họa
+1182 một cách nhập được hỗ trợ
+1183 Đây không phải đơn hàng thật
+1184 dữ liệu tổng hợp
+1185 Nhiệm vụ
+1186 Chuyển đổi bảng tính sản xuất
+1187 Công cụ chỉ đọc trang tính này
+1188 ô trống nghĩa là
+1189 Mỗi dòng một chi tiết
+1190 phải là duy nhất trong sổ làm việc
+1191 Số lượng
+1192 số nguyên các cái
+1193 hãy ghi điều này vào báo cáo chuyển đổi
+1194 để trống
+1195 Đầu ra phải là tệp .xlsx chứa GIÁ TRỊ
+1196 không được có lỗi
+1197 Mọi cột đều được bao quát
+1198 các dòng ví dụ:
+1199 công cụ bỏ qua
+1200 Mỗi dòng có một mức
+1201 hãy dùng định dạng này
+1202 được chấp nhận
+1203 công cụ báo cáo
+1204 công cụ đưa ra thông báo
+1205 bị loại khỏi tính toán
+1206 Mẫu không chứa dòng nào mà công cụ sẽ từ chối
+1207 cảnh báo:
+1208 thông báo thông tin:
+1209 Xem các thông báo
+1210 cho biết công cụ đã phân tích từng dòng như thế nào
+1211 Mẫu không chứa công thức
+1212 Từ điển màu ép kim
+1213 Mẫu độc lập với cài đặt tính toán hiện tại
+1214 cài đặt mặc định
+1215 Mẫu chứa các ví dụ ĐA DẠNG, không phải đơn hàng thật
+1216 điều này là bình thường
+1217 Yêu cầu đối với sổ làm việc
+1218 tệp tạm
+1219 dòng tiêu đề
+1220 lỗi
+1221 Tiêu đề cột phải là duy nhất
+1222 Các cột có thể theo thứ tự bất kỳ
+1223 Các cột bắt buộc
+1224 Tùy chọn
+1225 Các dòng hoàn toàn trống bị bỏ qua
+1226 Công cụ không sửa đổi sổ làm việc đầu vào
+1227 Quy tắc nhập dữ liệu
+1228 Trống nghĩa là
+1229 khoảng trắng thừa và khoảng trắng không ngắt được gộp lại
+1230 Chữ hoa/thường và các chữ Cyrillic/Latin giống nhau
+1231 không làm cho các tên
+1232 khác nhau
+1233 Trước / sau
+1234 phần trước dấu “+” đầu tiên là mặt trước
+1235 mọi thứ sau đó là mặt sau
+1236 Giá trị dung sai LUÔN là phần trăm
+1237 Theo cột
+1238 Tên trống
+1239 cảnh báo
+1240 Giới hạn khuôn ép kim
+1241 KHÔNG chấp nhận
+1242 Được chấp nhận kèm cảnh báo
+1243 Các mục nhập mơ hồ
+1244 công cụ sẽ đọc
+1245 Thông báo của công cụ
+1246 Quy trình
+1247 Lưu thành sổ làm việc .xlsx chứa giá trị
+1248 Dòng:
+1249 Chi tiết:
+1250 Mực:
+1251 Ép kim:
+1252 Dầu bóng:
+1258 {0} — ngược lại
+1259 {0} (= mặc định)
+1260 {0}: Có
+1261 {0}: Không
+1262 LỖI: {0}
+1263 LỖI {0}
+1264 N chung: nhóm {0} — phương án “số lượng chính xác”
+1265 Cách sắp xếp thay thế: nhóm {0}
+1266 Điều gì cản trở cải thiện: nhóm {0}
+1267 Chi phí sắp xếp: nhóm {0}, {1}
+1268 {0} cách sắp xếp
+1269 {0} cách sắp xếp
+1270 Tinh chỉnh: bước {0} (cách sắp xếp {1})
+1271 Phương án: {0}/{1} (tiến trình: {2})
+1272 Phương án: {0}/{1}
+1273 Các cặp và tìm kiếm: {0}/{1} (tiến trình: {2})
+1274 Các cặp và tìm kiếm: {0}/{1}
+1276 Kết quả: {0}
+1277 Phương pháp: {0}
+1278 So sánh: {0}
+1279 Lỗi: {0}
+1280 Báo cáo: {0}
+1281 Đã bị người dùng hủy. Các tệp chưa hoàn chỉnh đã bị xóa: {0}
+1282 Trạng thái: {0} · tự kiểm tra đạt ({1}/{2}) · cách sắp xếp: {3} (cận dưới {4}) · tờ in thực: {5} · {6} giây
+1283 Tự kiểm tra: LỖI ({0}) — xem trang tính “Tự kiểm tra”
+1284 Kết quả không vượt qua bước tự kiểm tra: {0}
+1285 Cách sắp xếp: {0} (cận dưới {1}; mức tối thiểu đã chứng minh: {2}) · tờ in thực: {3} · vi phạm: {4}
+1286   {0}. #{1} {2} — {3} cách sắp xếp, {4} tờ in thực
+1287 Thời gian: {0} · số lần gọi CP-SAT: {1}, đạt giới hạn thời gian: {2}
+1288 {0} — {1} giây ({2} %)
+1289 Cảnh báo: {0} lần gọi bộ giải bị dừng theo thời gian thực chứ không theo giới hạn xác định — phần này của kết quả có thể khác trên máy khác (trang tính “Thời gian các bước”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; phương án dự phòng PuLP/HiGHS/CBC (chỉ khi không có CP-SAT): hãy tăng giới hạn thời gian của cố vấn.
+1290 Kiểm tra sổ làm việc đầu vào: {0}
+1291 Đã áp dụng phương án #{0} “{1}”: {2}
+1292 Tệp: {0}. Hãy chọn một dòng và nhấp “Áp dụng mục đã chọn”.
+1293 Công cụ tính cách sắp xếp • Print Plan Solver {0}
+1294 Đã xóa bộ nhớ đệm của bộ giải (số tệp: {0}).
+1295 đã chọn: {0} (không hoạt động: “Chi tiết tồn kho” = Không)
+1296 đã chọn: {0}
+1297 Mẫu tệp đầu vào: lỗi — {0}
+1298 Các tham số có lỗi: {0}
+1299 Không tìm thấy tệp: {0}
+1300 Tệp cài đặt: {0}
+1301 settings.json bị hỏng ({0}) — đã áp dụng cài đặt mặc định. Tệp không bị thay đổi.
+1302 user_settings.json bị hỏng ({0}) — đã áp dụng cài đặt mặc định.
+1303 Cài đặt của tôi (user_settings.json) có lỗi: {0} — đã áp dụng mặc định.
+1304 {0}–{1}, mặc định {2}
+1305 Từ {0} đến {1} giây. Mặc định {2} giây.
+1306 Do chế độ “{0}” ({1}) đặt. Để thay đổi, hãy chọn chế độ “Thủ công”.
+1307 Lõi CPU: {0} — khuyến nghị: “{1}”. {2}
+1308 tối đa khoảng {0} {1} cho mỗi nhóm chi tiết + tinh chỉnh {2}; phương án — tối đa khoảng {3} cho mỗi nhóm trong từng kịch bản
+1309 Hằng số máy (chỉ trong settings.json → machine): số dải ép kim (phần chèn) tối đa = {0}.
+1310 “{0}”: “{1}” không thể thực hiện với cài đặt hiện tại — đã chọn “{2}”.
+1311 “{0}” bị làm mờ: {1}.
+1312 “{0}” không hoạt động: {1}.
+1313 Print Plan Solver {0}. Nhật ký thay đổi đầy đủ nằm trong CHANGELOG.md.
+1314 phiên bản {0}
+1315 Mẫu tệp đầu vào: {0}
+1316 Tài liệu hướng dẫn điều kiện: {0}
+1317 Các dòng ví dụ: {0}; thông báo của công cụ cho mẫu: lỗi {1}, cảnh báo {2} (có chủ đích — xem trang tính “Hướng dẫn dòng”).
+1318 Thư mục: {0}
+1320 {0} (không có trong sổ làm việc đầu vào)
+1321 Chưa điền: {0}
+1322 Mô hình chính xác (OR-Tools CP-SAT) theo nhóm (heuristic: {0} → {1} cách sắp xếp)
+1323 Mô hình chính xác ({0}) theo nhóm (heuristic: {1} → {2} cách sắp xếp)
+1324 {0} → heuristic (chỉ dự phòng)
+1325 PuLP/HiGHS: không tải được highspy: {0}
+1326 Cách sắp xếp trước/sau: {0} → {1}; ngoài dung sai: {2}; vượt N có dung sai: {3}; tờ in thực: {4}
+1327 Đạt ({0}/{1})
+1328 DB lượt 1: {0}; DB lượt 2: {1}; UV: {2}
+1329 trước — {0}
+1330 sau — {0}
+1332 OR-Tools CP-SAT: có thêm {0} chi tiết có dung sai so với mức cho phép — hãy tăng “{1}” hoặc cho phép trộn
+1333 N chung được phân bổ giữa các nhóm (không đủ cho tất cả): nhóm — {0}
+1334 đã đạt cận dưới ({0})
+1335 Để có {0} thay vì {1}: Lựa chọn A — chỉ in dư: {2}
+1336 Lựa chọn B — chỉ in thiếu: {0}. Dung sai riêng của chi tiết — các cột PartTolPlusPct / PartTolMinusPct, hoặc chế độ “số cách sắp xếp tối thiểu”.
+1337 Lựa chọn B — chỉ in thiếu: {0}
+1338 không thể ngay cả khi nhượng bộ đến {0} % số lượng (đã chứng minh)
+1339 không thể ngay cả khi nhượng bộ đến {0} % số lượng (chưa xác định được trong giới hạn thời gian)
+1340 “{0}” = Cho phép: thêm {1} cặp trong nhóm, thêm {2} cặp với các nhóm khác (xem “Phương án tính toán” và “Chặn nhóm”)
+1341 Không thể ít hơn {0}: có chừng đó chi tiết trong nhóm đôi một không tương thích (mực, dầu bóng, ép kim, dập nổi).
+1342 sau: {0}
+1343 Tổng số mực {0} > {1}
+1345 Đã được công tắc gỡ bỏ: {0}
+1346 nhóm {0}: {1}
+1347 với cùng số cách sắp xếp, không vi phạm và số tờ nhiều hơn tối đa +{0} % — không tìm thấy trong giới hạn thời gian của cố vấn; các nhóm có vi phạm dung sai hoặc có tờ một phần không được xem xét
+1348 có: −{0} cách sắp xếp
+1349 {0} cách sắp xếp, tờ in thực {1}
+1350 Trong dung sai, nhưng vượt quá {0} chi tiết: đã in {1}, cho phép {2}
+1351 Trong dung sai, nhưng vượt quá {0} chi tiết
+1352 Số lượng nằm trong dung sai, nhưng có nhiều chi tiết hơn mức cho phép khác với số lượng đặt hàng ({0}) — hãy tăng N hoặc cho phép trộn
+1353 Ép kim được nhập theo định dạng “Foil” cũ (màu và phần tử trong một tên; dòng: {0})
+1354 Không có định mức chuẩn bị máy cho {0} mực — đã dùng nhóm {1} mực
+1355 {0}: đã in {1}, cho phép {2}
+1356 Chi tiết: {0}, số lượng: {1} cái, nhóm tương thích: {2}, số cách sắp xếp tối thiểu: {3}
+1357 Lỗi: {0}, cảnh báo: {1}. Có thể tính toán sổ làm việc.
+1358 Lỗi: {0}, cảnh báo: {1}. Hãy sửa lỗi trong sổ làm việc đầu vào trước khi tính toán.
+1359 “Phần tử ép kim nóng” = “{0}”: chứa ghi chú / ngày tháng “{1}”
+1360 “Vị trí khuôn ép kim” = {0} → 0 sau khi làm tròn xuống — không giới hạn
+1361 “Vị trí khuôn ép kim” = {0}, nhưng không chỉ định ép kim — con số bị bỏ qua và không giới hạn việc xếp
+1362 “Màu kim loại ép” = “{0}”: không nhận dạng được màu
+1363 “Màu kim loại ép” = “{0}”: trông giống “{1}” nhưng có thêm từ “{2}” — được chấp nhận như một vật liệu riêng (cuộn ép kim) “{3}”
+1364 “Màu kim loại ép” = “{0}”: trông giống “{1}” nhưng có thêm từ “{2}”
+1365 Có nhiều hơn một dấu “+” trong mực / dầu bóng (dòng: {0})
+1366 Phần tử ép kim nóng: các tên giống nhau nhưng viết khác nhau đã được gộp: {0}
+1367 Màu ép kim (như trong tệp): các tên giống nhau nhưng viết khác nhau đã được gộp: {0}
+1368 Dập nổi: các tên giống nhau nhưng viết khác nhau đã được gộp: {0}
+1369 Các màu mực giống nhau nhưng viết khác nhau đã được gộp: {0}
+1370 {0}: các tên giống nhau nhưng viết khác nhau đã được gộp: {1}
+1371 Chỉ giữ màu trong cột; mẫu / khuôn đưa vào “Phần tử ép kim nóng”. Nếu không, đó sẽ là một vật liệu riêng “{0}”
+1372 {0}: “{1}” không giống tên của dầu bóng
+1373 Các màu mực phân tách bằng dấu phẩy — được đọc như các màu mực riêng (dòng: {0})
+1374 Ép kim “{0}”: không nhận dạng được vật liệu — được chấp nhận như một vật liệu riêng “{1}”
+1375 Ép kim “{0}”: tên chứa ghi chú / ngày tháng “{1}”
+1376 Không tìm thấy sổ làm việc đầu vào: {0}
+1377 cách sắp xếp {0}, tờ in thực {1}, số dư {2} cái
+1378 kém hơn #{0}
+1379 dung sai: {0}
+1380 số lượng chính xác: {0}
+1381 các cặp mới trên tờ: {0}
+1382 các cặp bị tách: {0}
+1383 −{0} cách sắp xếp đổi lấy +{1} tờ in thực ({2} tờ cho mỗi cách sắp xếp)
+1384 +{0} cách sắp xếp đổi lấy −{1} tờ in thực
+1385 cùng số cách sắp xếp, −{0} tờ in thực
+1386 cùng số cách sắp xếp, +{0} tờ in thực — kém hơn
+1387 ★ cách giảm số cách sắp xếp có lợi nhất: {0}
+1388 Dập nổi trên tờ: {0}
+1389 Phần tử ép kim trong một dải: {0}
+1390 Dập chìm trên tờ: {0}
+1391 Dung sai in dư {0} %
+1392 Dung sai in thiếu {0} %
+1393 Số tờ tối thiểu cho mỗi cách sắp xếp {0}
+1394 Dung sai cho {0} chi tiết
+1395 Một chi tiết trên tối đa {0} cách sắp xếp
+1396 Cho phép trộn CMYK và Pantone + dung sai in dư {0} %
+1397 Cho phép trộn CMYK và Pantone + dung sai cho {0} chi tiết
+1398 Cặp: {0} + {1}
+1399 Tìm kiếm: dung sai in dư tối thiểu {0}
+1400 Tìm kiếm: dung sai in thiếu tối thiểu {0}
+1401 {0} = {1} (hiện tại {2})
+1402 các giá trị đã kiểm tra: {0}
+1403 trạng thái: chưa xác định được — không tìm thấy trong {0} với giới hạn thời gian ngắn
+1404 Đề xuất cho nhóm {0}, lựa chọn {1}: {2}
+1405 #{0} dư {1} %
+1406 #{0} thiếu {1} %
+1407 Không phải cài đặt của chương trình: {0}
+1408 một phần: {0}
+1409 tối thiểu {0}
+1410 đầu vào {0}, tóm tắt {1}
+1411 Mỗi chi tiết nằm trong dung sai (+{0} % / −{1} %, dung sai riêng của chi tiết)
+1412 Mỗi chi tiết nằm trong dung sai (+{0} % / −{1} %)
+1413 Số mực trên mỗi mặt ≤ {0} và “Số lượng mực” = mặt nhiều hơn
+1414 Sơ đồ: một vật liệu ép kim cho mỗi dải{0}; giới hạn dải ép kim
+1415 trạng thái {0}
+1416 nhóm {0} / {1}
+1417 {0} bản trùng lặp
+1418 Chi tiết có số lượng ≠ đặt hàng ≤ N ({0}); “Trong dung sai” trong “Tóm tắt chi tiết” = số đếm độc lập
+1419 có dung sai: {0}, cho phép: {1}, “Trong dung sai”: {2}
+1420 số trang {0}, cách sắp xếp {1}
+1421 lời khuyên đã kiểm tra: {0}
+1422 lưới {0} cột, chú giải bắt đầu từ {1}
+1423 “Quy tắc”: hình học tờ = tham số lần chạy ({0} × {1} = {2})
+1424 Mỗi chi tiết nằm trên tối đa “Số loại sắp xếp tối đa cho mỗi chi tiết” ({0}) cách sắp xếp; các cột “Tóm tắt chi tiết” = số đếm độc lập
+1425 tối đa: {0}
+1426 các phần tử ngắn: {0}
+1427 Nhóm {0} ({1} chi tiết)
+1428 Nhóm {0} ({1} chi tiết) — “số lượng chính xác” (N chung)
+1429 cách sắp xếp: {0}
+1430 các bước được chấp nhận: {0}
+1431 nhóm {0}: hạt nhân vô nghiệm, số phép tính {1}, trong hạt nhân {2}
+1432 nhóm {0}: {1}
+1433 tiến trình: {0}
+1434 các kịch bản được tính lại: {0}
+1435 giống hệt theo tham số (kết quả lấy từ kịch bản đầu tiên): {0}
+1436 tổng thời gian của các tiến trình xử lý {0} giây

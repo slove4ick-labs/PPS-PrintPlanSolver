@@ -1,0 +1,267 @@
+!name=Magyar
+!fallback=en
+!lacquer_keywords=lakk,matt,fényes,vizes,uv,gyöngyház,glitter,textúra,struktúra,homok,metál,alapozó
+001 Ívtípusok
+002 Sémák
+003 Elosztási mátrix
+004 Alkatrészek összesítése
+005 Ellenőrzés
+006 Önellenőrzés
+007 Számítási változatok
+008 Problémák
+009 Alkatrészek
+010 Szabályok
+011 Típustartalék
+012 Csoportok blokkolása
+013 Típusköltség
+014 Alternatív elrendezések
+015 Akadályok
+016 Lépések időtartama
+017 Változatok diagramja
+018 Alkatrész
+019 Szükséges példányszám
+020 Előoldali színek
+021 Vizes lakk, 1. menet
+022 Vizes lakk, 2. menet
+023 Előoldali UV-lakk
+024 Fólia
+025 Dombornyomás
+026 Mélynyomás (süllyesztett)
+027 Fóliaklisé pozíciók
+028 Kód
+029 Új cikkszám
+030 Fólia színe
+031 Fóliázási elemek
+032 Alkatrész többlet-tűrése, %
+033 Alkatrész hiány-tűrése, %
+034 Sz.
+035 Megrendelt, db
+036 Nyomtatott, db
+037 Állapot
+038 Alkatrészek az íven (sz. név:pozíciók)
+039 Nettó ívek
+040 Igen
+041 Nem
+042 Engedélyezett
+043 Tiltott
+044 Csak homogén ív
+045 Egy elem dombornyomás nélkül
+046 Bármilyen keverék
+047 Mélynyomás nélküli alkatrészekkel együtt
+048 Csak egy elem egy sávban
+049 Egy elem és fólia nélküli alkatrészek
+050 Különböző fóliaelemek sima alkatrészek nélkül
+051 Különböző fóliaelemek és sima alkatrészek
+052 Könnyű
+053 Közepes
+054 Nehéz
+055 Kézi
+056 Bemenet és normák
+057 Heurisztika
+058 Pontos modell csoportonként
+059 Típuscsökkentési tanácsadó
+060 Az elrendezéstípus költsége
+061 Excel-eredmény
+062 PDF-sémák
+063 Fól.:
+064 Domb.:
+065 Mély.:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 HÁTOLDAL:
+070 HÁTOLDAL VL 1:
+071 HÁTOLDAL VL 2:
+072 HÁTOLDAL UV:
+073 PMS:
+074 Hologram
+075 Rózsaarany
+076 Ezüst
+077 Arany
+078 Réz
+079 Bronz
+080 Fehér
+081 Fekete
+082 Bordó
+083 Piros
+084 Málna
+085 Rózsaszín
+086 Narancs
+087 Sárga
+088 Borostyán
+089 Zöld
+090 Türkiz
+091 Világoskék
+092 Kék
+093 Lila
+094 Szürke
+095 Barna
+096 Bézs
+097 Gyöngyházfényű
+098 Átlátszó
+099 Fel nem ismert szín
+100 Ív
+101 Ívtípus
+102 Elrendezés
+103 Pozíció
+104 Fólia anyaga
+105 Fóliaklisé
+106 Fóliasáv
+107 Vizes lakk
+108 UV-lakk
+109 Hátoldal
+110 Gépbeállítás
+111 Raktári alkatrészek
+112 Pantone
+113 Ívgeometria
+114 Előoldal és hátoldal
+115 Színek száma és neve
+116 CMYK és Pantone keverése egy íven
+117 UV-lakk keverése UV nélküli alkatrészekkel
+118 Fólia és fólia nélküli alkatrészek egy íven
+119 Különböző fóliaanyagok egy íven
+120 Fóliaelemek egy sávban
+121 Dombornyomás az íven
+122 Mélynyomás az íven
+123 Részleges maradék ív
+124 Példányszám-tűrés
+125 Gépbeállítási normák
+126 Fólia-pozíciók alkatrészenként egy íven
+127 Fóliaklisék vásárlása
+128 Fóliasávok (gépkorlát)
+129 Ívek száma (automatikus)
+130 Alkatrészenkénti elrendezéstípusok maximális száma
+131 Optimalizálási sorrend és megoldók
+132 A megoldó időkorlátai
+133 Típustartalék és tanácsadó
+134 Az elrendezés költsége
+135 Elrendezéskészlet
+136 Az elrendezéstípusok alsó korlátja
+137 Reprodukálhatóság és gyorsítótár
+138 Két vagy három elrendezés finomítása
+139 Számítási módok
+140 Ütköző kapcsolók
+141 Mi akadályozza a javítást
+142 Alkatrészspecifikus tűrés
+143 Példányszám, lakkok és üres értékek
+144 Csak az alkalmazásban beállítható paraméterek
+145 Nyelv
+146 Téma
+147 Felület méretaránya
+148 Ívsémák
+149 üres pozíció
+150 Fól.: forró fóliázás; Domb.: dombornyomás; Mély.: mélynyomás; VL 1 / VL 2: vizes lakkok menetek szerint; UV: UV-lakk; HÁTOLDAL: hátoldal; PMS: Pantone színek. A pozíciók a teljes példányszám alatt változatlanok maradnak.
+151 fel nem ismert szín
+152 fólia nélkül
+153 Hátoldal
+154 Előoldal
+155 festék nélkül
+156 adagolás oszlopok mentén ↓
+157 adagolás sorok mentén →
+158 nettó ív
+159 RÉSZLEGES
+160 üres pozíció
+161 festék
+162 Pozíciók
+163 Fólia (szín)
+164 Dombornyomás / Mélynyomás
+165 Vizes lakk, 1. menet (előoldal)
+166 Vizes lakk, 2. menet (előoldal)
+167 UV-lakk (előoldal)
+168 CMYK
+169 Hátoldal: festékek; VL 1; VL 2; UV
+170 Ív:
+171 Bemeneti oszlopok:
+172 Aktív beállítások:
+173 Frissítések keresése
+174 Rendszer
+175 Sötét
+176 Számítás
+177 Paraméterek
+178 Újdonságok
+179 Nyomtatástervező kalkulátor
+180 Verzió
+181 Bemeneti munkafüzet
+182 Gépbeállítási normák fájlja
+183 Eredménymappa
+184 Tallózás
+185 Nyomtatási terv készítése
+186 Számítás megszakítása
+187 Leállítás…
+188 Az utolsó számítás összegzése
+189 Bemeneti munkafüzet ellenőrzése
+190 Alternatíva alkalmazása…
+191 Eredmények összehasonlítása…
+192 Bemeneti fájl sablonja…
+193 Feldolgozási szabályok
+194 Eredmény megnyitása
+195 Sémák PDF-jének megnyitása
+196 Eredménymappa megnyitása
+197 Naplók megnyitása
+198 Beállításfájl
+199 Napló
+200 Festékek és lakkok
+201 Fólia és dombornyomás
+202 Példányszám, tűrés, gépbeállítás
+203 Megoldó és idő
+204 Számítási mód
+205 Becslés
+206 Mégse
+207 Beállításaim megjegyzése
+208 Alapértelmezett beállítások visszaállítása
+209 A megoldó gyorsítótárának törlése
+210 Bezárás
+211 A kijelöltek alkalmazása
+212 Forgatókönyv
+213 Elrendezések
+214 Szabálysértések
+215 Pontszám
+216 Szint
+217 Sor
+218 Üzenet
+219 Teendő
+220 Sávok ívenként (hosszú oldal)
+221 Alkatrészek sávonként (rövid oldal)
+222 Nettó ívek minimuma elrendezéstípusonként
+223 CMYK és Pantone keverése egy íven
+224 UV-lakkozott és UV nélküli alkatrészek keverése
+225 Mélynyomás egy íven
+226 Dombornyomás egy íven
+227 Többlet-tűrés, %
+228 Hiány-tűrés, %
+229 A tűrés legfeljebb N alkatrészre érvényes
+230 Gépbeállítási normák használata
+231 További fóliaklisék vásárlásának engedélyezése
+232 Részleges maradék ív (üres pozíciók)
+233 Raktári alkatrészek: nincs többlet-tűrési korlát
+234 Raktári alkatrészek (lista)
+235 A megoldó gyorsítótára
+236 Keverhető mélynyomás nélküli alkatrészekkel
+237 Egy fóliaelem sávonként
+238 Egy fóliaelem és fólia nélküli alkatrészek
+239 Különböző fóliaelemek és fólia nélküli alkatrészek
+240 Adatok beolvasása és ellenőrzése
+241 Az eredmény önellenőrzése
+242 A felhasználó megszakította.
+243 A számítás megszakítva
+244 A számítás leállítása…
+245 Szabálysértések vannak
+246 HIBA
+247 Hiba
+248 Figyelmeztetés
+249 Heurisztikus keresés: {0}/{1}. változat
+250 Pontos modell: {0}/{1}. csoport ({2} alkatrész)
+251 Kész: {0} elrendezés, {1} nettó ív, állapot: {2}, önellenőrzés: {3}
+252 nincs
+253 Kék keret
+254 folytonos
+255 szaggatott
+256 dupla
+257 csak hátoldal
+258 mindkét oldal
+259 a pozíciók a teljes példányszám alatt változatlanok maradnak
+260 kitöltés: {0}
+@position one={count} pozíció | other={count} pozíció
+@column one={count} oszlop | other={count} oszlop
+@row one={count} sor | other={count} sor
+@flow one={count} fóliasáv | other={count} fóliasáv

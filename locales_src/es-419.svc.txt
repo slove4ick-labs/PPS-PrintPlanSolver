@@ -1,0 +1,9 @@
+289 Ingresa los valores de tiempo en segundos
+367 Esquemas de hoja: las posiciones de las piezas permanecen fijas durante toda la tiraje. #n.º = número de pieza (leyenda a la derecha).
+518 las posiciones permanecen fijas durante toda la tiraje
+849 6 Costo de la distribución
+865 «Costo de tipos»: «Pareto = sí» solo en filas no dominadas; la fila del resultado principal = el resultado
+872 Información; ingresa una cantidad si la pieza es necesaria
+988 Costo de la distribución (distribuciones ↔ hojas)
+1182 una forma admitida de ingresar los datos
+1267 Costo de la distribución: grupo {0}, {1}

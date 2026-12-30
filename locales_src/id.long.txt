@@ -1,0 +1,286 @@
+521 Jangan kirim ke cetak — lihat lembar “Pemeriksaan mandiri”
+523 Unduh dan instal pembaruan sekarang? Aplikasi akan dimulai ulang; pengaturan, templat, data input/output, dan log akan tetap tersimpan.
+524 Tunggu hingga perhitungan selesai sebelum menginstal pembaruan.
+525 Instalasi hanya tersedia pada build EXE portabel untuk Windows.
+526 EXE aplikasi yang harus dimulai ulang tidak dapat ditentukan.
+527 Anda perlu mengekstrak ulang seluruh paket aplikasi.
+528 Setel ulang ke 100% (Ctrl + 0). Gunakan Ctrl + roda mouse untuk memperbesar atau memperkecil.\nSkala dan tema disimpan saat “Ingat pengaturan saya” diaktifkan.
+529 Menghentikan perhitungan pada tahap mana pun. Berkas yang baru sebagian ditulis pada proses ini akan dihapus.
+530 Jumlah tata letak, pelanggaran, dan alternatif terbaik akan muncul di sini setelah perhitungan.
+531 Pemeriksaan cepat tanpa menjalankan perhitungan: nama ganda, jumlah kosong, pernis atau foil yang mencurigakan, dan terlalu banyak warna.
+532 Pilih satu baris dari lembar “Varian perhitungan” untuk menyalin pengaturannya ke tab Parameter.
+533 Pilih dua berkas PrintPlan_*.xlsx untuk membandingkan jenis tata letak, jumlah, dan penempatan komponen.
+534 Elemen foil berbeda; tanpa komponen tanpa foil
+535 Jumlah tinta maksimum per lembar (tidak termasuk pernis berbasis air; maks. 7)
+536 Campur komponen cetak bolak-balik dengan komponen satu sisi
+537 Campur komponen dengan dan tanpa pernis berbasis air lintasan ke-2
+538 Pernis berbasis air lintasan ke-2. Dilarang (default): setiap komponen pada lembar harus memakai pernis lintasan ke-2 yang sama atau tidak memakainya sama sekali. Diizinkan: hanya sebagian komponen yang boleh memerlukan lintasan ke-2, tetapi dua pernis lintasan ke-2 yang berbeda tetap tidak kompatibel.
+539 Pada Colors, kedua kolom pernis berbasis air, dan Lacquer_UF, teks setelah “+” menjelaskan sisi belakang. Diizinkan secara default: komponen yang dicetak di sisi belakang boleh berbagi lembar dengan komponen satu sisi.
+540 Campur komponen berfoil dan non-foil pada satu lembar
+541 Bahan foil berbeda (perak + emas) pada satu lembar
+542 Elemen foil (klise) dalam satu jalur (kolom)
+543 Jumlah maksimum jenis tata letak per komponen (0 = tanpa batas)
+544 Worker CP-SAT (tetap pada mode deterministik)
+545 Perhitungan utama: batas waktu per grup komponen, detik
+546 Penasihat “Hapus satu jenis tata letak”: batas waktu per opsi, detik
+547 Varian: penyempurnaan jumlah lembar setelah meminimalkan jenis tata letak, detik
+548 “Biaya jenis tata letak”: batas waktu per jumlah tata letak, detik
+549 Penyempurnaan 2–3 jenis tata letak: batas waktu per grup, detik (0 = mati)
+550 PC spesifikasi rendah (hingga 4 inti, RAM 8 GB): batas waktu lebih pendek dan 4 worker. Varian tetap berjalan paralel. Kumpulan tata letak dan penyempurnaan diaktifkan, sehingga jumlah jenis tata letak biasanya sama dengan mode Sedang; jumlah lembar bisa sedikit lebih banyak.
+551 PC kantor biasa (4–8 inti): pengaturan seimbang. Default.
+552 PC performa tinggi (8+ inti, RAM 16+ GB): batas waktu lebih panjang, 16 worker, penyempurnaan lebih banyak, 3 alternatif, dan lebih banyak pasangan sakelar untuk hasil lebih baik dan opsi lebih banyak; perhitungan memakan waktu beberapa kali lebih lama.
+553 Atur semua batas dan jumlah secara manual (kolom di bawah menjadi dapat diedit).
+554 Preset Ringan / Sedang / Berat mengatur batas waktu, worker CP-SAT, alternatif, dan pasangan sakelar (kolom di bawah hanya-baca). Pada mode Manual, ubah kolom di bawah.\nMode ini tidak bergantung pada jumlah inti CPU, sehingga mode yang sama memberi hasil yang sama di PC mana pun; PC yang lebih lambat memerlukan waktu lebih lama. Rekomendasi berdasarkan jumlah inti ditampilkan di sebelah kanan.
+555 Batas waktu untuk solver eksak. Batas yang lebih tinggi dapat memperbaiki hasil (lebih sedikit lembar yang harus dikeluarkan),\ntetapi memakan waktu lebih lama. Jumlah jenis tata letak biasanya terbukti dalam hitungan detik.
+556 Komponen stok (centang komponen dari buku kerja input):
+557 Pilih komponen stok yang boleh dicetak melebihi jumlah pesanan tanpa batas toleransi kelebihan (kelebihan masuk ke stok). Berlaku saat “Komponen stok” diatur ke Ya.
+558 Mencari N minimum serta toleransi kelebihan/kekurangan minimum yang menghilangkan pelanggaran atau satu jenis tata letak.
+559 Pada buku kerja input, “+” di Colors / pernis berbasis air lintasan ke-1 / pernis berbasis air lintasan ke-2 / Lacquer_UF memisahkan sisi depan (sebelum “+”) dan belakang (setelah “+”).\nBatas tinta, CMYK/Pantone, setiap lintasan pernis berbasis air, dan pernis UV diperiksa terpisah untuk setiap sisi.
+560 Ya (default): input dan pengaturan yang sama menghasilkan hasil yang sama di PC mana pun, dengan jumlah worker CP-SAT tetap dan batas waktu deterministik. Tidak: lebih cepat pada PC multi-inti, tetapi hasil dapat sedikit berbeda antarproses.
+561 Default: Tidak (v3.6.3). Hasil hanya bergantung pada buku kerja input dan pengaturan. Ya: tata letak terbaik disimpan di folder cache di samping aplikasi dan dipakai sebagai titik awal untuk perhitungan berikutnya pada pesanan yang sama (bahkan setelah pengaturan berubah, jika tata letak masih valid).
+562 Ya: semua tata letak yang ditemukan oleh heuristik, model eksak, cache, proses satu komponen, dan pasangan dikumpulkan; model terpisah memilih kombinasi jenis tata letak dan jumlah terbaik.
+563 Ya: tambahkan lembar “Penghambat” yang menunjukkan komponen atau aturan mana yang mencegah penghapusan satu jenis tata letak.
+564 Dari 1 sampai 7. Satu lembar tidak boleh memuat lebih dari 7 tinta (pernis berbasis air memiliki bagian tersendiri).
+565 Selalu masukkan persentase: 15 atau 15% berarti 15%; 0,5 berarti 0,5%. Hingga 999.999.999% (praktis tanpa batas).
+566 Selalu masukkan persentase. 0 melarang kekurangan cetak; 100 atau lebih mengizinkan pencetakan hingga serendah 1 eksemplar (komponen tidak boleh berjumlah nol).
+567 Toleransi berlaku untuk paling banyak N komponen (program yang memilih); semua komponen lain dicetak sesuai jumlah pesanan persis.\nLihat lembar “Cadangan jenis”, “Pemblokiran grup”, dan “Biaya jenis” untuk saran.
+568 Menyusun komponen pada lembar. Buku kerja input tidak diubah; hasil disimpan ke berkas terpisah.
+570 Ya: komponen stok yang dipilih boleh dicetak melebihi jumlah pesanan tanpa batas toleransi kelebihan; kelebihan masuk ke stok dan tidak dihitung dalam N.\nTidak (default): toleransi normal berlaku untuk semua komponen lain.
+571 Tidak (default): kolom “Posisi klise foil” membatasi jumlah posisi yang boleh ditempati sebuah komponen pada lembar sesuai jumlah klise.\nYa menonaktifkan batas ini dan mengizinkan pembelian klise tambahan; jumlah yang harus dibeli muncul di kolom “Klise foil yang harus dibeli” pada lembar “Ringkasan komponen”.\nKolom ini hanya berlaku untuk komponen berfoil (kolom “Warna foil” atau kolom Foil lama).
+572 Sebuah alternatif boleh memakai lembar hingga persentase ini lebih banyak (termasuk persiapan mesin) daripada hasil utama.
+573 Pada buku kerja input, “+” di Colors, kolom pernis berbasis air lintasan ke-1 dan ke-2, serta Lacquer_UF memisahkan sisi depan (sebelum “+”) dari sisi belakang (setelah “+”).\nSetiap lintasan pernis berbasis air, batas tinta, CMYK/Pantone, dan pernis UV diperiksa terpisah untuk setiap sisi.
+574 Aktif: pengaturan, batas waktu, skala, dan tema Anda disimpan di user_settings.json dan diutamakan di atas default (settings.json) pada pemakaian berikutnya.\nNonaktif: aplikasi dimulai dengan pengaturan default setiap kali.
+575 Memulihkan semua kolom ke nilai defaultnya (settings.json). Memerlukan konfirmasi.
+576 Menghapus tata letak tersimpan dari folder cache. Perhitungan berikutnya dimulai dari awal.
+577 Membuat templat buku kerja input berisi contoh nilai yang valid di setiap kolom, ditambah panduan ketentuan (.md), di folder yang dipilih. Berkas ini dapat diberikan kepada AI untuk mengonversi spreadsheet manajer ke format kalkulator.
+578 Membuka folder aplikasi dan memilih berkas pengaturan (user_settings.json atau settings.json) agar dapat dibagikan kepada pengguna lain untuk membandingkan hasil.
+579 Kolom “Warna foil” (atau kolom Foil lama). Tingkat LEMBAR: Diizinkan membolehkan komponen berfoil dan non-foil berbagi lembar; Dilarang mengharuskan lembar hanya berisi komponen berfoil atau hanya komponen non-foil.\nApakah komponen non-foil boleh berbagi jalur diatur oleh “Elemen foil dalam satu jalur”.
+580 Bahan foil diambil dari kolom “Warna foil” dan dinormalisasi memakai kamus bahan (misalnya Perak). Satu jalur selalu memakai satu bahan.
+581 Jalur adalah kolom di sepanjang sisi lembar yang lebih panjang. Warna foil yang berbeda tidak pernah dapat berbagi satu jalur.\n“Satu elemen foil per jalur” hanya mengizinkan elemen yang sama.\n“Satu elemen foil dan komponen tanpa foil” mengizinkan satu elemen dan komponen non-foil.\n“Elemen foil berbeda tanpa komponen biasa” mengizinkan elemen berbeda tetapi tanpa komponen non-foil.\n“Elemen foil berbeda dengan komponen biasa” (default) mengizinkan semuanya bersama-sama.\nJika klise tidak cukup untuk memenuhi satu jalur (mode pertama dan ketiga), beli klise tambahan atau izinkan lembar sebagian.
+582 Mengizinkan komponen yang hanya memakai tinta CMYK berbagi lembar dengan komponen Pantone.
+583 Kolom Lacquer_UF. Dua pernis UV yang berbeda tidak pernah dapat dipakai pada lembar yang sama.
+584 Kolom Embossing. Homogen: semua komponen memakai klise yang sama atau tidak ada yang memakai. Satu elemen tanpa emboss: satu klise boleh digabung dengan komponen tanpa emboss. Campuran apa pun (default): klise berbeda dan komponen tanpa emboss boleh berbagi lembar.
+585 Kolom Debossing. Homogen (default): semua komponen memakai nilai Debossing yang sama atau tidak ada yang memakai. Mode campuran mengizinkan satu nilai Debossing bersama komponen tanpa Debossing.
+586 Norma persiapan mesin dari buku kerja norma: persentase dari jumlah tata letak, berdasarkan kelipatan jumlah dan banyaknya warna.
+587 Toleransi kelebihan/kekurangan berlaku untuk paling banyak sejumlah komponen ini dalam pesanan. Semua komponen lain dicetak persis sesuai jumlah pesanan. Aplikasi memilih komponen mana yang mendapat toleransi.
+588 Jumlah maksimum jenis tata letak yang berbeda (T1, T2, …) tempat komponen yang sama boleh muncul. 1 berarti setiap komponen muncul pada satu jenis tata letak; 0 berarti tanpa batas; default adalah 2. Batasan ini berlaku untuk heuristik, model eksak, varian, dan pemeriksaan mandiri (V49).
+589 Hanya untuk lembar SISA: gunakan bila sebuah komponen tidak dapat memenuhi lembar sendirian (misalnya karena hanya memiliki dua klise foil) dan lembar penuh akan memerlukan jenis tata letak tambahan atau melanggar toleransi.\nYa mengizinkan satu jenis tata letak sebagian per grup komponen yang kompatibel; posisi kosong diminimalkan (ditampilkan sebagai “○ posisi kosong” pada skema).\nTidak (default): komponen yang kompatibel mengisi posisi yang tersisa sesuai aturan toleransi (N komponen bertoleransi dan “Komponen stok”).
+590 “Lembar sisa sebagian” hanya berlaku untuk komponen sisa yang tidak dapat memenuhi lembar sendirian (lihat tooltip kolom).
+591 “Jumlah maksimum jenis tata letak per komponen” membatasi berapa banyak jenis tata letak berbeda yang boleh memuat komponen yang sama (0 berarti tanpa batas).
+592 Hentikan perhitungan? Hasil proses ini tidak akan disimpan.
+593 Hasil ini tidak memiliki varian (perhitungan dijalankan tanpa varian).
+594 Pilih lokasi untuk menyimpan templat input dan panduan ketentuan
+595 “Komponen stok” diatur ke Ya, tetapi tidak ada komponen yang dipilih (lihat tab “Jumlah cetak, toleransi, persiapan mesin”).
+596 Pengaturan saya telah disimpan (user_settings.json).
+597 Ingat pengaturan saya dimatikan; default akan dipakai pada pemakaian berikutnya.
+598 Pulihkan semua parameter, batas waktu, dan struktur data ke nilai defaultnya?
+599 Pilih buku kerja Excel yang ada (bukan berkas sementara ~$…).
+600 Pengaturan telah diterapkan pada tab Parameter.\nJalankan “Buat rencana cetak” untuk menghasilkan hasil lengkap dengan pengaturan ini.
+601 Aturan untuk buku kerja yang dipilih dan pengaturan saat ini
+602 Perhitungan masih berjalan. Batalkan dan keluar dari aplikasi?
+603 Pengaturan saat ini berbeda dari default (settings.json).\n\nSimpan ke user_settings.json dan tampilkan berkas tersebut? “Ingat pengaturan saya” akan diaktifkan.\nTidak — tampilkan settings.json default (TIDAK sesuai dengan pengaturan saat ini).
+604 \nBerikan kedua berkas ke AI: templat menunjukkan formatnya, dan panduan menjelaskan aturannya.
+605 settings.json tidak ditemukan; pengaturan default diterapkan. Simpan dengan tombol “Simpan settings.json”.
+606 settings.json: header kolom kosong untuk
+607 settings.json: dua kolom memiliki header yang sama
+608 settings.json: nama lembar komponen (sheets → parts) tidak boleh kosong
+609 satuan waktu deterministik (≈ detik pada PC 8 inti; lebih lama pada PC yang lebih lambat)
+610 Alternatif terbaik tanpa pelanggaran (lihat lembar “Varian perhitungan”):
+611 Untuk menerapkan pengaturan sebuah alternatif, gunakan “Terapkan alternatif…”.
+612 Tidak ditemukan alternatif tanpa pelanggaran yang lebih baik daripada hasil utama.
+613 panggilan solver dihentikan pada batas waktu nyata, bukan batas deterministik; bagian hasil ini dapat berbeda pada PC lain (lihat lembar “Waktu tiap tahap”). Untuk CP-SAT, atur settings.json → solver → det_wall_cap_sec = 0; untuk cadangan PuLP/HiGHS/CBC (tanpa CP-SAT), naikkan batas waktu penasihat.
+614 Satu lembar memuat {L} jalur × {S} posisi per jalur = {POS}. Jalur adalah baris sepanjang arah pengumpanan: {SPOS}. Tanpa foil, grid-nya {PLAIN}; dengan foil, grid-nya {FOILG} (jalur berjalan menurun pada kolom di sepanjang sisi lembar yang lebih lebar). Lembar diumpankan dari sisi lebar terlebih dahulu dan tidak diputar. Setiap posisi mempertahankan komponen yang sama selama seluruh proses cetak. Skema dan PDF menandai setiap posisi serta menampilkan foil, emboss, pernis berbasis air/UV, tinta CMYK/Pantone, dan proses sisi belakang. Garis tepi sel menunjukkan sisi mana yang berpernis UV; isian foil menampilkan bahan foil sebenarnya (putih berarti tanpa foil; ungu berarti tidak dikenal).
+615 Pada Colors, kedua kolom pernis berbasis air, dan Lacquer_UF, teks sebelum “+” menjelaskan sisi depan dan teks setelahnya menjelaskan sisi belakang. Kedua kolom pernis berbasis air menetapkan lintasan ke-1 dan ke-2 secara independen. Foil tidak dibagi per sisi. Batas tinta, kompatibilitas CMYK/Pantone, dan aturan pernis diperiksa terpisah untuk setiap sisi; aturan sisi belakang hanya berlaku untuk komponen yang dicetak di sisi belakang. Persiapan mesin memakai jumlah tinta dari sisi yang lebih banyak. Hasil dan skema menampilkan kedua lintasan pernis berbasis air, pernis UV, dan tinta per sisi. Sakelar yang mengatur apakah komponen cetak sisi belakang boleh dicampur dengan komponen satu sisi aktif secara default.
+616 Warna dari kolom input digabungkan pada seluruh lembar dan diperiksa terpisah untuk sisi depan dan belakang. Titik koma adalah pemisah standar; koma diterima disertai peringatan. CMYK berarti Cyan, Magenta, Yellow, dan Black. Setiap sisi tidak boleh memakai tinta lebih dari batas yang dikonfigurasi dan tidak pernah lebih dari tujuh tinta. Komponen yang sendirian melebihi batas tidak dapat ditempatkan. Nama tinta dinormalisasi terhadap huruf besar/kecil, spasi, dan karakter Sirilik/Latin yang mirip. Garis miring, ampersand, “and”, atau padanannya dalam bahasa Ukraina di antara nama tidak dianggap sebagai pemisah dan memicu peringatan.
+617 Jika diizinkan, komponen yang hanya memakai tinta CMYK boleh berbagi lembar dengan komponen yang memakai tinta Pantone. Jika dilarang, keduanya harus dicetak pada lembar terpisah. Batas jumlah tinta selalu berlaku.
+618 Pernis berbasis air dimasukkan pada kolom lintasan ke-1 dan lintasan ke-2 yang terpisah; “+” memisahkan sisi depan dan belakang secara independen pada setiap kolom. Pada setiap sisi, komponen harus memakai pernis lintasan ke-1 yang sama (atau semuanya tanpa pernis). Pernis bernama berbeda pada kolom lintasan ke-2 tidak pernah dapat berbagi lembar. Secara default, komponen yang memerlukan lintasan ke-2 tidak dapat dicampur dengan komponen yang tidak memerlukannya; mengaktifkan sakelar mengizinkan campuran ada/tidak-ada itu bila pernis lintasan ke-2 yang bernama sama. Nama dinormalisasi terhadap huruf besar/kecil, spasi berlebih, dan karakter Sirilik/Latin yang mirip.
+619 Jika diizinkan, komponen berpernis UV boleh berbagi lembar dengan komponen tanpa pernis UV. Jika dilarang, lembar harus berisi satu jenis pernis UV yang sama atau hanya komponen tanpa pernis. Dua jenis pernis UV yang berbeda tidak pernah boleh berbagi lembar.
+620 Komponen dianggap berfoil bila kolom Warna foil (atau kolom Foil lama) terisi. Jika diizinkan, komponen berfoil dan non-foil boleh berbagi lembar. Jika dilarang, lembar harus berisi hanya komponen berfoil atau hanya komponen tanpa foil.
+621 Bahan foil dibaca dari Warna foil dan dinormalisasi memakai kamus bahan foil; misalnya “Silver” dan “silver foil” dikenali sebagai perak. Nilai hanya dikenali bila seluruh isi sel menyebut tepat satu bahan dalam kamus; kata tambahan membentuk bahan terpisah yang tidak dikenali dan memicu peringatan. Nilai Foil lama dinormalisasi berdasarkan nama warna, sedangkan nama yang tidak dikenal tetap dianggap berbeda. Kata posisi tidak memengaruhi identitas bahan. Satu bahan foil diizinkan dalam satu jalur. Jalur berbeda boleh memakai bahan berbeda hanya bila sakelar ini diaktifkan; jika tidak, seluruh lembar dibatasi pada satu bahan. Jalur foil yang sebagian kosong hanya didukung oleh mode elemen foil yang sesuai.
+622 Jalur adalah kolom yang berjalan menurun di sepanjang sisi lembar yang lebih lebar. Elemen foil adalah bahan yang dinormalisasi ditambah nilai Elemen stamping foil; pola kosong berarti elemennya hanya bahan itu sendiri. Pada format Foil lama, deskriptor posisi yang berbeda dapat menentukan elemen yang berbeda. Satu jalur tidak boleh mencampur bahan foil. Keempat mode mengatur apakah satu jalur boleh berisi satu atau beberapa elemen foil dan apakah komponen non-foil boleh berbagi jalur. Pada mode yang memerlukan jalur foil penuh, klise yang tidak cukup mengharuskan pembelian klise tambahan atau pengaktifan lembar sisa sebagian; jika tidak, komponen tidak dapat ditempatkan. Nilai sakelar lama dipetakan ke mode terkini yang sesuai.
+623 Sel Embossing yang terisi menandakan klise emboss. “Hanya lembar homogen” mengharuskan semua komponen pada lembar memiliki elemen emboss yang sama atau semuanya tanpa emboss. “Satu elemen tanpa emboss” mengizinkan satu elemen bersama komponen tanpa emboss. “Campuran apa pun” mengizinkan elemen berbeda dan komponen tanpa emboss. Pengaturan EmbossNoneMix yang lama dikonversi ke mode terkini yang setara dengan pemberitahuan.
+624 Kolom Debossing menandakan proses deboss. Pada mode homogen default, lembar berisi satu nilai Debossing bersama atau hanya komponen tanpa Debossing. Mode campuran mengizinkan satu nilai Debossing bersama komponen tanpa Debossing. Nilai Debossing yang berbeda tidak pernah dapat berbagi lembar.
+625 Posisi klise foil adalah jumlah posisi maksimum komponen ini pada satu jenis lembar. Nilai seperti “10+10” dijumlahkan; nilai pecahan dibulatkan ke bawah. Kosong atau nol setelah pembulatan berarti tanpa batas, dengan pemberitahuan bila pecahan positif dibulatkan menjadi nol. Batas ini diabaikan untuk komponen tanpa foil.
+626 Bila pembelian klise foil tambahan dinonaktifkan (default), input Posisi klise foil membatasi berapa banyak posisi komponen yang boleh muncul pada satu jenis lembar. Bila diaktifkan, batas itu dicabut; ringkasan komponen melaporkan posisi maksimum dan klise tambahan yang harus dibeli. Batas input hanya berlaku untuk komponen dengan nilai Warna foil (atau Foil lama).
+627 Secara default, setiap posisi lembar harus berisi komponen. Jika batas klise foil membuat posisi tidak terisi, komponen yang kompatibel dapat mengisinya sesuai aturan toleransi dan stok. Bila lembar sisa sebagian diizinkan, model CP-SAT eksak boleh membiarkan posisi kosong pada paling banyak satu jenis lembar per grup kompatibilitas, dan hanya bila diperlukan untuk mengurangi jumlah jenis atau menghindari pelanggaran toleransi; posisi kosong diminimalkan. Heuristik memakai lembar sebagian hanya bila komponen tidak dapat ditempatkan dengan cara lain. Posisi kosong ditandai pada skema dan dihitung dalam laporan jenis lembar. Solver cadangan PuLP/HiGHS/CBC tidak membuat lembar sebagian.
+628 Bila mode stok diaktifkan, komponen yang dipilih boleh dicetak melebihi jumlah pesanan tanpa batas toleransi atas; kelebihannya menjadi stok dan tidak menghabiskan jatah bersama untuk komponen yang dicetak dalam toleransi. Kekurangan produksi tetap dihitung terhadap jatah tersebut. Komponen stok dapat membantu memenuhi lembar bila komponen lain tidak dapat memenuhinya sendirian. Nama terpilih yang tidak ada di input diabaikan dengan pemberitahuan.
+629 Jumlah jalur foil tidak boleh melebihi {L} jalur pada tata letak atau batas stasiun foil mesin sebesar {MF}. Batas efektif untuk proses ini adalah {FF}. Pengguna tidak dapat mengubah konstanta mesin ini. Skema, legenda, dan PDF mendukung jumlah jalur apa pun yang dikonfigurasi.
+630 Toleransi kelebihan dan kekurangan cetak selalu berupa persentase. Sebuah komponen boleh berada di luar toleransi hanya bila termasuk dalam paling banyak N komponen yang boleh memakai toleransi; semua komponen lain harus sama persis dengan jumlah pesanan. Solver memilih komponen mana yang memakai jatah tersebut. Toleransi diperiksa pada lembar bersih, tidak ada komponen yang boleh memiliki keluaran nol, dan pelanggaran dilaporkan beserta penyebabnya. Ringkasan komponen menandai jumlah yang tepat sebagai OK dan komponen yang memakai toleransi secara terpisah.
+631 Program memilih jumlah cetak untuk setiap jenis lembar secara otomatis. Jumlah suatu jenis tidak boleh lebih rendah dari jumlah lembar bersih minimum yang dikonfigurasi.
+632 Sebuah komponen boleh muncul pada paling banyak N jenis lembar yang berbeda. N = 1 menjaga seluruh tiraj pada satu tata letak; N = 0 berarti tanpa batas, dan defaultnya 2. Batas ini berlaku pada seluruh perencanaan, penyelesaian eksak, analisis biaya, saran, dan varian perhitungan. Ringkasan komponen menampilkan jumlah dan nama jenis yang sebenarnya; pemeriksaan mandiri independen memverifikasi batas tersebut. Batas yang lebih rendah dapat menambah jumlah jenis, kelebihan cetak, atau pelanggaran toleransi.
+633 Persiapan mesin dihitung sebagai persentase dari lembar bersih suatu jenis lembar memakai templates/makeready_norms.xlsx. Rentang yang berlaku dipilih berdasarkan jumlah lembar; grup mesin adalah jumlah tinta terkecil yang didukung yang paling sedikit sama dengan jumlah tinta lembar, dan norma aktif tertinggi dalam grup itu dipakai. Norma mesin yang tidak ada memicu peringatan. Model CP-SAT eksak meminimalkan lembar bersih bersama persiapan mesin, tetapi Excel, skema, dan PDF yang dihasilkan hanya melaporkan lembar bersih.
+634 Urutan prioritas yang sama dipakai oleh model eksak, kumpulan tata letak, penyempurnaan, dan rencana akhir: jangan pernah melanggar aturan kompatibilitas atau mesin yang bersifat tegas; pertama minimalkan komponen di luar toleransi dan besar setiap penyimpangan; lalu minimalkan komponen yang melebihi jatah N bersama; lalu minimalkan jenis lembar; bila lembar sebagian diaktifkan, minimalkan posisi kosong; lalu minimalkan jumlah komponen yang memakai toleransi, total lembar bersih ditambah persiapan mesin, dan terakhir sebaran jumlah cetak. N dipakai bersama pada seluruh pesanan, sehingga solver mengevaluasi kombinasi lintas grup kompatibilitas alih-alih menghabiskan jatah menurut urutan pemrosesan. Heuristik dijalankan lebih dulu, lalu komponen yang kompatibel diselesaikan grup demi grup. Solver dicoba berurutan: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, lalu heuristik. CP-SAT mendukung jumlah lembar sembarang dan dapat membuktikan minimum global; solver cadangan memakai jumlah kandidat. Jika batas waktu menghalangi pembuktian minimum, solver eksak juga menguji apakah satu jenis lebih sedikit layak. Hasil diterima hanya bila lebih baik daripada heuristik, kemudian tata letak dan jumlah yang duplikat disempurnakan dan keluarannya diperiksa secara independen.
+635 Batas waktu solver diatur di aplikasi atau settings.json. Batas terpisah berlaku untuk penyelesaian utama per grup kompatibilitas, penasihat per saran, varian perhitungan per grup, penyempurnaan jumlah lembar, dan analisis biaya jenis per jumlah jenis kandidat. Batas yang lebih tinggi dapat memperbaiki hasil tetapi lebih lama; pencarian jumlah lembar yang dibatasi waktu dapat memakai seluruh jatah waktu. Nilai yang tidak valid atau di luar rentang menghentikan pemrosesan dengan pesan kesalahan yang menjelaskan.
+636 Laporan Cadangan jenis menampilkan komponen, jumlah, jumlah jenis heuristik dan akhir, batas bawah terjamin, minimum terbukti, cadangan, dan saran penasihat untuk setiap grup kompatibilitas. Saran menguji konsesi toleransi individual atau perubahan sakelar terkecil yang dapat menghapus satu jenis, lalu diperiksa pada Varian perhitungan. CP-SAT memakai batas waktu deterministik bila tersedia; hasil membedakan ditemukan, terbukti mustahil, dan tidak dapat ditetapkan dalam batas waktu. Diagnostik target, batas bawah, dan selisih Fase B dilaporkan bila tersedia.
+637 Laporan Pemblokiran grup menjelaskan aturan mana yang mencegah setiap pasangan grup kompatibilitas berbagi lembar—misalnya batas tinta, CMYK/Pantone, pernis, foil, atau emboss—dan apakah suatu sakelar dapat menghilangkan konflik tersebut.
+638 Analisis biaya jenis menguji total jumlah jenis dari batas bawah terjamin hingga dua di atas hasil. Untuk setiap kandidat, laporan menampilkan lembar bersih untuk rencana terbaik, dengan persiapan mesin termasuk dalam fungsi tujuan, serta kelebihan cetak. Tanda Pareto menandai baris yang tidak didominasi secara bersamaan pada jumlah jenis, lembar, dan kelebihan cetak. Status membedakan minimum terbukti dari hasil terbaik yang ditemukan dalam batas waktu.
+639 Tata letak layak yang ditemukan oleh heuristik, solver eksak, cache, atau pembangkitan dikumpulkan dalam satu kumpulan. Model CP-SAT terpisah memilih kombinasi tata letak dalam kumpulan dan jumlah cetak dengan aturan toleransi, N bersama, jenis per komponen, dan persiapan mesin yang sama. Hasil kumpulan diterima hanya bila memperbaiki rencana saat ini; ukurannya ditampilkan dalam laporan Cadangan jenis.
+640 Batas bawah terjamin untuk grup kompatibilitas adalah nilai maksimum dari subset terbesar yang saling tidak kompatibel berpasangan, jumlah jenis minimum yang diperlukan untuk memuat semua komponen, dan jumlah jenis minimum yang diperlukan oleh batas jalur foil. Laporan Cadangan jenis menjelaskan batasan mana yang menentukan batas tersebut. Model eksak kemudian mencoba membuktikan bahwa jenis yang lebih sedikit mustahil.
+641 Dengan mode reproduksibel diaktifkan, input, pengaturan, dan versi solver yang sama menghasilkan hasil yang sama di berbagai komputer; komputer yang lebih lambat mungkin memerlukan waktu lebih lama. Batas pengaman waktu nyata yang opsional dapat menghentikan proses dan dicatat pada Waktu tiap tahap. Cache solusi dapat memakai ulang tata letak valid dari proses sebelumnya, jadi nonaktifkan pada kedua komputer saat membandingkan hasil. Berkas keluaran hanya dipublikasikan setelah pemeriksaan mandiri; membatalkan proses hanya menghapus berkas proses tersebut.
+642 Setelah penyelesaian eksak dan pemilihan kumpulan, penyempurnaan lokal mengunci sebagian besar tata letak dan menyelesaikan ulang komponen pada kelompok terpilih berisi dua atau tiga tata letak. Perubahan hanya diterima bila fungsi tujuan penuh membaik, dan diulang hingga batas penyempurnaan tercapai. Penyempurnaan dapat memperbaiki rencana tetapi tidak membuktikan jumlah jenis minimum. Kemajuan dan perolehannya ditampilkan dalam laporan Cadangan jenis.
+643 Mode Ringan, Sedang, dan Berat mengatur batas waktu solver, worker CP-SAT, upaya penyempurnaan, alternatif, dan pengujian pasangan sakelar; mode Manual menyerahkan pengaturan ini kepada pengguna. Mode yang dipilih tidak bergantung pada jumlah inti komputer. Pada mode reproduksibel, mode yang sama menghasilkan hasil yang sama, meskipun komputer yang lebih lambat mungkin memerlukan waktu lebih lama. Rekomendasi mode tersedia di pengaturan Solver dan waktu.
+644 Aplikasi menonaktifkan atau memperingatkan pengaturan yang bertentangan dengan pilihan lain. Misalnya, melarang pencampuran foil/non-foil membuat mode yang memerlukan komponen non-foil dalam jalur foil menjadi tidak tersedia. Batas komponen bertoleransi nol menonaktifkan kolom toleransi; toleransi kelebihan dan kekurangan nol menonaktifkan batas N; tidak meminta alternatif menonaktifkan batas jumlah lembar alternatif. Pengaturan lama yang bertentangan dikoreksi dengan pemberitahuan.
+645 Untuk grup terbesar yang memenuhi syarat, solver dapat menemukan rencana tambahan dengan jumlah jenis yang sama, tanpa pelanggaran, dan total lembar (termasuk persiapan mesin) dalam persentase yang dikonfigurasi dari rencana utama. Setiap alternatif berbeda setidaknya pada satu pasangan komponen yang berbagi lembar. Alternatif menjalani pemeriksaan kelayakan independen yang sama seperti rencana utama.
+646 Untuk grup di atas batas bawahnya, penasihat menguji setiap komponen dengan menghapus batas toleransi atasnya dan dengan menghapus komponen tersebut, memakai penyelesaian eksak singkat. Penasihat melaporkan apakah ini membuktikan pengurangan satu jenis mungkin, membuktikannya mustahil, atau tidak dapat memastikan keduanya dalam batas waktu. CP-SAT dapat mengidentifikasi himpunan inti komponen yang menyebabkan ketidaklayakan dan menghindari pemeriksaan berlebih. Laporan terpisah mencantumkan perubahan aturan yang dapat menghapus satu jenis; hasil yang belum terbukti tidak pernah disajikan sebagai mustahil.
+647 Kolom opsional PartTolPlusPct dan PartTolMinusPct menetapkan toleransi kelebihan dan kekurangan cetak setiap komponen dalam persentase (misalnya, 15 berarti 15%). Sel kosong memakai toleransi global. Batas bersama jumlah komponen yang memakai toleransi berlaku juga untuk komponen ini.
+648 Setiap proses mencatat waktu berlalu dan waktu CPU untuk pembacaan input, heuristik, penyelesaian eksak, penasihat, analisis biaya jenis, alternatif, analisis penghambat, varian, Excel, PDF, dan pemeriksaan mandiri. Laporan mencakup panggilan solver, pencapaian batas waktu, optimum terbukti, waktu deterministik, dan perkiraan biayanya yang spesifik pada mesin. Pencatatan waktu tidak memengaruhi perencanaan. Skenario reproduksibel yang setara dihitung sekali dan dipakai ulang.
+649 Setelah perencanaan, aplikasi memvalidasi buku kerja, skema, dan PDF secara independen. Pemeriksaan mencakup toleransi dan N bersama, jumlah dan persiapan mesin, tinta dan pernis per sisi, foil dan emboss, kapasitas lembar, grup, cadangan, tata letak duplikat, integritas berkas input, hasil varian dan penasihat, batas jenis per komponen, dan konsistensi laporan. Hasil muncul pada lembar Pemeriksaan mandiri; pemeriksaan yang gagal menandai status keseluruhan sebagai kesalahan.
+650 Varian perhitungan membandingkan rencana utama dengan pengaturan standar, rencana khusus heuristik, perubahan parameter individual, kombinasi sakelar, pengaturan toleransi, jumlah lembar minimum, dan kombinasi terpilih. Pengaturan yang tidak dapat memengaruhi pesanan dilaporkan tanpa perhitungan ulang. Pencarian biner dapat menemukan N atau toleransi terkecil yang menghilangkan pelanggaran atau satu jenis. Laporan menampilkan perubahan, selisih lembar bersih, apakah minimum terbukti, rekomendasi, dan kualitas Pareto; grafik memetakan jumlah jenis terhadap lembar bersih. Skenario dapat berjalan paralel, dan varian terpilih dapat diterapkan di aplikasi.
+651 Nama komponen harus unik; nama ganda adalah kesalahan input dan harus digabungkan. Jumlah harus bilangan bulat yang lebih besar dari atau sama dengan nol; baris berjumlah nol dilewati. Sel kosong dan tanda hubung berarti tidak ada nilai. Jumlah, toleransi, dan jumlah lembar minimum yang negatif tidak diizinkan. Spasi pada angka seperti “10 000” diabaikan. Rumus tidak dihitung ulang, kode mempertahankan angka nol di depan, dan buku kerja input tidak pernah diubah; hasil ditulis ke berkas baru.
+652 Semua pengaturan perencanaan dikonfigurasi di aplikasi dan disimpan di settings.json. Lembar Parameters pada buku kerja input tidak diperlukan dan diabaikan dengan pemberitahuan. Nama lembar input, baris header, dan nama kolom dikonfigurasi di settings.json. Jika buku kerja tidak memiliki lembar Parts dan hanya berisi satu lembar, lembar itu yang dipakai. Gunakan perintah templat input untuk mendapatkan buku kerja dengan nilai yang didukung beserta penjelasannya.
+653 ya
+654 Teks (sel numerik juga dibaca sebagai teks). Harus unik; huruf besar/kecil dibedakan dan spasi berlebih digabung.
+655 Nama kosong pada baris yang tidak kosong atau nama ganda adalah KESALAHAN; gabungkan baris untuk komponen yang sama.
+656 Bilangan bulat >= 0: sel numerik, teks seperti "10 000", atau "5000,0" dengan bagian pecahan nol. Nol melewati baris.
+657 Kosong, teks non-numerik, jumlah pecahan, nilai negatif, atau rumus tanpa nilai cache adalah KESALAHAN.
+658 ya (boleh kosong)
+659 Pisahkan tinta dengan titik koma; koma diterima disertai peringatan. CMYK berarti Cyan, Magenta, Yellow, dan Black. Gunakan "+" untuk memisahkan sisi depan dan belakang. Setiap sisi dibatasi pada maksimum yang dikonfigurasi (tidak pernah di atas 7).
+660 Melebihi batas tinta adalah KESALAHAN. Koma sebagai pengganti titik koma dan tanda plus berlebih diterima disertai peringatan.
+661 Pernis berbasis air lintasan ke-1. Gunakan "+" untuk memisahkan sisi depan dan belakang.
+662 Nilai tanpa kata kunci pernis ({keywords}) memicu peringatan karena mungkin hanya catatan.
+663 Pernis berbasis air lintasan ke-2. Gunakan "+" untuk memisahkan sisi depan dan belakang. Kedua lintasan bersifat independen.
+664 Nama pernis UV; gunakan "+" untuk memisahkan sisi depan dan belakang.
+665 Pemeriksaan kata kunci pernis yang sama seperti pada pernis berbasis air; kata kunci yang diterima meliputi {keywords}.
+666 tidak (kosong berarti tanpa foil)
+667 Masukkan hanya bahan foil, misalnya Perak atau Emas. Bahan dinormalisasi memakai kamus pada bagian 5.
+668 Warna yang tidak dikenal atau kata tambahan diterima sebagai bahan terpisah disertai peringatan.
+669 tidak
+670 Pola atau elemen klise foil, misalnya "__/__" atau "Leaf". Klise adalah bahan ditambah pola; pola kosong berarti bahan itu sendiri.
+671 Elemen tanpa warna foil adalah KESALAHAN. Catatan atau tanggal pada elemen memicu peringatan.
+672 Format lama yang dipakai sebelum versi 3.7.0, dengan bahan dan elemen dalam satu nilai (misalnya, "Silver __/__"). Masih diterima, tetapi tidak dipakai dalam templat ini.
+673 Mengisi ini bersama kolom warna atau elemen foil yang baru pada satu baris adalah KESALAHAN.
+674 Nama klise emboss. Kosong berarti tanpa emboss.
+676 Nama proses atau klise deboss. Kosong berarti tidak ada.
+677 Posisi maksimum komponen ini pada satu lembar. Bilangan bulat, desimal yang dibulatkan ke bawah, atau penjumlahan seperti "10+10". Kosong atau nol berarti tanpa batas; hanya berlaku untuk komponen berfoil.
+678 Teks tidak valid atau nilai negatif adalah KESALAHAN. Nilai untuk komponen tanpa foil diabaikan disertai pesan informasi.
+679 Teks; angka nol di depan dipertahankan (misalnya, "00123456"). Sel numerik dibaca sebagai digitnya; lihat bagian 8 untuk catatan format angka.
+680 Teks atau angka. Ditampilkan di samping komponen pada hasil.
+681 Toleransi kelebihan cetak khusus komponen, dalam persen. Kosong berarti memakai toleransi global aplikasi.
+682 Nilai negatif, teks non-numerik, atau nilai di atas 999.999.999 adalah KESALAHAN.
+683 Toleransi kekurangan cetak khusus komponen, dalam persen. Kosong berarti memakai toleransi global aplikasi.
+684 Sama seperti toleransi kelebihan cetak.
+685 Kunci internal
+686 Header buku kerja
+687 Wajib
+688 Baris Excel
+689 Yang diperagakan contoh ini
+690 Pesan kalkulator
+691 Jumlah yang terbaca
+692 Tinta sisi depan
+693 Tinta sisi belakang
+694 Pernis berbasis air sisi depan
+695 Pernis berbasis air sisi belakang
+696 Pernis berbasis air lintasan ke-1, sisi depan
+697 Pernis berbasis air lintasan ke-1, sisi belakang
+698 Pernis berbasis air lintasan ke-2, sisi depan
+699 Pernis berbasis air lintasan ke-2, sisi belakang
+700 Pernis UV sisi belakang
+701 Warna foil (sesuai input)
+702 Warna foil (dinormalisasi)
+703 Elemen hot foil stamping
+704 Klise foil (warna + pola)
+705 Posisi maksimum (klise)
+706 Kolom
+707 Yang harus dimasukkan
+708 Yang terjadi jika tidak valid
+709 Warna
+710 Kata kunci (awal kata; UK / EN)
+711 Isian sel
+712 Cara kalkulator membacanya
+713 Format yang benar
+714 Templat input Print Plan Solver 
+715  — panduan format dan pemrosesan
+716 1. Tugas untuk konverter AI
+717 2. Cara templat ini dibuat
+718 3. Persyaratan buku kerja
+719 4. Aturan pengisian data
+720 4.1. Umum
+721 4.2. Referensi kolom
+722 4.3. Pengaruh setiap kolom terhadap rencana
+723 5. Kamus warna foil (normalisasi untuk “
+724 6. Input yang ditolak (kesalahan)
+725 7. Diterima dengan peringatan (perbaiki pada sumber bila memungkinkan)
+726 8. Isian yang ambigu: diterima, tetapi tidak ditafsirkan sesuai maksud
+727 9. Pesan kalkulator yang ditampilkan untuk templat ini
+728 10. Alur kerja konversi AI
+729 Baris minimum
+730 Jumlah sebagai bilangan bulat
+731 Jumlah sebagai teks dengan pemisah ribuan
+732 Jumlah dengan spasi tanpa putus
+733 Jumlah sebagai teks tanpa pemisah
+734 Jumlah dengan bagian desimal nol
+735 Jumlah kecil
+736 Jumlah sangat besar
+737 Jumlah nol
+738 Singkatan CMYK
+739 CMYK lengkap
+740 Satu tinta
+741 CMYK ditambah satu Pantone
+742 Nama lengkap Pantone
+743 Tujuh tinta sisi depan
+744 Hanya Pantone, tanpa CMYK
+745 Huruf besar-kecil campur dan spasi berlebih
+746 Pantone yang sama dengan C Latin
+747 Tinta dipisahkan koma
+748 Pantone dimasukkan sebagai angka
+749 Tanpa tinta, hanya pernis
+750 CMYK di sisi depan dan belakang
+751 Sisi belakang dengan Pantone
+752 Sisi belakang hanya hitam
+753 Hanya sisi belakang
+754 Tujuh tinta sisi belakang
+755 Tanda plus berlebih
+756 Pernis berbasis air doff
+757 Pernis berbasis air mengilap
+758 Nama pernis tanpa kata “berbasis air”
+759 Pernis berbasis air pada kedua lintasan
+760 Pernis berbasis air di sisi depan dan belakang
+761 Pernis berbasis air hanya di sisi belakang
+762 Pernis berbasis air lintasan ke-2 hanya di sisi belakang
+763 Pernis yang sama dengan ejaan berbeda
+764 Pernis UV: Mengilap
+765 Pernis UV: Doff
+766 Pernis UV dimasukkan dalam bahasa Ukraina
+767 Pernis UV di sisi depan dan belakang
+768 Pernis UV hanya di sisi belakang
+769 Pernis UV dengan nama khusus
+770 Pernis berbasis air dan pernis UV bersamaan
+771 Hanya emboss
+772 Hanya deboss
+773 Emboss dan deboss bersamaan
+774 Emboss dengan ejaan berbeda
+775 Batas klise foil tanpa foil
+776 Kode sebagai teks dengan angka nol di depan
+777 Kode alfanumerik
+778 Kode sebagai angka tanpa format
+779 Kode dan Nomor item baru kosong
+780 Toleransi sebagai angka
+781 Toleransi sebagai teks dengan tanda persen
+782 Toleransi dengan koma desimal
+783 Toleransi nol
+784 Hanya toleransi kelebihan
+785 Toleransi kelebihan sangat besar
+786 Semua kolom: depan, belakang, pernis, foil perak
+787 Foil emas, Pantone, dan lintasan pernis terpisah
+788 Foil hijau, tujuh tinta, pernis UV hanya di sisi belakang
+789 Hanya sisi belakang, dengan pernis dan deboss
+790 Foil hologram dan emboss, tanpa Pantone
+791 Komponen stok: jumlah besar, tanpa toleransi
+792 Tidak ada alternatif yang tersedia untuk hasil ini (perhitungan dijalankan tanpa alternatif).
+793 Disarankan
+794 Diterima; pesan informasi
+795 Diterima dengan peringatan
+796 Baris dilewati
+801 Emboss CCR
+802 Emboss A
+803 Emboss B tanda tangan
+804 Emboss
+805 Pernis doff
+806 Berbasis air doff
+807 Berbasis air mengilap
+808 UV mengilap
+809 Daun
+810 Bunga
+811 Logo
+812 Daun bawah
+813 Daun atas

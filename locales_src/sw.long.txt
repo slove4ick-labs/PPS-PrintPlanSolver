@@ -1,0 +1,286 @@
+521 Usitume kuchapishwa — tazama ukurasa wa “Ukaguzi wa ndani”
+523 Pakua na usakinishe sasisho sasa? Programu itaanza upya; mipangilio, violezo, data ya ingizo/matokeo na kumbukumbu zitahifadhiwa.
+524 Subiri hesabu ikamilike kabla ya kusakinisha sasisho.
+525 Usakinishaji unapatikana tu katika toleo la EXE linalobebeka la Windows.
+526 Imeshindwa kubaini faili ya EXE ya programu itakayoanzishwa upya.
+527 Unahitaji kufungua upya kifurushi chote cha programu.
+528 Rejesha 100% (Ctrl + 0). Tumia Ctrl + gurudumu la kipanya kukuza.\nKipimo na mandhari huhifadhiwa wakati “Kumbuka mipangilio yangu” imewashwa.
+529 Husimamisha hesabu katika hatua yoyote. Faili zilizoandikwa kwa sehemu katika utekelezaji huu huondolewa.
+530 Idadi ya mipangilio, ukiukaji na njia mbadala bora zitaonekana hapa baada ya hesabu.
+531 Ukaguzi wa haraka bila kufanya hesabu: majina yanayojirudia, idadi tupu, vanishi au foili zinazotiliwa shaka, na rangi nyingi mno.
+532 Chagua safu mlalo kutoka ukurasa wa “Njia mbadala za hesabu” ili kunakili mipangilio yake kwenye kichupo cha Vigezo.
+533 Chagua faili mbili za PrintPlan_*.xlsx kulinganisha aina za mpangilio, idadi na uwekaji wa sehemu.
+534 Vipengele tofauti vya foili; hakuna sehemu zisizo na foili
+535 Idadi ya juu ya wino kwa kila karatasi (bila vanishi ya maji; juu kabisa 7)
+536 Changanya sehemu za mbele-na-nyuma na sehemu za mbele tu
+537 Changanya sehemu zenye na zisizo na vanishi ya maji katika mzunguko wa pili
+538 Vanishi ya maji ya mzunguko wa pili. Imekatazwa (chaguomsingi): kila sehemu kwenye karatasi lazima itumie vanishi ileile ya mzunguko wa pili au isitumie yoyote. Inaruhusiwa: baadhi tu ya sehemu zinaweza kuhitaji mzunguko wa pili, lakini vanishi mbili tofauti za mzunguko wa pili bado haziendani.
+539 Katika Colors, safu zote mbili za vanishi ya maji na Lacquer_UF, maandishi baada ya “+” yanaeleza upande wa nyuma. Inaruhusiwa kwa chaguomsingi: sehemu zilizochapishwa upande wa nyuma zinaweza kushiriki karatasi na sehemu za mbele tu.
+540 Changanya sehemu zenye na zisizo na ugongaji wa foili moto kwenye karatasi moja
+541 Malighafi tofauti za foili (fedha + dhahabu) kwenye karatasi moja
+542 Vipengele vya foili (kalibu) katika njia moja (safu wima)
+543 Idadi ya juu ya aina za mpangilio kwa kila sehemu (0 = bila kikomo)
+544 Wafanyakazi wa CP-SAT (wamefungwa katika hali ya kuamua mapema)
+545 Hesabu kuu: kikomo cha muda kwa kila kikundi cha sehemu, sek
+546 Mshauri “Ondoa aina ya mpangilio”: kikomo cha muda kwa kila chaguo, sek
+547 Njia mbadala: boresha idadi ya karatasi baada ya kupunguza aina za mpangilio, sek
+548 “Gharama ya aina ya mpangilio”: kikomo cha muda kwa kila idadi ya mipangilio, sek
+549 Boresha aina 2–3 za mpangilio: kikomo cha muda kwa kila kikundi, sek (0 = imezimwa)
+550 Kompyuta dhaifu (hadi kori 4, RAM ya GB 8): mipaka mifupi zaidi na wafanyakazi 4. Njia mbadala bado zinaendeshwa sambamba. Hazina ya mipangilio na uboreshaji vimewashwa, kwa hivyo idadi ya aina za mpangilio kwa kawaida ni ileile kama katika hali ya Wastani; idadi ya karatasi inaweza kuwa juu kidogo.
+551 Kompyuta ya kawaida ya ofisi (kori 4–8): mipangilio iliyosawazishwa. Chaguomsingi.
+552 Kompyuta yenye nguvu (kori 8+, GB 16+): mipaka mirefu zaidi, wafanyakazi 16, uboreshaji zaidi, njia mbadala 3 na jozi nyingi zaidi za swichi kwa matokeo bora na chaguo zaidi; hesabu huchukua muda mrefu mara kadhaa.
+553 Weka mipaka na idadi zote kwa mkono (sehemu zilizo hapa chini zinakuwa za kuhaririwa).
+554 Mipangilio ya awali Nyepesi / Wastani / Nzito huweka mipaka ya muda, wafanyakazi wa CP-SAT, njia mbadala na jozi za swichi (sehemu zilizo hapa chini ni za kusoma tu). Katika hali ya Mwongozo, hariri sehemu zilizo hapa chini.\nHali haitegemei idadi ya kori za CPU, kwa hivyo hali ileile hutoa matokeo yaleyale kwenye kompyuta yoyote; kompyuta polepole huchukua muda zaidi. Pendekezo linalotegemea kori linaonyeshwa upande wa kulia.
+555 Mipaka ya muda kwa vitatuzi kamili. Kikomo cha juu zaidi kinaweza kuboresha matokeo (karatasi chache za kutoa),\nlakini huchukua muda zaidi. Idadi ya aina za mpangilio kwa kawaida huthibitishwa ndani ya sekunde chache.
+556 Sehemu za akiba (weka alama kwenye sehemu kutoka kitabu cha kazi cha ingizo):
+557 Chagua sehemu za akiba zinazoweza kuchapishwa zaidi ya idadi iliyoagizwa bila kikomo cha ustahimilivu wa ziada (ziada huenda akibani). Inatumika wakati “Sehemu za akiba” ni Ndiyo.
+558 Hutafuta N ya chini kabisa na ustahimilivu wa chini kabisa wa ziada/upungufu unaoondoa ukiukaji au aina moja ya mpangilio.
+559 Katika kitabu cha kazi cha ingizo, “+” katika Colors / vanishi ya maji mzunguko wa 1 / vanishi ya maji mzunguko wa 2 / Lacquer_UF hutenganisha mbele (kabla ya “+”) na nyuma (baada ya “+”).\nMipaka ya wino, CMYK/Pantone, kila mzunguko wa vanishi ya maji na vanishi ya UV hukaguliwa kando kwa kila upande.
+560 Ndiyo (chaguomsingi): ingizo na mipangilio ileile hutoa matokeo yaleyale kwenye kompyuta yoyote, kwa idadi isiyobadilika ya wafanyakazi wa CP-SAT na mipaka ya muda ya kuamua mapema. Hapana: haraka zaidi kwenye kompyuta zenye kori nyingi, lakini matokeo yanaweza kutofautiana kidogo kati ya utekelezaji.
+561 Chaguomsingi: Hapana (v3.6.3). Matokeo yanategemea tu kitabu cha kazi cha ingizo na mipangilio. Ndiyo: mipangilio bora huhifadhiwa katika folda ya akiba karibu na programu na hutumika kama mahali pa kuanzia kwa hesabu inayofuata ya agizo lilelile (hata baada ya mipangilio kubadilika, ikiwa mpangilio bado ni halali).
+562 Ndiyo: mipangilio yote iliyopatikana na heuristiki, modeli kamili, akiba, utekelezaji wa sehemu moja moja na jozi hukusanywa katika hazina; modeli tofauti huchagua mchanganyiko bora wa aina za mpangilio na idadi.
+563 Ndiyo: huongeza ukurasa wa “Vikwazo” unaoonyesha ni sehemu au kanuni gani inayozuia kuondolewa kwa aina ya mpangilio.
+564 Kuanzia 1 hadi 7. Karatasi haiwezi kuwa na zaidi ya wino 7 (vanishi ya maji ina sehemu yake tofauti).
+565 Weka asilimia kila wakati: 15 au 15% inamaanisha 15%; 0.5 inamaanisha 0.5%. Hadi 999,999,999% (kwa vitendo bila kikomo).
+566 Weka asilimia kila wakati. 0 hukataza upungufu; 100 au zaidi huruhusu kuchapisha hadi nakala 1 (sehemu haiwezi kuwa na idadi sifuri).
+567 Ustahimilivu unatumika kwa sehemu zisizozidi N (programu huchagua zipi); sehemu nyingine zote huchapishwa kwa idadi kamili iliyoagizwa.\nTazama kurasa za “Akiba ya aina”, “Kuzuia vikundi” na “Gharama ya aina” kwa mapendekezo.
+568 Hupanga sehemu kwenye karatasi. Kitabu cha kazi cha ingizo hakibadilishwi; matokeo huhifadhiwa kwenye faili tofauti.
+570 Ndiyo: sehemu za akiba zilizochaguliwa zinaweza kuchapishwa zaidi ya idadi iliyoagizwa bila kikomo cha ustahimilivu wa ziada; ziada huenda akibani na haihesabiwi katika N.\nHapana (chaguomsingi): ustahimilivu wa kawaida unatumika kwa sehemu nyingine zote.
+571 Hapana (chaguomsingi): safu ya “Nafasi za kalibu ya foili” hupunguza idadi ya nafasi ambazo sehemu inaweza kuchukua kwenye karatasi hadi idadi ya kalibu.\nNdiyo huondoa kikomo hiki na kuruhusu kununua kalibu za ziada; idadi ya kununua inaonekana katika safu ya “Kalibu za foili za kununua” kwenye ukurasa wa “Muhtasari wa sehemu”.\nSafu hii inatumika tu kwa sehemu zenye foili (safu ya “Rangi ya foili” au safu ya zamani ya Foil).
+572 Njia mbadala inaweza kutumia hadi asilimia hii ya karatasi zaidi (pamoja na maandalizi ya mashine) kuliko matokeo kuu.
+573 Katika kitabu cha kazi cha ingizo, “+” katika Colors, safu za vanishi ya maji za mzunguko wa kwanza na wa pili, na Lacquer_UF hutenganisha mbele (kabla ya “+”) na nyuma (baada ya “+”).\nKila mzunguko wa vanishi ya maji, kikomo cha wino, CMYK/Pantone na vanishi ya UV hukaguliwa kando kwa kila upande.
+574 Imewashwa: mipangilio yako, mipaka ya muda, kipimo na mandhari huhifadhiwa katika user_settings.json na huwa na kipaumbele juu ya chaguomsingi (settings.json) wakati ujao.\nImezimwa: programu huanza kila mara kwa mipangilio chaguomsingi.
+575 Hurejesha sehemu zote kwenye thamani zake chaguomsingi (settings.json). Uthibitisho unahitajika.
+576 Hufuta mipangilio iliyohifadhiwa kutoka folda ya akiba. Hesabu inayofuata huanza upya kabisa.
+577 Huunda kiolezo cha kitabu cha kazi cha ingizo chenye mifano ya thamani halali katika kila safu, pamoja na mwongozo wa masharti (.md), katika folda iliyochaguliwa. Faili hizi zinaweza kupewa AI ili kubadilisha lahajedwali za wasimamizi kuwa muundo wa kikokotoo.
+578 Hufungua folda ya programu na kuchagua faili ya mipangilio (user_settings.json au settings.json) ili uweze kuishiriki na mtumiaji mwingine kulinganisha matokeo.
+579 Safu ya “Rangi ya foili” (au safu ya zamani ya Foil). Kiwango cha KARATASI: Inaruhusiwa huruhusu sehemu zenye na zisizo na foili kushiriki karatasi; Imekatazwa inahitaji karatasi iwe na sehemu zenye foili pekee au sehemu zisizo na foili pekee.\nIkiwa sehemu zisizo na foili zinaweza kushiriki njia hudhibitiwa na “Vipengele vya foili katika njia moja”.
+580 Malighafi ya foili hutoka safu ya “Rangi ya foili” na husanifishwa kwa kamusi ya malighafi (kwa mfano Fedha). Njia moja hutumia malighafi moja kila wakati.
+581 Njia ni safu wima kando ya upande mrefu wa karatasi. Rangi tofauti za foili haziwezi kamwe kushiriki njia.\n“Kipengele kimoja cha foili kwa kila njia” huruhusu kipengele kilekile tu.\n“Kipengele kimoja cha foili na sehemu zisizo na foili” huruhusu kipengele kimoja na sehemu zisizo na foili.\n“Vipengele tofauti vya foili; hakuna sehemu zisizo na foili” huruhusu vipengele tofauti lakini si sehemu zisizo na foili.\n“Vipengele tofauti vya foili na sehemu zisizo na foili” (chaguomsingi) huruhusu vyote pamoja.\nKama kalibu hazitoshi kujaza njia (hali ya kwanza na ya tatu), nunua kalibu zaidi au ruhusu karatasi ya sehemu.
+582 Huruhusu sehemu zinazotumia wino za CMYK pekee kushiriki karatasi na sehemu za Pantone.
+583 Safu ya Lacquer_UF. Vanishi mbili tofauti za UV haziwezi kamwe kutumika kwenye karatasi moja.
+584 Safu ya Embossing. Sawa: sehemu zote hutumia kalibu ileile au hakuna anayetumia. Kipengele kimoja bila embossing: kalibu moja inaweza kuunganishwa na sehemu zisizo na embossing. Mchanganyiko wowote (chaguomsingi): kalibu tofauti na sehemu zisizo na embossing zinaweza kushiriki karatasi.
+585 Safu ya Debossing. Sawa (chaguomsingi): sehemu zote hutumia thamani ileile ya debossing au hakuna anayetumia. Hali iliyochanganywa huruhusu thamani moja ya debossing pamoja na sehemu zisizo na debossing.
+586 Viwango vya maandalizi ya mashine kutoka kitabu cha kazi cha viwango: asilimia ya idadi ya mpangilio, kulingana na hatua ya idadi na idadi ya rangi.
+587 Ustahimilivu wa ziada/upungufu unatumika kwa sehemu zisizozidi idadi hii katika agizo. Sehemu nyingine zote huchapishwa kwa idadi kamili iliyoagizwa. Programu huchagua ni sehemu zipi zipate ustahimilivu.
+588 Idadi ya juu ya aina tofauti za mpangilio (T1, T2, …) ambazo sehemu ileile inaweza kuonekana. 1 inamaanisha kila sehemu huonekana katika aina moja ya mpangilio; 0 inamaanisha bila kikomo; chaguomsingi ni 2. Kizuizi hiki kinatumika kwa heuristiki, modeli kamili, njia mbadala na ukaguzi wa ndani (V49).
+589 Kwa karatasi ya MABAKI tu: tumia wakati sehemu haiwezi kujaza karatasi peke yake (kwa mfano kwa sababu ina kalibu mbili tu za foili) na karatasi kamili ingehitaji aina ya ziada ya mpangilio au ingekiuka ustahimilivu.\nNdiyo huruhusu aina moja ya mpangilio wa sehemu kwa kila kikundi cha sehemu zinazoendana; nafasi tupu hupunguzwa (huonyeshwa kama “○ nafasi tupu” kwenye mchoro).\nHapana (chaguomsingi): sehemu zinazoendana hujaza nafasi zilizobaki kwa kanuni za ustahimilivu (sehemu N zenye ustahimilivu na “Sehemu za akiba”).
+590 “Karatasi ya mabaki ya sehemu” inatumika tu kwa sehemu iliyobaki ambayo haiwezi kujaza karatasi peke yake (tazama kidokezo cha sehemu).
+591 “Idadi ya juu ya aina za mpangilio kwa kila sehemu” hupunguza ni aina ngapi tofauti za mpangilio zinazoweza kuwa na sehemu ileile (0 inamaanisha bila kikomo).
+592 Simamisha hesabu? Matokeo ya utekelezaji huu hayatahifadhiwa.
+593 Matokeo haya hayana njia mbadala (hesabu ilifanywa bila njia mbadala).
+594 Chagua mahali pa kuhifadhi kiolezo cha ingizo na mwongozo wa masharti
+595 “Sehemu za akiba” ni Ndiyo, lakini hakuna sehemu zilizochaguliwa (tazama kichupo cha “Idadi, ustahimilivu, maandalizi ya mashine”).
+596 Mipangilio yangu imehifadhiwa (user_settings.json).
+597 “Kumbuka mipangilio yangu” imezimwa; chaguomsingi zitatumika wakati ujao.
+598 Kurejesha vigezo vyote, mipaka ya muda na muundo wa data kwenye thamani chaguomsingi?
+599 Chagua kitabu cha kazi cha Excel kilichopo (si faili ya muda ~$…).
+600 Mipangilio imetumika kwenye kichupo cha Vigezo.\nEndesha “Tengeneza mpango wa uchapishaji” ili kutoa matokeo kamili kwa mipangilio hii.
+601 Kanuni za kitabu cha kazi kilichochaguliwa na mipangilio ya sasa
+602 Hesabu bado inaendelea. Ighairi na kufunga programu?
+603 Mipangilio ya sasa inatofautiana na chaguomsingi (settings.json).\n\nIihifadhi katika user_settings.json na kuonyesha faili hiyo? “Kumbuka mipangilio yangu” itawashwa.\nHapana — onyesha settings.json chaguomsingi (HAIENDANI na mipangilio ya sasa).
+604 \nPa AI faili zote mbili: kiolezo kinaonyesha muundo, na mwongozo unaeleza kanuni.
+605 settings.json haikupatikana; mipangilio chaguomsingi ilitumika. Ihifadhi kwa kitufe cha “Hifadhi settings.json”.
+606 settings.json: kichwa cha safu kimeachwa tupu kwa 
+607 settings.json: safu mbili zina kichwa kilekile
+608 settings.json: jina la ukurasa wa sehemu (sheets → parts) haliwezi kuwa tupu
+609 vipimo vya muda wa kuamua mapema (≈ sekunde kwenye kompyuta ya kori 8; zaidi kwenye kompyuta polepole)
+610 Njia mbadala bora zisizo na ukiukaji (tazama ukurasa wa “Njia mbadala za hesabu”):
+611 Ili kutumia mipangilio ya njia mbadala, tumia “Tumia mbadala…”.
+612 Hakuna njia mbadala zisizo na ukiukaji zilizo bora kuliko matokeo kuu zilizopatikana.
+613  miito ya kitatuzi ilisimamishwa na kikomo cha muda halisi badala ya kikomo cha kuamua mapema; sehemu hii ya matokeo inaweza kutofautiana kwenye kompyuta nyingine (tazama ukurasa wa “Muda wa kila hatua”). Kwa CP-SAT, weka settings.json → solver → det_wall_cap_sec = 0; kwa mbadala wa PuLP/HiGHS/CBC (bila CP-SAT), ongeza kikomo cha muda cha mshauri.
+614 Karatasi ina njia {L} × nafasi {S} kwa kila njia = {POS}. Njia ni mstari kufuata mwelekeo wa ulishaji: {SPOS}. Bila foili, gridi ni {PLAIN}; kwa foili ni {FOILG} (njia huenda chini ya safu wima kando ya upande mpana wa karatasi). Karatasi hulishwa upande mpana ukiwa mbele na haizungushwi. Kila nafasi hubaki na sehemu ileile katika uchapishaji wote. Mchoro na PDF hutambulisha kila nafasi na kuonyesha foili, embossing, vanishi ya maji/UV, wino za CMYK/Pantone na michakato ya upande wa nyuma. Mipaka ya seli huonyesha upande upi una vanishi ya UV; rangi za kujaza foili huonyesha malighafi halisi ya foili (nyeupe inamaanisha hakuna foili; zambarau inamaanisha haijulikani).
+615 Katika Colors, safu zote mbili za vanishi ya maji na Lacquer_UF, maandishi kabla ya “+” yanaeleza mbele na maandishi baada yake yanaeleza nyuma. Safu mbili za vanishi ya maji hubainisha mzunguko wa kwanza na wa pili kwa kujitegemea. Foili haigawanywi kwa upande. Mipaka ya wino, uendanaji wa CMYK/Pantone na kanuni za vanishi hukaguliwa kando kwa kila upande; kanuni za upande wa nyuma zinatumika tu kwa sehemu zenye uchapishaji wa nyuma. Maandalizi ya mashine hutumia idadi ya wino ya upande mkubwa zaidi. Matokeo na michoro huonyesha mizunguko yote miwili ya vanishi ya maji, vanishi ya UV na wino kwa kila upande. Swichi inayodhibiti ikiwa sehemu zenye uchapishaji wa nyuma zinaweza kuchanganywa na sehemu za mbele tu imewashwa kwa chaguomsingi.
+616 Rangi kutoka safu ya ingizo huunganishwa katika karatasi nzima na kukaguliwa kando kwa mbele na nyuma. Nukta-mkato ni kitenganishi cha kawaida; koma hukubaliwa kwa onyo. CMYK inamaanisha Cyan, Magenta, Yellow na Black. Kila upande unaweza kutumia wino zisizozidi kikomo kilichowekwa na kamwe zaidi ya saba. Sehemu inayozidi kikomo peke yake haiwezi kuwekwa. Majina ya wino husanifishwa kwa herufi kubwa/ndogo, nafasi na herufi za Kisirilliki/Kilatini zinazofanana kwa sura. Mkwaju, ampasandi, “na” au kinacholingana nacho kwa Kiukreni kati ya majina hakichukuliwi kuwa kitenganishi na husababisha onyo.
+617 Ikiruhusiwa, sehemu inayotumia wino za CMYK pekee inaweza kushiriki karatasi na sehemu inayotumia wino za Pantone. Ikikatazwa, lazima zichapishwe kwenye karatasi tofauti. Kikomo cha idadi ya wino kinatumika kila wakati.
+618 Vanishi ya maji huingizwa katika safu tofauti kwa mzunguko wa kwanza na wa pili; “+” hutenganisha mbele na nyuma kwa kujitegemea katika kila safu. Kwa kila upande, sehemu lazima zitumie vanishi ileile ya mzunguko wa kwanza (au zote ziiache). Vanishi tofauti zenye majina katika safu ya mzunguko wa pili haziwezi kamwe kushiriki karatasi. Kwa chaguomsingi, sehemu zinazohitaji mzunguko wa pili haziwezi kuchanganywa na zile zisizohitaji; kuwasha swichi huruhusu mchanganyiko huo wa uwepo/kutokuwepo wakati vanishi ya mzunguko wa pili iliyotajwa ni ileile. Majina husanifishwa kwa herufi kubwa/ndogo, nafasi za ziada na herufi za Kisirilliki/Kilatini zinazofanana kwa sura.
+619 Ikiruhusiwa, sehemu zenye vanishi ya UV zinaweza kushiriki karatasi na sehemu zisizo na vanishi ya UV. Ikikatazwa, karatasi lazima iwe na aina moja ya vanishi ya UV iliyoshirikiwa au sehemu zisizo na vanishi tu. Aina mbili tofauti za vanishi ya UV haziwezi kamwe kushiriki karatasi.
+620 Sehemu hupigwa foili wakati safu yake ya Rangi ya foili (au safu ya zamani ya Foil) imejazwa. Ikiruhusiwa, sehemu zenye foili na zisizo na foili zinaweza kushiriki karatasi. Ikikatazwa, karatasi lazima iwe na sehemu zenye foili pekee au sehemu zisizo na foili pekee.
+621 Malighafi ya foili husomwa kutoka Rangi ya foili na husanifishwa kwa kamusi ya malighafi za foili; kwa mfano “Fedha” na “foili ya fedha” hutambuliwa kama fedha. Thamani hutambuliwa tu seli nzima inapotaja malighafi moja ya kamusi; maneno ya ziada huunda malighafi tofauti isiyotambuliwa na onyo. Thamani za zamani za Foil husanifishwa kwa jina la rangi, na majina yasiyojulikana hubaki tofauti. Maneno ya nafasi hayaathiri utambulisho wa malighafi. Malighafi moja ya foili inaruhusiwa ndani ya njia moja. Njia tofauti zinaweza kutumia malighafi tofauti tu swichi hii ikiwashwa; vinginevyo karatasi nzima inabanwa kwa malighafi moja. Njia za foili zilizo tupu kwa sehemu zinaungwa mkono tu na hali husika za vipengele vya foili.
+622 Njia ni safu wima inayoenda kando ya upande mpana zaidi wa karatasi. Kipengele cha foili ni malighafi iliyosanifishwa pamoja na thamani ya Vipengele vya kugonga foili; muundo tupu unamaanisha kipengele ni malighafi pekee. Katika muundo wa zamani wa Foil, vielezi tofauti vya nafasi vinaweza kufafanua vipengele tofauti. Njia haiwezi kamwe kuchanganya malighafi za foili. Hali nne hudhibiti ikiwa njia inaweza kuwa na kipengele kimoja au vingi vya foili na ikiwa sehemu zisizo na foili zinaweza kuishiriki. Katika hali zinazohitaji njia kamili ya foili, kalibu zisizotosha zinahitaji kununua kalibu zaidi au kuwasha karatasi ya mabaki ya sehemu; vinginevyo sehemu haiwezi kuwekwa. Thamani za zamani za swichi hulinganishwa na hali za sasa zinazolingana.
+623 Seli iliyojazwa ya Embossing hutambulisha kalibu ya embossing. “Karatasi sawa tu” inahitaji sehemu zote kwenye karatasi ziwe na kipengele kilekile cha embossing au zote zisiwe nacho. “Kipengele kimoja bila embossing” huruhusu kipengele kimoja pamoja na sehemu zisizo na embossing. “Mchanganyiko wowote” huruhusu vipengele tofauti na sehemu zisizo na embossing. Mipangilio ya zamani ya EmbossNoneMix hubadilishwa kuwa hali ya sasa inayolingana kwa arifa.
+624 Safu ya Debossing hutambulisha mchakato wa debossing. Katika hali sawa ya chaguomsingi, karatasi ina thamani moja ya debossing iliyoshirikiwa au sehemu zisizo na debossing tu. Hali iliyochanganywa huruhusu thamani moja ya debossing pamoja na sehemu zisizo nayo. Thamani tofauti za debossing haziwezi kamwe kushiriki karatasi.
+625 Nafasi za kalibu ya foili ni idadi ya juu ya nafasi za sehemu hii kwenye aina moja ya karatasi. Thamani kama “10+10” hujumlishwa; sehemu za desimali hushushwa. Tupu au sifuri baada ya kushusha inamaanisha bila kikomo, kwa arifa ya sehemu chanya inayoshushwa hadi sifuri. Kikomo hupuuzwa kwa sehemu zisizo na foili.
+626 Ununuzi wa kalibu za ziada za foili ukizimwa (chaguomsingi), ingizo la Nafasi za kalibu ya foili hupunguza ni nafasi ngapi za sehemu zinaweza kuonekana kwenye aina moja ya karatasi. Ukiwashwa, kikomo hicho huondolewa; muhtasari wa sehemu huripoti nafasi za juu na kalibu za ziada za kununua. Kikomo cha ingizo kinatumika tu kwa sehemu zenye thamani ya Rangi ya foili (au Foil ya zamani).
+627 Kwa chaguomsingi, kila nafasi ya karatasi lazima iwe na sehemu. Kikomo cha kalibu za foili kikiacha nafasi bila kujazwa, sehemu zinazoendana zinaweza kuzijaza kwa kanuni za ustahimilivu na akiba. Karatasi za mabaki ya sehemu zikiruhusiwa, modeli kamili ya CP-SAT inaweza kuacha nafasi tupu kwenye aina moja tu ya karatasi kwa kila kikundi cha uendanaji, na tu inapohitajika kupunguza idadi ya aina au kuepuka ukiukaji wa ustahimilivu; nafasi tupu hupunguzwa. Heuristiki hutumia karatasi za sehemu tu pale ambapo sehemu isingeweza kuwekwa vinginevyo. Nafasi tupu huwekwa alama kwenye michoro na kuhesabiwa katika ripoti ya aina za karatasi. Vitatuzi mbadala vya PuLP/HiGHS/CBC havijengi karatasi za sehemu.
+628 Hali ya akiba ikiwashwa, sehemu zilizochaguliwa zinaweza kuchapishwa zaidi ya idadi yake iliyoagizwa bila kikomo cha juu cha ustahimilivu; ziada ni akiba na haitumii mgawo ulioshirikiwa wa sehemu zinazochapishwa ndani ya ustahimilivu. Uzalishaji pungufu bado unahesabiwa katika mgawo huo. Sehemu za akiba zinaweza kusaidia kujaza karatasi pale sehemu nyingine haiwezi kuijaza peke yake. Majina yaliyochaguliwa ambayo hayapo kwenye ingizo hupuuzwa kwa arifa.
+629 Idadi ya njia za foili haiwezi kuzidi njia {L} za mpangilio wala kikomo cha vituo {MF} vya foili vya mashine. Kikomo halisi kwa utekelezaji huu ni {FF}. Watumiaji hawawezi kubadilisha kiwango hiki cha mashine. Michoro, maelezo ya alama na PDF huunga mkono idadi yoyote iliyowekwa ya njia.
+630 Ustahimilivu wa ziada na upungufu daima ni asilimia. Sehemu inaweza kuwa nje ya ustahimilivu tu ikiwa ni kati ya sehemu zisizozidi N zinazoruhusiwa kutumia ustahimilivu; sehemu nyingine zote lazima zilingane kabisa na idadi iliyoagizwa. Kitatuzi huchagua ni sehemu zipi zitumie mgawo. Ustahimilivu hukaguliwa kwenye karatasi halisi, hakuna sehemu inayoweza kuwa na uzalishaji sifuri, na ukiukaji huripotiwa pamoja na sababu yake. Muhtasari wa sehemu huweka alama idadi kamili kuwa SAWA na sehemu zinazotumia ustahimilivu kando.
+631 Programu huchagua kiotomatiki idadi ya uchapishaji kwa kila aina ya karatasi. Idadi ya aina haiwezi kuwa chini ya idadi ya chini iliyowekwa ya karatasi halisi.
+632 Sehemu inaweza kuonekana katika aina zisizozidi N tofauti za karatasi. N = 1 huweka uchapishaji wake wote kwenye mpangilio mmoja; N = 0 inamaanisha bila kikomo, na chaguomsingi ni 2. Kikomo hiki kinatumika katika upangaji wote, utatuzi kamili, uchambuzi wa gharama, ushauri na njia mbadala za hesabu. Muhtasari wa sehemu huonyesha idadi halisi na majina ya aina; ukaguzi wa ndani huru huthibitisha kikomo. Kikomo cha chini kinaweza kuongeza idadi ya aina, ziada au ukiukaji wa ustahimilivu.
+633 Maandalizi ya mashine hukokotolewa kama asilimia ya karatasi halisi za aina ya karatasi kwa kutumia templates/makeready_norms.xlsx. Masafa yanayofaa huchaguliwa kwa idadi ya karatasi; kundi la mashine ni idadi ndogo kabisa ya wino inayoungwa mkono ambayo ni angalau sawa na idadi ya wino ya karatasi, na kiwango cha juu zaidi kinachotumika katika kundi hilo hutumika. Viwango vya mashine vinavyokosekana husababisha onyo. Modeli kamili ya CP-SAT hupunguza karatasi halisi pamoja na maandalizi ya mashine, lakini Excel, michoro na PDF zinazotolewa huripoti karatasi halisi pekee.
+634 Mpangilio uleule wa vipaumbele hutumika na modeli kamili, hazina ya mipangilio, uboreshaji na mpango wa mwisho: usikiuke kamwe kanuni ngumu za uendanaji au za mashine; kwanza punguza sehemu zilizo nje ya ustahimilivu na ukubwa wa kila mkengeuko; kisha punguza sehemu zinazozidi mgawo ulioshirikiwa N; kisha punguza aina za karatasi; karatasi za sehemu zikiwashwa, punguza nafasi tupu; kisha punguza idadi ya sehemu zinazotumia ustahimilivu, jumla ya karatasi halisi pamoja na maandalizi ya mashine na hatimaye mtawanyiko wa idadi za uchapishaji. N hushirikiwa katika agizo zima, kwa hivyo kitatuzi hutathmini mchanganyiko katika vikundi vya uendanaji badala ya kutumia mgawo kwa mpangilio wa uchakataji. Heuristiki huendeshwa kwanza, kisha sehemu zinazoendana hutatuliwa kikundi kwa kikundi. Vitatuzi hujaribiwa kwa mpangilio huu: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, kisha heuristiki. CP-SAT huunga mkono idadi yoyote ya karatasi na inaweza kuthibitisha kiwango cha chini kabisa cha jumla; vitatuzi mbadala hutumia idadi za wagombea. Kikomo cha muda kikizuia kuthibitisha kiwango cha chini, kitatuzi kamili hujaribu pia ikiwa aina moja pungufu inawezekana. Matokeo hukubaliwa tu yanapoboresha heuristiki; kisha mipangilio na idadi zinazojirudia huboreshwa na matokeo hukaguliwa kwa kujitegemea.
+635 Mipaka ya muda ya vitatuzi huwekwa katika programu au settings.json. Mipaka tofauti inatumika kwa utatuzi mkuu kwa kila kikundi cha uendanaji, mshauri kwa kila pendekezo, njia mbadala za hesabu kwa kila kikundi, uboreshaji wa idadi ya karatasi na uchambuzi wa gharama ya aina kwa kila idadi ya aina ya mgombea. Mipaka ya juu zaidi inaweza kuboresha matokeo lakini huchukua muda zaidi; utafutaji wa idadi ya karatasi wenye kikomo cha muda unaweza kutumia mgawo wote. Thamani batili au zilizo nje ya masafa husimamisha uchakataji kwa hitilafu inayoeleza.
+636 Ripoti ya Akiba ya aina huonyesha kwa kila kikundi cha uendanaji sehemu, idadi, idadi za aina za heuristiki na za mwisho, kikomo cha chini kilichohakikishwa, kiwango cha chini kilichothibitishwa, akiba na mapendekezo ya mshauri. Mapendekezo hujaribu makubaliano madogo zaidi ya ustahimilivu au mabadiliko ya swichi yanayoweza kuondoa aina, kisha hukaguliwa katika Njia mbadala za hesabu. CP-SAT hutumia kikomo cha muda cha kuamua mapema inapopatikana; matokeo hutofautisha kati ya kupatikana, kuthibitishwa kutowezekana na kutothibitishwa ndani ya kikomo. Lengo, kikomo cha chini na pengo la Awamu B huripotiwa vinapopatikana.
+637 Ripoti ya Kuzuia vikundi inaeleza ni kanuni gani inayozuia kila jozi ya vikundi vya uendanaji kushiriki karatasi — kwa mfano mipaka ya wino, CMYK/Pantone, vanishi, foili au embossing — na ikiwa swichi inaweza kuondoa mgongano.
+638 Uchambuzi wa gharama ya aina hujaribu jumla ya idadi za aina kuanzia kikomo cha chini kilichohakikishwa hadi mbili juu ya matokeo. Kwa kila mgombea huripoti karatasi halisi za mpango bora, pamoja na maandalizi ya mashine katika lengo, na ziada. Alama ya Pareto hutambua safu mlalo ambazo hazishindwi wakati mmoja kwa idadi ya aina, karatasi na ziada. Hali hutofautisha kiwango cha chini kilichothibitishwa na matokeo bora yaliyopatikana ndani ya kikomo cha muda.
+639 Mipangilio inayowezekana iliyopatikana na heuristiki, kitatuzi kamili, akiba au uzalishaji hukusanywa katika hazina. Modeli tofauti ya CP-SAT huchagua mchanganyiko wa mipangilio ya hazina na idadi za uchapishaji kwa kanuni zilezile za ustahimilivu, N iliyoshirikiwa, aina kwa kila sehemu na maandalizi ya mashine. Matokeo ya hazina hukubaliwa tu yakiboresha mpango wa sasa; ukubwa wake unaonyeshwa katika ripoti ya Akiba ya aina.
+640 Kikomo cha chini kilichohakikishwa kwa kikundi cha uendanaji ndicho cha juu zaidi kati ya kikundi kidogo chake kikubwa zaidi cha sehemu zisizoendana kwa jozi, idadi ndogo ya aina inayohitajika kutoshea sehemu zote, na idadi ndogo ya aina inayohitajika na mipaka ya njia za foili. Ripoti ya Akiba ya aina inaeleza ni kizuizi gani huamua kikomo. Modeli kamili kisha hujaribu kuthibitisha kuwa aina chache zaidi haziwezekani.
+641 Hali ya kurudiwa ikiwashwa, ingizo, mipangilio na matoleo ya vitatuzi yaleyale hutoa matokeo yaleyale kwenye kompyuta tofauti; kompyuta polepole inaweza kuchukua muda zaidi. Kikomo cha usalama cha muda halisi cha hiari kinaweza kusimamisha utekelezaji na kinarekodiwa katika Muda wa kila hatua. Akiba ya suluhisho inaweza kutumia tena mipangilio halali kutoka utekelezaji wa awali, kwa hivyo izime kwenye kompyuta zote mbili unapolinganisha matokeo. Faili za matokeo huchapishwa tu baada ya ukaguzi wa ndani; kughairi utekelezaji huondoa faili za utekelezaji huo pekee.
+642 Baada ya utatuzi kamili na uteuzi kutoka hazina, uboreshaji wa ndani hufunga mipangilio mingi na kutatua upya sehemu kwenye vikundi vilivyochaguliwa vya mipangilio miwili au mitatu. Hukubali mabadiliko tu lengo zima linapoboreka na hujirudia hadi kikomo cha uboreshaji kifikiwe. Uboreshaji unaweza kuboresha mpango lakini haithibitishi idadi ndogo kabisa ya aina. Maendeleo na faida huonyeshwa katika ripoti ya Akiba ya aina.
+643 Hali za Nyepesi, Wastani na Nzito huweka mipaka ya muda ya vitatuzi, wafanyakazi wa CP-SAT, juhudi ya uboreshaji, njia mbadala na majaribio ya jozi za swichi; hali ya Mwongozo huacha mipangilio hii kwa mtumiaji. Hali iliyochaguliwa haitegemei idadi ya kori za kompyuta. Katika hali ya kurudiwa, hali ileile hutoa matokeo yaleyale, ingawa kompyuta polepole inaweza kuchukua muda zaidi. Pendekezo la hali linapatikana katika mipangilio ya Kitatuzi na muda.
+644 Programu huzima au huonya kuhusu mipangilio inayogongana na chaguo nyingine. Kwa mfano, kukataza kuchanganya foili na sehemu za kawaida hufanya hali zinazohitaji sehemu za kawaida katika njia ya foili zisipatikane. Kikomo cha sifuri cha sehemu zenye ustahimilivu huzima sehemu za ustahimilivu; ustahimilivu wa ziada na upungufu wa sifuri huzima kikomo cha N; kuomba njia mbadala sifuri huzima mgawo wao wa karatasi. Mipangilio ya zamani inayogongana hurekebishwa kwa arifa.
+645 Kwa vikundi vikubwa zaidi vinavyostahiki, kitatuzi kinaweza kupata mipango ya ziada yenye idadi ileile ya aina, bila ukiukaji, na jumla ya karatasi (pamoja na maandalizi ya mashine) ndani ya asilimia iliyowekwa ya mpango mkuu. Kila njia mbadala hutofautiana kwa angalau jozi moja ya sehemu zinazoshiriki karatasi. Njia mbadala hupitia ukaguzi huru wa uwezekano uleule kama mpango mkuu.
+646 Kwa vikundi vilivyo juu ya kikomo chake cha chini, mshauri hujaribu kila sehemu kwa kuondoa kikomo chake cha juu cha ustahimilivu na kwa kuondoa sehemu, kwa utatuzi mfupi kamili. Huripoti ikiwa hii inathibitisha kupunguza aina moja kunawezekana, inathibitisha haiwezekani, au haiwezi kuthibitisha lolote ndani ya kikomo cha muda. CP-SAT inaweza kutambua kiini cha sehemu zinazosababisha kutowezekana na kuepuka ukaguzi usio wa lazima. Ripoti tofauti huorodhesha mabadiliko ya kanuni yanayoweza kuondoa aina; matokeo yasiyothibitishwa hayawasilishwi kamwe kama yasiyowezekana.
+647 Safu za hiari PartTolPlusPct na PartTolMinusPct huweka ustahimilivu wa ziada na upungufu wa sehemu moja kama asilimia (kwa mfano 15 inamaanisha 15%). Seli tupu hutumia ustahimilivu wa jumla. Kikomo kilichoshirikiwa cha idadi ya sehemu zinazotumia ustahimilivu kinatumika pia kwa sehemu hizi.
+648 Kila utekelezaji hurekodi muda uliopita na muda wa CPU kwa kusoma ingizo, heuristiki, utatuzi kamili, mshauri, uchambuzi wa gharama ya aina, njia mbadala, uchambuzi wa vikwazo, njia mbadala za hesabu, Excel, PDF na ukaguzi wa ndani. Ripoti inajumuisha miito ya kitatuzi, mipaka ya muda iliyofikiwa, ubora uliothibitishwa, muda wa kuamua mapema na gharama yake ya takriban mahususi ya mashine. Nyakati haziathiri upangaji. Matukio sawa yanayoweza kurudiwa hukokotolewa mara moja na kutumika tena.
+649 Baada ya upangaji, programu huthibitisha kwa kujitegemea kitabu cha kazi, michoro na PDF. Ukaguzi unahusu ustahimilivu na N iliyoshirikiwa, idadi na maandalizi ya mashine, wino na vanishi kwa kila upande, foili na embossing, uwezo wa karatasi, vikundi, akiba, mipangilio inayojirudia, uadilifu wa faili ya ingizo, njia mbadala na matokeo ya mshauri, mipaka ya aina kwa kila sehemu na uthabiti wa ripoti. Matokeo huonekana kwenye ukurasa wa Ukaguzi wa ndani; ukaguzi wowote ukishindwa huweka alama hali ya jumla kuwa hitilafu.
+650 Njia mbadala za hesabu hulinganisha mpango mkuu na mipangilio ya kawaida, mpango wa heuristiki pekee, mabadiliko ya vigezo mmoja mmoja, mchanganyiko wa swichi, mipangilio ya ustahimilivu, idadi za chini za karatasi na michanganyiko iliyochaguliwa. Mipangilio isiyoweza kuathiri agizo huripotiwa bila kuhesabu upya. Utafutaji wa binary unaweza kupata N ndogo zaidi au ustahimilivu mdogo zaidi unaoondoa ukiukaji au aina moja. Ripoti huonyesha mabadiliko, tofauti za karatasi halisi, ikiwa kiwango cha chini kimethibitishwa, mapendekezo na ubora wa Pareto; chati huweka aina dhidi ya karatasi halisi. Matukio yanaweza kuendeshwa sambamba na njia mbadala iliyochaguliwa inaweza kutumika katika programu.
+651 Majina ya sehemu lazima yawe ya kipekee; majina yanayojirudia ni hitilafu ya ingizo na yanapaswa kuunganishwa. Idadi lazima ziwe nambari kamili zisizopungua sifuri; safu mlalo zenye idadi sifuri huruka. Seli tupu na kistari humaanisha hakuna thamani. Idadi hasi, ustahimilivu na idadi za chini za karatasi hazikubaliwi. Nafasi katika nambari kama “10 000” hupuuzwa. Fomula hazihesabiwi upya, misimbo huhifadhi sifuri za mwanzo, na kitabu cha kazi cha ingizo hakibadilishwi kamwe; matokeo huandikwa kwenye faili mpya.
+652 Mipangilio yote ya upangaji huwekwa katika programu na kuhifadhiwa katika settings.json. Ukurasa wa Vigezo katika kitabu cha kazi cha ingizo si wa lazima na hupuuzwa kwa arifa. Jina la ukurasa wa ingizo, safu mlalo ya vichwa na majina ya safu huwekwa katika settings.json. Kama kitabu cha kazi hakina ukurasa wa Sehemu na kina ukurasa mmoja tu, ukurasa huo hutumika. Tumia amri ya kiolezo cha ingizo kupata kitabu cha kazi chenye thamani zinazoungwa mkono na maelezo.
+653 ndiyo
+654 Maandishi (seli za nambari husomwa pia kama maandishi). Lazima iwe ya kipekee; herufi kubwa/ndogo ni muhimu na nafasi za ziada hufupishwa.
+655 Jina tupu katika safu mlalo isiyo tupu au jina linalojirudia ni HITILAFU; unganisha safu mlalo za sehemu ileile.
+656 Nambari kamili >= 0: seli ya nambari, maandishi kama “10 000”, au “5000,0” yenye sehemu ya desimali sifuri. Sifuri huruka safu mlalo.
+657 Tupu, maandishi yasiyo nambari, idadi ya desimali, thamani hasi, au fomula bila thamani iliyohifadhiwa ni HITILAFU.
+658 ndiyo (inaweza kuwa tupu)
+659 Tenganisha wino kwa nukta-mkato; koma hukubaliwa kwa onyo. CMYK inamaanisha Cyan, Magenta, Yellow na Black. Tumia “+” kutenganisha mbele na nyuma. Kila upande umewekewa kikomo cha juu kilichowekwa (kamwe zaidi ya 7).
+660 Kuzidi kikomo cha wino ni HITILAFU. Koma badala ya nukta-mkato na alama za ziada za kujumlisha hukubaliwa kwa onyo.
+661 Vanishi ya maji ya mzunguko wa kwanza. Tumia “+” kutenganisha mbele na nyuma.
+662 Thamani isiyo na neno kuu la vanishi ({keywords}) husababisha onyo kwa sababu inaweza kuwa dokezo.
+663 Vanishi ya maji ya mzunguko wa pili. Tumia “+” kutenganisha mbele na nyuma. Mizunguko miwili ni huru.
+664 Jina la vanishi ya UV; tumia “+” kutenganisha mbele na nyuma.
+665 Ukaguzi uleule wa maneno kuu ya vanishi kama wa vanishi ya maji; maneno kuu yanayokubaliwa ni pamoja na {keywords}.
+666 hapana (tupu inamaanisha hakuna foili)
+667 Weka malighafi ya foili pekee, kwa mfano Fedha au Dhahabu. Malighafi husanifishwa kwa kamusi ya sehemu ya 5.
+668 Rangi zisizojulikana au maneno ya ziada hukubaliwa kama malighafi tofauti kwa onyo.
+669 hapana
+670 Muundo au kipengele cha kalibu ya foili, kwa mfano “__/__” au “Jani”. Kalibu ni malighafi pamoja na muundo; muundo tupu unamaanisha malighafi pekee.
+671 Kipengele bila rangi ya foili ni HITILAFU. Maelezo au tarehe katika kipengele husababisha onyo.
+672 Muundo wa zamani uliotumika kabla ya toleo 3.7.0, wenye malighafi na kipengele katika thamani moja (kwa mfano “Fedha __/__”). Bado unakubaliwa, lakini hautumiki katika kiolezo hiki.
+673 Kujaza hii pamoja na safu mpya za rangi au kipengele cha foili katika safu mlalo ileile ni HITILAFU.
+674 Jina la kalibu ya embossing. Tupu inamaanisha hakuna embossing.
+676 Mchakato au jina la kalibu ya debossing. Tupu inamaanisha hakuna.
+677 Idadi ya juu ya nafasi za sehemu hii kwenye karatasi moja. Nambari kamili, desimali iliyoshushwa, au jumla kama “10+10”. Tupu au sifuri inamaanisha bila kikomo; inatumika tu kwa sehemu zenye foili.
+678 Maandishi batili au thamani hasi ni HITILAFU. Thamani kwa sehemu isiyo na foili hupuuzwa kwa ujumbe wa taarifa.
+679 Maandishi; sifuri za mwanzo huhifadhiwa (kwa mfano “00123456”). Seli ya nambari husomwa kama tarakimu zake; tazama sehemu ya 8 kwa tahadhari za muundo wa nambari.
+680 Maandishi au nambari. Huonyeshwa karibu na sehemu katika matokeo.
+681 Ustahimilivu wa ziada mahususi wa sehemu, kwa asilimia. Tupu hutumia ustahimilivu wa jumla wa programu.
+682 Thamani hasi, maandishi yasiyo nambari, au thamani zinazozidi 999,999,999 ni HITILAFU.
+683 Ustahimilivu wa upungufu mahususi wa sehemu, kwa asilimia. Tupu hutumia ustahimilivu wa jumla wa programu.
+684 Sawa na ustahimilivu wa ziada.
+685 Ufunguo wa ndani
+686 Kichwa cha kitabu cha kazi
+687 Inahitajika
+688 Safu mlalo ya Excel
+689 Mfano huu unaonyesha nini
+690 Ujumbe wa kikokotoo
+691 Idadi iliyosomwa
+692 Wino za mbele
+693 Wino za nyuma
+694 Vanishi ya maji ya mbele
+695 Vanishi ya maji ya nyuma
+696 Vanishi ya maji mzunguko wa 1, mbele
+697 Vanishi ya maji mzunguko wa 1, nyuma
+698 Vanishi ya maji mzunguko wa 2, mbele
+699 Vanishi ya maji mzunguko wa 2, nyuma
+700 Vanishi ya UV ya nyuma
+701 Rangi ya foili (kama ilivyowekwa)
+702 Rangi ya foili (iliyosanifishwa)
+703 Vipengele vya kugonga foili moto
+704 Kalibu ya foili (rangi + muundo)
+705 Nafasi za juu (kalibu)
+706 Safu
+707 Cha kuweka
+708 Kinachotokea ikiwa ni batili
+709 Rangi
+710 Maneno kuu (mwanzo wa neno; UK / EN)
+711 Ingizo la seli
+712 Jinsi kikokotoo kinavyoisoma
+713 Muundo sahihi
+714 Kiolezo cha ingizo cha Print Plan Solver 
+715  — mwongozo wa muundo na uchakataji
+716 1. Kazi kwa kibadilishaji cha AI
+717 2. Jinsi kiolezo hiki kilivyojengwa
+718 3. Mahitaji ya kitabu cha kazi
+719 4. Kanuni za kuingiza data
+720 4.1. Jumla
+721 4.2. Marejeo ya safu
+722 4.3. Jinsi kila safu inavyoathiri mpango
+723 5. Kamusi ya rangi za foili (usanifishaji wa “
+724 6. Ingizo lililokataliwa (hitilafu)
+725 7. Lililokubaliwa kwa maonyo (rekebisha kwenye chanzo inapowezekana)
+726 8. Ingizo lenye utata: linakubaliwa, lakini halitafsiriwi kama ilivyokusudiwa
+727 9. Ujumbe wa kikokotoo unaoonyeshwa kwa kiolezo hiki
+728 10. Mtiririko wa kazi wa ubadilishaji kwa AI
+729 Safu mlalo ya chini kabisa
+730 Idadi kama nambari kamili
+731 Idadi kama maandishi yenye kitenganishi cha maelfu
+732 Idadi yenye nafasi isiyovunjika
+733 Idadi kama maandishi bila vitenganishi
+734 Idadi yenye sehemu ya desimali sifuri
+735 Idadi ndogo
+736 Idadi kubwa sana
+737 Idadi sifuri
+738 CMYK kwa ufupisho
+739 CMYK kamili
+740 Wino mmoja
+741 CMYK pamoja na Pantone moja
+742 Majina kamili ya Pantone
+743 Wino saba za mbele
+744 Pantone pekee, bila CMYK
+745 Herufi kubwa/ndogo zilizochanganywa na nafasi za ziada
+746 Pantone ileile yenye C ya Kilatini
+747 Wino zilizotenganishwa kwa koma
+748 Pantone iliyowekwa kama nambari
+749 Hakuna wino, vanishi pekee
+750 CMYK mbele na nyuma
+751 Upande wa nyuma wenye Pantone
+752 Upande wa nyuma mweusi pekee
+753 Upande wa nyuma pekee
+754 Wino saba za nyuma
+755 Alama ya kujumlisha ya ziada
+756 Vanishi ya maji isiyong’aa
+757 Vanishi ya maji inayong’aa
+758 Jina la vanishi bila “maji”
+759 Vanishi ya maji katika mizunguko yote miwili
+760 Vanishi ya maji mbele na nyuma
+761 Vanishi ya maji upande wa nyuma pekee
+762 Vanishi ya maji ya mzunguko wa 2 upande wa nyuma pekee
+763 Vanishi ileile yenye tahajia tofauti
+764 Vanishi ya UV: inayong’aa
+765 Vanishi ya UV: isiyong’aa
+766 Vanishi ya UV iliyowekwa kwa Kiukreni
+767 Vanishi ya UV mbele na nyuma
+768 Vanishi ya UV upande wa nyuma pekee
+769 Vanishi ya UV yenye jina maalum
+770 Vanishi ya maji na UV pamoja
+771 Embossing pekee
+772 Debossing pekee
+773 Embossing na debossing pamoja
+774 Embossing yenye tahajia tofauti
+775 Kikomo cha kalibu bila foili
+776 Msimbo kama maandishi yenye sifuri za mwanzo
+777 Msimbo wa herufi na nambari
+778 Msimbo kama nambari bila umbizo
+779 Msimbo na Kipengee kipya tupu
+780 Ustahimilivu kama nambari
+781 Ustahimilivu kama maandishi yenye alama za asilimia
+782 Ustahimilivu wenye koma ya desimali
+783 Ustahimilivu sifuri
+784 Ustahimilivu wa ziada pekee
+785 Ustahimilivu mkubwa sana wa ziada
+786 Safu zote: mbele, nyuma, vanishi, foili ya fedha
+787 Foili ya dhahabu, Pantone na mzunguko tofauti wa vanishi
+788 Foili ya kijani, wino saba, vanishi ya UV upande wa nyuma pekee
+789 Upande wa nyuma pekee, na vanishi na debossing
+790 Foili ya holografia na embossing, bila Pantone
+791 Sehemu ya akiba: idadi kubwa, bila ustahimilivu
+792 Hakuna njia mbadala zinazopatikana kwa matokeo haya (hesabu ilifanywa bila njia mbadala).
+793 Inapendekezwa
+794 Imekubaliwa; ujumbe wa taarifa
+795 Imekubaliwa kwa onyo
+796 Safu mlalo imerukwa
+801 Embossing CCR
+802 Embossing A
+803 Sahihi ya embossing B
+804 Embossing
+805 Vanishi isiyong’aa
+806 Maji isiyong’aa
+807 Maji inayong’aa
+808 UV inayong’aa
+809 Jani
+810 Ua
+811 Nembo
+812 Jani la chini
+813 Jani la juu

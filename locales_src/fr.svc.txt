@@ -1,0 +1,389 @@
+263 Calculateur de planification d’impression\nVersion 3.8.0
+276 Résultat actuel
+277 Résultat principal
+278 Variantes : processus parallèles (0 = automatique)
+279 Variantes : nombre maximal de paires de commutateurs
+280 Montages alternatifs par groupe
+281 Alternatives : feuilles supplémentaires au maximum, %
+282 Variantes de calcul : limite de temps par groupe, s
+283 « Qu’est-ce qui l’empêche ? » : limite de temps par contrôle, s
+284 Réservoir de montages et modèle de sélection principal
+285 Analyse « Qu’est-ce qui l’empêche ? »
+286 Cœurs du processeur : 
+288 De 1 à 7
+289 Saisissez les valeurs de temps en secondes
+290 Par exemple
+297 Indisponible
+298 Une piste est une colonne
+305 Fichier introuvable : 
+313 Enregistrer settings.json
+315 Le calculateur a lu
+322 Appliquer les paramètres de l’alternative
+323 Fichier : 
+327 Deux fichiers ont été créés :\n
+328 \nDossier : 
+332 n’est pas possible avec les paramètres actuels — 
+333 sélectionné : 
+335 jusqu’à env. 
+336 par groupe de pièces + affinage 
+337 ; variantes — jusqu’à env. 
+338 par groupe dans chaque scénario
+339 Types de montage : 
+340  (borne inférieure 
+341 ; minimum prouvé : 
+342 ) · feuilles nettes : 
+343  · infractions : 
+344  montages, 
+348  s (
+350  · appels CP-SAT : 
+351 , limite de temps atteinte : 
+353 Aucun problème trouvé
+354 Introuvable
+358 INCOMPLET
+367 Schémas de feuilles : les positions des pièces restent inchangées pendant tout le tirage. #n° = numéro de pièce (légende à droite).
+368 Dor. : — dorure à chaud (remplissage — couleur de dorure, explication dans l’en-tête de chaque feuille et dans la légende ; blanc — sans dorure, violet — couleur non reconnue). Gauf. : — gaufrage (cliché). VA 1 : / VA 2 : — vernis aqueux 1re / 2e passe au recto. UV : — vernis UV au recto. Cadre bleu : continu — UV au recto, pointillé — UV au verso seulement, double — UV des deux côtés. CMYK : — encres CMYK de la pièce (lettre absente — pas d’encre). P : — Pantone. VERSO : — encres du verso ; VERSO VA 1 : / VERSO VA 2 : / VERSO UV : — vernis du verso. Les vernis des deux faces figurent aussi dans l’en-tête de la feuille.
+369 Version du programme
+370 Nombre de types de montage
+371 Méthode de calcul
+372 Solveurs disponibles
+373 Solveurs indisponibles
+374 Cœurs du processeur
+375 Résultat reproductible (mode déterministe)
+376 Threads CP-SAT
+377 Groupes démarrés depuis le cache
+378 Versions des solveurs
+379 Comparaison entre PC
+380 Montages dans le réservoir (tous groupes)
+381 Groupes de pièces compatibles
+382 Borne inférieure garantie du nombre de types de montage
+383 Écart par rapport à la borne inférieure, types
+384 Minimum global du nombre de montages prouvé
+385 Nombre de types selon l’heuristique
+386 Nombre d’infractions
+387 Pièces dont la quantité imprimée diffère de la commande (dans la tolérance)
+388 Nombre maximal de pièces autorisées à varier (N)
+389 Nombre maximal de montages pour une pièce (réel)
+390 Pièces dont l’excédent va au stock
+391 Excédent au stock, pcs
+392 Montages partiels (positions vides)
+393 Total des positions vides
+394 Total des clichés de dorure à acheter
+395 Total du surplus, pcs
+396 Total du déficit, pcs
+397 Redistribution des quantités après fusion
+398 Pièces traitées
+399 Somme de contrôle du classeur d’entrée (SHA-256)
+400 Durée du calcul, s
+401 Orientation
+402 Code : positions
+403 New Item number : positions
+404 Nombre d’encres
+406 Vernis
+407 Vernis aqueux, 1re passe : pièces
+408 Vernis aqueux, 2e passe : pièces
+409 Vernis UV : positions
+410 Vernis UV : types
+411 Vernis UV : pièces
+412 Dorure : positions
+413 Dorure : matières
+414 Dorure : types
+415 Dorure : pièces
+416 Pistes de dorure
+417 Gaufrage : positions
+418 Gaufrage : types
+419 Gaufrage : pièces
+420 Verso : positions
+421 Verso : pièces
+422 Gaufrage en creux : positions
+423 Gaufrage en creux : pièces
+425 Minimum dans la tolérance, pcs
+426 Maximum dans la tolérance, pcs
+427 Écart, pcs
+428 Écart, %
+429 Tolérance de la pièce, %
+430 Montages contenant la pièce
+431 Sur les montages
+432 Clichés de dorure (entrée)
+433 Positions maximales sur un montage
+434 Clichés à acheter
+435 Groupe
+436 Quantité, pcs
+437 Pièces (n°)
+438 Montages (heuristique)
+439 Montages (résultat)
+440 Borne inférieure (garantie)
+441 Minimum du groupe (modèle exact)
+442 Minimum prouvé
+443 Réserve au-dessus de la borne inférieure, montages
+444 Explication de la borne inférieure
+445 Montages dans le réservoir
+446 État du calcul
+447 Ce qui pourrait supprimer un montage (conseiller)
+448 CP-SAT phase B : objectif
+449 CP-SAT phase B : borne inférieure
+450 CP-SAT phase B : écart
+451 Groupe A
+452 Groupe B
+453 Pièces A
+454 Pièces B
+455 Paires de pièces
+456 Facteur bloquant (paire : règle)
+457 Commutateurs pouvant lever le blocage
+458 Conclusion
+459 Surplus, pcs
+460 Écart par rapport au principal, feuilles
+461 Feuilles par montage supprimé
+462 Montages par groupe
+463 Pareto (parmi ceux trouvés)
+464 Statut (v3.3.0)
+465 Alternative
+466 Comparé au principal
+467 Montages dans le groupe
+468 Pièce / règle
+469 Sans limite de tolérance en plus (stock)
+470 Sans cette pièce
+471 Raison / changement suggéré
+472 Indicateur
+473 Valeur
+474 Règle
+476 Description
+477 Paramètres d’exécution (clés internes)
+478 Étape
+479 Début, s
+480 Durée, s
+481 Temps processeur, s
+482 Processeur / durée
+483 Appels CP-SAT
+484 Appels PuLP (HiGHS / CBC)
+485 Limite de temps atteinte
+486 Optimum prouvé
+487 CP-SAT : temps déterministe
+488 CP-SAT : temps réel, s
+489 Secondes par unité de temps déterministe
+490 Garde-fou en temps réel déclenché
+491 Nombre
+492 Remarque
+493 Modifié
+495 Écart par rapport au principal
+496 Ce qui a changé
+497 Types de montage ↔ feuilles nettes (vert = meilleur, Pareto)
+498 Meilleur (Pareto)
+499 Autre
+500 Types de montage ↔ feuilles nettes
+501 Feuille « Obstacles »
+502 Stock
+503 Dans la tolérance
+504 Déficit hors tolérance
+505 Surplus hors tolérance
+506 Non placé (voir « Problèmes »)
+507 illimité
+508 Pas de normes de calage pour 
+509  encres ; groupe utilisé : 
+511  (individuelle)
+512  · stock : surplus illimité
+515  · PARTIEL : positions vides 
+516 , alimentation par colonnes ↓
+517 , alimentation par lignes →
+518 les positions restent inchangées pendant tout le tirage
+519 Règle :
+836  (éléments différents et pièces sans dorure autorisés)
+837  (éléments différents, sans pièces sans dorure)
+838  et un élément de dorure (pièces sans dorure autorisées)
+839  et un élément de dorure sans pièces sans dorure
+841 1 Lecture des données d’entrée et des normes
+842 10 Résultat Excel
+843 11 PDF des schémas
+844 12 Autocontrôle V01–V54
+845 2 Heuristique
+846 3 Modèle exact par groupe
+847 4 Conseiller « ce qui supprime un montage »
+848 5 Blocage des groupes
+849 6 Coût du montage
+850 7 Montages alternatifs
+851 8 Ce qui empêche d’améliorer
+852 9 Variantes de calcul
+853 CMYK et Pantone
+854 CP-SAT : d’abord le minimum de montages, puis les feuilles
+855 Gaufrage en creux et aucun
+856 OR-Tools CP-SAT : minimum prouvé globalement
+857 Le PDF des schémas existe, pages = montages
+858 « Montages alternatifs » (contrôle complet v3.3.0) : chaque montage complet ; encres, vernis, CMYK/Pantone, gaufrage, gaufrage en creux, compatibilité, clichés, pistes de dorure ; limite de montages par pièce ; toutes les pièces du groupe couvertes ; tolérance et N commun ; feuilles, calage compris, au plus +% du résultat principal
+859 « Clichés à acheter » = positions maximales sur un montage − clichés en entrée ; sans achat — 0
+860 « Positions de clichés de dorure » : les positions de la pièce sur un montage ne la dépassent pas
+861 La « Réserve de types » est présente
+862 « Réserve de types » : somme des montages = résultat ; borne ≤ montages ; somme des bornes = « Contrôle » ; groupes = décompte indépendant
+863 « Types de feuille » : Code et New Item number — mêmes pièces, ordre et positions que dans « Pièces sur la feuille » ; chacun sur une nouvelle ligne
+864 « Types de feuille » : les deux passes de vernis aqueux / vernis UV / dorure / gaufrage — positions sur la feuille ; « Vernis » — par face ; « … : pièces » — « #n° : positions » de chaque pièce
+865 « Coût des types » : « Pareto = oui » uniquement pour les lignes non dominées ; la ligne du résultat principal = le résultat
+866 Tolérances propres aux pièces : « Tolérance de la pièce, % » = valeurs d’entrée
+867 Info
+868 Information — aucune action nécessaire
+869 Information — la casse, les espaces superflus et les lettres cyrilliques/latines d’aspect identique ne rendent pas un vernis ou une dorure différents
+870 Information : 0 ou vide = le nombre de positions de la pièce sur une feuille n’est pas limité
+871 Information : calculé comme en 3.6.7. Les colonnes « Couleur de dorure » et « Éléments de dorure à chaud » sont recommandées (conversion : tools/convert_foil_columns.py)
+872 Information ; saisissez une quantité si la pièce est nécessaire
+873 Aucun autre montage trouvé
+876 Sans normes de calage
+877 Sans le modèle exact (heuristique seule)
+878 Vernis aqueux, 1re passe (verso)
+879 Vernis aqueux 2e passe et aucun
+880 Vernis aqueux, 2e passe (verso)
+881 Variantes : « Écart de feuilles nettes » = net − net du résultat principal ; « meilleur (Pareto) » = non dominé ; conclusion selon les feuilles nettes
+882 Variantes : les « paramètres par défaut » sont calculés avec la même méthode que le résultat principal
+883 Variantes : méthode de la ligne par défaut
+884 Variantes : première ligne = résultat principal
+885 Variantes : écart de feuilles nettes, Pareto, conclusion
+886 Aucune variante sans infraction meilleure que le résultat principal n’a été trouvée.
+888 Classeur d’entrée inchangé (SHA-256 avant = après)
+889 L’écart et l’écart en % sont calculés correctement
+890 Une pièce sur un nombre quelconque de montages
+891 Une pièce placée sur une feuille n’a pas de message « ne peut pas être placée » ; un élément de dorure dont les clichés ne remplissent pas une piste n’est placé qu’avec achat de clichés ou feuille partielle (la piste ne contient que lui et des positions vides)
+892 Pièces en stock : seules les pièces sélectionnées n’ont pas de limite de surplus ; l’excédent ne compte pas dans N ; statut « Stock »
+893 Pièces recto verso avec des pièces recto seul
+894 Pièces avec et sans verso — selon le commutateur
+895 Des pièces de groupes de compatibilité différents ne partagent jamais une feuille
+896 Avant le premier « + » se trouve le recto, tout ce qui suit est le verso. Vérifiez la feuille « Pièces »
+897 Ajoutez un mot-clé dans settings.json → foil_materials ou corrigez la couleur (argent / or …)
+898 Ajoutez un mot-clé dans settings.json → foil_materials ou corrigez le nom (argent / or …)
+899 Tolérance en plus de la pièce, %
+900 Tolérance en moins de la pièce, %
+901 Affinage de 2–3 montages
+902 Aucune action nécessaire ; si la pièce a de la dorure, renseignez « Couleur de dorure »
+903 Heuristique (solveurs exacts désactivés ou non installés)
+904 Éléments de dorure sur une piste
+905 Aucune pièce n’a 0 pcs (sauf les « ne peut pas être placée » confirmées indépendamment, avec motif dans « Problèmes »)
+906 Avec normes de calage
+907 Pour appliquer les paramètres d’une variante, utilisez « Appliquer la variante… ».
+908 Calculateur de montage
+909 Chaque montage : positions de pièces + vides = positions de la feuille ; vides uniquement si une feuille partielle est autorisée
+910 Pas de colonnes ni de lignes « Calage » / « Feuilles à délivrer » dans le résultat ; pas de colonnes masquées
+911 Couleur de dorure (telle que dans le fichier)
+912 Positions max. sur une feuille (dorure)
+913 Matrice de répartition = positions × feuilles
+914 Mélange CMYK et Pantone
+915 Dorure et pièces sans dorure sur une feuille
+916 Pièces avec et sans 2e passe de vernis aqueux
+917 Imprimé = somme sur les montages
+918 Meilleures variantes sans infraction (feuille « Variantes de calcul ») :
+925 Déficit, pcs
+926 Pas deux montages identiques (ils auraient été fusionnés)
+927 Il n’y a aucune pièce
+928 Aucune pièce n’a une quantité supérieure à zéro
+929 Pas de fichier de normes
+930 Sélectionné
+931 Des éléments identiques avec des remarques différentes comptent comme des clichés différents — supprimez la remarque s’il s’agit du même cliché
+932 Estimation avec les paramètres actuels ; le minimum exact sera connu après le calcul
+933 Paires de commutateurs et recherche de N / tolérance
+934 Vérifiez la valeur — il peut s’agir d’une remarque et non d’un vernis (des pièces avec des « vernis » différents ne partageront pas une feuille)
+935 Vérifiez le nombre d’encres sur la feuille « Pièces » ; le séparateur standard est « ; »
+936 Remettez les deux fichiers à l’IA : le modèle montre le format, le guide les conditions.
+937 Conseiller : un conseil appliqué supprime un montage
+938 Conseiller : un conseil appliqué supprime réellement un montage
+939 Infractions de tolérance
+940 Recherche : N minimal de pièces avec tolérance sans infraction
+941 Recherche : plus petit N suffisant de pièces avec tolérance
+942 Règles de la 1re et de la 2e passe de vernis aqueux sur chaque face
+943 Règle CMYK / Pantone (recto et verso séparément)
+944 Règle des matières de dorure différentes
+945 Règle : dorure et pièces sans dorure sur une feuille
+946 Ignoré : quantité = 0
+947 Réservoir de montages : modèle principal
+948 Réservoir de montages : collecte
+949 Totaux du « Contrôle » = sommes sur les montages
+950 Récapitulatif
+952 Écart de feuilles nettes
+953 Matières de dorure différentes
+954 Aucune pièce ni aucune règle isolée n’a pu supprimer un montage
+955 Paramètres par défaut (même méthode, limite de temps courte)
+956 Le statut correspond aux infractions
+957 Deux fichiers ont été créés :
+958 Il existe un schéma pour chaque montage
+959 Schéma : nombre d’encres dans l’en-tête = « Types de feuille »
+960 Schéma : les repères Dor. / Gauf. / Creux / VA 1 / VA 2 / UV / CMYK / P / Verso correspondent à la pièce (recto et verso)
+961 Schéma : une seule matière de dorure par piste ; limite des pistes de dorure
+962 Schéma : toutes les cellules, numéros de pièces = positions du montage
+963 Schémas (Excel) sans « délivrer … feuilles » ; les en-têtes de schémas n’indiquent que les feuilles nettes
+964 Schémas : Code, New Item number et « Dorure (couleur) » dans la légende = classeur d’entrée
+965 Schémas : la légende est à droite de la grille, après une colonne vide, et ne recouvre pas le schéma
+966 Scénarios à un paramètre
+967 Oui — globalement
+968 Le terme « Feuilles nettes » est utilisé dans tout le résultat (ancien terme absent)
+969 Montages ↔ feuilles nettes (vert — meilleur, Pareto)
+970 Quantité = 0 — la ligne sera ignorée
+971 Quantité de chaque montage ≥ minimum
+972 UV et sans UV
+973 Vernis UV (verso)
+974 Vernis UV : au plus un type par face ; règle de mélange
+975 Vernis UV : positions dans « Types de feuille » = positions des pièces UV
+976 Attention
+977 Toutes les pièces d’entrée figurent dans le récapitulatif, les quantités concordent
+978 Toutes les feuilles du résultat sont présentes
+979 Tous les mélanges autorisés
+980 Tous les mélanges interdits
+981 Le fichier .variants.json (bouton « Appliquer la variante ») = la feuille « Variantes de calcul »
+982 Le fichier .variants.json = la feuille « Variantes de calcul »
+983 Encres (verso)
+984 Encres (recto)
+985 Dorure (élément de cliché)
+986 Dorure et gaufrage : positions dans « Types de feuille » = pièces
+987 Cette variante ne peut pas être appliquée comme paramètres du programme
+988 Coût du montage (montages ↔ feuilles)
+989 En partie par un commutateur ; les paires restantes sont bloquées par les encres / vernis (règles fixes)
+990 Que faire
+991 S’il s’agit de la même couleur, ne gardez que la couleur dans la colonne et déplacez le motif / cliché dans « Éléments de dorure à chaud » ; s’il s’agit d’une autre dorure (finition, marque), ajoutez-la dans settings.json → foil_materials
+993 sans changement
+994 sans infraction
+996 gris-bleu
+999 lilas
+1002 blanc — sans dorure
+1004 variantes désactivées
+1005 désactivé
+1006 moins bon sur tous les indicateurs
+1007 pour −1 montage
+1008 heuristique (secours uniquement)
+1010 achat de clichés : non
+1011 achat de clichés : oui
+1012 identique aux paramètres actuels
+1014 avec et sans verso
+1015 couleur non reconnue
+1016 gaufrage et sans gaufrage
+1018 meilleur sur tous les indicateurs
+1019 bleu pâle
+1020 citron
+1022 minimum de feuilles prouvé
+1023 meilleur trouvé dans la limite de temps (non prouvé)
+1024 meilleur (Pareto)
+1025 sans effet sur cette commande : aucune paire de pièces ne modifie la compatibilité
+1026 non établi (limite de temps)
+1027 non établi — augmentez la limite « Ce qui empêche d’améliorer » et recalculez
+1028 n’aide pas (prouvé)
+1029 pas un obstacle : un plan avec 1 montage de moins existe même sans concessions
+1030 non recalculé
+1031 aucune valeur à vérifier
+1032 pièces incompatibles
+1033 non (prouvé)
+1034 non (il peut y en avoir moins)
+1035 un résultat identique n’est garanti qu’avec le même classeur d’entrée, le même fichier de paramètres, les mêmes versions de solveurs et « Cache du solveur » = Non (ou un cache vidé) sur les deux PC
+1036 orange-brun
+1037 résultat principal
+1040 pistes de dorure
+1041 recherche sans résultat
+1042 règle
+1043 supprime 1 montage
+1045 même montage
+1046 gaufrages en creux différents
+1047 vernis UV différents
+1048 clichés de gaufrage différents
+1049 vernis aqueux différents
+1050 vernis aqueux de 2e passe différents
+1051 matières de dorure différentes
+1052 rose clair
+1053 gris clair
+1054 gris moyen
+1056 ancien format de passe séparée avec vernis aqueux ordinaire
+1057 statut : trouvé dans la limite — une valeur plus petite n’a pas fonctionné dans la limite de temps courte, mais l’impossibilité n’est pas prouvée
+1059 gris foncé
+1060 dorure et sans dorure
+1062 cela ne prouve PAS qu’une telle tolérance est insuffisante (augmentez la limite des variantes)
+1064 infractions de tolérance — ne pas appliquer sans concessions
+1065 capacité de la feuille

@@ -1,0 +1,267 @@
+!name=Polski
+!fallback=en
+!lacquer_keywords=lakier,matow,błyszcz,połysk,wodn,uv,perłow,brokat,strukt,tekstur,piasek,metalic,blister,podkład
+001 Typy arkuszy
+002 Schematy
+003 Macierz rozmieszczenia
+004 Podsumowanie elementów
+005 Kontrola
+006 Autokontrola
+007 Warianty obliczeń
+008 Problemy
+009 Elementy
+010 Reguły
+011 Rezerwa typów
+012 Blokowanie grup
+013 Koszt typów
+014 Alternatywne rozkłady
+015 Przeszkody
+016 Czasy etapów
+017 Wykres wariantów
+018 Element
+019 Wymagany nakład
+020 Kolory awersu
+021 Lakier wodny, 1. przejście
+022 Lakier wodny, 2. przejście
+023 Lakier UV awersu
+024 Folia
+025 Tłoczenie wypukłe
+026 Tłoczenie wklęsłe
+027 Pozycje klisz do foliowania
+028 Kod
+029 Nowy numer pozycji
+030 Kolor folii
+031 Elementy foliowania
+032 Tolerancja nadwyżki elementu, %
+033 Tolerancja niedoboru elementu, %
+034 Nr
+035 Zamówiono, szt.
+036 Wydrukowano, szt.
+037 Status
+038 Elementy na arkuszu (nr nazwa:pozycje)
+039 Arkusze netto
+040 Tak
+041 Nie
+042 Dozwolone
+043 Zabronione
+044 Tylko arkusz jednorodny
+045 Jeden element bez tłoczenia
+046 Dowolna mieszanka
+047 Razem z elementami bez tłoczenia wklęsłego
+048 Tylko jeden element w pasie
+049 Jeden element i elementy bez folii
+050 Różne elementy folii bez elementów zwykłych
+051 Różne elementy folii i elementy zwykłe
+052 Lekki
+053 Średni
+054 Ciężki
+055 Ręczny
+056 Dane wejściowe i normy
+057 Heurystyka
+058 Model dokładny według grup
+059 Doradca redukcji typów
+060 Koszt typu rozkładu
+061 Wynik Excel
+062 Schematy PDF
+063 Fol.:
+064 Tł.:
+065 Wkl.:
+066 LW 1:
+067 LW 2:
+068 UV:
+069 REWERS:
+070 REWERS LW 1:
+071 REWERS LW 2:
+072 REWERS UV:
+073 PMS:
+074 Hologram
+075 Różowe złoto
+076 Srebrny
+077 Złoty
+078 Miedziany
+079 Brązowy (metaliczny)
+080 Biały
+081 Czarny
+082 Bordowy
+083 Czerwony
+084 Malinowy
+085 Różowy
+086 Pomarańczowy
+087 Żółty
+088 Bursztynowy
+089 Zielony
+090 Turkusowy
+091 Jasnoniebieski
+092 Niebieski
+093 Fioletowy
+094 Szary
+095 Brązowy
+096 Beżowy
+097 Perłowy
+098 Przezroczysty
+099 Nierozpoznany kolor
+100 Arkusz
+101 Typ arkusza
+102 Rozkład
+103 Pozycja
+104 Materiał folii
+105 Klisza do foliowania
+106 Pas folii
+107 Lakier wodny
+108 Lakier UV
+109 Rewers
+110 Przygotowanie maszyny
+111 Elementy magazynowe
+112 Pantone
+113 Geometria arkusza
+114 Awers i rewers
+115 Liczba i nazwy kolorów
+116 Mieszanie CMYK i Pantone na jednym arkuszu
+117 Lakier UV z elementami bez UV
+118 Folia i elementy bez folii na jednym arkuszu
+119 Różne materiały folii na jednym arkuszu
+120 Elementy folii w jednym pasie
+121 Tłoczenie wypukłe na arkuszu
+122 Tłoczenie wklęsłe na arkuszu
+123 Częściowy arkusz resztkowy
+124 Tolerancja nakładu
+125 Normy przygotowania maszyny
+126 Pozycje folii na element na arkuszu
+127 Zakup klisz do foliowania
+128 Pasy folii (limit maszyny)
+129 Liczba arkuszy (automatycznie)
+130 Maksymalna liczba typów rozkładu na element
+131 Kolejność optymalizacji i solwery
+132 Limity czasu solwera
+133 Rezerwa typów i doradca
+134 Koszt rozkładu
+135 Pula rozkładów
+136 Dolna granica typów rozkładu
+137 Powtarzalność i pamięć podręczna
+138 Dopracowanie dwóch lub trzech rozkładów
+139 Tryby obliczeń
+140 Konfliktujące przełączniki
+141 Co utrudnia poprawę
+142 Tolerancja indywidualna elementu
+143 Nakład, lakiery i puste wartości
+144 Parametry ustawiane tylko w aplikacji
+145 Język
+146 Motyw
+147 Skala interfejsu
+148 Schematy arkuszy
+149 pusta pozycja
+150 Fol.: foliowanie na gorąco; Tł.: tłoczenie wypukłe; Wkl.: tłoczenie wklęsłe; LW 1 / LW 2: lakiery wodne wg przejść; UV: lakier UV; REWERS: rewers; PMS: kolory Pantone. Pozycje nie zmieniają się w trakcie całego nakładu.
+151 nierozpoznany kolor
+152 bez folii
+153 Rewers
+154 Awers
+155 bez farb
+156 podawanie wzdłuż kolumn ↓
+157 podawanie wzdłuż wierszy →
+158 arkuszy netto
+159 NIEPEŁNY
+160 pustych pozycji
+161 farb
+162 Pozycje
+163 Folia (kolor)
+164 Tłoczenie wypukłe / wklęsłe
+165 Lakier wodny, 1. przejście (awers)
+166 Lakier wodny, 2. przejście (awers)
+167 Lakier UV (awers)
+168 CMYK
+169 Rewers: farby; LW 1; LW 2; UV
+170 Arkusz:
+171 Kolumny wejściowe:
+172 Aktywne ustawienia:
+173 Sprawdź aktualizacje
+174 Systemowy
+175 Ciemny
+176 Obliczenia
+177 Parametry
+178 Co nowego
+179 Kalkulator planowania druku
+180 Wersja
+181 Skoroszyt wejściowy
+182 Plik norm przygotowania maszyny
+183 Folder wyników
+184 Przeglądaj
+185 Utwórz plan druku
+186 Anuluj obliczenia
+187 Zatrzymywanie…
+188 Podsumowanie ostatnich obliczeń
+189 Sprawdź skoroszyt wejściowy
+190 Zastosuj alternatywę…
+191 Porównaj wyniki…
+192 Szablon pliku wejściowego…
+193 Reguły przetwarzania
+194 Otwórz wynik
+195 Otwórz PDF schematów
+196 Otwórz folder wyników
+197 Otwórz dzienniki
+198 Plik ustawień
+199 Dziennik
+200 Farby i lakiery
+201 Folia i tłoczenie
+202 Nakład, tolerancja, przygotowanie maszyny
+203 Solwer i czas
+204 Tryb obliczeń
+205 Szacunek
+206 Anuluj
+207 Zapamiętaj moje ustawienia
+208 Przywróć ustawienia domyślne
+209 Wyczyść pamięć podręczną solwera
+210 Zamknij
+211 Zastosuj wybrane
+212 Scenariusz
+213 Rozkłady
+214 Naruszenia
+215 Ocena
+216 Poziom
+217 Wiersz
+218 Komunikat
+219 Działanie
+220 Pasów na arkusz (dłuższy bok)
+221 Elementów w pasie (krótszy bok)
+222 Minimum arkuszy netto na typ rozkładu
+223 Mieszaj CMYK i Pantone na jednym arkuszu
+224 Mieszaj elementy z lakierem UV i bez UV
+225 Tłoczenie wklęsłe na arkuszu
+226 Tłoczenie wypukłe na arkuszu
+227 Tolerancja nadwyżki, %
+228 Tolerancja niedoboru, %
+229 Stosuj tolerancję dla najwyżej N elementów
+230 Uwzględniaj normy przygotowania maszyny
+231 Zezwalaj na zakup dodatkowych klisz do foliowania
+232 Częściowy arkusz resztkowy (puste pozycje)
+233 Elementy magazynowe: bez limitu tolerancji nadwyżki
+234 Elementy magazynowe (lista)
+235 Pamięć podręczna solwera
+236 Można mieszać z elementami bez tłoczenia wklęsłego
+237 Jeden element folii w pasie
+238 Jeden element folii i elementy bez folii
+239 Różne elementy folii i elementy bez folii
+240 Odczyt i sprawdzanie danych
+241 Autokontrola wyniku
+242 Anulowano przez użytkownika.
+243 Obliczenia anulowane
+244 Zatrzymywanie obliczeń…
+245 Są naruszenia
+246 BŁĄD
+247 Błąd
+248 Ostrzeżenie
+249 Wyszukiwanie heurystyczne: wariant {0}/{1}
+250 Model dokładny: grupa {0}/{1} ({2} elementów)
+251 Gotowe: {0} rozkładów, {1} arkuszy netto, status: {2}, autokontrola: {3}
+252 brak
+253 Niebieska ramka
+254 ciągła
+255 przerywana
+256 podwójna
+257 tylko rewers
+258 obie strony
+259 pozycje nie zmieniają się w trakcie całego nakładu
+260 wypełnienie: {0}
+@position one={count} pozycja | few={count} pozycje | many={count} pozycji | other={count} pozycji
+@column one={count} kolumna | few={count} kolumny | many={count} kolumn | other={count} kolumny
+@row one={count} wiersz | few={count} wiersze | many={count} wierszy | other={count} wiersza
+@flow one={count} pas folii | few={count} pasy folii | many={count} pasów folii | other={count} pasa folii

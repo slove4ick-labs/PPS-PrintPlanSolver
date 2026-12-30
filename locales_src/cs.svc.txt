@@ -1,0 +1,732 @@
+263 Kalkulačka plánování tisku\nVerze 3.8.0
+276 Aktuální výsledek
+277 Hlavní výsledek
+278 Varianty: paralelní procesy (0 = automaticky)
+279 Varianty: maximální počet dvojic přepínačů
+280 Alternativní rozložení na skupinu
+281 Alternativy: nejvýše dalších archů, %
+282 Varianty výpočtu: časový limit na skupinu, s
+283 „Co tomu brání?“: časový limit na kontrolu, s
+284 Zásobník rozložení a hlavní výběrový model
+285 Analýza „Co tomu brání?“
+286 Jádra procesoru: 
+288 Od 1 do 7
+289 Časové hodnoty zadávejte v sekundách
+290 Například
+297 Nedostupné
+298 Pás je sloupec
+305 Soubor nebyl nalezen: 
+313 Uložit settings.json
+315 Kalkulačka načetla
+322 Použít nastavení alternativy
+323 Soubor: 
+327 Byly vytvořeny dva soubory:\n
+328 \nSložka: 
+332 není při aktuálním nastavení možné — 
+333 vybráno: 
+335 až cca 
+336 na skupinu dílů + zpřesnění 
+337 ; varianty — až cca 
+338 na skupinu v každém scénáři
+339 Typy rozložení: 
+340  (dolní mez 
+341 ; prokázané minimum: 
+342 ) · čisté archy: 
+343  · porušení: 
+344  rozložení, 
+348  s (
+350  · volání CP-SAT: 
+351 , dosažen časový limit: 
+353 Nebyly nalezeny žádné problémy
+354 Nenalezeno
+358 NEÚPLNÝ
+367 Schémata archů: pozice dílů se během celého nákladu nemění. #č. = číslo dílu (legenda vpravo).
+368 Fól.: — ražba fólie za tepla (výplň — barva fólie, vysvětlení v záhlaví každého archu a v legendě; bílá — bez fólie, fialová — nerozpoznaná barva). Raž.: — ražba (klišé). VL 1: / VL 2: — vodní lak líce 1. / 2. průchod. UV: — UV lak líce. Modré ohraničení: plné — UV na líci, přerušované — UV jen na rubu, dvojité — UV na obou stranách. CMYK: — barvy CMYK dílu (chybějící písmeno — bez barvy). P: — Pantone. REVERS: — barvy rubu; REVERS VL 1: / REVERS VL 2: / REVERS UV: — laky rubu. Laky obou stran jsou uvedeny i v záhlaví archu.
+369 Verze programu
+370 Počet typů rozložení
+371 Metoda výpočtu
+372 Dostupné řešiče
+373 Nedostupné řešiče
+374 Jádra procesoru
+375 Reprodukovatelný výsledek (deterministický režim)
+376 Vlákna CP-SAT
+377 Skupiny spuštěné z mezipaměti
+378 Verze řešičů
+379 Porovnání mezi počítači
+380 Rozložení v zásobníku (všechny skupiny)
+381 Kompatibilní skupiny dílů
+382 Zaručená dolní mez počtu typů rozložení
+383 Rozdíl oproti dolní mezi, typy
+384 Globální minimum počtu rozložení prokázáno
+385 Počet typů z heuristiky
+386 Počet porušení
+387 Díly s vytištěným množstvím odlišným od objednaného (v toleranci)
+388 Nejvyšší počet dílů, které se smějí lišit (N)
+389 Nejvyšší počet rozložení pro jeden díl (skutečný)
+390 Díly s přebytkem do skladu
+391 Přebytek do skladu, ks
+392 Částečná rozložení (prázdné pozice)
+393 Prázdné pozice celkem
+394 Klišé pro fólii k nákupu celkem
+395 Přetisk celkem, ks
+396 Nedotisk celkem, ks
+397 Přerozdělení nákladů po sloučení
+398 Zpracované díly
+399 Kontrolní součet vstupního sešitu (SHA-256)
+400 Doba výpočtu, s
+401 Orientace
+402 Code:pozice
+403 New Item number:pozice
+404 Počet barev
+406 Laky
+407 Vodní lak, 1. průchod: díly
+408 Vodní lak, 2. průchod: díly
+409 UV lak: pozice
+410 UV lak: typy
+411 UV lak: díly
+412 Fólie: pozice
+413 Fólie: materiály
+414 Fólie: typy
+415 Fólie: díly
+416 Pásy fólie
+417 Ražba: pozice
+418 Ražba: typy
+419 Ražba: díly
+420 Rub: pozice
+421 Rub: díly
+422 Slepotisk: pozice
+423 Slepotisk: díly
+425 Minimum v toleranci, ks
+426 Maximum v toleranci, ks
+427 Rozdíl, ks
+428 Rozdíl, %
+429 Tolerance dílu, %
+430 Rozložení obsahující díl
+431 Na rozloženích
+432 Klišé pro fólii (vstup)
+433 Nejvyšší počet pozic na jednom rozložení
+434 Klišé k nákupu
+435 Skupina
+436 Náklad, ks
+437 Díly (č.)
+438 Rozložení (heuristika)
+439 Rozložení (výsledek)
+440 Dolní mez (zaručená)
+441 Minimum skupiny (přesný model)
+442 Prokázané minimum
+443 Rezerva nad dolní mezí, rozložení
+444 Vysvětlení dolní meze
+445 Rozložení v zásobníku
+446 Stav výpočtu
+447 Co by mohlo odstranit rozložení (poradce)
+448 CP-SAT fáze B: cíl
+449 CP-SAT fáze B: dolní mez
+450 CP-SAT fáze B: mezera
+451 Skupina A
+452 Skupina B
+453 Díly A
+454 Díly B
+455 Dvojice dílů
+456 Blokující faktor (dvojice: pravidlo)
+457 Přepínače, které mohou blokování zrušit
+458 Závěr
+459 Přetisk, ks
+460 Rozdíl oproti hlavnímu výsledku, archy
+461 Archy na odstraněné rozložení
+462 Rozložení podle skupin
+463 Pareto (mezi nalezenými)
+464 Stav (v3.3.0)
+465 Alternativa
+466 Porovnání s hlavním výsledkem
+467 Rozložení ve skupině
+468 Díl / pravidlo
+469 Bez limitu tolerance navíc (sklad)
+470 Bez tohoto dílu
+471 Důvod / navrhovaná změna
+472 Ukazatel
+473 Hodnota
+474 Pravidlo
+476 Popis
+477 Parametry běhu (interní klíče)
+478 Etapa
+479 Začátek, s
+480 Doba trvání, s
+481 Čas procesoru, s
+482 Procesor / doba trvání
+483 Volání CP-SAT
+484 Volání PuLP (HiGHS / CBC)
+485 Dosažen časový limit
+486 Optimum prokázáno
+487 CP-SAT: deterministický čas
+488 CP-SAT: reálný čas, s
+489 Sekundy na jednotku deterministického času
+490 Spustila se pojistka reálného času
+491 Počet
+492 Poznámka
+493 Změněno
+495 Rozdíl oproti hlavnímu výsledku
+496 Co se změnilo
+497 Typy rozložení ↔ čisté archy (zelená = nejlepší, Pareto)
+498 Nejlepší (Pareto)
+499 Ostatní
+500 Typy rozložení ↔ čisté archy
+501 List „Překážky“
+502 Sklad
+503 V toleranci
+504 Nedotisk mimo toleranci
+505 Přetisk mimo toleranci
+506 Neumístěno (viz „Problémy“)
+507 neomezeně
+508 Chybí normy přípravy stroje pro 
+509  barev; použita skupina 
+511  (individuální)
+512  · sklad: přetisk neomezen
+515  · ČÁSTEČNÝ: prázdné pozice 
+516 , podávání po sloupcích ↓
+517 , podávání po řádcích →
+518 pozice se během celého nákladu nemění
+519 Pravidlo:
+836  (různé prvky a díly bez fólie povoleny)
+837  (různé prvky, bez dílů bez fólie)
+838  a jeden prvek fólie (díly bez fólie povoleny)
+839  a jeden prvek fólie bez dílů bez fólie
+841 1 Čtení vstupu a norem
+842 10 Výsledek v Excelu
+843 11 PDF schémat
+844 12 Autokontrola V01–V54
+845 2 Heuristika
+846 3 Přesný model podle skupin
+847 4 Poradce „co odstraní rozložení“
+848 5 Blokování skupin
+849 6 Náklady na rozložení
+850 7 Alternativní rozložení
+851 8 Co brání zlepšení
+852 9 Varianty výpočtu
+853 CMYK a Pantone
+854 CP-SAT: nejprve minimum rozložení, poté archů
+855 Slepotisk a žádný
+856 OR-Tools CP-SAT: minimum prokázáno globálně
+857 PDF schémat existuje, stránek = rozložení
+858 „Alternativní rozložení“ (úplná kontrola v3.3.0): každé rozložení plné; barvy, laky, CMYK/Pantone, ražba, slepotisk, kompatibilita, klišé, pásy fólie; limit rozložení na díl; všechny díly skupiny pokryty; tolerance a společné N; archy včetně přípravy stroje nejvýše +% oproti hlavnímu výsledku
+859 „Klišé k nákupu“ = nejvyšší počet pozic na jednom rozložení − klišé ze vstupu; bez nákupu — 0
+860 „Pozice klišé pro ražbu fólie“: pozice dílu na rozložení ji nepřekračují
+861 „Rezerva typů“ je přítomna
+862 „Rezerva typů“: součet rozložení = výsledek; mez ≤ rozložení; součet mezí = „Kontrola“; skupiny = nezávislý součet
+863 „Typy archů“: Code a New Item number — stejné díly, pořadí a pozice jako v „Díly na archu“; každý na novém řádku
+864 „Typy archů“: oba průchody vodního laku / UV lak / fólie / ražba — pozice na archu; „Laky“ — podle stran; „…: díly“ — „#č.:pozice“ každého dílu
+865 „Náklady na typy“: „Pareto = ano“ jen u nedominovaných řádků; řádek hlavního výsledku = výsledek
+866 Individuální tolerance dílů: „Tolerance dílu, %“ = vstupní hodnoty
+867 Info
+868 Informace — není třeba žádná akce
+869 Informace — velikost písmen, nadbytečné mezery a vzhledově podobné znaky cyrilice/latinky nečiní lak ani fólii odlišnými
+870 Informace: 0 nebo prázdné = počet pozic dílu na archu není omezen
+871 Informace: vypočteno jako v 3.6.7. Doporučeny jsou sloupce „Barva fólie“ a „Prvky ražby fólie za tepla“ (převod: tools/convert_foil_columns.py)
+872 Informace; zadejte náklad, pokud je díl potřeba
+873 Nebyla nalezena žádná další rozložení
+876 Bez norem přípravy stroje
+877 Bez přesného modelu (pouze heuristika)
+878 Vodní lak, 1. průchod (rub)
+879 Vodní lak 2. průchod a žádný
+880 Vodní lak, 2. průchod (rub)
+881 Varianty: „Rozdíl čistých archů“ = čisté − čisté hlavního výsledku; „nejlepší (Pareto)“ = nedominované; závěr podle čistých archů
+882 Varianty: „výchozí nastavení“ vypočtena stejnou metodou jako hlavní výsledek
+883 Varianty: metoda výchozího řádku
+884 Varianty: první řádek = hlavní výsledek
+885 Varianty: rozdíl čistých archů, Pareto, závěr
+886 Nebyly nalezeny varianty bez porušení lepší než hlavní výsledek.
+888 Vstupní sešit beze změny (SHA-256 před = po)
+889 Rozdíl a rozdíl v % jsou vypočteny správně
+890 Díl na libovolném počtu rozložení
+891 Díl umístěný na archu nemá zprávu „nelze umístit“; prvek fólie, jehož klišé nezaplní pás, se umístí jen při nákupu klišé nebo na částečném archu (pás obsahuje jen jej a prázdné pozice)
+892 Skladové díly: jen vybrané díly nemají limit přetisku; přebytek se nepočítá do N; stav „Sklad“
+893 Díly potištěné z obou stran spolu s díly potištěnými jen z líce
+894 Díly s rubem a bez rubu — podle přepínače
+895 Díly z různých skupin kompatibility nikdy nesdílejí arch
+896 Před prvním „+“ je líc, vše za ním je rub. Zkontrolujte list „Díly“
+897 Přidejte klíčové slovo do settings.json → foil_materials nebo opravte barvu (stříbrná / zlatá …)
+898 Přidejte klíčové slovo do settings.json → foil_materials nebo opravte název (stříbrná / zlatá …)
+899 Tolerance navíc dílu, %
+900 Tolerance méně dílu, %
+901 Zpřesnění 2–3 rozložení
+902 Není třeba žádná akce; pokud má díl fólii, vyplňte „Barva fólie“
+903 Heuristika (přesné řešiče jsou vypnuté nebo nenainstalované)
+904 Prvky fólie v jednom pásu
+905 Žádný díl nemá 0 ks (kromě nezávisle potvrzených „nelze umístit“ s důvodem v „Problémech“)
+906 S normami přípravy stroje
+907 Chcete-li použít nastavení varianty, použijte „Použít variantu…“.
+908 Kalkulačka rozložení
+909 Každé rozložení: pozice dílů + prázdné = pozice archu; prázdné jen pokud je povolen částečný arch
+910 Ve výsledku nejsou sloupce ani řádky „Příprava stroje“ / „Archy k vydání“; žádné skryté sloupce
+911 Barva fólie (jak je v souboru)
+912 Max. pozic na archu (fólie)
+913 Matice rozdělení = pozice × archy
+914 Směs CMYK a Pantone
+915 Fólie a díly bez fólie na jednom archu
+916 Díly s druhým průchodem vodního laku a bez něj
+917 Vytištěno = součet přes rozložení
+918 Nejlepší varianty bez porušení (list „Varianty výpočtu“):
+925 Nedotisk, ks
+926 Žádná dvě rozložení nejsou shodná (byla by sloučena)
+927 Nejsou žádné díly
+928 Neexistuje díl s nákladem větším než nula
+929 Chybí soubor norem
+930 Vybráno
+931 Shodné prvky s různými poznámkami se počítají jako různá klišé — odstraňte poznámku, jde-li o totéž klišé
+932 Odhad při aktuálním nastavení; přesné minimum bude známo po výpočtu
+933 Dvojice přepínačů a hledání N / tolerance
+934 Zkontrolujte hodnotu — může jít o poznámku, nikoli lak (díly s různými „laky“ nebudou sdílet arch)
+935 Zkontrolujte počet barev na listu „Díly“; standardním oddělovačem je „;“
+936 Předejte oba soubory AI: šablona ukazuje formát, popis podmínky.
+937 Poradce: použitá rada odstraní rozložení
+938 Poradce: použitá rada skutečně odstraní rozložení
+939 Porušení tolerance
+940 Hledání: nejmenší N dílů s tolerancí bez porušení
+941 Hledání: nejmenší dostatečné N dílů s tolerancí
+942 Pravidla 1. a 2. průchodu vodního laku na každé straně
+943 Pravidlo CMYK / Pantone (líc a rub zvlášť)
+944 Pravidlo různých materiálů fólie
+945 Pravidlo: fólie a díly bez fólie na jednom archu
+946 Přeskočeno: náklad = 0
+947 Zásobník rozložení: hlavní model
+948 Zásobník rozložení: sběr
+949 Součty „Kontroly“ = součty přes rozložení
+950 Souhrn
+952 Rozdíl čistých archů
+953 Různé materiály fólie
+954 Žádný jednotlivý díl ani pravidlo nedokázaly rozložení odstranit
+955 Výchozí nastavení (stejná metoda, krátký časový limit)
+956 Stav odpovídá porušením
+957 Byly vytvořeny dva soubory:
+958 Pro každé rozložení existuje schéma
+959 Schéma: počet barev v záhlaví = „Typy archů“
+960 Schéma: označení Fól. / Raž. / Slep. / VL 1 / VL 2 / UV / CMYK / P / Revers odpovídají dílu (líc a rub)
+961 Schéma: jeden materiál fólie na pás; limit pásů fólie
+962 Schéma: všechny buňky, čísla dílů = pozice rozložení
+963 Schémata (Excel) bez „vydat … archů“; záhlaví schémat uvádějí jen čisté archy
+964 Schémata: Code, New Item number a „Fólie (barva)“ v legendě = vstupní sešit
+965 Schémata: legenda je vpravo od mřížky za prázdným sloupcem a nepřekrývá schéma
+966 Scénáře s jedním parametrem
+967 Ano — globálně
+968 Pojem „Čisté archy“ je použit v celém výsledku (starý pojem chybí)
+969 Rozložení ↔ čisté archy (zelená — nejlepší, Pareto)
+970 Náklad = 0 — řádek bude přeskočen
+971 Náklad každého rozložení ≥ minimum
+972 UV a bez UV
+973 UV lak (rub)
+974 UV lak: nejvýše jeden typ na stranu; pravidlo míchání
+975 UV lak: pozice v „Typech archů“ = pozice dílů s UV
+976 Pozor
+977 Všechny vstupní díly jsou v souhrnu, náklady souhlasí
+978 Všechny listy výsledku jsou přítomny
+979 Všechna míchání povolena
+980 Všechna míchání zakázána
+981 Soubor .variants.json (tlačítko „Použít variantu“) = list „Varianty výpočtu“
+982 Soubor .variants.json = list „Varianty výpočtu“
+983 Barvy (rub)
+984 Barvy (líc)
+985 Fólie (prvek klišé)
+986 Fólie a ražba: pozice v „Typech archů“ = díly
+987 Tuto variantu nelze použít jako nastavení programu
+988 Náklady na rozložení (rozložení ↔ archy)
+989 Částečně přepínačem; zbývající dvojice blokují barvy / laky (pevná pravidla)
+990 Co dělat
+991 Jde-li o stejnou barvu, ponechte ve sloupci jen barvu a vzor / klišé přesuňte do „Prvky ražby fólie za tepla“; jde-li o jinou fólii (provedení, značka), přidejte ji do settings.json → foil_materials
+993 beze změny
+994 bez porušení
+996 modrošedá
+999 šeříková
+1002 bílá — bez fólie
+1004 varianty vypnuty
+1005 vypnuto
+1006 horší ve všech ukazatelích
+1007 pro −1 rozložení
+1008 heuristika (pouze záloha)
+1010 nákup klišé: ne
+1011 nákup klišé: ano
+1012 stejné jako aktuální nastavení
+1014 s rubem i bez rubu
+1015 nerozpoznaná barva
+1016 ražba a bez ražby
+1018 lepší ve všech ukazatelích
+1019 bledě modrá
+1020 citrónová
+1022 minimum archů prokázáno
+1023 nejlepší nalezené v časovém limitu (neprokázáno)
+1024 nejlepší (Pareto)
+1025 nemá vliv na tuto zakázku: žádná dvojice dílů nemění kompatibilitu
+1026 nezjištěno (časový limit)
+1027 nezjištěno — zvyšte limit „Co brání zlepšení“ a přepočítejte
+1028 nepomáhá (prokázáno)
+1029 není překážkou: plán s o 1 rozložením méně existuje i bez ústupků
+1030 nepřepočítáno
+1031 žádné hodnoty ke kontrole
+1032 nekompatibilní díly
+1033 ne (prokázáno)
+1034 ne (může být méně)
+1035 shodný výsledek je zaručen jen při stejném vstupním sešitu, souboru nastavení, verzích řešičů a „Mezipaměť řešiče“ = Ne (nebo vyprázdněné mezipaměti) na obou počítačích
+1036 oranžovohnědá
+1037 hlavní výsledek
+1040 pásy fólie
+1041 hledání bez výsledku
+1042 pravidlo
+1043 odstraní 1 rozložení
+1045 stejné rozložení
+1046 různé slepotisky
+1047 různé UV laky
+1048 různá klišé ražby
+1049 různé vodní laky
+1050 různé vodní laky 2. průchodu
+1051 různé materiály fólie
+1052 světle růžová
+1053 světle šedá
+1054 středně šedá
+1056 starý formát samostatného průchodu s běžným vodním lakem
+1057 stav: nalezeno v limitu — menší hodnota v krátkém časovém limitu nefungovala, ale nemožnost není prokázána
+1059 tmavě šedá
+1060 fólie a bez fólie
+1062 to NEDOKAZUJE, že taková tolerance nestačí (zvyšte limit variant)
+1064 porušení tolerance — bez ústupků nepoužívat
+1065 kapacita archu
+1067 individuální tolerance dílu — sloupce PartTolPlusPct / PartTolMinusPct ve vstupním sešitu
+1068 žádný list
+1069 není parametrem aplikace
+1070 žádné hodnoty k použití
+1071 individuální tolerance dílu se nastavuje ve vstupních sloupcích PartTolPlusPct / PartTolMinusPct
+1072 hlavní plán
+1073 beze změn
+1074 tolerance: 
+1075 přesné množství: 
+1076 nové dvojice na archu: 
+1077 rozdělené dvojice: 
+1078 horší než #
+1079 rozložení za +
+1080  čistých archů (
+1081  archů na rozložení)
+1082 stejný počet rozložení, −
+1083 stejný počet rozložení, +
+1084  čistých archů — horší
+1085 rozložení za −
+1086 o jedno rozložení méně
+1087 nejmenší N dílů s povolenou tolerancí bez porušení
+1088 nejmenší dostatečné N dílů s povolenou tolerancí
+1089 minimální tolerance navíc
+1090 minimální tolerance méně
+1091 Hledání:
+1092 Popis sloupců
+1093 Popis příkladů
+1094 Načtené příklady
+1095 Podmínky
+1096 Vstupní sešit nebyl nalezen: 
+1097 v toleranci: 
+1098 v toleranci, ale nad 
+1101 rozložení, čistých archů 
+1102 typů rozložení 
+1104 Fáze B
+1105 informační zpráva
+1106 „Ano“
+1107 „Ne“
+1108 „Povoleno“
+1109 „Zakázáno“
+1110 „Pouze homogenní arch“
+1111 „Jeden prvek bez ražby“
+1112 „Libovolná směs“
+1113 „Společně s díly bez slepotisku“
+1114 „Pouze jeden prvek v pásu“
+1115 „Jeden prvek a díly bez fólie“
+1116 „Různé prvky fólie bez prostých dílů“
+1117 „Různé prvky fólie a prosté díly“
+1118 „Lehký“
+1119 „Střední“
+1120 „Těžký“
+1121 „Ruční“
+1124 Zpráva: 
+1125 Autokontrola: CHYBA (
+1126 ) — viz list „Autokontrola“
+1127 Autokontrola v pořádku (
+1128 Stav: 
+1129  · autokontrola v pořádku (
+1130 Hotovo: 
+1131  rozložení, čistých 
+1132  archů, stav: 
+1133 , autokontrola: 
+1134 Vstupní šablona neprošla kontrolou: 
+1136 Popis podmínek: 
+1137 Mezipaměť řešiče vymazána (soubory: 
+1138  (neaktivní: 
+1139  — doporučeno: „
+1140 “. 
+1141 Nastaveno režimem „
+1142 “ (
+1143 ). Chcete-li změnit, vyberte „Ruční“.
+1144 výchozí 
+1145 například 
+1146  nebo 
+1147  s na skupinu dílů + zpřesnění 
+1148 Od 
+1149  do 
+1150  sekund. Výchozí 
+1151  s.
+1152  (není ve vstupním sešitu)
+1153 „Skladové díly“ = Ne
+1154 Konstanta stroje (pouze settings.json → machine): nejvyšší počet pásů fólie (vložek) = 
+1155 prokázané minimum: 
+1158 Nepodařilo se zkontrolovat sdílenou složku aktualizací:\n\n
+1159 Instalační program se nepodařilo spustit:\n\n
+1160 Součást instalačního programu nebyla nalezena:\n
+1161 Fól.: 
+1166 UV: 
+1176 popis podmínek
+1177 průvodce formátem a zpracováním
+1178 Vytvořeno 
+1179 příkladové řádky
+1180 list „
+1181 každý řádek ukazuje
+1182 jeden podporovaný způsob zadání
+1183 Toto není skutečná zakázka
+1184 syntetické
+1185 Úkol
+1186 Převeďte výrobní tabulky
+1187 Kalkulačka čte pouze tento list
+1188 prázdná buňka znamená
+1189 Jeden díl na řádek
+1190 musí být v sešitu jedinečný
+1191 Náklad
+1192 celé číslo kusů
+1193 zaznamenejte to do zprávy o převodu
+1194 ponechte prázdné
+1195 Výstupem musí být .xlsx s HODNOTAMI
+1196 nesmí být žádné chyby
+1197 Každý sloupec je pokryt
+1198 příkladové řádky: 
+1199 kalkulačka přeskočí
+1200 Každý řádek má úroveň
+1201 použijte tento formát
+1202 přijato
+1203 kalkulačka hlásí
+1204 kalkulačka vydá zprávu
+1205 vyloučeno z výpočtu
+1206 Šablona neobsahuje řádky, které by kalkulačka odmítla
+1207 varování: 
+1208 informační zprávy: 
+1209 Viz zprávy
+1210 ukazuje, jak kalkulačka každý řádek načetla
+1211 Šablona neobsahuje vzorce
+1212 Slovník barev fólie
+1213 Šablona nezávisí na aktuálním nastavení výpočtu
+1214 výchozí nastavení
+1215 Šablona obsahuje RŮZNORODÉ příklady, nikoli skutečnou zakázku
+1216 je to očekávané
+1217 Požadavky na sešit
+1218 dočasné soubory
+1219 řádek záhlaví
+1220 chyba
+1221 Záhlaví sloupců musí být jedinečná
+1222 Sloupce mohou být v libovolném pořadí
+1223 Povinné sloupce
+1224 Volitelné
+1225 Zcela prázdné řádky se přeskočí
+1226 Kalkulačka vstupní sešit nemění
+1227 Pravidla zadávání dat
+1228 Prázdné znamená
+1229 nadbytečné a pevné mezery se sloučí
+1230 Velikost písmen a vzhledově podobné znaky cyrilice/latinky
+1231 nečiní názvy
+1232 odlišnými
+1233 Líc / rub
+1234 před prvním „+“ je líc
+1235 vše za ním je rub
+1236 Hodnoty tolerance jsou VŽDY procenta
+1237 Podle sloupce
+1238 Prázdný název
+1239 varování
+1240 Limit klišé pro fólii
+1241 NEPŘIJÍMÁ
+1242 Přijato s varováním
+1243 Nejednoznačné zápisy
+1244 kalkulačka přečte jako
+1245 Zprávy kalkulačky
+1246 Postup
+1247 Uložte sešit .xlsx s hodnotami
+1248 Řádky: 
+1249 Díl:
+1250 Barvy:
+1251 Fólie:
+1252 Laky:
+1258 {0} — opačné
+1259 {0} (= výchozí)
+1260 {0}: Ano
+1261 {0}: Ne
+1262 CHYBA: {0}
+1263 CHYBA {0}
+1264 Společné N: skupina {0} — varianta „přesné množství“
+1265 Alternativní rozložení: skupina {0}
+1266 Co brání zlepšení: skupina {0}
+1267 Náklady na rozložení: skupina {0}, {1}
+1268 {0} rozložení
+1269 {0} rozložení
+1270 Zpřesnění: krok {0} (rozložení {1})
+1271 Varianty: {0}/{1} (procesy: {2})
+1272 Varianty: {0}/{1}
+1273 Dvojice a hledání: {0}/{1} (procesy: {2})
+1274 Dvojice a hledání: {0}/{1}
+1276 Výsledek: {0}
+1277 Metoda: {0}
+1278 Porovnání: {0}
+1279 Chyba: {0}
+1280 Zpráva: {0}
+1281 Zrušeno uživatelem. Nedokončené soubory odstraněny: {0}
+1282 Stav: {0} · autokontrola v pořádku ({1}/{2}) · rozložení: {3} (dolní mez {4}) · čisté archy: {5} · {6} s
+1283 Autokontrola: CHYBA ({0}) — viz list „Autokontrola“
+1284 Výsledek neprošel autokontrolou: {0}
+1285 Rozložení: {0} (dolní mez {1}; prokázané minimum: {2}) · čisté archy: {3} · porušení: {4}
+1286   {0}. #{1} {2} — {3} rozložení, {4} čistých archů
+1287 Čas: {0} · volání CP-SAT: {1}, dosažen časový limit: {2}
+1288 {0} — {1} s ({2} %)
+1289 Pozor: {0} volání řešiče se zastavila na limitu reálného času, nikoli deterministickém limitu — tato část výsledku se může na jiném počítači lišit (list „Doby etap“). U CP-SAT nastavte settings.json → solver → det_wall_cap_sec = 0; u záložního PuLP/HiGHS/CBC (bez CP-SAT) zvyšte časový limit poradce.
+1290 Kontrola vstupního sešitu: {0}
+1291 Použita varianta #{0} „{1}“: {2}
+1292 Soubor: {0}. Vyberte řádek a klikněte na „Použít vybrané“.
+1293 Kalkulačka rozložení • Print Plan Solver {0}
+1294 Mezipaměť řešiče vymazána (soubory: {0}).
+1295 vybráno: {0} (neaktivní: „Skladové díly“ = Ne)
+1296 vybráno: {0}
+1297 Vstupní šablona: chyba — {0}
+1298 Parametry obsahují chybu: {0}
+1299 Soubor nebyl nalezen: {0}
+1300 Soubor nastavení: {0}
+1301 Soubor settings.json je poškozen ({0}) — bylo použito výchozí nastavení. Soubor nebyl změněn.
+1302 Soubor user_settings.json je poškozen ({0}) — bylo použito výchozí nastavení.
+1303 Moje nastavení (user_settings.json) obsahuje chybu: {0} — bylo použito výchozí nastavení.
+1304 {0}–{1}, výchozí {2}
+1305 Od {0} do {1} sekund. Výchozí {2} s.
+1306 Nastaveno režimem „{0}“ ({1}). Chcete-li změnit, vyberte režim „Ruční“.
+1307 Jádra procesoru: {0} — doporučeno: „{1}“. {2}
+1308 až cca {0} {1} na skupinu dílů + zpřesnění {2}; varianty — až cca {3} na skupinu v každém scénáři
+1309 Konstanta stroje (pouze settings.json → machine): nejvyšší počet pásů fólie (vložek) = {0}.
+1310 „{0}“: „{1}“ není při aktuálním nastavení možné — vybráno „{2}“.
+1311 Ztlumené „{0}“: {1}.
+1312 Neaktivní „{0}“: {1}.
+1313 Print Plan Solver {0}. Úplná historie změn je v souboru CHANGELOG.md.
+1314 verze {0}
+1315 Vstupní šablona: {0}
+1316 Popis podmínek: {0}
+1317 Příkladové řádky: {0}; zprávy kalkulačky k šabloně: chyby {1}, varování {2} (záměrně — viz list „Popis příkladů“).
+1318 Složka: {0}
+1319 #{0}: {1}
+1320 {0} (není ve vstupním sešitu)
+1321 Nevyplněno: {0}
+1322 Přesný model (OR-Tools CP-SAT) podle skupin (heuristika: {0} → {1} rozložení)
+1323 Přesný model ({0}) podle skupin (heuristika: {1} → {2} rozložení)
+1324 {0} → heuristika (pouze záloha)
+1325 PuLP/HiGHS: highspy se nepodařilo načíst: {0}
+1326 Rozložení před/po: {0} → {1}; mimo toleranci: {2}; nad N s tolerancí: {3}; čisté archy: {4}
+1327 V pořádku ({0}/{1})
+1328 VL 1: {0}; VL 2: {1}; UV: {2}
+1329 líc — {0}
+1330 rub — {0}
+1331 {0} — {1}
+1332 OR-Tools CP-SAT: o {0} dílů s tolerancí více, než je povoleno — zvyšte „{1}“ nebo povolte míchání
+1333 společné N rozděleno mezi skupiny (nestačilo pro všechny): skupina — {0}
+1334 dosažena dolní mez ({0})
+1335 Chcete-li získat {0} místo {1}: varianta A — pouze přetisk: {2}
+1336 Varianta B — pouze nedotisk: {0}. Individuální tolerance dílu — sloupce PartTolPlusPct / PartTolMinusPct, nebo režim „minimum rozložení“.
+1337 Varianta B — pouze nedotisk: {0}
+1338 nemožné ani s ústupky až do {0} % nákladu (prokázáno)
+1339 nemožné ani s ústupky až do {0} % nákladu (v časovém limitu nezjištěno)
+1340 „{0}“ = Povoleno: +{1} dvojic ve skupině, +{2} dvojic s jinými skupinami (viz „Varianty výpočtu“ a „Blokování skupin“)
+1341 Méně než {0} je nemožné: tolik dílů skupiny je po dvojicích nekompatibilních (barvy, laky, fólie, ražba).
+1342 rub: {0}
+1343 celkem {0} barev > {1}
+1344 {0}: {1}
+1345 Odstraní přepínač: {0}
+1346 sk.{0}: {1}
+1347 se stejným počtem rozložení, bez porušení a s nejvýše +{0} % archů — nenalezeno v časovém limitu poradce; skupiny s porušením tolerance nebo částečným archem se nezvažují
+1348 ano: −{0} rozložení
+1349 {0} rozložení, čisté archy {1}
+1350 V toleranci, ale nad {0} dílů: vytištěno {1}, povoleno {2}
+1351 V toleranci, ale nad {0} dílů
+1352 Náklad je v toleranci, ale více dílů, než je povoleno, se liší od objednaného množství ({0}) — zvyšte N nebo povolte míchání
+1353 Fólie je zadána ve starém formátu „Foil“ (barva a prvek v jednom názvu; řádky: {0})
+1354 Chybí normy přípravy stroje pro {0} barev — použita skupina {1} barev
+1355 {0}: vytištěno {1}, povoleno {2}
+1356 Díly: {0}, náklad: {1} ks, kompatibilní skupiny: {2}, rozložení alespoň: {3}
+1357 Chyby: {0}, varování: {1}. Sešit lze vypočítat.
+1358 Chyby: {0}, varování: {1}. Před výpočtem opravte chyby ve vstupním sešitu.
+1359 „Prvky ražby fólie za tepla“ = „{0}“: obsahuje poznámku / datum „{1}“
+1360 „Pozice klišé pro ražbu fólie“ = {0} → 0 po zaokrouhlení dolů — bez omezení
+1361 „Pozice klišé pro ražbu fólie“ = {0}, ale není uvedena fólie — číslo se ignoruje a umístění neomezuje
+1362 „Barva fólie“ = „{0}“: nerozpoznaná barva
+1363 „Barva fólie“ = „{0}“: připomíná „{1}“, ale obsahuje nadbytečná slova „{2}“ — přijato jako samostatný materiál (role fólie) „{3}“
+1364 „Barva fólie“ = „{0}“: připomíná „{1}“, ale obsahuje nadbytečná slova „{2}“
+1365 Více než jedno „+“ v barvách / lacích (řádky: {0})
+1366 Prvky ražby fólie za tepla: shodné názvy s odlišným pravopisem sloučeny: {0}
+1367 Barva fólie (jak je v souboru): shodné názvy s odlišným pravopisem sloučeny: {0}
+1368 Ražba: shodné názvy s odlišným pravopisem sloučeny: {0}
+1369 Shodné barvy s odlišným pravopisem sloučeny: {0}
+1370 {0}: shodné názvy s odlišným pravopisem sloučeny: {1}
+1371 Ve sloupci ponechte jen barvu; vzor / klišé patří do „Prvky ražby fólie za tepla“. Jinak jde o samostatný materiál „{0}“
+1372 {0}: „{1}“ nevypadá jako název laku
+1373 Barvy oddělené čárkami — načteny jako samostatné barvy (řádky: {0})
+1374 Fólie „{0}“: materiál nerozpoznán — přijato jako samostatný materiál „{1}“
+1375 Fólie „{0}“: název obsahuje poznámku / datum „{1}“
+1376 Vstupní sešit nebyl nalezen: {0}
+1377 rozložení {0}, čisté archy {1}, přetisk {2} ks
+1378 horší než #{0}
+1379 tolerance: {0}
+1380 přesné množství: {0}
+1381 nové dvojice na archu: {0}
+1382 rozdělené dvojice: {0}
+1383 −{0} rozložení za +{1} čistých archů ({2} archů na rozložení)
+1384 +{0} rozložení za −{1} čistých archů
+1385 stejný počet rozložení, −{0} čistých archů
+1386 stejný počet rozložení, +{0} čistých archů — horší
+1387 ★ nejvýhodnější snížení počtu rozložení: {0}
+1388 Ražba na archu: {0}
+1389 Prvky fólie v jednom pásu: {0}
+1390 Slepotisk na archu: {0}
+1391 Tolerance navíc {0} %
+1392 Tolerance méně {0} %
+1393 Minimum archů na rozložení {0}
+1394 Tolerance pro {0} dílů
+1395 Díl na nejvýše {0} rozloženích
+1396 Směs CMYK a Pantone povolena + tolerance navíc {0} %
+1397 Směs CMYK a Pantone povolena + tolerance pro {0} dílů
+1398 Dvojice: {0} + {1}
+1399 Hledání: minimální tolerance navíc {0}
+1400 Hledání: minimální tolerance méně {0}
+1401 {0} = {1} (nyní {2})
+1402 zkontrolované hodnoty: {0}
+1403 stav: nezjištěno — v rozsahu {0} v krátkém časovém limitu nenalezeno
+1404 Rada pro skupinu {0}, možnost {1}: {2}
+1405 #{0} navíc {1} %
+1406 #{0} méně {1} %
+1407 Nejsou parametry programu: {0}
+1408 částečný: {0}
+1409 minimum {0}
+1410 vstup {0}, souhrn {1}
+1411 Každý díl v toleranci (+{0} % / −{1} %, individuální tolerance dílů)
+1412 Každý díl v toleranci (+{0} % / −{1} %)
+1413 Barev na každé straně ≤ {0} a „Počet barev“ = větší strana
+1414 Schéma: jeden materiál fólie na pás{0}; limit pásů fólie
+1415 stav {0}
+1416 skupiny {0} / {1}
+1417 {0} duplicit
+1418 Díly s nákladem ≠ objednanému ≤ N ({0}); „V toleranci“ v „Přehledu dílů“ = nezávislý součet
+1419 s tolerancí: {0}, povoleno: {1}, „V toleranci“: {2}
+1420 stránek {0}, rozložení {1}
+1421 zkontrolované rady: {0}
+1422 mřížka {0} sl., legenda od {1}
+1423 „Pravidla“: geometrie archu = parametry běhu ({0} × {1} = {2})
+1424 Každý díl na nejvýše „Maximální počet typů rozložení na díl“ ({0}) rozloženích; sloupce „Přehledu dílů“ = nezávislý součet
+1425 maximum: {0}
+1426 nedostatek klišé: {0}
+1427 Skupina {0} ({1} dílů)
+1428 Skupina {0} ({1} dílů) — „přesné množství“ (společné N)
+1429 rozložení: {0}
+1430 přijaté kroky: {0}
+1431 skupina {0}: jádro neproveditelnosti, výpočtů {1}, v jádru {2}
+1432 skupina {0}: {1}
+1433 procesy: {0}
+1434 přepočítané scénáře: {0}
+1435 shodné podle parametrů (výsledek převzat z prvního): {0}
+1436 celkový čas pracovních procesů {0} s

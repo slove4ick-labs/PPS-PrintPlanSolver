@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Pozice klišé pro slepotisk
+1440 Pozice dílu se slepotiskem na archu
+1441 Nákup klišé pro slepotisk
+1442 Povolit nákup dalších klišé pro slepotisk
+1443 Klišé pro slepotisk (vstup)
+1444 Klišé pro slepotisk k nákupu
+1445 Klišé pro slepotisk k nákupu, celkem
+1446 Ne (výchozí): sloupec „Pozice klišé pro slepotisk“ omezuje počet pozic dílu na archu na počet klišé pro slepotisk.\nAno toto omezení ruší a dovoluje klišé dokoupit; počet k nákupu je ve sloupci „Klišé pro slepotisk k nákupu“ na listu „Přehled dílů“.\nSloupec platí jen pro díly s ražbou (Embossing).
+1447 Pozice klišé pro slepotisk je nejvyšší počet pozic tohoto dílu na jednom typu archu (kolik klišé pro slepotisk je k dispozici). Formát jako u pozic klišé pro fólii: „10+10“ = 20; desetinná čísla se zaokrouhlují dolů; prázdné nebo nula znamená bez omezení. Platí jen pro díly s hodnotou Embossing. U dílu s fólií i ražbou platí menší z obou limitů.
+1448 Je-li nákup dalších klišé pro slepotisk vypnutý (výchozí), údaj Pozice klišé pro slepotisk omezuje počet pozic dílu na jednom typu archu. Po zapnutí limit neplatí; přehled dílů ukazuje klišé pro slepotisk ze vstupu a klišé k nákupu (= nejvyšší počet pozic na jednom rozložení − klišé pro slepotisk ze vstupu). Nákup klišé pro slepotisk neruší limit klišé pro fólii a naopak.
+1449 Nejvyšší počet pozic tohoto dílu na archu (kolik klišé pro slepotisk je k dispozici). Celé číslo, desetinné zaokrouhlené dolů nebo součet jako "10+10". Prázdné nebo nula znamená bez omezení; platí jen pro díly s ražbou.
+1450 Neplatný text nebo záporná hodnota je CHYBA. Hodnota u dílu bez ražby se ignoruje s informačním hlášením.
+1451 Ražba s limitem klišé
+1452 Limit klišé pro slepotisk bez ražby
+1453 Sloupec „Pozice klišé pro slepotisk“: kolik pozic dílu může být na jednom archu (kolik klišé pro slepotisk je k dispozici).
+1454 Číslo ve sloupci „Pozice klišé pro slepotisk“ platí jen pro díly s ražbou; zde je Embossing prázdné, takže se číslo ignoruje (informační hlášení).
+1455 Max. pozic (klišé pro slepotisk)
+1456 Pozice klišé pro slepotisk: kolik pozic dílu s ražbou je možné na jednom typu archu.
+1457 Max. pozic na archu (ražba)
+1458 Kolik klišé pro slepotisk dokoupit: viz sloupec „Klišé pro slepotisk k nákupu“ na listu „Přehled dílů“
+1459 „Pozice klišé pro slepotisk“: pozice dílu na rozložení ji nepřekračují
+1460 „Klišé pro slepotisk k nákupu“ = nejvyšší počet pozic na jednom rozložení − klišé pro slepotisk ze vstupu; bez nákupu — 0
+1461 nákup klišé pro slepotisk: ano
+1462 nákup klišé pro slepotisk: ne
+1463 chybí sloupce „Klišé pro slepotisk k nákupu“
+1464 „Pozice klišé pro slepotisk“ = {0} → 0 po zaokrouhlení dolů — bez omezení
+1465 „Pozice klišé pro slepotisk“ = {0}, ale ražba není uvedena — číslo se ignoruje a rozmístění neomezuje
+1466 Není třeba nic dělat; má-li díl ražbu, vyplňte „{0}“
+1467 „Povolit nákup dalších klišé pro slepotisk“ = {0}: limit „Pozice klišé pro slepotisk“ neplatí
+1468 Díl může zabírat nejvýše {0} pozic na archu („Pozice klišé pro slepotisk“) a nejsou kompatibilní díly pro zbývajících {1} pozic: zapněte „Povolit nákup dalších klišé pro slepotisk“, změňte „Ražba na archu“ nebo zvyšte hodnotu ve sloupci

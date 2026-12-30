@@ -1,0 +1,16 @@
+@echo off
+chcp 65001 >nul
+setlocal
+cd /d "%~dp0"
+call tools\resolve_venv.bat
+if errorlevel 1 (
+  echo [ERROR] venv not found. Run 01_install_dependencies.bat first.
+  pause
+  exit /b 1
+)
+echo [INFO] Tests take several minutes. Report: tests\last_test_report.txt
+"%VENV_PY%" tests\run_tests.py
+set "RC=%errorlevel%"
+if not "%RC%"=="0" echo [ERROR] Some tests failed - see tests\last_test_report.txt
+pause
+exit /b %RC%

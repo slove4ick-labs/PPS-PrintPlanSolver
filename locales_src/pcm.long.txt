@@ -1,0 +1,286 @@
+521 Abeg no send am go print — see di “Self-check” sheet
+523 Download and install di update now? Di app go restart; di settings, templates, input/output data and logs go still dey.
+524 Wait make di calculation finish before you install di update.
+525 Installation dey only for di Windows portable EXE build.
+526 E no fit know di application EXE wey dem go restart.
+527 You need extract di whole application package again.
+528 Put am back to 100% (Ctrl + 0). Use Ctrl + mouse wheel to zoom.\nDem go save di scale and theme if “Remember my settings” dey on.
+529 E dey stop di calculation for any stage. Dem go remove di files wey dem write halfway for dis run.
+530 Di number of layouts, di violations and di best other ways go show here after di calculation.
+531 Quick check wey no need calculation: names wey repeat, empty quantities, varnish or foil wey look strange, and too many colours.
+532 Choose one row from di “Different ways to calculate” sheet make e copy im settings go di Parameters tab.
+533 Choose two PrintPlan_*.xlsx files make you compare layout types, quantities and where di parts dey.
+534 Different foil tins; no parts wey no get foil
+535 Di most inks for one sheet (no count water varnish; most na 7)
+536 Mix front-and-back parts with front-only parts
+537 Mix parts wey get water varnish for di second pass with parts wey no get am
+538 Water varnish for di second pass. Dem no allow am (default): every part for one sheet must use di same second-pass varnish or none at all. Dem allow am: only some parts fit need di second pass, but two different second-pass varnishes still no fit stay together.
+539 For Colors, di two water varnish columns, and Lacquer_UF, di text after “+” dey describe di back side. Dem allow am by default: parts wey dem print for di back fit share sheet with front-only parts.
+540 Mix parts wey get hot foil stamping with parts wey no get am for one sheet
+541 Different foil materials (silver + gold) for one sheet
+542 Foil tins (dies) for one lane (column)
+543 Di most layout types for each part (0 = no limit)
+544 CP-SAT workers (dem fix am for deterministic mode)
+545 Main calculation: time limit for each part group, sec
+546 “Remove one layout type” adviser: time limit for each option, sec
+547 Different ways: polish di sheet count after e don reduce di layout types, sec
+548 “Cost of layout type”: time limit for each layout count, sec
+549 Polish 2–3 layout types: time limit for each group, sec (0 = off)
+550 Weak PC (up to 4 cores, 8 GB RAM): shorter limits and 4 workers. Di different ways still dey run together. Di pool of layouts and di polish dey on, so di number of layout types dey usually be di same as for Medium; di sheet count fit small high pass.
+551 Normal office PC (4–8 cores): balanced settings. Default.
+552 Strong PC (8+ cores, 16+ GB): longer limits, 16 workers, more polish, 3 other ways and more switch pairs for better results and more options; di calculations go take many times more time.
+553 Set all di limits and numbers by hand (di fields wey dey under go open make you edit dem).
+554 Di Light / Medium / Heavy presets dey set di time limits, CP-SAT workers, other ways and switch pairs (di fields wey dey under no fit change). For Manual mode, edit di fields wey dey under.\nDi mode no depend on how many CPU cores dey, so di same mode dey give di same result for any PC; slower PCs dey take more time. Di recommendation wey dey follow di cores dey show for right.
+555 Time limits for di exact solvers. If you put higher limit, e fit improve di result (fewer sheets to issue),\nbut e go take more time. Dem dey usually prove di layout-type count inside few seconds.
+556 Stock parts (tick di parts from di input workbook):
+557 Choose di stock parts wey dem fit print pass di quantity wey dem order without limit for extra tolerance (di extra go enter stock). E dey work when “Stock parts” na Yes.
+558 E dey search for di smallest N and di smallest extra/short tolerance wey go remove violations or one layout type.
+559 For di input workbook, “+” for Colors / water varnish 1st pass / water varnish 2nd pass / Lacquer_UF dey separate di front (before “+”) from di back (after “+”).\nDem dey check di ink limits, CMYK/Pantone, each water varnish pass, and UV varnish separately for each side.
+560 Yes (default): di same input and settings dey give di same result for any PC, with fixed number of CP-SAT workers and deterministic time limits. No: e dey faster for multi-core PCs, but di results fit change small between runs.
+561 Default: No (v3.6.3). Di results depend only on di input workbook and di settings. Yes: dem go save di best layouts for di cache folder near di app and use dem as starting point for di next calculation of di same order (even after you change settings, if di layout still dey valid).
+562 Yes: all di layouts wey di heuristic, di exact model, di cache, di single-part runs and di pairs find go gather for one pool; one separate model go choose di best mix of layout types and quantities.
+563 Yes: e go add one “Blockers” sheet wey go show which part or rule dey stop make dem remove one layout type.
+564 From 1 to 7. One sheet no fit get more than 7 inks (water varnish get im own section).
+565 Always enter percentages: 15 or 15% mean 15%; 0.5 mean 0.5%. Up to 999,999,999% (e be like no limit).
+566 Always enter percentage. 0 no allow short quantity; 100 or more allow printing down to 1 copy (part no fit get quantity wey be zero).
+567 Di tolerance dey work for N parts at most (di program go choose which ones); all di other parts go print for di exact quantity wey dem order.\nSee di “Types wey dey reserve”, “Group blocking”, and “Cost of types” sheets for suggestions.
+568 E dey arrange parts for sheets. Dem no dey change di input workbook; dem dey save di results for separate file.
+570 Yes: di stock parts wey dem choose fit print pass di quantity wey dem order without limit for extra tolerance; di extra go enter stock and e no count for N.\nNo (default): di normal tolerance dey work for all di other parts.
+571 No (default): di “Where foil die go dey” column dey limit how many positions one part fit take for one sheet to di number of dies.\nYes go remove dis limit and allow dem buy extra dies; di number to buy dey show for di “Foil dies to buy” column for di “Summary of parts” sheet.\nDis column dey work only for parts wey get foil (di “Foil colour” column or di old Foil column).
+572 One other way fit use up to dis percentage more sheets (including make machine ready) than di main result.
+573 For di input workbook, “+” for Colors, di first-pass and second-pass water varnish columns, and Lacquer_UF dey separate di front (before “+”) from di back (after “+”).\nDem dey check each water varnish pass, di ink limit, CMYK/Pantone, and UV varnish separately for each side.
+574 On: dem go save your settings, time limits, scale and theme for user_settings.json and dem go come before di defaults (settings.json) next time.\nOff: di app go start with default settings every time.
+575 E dey put all di fields back to dia default values (settings.json). Dem go ask you to confirm.
+576 E dey delete di layouts wey dem save from di cache folder. Di next calculation go start from nothing.
+577 E dey create input workbook template with examples of valid values for each column, plus conditions guide (.md), for di folder wey you choose. You fit give dis files to AI make e convert managers’ spreadsheets to di calculator format.
+578 E dey open di app folder and select di settings file (user_settings.json or settings.json) so you fit share am with another user to compare results.
+579 Di “Foil colour” column (or di old Foil column). SHEET level: Allowed mean parts wey get foil and parts wey no get foil fit share sheet; Forbidden mean di sheet must get only parts wey get foil or only parts wey no get foil.\nDi “Foil tins for one lane” setting dey decide if parts wey no get foil fit share lane.
+580 Di foil material dey come from di “Foil colour” column and dem dey normalise am with di material dictionary (for example Silver). One lane dey always use one material.
+581 Lane na column along di longer side of di sheet. Different foil colours no fit ever share lane.\n“One foil tin for one lane” allow only di same tin.\n“One foil tin and parts wey no get foil” allow one tin and parts wey no get foil.\n“Different foil tins, no parts wey no get foil” allow different tins but no parts wey no get foil.\n“Different foil tins and parts wey no get foil” (default) allow all of dem together.\nIf dies no reach to fill one lane (di first and third mode), buy more dies or allow partial sheet.
+582 E allow parts wey use only CMYK inks share sheet with Pantone parts.
+583 Di Lacquer_UF column. Two different UV varnishes no fit ever dey for di same sheet.
+584 Di Embossing column. Same-kind: all parts use di same die or none dey use. One tin wey no get embossing: one die fit join parts wey no get embossing. Any mix (default): different dies and parts wey no get embossing fit share sheet.
+585 Di Debossing column. Same-kind (default): all parts use di same Debossing value or none dey use. Di mixed mode allow one Debossing value together with parts wey no get Debossing.
+586 Make-machine-ready norms from di norms workbook: percentage of di layout quantity, based on di quantity step and di number of colours.
+587 Di extra/short tolerance dey work for dis number of parts for di order at most. All di other parts go print for exactly di quantity wey dem order. Di app dey choose which parts go get di tolerance.
+588 Di most different layout types (T1, T2, …) wey di same part fit show for. 1 mean each part dey show for one layout type; 0 mean no limit; di default na 2. Dis rule dey work for di heuristic, di exact model, di different ways and di self-check (V49).
+589 For LEFTOVER sheet only: use am when one part no fit fill sheet by imself (for example because e get only two foil dies) and full sheet go need extra layout type or go break tolerance.\nYes allow one partial layout type for each group of parts wey fit go together; dem dey reduce di empty positions (dem go show as “○ empty position” for di scheme).\nNo (default): parts wey fit go together dey fill di remaining positions under di tolerance rules (N parts with tolerance and “Stock parts”).
+590 “Part leftover sheet” dey work only for one leftover part wey no fit fill sheet by imself (see di field tooltip).
+591 “Maximum layout types for each part” dey limit how many different layout types di same part fit dey inside (0 mean no limit).
+592 Stop di calculation? Dem no go save di result of dis run.
+593 Dis result no get different ways (dem run di calculation without different ways).
+594 Choose where dem go save di input template and di conditions guide
+595 “Stock parts” na Yes, but you no choose any part (see di “Quantity, tolerance, make machine ready” tab).
+596 Dem don save my settings (user_settings.json).
+597 Remember my settings dey off; dem go use di defaults next time.
+598 Put all di parameters, time limits and data structure back to dia default values?
+599 Choose one Excel workbook wey dey (no be temporary ~$… file).
+600 Dem don apply di settings for di Parameters tab.\nRun “Make print plan” make you get complete result with dis settings.
+601 Rules for di workbook wey you choose and di current settings
+602 Di calculation still dey run. Cancel am and close di application?
+603 Di current settings no be di same as di defaults (settings.json).\n\nSave dem for user_settings.json and show dat file? “Remember my settings” go turn on.\nNo — show di default settings.json (e NO match di current settings).
+604 \nGive AI di two files: di template dey show di format, and di guide dey explain di rules.
+605 Dem no find settings.json; dem don apply di default settings. Save dem with di “Save settings.json” button.
+606 settings.json: empty column header for 
+607 settings.json: two columns get di same header
+608 settings.json: di parts sheet name (sheets → parts) no fit empty
+609 deterministic time units (≈ seconds for 8-core PC; longer for slower PC)
+610 Di best other ways wey no break any rule (see di “Different ways to calculate” sheet):
+611 To apply di settings of one other way, use “Use di other way…”.
+612 Dem no find any other way wey no break rule wey better pass di main result.
+613  solver calls stop because of di real-time limit instead of di deterministic limit; dis part of di result fit different for another PC (see di “How long each step take” sheet). For CP-SAT, set settings.json → solver → det_wall_cap_sec = 0; for di PuLP/HiGHS/CBC fallback (without CP-SAT), increase di adviser time limit.
+614 One sheet get {L} lanes × {S} positions for each lane = {POS}. Lane na line along di feed direction: {SPOS}. Without foil, di grid na {PLAIN}; with foil, e na {FOILG} (one lane dey run down one column along di wider side of di sheet). Dem dey feed di sheet wide-edge first and dem no dey turn am. Each position dey keep di same part for di whole run. Di scheme and di PDF dey identify each position and dey show foil, embossing, water/UV varnish, CMYK/Pantone inks, and back-side processes. Di cell borders dey show which side get UV varnish; di foil fills dey show di real foil material (white mean no foil; purple mean dem no know).
+615 For Colors, di two water varnish columns, and Lacquer_UF, di text before “+” dey describe di front and di text after am dey describe di back. Di two water varnish columns dey set di first and second pass on dia own. Dem no dey split foil by side. Dem dey check ink limits, CMYK/Pantone compatibility, and varnish rules separately for each side; di back-side rules dey work only for parts wey dem print for di back. Make-machine-ready dey use di ink count of di bigger side. Results and schemes dey show both water varnish passes, UV varnish, and inks by side. Di switch wey dey control if dem fit mix parts wey dem print for di back with front-only parts dey on by default.
+616 Dem dey combine di colours from di input column across di sheet and check dem separately for front and back. Semicolon na di standard separator; dem dey accept comma but dem go give warning. CMYK mean Cyan, Magenta, Yellow, and Black. Each side fit use no more than di ink limit wey dem set and never more than seven inks. One part wey alone pass di limit no fit get place. Dem dey normalise ink names for letter case, spaces, and common Cyrillic/Latin lookalikes. If slash, ampersand, “and”, or im Ukrainian equivalent dey between names, dem no go treat am as separator and e go give warning.
+617 If dem allow am, one part wey use only CMYK inks fit share sheet with one part wey use Pantone inks. If dem no allow am, dem must print dem for separate sheets. Di ink-count limit dey always work.
+618 Dem dey enter water varnish for separate first-pass and second-pass columns; “+” dey split front and back on im own for each column. For each side, parts must use di same first-pass varnish (or all of dem leave am out). Different named varnishes for di second-pass column no fit ever share sheet. By default, parts wey need second pass no fit mix with parts wey no need am; if you turn on di switch, e allow dat present/absent mix if di named second-pass varnish dey di same for di rest. Dem dey normalise names for letter case, extra spaces, and common Cyrillic/Latin lookalikes.
+619 If dem allow am, parts wey get UV varnish fit share sheet with parts wey no get UV varnish. If dem no allow am, one sheet must get one shared UV-varnish type or only parts wey no get varnish. Two different UV-varnish types no fit ever share sheet.
+620 One part get foil stamping when di Foil colour column (or di old Foil column) get value. If dem allow am, parts wey get foil stamping and parts wey no get foil fit share sheet. If dem no allow am, one sheet must get only parts wey get foil stamping or only parts wey no get foil.
+621 Dem dey read di foil material from Foil colour and normalise am with di foil-material dictionary; for example, “Silver” and “silver foil” go resolve to silver. Dem go recognise value only when di whole cell name one dictionary material; extra words go create separate material wey dem no recognise and warning. Dem dey normalise old Foil values by colour name, but names wey dem no know go stay different. Position words no dey affect di material identity. One foil material dey allowed inside one lane. Different lanes fit use different materials only when dis switch dey on; if not, di whole sheet go limit to one material. Only di foil-tin modes wey fit apply dey support foil lanes wey dem leave half empty.
+622 Lane na column wey dey run along di wider side of di sheet. Foil tin na di normalised material plus di Foil stamping tins value; empty pattern mean say di tin na di material alone. For di old Foil format, different position descriptors fit define different tins. One lane no fit ever mix foil materials. Di four modes dey control if one lane fit get one or many foil tins and if parts wey no get foil fit share am. For di modes wey need full foil lane, if dies no reach, you must buy more dies or turn on partial leftover sheet; if not, dem no fit place di part. Dem dey map old switch values to di matching current modes.
+623 One filled Embossing cell dey identify one embossing die. “Same-kind sheet only” need all parts for one sheet get di same embossing tin or all of dem no get. “One tin wey no get embossing” allow one tin together with parts wey no get embossing. “Any mix” allow different tins and parts wey no get embossing. Dem dey convert older EmbossNoneMix settings to di matching current mode with notice.
+624 Di Debossing column dey identify di debossing process. For di default same-kind mode, one sheet get one shared Debossing value or only parts wey no get Debossing. Di mixed mode allow one Debossing value together with parts wey no get am. Different Debossing values no fit ever share sheet.
+625 Where foil die go dey na di most positions of dis part for one sheet type. Values like “10+10” dem dey add dem; dem dey round fractions down. Empty or zero after rounding mean no limit, with notice for positive fraction wey round to zero. Dem dey ignore di limit for parts wey no get foil.
+626 When dem turn off buying extra foil dies (default), di Where foil die go dey input dey limit how many positions of one part fit show for one sheet type. When dem turn am on, dem go remove dat limit; di summary of parts dey report di most positions and di extra dies wey dem go buy. Di input limit dey work only for parts wey get Foil colour (or old Foil) value.
+627 By default, every sheet position must get part. If foil-die limit leave positions wey dem no fill, parts wey fit go together fit fill dem under di tolerance and stock rules. When dem allow partial leftover sheets, di exact CP-SAT model fit leave positions empty for one sheet type at most for each compatibility group, and only when e need am to reduce di number of types or to avoid tolerance violations; dem dey reduce di empty positions. Di heuristic dey use partial sheets only when if not, one part no go get where to enter. Dem dey mark empty positions for schemes and count dem for di sheet-types report. Di backup PuLP/HiGHS/CBC solvers no dey build partial sheets.
+628 When stock mode dey on, parts wey dem choose fit print pass dia order quantity without upper tolerance limit; di extra na stock and e no dey use di shared allowance for parts wey dem print inside tolerance. Underproduction still dey count against dat allowance. Stock parts fit help fill sheet when another part no fit fill am alone. If names wey dem choose no dey for di input, dem go ignore dem with notice.
+629 Di number of foil lanes no fit pass di layout’s {L} lanes or di machine’s {MF} foil-station limit. Di limit wey dey work for dis run na {FF}. Users no fit change dis machine constant. Schemes, legends, and PDFs dey support any number of lanes wey dem set.
+630 Over- and under-run tolerances na always percentages. One part fit dey outside tolerance only when e dey among di N parts at most wey dem allow make dem use tolerance; all di other parts must match di quantity wey dem order exactly. Di solver dey choose which parts go use di allowance. Dem dey check tolerance for clean sheets, no part fit get zero output, and dem dey report violations with dia cause. Di summary of parts dey mark exact quantities as OK and parts wey use tolerance separately.
+631 Di program dey choose di print quantity for each sheet type by imself. Di quantity of one type no fit lower pass di least number of clean sheets wey dem set.
+632 One part fit show for no more than N different sheet types. N = 1 keep im whole run for one layout; N = 0 mean no limit, and di default na 2. Dis limit dey work for all di planning, exact solving, cost analysis, advice, and different ways to calculate. Di summary of parts dey show di real number and names of di types; di independent self-check dey verify di limit. Lower limit fit increase di number of types, di overrun, or tolerance violations.
+633 Dem dey calculate make-machine-ready as percentage of one sheet type’s clean sheets with templates/makeready_norms.xlsx. Dem dey choose di range wey fit apply by di sheet quantity; di machine group na di smallest ink count wey dem support wey at least reach di sheet’s ink count, and dem dey use di highest active norm for dat group. If machine norms no dey, e go give warning. Di exact CP-SAT model dey reduce clean sheets together with make-machine-ready, but di Excel, schemes, and PDF wey dem deliver dey report clean sheets only.
+634 Di exact model, di pool of layouts, di polish, and di final plan dey use di same priority order: never break hard compatibility or machine rules; first reduce parts wey dey outside tolerance and di size of each deviation; then reduce parts wey pass di shared N allowance; then reduce sheet types; if partial sheets dey on, reduce empty positions; then reduce di number of parts wey use tolerance, di total clean sheets plus make-machine-ready, and lastly di spread of print quantities. Dem dey share N across di whole order, so di solver dey check combinations across compatibility groups instead of to spend di allowance for processing order. Di heuristic dey run first, then dem dey solve di parts wey fit go together group by group. Dem dey try di solvers for dis order: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, then di heuristic. CP-SAT dey support any sheet quantities and fit prove global minimum; di backup solvers dey use candidate quantities. If time limit no allow dem prove di minimum, di exact solver go test sef if one type less dey possible. Dem go accept di result only when e improve di heuristic; then dem go polish di duplicate layouts and quantities and check di output independently.
+635 Dem dey set di solver time limits for di app or settings.json. Separate limits dey work for di main solve for each compatibility group, di adviser for each suggestion, different ways to calculate for each group, sheet-quantity polish, and type-cost analysis for each candidate type count. Higher limits fit improve di result but dem dey take more time; time-limited sheet-quantity search fit use di full allowance. Values wey no valid or dey out of range go stop di processing with error wey explain wetin happen.
+636 Di Types wey dey reserve report dey show for each compatibility group di parts, quantities, heuristic and final type counts, di guaranteed lower bound, di proven minimum, di reserve, and di adviser suggestions. Di suggestions dey test di smallest individual tolerance concessions or switch changes wey fit remove one type, then dem go check dem for Different ways to calculate. CP-SAT dey use deterministic time limit when e dey available; di results dey show di difference between found, proven impossible, and not established inside di limit. Dem dey report Phase B target, lower-bound, and gap diagnostics when dem dey available.
+637 Di Group blocking report dey explain which rule dey stop each pair of compatibility groups from to share sheet—for example, ink limits, CMYK/Pantone, varnish, foil, or embossing—and if switch fit remove di conflict.
+638 Di cost-of-types analysis dey test total type counts from di guaranteed lower bound go reach two above di result. For each candidate, e dey report di clean sheets of di best plan, with make-machine-ready inside di objective, and overrun. Di Pareto flag dey identify rows wey no get another row wey beat dem for type count, sheets, and overrun at di same time. Di status dey show di difference between proven minimum and di best result wey dem find inside di time limit.
+639 Dem dey gather feasible layouts wey di heuristic, di exact solver, di cache, or generation find for one pool. One separate CP-SAT model dey choose one mix of di pooled layouts and print quantities with di same tolerance, shared-N, per-part type, and make-machine-ready rules. Dem go accept di pool result only if e improve di current plan; im size dey show for di Types wey dey reserve report.
+640 Di guaranteed lower bound for one compatibility group na di biggest among im largest subset of parts wey no fit go together in pairs, di least types wey dem need to fit all di parts, and di least types wey foil-lane limits need. Di Types wey dey reserve report dey explain which constraint dey decide di bound. Di exact model go then try prove say fewer types no possible.
+641 If reproducible mode dey on, di same input, settings, and solver versions dey give di same result for different computers; slower computer fit take more time. One optional real-time safety cap fit stop one run and dem dey record am for How long each step take. Di solution cache fit use valid layouts from earlier runs again, so turn am off for both computers when you dey compare results. Dem dey publish output files only after di self-check; if you cancel one run, e only remove di files of dat run.
+642 After di exact solving and di pool selection, di local polish dey fix most layouts and dey solve parts again for selected groups of two or three layouts. E dey accept change only when di full objective improve, and e dey repeat until e reach di polish limit. Polish fit improve one plan but e no dey prove di minimum number of types. Di progress and gains dey show for di Types wey dey reserve report.
+643 Di Light, Medium, and Heavy modes dey set solver time limits, CP-SAT workers, polish effort, other ways, and switch-pair tests; Manual mode leave dis settings for di user. Di mode wey you choose no depend on di computer’s core count. For reproducible mode, di same mode dey give di same result, even though slower computer fit take more time. Mode recommendation dey for Solver and time settings.
+644 Di app dey turn off or dey warn about settings wey clash with other choices. For example, if you forbid foil/plain mixing, di modes wey need plain parts for foil lane no go dey available. If di limit for parts wey get tolerance na zero, e dey turn off di tolerance fields; zero over- and under-tolerance dey turn off di N limit; if you ask for no other ways, e dey turn off dia sheet-count allowance. Dem dey correct old settings wey clash with notice.
+645 For di largest groups wey qualify, di solver fit find additional plans with di same number of types, no violations, and total sheets (including make-machine-ready) inside di percentage wey dem set from di main plan. Each other way different by at least one pair of parts wey share sheet. Di other ways dey pass di same independent feasibility checks as di main plan.
+646 For groups wey dey above dia lower bound, di adviser dey test each part by to remove im upper-tolerance limit and by to remove di part, with short exact solves. E dey report if dis prove say to reduce by one type possible, prove say e no possible, or no fit establish any of dem inside di time limit. CP-SAT fit identify one core set of parts wey cause di infeasibility and avoid checks wey no need. One separate report dey list rule changes wey fit remove one type; dem no dey ever show results wey dem no prove as impossible.
+647 Di optional PartTolPlusPct and PartTolMinusPct columns dey set one individual part’s over- and under-run tolerances as percentages (for example, 15 mean 15%). Empty cells dey use di global tolerance. Di shared limit on di number of parts wey use tolerance dey work for dis parts too.
+648 Each run dey record di elapsed time and CPU time for input reading, heuristic, exact solving, adviser, type-cost analysis, other layouts, blocker analysis, different ways, Excel, PDF, and self-check. Di report get solver calls, time-limit hits, proven optima, deterministic time, and im rough machine-specific cost. Di timings no dey affect planning. Equivalent reproducible scenarios dem dey calculate once and use again.
+649 After di planning, di app dey validate di workbook, schemes, and PDF independently. Di checks dey cover tolerances and shared N, quantities and make-machine-ready, inks and varnishes by side, foil and embossing, sheet capacities, groups, reserves, duplicate layouts, input-file integrity, different ways and adviser results, part type limits, and report consistency. Di results dey show for di Self-check sheet; any check wey fail go mark di overall status as error.
+650 Di different ways to calculate dey compare di main plan with standard settings, heuristic-only plan, individual parameter changes, switch combinations, tolerance settings, minimum sheet quantities, and selected combinations. Settings wey no fit affect di order dem dey report without to calculate again. Binary searches fit find di smallest N or tolerance wey remove violations or one type. Di report dey show changes, clean-sheet differences, if di minimum dey proven, recommendations, and Pareto quality; di chart dey plot types against clean sheets. Scenarios fit run together and you fit apply one variant wey you choose for di app.
+651 Part names must dey unique; names wey repeat na input error and dem should combine dem. Quantities must be whole numbers wey no small pass zero; dem dey skip rows wey quantity na zero. Empty cells and dash mean no value. Dem no allow negative quantities, tolerances, and minimum sheet counts. Dem dey ignore spaces inside numbers like “10 000”. Dem no dey calculate formulas again, codes dey keep leading zeroes, and dem no dey ever change di input workbook; dem dey write di results for new file.
+652 Dem dey set all planning settings for di app and save dem for settings.json. You no need Parameters sheet for di input workbook and dem go ignore am with notice. Dem dey set di input sheet name, header row, and column names for settings.json. If di workbook no get Parts sheet and e get only one sheet, dem go use dat sheet. Use di input-template command to get workbook with supported values and explanations.
+653 yes
+654 Text (dem dey read numeric cells as text too). E must dey unique; letter case dey matter and dem dey collapse extra spaces.
+655 Empty name for row wey no empty or name wey repeat na ERROR; combine di rows for di same part.
+656 Whole number >= 0: one numeric cell, text like “10 000”, or “5000,0” with zero fractional part. Zero dey skip di row.
+657 Empty, text wey no be number, fractional quantity, negative value, or formula wey no get cached value na ERROR.
+658 yes (e fit empty)
+659 Separate inks with semicolons; dem dey accept commas but dem go give warning. CMYK mean Cyan, Magenta, Yellow, and Black. Use “+” to separate front and back. Each side get limit to di maximum wey dem set (never above 7).
+660 If you pass di ink limit, na ERROR. Dem dey accept commas instead of semicolons and extra plus signs but dem go give warning.
+661 First-pass water varnish. Use “+” to separate front and back.
+662 Value wey no get varnish keyword ({keywords}) go give warning because e fit be note.
+663 Second-pass water varnish. Use “+” to separate front and back. Di two passes no depend on each other.
+664 UV-varnish name; use “+” to separate front and back.
+665 Di same varnish-keyword check as for water varnish; di keywords wey dem accept include {keywords}.
+666 no (empty mean no foil)
+667 Enter only di foil material, for example Silver or Gold. Dem dey normalise di material with di dictionary for section 5.
+668 Colours wey dem no know or extra words dem dey accept as separate material with warning.
+669 no
+670 Foil die pattern or tin, for example “__/__” or “Leaf”. Di die na di material plus di pattern; empty pattern mean di material alone.
+671 One tin wey no get foil colour na ERROR. Notes or dates for di tin go give warning.
+672 Old format wey dem use before version 3.7.0, with material and tin for one value (for example, “Silver __/__”). Dem still dey accept am, but dem no use am for dis template.
+673 If you fill dis together with di new foil colour or tin columns for one row, na ERROR.
+674 Embossing die name. Empty mean no embossing.
+676 Debossing process or die name. Empty mean none.
+677 Di most positions for dis part for one sheet. Integer, decimal wey dem round down, or sum like “10+10”. Empty or zero mean no limit; e dey work only for parts wey get foil.
+678 Text wey no valid or negative value na ERROR. Value for part wey no get foil dem dey ignore am with information message.
+679 Text; dem dey keep leading zeroes (for example, “00123456”). Dem dey read numeric cell as im digits; see section 8 for number-format warnings.
+680 Text or number. Dem dey show am near di part for di result.
+681 Over-run tolerance for dis part, for percent. Empty mean make dem use di app’s global tolerance.
+682 Negative values, text wey no be number, or values above 999,999,999 na ERROR.
+683 Under-run tolerance for dis part, for percent. Empty mean make dem use di app’s global tolerance.
+684 Di same as di over-run tolerance.
+685 Internal key
+686 Workbook header
+687 Required
+688 Excel row
+689 Wetin dis example dey show
+690 Calculator message
+691 Quantity wey dem read
+692 Front inks
+693 Back inks
+694 Front water varnish
+695 Back water varnish
+696 1st-pass water varnish, front
+697 1st-pass water varnish, back
+698 2nd-pass water varnish, front
+699 2nd-pass water varnish, back
+700 Back UV varnish
+701 Foil colour (as dem enter am)
+702 Foil colour (normalised)
+703 Hot foil stamping tins
+704 Foil die (colour + pattern)
+705 Most positions (dies)
+706 Column
+707 Wetin to enter
+708 Wetin go happen if e no valid
+709 Colour
+710 Keywords (di start of word; UK / EN)
+711 Cell entry
+712 How di calculator dey read am
+713 Correct format
+714 Print Plan Solver input template 
+715  — format and processing guide
+716 1. Task for di AI converter
+717 2. How dem take build dis template
+718 3. Workbook requirements
+719 4. Data-entry rules
+720 4.1. General
+721 4.2. Column reference
+722 4.3. How each column dey affect di plan
+723 5. Foil colour dictionary (normalisation for “
+724 6. Input wey dem reject (errors)
+725 7. Dem accept am with warnings (fix am for di source if e possible)
+726 8. Entries wey no clear: dem accept dem, but dem no read dem as dem suppose
+727 9. Calculator messages wey dem show for dis template
+728 10. AI conversion workflow
+729 Smallest row
+730 Quantity as integer
+731 Quantity as text with thousands separator
+732 Quantity with non-breaking space
+733 Quantity as text without separators
+734 Quantity with zero decimal part
+735 Small quantity
+736 Very big quantity
+737 Zero quantity
+738 CMYK short form
+739 CMYK long form
+740 One ink
+741 CMYK plus one Pantone
+742 Pantone full names
+743 Seven front inks
+744 Pantone only, no CMYK
+745 Mixed case and extra spaces
+746 Same Pantone with Latin C
+747 Inks wey dem separate with commas
+748 Pantone wey dem enter as number
+749 No inks, varnish only
+750 CMYK for front and back
+751 Back side with Pantone
+752 Back side wey na black only
+753 Back side only
+754 Seven back-side inks
+755 Extra plus sign
+756 Matte water varnish
+757 Gloss water varnish
+758 Varnish name without “water”
+759 Water varnish for both passes
+760 Water varnish for front and back
+761 Water varnish for back only
+762 2nd-pass water varnish for back only
+763 Same varnish with different spelling
+764 UV varnish: Glossy
+765 UV varnish: Matt
+766 UV varnish wey dem enter for Ukrainian
+767 UV varnish for front and back
+768 UV varnish for back only
+769 UV varnish with custom name
+770 Water and UV varnishes together
+771 Embossing only
+772 Debossing only
+773 Embossing and debossing together
+774 Embossing with different spelling
+775 Foil-die limit without foil
+776 Code as text with leading zeros
+777 Alphanumeric code
+778 Code as number without formatting
+779 Code and New Item empty
+780 Tolerance as numbers
+781 Tolerance as text with percent signs
+782 Tolerance with decimal comma
+783 Zero tolerance
+784 Over-run tolerance only
+785 Very big over-run tolerance
+786 All columns: front, back, varnishes, silver foil
+787 Gold foil, Pantone, and separate varnish pass
+788 Green foil, seven inks, UV varnish for back only
+789 Back side only, with varnish and debossing
+790 Holographic foil and embossing, no Pantone
+791 Stock part: big quantity, no tolerance
+792 No other ways dey available for dis result (dem run di calculation without other ways).
+793 Recommended
+794 Dem accept am; information message
+795 Dem accept am with warning
+796 Dem skip di row
+801 Emboss CCR
+802 Emboss A
+803 Emboss B signature
+804 Emboss
+805 Matte varnish
+806 Water matte
+807 Water gloss
+808 UV gloss
+809 Leaf
+810 Flower
+811 Logo
+812 Bottom leaf
+813 Top leaf

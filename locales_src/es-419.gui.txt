@@ -1,0 +1,2 @@
+331 Ingresa un número
+817 ingresa los segundos como números

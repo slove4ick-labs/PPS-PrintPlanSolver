@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Pozície klišé na slepotlač
+1440 Pozície dielu so slepotlačou na hárku
+1441 Nákup klišé na slepotlač
+1442 Povoliť nákup ďalších klišé na slepotlač
+1443 Klišé na slepotlač (vstup)
+1444 Klišé na slepotlač na nákup
+1445 Klišé na slepotlač na nákup, spolu
+1446 Nie (predvolené): stĺpec „Pozície klišé na slepotlač“ obmedzuje počet pozícií dielu na hárku na počet klišé na slepotlač.\nÁno toto obmedzenie ruší a umožňuje klišé dokúpiť; počet na nákup je v stĺpci „Klišé na slepotlač na nákup“ na hárku „Prehľad dielov“.\nStĺpec platí len pre diely s razbou (Embossing).
+1447 Pozície klišé na slepotlač je najvyšší počet pozícií tohto dielu na jednom type hárku (koľko klišé na slepotlač je k dispozícii). Formát ako pri pozíciách klišé na fóliu: „10+10“ = 20; desatinné čísla sa zaokrúhľujú nadol; prázdne alebo nula znamená bez obmedzenia. Platí len pre diely s hodnotou Embossing. Pri diele s fóliou aj razbou platí menší z oboch limitov.
+1448 Ak je nákup ďalších klišé na slepotlač vypnutý (predvolené), údaj Pozície klišé na slepotlač obmedzuje počet pozícií dielu na jednom type hárku. Po zapnutí limit neplatí; prehľad dielov ukazuje klišé na slepotlač zo vstupu a klišé na nákup (= max. pozície na jednom rozložení − klišé na slepotlač zo vstupu). Nákup klišé na slepotlač neruší limit klišé na fóliu a naopak.
+1449 Najvyšší počet pozícií tohto dielu na hárku (koľko klišé na slepotlač je k dispozícii). Celé číslo, desatinné zaokrúhlené nadol alebo súčet ako "10+10". Prázdne alebo nula znamená bez obmedzenia; platí len pre diely s razbou.
+1450 Neplatný text alebo záporná hodnota je CHYBA. Hodnota pri diele bez razby sa ignoruje s informačným hlásením.
+1451 Razba s limitom klišé
+1452 Limit klišé na slepotlač bez razby
+1453 Stĺpec „Pozície klišé na slepotlač“: koľko pozícií dielu môže byť na jednom hárku (koľko klišé na slepotlač je k dispozícii).
+1454 Číslo v stĺpci „Pozície klišé na slepotlač“ platí len pre diely s razbou; tu je Embossing prázdne, takže sa číslo ignoruje (informačné hlásenie).
+1455 Max. pozície (klišé na slepotlač)
+1456 Pozície klišé na slepotlač: koľko pozícií dielu s razbou je možných na jednom type hárku.
+1457 Max. pozície na hárku (razba)
+1458 Koľko klišé na slepotlač dokúpiť: pozri stĺpec „Klišé na slepotlač na nákup“ na hárku „Prehľad dielov“
+1459 „Pozície klišé na slepotlač“: pozície dielu na rozložení ju neprekračujú
+1460 „Klišé na slepotlač na nákup“ = max. pozície na jednom rozložení − klišé na slepotlač zo vstupu; bez nákupu — 0
+1461 nákup klišé na slepotlač: áno
+1462 nákup klišé na slepotlač: nie
+1463 chýbajú stĺpce „Klišé na slepotlač na nákup“
+1464 „Pozície klišé na slepotlač“ = {0} → 0 po zaokrúhlení nadol — bez obmedzenia
+1465 „Pozície klišé na slepotlač“ = {0}, ale razba nie je uvedená — číslo sa ignoruje a rozmiestnenie neobmedzuje
+1466 Nie je potrebné nič robiť; ak má diel razbu, vyplňte „{0}“
+1467 „Povoliť nákup ďalších klišé na slepotlač“ = {0}: limit „Pozície klišé na slepotlač“ neplatí
+1468 Diel môže zaberať najviac {0} pozícií na hárku („Pozície klišé na slepotlač“) a nie sú kompatibilné diely na zvyšných {1} pozícií: zapnite „Povoliť nákup ďalších klišé na slepotlač“, zmeňte „Razba na hárku“ alebo zvýšte hodnotu v stĺpci

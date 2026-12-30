@@ -1,0 +1,98 @@
+263 Calculadora de planeamento de impressão\\nVersão 3.8.0
+289 Introduza os valores de tempo em segundos
+305 Ficheiro não encontrado: 
+313 Guardar settings.json
+322 Aplicar as definições da alternativa
+323 Ficheiro: 
+327 Dois ficheiros foram criados:\\n
+332 não é possível com as definições atuais — 
+390 Peças com excedente enviado ao stock
+391 Excedente para o stock, un.
+399 Soma de verificação do livro de entrada (SHA-256)
+433 Máximo de posições numa imposição
+469 Sem limite de tolerância para mais (stock)
+501 Folha de cálculo “Bloqueios”
+502 Stock
+508 Não há normas de afinação para 
+512  · stock: excesso sem limite
+858 “Imposições alternativas” (verificação completa v3.3.0): cada imposição completa; tintas, vernizes, CMYK/Pantone, relevo, baixo-relevo, compatibilidade, clichês, faixas de hot stamping; limite de imposições por peça; todas as peças do grupo cobertas; tolerância e N partilhado; folhas com afinação no máximo +% do resultado principal
+859 “Clichês a comprar” = máximo de posições numa imposição − clichês de entrada; sem compra — 0
+860 “Posições de clichê de hot stamping”: as posições da peça numa imposição não a ultrapassam
+863 “Tipos de folha”: Code e New Item number — as mesmas peças, ordem e posições de “Peças na folha”; cada um numa nova linha
+870 Informação: 0 ou em branco = o número de posições da peça numa folha não é limitado
+872 Informação; introduza uma quantidade se a peça for necessária
+876 Sem normas de afinação
+882 Variantes: as “definições predefinidas” são calculadas com o mesmo método do resultado principal
+888 Livro de entrada inalterada (SHA-256 antes = depois)
+891 Uma peça posicionada numa folha não tem mensagem “não pode ser posicionada”; um elemento de hot stamping cujos clichês não preenchem uma faixa só é posicionado com compra de clichês ou folha parcial (a faixa contém apenas ele e posições vazias)
+892 Peças em stock: somente as peças selecionadas não têm limite de excesso; o excedente não conta para N; status “Stock”
+896 Antes do primeiro “+” fica a frente, e tudo o que vem depois é o verso. Verifique a folha de cálculo “Peças”
+904 Elementos de hot stamping numa faixa
+906 Com normas de afinação
+907 Para aplicar as definições de uma variante, use “Aplicar variante…”.
+910 Não há colunas nem linhas “Afinação” / “Folhas a emitir” no resultado; não há colunas ocultas
+911 Cor da lâmina (como no ficheiro)
+912 Máx. de posições numa folha (hot stamping)
+915 Hot stamping e peças sem hot stamping numa folha
+918 Melhores variantes sem violações (folha de cálculo “Variantes de cálculo”):
+929 Sem ficheiro de normas
+932 Estimativa com as definições atuais; o mínimo exato será conhecido após o cálculo
+935 Verifique o número de tintas na folha de cálculo “Peças”; o separador padrão é “;”
+936 Entregue os dois ficheiros à IA: o modelo mostra o formato e o guia as condições.
+945 Regra: hot stamping e peças sem hot stamping numa folha
+955 Definições padrão (mesmo método, limite de tempo curto)
+957 Dois ficheiros foram criados:
+964 Esquemas: Code, New Item number e “Hot stamping (cor)” na legenda = livro de entrada
+978 Todas as folhas de cálculo do resultado estão presentes
+981 O ficheiro .variants.json (botão “Aplicar variante”) = a folha de cálculo “Variantes de cálculo”
+982 O ficheiro .variants.json = a folha de cálculo “Variantes de cálculo”
+987 Esta variante não pode ser aplicada como definições do programa
+1012 igual às definições atuais
+1035 um resultado idêntico só é garantido com a mesma livro de entrada, o mesmo ficheiro de definições e as mesmas versões dos solucionadores, e com “Cache do solucionador” = Não (ou cache limpo) nos dois computadores
+1067 tolerância específica da peça — colunas PartTolPlusPct / PartTolMinusPct do livro de entrada
+1068 sem folha de cálculo
+1069 não é um parâmetro da aplicação
+1096 Livro de entrada não encontrada: 
+1126 ) — consulte a folha de cálculo “Autoverificação”
+1137 Cache do solucionador limpo (ficheiros: 
+1152  (não está no livro de entrada)
+1153 “Peças em stock” = Não
+1158 Não foi possível verificar o partilhamento de atualizações:\\n\\n
+1180 folha de cálculo “
+1186 Converter folhas de cálculo de produção
+1187 A calculadora lê somente esta folha de cálculo
+1190 deve ser único no livro
+1213 O modelo é independente das definições de cálculo atuais
+1214 definições predefinidas
+1217 Requisitos do livro
+1218 ficheiros temporários
+1226 A calculadora não modifica o livro de entrada
+1236 Os valores de tolerância são SEMPRE percentagens
+1247 Salve uma livro .xlsx contendo valores
+1264 N partilhado: grupo {0} — variante “quantidade exata”
+1281 Cancelado pelo utilizador. Arquivos incompletos removidos: {0}
+1283 Autoverificação: ERRO ({0}) — consulte a folha de cálculo “Autoverificação”
+1289 Atenção: {0} chamadas ao solucionador pararam no limite de tempo real e não no determinístico — esta parte do resultado pode diferir noutro computador (folha de cálculo “Tempo por etapa”). Para o CP-SAT, defina settings.json → solver → det_wall_cap_sec = 0; para o solucionador reserva PuLP/HiGHS/CBC (sem CP-SAT), aumente o limite de tempo do consultor.
+1290 Verificação do livro de entrada: {0}
+1292 Ficheiro: {0}. Selecione uma linha e clique em “Aplicar selecionado”.
+1294 Cache do solucionador limpo (ficheiros: {0}).
+1295 selecionado: {0} (inativo: “Peças em stock” = Não)
+1299 Ficheiro não encontrado: {0}
+1300 Ficheiro de definições: {0}
+1301 O settings.json está danificado ({0}) — as definições predefinidas foram aplicadas. O ficheiro não foi alterado.
+1302 O user_settings.json está danificado ({0}) — as definições predefinidas foram aplicadas.
+1303 Minhas definições (user_settings.json) contêm um erro: {0} — os padrões foram aplicados.
+1310 “{0}”: “{1}” não é possível com as definições atuais — “{2}” selecionado.
+1317 Linhas de exemplo: {0}; mensagens da calculadora sobre o modelo: erros {1}, avisos {2} (intencional — consulte a folha de cálculo “Guia dos exemplos”).
+1320 {0} (não está no livro de entrada)
+1333 o N partilhado foi distribuído entre os grupos (não bastava para todos): grupo — {0}
+1353 A lâmina foi informada no formato antigo “Foil” (cor e elemento num único nome; linhas: {0})
+1354 Não há normas de afinação para {0} tintas — foi usado o grupo de {1} tintas
+1357 Erros: {0}, avisos: {1}. O livro pode ser calculada.
+1358 Erros: {0}, avisos: {1}. Corrija os erros do livro de entrada antes de calcular.
+1367 Cor da lâmina (como no ficheiro): nomes idênticos com grafias diferentes mesclados: {0}
+1376 Livro de entrada não encontrada: {0}
+1381 novos pares numa folha: {0}
+1389 Elementos de hot stamping numa faixa: {0}
+1407 Não são definições do programa: {0}
+1428 Grupo {0} ({1} peças) — “quantidade exata” (N partilhado)

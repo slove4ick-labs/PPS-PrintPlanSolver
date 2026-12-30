@@ -1,0 +1,18 @@
+# Runtime dependencies (offline after install).
+# v3.3.0: solvers pinned to exact versions - another version may give another result even in the deterministic
+# mode (comparison between PCs). PuLP 4.x changed the API.
+PySide6>=6.7,<7
+openpyxl>=3.1,<4
+ortools==9.15.6755
+pulp==3.3.2
+highspy==1.15.1
+reportlab>=4.0,<5
+regex>=2023.0.0
+Babel>=2.16,<2.18
+arabic-reshaper>=3.0,<4
+python-bidi>=0.6,<1
+# v3.9.6: PDF-схеми для деванагарі (hi, mr), бенгалі (bn), телугу (te), тамільської (ta), тайської (th): шейпінг HarfBuzz.
+uharfbuzz>=0.40,<1
+fonttools>=4.50,<5
+# Шрифти — НЕ pip-пакети: вони постачаються в templates/fonts (Noto Serif Devanagari/Bengali/Telugu/Tamil/Thai, DejaVu Sans,
+# Noto Sans CJK, Noto Sans SC) і перевіряються tools/check_env.py. Ліцензії — у файлах *LICENSE*.txt поруч.

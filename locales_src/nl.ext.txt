@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Posities van reliëfcliché’s
+1440 Posities van een onderdeel met reliëf op een vel
+1441 Aankoop van reliëfcliché’s
+1442 Aankoop van extra reliëfcliché’s toestaan
+1443 Reliëfcliché’s (invoer)
+1444 Aan te kopen reliëfcliché’s
+1445 Aan te kopen reliëfcliché’s, totaal
+1446 Nee (standaard): de kolom ‘Posities van reliëfcliché’s’ beperkt het aantal posities van een onderdeel op een vel tot het aantal reliëfcliché’s.\nJa heft deze beperking op en staat bijkopen toe; het aantal staat in de kolom ‘Aan te kopen reliëfcliché’s’ op het blad ‘Overzicht van onderdelen’.\nDeze kolom geldt alleen voor onderdelen met reliëf (Embossing).
+1447 Posities van reliëfcliché’s is het maximale aantal posities van dit onderdeel op één veltype (zoveel reliëfcliché’s zijn er). Zelfde notatie als bij foliecliché’s: ‘10+10’ = 20; decimalen worden naar beneden afgerond; leeg of nul betekent onbeperkt. Geldt alleen voor onderdelen met een Embossing-waarde. Bij een onderdeel met folie en reliëf geldt de kleinste van beide limieten.
+1448 Als de aankoop van extra reliëfcliché’s is uitgeschakeld (standaard), beperkt de invoer Posities van reliëfcliché’s het aantal posities van een onderdeel op één veltype. Ingeschakeld vervalt die limiet; het overzicht van onderdelen toont de ingevoerde reliëfcliché’s en de aan te kopen reliëfcliché’s (= max. posities op één indeling − ingevoerde reliëfcliché’s). Aankoop van reliëfcliché’s heft de limiet van foliecliché’s niet op, en omgekeerd.
+1449 Maximale posities van dit onderdeel op een vel (zoveel reliëfcliché’s zijn er). Geheel getal, decimaal naar beneden afgerond of een som zoals "10+10". Leeg of nul betekent onbeperkt; alleen voor onderdelen met reliëf.
+1450 Ongeldige tekst of een negatieve waarde is een FOUT. Een waarde bij een onderdeel zonder reliëf wordt genegeerd met een informatieve melding.
+1451 Reliëf met cliché-limiet
+1452 Reliëfcliché-limiet zonder reliëf
+1453 Kolom ‘Posities van reliëfcliché’s’: hoeveel posities van het onderdeel op één vel mogen staan (zoveel reliëfcliché’s zijn er).
+1454 Het getal in de kolom ‘Posities van reliëfcliché’s’ geldt alleen voor onderdelen met reliëf; hier is Embossing leeg, dus het getal wordt genegeerd (informatieve melding).
+1455 Max. posities (reliëfcliché’s)
+1456 Posities van reliëfcliché’s: hoeveel posities van een onderdeel met reliëf mogelijk zijn op één veltype.
+1457 Max. posities op een vel (reliëf)
+1458 Hoeveel reliëfcliché’s bijkopen: zie de kolom ‘Aan te kopen reliëfcliché’s’ op het blad ‘Overzicht van onderdelen’
+1459 ‘Posities van reliëfcliché’s’: posities van het onderdeel op een indeling overschrijden dit niet
+1460 ‘Aan te kopen reliëfcliché’s’ = max. posities op één indeling − ingevoerde reliëfcliché’s; zonder aankoop — 0
+1461 aankoop van reliëfcliché’s: ja
+1462 aankoop van reliëfcliché’s: nee
+1463 geen kolommen ‘Aan te kopen reliëfcliché’s’
+1464 ‘Posities van reliëfcliché’s’ = {0} → 0 na naar beneden afronden — geen limiet
+1465 ‘Posities van reliëfcliché’s’ = {0}, maar er is geen reliëf opgegeven — het getal wordt genegeerd en beperkt de plaatsing niet
+1466 Geen actie nodig; als het onderdeel reliëf heeft, vul ‘{0}’ in
+1467 ‘Aankoop van extra reliëfcliché’s toestaan’ = {0}: de limiet ‘Posities van reliëfcliché’s’ geldt niet
+1468 Het onderdeel mag maximaal {0} posities op een vel innemen (‘Posities van reliëfcliché’s’) en er zijn geen compatibele onderdelen voor de overige {1} posities: schakel ‘Aankoop van extra reliëfcliché’s toestaan’ in, wijzig ‘Reliëf op een vel’ of verhoog de waarde in de kolom

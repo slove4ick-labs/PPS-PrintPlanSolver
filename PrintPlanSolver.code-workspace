@@ -1,0 +1,7 @@
+{
+  "folders": [
+    { "name": "PrintPlanSolver", "path": "." },
+    { "name": "База знань", "path": "kb" }
+  ],
+  "settings": { "python.terminal.activateEnvironment": false }
+}

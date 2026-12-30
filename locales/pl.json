@@ -1,0 +1,2444 @@
+{
+  "locale": "pl",
+  "name": "Polski",
+  "catalog_role": "reference",
+  "fallback": "en",
+  "input_keywords": {
+    "lacquer": [
+      "lakier",
+      "matow",
+      "błyszcz",
+      "połysk",
+      "wodn",
+      "uv",
+      "perłow",
+      "brokat",
+      "strukt",
+      "tekstur",
+      "piasek",
+      "metalic",
+      "blister",
+      "podkład"
+    ]
+  },
+  "sheets": {
+    "types": "Typy arkuszy",
+    "schemes": "Schematy",
+    "matrix": "Macierz rozmieszczenia",
+    "summary": "Podsumowanie elementów",
+    "check": "Kontrola",
+    "selfcheck": "Autokontrola",
+    "variants": "Warianty obliczeń",
+    "problems": "Problemy",
+    "parts": "Elementy",
+    "rules": "Reguły",
+    "reserve": "Rezerwa typów",
+    "blocking": "Blokowanie grup",
+    "price": "Koszt typów",
+    "alts": "Alternatywne rozkłady",
+    "blockers": "Przeszkody",
+    "timing": "Czasy etapów",
+    "variant_chart": "Wykres wariantów"
+  },
+  "common_text": {
+    "Перевірка": "Kontrola",
+    "Деталі": "Elementy",
+    "ВД лак 1-ий прогін": "Lakier wodny, 1. przejście",
+    "ВД-лак 2-ий прогін": "Lakier wodny, 2. przejście",
+    "Конгрев": "Tłoczenie wypukłe",
+    "Код": "Kod",
+    "Чистих аркушів": "Arkusze netto",
+    "Так": "Tak",
+    "Ні": "Nie",
+    "Дозволено": "Dozwolone",
+    "Заборонено": "Zabronione",
+    "Тільки однорідний аркуш": "Tylko arkusz jednorodny",
+    "Один елемент + без конгреву": "Jeden element bez tłoczenia",
+    "Будь-який мікс": "Dowolna mieszanka",
+    "Разом із деталями без Debossing": "Razem z elementami bez tłoczenia wklęsłego",
+    "У стовпці лише один елемент": "Tylko jeden element w pasie",
+    "Один елемент і деталі без фольги": "Jeden element i elementy bez folii",
+    "Різні елементи фольги, крім деталей без фольги": "Różne elementy folii bez elementów zwykłych",
+    "Різні елементи фольги + елементи без фольги": "Różne elementy folii i elementy zwykłe",
+    "Легкий": "Lekki",
+    "Середній": "Średni",
+    "Важкий": "Ciężki",
+    "Ручний": "Ręczny",
+    "Матеріал фольги": "Materiał folii",
+    "Мікс УФ-лаку з деталями без УФ": "Lakier UV z elementami bez UV",
+    "Конгрев на аркуші": "Tłoczenie wypukłe na arkuszu",
+    "Debossing на аркуші": "Tłoczenie wklęsłe na arkuszu",
+    "Резерв типів і порадник": "Rezerwa typów i doradca",
+    "УФ-лак (лице)": "Lakier UV (awers)",
+    "Вхідний файл": "Skoroszyt wejściowy",
+    "Скасувати розрахунок": "Anuluj obliczenia",
+    "Зупинка…": "Zatrzymywanie…",
+    "Файл налаштуваннь": "Plik ustawień",
+    "Застосувати вибраний": "Zastosuj wybrane",
+    "Типів аркушів": "Rozkłady",
+    "Рівень": "Poziom",
+    "Рядок": "Wiersz",
+    "Повідомлення": "Komunikat",
+    "Читання та перевірка даних": "Odczyt i sprawdzanie danych",
+    "Самоперевірка результату": "Autokontrola wyniku",
+    "Скасовано користувачем.": "Anulowano przez użytkownika.",
+    "Розрахунок скасовано": "Obliczenia anulowane",
+    "Зупинка розрахунку…": "Zatrzymywanie obliczeń…",
+    "Є порушення": "Są naruszenia",
+    "ПОМИЛКА": "BŁĄD",
+    "Помилка": "Błąd",
+    "Попередження": "Ostrzeżenie",
+    "Основний результат": "Wynik główny",
+    "Проблем не виявлено": "Nie znaleziono problemów",
+    "Етап": "Etap",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Czas trwania, s",
+    "Час процесора, с": "Czas procesora, s",
+    "Процесор / тривалість": "Procesor / czas trwania",
+    "Викликів CP-SAT": "Wywołania CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Wywołania PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Osiągnięto limit czasu",
+    "Оптимум доведено": "Udowodniono optimum",
+    "Кількість": "Liczba",
+    "Примітка": "Uwaga",
+    "Найкращі (Парето)": "Najlepsze (Pareto)",
+    "Інші": "Pozostałe",
+    "так": "tak",
+    "ні": "nie",
+    "Елементи тиснення фольгою": "Elementy foliowania na gorąco",
+    "Застосувати варіант": "Zastosuj wariant",
+    "введіть числа секунд": "wpisz sekundy jako liczby",
+    "Помилка автооновлення": "Błąd automatycznej aktualizacji",
+    "очікувався JSON-об’єкт": "oczekiwano obiektu JSON",
+    "Не вдалося прибрати тимчасовий updater": "Nie udało się usunąć tymczasowego programu aktualizującego",
+    "Не вдалося записати журнал автооновлення": "Nie udało się zapisać dziennika aktualizacji",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Pary przełączników, które najbardziej zmieniły wynik; 0 = nie obliczaj.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatycznie: do 4 procesów, po jednym na 2 rdzenie procesora; 1 = kolejno.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Wątki CP-SAT. W trybie deterministycznym wynik określa ta liczba (a nie rdzenie komputera).",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Ile innych rozkładów z taką samą liczbą typów pokazać (arkusz „Alternatywne rozkłady”); 0 = nie szukaj.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Do porównania z innym komputerem: „Pamięć podręczna rozwiązań” = Tak — start obliczeń zależy od wcześniejszych uruchomień na tym komputerze. Aby uzyskać identyczne wyniki na obu komputerach, ustaw „Pamięć podręczna rozwiązań” = Nie (karta „Solwer i czas”) i przelicz ponownie.",
+    " (різні елементи і деталі без фольги дозволені)": " (różne elementy i elementy bez folii dozwolone)",
+    " (різні елементи, без деталей без фольги)": " (różne elementy, bez elementów bez folii)",
+    " і один елемент фольги (деталі без фольги дозволені)": " i jeden element folii (elementy bez folii dozwolone)",
+    " і один елемент фольги без деталей без фольги": " i jeden element folii bez elementów bez folii",
+    "1 Читання входу і норм": "1 Odczyt danych wejściowych i norm",
+    "10 Excel-результат": "10 Wynik Excel",
+    "11 PDF схем": "11 PDF schematów",
+    "12 Самоперевірка V01–V54": "12 Autokontrola V01–V54",
+    "2 Евристика": "2 Heurystyka",
+    "3 Точна модель по групах": "3 Model dokładny według grup",
+    "4 Порадник «що прибере тип»": "4 Doradca „co usunie rozkład”",
+    "5 Блокування груп": "5 Blokowanie grup",
+    "6 Ціна типів": "6 Koszt rozkładu",
+    "7 Альтернативні розкладки": "7 Alternatywne rozkłady",
+    "8 Що заважає": "8 Co utrudnia poprawę",
+    "9 Варіанти розрахунку": "9 Warianty obliczeń",
+    "CMYK і Pantone": "CMYK i Pantone",
+    "CP-SAT: мінімум типів, потім аркуші": "CP-SAT: najpierw minimum rozkładów, potem arkuszy",
+    "Debossing і без": "Tłoczenie wklęsłe i brak",
+    "OR-Tools CP-SAT: мінімум доведено глобально": "OR-Tools CP-SAT: minimum udowodnione globalnie",
+    "PDF схем існує, сторінок = типів": "PDF schematów istnieje, stron = rozkładów",
+    "«Альтернативні розкладки» (повна перевірка v3.3.0): кожен тип повний; фарби, лаки, CMYK/Pantone, конгрев, Debossing, сумісність, кліше, потоки фольги; ліміт типів на деталь; усі деталі групи покриті; допуск і спільний N; аркуші з приладкою не більше ніж +% від основного": "„Alternatywne rozkłady” (pełna kontrola v3.3.0): każdy rozkład pełny; farby, lakiery, CMYK/Pantone, tłoczenie, tłoczenie wklęsłe, zgodność, klisze, pasy folii; limit rozkładów na element; wszystkie elementy grupy pokryte; tolerancja i wspólne N; arkusze z przygotowaniem maszyny najwyżej +% względem wyniku głównego",
+    "«Докупити кліше» = макс. позицій на одному типі − кліше з входу; без закупівлі — 0": "„Klisze do zakupu” = maks. pozycji na jednym rozkładzie − klisze z wejścia; bez zakupu — 0",
+    "«К-сть елементів тиснення фольгою»: позицій деталі на типі не більше": "„Pozycje klisz do foliowania”: pozycje elementu na rozkładzie nie przekraczają tej wartości",
+    "«Резерв типів» присутній": "„Rezerwa typów” jest obecna",
+    "«Резерв типів»: сума типів = результату; межа ≤ типів; сума меж = «Перевірці»; груп = незалежному підрахунку": "„Rezerwa typów”: suma rozkładów = wynik; granica ≤ rozkłady; suma granic = „Kontrola”; grupy = niezależne zliczenie",
+    "«Типи аркушів»: Code і New Item number — ті самі деталі, порядок і позиції, що в «Деталі на аркуші»; кожна з нового рядка": "„Typy arkuszy”: Code i New Item number — te same elementy, kolejność i pozycje co w „Elementy na arkuszu”; każdy w nowym wierszu",
+    "«Типи аркушів»: обидва прогони ВД-лаку / УФ-лак / Фольга / Конгрев — позицій на аркуші; «Лаки» — по сторонах; «…: деталі» — «#№:позицій» кожної деталі": "„Typy arkuszy”: oba przejścia lakieru wodnego / lakier UV / folia / tłoczenie — pozycje na arkuszu; „Lakiery” — według stron; „…: elementy” — „#nr:pozycje” każdego elementu",
+    "«Ціна типів»: «Парето = так» лише для не домінованих рядків; рядок основного результату = результату": "„Koszt typów”: „Pareto = tak” tylko dla wierszy niezdominowanych; wiersz wyniku głównego = wynik",
+    "Індивідуальні допуски: «Допуск деталі, %» = вхідним значенням": "Tolerancje indywidualne: „Tolerancja elementu, %” = wartości wejściowe",
+    "Інфо": "Info",
+    "Інформаційно — дій не потрібно": "Informacyjnie — żadne działanie nie jest potrzebne",
+    "Інформаційно — регістр, зайві пробіли й кириличні/латинські двійники не роблять лак чи фольгу іншими": "Informacyjnie — wielkość liter, zbędne spacje i podobne litery cyrylicy/łaciny nie czynią lakieru ani folii innymi",
+    "Інформаційно: 0 або порожньо = кількість позицій деталі на аркуші не обмежується": "Informacyjnie: 0 lub puste = liczba pozycji elementu na arkuszu nie jest ograniczona",
+    "Інформаційно: розрахунок як у 3.6.7. Рекомендовано колонки «Колір фольги» і «Елементи тиснення фольгою» (перетворення: tools/convert_foil_columns.py)": "Informacyjnie: obliczono jak w 3.6.7. Zalecane są kolumny „Kolor folii” i „Elementy foliowania na gorąco” (konwersja: tools/convert_foil_columns.py)",
+    "Інформаційно; вкажіть тираж, якщо деталь потрібна": "Informacyjnie; wpisz nakład, jeśli element jest potrzebny",
+    "Інших розкладок не знайдено": "Nie znaleziono innych rozkładów",
+    "А": "A",
+    "Б": "B",
+    "Без норм приладки": "Bez norm przygotowania maszyny",
+    "Без точної моделі (лише евристика)": "Bez modelu dokładnego (tylko heurystyka)",
+    "ВД лак 1-ий прогін (зворот)": "Lakier wodny, 1. przejście (rewers)",
+    "ВД-лак 2-го прогону і без 2-го прогону": "Lakier wodny 2. przejścia i brak",
+    "ВД-лак 2-ий прогін (зворот)": "Lakier wodny, 2. przejście (rewers)",
+    "Варіанти: «Різниця чистих аркушів» = чисті − чисті основного; «найкращий (Парето)» = не домінований; висновок за чистими аркушами": "Warianty: „Różnica arkuszy netto” = netto − netto wyniku głównego; „najlepszy (Pareto)” = niezdominowany; wniosek według arkuszy netto",
+    "Варіанти: «стандартні параметри» пораховані тим самим методом, що й основний": "Warianty: „ustawienia domyślne” obliczone tą samą metodą co wynik główny",
+    "Варіанти: метод стандартного рядка": "Warianty: metoda wiersza domyślnego",
+    "Варіанти: перший рядок = основний результат": "Warianty: pierwszy wiersz = wynik główny",
+    "Варіанти: різниця чистих аркушів, Парето, висновок": "Warianty: różnica arkuszy netto, Pareto, wniosek",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nie znaleziono wariantów bez naruszeń lepszych od wyniku głównego.",
+    "Вхідний файл не змінено (SHA-256 до = після)": "Skoroszyt wejściowy niezmieniony (SHA-256 przed = po)",
+    "Відхилення і % відхилення пораховані правильно": "Różnica i różnica % obliczone poprawnie",
+    "Деталь на будь-якій кількості типів аркушів": "Element na dowolnej liczbie rozkładów",
+    "Деталь, розміщена на аркуші, не має повідомлення «неможливо розмістити»; елемент фольги, кліше якого не заповнюють потік, розміщується лише при закупівлі кліше або неповному аркуші (у потоці — лише він і порожні позиції)": "Element umieszczony na arkuszu nie ma komunikatu „nie można umieścić”; element folii, którego klisze nie wypełniają pasa, jest umieszczany tylko przy zakupie klisz lub na arkuszu częściowym (pas zawiera tylko jego i puste pozycje)",
+    "Деталі «на склад»: без ліміту вгору лише вибрані деталі; надлишок не входить у N; статус «На склад»": "Elementy magazynowe: tylko wybrane elementy nie mają limitu nadwyżki; nadwyżka nie wlicza się do N; status „Magazyn”",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Elementy z awersem i rewersem razem z elementami tylko z awersem",
+    "Деталі зі зворотом і без звороту — за перемикачем": "Elementy z rewersem i bez rewersu — zgodnie z przełącznikiem",
+    "Деталі різних груп сумісності ніколи не стоять на одному аркуші": "Elementy z różnych grup zgodności nigdy nie dzielą arkusza",
+    "До першого «+» — лице, усе після — зворот. Перевірте листи «Деталі»": "Przed pierwszym „+” jest awers, wszystko po nim to rewers. Sprawdź arkusz „Elementy”",
+    "Додайте ключове слово в settings.json → foil_materials або виправте колір (срібна / золота …)": "Dodaj słowo kluczowe w settings.json → foil_materials lub popraw kolor (srebrny / złoty …)",
+    "Додайте ключове слово в settings.json → foil_materials або виправте назву (срібна / золота …)": "Dodaj słowo kluczowe w settings.json → foil_materials lub popraw nazwę (srebrny / złoty …)",
+    "Допуск угору деталі, %": "Tolerancja nadwyżki elementu, %",
+    "Допуск униз деталі, %": "Tolerancja niedoboru elementu, %",
+    "Доуточнення 2–3 типів": "Dopracowanie 2–3 rozkładów",
+    "Дій не потрібно; якщо деталь має фольгу — заповніть «Колір фольги»": "Żadne działanie nie jest potrzebne; jeśli element ma folię, wypełnij „Kolor folii”",
+    "Евристика (точні розв’язувачі вимкнені або не встановлені)": "Heurystyka (solwery dokładne wyłączone lub niezainstalowane)",
+    "Елементи фольги в одному потоці": "Elementy folii w jednym pasie",
+    "Жодна деталь не має 0 шт (крім незалежно підтверджених «неможливо розмістити» з причиною на «Проблемах»)": "Żaden element nie ma 0 szt. (poza niezależnie potwierdzonymi „nie można umieścić” z przyczyną w „Problemach”)",
+    "З нормами приладки": "Z normami przygotowania maszyny",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Aby zastosować ustawienia wariantu, użyj „Zastosuj wariant…”.",
+    "Калькулятор розкладки": "Kalkulator rozkładu",
+    "Кожен тип: позицій деталей + порожніх = позицій аркуша; порожні — лише якщо дозволено неповний аркуш": "Każdy rozkład: pozycje elementów + puste = pozycje arkusza; puste tylko jeśli dozwolony jest arkusz niepełny",
+    "Колонок і рядків «Приладка» / «Видати аркушів» у результаті немає; прихованих колонок немає": "Brak kolumn i wierszy „Przygotowanie maszyny” / „Arkusze do wydania” w wyniku; brak ukrytych kolumn",
+    "Колір фольги (як у файлі)": "Kolor folii (jak w pliku)",
+    "Макс. позицій на аркуші (фольга)": "Maks. pozycji na arkuszu (folia)",
+    "Матриця розподілу = позицій × аркушів": "Macierz rozmieszczenia = pozycje × arkusze",
+    "Мікс CMYK і Pantone": "Mieszanie CMYK i Pantone",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Folia i elementy bez folii na jednym arkuszu",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Elementy z lakierem wodnym 2. przejścia i bez niego",
+    "Надруковано = сума по типах": "Wydrukowano = suma po rozkładach",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Najlepsze warianty bez naruszeń (arkusz „Warianty obliczeń”):",
+    "Недодрук, шт": "Niedobór, szt.",
+    "Немає двох однакових розкладок (мали б бути злиті)": "Brak dwóch jednakowych rozkładów (zostałyby scalone)",
+    "Немає жодної деталі": "Brak elementów",
+    "Немає жодної деталі з тиражем більше нуля": "Brak elementu z nakładem większym od zera",
+    "Немає файла норм": "Brak pliku norm",
+    "Обрано": "Wybrano",
+    "Однакові елементи з різними примітками вважаються різними кліше — приберіть примітку, якщо кліше те саме": "Jednakowe elementy z różnymi uwagami są traktowane jako różne klisze — usuń uwagę, jeśli to ta sama klisza",
+    "Оцінка за поточними параметрами; точний мінімум — після розрахунку": "Szacunek przy bieżących ustawieniach; dokładne minimum będzie znane po obliczeniach",
+    "Пари перемикачів і пошук N / допуску": "Pary przełączników i szukanie N / tolerancji",
+    "Перевірте значення — можливо, це примітка, а не лак (деталі з різними «лаками» не стануть на один аркуш)": "Sprawdź wartość — to może być uwaga, a nie lakier (elementy z różnymi „lakierami” nie trafią na jeden arkusz)",
+    "Перевірте кількість фарб на листі «Деталі»; стандартний роздільник — «;»": "Sprawdź liczbę farb w arkuszu „Elementy”; standardowy separator to „;”",
+    "Передайте обидва файли ШІ: шаблон показує формат, опис — умови.": "Przekaż oba pliki AI: szablon pokazuje format, a opis — warunki.",
+    "Порадник: застосована порада прибирає тип": "Doradca: zastosowana rada usuwa rozkład",
+    "Порадник: застосована порада справді прибирає тип": "Doradca: zastosowana rada naprawdę usuwa rozkład",
+    "Порушень допуску": "Naruszenia tolerancji",
+    "Пошук: мінімальне N деталей з допуском без порушень": "Szukanie: minimalne N elementów z tolerancją bez naruszeń",
+    "Пошук: найменше достатнє N деталей з допуском": "Szukanie: najmniejsze wystarczające N elementów z tolerancją",
+    "Правила першого і другого прогонів лаку ВД на кожній стороні": "Reguły pierwszego i drugiego przejścia lakieru wodnego na każdej stronie",
+    "Правило CMYK / Pantone (лице і зворот окремо)": "Reguła CMYK / Pantone (awers i rewers osobno)",
+    "Правило різних матеріалів фольги": "Reguła różnych materiałów folii",
+    "Правило: мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Reguła: folia i elementy bez folii na jednym arkuszu",
+    "Пропущено: тираж = 0": "Pominięto: nakład = 0",
+    "Пул розкладок: головна модель": "Pula rozkładów: model główny",
+    "Пул розкладок: збір": "Pula rozkładów: zbieranie",
+    "Підсумки «Перевірки» = сумам по типах": "Sumy „Kontroli” = sumy po rozkładach",
+    "Підсумок": "Podsumowanie",
+    "Різниця чистих аркушів": "Różnica arkuszy netto",
+    "Різні матеріали фольги": "Różne materiały folii",
+    "Скоротити тип окремою деталлю чи правилом не вдалося": "Żaden pojedynczy element ani żadna reguła nie usunęły rozkładu",
+    "Стандартні параметри (той самий метод, короткий ліміт часу)": "Ustawienia domyślne (ta sama metoda, krótki limit czasu)",
+    "Статус відповідає порушенням": "Status zgodny z naruszeniami",
+    "Створено два файли:": "Utworzono dwa pliki:",
+    "Схема є для кожного типу": "Dla każdego rozkładu jest schemat",
+    "Схема: кількість фарб у заголовку = «Типи аркушів»": "Schemat: liczba farb w nagłówku = „Typy arkuszy”",
+    "Схема: підписи Ф / К / Деб / ВД 1 / ВД 2 / УФ / CMYK / P / Зв відповідають деталі (лице і зворот)": "Schemat: oznaczenia Fol. / Tł. / Wkl. / LW 1 / LW 2 / UV / CMYK / P / Rewers odpowiadają elementowi (awers i rewers)",
+    "Схема: у потоці один матеріал фольги; ліміт потоків з фольгою": "Schemat: jeden materiał folii na pas; limit pasów folii",
+    "Схема: усі клітинки, номери деталей = позиції типу": "Schemat: wszystkie komórki, numery elementów = pozycje rozkładu",
+    "Схеми (Excel) без «видати … аркушів»; заголовки схем — лише чисті аркуші": "Schematy (Excel) bez „wydaj … arkuszy”; nagłówki schematów pokazują tylko arkusze netto",
+    "Схеми: Code, New Item number і «Фольга (колір)» у легенді = вхідному файлу": "Schematy: Code, New Item number i „Folia (kolor)” w legendzie = skoroszyt wejściowy",
+    "Схеми: легенда праворуч від сітки через порожній стовпець, не накладається на схему": "Schematy: legenda jest po prawej stronie siatki, za pustą kolumną, i nie nakłada się na schemat",
+    "Сценарії по одному параметру": "Scenariusze z jednym parametrem",
+    "Так — глобально": "Tak — globalnie",
+    "Термін «Чистих аркушів» скрізь у результаті (старий термін відсутній)": "Termin „Arkusze netto” jest używany w całym wyniku (starego terminu brak)",
+    "Типи аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Rozkłady ↔ arkusze netto (zielone — najlepsze, Pareto)",
+    "Тираж = 0 — рядок буде пропущено": "Nakład = 0 — wiersz zostanie pominięty",
+    "Тираж кожного типу ≥ мінімуму": "Nakład każdego rozkładu ≥ minimum",
+    "УФ і без УФ": "UV i brak UV",
+    "УФ-лак (зворот)": "Lakier UV (rewers)",
+    "УФ-лак: не більше одного виду на стороні; правило міксу": "Lakier UV: najwyżej jeden rodzaj na stronę; reguła mieszania",
+    "УФ-лак: позицій у «Типах аркушів» = позиції деталей з УФ": "Lakier UV: pozycje w „Typach arkuszy” = pozycje elementów z UV",
+    "Увага": "Uwaga",
+    "Усі деталі входу є в підсумку, тиражі збігаються": "Wszystkie elementy wejścia są w podsumowaniu, nakłady się zgadzają",
+    "Усі листи результату присутні": "Wszystkie arkusze wyniku są obecne",
+    "Усі мікси дозволені": "Wszystkie mieszanki dozwolone",
+    "Усі мікси заборонені": "Wszystkie mieszanki zabronione",
+    "Файл .variants.json (кнопка «Застосувати варіант») = листу «Варіанти розрахунку»": "Plik .variants.json (przycisk „Zastosuj wariant”) = arkusz „Warianty obliczeń”",
+    "Файл .variants.json = листу «Варіанти розрахунку»": "Plik .variants.json = arkusz „Warianty obliczeń”",
+    "Фарби (зворот)": "Farby (rewers)",
+    "Фарби (лице)": "Farby (awers)",
+    "Фольга (елемент-кліше)": "Folia (element klisze)",
+    "Фольга і конгрев: позиції в «Типах аркушів» = деталям": "Folia i tłoczenie: pozycje w „Typach arkuszy” = elementy",
+    "Цей варіант не можна застосувати як параметри програми": "Tego wariantu nie można zastosować jako ustawień programu",
+    "Ціна типів (типи ↔ аркуші)": "Koszt rozkładu (rozkłady ↔ arkusze)",
+    "Частково перемикачем; решту пар блокують фарби / лаки (незмінні правила)": "Częściowo przełącznikiem; pozostałe pary blokują farby / lakiery (reguły stałe)",
+    "Що зробити": "Co zrobić",
+    "Якщо це той самий колір — залиште в колонці лише колір, а візерунок / кліше перенесіть у «Елементи тиснення фольгою»; якщо це інша фольга (фініш, марка) — додайте її в settings.json → foil_materials": "Jeśli to ten sam kolor — zostaw w kolumnie tylko kolor, a wzór / kliszę przenieś do „Elementy foliowania na gorąco”; jeśli to inna folia (wykończenie, marka) — dodaj ją w settings.json → foil_materials",
+    "без змін": "bez zmian",
+    "без порушень": "bez naruszeń",
+    "блакитно-сірий": "szaroniebieski",
+    "бузковий": "liliowy",
+    "білий — без фольги": "biały — bez folii",
+    "варіанти вимкнено": "warianty wyłączone",
+    "вимкнено": "wyłączono",
+    "гірше за всіма показниками": "gorzej we wszystkich wskaźnikach",
+    "для −1 типу": "dla −1 rozkładu",
+    "евристика (лише резерв)": "heurystyka (tylko rezerwa)",
+    "закупівля кліше: ні": "zakup klisz: nie",
+    "закупівля кліше: так": "zakup klisz: tak",
+    "збігається з поточними параметрами": "jak w bieżących ustawieniach",
+    "зі зворотом і без звороту": "z rewersem i bez rewersu",
+    "колір не розпізнано": "kolor nierozpoznany",
+    "конгрев і без конгреву": "tłoczenie i brak tłoczenia",
+    "краще за всіма показниками": "lepiej we wszystkich wskaźnikach",
+    "ледь блакитний": "bladoniebieski",
+    "лимонний": "cytrynowy",
+    "мінімум аркушів доведено": "minimum arkuszy udowodnione",
+    "найкраще знайдене за ліміт часу (не доведено)": "najlepszy wynik znaleziony w limicie czasu (nieudowodniony)",
+    "найкращий (Парето)": "najlepszy (Pareto)",
+    "не впливає на це замовлення: жодна пара деталей не змінює сумісність": "nie wpływa na to zamówienie: żadna para elementów nie zmienia zgodności",
+    "не встановлено (ліміт часу)": "nie ustalono (limit czasu)",
+    "не встановлено — збільште ліміт «Що заважає» і перерахуйте": "nie ustalono — zwiększ limit „Co utrudnia poprawę” i przelicz ponownie",
+    "не допомагає (доведено)": "nie pomaga (udowodniono)",
+    "не заважає: план на 1 тип менше існує і без поступок": "nie jest przeszkodą: plan z jednym rozkładem mniej istnieje nawet bez ustępstw",
+    "не перераховувався": "nie przeliczano",
+    "немає значень для перевірки": "brak wartości do sprawdzenia",
+    "несумісні деталі": "niezgodne elementy",
+    "ні (доведено)": "nie (udowodniono)",
+    "ні (може бути менше)": "nie (może być mniej)",
+    "однаковий результат гарантовано лише при: однакових вхідному файлі, файлі налаштувань, версіях розв’язувачів і «Кеш розв’язків» = Ні (або очищеному кеші) на обох ПК": "identyczny wynik jest gwarantowany tylko przy tym samym skoroszycie wejściowym, pliku ustawień, wersjach solwerów i „Pamięć podręczna rozwiązań” = Nie (lub wyczyszczonej pamięci) na obu komputerach",
+    "оранжево-коричневий": "pomarańczowobrązowy",
+    "основний результат": "wynik główny",
+    "потоки фольги": "pasy folii",
+    "пошук без результату": "szukanie bez wyniku",
+    "правило": "reguła",
+    "прибирає 1 тип": "usuwa 1 rozkład",
+    "розкладка та сама": "ten sam rozkład",
+    "різні Debossing": "różne tłoczenia wklęsłe",
+    "різні УФ-лаки": "różne lakiery UV",
+    "різні кліше конгреву": "różne klisze tłoczenia",
+    "різні лаки ВД": "różne lakiery wodne",
+    "різні лаки ВД 2-го прогону": "różne lakiery wodne 2. przejścia",
+    "різні матеріали фольги": "różne materiały folii",
+    "світло-рожевий": "jasnoróżowy",
+    "світло-сірий": "jasnoszary",
+    "середньо-сірий": "średnioszary",
+    "старий формат окремого прогону зі звичайним лаком ВД": "stary format osobnego przejścia ze zwykłym lakierem wodnym",
+    "статус: знайдено за ліміт — менше значення за коротким лімітом часу не спрацювало, але неможливість не доведено": "status: znaleziono w limicie — mniejsza wartość nie zadziałała w krótkim limicie czasu, ale niemożliwość nie jest udowodniona",
+    "темно-сірий": "ciemnoszary",
+    "фольга і без фольги": "folia i brak folii",
+    "це НЕ доводить, що такого допуску недостатньо (збільште ліміт варіантів)": "to NIE dowodzi, że taka tolerancja jest niewystarczająca (zwiększ limit wariantów)",
+    "є порушення допуску — без поступок не застосовувати": "naruszenia tolerancji — nie stosować bez ustępstw",
+    "ємність аркуша": "pojemność arkusza",
+    "індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct у вхідному файлі": "tolerancja indywidualna — kolumny PartTolPlusPct / PartTolMinusPct w skoroszycie wejściowym",
+    "немає листа": "brak arkusza",
+    "Закуповувати додаткові кліше конгреву": "Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego",
+    "Макс. позицій на аркуші (конгрев)": "Maks. pozycji na arkuszu (tłoczenie wypukłe)",
+    "Скільки кліше конгреву докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях»": "Ile klisz do tłoczenia wypukłego dokupić: zob. kolumnę „Klisze do tłoczenia wypukłego do zakupu” na arkuszu „Podsumowanie elementów”",
+    "«К-сть кліше конгреву»: позицій деталі на типі не більше": "„Pozycje klisz do tłoczenia wypukłego”: pozycje elementu na rozkładzie jej nie przekraczają",
+    "«Докупити кліше конгреву» = макс. позицій на одному типі − кліше конгреву з входу; без закупівлі — 0": "„Klisze do tłoczenia wypukłego do zakupu” = maks. pozycji na jednym rozkładzie − klisze do tłoczenia z wejścia; bez zakupu — 0",
+    "закупівля кліше конгреву: так": "zakup klisz do tłoczenia wypukłego: tak",
+    "закупівля кліше конгреву: ні": "zakup klisz do tłoczenia wypukłego: nie",
+    "немає колонок «Докупити кліше конгреву»": "brak kolumn „Klisze do tłoczenia wypukłego do zakupu”",
+    "(іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (dla innego użytkownika: umieść obok programu — ma pierwszeństwo przed settings.json)",
+    "Ваші збережені налаштування буде перезаписано стандартними.": "\nZapisane ustawienia zostaną zastąpione domyślnymi.",
+    "Не вдалося запустити установник:": "Nie udało się uruchomić instalatora:\n\n:",
+    "Не вдалося перевірити мережеву папку оновлень:": "Nie udało się sprawdzić sieciowego folderu aktualizacji:\n\n:",
+    "Не вдалося підготувати оновлення:": "Nie udało się przygotować aktualizacji:\n\n:",
+    "Не вдалося підготувати установник:": "Nie udało się przygotować instalatora:\n\n:",
+    "Не знайдено компонент установлення:": "Nie znaleziono składnika instalacyjnego:\n:",
+    "Не передавайте його в друк — див. лист «Самоперевірка».": "\nNie przekazuj go do druku — zobacz arkusz „Autokontrola”.",
+    "Результат": "Wynik: ",
+    "бежевий": "beżowy",
+    "блакитний": "jasnoniebieski",
+    "бордовий": "bordowy",
+    "бронзовий": "brązowy (metaliczny)",
+    "бурштиновий": "bursztynowy",
+    "білий": "biały",
+    "бірюзовий": "turkusowy",
+    "жовтий": "żółty",
+    "зелений": "zielony",
+    "коричневий": "brązowy",
+    "малиновий": "malinowy",
+    "перламутровий": "perłowy",
+    "помаранчевий": "pomarańczowy",
+    "рожевий": "różowy",
+    "синій": "niebieski",
+    "сірий": "szary",
+    "фіолетовий": "fioletowy",
+    "червоний": "czerwony",
+    "індивідуальний допуск": "tolerancja indywidualna elementu"
+  },
+  "timing_stages": {
+    "selfcheck": "Autokontrola",
+    "calculation_variants": "Warianty obliczeń",
+    "group_blocking": "Blokowanie grup",
+    "alternative_layouts": "Alternatywne rozkłady",
+    "blockers": "Przeszkody",
+    "input_and_norms": "Dane wejściowe i normy",
+    "heuristic": "Heurystyka",
+    "exact_model": "Model dokładny według grup",
+    "type_removal_advisor": "Doradca redukcji typów",
+    "type_cost": "Koszt typu rozkładu",
+    "excel_result": "Wynik Excel",
+    "pdf_export": "Schematy PDF"
+  },
+  "rules": {
+    "rule.selfcheck": "Autokontrola",
+    "rule.variants": "Warianty obliczeń",
+    "rule.group_blocking": "Blokowanie grup",
+    "rule.alternative_layouts": "Alternatywne rozkłady",
+    "rule.stage_timing": "Czasy etapów",
+    "rule.vd_lacquer": "Lakier wodny",
+    "rule.stock": "Elementy magazynowe",
+    "rule.sheet_geometry": "Geometria arkusza",
+    "rule.sides": "Awers i rewers",
+    "rule.colors": "Liczba i nazwy kolorów",
+    "rule.cmyk_pantone": "Mieszanie CMYK i Pantone na jednym arkuszu",
+    "rule.uf_lacquer": "Lakier UV z elementami bez UV",
+    "rule.foil_none_mix": "Folia i elementy bez folii na jednym arkuszu",
+    "rule.foil_material_mix": "Różne materiały folii na jednym arkuszu",
+    "rule.foil_cliche_mix": "Elementy folii w jednym pasie",
+    "rule.emboss": "Tłoczenie wypukłe na arkuszu",
+    "rule.deboss": "Tłoczenie wklęsłe na arkuszu",
+    "rule.partial_sheet": "Częściowy arkusz resztkowy",
+    "rule.tolerance": "Tolerancja nakładu",
+    "rule.makeready": "Normy przygotowania maszyny",
+    "rule.foil_positions": "Pozycje folii na element na arkuszu",
+    "rule.foil_die_purchase": "Zakup klisz do foliowania",
+    "rule.foil_flows": "Pasy folii (limit maszyny)",
+    "rule.sheet_quantity": "Liczba arkuszy (automatycznie)",
+    "rule.max_sheet_types_per_part": "Maksymalna liczba typów rozkładu na element",
+    "rule.optimization_order": "Kolejność optymalizacji i solwery",
+    "rule.solver_time_limits": "Limity czasu solwera",
+    "rule.type_reserve_advisor": "Rezerwa typów i doradca",
+    "rule.type_cost": "Koszt rozkładu",
+    "rule.layout_pool": "Pula rozkładów",
+    "rule.lower_bound_sheet_types": "Dolna granica typów rozkładu",
+    "rule.reproducibility_cache": "Powtarzalność i pamięć podręczna",
+    "rule.layout_refinement": "Dopracowanie dwóch lub trzech rozkładów",
+    "rule.calculation_modes": "Tryby obliczeń",
+    "rule.conflicting_switches": "Konfliktujące przełączniki",
+    "rule.blockers": "Co utrudnia poprawę",
+    "rule.part_tolerance": "Tolerancja indywidualna elementu",
+    "rule.input_values": "Nakład, lakiery i puste wartości",
+    "rule.app_settings_only": "Parametry ustawiane tylko w aplikacji",
+    "rule.emboss_positions": "Pozycje elementu z tłoczeniem wypukłym na arkuszu",
+    "rule.emboss_die_purchase": "Zakup klisz do tłoczenia wypukłego"
+  },
+  "ui_text": {
+    "Самоперевірка": "Autokontrola",
+    "Деталь": "Element",
+    "№": "Nr",
+    "Чистих аркушів": "Arkusze netto",
+    "Так": "Tak",
+    "Ні": "Nie",
+    "Дозволено": "Dozwolone",
+    "Заборонено": "Zabronione",
+    "Тільки однорідний аркуш": "Tylko arkusz jednorodny",
+    "Один елемент + без конгреву": "Jeden element bez tłoczenia",
+    "Будь-який мікс": "Dowolna mieszanka",
+    "Світла": "Lekki",
+    "Легкий": "Lekki",
+    "Середній": "Średni",
+    "Важкий": "Ciężki",
+    "Ручний": "Ręczny",
+    "Аркуш": "Arkusz",
+    "Мова": "Język",
+    "Тема": "Motyw",
+    "Масштаб інтерфейсу": "Skala interfejsu",
+    "Перевірити оновлення": "Sprawdź aktualizacje",
+    "Перевірка оновлень": "Sprawdź aktualizacje",
+    "Як у системі": "Systemowy",
+    "Темна": "Ciemny",
+    "Розрахунок": "Obliczenia",
+    "Параметри": "Parametry",
+    "Що змінено": "Co nowego",
+    "Калькулятор розкладки": "Kalkulator planowania druku",
+    "версія": "Wersja",
+    "Вхідний Excel": "Skoroszyt wejściowy",
+    "Вхідний файл": "Skoroszyt wejściowy",
+    "Файл норм приладки": "Plik norm przygotowania maszyny",
+    "Папка результату": "Folder wyników",
+    "Вибрати": "Przeglądaj",
+    "Побудувати план друку": "Utwórz plan druku",
+    "Скасувати розрахунок": "Anuluj obliczenia",
+    "Зупинка…": "Zatrzymywanie…",
+    "Підсумок останнього розрахунку": "Podsumowanie ostatnich obliczeń",
+    "Перевірити вхідний файл": "Sprawdź skoroszyt wejściowy",
+    "Застосувати варіант…": "Zastosuj alternatywę…",
+    "Порівняти результати…": "Porównaj wyniki…",
+    "Шаблон вхідного файлу…": "Szablon pliku wejściowego…",
+    "Опис умов обробки": "Reguły przetwarzania",
+    "Відкрити результат": "Otwórz wynik",
+    "Відкрити PDF схем": "Otwórz PDF schematów",
+    "Відкрити output": "Otwórz folder wyników",
+    "Відкрити logs": "Otwórz dzienniki",
+    "Файл налаштувань": "Plik ustawień",
+    "Журнал": "Dziennik",
+    "Фарби і лаки": "Farby i lakiery",
+    "Фольга і тиснення": "Folia i tłoczenie",
+    "Тираж, допуск, приладка": "Nakład, tolerancja, przygotowanie maszyny",
+    "Розв’язувач і час": "Solwer i czas",
+    "Режим розрахунку": "Tryb obliczeń",
+    "Орієнтовно": "Szacunek",
+    "Скасувати": "Anuluj",
+    "Зберігати мої налаштування": "Zapamiętaj moje ustawienia",
+    "Відновити налаштування за замовчуванням": "Przywróć ustawienia domyślne",
+    "Очистити кеш розв’язків": "Wyczyść pamięć podręczną solwera",
+    "Закрити": "Zamknij",
+    "Застосувати вибраний": "Zastosuj wybrane",
+    "Сценарій": "Scenariusz",
+    "Типів": "Rozkłady",
+    "Порушень": "Naruszenia",
+    "Оцінка": "Ocena",
+    "Рівень": "Poziom",
+    "Рядок": "Wiersz",
+    "Повідомлення": "Komunikat",
+    "Що зробити": "Działanie",
+    "Потоків на аркуші (довга сторона)": "Pasów na arkusz (dłuższy bok)",
+    "Деталей у потоці (коротка сторона)": "Elementów w pasie (krótszy bok)",
+    "Мінімум чистих аркушів одного типу": "Minimum arkuszy netto na typ rozkładu",
+    "Мікс CMYK і Pantone на одному аркуші": "Mieszaj CMYK i Pantone na jednym arkuszu",
+    "Мікс УФ-лаку з деталями без УФ": "Mieszaj elementy z lakierem UV i bez UV",
+    "Debossing на аркуші": "Tłoczenie wklęsłe na arkuszu",
+    "Конгрев на аркуші": "Tłoczenie wypukłe na arkuszu",
+    "Допуск угору, %": "Tolerancja nadwyżki, %",
+    "Допуск униз, %": "Tolerancja niedoboru, %",
+    "Допуск діє не більше ніж для N деталей": "Stosuj tolerancję dla najwyżej N elementów",
+    "Враховувати норми приладки": "Uwzględniaj normy przygotowania maszyny",
+    "Закуповувати додаткові кліше тиснення фольгою": "Zezwalaj na zakup dodatkowych klisz do foliowania",
+    "Неповний залишковий аркуш (порожні позиції)": "Częściowy arkusz resztkowy (puste pozycje)",
+    "Деталі на склад: без ліміту допуску вгору": "Elementy magazynowe: bez limitu tolerancji nadwyżki",
+    "Деталі на склад (перелік)": "Elementy magazynowe (lista)",
+    "Кеш розв’язків": "Pamięć podręczna solwera",
+    "Разом із деталями без Debossing": "Można mieszać z elementami bez tłoczenia wklęsłego",
+    "У стовпці лише один елемент": "Jeden element folii w pasie",
+    "Один елемент і деталі без фольги": "Jeden element folii i elementy bez folii",
+    "Різні елементи фольги + елементи без фольги": "Różne elementy folii i elementy bez folii",
+    "Скасовано користувачем.": "Anulowano przez użytkownika.",
+    "Розрахунок скасовано": "Obliczenia anulowane",
+    "Помилка": "Błąd",
+    "Калькулятор розкладки\nверсія 3.8.0": "Kalkulator planowania druku\nWersja 3.8.0",
+    "Доступне оновлення": "Dostępna aktualizacja",
+    "Автооновлення": "Automatyczne aktualizacje",
+    "У вас установлена актуальна версія.": "Masz najnowszą wersję.",
+    "Автооновлення доступне у portable EXE-збірці.": "Automatyczne aktualizacje są dostępne w przenośnej wersji EXE.",
+    "Доступна нова версія програми.": "Dostępna jest nowa wersja.",
+    "Поточна версія:": "Bieżąca wersja:",
+    "Зміни:": "Zmiany:",
+    "Зменшити масштаб (Ctrl + −)": "Zmniejsz skalę (Ctrl + −)",
+    "Збільшити масштаб (Ctrl + +)": "Zwiększ skalę (Ctrl + +)",
+    "Стандартні ліміти": "Domyślne limity",
+    "Оновити перелік з вхідного файла": "Odśwież listę ze skoroszytu wejściowego",
+    "Що буде застосовано": "Zmiany do zastosowania",
+    "Поточний результат": "Bieżący wynik",
+    "Основний результат": "Wynik główny",
+    "Варіанти: паралельних процесів (0 = авто)": "Warianty: procesy równoległe (0 = automatycznie)",
+    "Варіанти: пар перемикачів, не більше": "Warianty: maksymalna liczba par przełączników",
+    "Альтернативних розкладок (на групу)": "Alternatywne rozkłady na grupę",
+    "Альтернативи: аркушів не більше ніж +%": "Alternatywy: maksymalna liczba dodatkowych arkuszy, %",
+    "Варіанти розрахунку: ліміт на одну групу, с": "Warianty obliczeń: limit czasu na grupę, s",
+    "«Що заважає»: ліміт на одну перевірку, с": "„Co to utrudnia?”: limit czasu na kontrolę, s",
+    "Пул розкладок і головна модель вибору": "Pula rozkładów i model wyboru głównego",
+    "Аналіз «Що заважає»": "Analiza „Co to utrudnia?”",
+    "Ядер процесора: ": "Rdzenie procesora: ",
+    "Різні кольори в одному потоці — заборонено.": "Różne kolory folii w jednym pasie są niedozwolone.",
+    "Від 1 до 7": "Od 1 do 7",
+    "Введіть числа секунд": "Wpisz wartości czasu w sekundach",
+    "Наприклад": "Na przykład",
+    "0 = без обмеження": "0 = bez ograniczeń",
+    "«Варіанти розрахунку»:": "„Warianty obliczeń”:",
+    "Варіанти: пошук мінімального N / допуску": "Warianty: szukanie minimalnego N / tolerancji",
+    "с": "s",
+    "наприклад 15 або 0,5": "na przykład 15 lub 0,5",
+    "Неактивне: «Альтернативних розкладок» = 0": "Niedostępne: „Alternatywne rozkłady” = 0",
+    "Тьмяне": "Niedostępne",
+    "Потік = стовпець": "Pas to kolumna",
+    "Виберіть рядок.": "Wybierz wiersz.",
+    "Виберіть рівно два файли (Ctrl + клік).": "Wybierz dokładnie dwa pliki (Ctrl + kliknięcie).",
+    "Перевірте дані. Деталі — у logs та у звіті.\n\n": "Sprawdź dane wejściowe. Szczegóły w dziennikach i raporcie.\n\n",
+    "PDF ще не створено — запустіть розрахунок.": "Plik PDF nie został jeszcze utworzony. Najpierw uruchom obliczenia.",
+    "Не вдалося записати user_settings.json": "Nie udało się zapisać user_settings.json",
+    "Файл не знайдено: ": "Nie znaleziono pliku: ",
+    "Вибір файла": "Wybierz plik",
+    "Файл результату": "Skoroszyt wyników",
+    "Виберіть ДВА файли результату": "Wybierz DWA skoroszyty wyników",
+    "Шаблон вхідного файлу": "Szablon wejściowy",
+    "PDF схем": "PDF schematów",
+    "Обробку зупинено": "Przetwarzanie zatrzymane",
+    "Мої налаштування": "Moje ustawienia",
+    "Зберегти settings.json": "Zapisz settings.json",
+    "Перевірка вхідного файла": "Sprawdzenie skoroszytu wejściowego",
+    "Калькулятор прочитав": "Kalkulator odczytał",
+    "Відновлено налаштування за замовчуванням.": "Przywrócono ustawienia domyślne.",
+    "Зупинка розрахунку…": "Zatrzymywanie obliczeń…",
+    "Результат: ": "Wynik: ",
+    "Метод: ": "Metoda: ",
+    "Порівняння: ": "Porównanie: ",
+    "Виберіть папку результату.": "Wybierz folder wyników.",
+    "Застосуйте параметри варіанта": "Zastosuj ustawienia alternatywy",
+    "Файл: ": "Plik: ",
+    "Порівняти результати": "Porównaj wyniki",
+    "Правила останнього запуску": "Reguły ostatniego uruchomienia",
+    "Розрахунок триває": "Obliczenia trwają",
+    "Створено два файли:\n": "Utworzono dwa pliki:\n",
+    "\nПапка: ": "\nFolder: ",
+    "settings.json: header_row — ціле число від 1": "settings.json: header_row musi być liczbą całkowitą nie mniejszą niż 1",
+    "Не заповнено: ": "Brak wymaganych wartości: ",
+    "Введіть число": "Wpisz liczbę",
+    "неможливе за поточних параметрів — ": "jest niemożliwe przy bieżących ustawieniach — ",
+    "вибрано: ": "wybrano: ",
+    " (не діє: «Деталі на склад» = Ні)": " (nieaktywne: „Elementy magazynowe” = Nie)",
+    "до ~": "do ok.",
+    " на кожну групу деталей + доуточнення ": " na grupę elementów + dopracowanie ",
+    "; варіанти — до ~": "; warianty — do ok.",
+    " на групу у сценарії": " na grupę w każdym scenariuszu",
+    "Типів аркушів: ": "Typy rozkładu: ",
+    " (нижня межа ": " (dolna granica ",
+    "; мінімум доведено: ": "; minimum udowodnione: ",
+    ") · чистих аркушів: ": ") · arkusze netto: ",
+    " · порушень: ": " · naruszenia: ",
+    " типів, ": " rozkładów, ",
+    "Час: ": "Czas: ",
+    " — ": " — ",
+    " с (": " s (",
+    " %)": " %)",
+    " · CP-SAT викликів: ": " · wywołania CP-SAT: ",
+    ", ліміт вичерпано: ": ", osiągnięto limit czasu: ",
+    "Відтворюваний результат (детермінований режим)": "Powtarzalny wynik (tryb deterministyczny)",
+    "Не передайте його в друк — див. лист «Самоперевірка»": "Nie przekazuj do druku — zobacz arkusz „Autokontrola”",
+    "Завантажити й установити оновлення зараз? Програма перезапуститься; налаштування, шаблони, вхідні/вихідні дані та журнали буде збережено.": "Pobrać i zainstalować aktualizację teraz? Aplikacja uruchomi się ponownie; ustawienia, szablony, dane wejściowe/wyjściowe i dzienniki zostaną zachowane.",
+    "Спочатку дочекайтеся завершення розрахунку, а потім установлюйте оновлення.": "Poczekaj na zakończenie obliczeń przed instalacją aktualizacji.",
+    "Установлення доступне лише у portable EXE-збірці Windows.": "Instalacja jest dostępna tylko w przenośnej wersji EXE dla systemu Windows.",
+    "Не вдалося визначити EXE-файл програми для перезапуску.": "Nie udało się ustalić pliku EXE aplikacji do ponownego uruchomienia.",
+    "Потрібно повторно розпакувати повний пакет програми.": "Trzeba ponownie rozpakować pełny pakiet aplikacji.",
+    "Скинути до 100 % (Ctrl + 0). Ctrl + колесо миші — змінити масштаб.\nМасштаб і тема зберігаються, якщо увімкнено «Зберігати мої налаштування».": "Przywróć 100% (Ctrl + 0). Ctrl + kółko myszy zmienia skalę.\nSkala i motyw są zapisywane, gdy włączone jest „Zapamiętaj moje ustawienia”.",
+    "Зупиняє розрахунок на будь-якому етапі. Частково записані файли цього запуску видаляються.": "Zatrzymuje obliczenia na dowolnym etapie. Częściowo zapisane pliki tego uruchomienia są usuwane.",
+    "Тут з’являться кількість типів, порушення і найкращі варіанти після розрахунку.": "Liczba typów rozkładu, naruszenia i najlepsze alternatywy pojawią się tutaj po obliczeniach.",
+    "За кілька секунд, без розрахунку: повтори назв, порожні тиражі, підозрілі лаки й фольга, завелика кількість фарб — усі рядки одразу.": "Szybka kontrola bez obliczeń: duplikaty nazw, puste nakłady, podejrzane lakiery lub folia oraz zbyt wiele kolorów.",
+    "Вибрати рядок з листа «Варіанти розрахунку» — його параметри копіюються у вкладку «Параметри».": "Wybierz wiersz z arkusza „Warianty obliczeń”, aby skopiować jego ustawienia na kartę Parametry.",
+    "Вибрати два файли PrintPlan_*.xlsx — що змінилось: типи, тиражі, розміщення деталей.": "Wybierz dwa pliki PrintPlan_*.xlsx, aby porównać typy rozkładu, nakłady i rozmieszczenie elementów.",
+    "Різні елементи фольги, крім деталей без фольги": "Różne elementy folii; bez elementów bez folii",
+    "Максимум фарб на аркуші (без лаку ВД, не більше 7)": "Maksymalna liczba farb na arkusz (bez lakieru wodnego; maks. 7)",
+    "Деталі з лицем і зворотом разом із деталями без звороту": "Mieszaj elementy z awersem i rewersem z elementami tylko z awersem",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього": "Mieszaj elementy z drugim przejściem lakieru wodnego i bez niego",
+    "Мікс деталей із ВД-лаком 2-го прогону та без нього. Заборонено (стандартно): на одному аркуші всі деталі мають 2-й прогін з однаковим лаком або всі без нього. Дозволено: лак 2-го прогону може бути лише на частині деталей; два різні лаки 2-го прогону все одно несумісні.": "Lakier wodny, 2. przejście. Zabronione (domyślnie): wszystkie elementy na arkuszu muszą mieć ten sam lakier w 2. przejściu albo żaden. Dozwolone: tylko część elementów może wymagać 2. przejścia, ale dwa różne lakiery w 2. przejściu nadal są niekompatybilne.",
+    "Колонки Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: після «+» — зворот. Дозволено (стандартно): деталі зі зворотом разом із деталями без звороту.": "W kolumnach Colors, obu kolumnach lakieru wodnego i Lacquer_UF tekst po „+” opisuje rewers. Domyślnie dozwolone: elementy drukowane na rewersie mogą dzielić arkusz z elementami tylko z awersem.",
+    "Мікс деталей з тисненням фольгою і деталей без тиснення фольгою на аркуші": "Mieszaj elementy z foliowaniem i bez foliowania na arkuszu",
+    "Різні матеріали фольги (срібна + золота) на одному аркуші": "Różne materiały folii (srebrna + złota) na jednym arkuszu",
+    "Елементи фольги (кліше) в одному потоці (стовпці)": "Elementy folii (klisze) w jednym pasie (kolumnie)",
+    "Максимум типів аркушів для однієї деталі (0 = без обмеження)": "Maksymalna liczba typów rozkładu na element (0 = bez ograniczeń)",
+    "Потоків CP-SAT (детермінований режим — фіксовано)": "Wątki CP-SAT (stałe w trybie deterministycznym)",
+    "Основний розрахунок: ліміт на одну групу деталей, с": "Obliczenia główne: limit czasu na grupę elementów, s",
+    "Порадник «що прибере тип»: ліміт на один варіант, с": "Doradca „Usuń typ rozkładu”: limit czasu na opcję, s",
+    "Варіанти: доуточнення аркушів після мінімуму типів, с": "Warianty: dopracowanie liczby arkuszy po minimalizacji typów rozkładu, s",
+    "«Ціна типів»: ліміт на одну кількість типів, с": "„Koszt typu rozkładu”: limit czasu na liczbę typów, s",
+    "Доуточнення 2–3 типів: ліміт на групу, с (0 = вимкнено)": "Dopracowanie 2–3 typów rozkładu: limit czasu na grupę, s (0 = wyłączone)",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Słaby komputer (do 4 rdzeni, 8 GB RAM): krótsze limity i 4 wątki. Warianty nadal liczą się równolegle. Pula rozkładów i dopracowanie są włączone, więc liczba typów rozkładu zwykle jest taka sama jak w trybie Średnim; liczba arkuszy może być nieco większa.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Typowy komputer biurowy (4–8 rdzeni): ustawienia zrównoważone. Domyślne.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Wydajny komputer (8+ rdzeni, 16+ GB): dłuższe limity, 16 wątków, więcej dopracowania, 3 alternatywy i więcej par przełączników — lepsze wyniki i więcej opcji; obliczenia trwają kilka razy dłużej.",
+    "Усі ліміти й кількості задаєте самі (поля нижче стають активними).": "Ustaw wszystkie limity i liczby ręcznie (pola poniżej stają się edytowalne).",
+    "Легкий / Середній / Важкий — ліміти часу, потоки CP-SAT, кількість альтернатив і пар задає режим (поля нижче тьмяні). Ручний — поля нижче редагуєте самі.\nРежим не залежить від ядер ПК, тому той самий режим дає той самий результат на будь-якому ПК (слабкий ПК рахує довше). Рекомендація за ядрами — праворуч.": "Ustawienia Lekki / Średni / Ciężki określają limity czasu, wątki CP-SAT, alternatywy i pary przełączników (pola poniżej są tylko do odczytu). W trybie Ręcznym edytuj pola poniżej.\nTryb nie zależy od liczby rdzeni procesora, więc ten sam tryb daje ten sam wynik na każdym komputerze; wolniejszy komputer liczy dłużej. Zalecenie według liczby rdzeni widać po prawej.",
+    "Ліміти часу точних розв’язувачів. Більший ліміт — точніший результат (менше аркушів до видачі),\nале довший розрахунок. Кількість типів зазвичай доводиться за секунди.": "Limity czasu solwerów dokładnych. Wyższy limit może poprawić wynik (mniej arkuszy do wydania),\nale wydłuża obliczenia. Liczbę typów rozkładu zwykle udowadnia się w kilka sekund.",
+    "Деталі на склад (галочками, перелік з вхідного файла):": "Elementy magazynowe (zaznacz elementy z arkusza wejściowego):",
+    "Позначте галочками «ходові» деталі, які можна друкувати понад замовлення без ліміту допуску вгору (надлишок — на склад). Діє, якщо «Деталі на склад» = Так.": "Wybierz elementy magazynowe, które można drukować powyżej zamówionej ilości bez limitu tolerancji nadwyżki (nadwyżka trafia do magazynu). Działa, gdy „Elementy magazynowe” = Tak.",
+    "Пошук мінімального N і мінімального допуску угору / униз, які прибирають порушення або тип.": "Szuka minimalnego N oraz minimalnej tolerancji nadwyżki/niedoboru, które usuwają naruszenia lub jeden typ rozkładu.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nЛіміт фарб, CMYK / Pantone, кожен прогін лаку ВД і УФ перевіряються окремо для кожної сторони.": "W skoroszycie wejściowym „+” w kolumnach Colors / lakier wodny 1. przejście / lakier wodny 2. przejście / Lacquer_UF oddziela awers (przed „+”) od rewersu (po „+”).\nLimity farb, CMYK/Pantone, każde przejście lakieru wodnego i lakier UV są sprawdzane osobno dla każdej strony.",
+    "Так (стандартно) — однаковий вхід і параметри дають однаковий результат на будь-якому ПК: фіксована кількість потоків CP-SAT і ліміт у «детермінованому» часі. Ні — швидше на багатоядерному ПК, але результат може трохи відрізнятися між запусками.": "Tak (domyślnie): te same dane i ustawienia dają ten sam wynik na każdym komputerze dzięki stałej liczbie wątków CP-SAT i deterministycznym limitom czasu. Nie: szybciej na komputerach wielordzeniowych, ale wyniki mogą się nieznacznie różnić między uruchomieniami.",
+    "Стандартно Ні (v3.6.3): результат залежить лише від вхідного файла і параметрів. Так — найкращі розкладки зберігаються в папці cache поруч із програмою і стають стартом наступного розрахунку того самого замовлення (навіть після зміни параметрів, якщо розкладка допустима).": "Domyślnie: Nie (v3.6.3). Wynik zależy tylko od skoroszytu wejściowego i ustawień. Tak: najlepsze rozkłady są zapisywane w folderze cache obok aplikacji i służą jako punkt wyjścia przy kolejnym obliczeniu tego samego zamówienia (nawet po zmianie ustawień, jeśli rozkład nadal jest poprawny).",
+    "Так — усі знайдені розкладки (евристика, точна модель, кеш, одиночні деталі і пари) збираються в пул, і окрема модель вибирає з них найкращий набір типів і тиражі.": "Tak: wszystkie rozkłady znalezione przez heurystykę, model dokładny, pamięć podręczną, obliczenia dla pojedynczych elementów i par trafiają do puli; osobny model wybiera najlepszą kombinację typów rozkładu i nakładów.",
+    "Так — лист «Що заважає»: яка деталь (або правило) не дає прибрати один тип аркуша.": "Tak: dodaje arkusz „Przeszkody” pokazujący, który element lub reguła uniemożliwia usunięcie typu rozkładu.",
+    "Від 1 до 7: на аркуші не може бути більше 7 фарб (+ окрема секція лаку ВД).": "Od 1 do 7. Na arkuszu może być najwyżej 7 farb (lakier wodny ma osobną sekcję).",
+    "Завжди у відсотках: 15 або 15% = 15 %; 0,5 = 0,5 %. До 999999999 % (фактично без обмеження).": "Zawsze wpisuj wartości w procentach: 15 lub 15% oznacza 15%; 0,5 oznacza 0,5%. Do 999 999 999% (praktycznie bez ograniczeń).",
+    "Завжди у відсотках. 0 = недодрук заборонено; 100 і більше — недодрук до 1 шт (деталь не може бути 0 шт).": "Zawsze wpisuj wartość w procentach. 0 zabrania niedoborów; 100 lub więcej pozwala drukować nawet 1 egzemplarz (element nie może mieć nakładu zero).",
+    "Допуск діє лише для N деталей (програма сама вибирає яких); решта — точно в кількість.\nПідказки, що саме прибере тип, — листи «Резерв типів», «Блокування груп», «Ціна типів».": "Tolerancja dotyczy najwyżej N elementów (program wybiera które); wszystkie pozostałe są drukowane dokładnie w zamówionej ilości.\nSugestie znajdziesz w arkuszach „Rezerwa typów”, „Blokowanie grup” i „Koszt typów”.",
+    "Розкладка деталей по аркушах. Вхідний файл не змінюється — результат створюється окремим файлом.": "Rozmieszcza elementy na arkuszach. Skoroszyt wejściowy nie jest zmieniany — wynik jest zapisywany w osobnym pliku.",
+    "Так — вибрані нижче «ходові» деталі можна друкувати понад замовлення без обмеження допуску вгору (надлишок — на склад, у N не рахується).\nНі (стандартно) — для всіх деталей діє звичайний допуск.": "Tak: wybrane elementy magazynowe można drukować powyżej zamówionej ilości bez limitu tolerancji nadwyżki; nadwyżka trafia do magazynu i nie wlicza się do N.\nNie (domyślnie): dla pozostałych elementów obowiązuje zwykła tolerancja.",
+    "Ні (стандартно) — діє ліміт колонки «К-сть елементів тиснення фольгою»: деталь займає на аркуші не більше позицій, ніж є кліше.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з фольгою («Колір фольги» або стара Foil).": "Nie (domyślnie): kolumna „Pozycje klisz do foliowania” ogranicza liczbę pozycji elementu na arkuszu do liczby klisz.\nTak wyłącza to ograniczenie i pozwala dokupić klisze; liczba do zakupu pojawia się w kolumnie „Zakup klisz do foliowania” w arkuszu „Podsumowanie elementów”.\nKolumna dotyczy tylko elementów z folią (kolumna „Kolor folii” lub dawna Foil).",
+    "Альтернатива може мати аркушів (з приладкою) більше за основний результат не більше ніж на цей відсоток.": "Alternatywa może zużyć do tylu procent więcej arkuszy (łącznie z przygotowaniem maszyny) niż wynik główny.",
+    "У вхідному файлі «+» у Colors / ВД лак 1-ий прогін / ВД-лак 2-ий прогін / Lacquer_UF: до «+» — лице, після — зворот.\nКожен прогін лаку ВД, ліміт фарб, CMYK / Pantone і УФ перевіряються окремо для кожної сторони.": "W skoroszycie wejściowym „+” w kolumnach Colors, lakieru wodnego 1. i 2. przejścia oraz Lacquer_UF oddziela awers (przed „+”) od rewersu (po „+”).\nKażde przejście lakieru wodnego, limit farb, CMYK/Pantone i lakier UV są sprawdzane osobno dla każdej strony.",
+    "Увімкнено: ваші параметри, ліміти часу, масштаб і тема зберігаються в user_settings.json і при наступному запуску мають пріоритет над стандартними (settings.json).\nВимкнено: програма щоразу стартує зі стандартних налаштувань.": "Włączone: Twoje ustawienia, limity czasu, skala i motyw są zapisywane w user_settings.json i następnym razem mają pierwszeństwo przed domyślnymi (settings.json).\nWyłączone: aplikacja za każdym razem startuje z ustawieniami domyślnymi.",
+    "Повертає всі поля до стандартних значень (settings.json). Потрібне підтвердження.": "Przywraca wszystkim polom wartości domyślne (settings.json). Wymaga potwierdzenia.",
+    "Видаляє збережені розкладки (папка cache). Наступний розрахунок почнеться з нуля.": "Usuwa zapisane rozkłady z folderu cache. Następne obliczenie rozpocznie się od zera.",
+    "Створює в обраній папці зразок вхідного файла (Excel з прикладами всіх допустимих варіантів значень у кожній колонці) і опис умов його формування (.md) — щоб передати ШІ для перетворення таблиць менеджерів у формат калькулятора.": "Tworzy w wybranym folderze szablon skoroszytu wejściowego z przykładami poprawnych wartości w każdej kolumnie oraz opis warunków (.md). Pliki można przekazać AI, aby przekonwertowało tabele kierowników na format kalkulatora.",
+    "Відкриває папку програми і виділяє файл параметрів (user_settings.json або settings.json),\nщоб передати його іншому користувачу для звірки результатів.": "Otwiera folder aplikacji i zaznacza plik ustawień (user_settings.json lub settings.json), aby można go przekazać innemu użytkownikowi do porównania wyników.",
+    "Колонка «Колір фольги» (або стара Foil). Рівень АРКУША: Дозволено — на аркуші деталі з фольгою і без; Заборонено — аркуш лише з фольгою або лише без неї.\nЯк деталі без фольги стоять у стовпцях — задає «Елементи фольги в одному потоці».": "Kolumna „Kolor folii” (lub dawna Foil). Poziom ARKUSZA: Dozwolone — elementy z folią i bez folii mogą dzielić arkusz; Zabronione — arkusz zawiera albo tylko elementy z folią, albo tylko bez folii.\nTo, czy elementy bez folii mogą dzielić pas, określa ustawienie „Elementy folii w jednym pasie”.",
+    "Матеріал фольги — колонка «Колір фольги», нормалізується за довідником (Срібний / Silver → срібна). В одному потоці завжди один матеріал.": "Materiał folii pochodzi z kolumny „Kolor folii” i jest normalizowany według słownika materiałów (na przykład srebrna). Pas zawsze używa jednego materiału.",
+    "Потік = стовпець по ширшій стороні. Різні кольори в одному стовпці — заборонено завжди.\n«У стовпці лише один елемент» — тільки той самий елемент.\n«Один елемент і деталі без фольги» — один елемент, решта — деталі без фольги.\n«Різні елементи фольги, крім деталей без фольги» — різні елементи, але без деталей без фольги.\n«Різні елементи фольги + елементи без фольги» (стандартно) — усе разом.\nЯкщо кліше замало на повний стовпець (перший і третій режими) — потрібна закупівля кліше або неповний аркуш.": "Pas to kolumna wzdłuż dłuższego boku arkusza. Różne kolory folii nigdy nie mogą dzielić pasa.\n„Jeden element folii w pasie” dopuszcza tylko ten sam element.\n„Jeden element folii i elementy bez folii” dopuszcza jeden element oraz elementy bez folii.\n„Różne elementy folii; bez elementów bez folii” dopuszcza różne elementy, ale bez elementów bez folii.\n„Różne elementy folii i elementy bez folii” (domyślnie) dopuszcza wszystko razem.\nJeśli klisz nie wystarcza do wypełnienia pasa (tryby pierwszy i trzeci), dokup klisze lub dopuść częściowy arkusz.",
+    "Деталі лише з CMYK разом із деталями з Pantone.": "Pozwala elementom używającym tylko farb CMYK dzielić arkusz z elementami z Pantone.",
+    "Колонка Lacquer_UF. Два різні УФ-лаки на аркуші заборонені завжди.": "Kolumna Lacquer_UF. Dwa różne lakiery UV nigdy nie mogą występować na tym samym arkuszu.",
+    "Колонка Embossing. Однорідний: усі з одним кліше або всі без; Один елемент + без конгреву ; Будь-який мікс (стандартно): різні кліше і деталі без конгреву.": "Kolumna Embossing. Jednorodny: wszystkie elementy używają tej samej klisze albo żaden. Jeden element i bez tłoczenia: jedna klisza może występować razem z elementami bez tłoczenia. Dowolna mieszanka (domyślnie): różne klisze i elementy bez tłoczenia mogą dzielić arkusz.",
+    "Колонка Debossing. Однорідний (стандартно): усі з тим самим Debossing або всі без; Разом із деталями без Debossing — можна поєднувати.": "Kolumna Debossing. Jednorodny (domyślnie): wszystkie elementy mają tę samą wartość Debossing albo żaden. Tryb mieszany dopuszcza jedną wartość Debossing razem z elementami bez Debossing.",
+    "Норми з файла норм приладки: % від тиражу типу за кроком тиражу і колірністю.": "Normy przygotowania maszyny z pliku norm: procent nakładu typu rozkładu, zależny od przyrostu nakładu i liczby kolorów.",
+    "Допуск угору / униз діє не більше ніж для стількох деталей на все замовлення; усі інші друкуються ТОЧНО в замовлену кількість. Програма сама вибирає, яким деталям дати допуск.": "Tolerancja nadwyżki/niedoboru dotyczy najwyżej tylu elementów zamówienia. Wszystkie pozostałe są drukowane dokładnie w zamówionej ilości. Program wybiera, które elementy otrzymują tolerancję.",
+    "На скількох різних типах аркушів (T1, T2, …) може стояти одна й та сама деталь. 1 — кожна деталь лише на одному типі аркуша; 0 — без обмеження; стандартно 2. Критерій комбінування: діє в евристиці, точній моделі, варіантах і самоперевірці (V49).": "Maksymalna liczba różnych typów rozkładu (T1, T2, …), na których może występować ten sam element. 1 oznacza jeden typ rozkładu na element; 0 — bez ograniczeń; domyślnie 2. Ograniczenie dotyczy heurystyki, modelu dokładnego, wariantów i autokontroli (V49).",
+    "Лише для ЗАЛИШКОВОГО аркуша: коли деталь сама не заповнює аркуш (напр. 2 кліше фольги) і без неповного аркуша потрібен зайвий тип або порушується допуск.\nТак — дозволено один неповний тип аркуша в групі сумісних деталей; порожні позиції мінімізуються («○ порожня позиція» на схемі).\nНі (стандартно) — решту позицій займають інші сумісні деталі за правилами допуску (N деталей з допуском і «Деталі на склад»).": "Tylko dla arkusza RESZTKOWEGO: użyj, gdy element nie wypełni arkusza sam (na przykład ma tylko dwie klisze do foliowania), a pełny arkusz wymagałby dodatkowego typu rozkładu lub naruszyłby tolerancję.\nTak dopuszcza jeden niepełny typ rozkładu na grupę zgodnych elementów; puste pozycje są minimalizowane (na schemacie jako „○ pusta pozycja”).\nNie (domyślnie): zgodne elementy wypełniają pozostałe pozycje według reguł tolerancji (N elementów z tolerancją i „Elementy magazynowe”).",
+    "«Неповний залишковий аркуш» — лише для залишку деталі, яка сама не заповнює аркуш (див. підказку поля).": "„Częściowy arkusz resztkowy” dotyczy tylko pozostałego elementu, który nie wypełni arkusza sam (zobacz podpowiedź przy polu).",
+    "«Максимум типів аркушів для однієї деталі» — критерій комбінування: одна й та сама деталь\nстоїть не більше ніж на стількох різних типах аркушів (0 — без обмеження).": "„Maksymalna liczba typów rozkładu na element” ogranicza, na ilu różnych typach rozkładu może występować ten sam element (0 oznacza bez ograniczeń).",
+    "Зупинити розрахунок? Результат цього запуску не буде збережено.": "Zatrzymać obliczenia? Wynik tego uruchomienia nie zostanie zapisany.",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Ten wynik nie ma wariantów (obliczenia uruchomiono bez wariantów).",
+    "Куди зберегти шаблон вхідного файлу і опис умов": "Wybierz, gdzie zapisać szablon wejściowy i opis warunków",
+    "«Деталі на склад» = Так, але не позначено жодної деталі (вкладка «Тираж, допуск, приладка»)": "„Elementy magazynowe” = Tak, ale nie wybrano żadnych elementów (zobacz kartę „Nakład, tolerancja, przygotowanie maszyny”).",
+    "Мої налаштування збережено (user_settings.json).": "Moje ustawienia zapisano (user_settings.json).",
+    "Мої налаштування вимкнено: при наступному запуску — стандартні налаштування.": "„Zapamiętaj moje ustawienia” jest wyłączone; następnym razem zostaną użyte ustawienia domyślne.",
+    "Повернути всі параметри, ліміти часу і структуру даних до стандартних значень?": "Przywrócić wszystkie parametry, limity czasu i strukturę danych do wartości domyślnych?",
+    "Виберіть існуючий Excel-файл (не тимчасовий файл ~$…).": "Wybierz istniejący skoroszyt Excel (nie plik tymczasowy ~$…).",
+    "Параметри застосовано у вкладці «Параметри».\nЗапустіть «Побудувати план друку», щоб отримати повний результат з цими параметрами.": "Ustawienia zastosowano na karcie Parametry.\nUruchom „Utwórz plan druku”, aby uzyskać pełny wynik z tymi ustawieniami.",
+    "Правила для вибраного файла і поточних параметрів": "Reguły dla wybranego skoroszytu i bieżących ustawień",
+    "Розрахунок триває. Скасувати його і вийти з програми?": "Obliczenia nadal trwają. Anulować je i zamknąć aplikację?",
+    "Поточні параметри відрізняються від стандартних (settings.json).\n\nЗберегти їх у user_settings.json і показати цей файл? Буде увімкнено «Зберігати мої налаштування».\nНі — показати стандартний settings.json (він НЕ відповідає поточним параметрам).": "Bieżące ustawienia różnią się od domyślnych (settings.json).\n\nZapisać je w user_settings.json i pokazać ten plik? „Zapamiętaj moje ustawienia” zostanie włączone.\nNie — pokaż domyślny settings.json (NIE odpowiada bieżącym ustawieniom).",
+    "\nПередайте обидва файли ШІ: шаблон показує формат, опис — умови.": "\nPrzekaż oba pliki AI: szablon pokazuje format, a opis wyjaśnia reguły.",
+    "settings.json не знайдено — застосовано стандартні налаштування. Збережіть їх кнопкою «Зберегти settings.json».": "Nie znaleziono settings.json; zastosowano ustawienia domyślne. Zapisz je przyciskiem „Zapisz settings.json”.",
+    "settings.json: порожній заголовок колонки для ": "settings.json: pusty nagłówek kolumny dla ",
+    "settings.json: дві колонки мають однаковий заголовок": "settings.json: dwie kolumny mają ten sam nagłówek",
+    "settings.json: назва листа з деталями (sheets → parts) не може бути порожньою": "settings.json: nazwa arkusza z elementami (sheets → parts) nie może być pusta",
+    "одиниць детермінованого часу (≈ секунд на 8-ядерному ПК; на слабкому ПК довше)": "deterministyczne jednostki czasu (≈ sekundy na komputerze 8-rdzeniowym; dłużej na wolniejszym)",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Najlepsze alternatywy bez naruszeń (zobacz arkusz „Warianty obliczeń”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Aby zastosować ustawienia alternatywy, użyj „Zastosuj alternatywę…”.",
+    "Варіантів без порушень, кращих за основний результат, не знайдено.": "Nie znaleziono alternatyw bez naruszeń, które byłyby lepsze od wyniku głównego.",
+    " викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.": " wywołań solwera zatrzymano po limicie czasu rzeczywistego, a nie deterministycznym; ta część wyniku może się różnić na innym komputerze (zobacz arkusz „Czasy etapów”). Dla CP-SAT ustaw settings.json → solver → det_wall_cap_sec = 0; dla zapasowego PuLP/HiGHS/CBC (bez CP-SAT) zwiększ limit czasu doradcy.",
+    "так": "tak",
+    "ні": "nie",
+    "наприклад 3": "na przykład 3",
+    "Застосувати варіант": "Zastosuj wariant",
+    "введіть числа секунд": "wpisz sekundy jako liczby",
+    "Помилка автооновлення": "Błąd automatycznej aktualizacji",
+    "очікувався JSON-об’єкт": "oczekiwano obiektu JSON",
+    "Не вдалося запустити установник:\n\n": "Nie udało się uruchomić instalatora:\n\n",
+    "Не вдалося підготувати оновлення:\n\n": "Nie udało się przygotować aktualizacji:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Nie udało się przygotować instalatora:\n\n",
+    "Не знайдено компонент установлення:\n": "Nie znaleziono składnika instalacyjnego:\n",
+    "Результат не пройшов самоперевірку: ": "Wynik nie przeszedł autokontroli: ",
+    "Не вдалося прибрати тимчасовий updater": "Nie udało się usunąć tymczasowego programu aktualizującego",
+    "Не вдалося записати журнал автооновлення": "Nie udało się zapisać dziennika aktualizacji",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Nie udało się sprawdzić sieciowego folderu aktualizacji:\n\n",
+    "\nНе передавайте його в друк — див. лист «Самоперевірка».": "\nNie przekazuj go do druku — zobacz arkusz „Autokontrola”.",
+    "\nВаші збережені налаштування буде перезаписано стандартними.": "\nZapisane ustawienia zostaną zastąpione domyślnymi.",
+    "Пари перемикачів, що найбільше змінили результат; 0 = не рахувати.": "Pary przełączników, które najbardziej zmieniły wynik; 0 = nie obliczaj.",
+    "0 = авто: до 4 процесів, по одному на 2 ядра процесора; 1 = послідовно.": "0 = automatycznie: do 4 procesów, po jednym na 2 rdzenie procesora; 1 = kolejno.",
+    "Потоків CP-SAT. У детермінованому режимі саме це число (а не ядра ПК) задає результат.": "Wątki CP-SAT. W trybie deterministycznym wynik określa ta liczba (a nie rdzenie komputera).",
+    "  (іншому користувачу: покласти поруч із програмою — діє з пріоритетом над settings.json)": "  (dla innego użytkownika: umieść obok programu — ma pierwszeństwo przed settings.json)",
+    "Скільки інших розкладок з тією самою кількістю типів показати (лист «Альтернативні розкладки»); 0 = не шукати.": "Ile innych rozkładów z taką samą liczbą typów pokazać (arkusz „Alternatywne rozkłady”); 0 = nie szukaj.",
+    "Для звірки з іншим ПК: «Кеш розв’язків» = Так — старт розрахунку залежить від попередніх запусків на цьому ПК. Для однакового результату на обох ПК поставте «Кеш розв’язків» = Ні (вкладка «Розв’язувач і час») і перерахуйте.": "Do porównania z innym komputerem: „Pamięć podręczna rozwiązań” = Tak — start obliczeń zależy od wcześniejszych uruchomień na tym komputerze. Aby uzyskać identyczne wyniki na obu komputerach, ustaw „Pamięć podręczna rozwiązań” = Nie (karta „Solwer i czas”) i przelicz ponownie.",
+    "Закуповувати додаткові кліше конгреву": "Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego",
+    "Ні (стандартно) — діє ліміт колонки «К-сть кліше конгреву»: деталь займає на аркуші не більше позицій, ніж є кліше конгреву.\nТак — ліміт не діє (кліше докуповуються); скільки докупити — колонка «Докупити кліше конгреву» на листі «Підсумок по деталях».\nЧисло в колонці діє лише для деталей з конгревом (Embossing).": "Nie (domyślnie): kolumna „Pozycje klisz do tłoczenia wypukłego” ogranicza liczbę pozycji elementu na arkuszu do liczby klisz do tłoczenia.\nTak znosi to ograniczenie i pozwala dokupić klisze; liczba do zakupu jest w kolumnie „Klisze do tłoczenia wypukłego do zakupu” na arkuszu „Podsumowanie elementów”.\nKolumna dotyczy tylko elementów z tłoczeniem wypukłym (Embossing).",
+    "Результат не пройшов самоперевірку:": "Wynik nie przeszedł autokontroli: :",
+    "Результат не пройшов самоперевірку": "Wynik nie przeszedł autokontroli: ",
+    "Наприклад 15 або 0,5": "na przykład 15 lub 0,5",
+    " чистих аркушів": " arkuszy netto",
+    "Увага: ": "ostrzeżenie: "
+  },
+  "excel_text": {
+    "Самоперевірка": "Autokontrola",
+    "Деталей": "Elementy",
+    "Деталь": "Element",
+    "Лак ВД 1-ий прогін": "Lakier wodny, 1. przejście",
+    "Лак ВД 2-ий прогін": "Lakier wodny, 2. przejście",
+    "№": "Nr",
+    "Замовлено, шт": "Zamówiono, szt.",
+    "Надруковано, шт": "Wydrukowano, szt.",
+    "Статус": "Status",
+    "Деталі на аркуші (№ назва:позицій)": "Elementy na arkuszu (nr nazwa:pozycje)",
+    "Чистих аркушів": "Arkusze netto",
+    "Так": "Tak",
+    "Ні": "Nie",
+    "Дозволено": "Dozwolone",
+    "Заборонено": "Zabronione",
+    "Ф:": "Fol.:",
+    "К:": "Tł.:",
+    "Деб:": "Wkl.:",
+    "ВД 1:": "LW 1:",
+    "ВД 2:": "LW 2:",
+    "УФ:": "UV:",
+    "Тип аркуша": "Rozkład",
+    "Тип": "Rozkład",
+    "УФ-лак": "Lakier UV",
+    "порожня позиція": "pusta pozycja",
+    "без фольги": "bez folii",
+    "без фарб": "bez farb",
+    "чистих аркушів": "arkuszy netto",
+    "порожніх позицій": "pustych pozycji",
+    "фарб": "farb",
+    "Сценарій": "Scenariusz",
+    "Типів аркушів": "Rozkłady",
+    "Оцінка": "Ocena",
+    "Рівень": "Poziom",
+    "Рядок": "Wiersz",
+    "Повідомлення": "Komunikat",
+    "Деталі на склад (перелік)": "Elementy magazynowe (lista)",
+    "Кеш розв’язків": "Pamięć podręczna solwera",
+    "Є порушення": "Są naruszenia",
+    "ПОМИЛКА": "BŁĄD",
+    "Помилка": "Błąd",
+    "немає": "brak",
+    "Проблем не виявлено": "Nie znaleziono problemów",
+    "Не знайдено": "Nie znaleziono",
+    "НЕПОВНИЙ": "NIEPEŁNY",
+    "Схеми аркушів: позиції деталей незмінні протягом усього тиражу. #№ = номер деталі (легенда праворуч).": "Schematy arkuszy: pozycje elementów pozostają niezmienne przez cały nakład. #nr = numer elementu (legenda po prawej).",
+    "Ф: — тиснення фольгою (заливка — колір фольги, розшифровка в заголовку кожного аркуша і в легенді; білий — без фольги, фіолетовий — колір не розпізнано). К: — конгрев (кліше). ВД 1: / ВД 2: — лаки ВД відповідно першого / другого прогонів на лиці. УФ: — УФ-лак лиця. Синя рамка: суцільна товста — УФ лиця, пунктирна — УФ лише звороту, подвійна — УФ з обох сторін. CMYK: — тріадні фарби деталі (відсутня літера — фарби немає). P: — Pantone. Зв: — фарби звороту; Зв ВД 1: / Зв ВД 2: / Зв УФ: — лаки звороту. Лаки обох сторін — також у заголовку аркуша.": "Fol.: — foliowanie na gorąco (wypełnienie — kolor folii, objaśnienie w nagłówku każdego arkusza i w legendzie; biały — bez folii, fioletowy — kolor nierozpoznany). Tł.: — tłoczenie wypukłe (klisza). LW 1: / LW 2: — lakier wodny 1. / 2. przejścia na awersie. UV: — lakier UV awersu. Niebieska ramka: ciągła — UV na awersie, przerywana — UV tylko na rewersie, podwójna — UV po obu stronach. CMYK: — farby CMYK elementu (brak litery — brak farby). P: — Pantone. REWERS: — farby rewersu; REWERS LW 1: / REWERS LW 2: / REWERS UV: — lakiery rewersu. Lakiery obu stron podano też w nagłówku arkusza.",
+    "Версія програми": "Wersja programu",
+    "Кількість типів аркушів": "Liczba typów rozkładu",
+    "Метод розрахунку": "Metoda obliczeń",
+    "Розв’язувачі (доступні)": "Dostępne solwery",
+    "Розв’язувачі (недоступні)": "Niedostępne solwery",
+    "Ядер процесора": "Rdzenie procesora",
+    "Відтворюваний результат (детермінований режим)": "Powtarzalny wynik (tryb deterministyczny)",
+    "Потоків CP-SAT": "Wątki CP-SAT",
+    "Груп зі стартом із кешу": "Grupy uruchomione z pamięci podręcznej",
+    "Версії розв’язувачів": "Wersje solwerów",
+    "Звірка з іншим ПК": "Porównanie między komputerami",
+    "Розкладок у пулі (усі групи)": "Rozkłady w puli (wszystkie grupy)",
+    "Груп сумісних деталей": "Zgodne grupy elementów",
+    "Нижня межа кількості типів (гарантована)": "Gwarantowana dolna granica liczby typów rozkładu",
+    "Розрив до нижньої межі, типів": "Różnica względem dolnej granicy, typy",
+    "Мінімум типів доведено глобально": "Udowodniono globalne minimum liczby typów",
+    "Типів у евристиці": "Liczba typów z heurystyki",
+    "Кількість порушень": "Liczba naruszeń",
+    "Деталей з тиражем ≠ замовленому (у допуску)": "Elementy z nakładem różnym od zamówionego (w tolerancji)",
+    "Дозволено таких деталей (N)": "Maksymalna liczba elementów z odchyleniem (N)",
+    "Найбільше типів аркушів для однієї деталі (факт)": "Maksymalna liczba rozkładów dla jednego elementu (faktyczna)",
+    "Деталей з надлишком на склад": "Elementy z nadwyżką przekazaną do magazynu",
+    "Надлишок на склад, шт": "Nadwyżka do magazynu, szt.",
+    "Неповних типів аркушів (порожні позиції)": "Rozkłady częściowe (puste pozycje)",
+    "Порожніх позицій усього": "Puste pozycje łącznie",
+    "Докупити кліше фольги усього, шт": "Klisze do foliowania do zakupu łącznie",
+    "Надтираж усього, шт": "Nadwyżka łącznie, szt.",
+    "Недодрук усього, шт": "Niedobór łącznie, szt.",
+    "Перепідбір тиражів після злиття": "Ponowny podział nakładów po scaleniu",
+    "Оброблено деталей": "Przetworzone elementy",
+    "Контрольна сума вхідного файла (SHA-256)": "Suma kontrolna skoroszytu wejściowego (SHA-256)",
+    "Час розрахунку, с": "Czas obliczeń, s",
+    "Орієнтація": "Orientacja",
+    "Code:позицій": "Code:pozycje",
+    "New Item number:позицій": "New Item number:pozycje",
+    "К-сть фарб": "Liczba farb",
+    "Лаки": "Lakiery",
+    "Лак ВД 1-ий прогін: деталі": "Lakier wodny, 1. przejście: elementy",
+    "Лак ВД 2-ий прогін: деталі": "Lakier wodny, 2. przejście: elementy",
+    "УФ-лак: позицій": "Lakier UV: pozycje",
+    "УФ-лак: типи": "Lakier UV: typy",
+    "УФ-лак: деталі": "Lakier UV: elementy",
+    "Фольга: позицій": "Folia: pozycje",
+    "Фольга: матеріали": "Folia: materiały",
+    "Фольга: типи": "Folia: typy",
+    "Фольга: деталі": "Folia: elementy",
+    "Потоків з фольгою": "Pasy folii",
+    "Конгрев: позицій": "Tłoczenie wypukłe: pozycje",
+    "Конгрев: типи": "Tłoczenie wypukłe: typy",
+    "Конгрев: деталі": "Tłoczenie wypukłe: elementy",
+    "Зі зворотом: позицій": "Rewers: pozycje",
+    "Зворот: деталі": "Rewers: elementy",
+    "Debossing: позицій": "Tłoczenie wklęsłe: pozycje",
+    "Debossing: деталі": "Tłoczenie wklęsłe: elementy",
+    "Мінімум за допуском, шт": "Minimum w tolerancji, szt.",
+    "Максимум за допуском, шт": "Maksimum w tolerancji, szt.",
+    "Відхилення, шт": "Różnica, szt.",
+    "Відхилення, %": "Różnica, %",
+    "Допуск деталі, %": "Tolerancja elementu, %",
+    "Типів аркушів з деталлю": "Rozkłady zawierające element",
+    "На типах аркушів": "Na rozkładach",
+    "Кліше фольги (вхід)": "Klisze do foliowania (wejście)",
+    "Макс. позицій на одному типі": "Maks. pozycji na jednym rozkładzie",
+    "Докупити кліше": "Klisze do zakupu",
+    "Група": "Grupa",
+    "Тираж, шт": "Nakład, szt.",
+    "Деталі (№)": "Elementy (nr)",
+    "Типів (евристика)": "Rozkłady (heurystyka)",
+    "Типів (результат)": "Rozkłady (wynik)",
+    "Нижня межа (гарантована)": "Dolna granica (gwarantowana)",
+    "Мінімум групи (точна модель)": "Minimum grupy (model dokładny)",
+    "Мінімум доведено": "Udowodnione minimum",
+    "Резерв до нижньої межі, типів": "Rezerwa ponad dolną granicą, rozkłady",
+    "Що визначає нижню межу": "Wyjaśnienie dolnej granicy",
+    "Розкладок у пулі": "Rozkłady w puli",
+    "Стан розрахунку": "Status obliczeń",
+    "Що прибере тип (порадник)": "Co mogłoby usunąć rozkład (doradca)",
+    "Фаза B CP-SAT: ціль": "CP-SAT faza B: cel",
+    "Фаза B CP-SAT: нижня межа": "CP-SAT faza B: dolna granica",
+    "Фаза B CP-SAT: розрив": "CP-SAT faza B: różnica",
+    "Група A": "Grupa A",
+    "Група B": "Grupa B",
+    "Деталі A": "Elementy A",
+    "Деталі B": "Elementy B",
+    "Пар деталей": "Pary elementów",
+    "Що блокує (пар: правило)": "Czynnik blokujący (para: reguła)",
+    "Перемикачі, що можуть зняти блокування": "Ustawienia, które mogą usunąć blokadę",
+    "Висновок": "Wniosek",
+    "Надтираж, шт": "Nadwyżka, szt.",
+    "Різниця від основного, аркушів": "Różnica względem wyniku głównego, arkusze",
+    "Аркушів за кожен прибраний тип": "Arkusze na usunięty rozkład",
+    "Розподіл типів по групах": "Rozkłady według grup",
+    "Парето (серед знайдених)": "Pareto (wśród znalezionych)",
+    "Статус (v3.3.0)": "Status (v3.3.0)",
+    "Альтернатива": "Alternatywa",
+    "Порівняно з основним": "W porównaniu z wynikiem głównym",
+    "Типів у групі": "Rozkłady w grupie",
+    "Деталь / правило": "Element / reguła",
+    "Без ліміту допуску вгору (на склад)": "Bez limitu tolerancji nadwyżki (magazyn)",
+    "Без цієї деталі": "Bez tego elementu",
+    "Причина / що змінити": "Przyczyna / sugerowana zmiana",
+    "Показник": "Wskaźnik",
+    "Значення": "Wartość",
+    "Правило": "Reguła",
+    "Опис": "Opis",
+    "Параметри запуску (внутрішні ключі)": "Parametry uruchomienia (klucze wewnętrzne)",
+    "Етап": "Etap",
+    "Старт, с": "Start, s",
+    "Тривалість, с": "Czas trwania, s",
+    "Час процесора, с": "Czas procesora, s",
+    "Процесор / тривалість": "Procesor / czas trwania",
+    "Викликів CP-SAT": "Wywołania CP-SAT",
+    "Викликів PuLP (HiGHS / CBC)": "Wywołania PuLP (HiGHS / CBC)",
+    "Ліміт часу вичерпано": "Osiągnięto limit czasu",
+    "Оптимум доведено": "Udowodniono optimum",
+    "CP-SAT: детермінований час": "CP-SAT: czas deterministyczny",
+    "CP-SAT: реальний час, с": "CP-SAT: czas rzeczywisty, s",
+    "Секунд на одиницю детермінованого часу": "Sekundy na jednostkę czasu deterministycznego",
+    "Спрацював запобіжник реального часу": "Uruchomiono zabezpieczenie czasu rzeczywistego",
+    "Кількість": "Liczba",
+    "Примітка": "Uwaga",
+    "Змінено": "Zmieniono",
+    "Різниця від основного": "Różnica względem wyniku głównego",
+    "Що змінилось": "Co się zmieniło",
+    "Типів аркушів ↔ чисті аркуші (зелені — найкращі, Парето)": "Typy rozkładu ↔ arkusze netto (zielone = najlepsze, Pareto)",
+    "Найкращі (Парето)": "Najlepsze (Pareto)",
+    "Інші": "Pozostałe",
+    "Типи аркушів ↔ чисті аркуші": "Typy rozkładu ↔ arkusze netto",
+    "Лист «Що заважає»": "Arkusz „Przeszkody”",
+    "На склад": "Magazyn",
+    "У допуску": "W tolerancji",
+    "Недодрук понад допуск": "Niedobór poza tolerancją",
+    "Надтираж понад допуск": "Nadwyżka poza tolerancją",
+    "Не розміщено (див. «Проблеми»)": "Nie umieszczono (zobacz „Problemy”)",
+    "без обмеження": "bez ograniczeń",
+    "Немає норм приладки для ": "Brak norm przygotowania maszyny dla ",
+    " фарб — взято групу ": " farb; użyto grupy ",
+    " (індивідуальний)": " (indywidualnie)",
+    " · на склад: угору без обмеження": " · magazyn: nadwyżka bez ograniczeń",
+    " · НЕПОВНИЙ: порожніх позицій ": " · CZĘŚCIOWY: puste pozycje ",
+    ", потоки = стовпці ↓": ", podawanie wzdłuż kolumn ↓",
+    ", потоки = ряди →": ", podawanie wzdłuż wierszy →",
+    "позиції незмінні протягом тиражу": "pozycje pozostają niezmienne przez cały nakład",
+    "Правило:": "Reguła:",
+    "Закуповувати додаткові кліше конгреву": "Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego",
+    "Кліше конгреву (вхід)": "Klisze do tłoczenia wypukłego (wejście)",
+    "Докупити кліше конгреву": "Klisze do tłoczenia wypukłego do zakupu",
+    "Докупити кліше конгреву усього, шт": "Klisze do tłoczenia wypukłego do zakupu, razem",
+    "Немає": "brak",
+    "потоки = стовпці ↓": "podawanie wzdłuż kolumn ↓",
+    "потоки = ряди →": "podawanie wzdłuż wierszy →",
+    "зворот": "rewers",
+    "ВД 1-го прогону": "LW 1",
+    "ВД 2-го прогону": "LW 2",
+    "неповний": "NIEPEŁNY",
+    "Зв:": "Rewers:",
+    "Зв ВД 1:": "REWERS LW 1:",
+    "Зв ВД 2:": "REWERS LW 2:",
+    "Зв УФ:": "REWERS UV:",
+    "Фарби": "Farby",
+    "Порожніх позицій": "pustych pozycji",
+    "Колонки вхідного файла": "Kolumny wejściowe",
+    "Метод": "Metoda: ",
+    " фарб": " farby",
+    "зворот: ": "rewers: ",
+    "лице: ": "awers: ",
+    "Параметри:": "Parametry:"
+  },
+  "template": {
+    "parts_sheet": "Elementy",
+    "columns_sheet": "Opis kolumn",
+    "rows_sheet": "Opis przykładów",
+    "parsed_sheet": "Odczytane przykłady",
+    "rules_sheet": "Warunki"
+  },
+  "columns": {
+    "PartName": "Element",
+    "SummaryPart": "Element",
+    "RequiredQty": "Wymagany nakład",
+    "Colors": "Kolory awersu",
+    "Lacquer_VD": "Lakier wodny, 1. przejście",
+    "Lacquer_VD2": "Lakier wodny, 2. przejście",
+    "Lacquer_UF": "Lakier UV awersu",
+    "Foil": "Folia",
+    "Embossing": "Tłoczenie wypukłe",
+    "Debossing": "Tłoczenie wklęsłe",
+    "FoilMax": "Pozycje klisz do foliowania",
+    "Code": "Kod",
+    "NewItem": "Nowy numer pozycji",
+    "FoilColor": "Kolor folii",
+    "FoilElement": "Elementy foliowania",
+    "PartTolPlusPct": "Tolerancja nadwyżki elementu, %",
+    "PartTolMinusPct": "Tolerancja niedoboru elementu, %",
+    "SummaryNo": "Nr",
+    "SummaryRequiredQty": "Zamówiono, szt.",
+    "SummaryPrintedQty": "Wydrukowano, szt.",
+    "SummaryStatus": "Status",
+    "TypeParts": "Elementy na arkuszu (nr nazwa:pozycje)",
+    "TypeNetSheets": "Arkusze netto",
+    "EmbossMax": "Pozycje klisz do tłoczenia wypukłego"
+  },
+  "glossary": {
+    "part": "Element",
+    "foil": "Folia",
+    "embossing": "Tłoczenie wypukłe",
+    "debossing": "Tłoczenie wklęsłe",
+    "net_sheets": "Arkusze netto",
+    "sheet": "Arkusz",
+    "sheet_type": "Typ arkusza",
+    "layout": "Rozkład",
+    "position": "Pozycja",
+    "foil_material": "Materiał folii",
+    "foil_die": "Klisza do foliowania",
+    "foil_lane": "Pas folii",
+    "aqueous_coating": "Lakier wodny",
+    "uv_coating": "Lakier UV",
+    "back_side": "Rewers",
+    "makeready": "Przygotowanie maszyny",
+    "stock_parts": "Elementy magazynowe",
+    "pantone": "Pantone"
+  },
+  "pdf": {
+    "legend": [
+      "Nr",
+      "Element",
+      "Kod",
+      "Nowy numer pozycji",
+      "Pozycje",
+      "Folia (kolor)",
+      "Tłoczenie wypukłe / wklęsłe",
+      "Lakier wodny, 1. przejście (awers)",
+      "Lakier wodny, 2. przejście (awers)",
+      "Lakier UV (awers)",
+      "CMYK",
+      "Pantone",
+      "Rewers: farby; LW 1; LW 2; UV"
+    ],
+    "aqueous": "Lakier wodny",
+    "uv": "Lakier UV",
+    "title": "Schematy arkuszy",
+    "empty": "pusta pozycja",
+    "note": "Fol.: foliowanie na gorąco; Tł.: tłoczenie wypukłe; Wkl.: tłoczenie wklęsłe; LW 1 / LW 2: lakiery wodne wg przejść; UV: lakier UV; REWERS: rewers; PMS: kolory Pantone. Pozycje nie zmieniają się w trakcie całego nakładu.",
+    "unknown_colour": "nierozpoznany kolor",
+    "no_foil": "bez folii",
+    "back": "Rewers",
+    "front": "Awers",
+    "no_inks": "bez farb",
+    "flows_columns": "podawanie wzdłuż kolumn ↓",
+    "flows_rows": "podawanie wzdłuż wierszy →",
+    "net_sheets": "arkuszy netto",
+    "partial": "NIEPEŁNY",
+    "empty_positions": "pustych pozycji",
+    "colors": "farb"
+  },
+  "template_text": {
+    "Деталь": "Element",
+    "ВД лак 1-ий прогін": "Lakier wodny, 1. przejście",
+    "ВД-лак 2-ий прогін": "Lakier wodny, 2. przejście",
+    "УФ лице": "Lakier UV awersu",
+    "Конгрев": "Tłoczenie wypukłe",
+    "№": "Nr",
+    "Рівень": "Poziom",
+    "Рядок": "Wiersz",
+    "Повідомлення": "Komunikat",
+    "Допуск + %": "Tolerancja nadwyżki, %",
+    "Допуск − %": "Tolerancja niedoboru, %",
+    "ПОМИЛКА": "BŁĄD",
+    "немає": "brak",
+    "Виберіть рядок.": "Wybierz wiersz.",
+    "так": "tak",
+    "ні": "nie",
+    "Внутрішній ключ": "Klucz wewnętrzny",
+    "Заголовок у файлі": "Nagłówek w skoroszycie",
+    "Обов’язкова": "Wymagana",
+    "Рядок Excel": "Wiersz Excela",
+    "Що показує рядок": "Co pokazuje ten przykład",
+    "Повідомлення калькулятора": "Komunikat kalkulatora",
+    "Тираж прочитано": "Odczytany nakład",
+    "Фарби лице": "Farby awersu",
+    "Фарби зворот": "Farby rewersu",
+    "Лак ВД лице": "Lakier wodny awersu",
+    "Лак ВД зворот": "Lakier wodny rewersu",
+    "ВД лак 1-ий прогін лице": "Lakier wodny 1. przejście, awers",
+    "ВД лак 1-ий прогін зворот": "Lakier wodny 1. przejście, rewers",
+    "ВД-лак 2-ий прогін лице": "Lakier wodny 2. przejście, awers",
+    "ВД-лак 2-ий прогін зворот": "Lakier wodny 2. przejście, rewers",
+    "УФ зворот": "Lakier UV rewersu",
+    "Колір фольги (у файлі)": "Kolor folii (jak wpisano)",
+    "Колір фольги (нормалізовано)": "Kolor folii (znormalizowany)",
+    "Елементи тиснення фольгою": "Elementy foliowania na gorąco",
+    "Фольга: елемент-кліше (колір + візерунок)": "Klisza folii (kolor + wzór)",
+    "Макс. позицій (кліше)": "Maks. pozycji (klisze)",
+    "Колонка": "Kolumna",
+    "Що писати": "Co wpisać",
+    "Що буде при порушенні": "Co się stanie przy błędzie",
+    "Колір": "Kolor",
+    "Ключові слова (початок слова; UA / EN)": "Słowa kluczowe (początki wyrazów; UK / EN)",
+    "Запис у клітинці": "Wpis w komórce",
+    "Як калькулятор прочитає": "Jak kalkulator to odczytuje",
+    "Як писати правильно": "Poprawny format",
+    "Шаблон вхідного файлу Print Plan Solver ": "Szablon wejściowy Print Plan Solver ",
+    " — опис умов формування": " — format i opis przetwarzania",
+    "1. Завдання (для ШІ-конвертера)": "1. Zadanie dla konwertera AI",
+    "2. Як сформовано цей шаблон": "2. Jak zbudowano ten szablon",
+    "3. Вимоги до файлу": "3. Wymagania dotyczące skoroszytu",
+    "4. Правила значень": "4. Zasady wprowadzania danych",
+    "4.1. Загальні": "4.1. Ogólne",
+    "4.2. По колонках": "4.2. Opis kolumn",
+    "4.3. На що впливає кожна колонка (щоб розуміти, чому важлива точність запису)": "4.3. Jak każda kolumna wpływa na plan",
+    "5. Довідник кольорів фольги (нормалізація колонки «": "5. Słownik kolorów folii (normalizacja dla „",
+    "6. Що калькулятор НЕ приймає (помилки)": "6. Odrzucone dane (błędy)",
+    "7. Що приймається з попередженням (краще виправити в джерелі)": "7. Akceptowane z ostrzeżeniem (popraw w źródle, jeśli to możliwe)",
+    "8. Небезпечні записи: калькулятор прочитає їх мовчки, але НЕ так, як задумано": "8. Niejednoznaczne wpisy: akceptowane, ale nieinterpretowane zgodnie z zamiarem",
+    "9. Повідомлення калькулятора на цьому шаблоні (так задумано)": "9. Komunikaty kalkulatora dla tego szablonu",
+    "10. Порядок роботи ШІ-конвертера": "10. Przebieg konwersji przez AI",
+    "Мінімальний рядок": "Wiersz minimalny",
+    "Тираж цілим числом": "Nakład jako liczba całkowita",
+    "Тираж текстом із пробілом тисяч": "Nakład jako tekst z separatorem tysięcy",
+    "Тираж з нерозривним пробілом": "Nakład z twardą spacją",
+    "Тираж текстом без пробілів": "Nakład jako tekst bez separatorów",
+    "Тираж із нульовою дробовою частиною": "Nakład z zerową częścią dziesiętną",
+    "Малий тираж": "Mały nakład",
+    "Дуже великий тираж": "Bardzo duży nakład",
+    "Тираж нуль": "Nakład zero",
+    "CMYK скорочено": "Skrót CMYK",
+    "CMYK розгорнуто": "CMYK rozwinięty",
+    "Одна фарба": "Pojedyncza farba",
+    "CMYK і один Pantone": "CMYK plus jedna Pantone",
+    "Pantone з повною назвою": "Pełne nazwy Pantone",
+    "Сім фарб на лиці": "Siedem farb na awersie",
+    "Лише Pantone без CMYK": "Tylko Pantone, bez CMYK",
+    "Довільний регістр і пробіли": "Wielkie i małe litery oraz zbędne spacje",
+    "Те саме Pantone латиницею": "Ta sama Pantone z łacińskim C",
+    "Фарби через кому": "Farby oddzielone przecinkami",
+    "Pantone числом у клітинці": "Pantone wpisana jako liczba",
+    "Без фарб, лише лак": "Bez farb, tylko lakier",
+    "Зворот CMYK": "CMYK na awersie i rewersie",
+    "Зворот з Pantone": "Rewers z Pantone",
+    "Зворот лише чорний": "Rewers tylko czarny",
+    "Лише зворот": "Tylko rewers",
+    "Зворот на сім фарб": "Siedem farb na rewersie",
+    "Зайвий плюс": "Zbędny znak plus",
+    "Лак ВД матовий": "Lakier wodny matowy",
+    "Лак ВД глянцевий": "Lakier wodny błyszczący",
+    "Лак без «ВД»": "Nazwa lakieru bez słowa „wodny”",
+    "ВД лак обидва прогони": "Lakier wodny w obu przejściach",
+    "Лак ВД на лиці і на звороті": "Lakier wodny na awersie i rewersie",
+    "Лак ВД лише на звороті": "Lakier wodny tylko na rewersie",
+    "ВД-лак 2-ий прогін лише на звороті": "Lakier wodny 2. przejście tylko na rewersie",
+    "Те саме лак з іншим написанням": "Ten sam lakier w innej pisowni",
+    "УФ-лак Glossy": "Lakier UV: błyszczący",
+    "УФ-лак Matt": "Lakier UV: matowy",
+    "УФ-лак українською": "Lakier UV wpisany po ukraińsku",
+    "УФ-лак лице і зворот": "Lakier UV na awersie i rewersie",
+    "УФ-лак лише на звороті": "Lakier UV tylko na rewersie",
+    "УФ-лак з довільною назвою": "Lakier UV z własną nazwą",
+    "Лак ВД і УФ-лак разом": "Lakier wodny i UV razem",
+    "Лише конгрев": "Tylko tłoczenie wypukłe",
+    "Лише Debossing": "Tylko tłoczenie wklęsłe",
+    "Конгрев і Debossing разом": "Tłoczenie wypukłe i wklęsłe razem",
+    "Конгрев з іншим написанням": "Tłoczenie wypukłe w innej pisowni",
+    "Ліміт кліше без фольги": "Limit klisz do foliowania bez folii",
+    "Code текстом із нулями": "Kod jako tekst z zerami wiodącymi",
+    "Code буквено-цифровий": "Kod alfanumeryczny",
+    "Code числом без формату": "Kod jako liczba bez formatowania",
+    "Code і New Item порожні": "Puste Code i New Item",
+    "Допуск числами": "Tolerancja jako liczby",
+    "Допуск текстом із %": "Tolerancja jako tekst ze znakami procentu",
+    "Допуск з комою": "Tolerancja z przecinkiem dziesiętnym",
+    "Допуск нуль": "Tolerancja zero",
+    "Лише допуск угору": "Tylko tolerancja nadwyżki",
+    "Дуже великий допуск угору": "Bardzo duża tolerancja nadwyżki",
+    "Усі колонки: лице, зворот, лаки, срібна фольга": "Wszystkie kolumny: awers, rewers, lakiery, srebrna folia",
+    "Золота фольга + Pantone + лак окремий прогін": "Złota folia, Pantone i osobne przejście lakieru",
+    "Зелена фольга, 7 фарб, УФ-лак лише зі звороту": "Zielona folia, siedem farb, lakier UV tylko na rewersie",
+    "Лише зворот із лаком і Debossing": "Tylko rewers, z lakierem i tłoczeniem wklęsłym",
+    "Голограма і конгрев без Pantone": "Folia holograficzna i tłoczenie, bez Pantone",
+    "Ходова деталь: великий тираж, без допуску": "Element magazynowy: duży nakład, bez tolerancji",
+    "Для цього результату немає варіантів (розрахунок без варіантів).": "Dla tego wyniku nie ma alternatyw (obliczenia uruchomiono bez alternatyw).",
+    "Конгрев з лімітом кліше": "Tłoczenie wypukłe z limitem klisz",
+    "Ліміт кліше конгреву без конгреву": "Limit klisz do tłoczenia bez tłoczenia",
+    "Колонка «К-сть кліше конгреву» — скільки позицій деталі можна поставити на один аркуш (скільки є кліше конгреву).": "Kolumna „Pozycje klisz do tłoczenia wypukłego”: ile pozycji elementu może być na jednym arkuszu (ile jest klisz do tłoczenia).",
+    "Число в колонці «К-сть кліше конгреву» діє лише для деталей з конгревом; тут Embossing порожній — число ігнорується (інформаційне повідомлення).": "Liczba w kolumnie „Pozycje klisz do tłoczenia wypukłego” dotyczy tylko elementów z tłoczeniem; tu Embossing jest puste, więc liczba jest pomijana (komunikat informacyjny).",
+    "Макс. позицій (кліше конгреву)": "Maks. pozycji (klisze do tłoczenia)",
+    "К-сть кліше конгреву: скільки позицій деталі з конгревом можливо на одному типі аркуша.": "Pozycje klisz do tłoczenia wypukłego: ile pozycji elementu z tłoczeniem jest możliwych na jednym typie arkusza."
+  },
+  "template_text_fragments": {
+    "Конгрев": "Tłoczenie wypukłe",
+    "Колір фольги": "Kolor folii",
+    "Зворот": "Rewers",
+    "немає": "brak",
+    "Шаблон вхідного файлу": "Szablon wejściowy",
+    "так (може бути порожньою)": "tak (może być puste)",
+    "Як калькулятор прочитає": "Jak kalkulator to odczytuje",
+    "інформаційне повідомлення": "komunikat informacyjny",
+    "опис умов": "opis warunków",
+    "опис умов формування": "opis formatu i przetwarzania",
+    "Створено ": "Wygenerowano ",
+    "рядків-прикладів": "przykładowe wiersze",
+    "лист «": "arkusz „",
+    "кожен рядок показує": "każdy wiersz pokazuje",
+    "допустимий варіант запису": "jeden obsługiwany sposób wpisania",
+    "Це не реальне замовлення": "To nie jest prawdziwe zamówienie",
+    "вигадані": "syntetyczne",
+    "Завдання": "Zadanie",
+    "Перетворити таблиці менеджерів": "Konwersja arkuszy produkcyjnych",
+    "Калькулятор читає лише цей лист": "Kalkulator czyta tylko ten arkusz",
+    "порожня клітинка означає": "pusta komórka oznacza",
+    "Одна деталь = один рядок": "Jeden element na wiersz",
+    "унікальна в межах файла": "musi być unikalna w skoroszycie",
+    "Тираж": "Nakład",
+    "ціле число штук": "liczba całkowita sztuk",
+    "зазначте це у звіті конвертації": "odnotuj to w raporcie z konwersji",
+    "лишайте порожнім": "zostaw puste",
+    "Результат — .xlsx із ЗНАЧЕННЯМИ": "Wynikiem musi być plik .xlsx zawierający WARTOŚCI",
+    "помилок бути не повинно": "nie powinno być błędów",
+    "Кожна колонка покрита": "Uwzględniono każdą kolumnę",
+    "рядків-прикладів ": "przykładowe wiersze: ",
+    "калькулятор пропускає": "kalkulator pomija",
+    "Кожен рядок позначено рівнем": "Każdy wiersz ma poziom",
+    "писати саме так": "użyj tego formatu",
+    "приймається": "akceptowane",
+    "калькулятор лише повідомляє": "kalkulator zgłasza",
+    "калькулятор видає повідомлення": "kalkulator wyświetla komunikat",
+    "у розрахунок не потрапляє": "wyłączone z obliczeń",
+    "Помилок (рядків, які калькулятор відхилив би) у шаблоні немає": "Szablon nie zawiera wierszy, które kalkulator by odrzucił",
+    "попереджень ": "ostrzeżenia: ",
+    "інформаційних ": "komunikaty informacyjne: ",
+    "Список повідомлень": "Zobacz komunikaty",
+    "показує, як калькулятор ПРОЧИТАВ кожен рядок": "pokazuje, jak kalkulator odczytał każdy wiersz",
+    "Формул у шаблоні немає": "Szablon nie zawiera formuł",
+    "Довідник кольорів фольги": "Słownik kolorów folii",
+    "Шаблон не залежить від поточних параметрів розрахунку": "Szablon nie zależy od bieżących ustawień obliczeń",
+    "стандартними параметрами": "ustawienia domyślne",
+    "Шаблон — набір РІЗНОРІДНИХ прикладів, а не замовлення": "Szablon zawiera RÓŻNORODNE przykłady, a nie prawdziwe zamówienie",
+    "це очікувано": "to jest oczekiwane",
+    "Вимоги до файлу": "Wymagania dotyczące skoroszytu",
+    "тимчасові файли": "pliki tymczasowe",
+    "рядок заголовків": "wiersz nagłówków",
+    "помилка": "błąd",
+    "Заголовки колонок унікальні": "Nagłówki kolumn muszą być unikalne",
+    "Порядок колонок довільний": "Kolumny mogą występować w dowolnej kolejności",
+    "Обов’язкові колонки": "Wymagane kolumny",
+    "Необов’язкові": "Opcjonalne",
+    "Повністю порожні рядки пропускаються": "Całkowicie puste wiersze są pomijane",
+    "Калькулятор вхідний файл не змінює": "Kalkulator nie modyfikuje skoroszytu wejściowego",
+    "Правила значень": "Zasady wprowadzania danych",
+    "Порожньо =": "Puste oznacza",
+    "Порожньо —": "Puste oznacza",
+    "зайві/нерозривні стискаються до одного": "zbędne i twarde spacje są scalane",
+    "Регістр і кириличні/латинські двійники": "Wielkość liter i podobne litery cyrylicy/łaciny",
+    "не роблять назви": "nie czynią nazw",
+    "різними": "różnymi",
+    "Лице / зворот": "Awers / rewers",
+    "до першого «+» — лице": "przed pierwszym „+” jest awers",
+    "після нього — зворот": "wszystko po nim to rewers",
+    "Відсотки (допуски) — ЗАВЖДИ відсотки": "Wartości tolerancji to ZAWSZE procenty",
+    "По колонках": "Według kolumny",
+    "Порожня назва": "Pusta nazwa",
+    "попередження": "ostrzeżenie",
+    "Ліміт кліше": "Limit klisz do foliowania",
+    "НЕ приймає": "NIE akceptuje",
+    "Що приймається з попередженням": "Akceptowane z ostrzeżeniem",
+    "Небезпечні записи": "Niejednoznaczne wpisy",
+    "калькулятор прочитає": "kalkulator odczyta jako",
+    "Повідомлення калькулятора": "Komunikaty kalkulatora",
+    "Порядок роботи": "Przebieg",
+    "Зберегти .xlsx зі значеннями": "Zapisz skoroszyt .xlsx z wartościami",
+    "Рядки: ": "Wiersze: ",
+    "Деталь:": "Element:",
+    "Фарби:": "Farby:",
+    "Фольга:": "Folia:",
+    "Лаки:": "Lakiery:"
+  },
+  "parameter_values": {
+    "yes": "Tak",
+    "no": "Nie",
+    "allow": "Dozwolone",
+    "forbid": "Zabronione",
+    "emb_same": "Tylko arkusz jednorodny",
+    "deb_same": "Tylko arkusz jednorodny",
+    "emb_one": "Jeden element bez tłoczenia",
+    "emb_any": "Dowolna mieszanka",
+    "deb_mix": "Razem z elementami bez tłoczenia wklęsłego",
+    "fc_one": "Tylko jeden element w pasie",
+    "fc_plain": "Jeden element i elementy bez folii",
+    "fc_mixed": "Różne elementy folii bez elementów zwykłych",
+    "fc_any": "Różne elementy folii i elementy zwykłe",
+    "calc_light": "Lekki",
+    "calc_medium": "Średni",
+    "calc_heavy": "Ciężki",
+    "calc_manual": "Ręczny"
+  },
+  "gui_text_fragments": {
+    "Легкий": "Lekki",
+    "Середній": "Średni",
+    "Важкий": "Ciężki",
+    "Ручний": "Ręczny",
+    "Ядер процесора: ": "Rdzenie procesora: ",
+    "до ~": "do ok.",
+    "; варіанти — до ~": "; warianty — do ok.",
+    " на групу у сценарії": " na grupę w każdym scenariuszu",
+    "Типів аркушів: ": "Typy rozkładu: ",
+    " (нижня межа ": " (dolna granica ",
+    " типів, ": " rozkładów, ",
+    "Час: ": "Czas: ",
+    " с (": " s (",
+    " · CP-SAT викликів: ": " · wywołania CP-SAT: ",
+    ", ліміт вичерпано: ": ", osiągnięto limit czasu: ",
+    "Слабкий ПК (до 4 ядер, 8 ГБ ОЗП): короткі ліміти, 4 потоки; варіанти — паралельно, як в інших режимах. Пул розкладок і доуточнення працюють, тому кількість типів зазвичай та сама, що в «Середньому»; аркушів може бути трохи більше.": "Słaby komputer (do 4 rdzeni, 8 GB RAM): krótsze limity i 4 wątki. Warianty nadal liczą się równolegle. Pula rozkładów i dopracowanie są włączone, więc liczba typów rozkładu zwykle jest taka sama jak w trybie Średnim; liczba arkuszy może być nieco większa.",
+    "Звичайний офісний ПК (4–8 ядер): збалансовано. Стандартно.": "Typowy komputer biurowy (4–8 rdzeni): ustawienia zrównoważone. Domyślne.",
+    "Потужний ПК (8+ ядер, 16+ ГБ): довгі ліміти, 16 потоків, довше доуточнення, 3 альтернативи і більше пар перемикачів — найкращий результат і більше варіантів; розрахунок у кілька разів довший.": "Wydajny komputer (8+ rdzeni, 16+ GB): dłuższe limity, 16 wątków, więcej dopracowania, 3 alternatywy i więcej par przełączników — lepsze wyniki i więcej opcji; obliczenia trwają kilka razy dłużej.",
+    "Найкращі варіанти без порушень (лист «Варіанти розрахунку»):": "Najlepsze alternatywy bez naruszeń (zobacz arkusz „Warianty obliczeń”):",
+    "Застосувати параметри варіанта — кнопка «Застосувати варіант…».": "Aby zastosować ustawienia alternatywy, użyj „Zastosuj alternatywę…”.",
+    "так": "tak",
+    "ні": "nie",
+    "Не вдалося підготувати оновлення:\n\n": "Nie udało się przygotować aktualizacji:\n\n",
+    "Не вдалося підготувати установник:\n\n": "Nie udało się przygotować instalatora:\n\n",
+    " — рекомендовано: «": " — zalecane: „",
+    "». ": "”. ",
+    "Задає режим «": "Ustawione przez tryb „",
+    "» (": "” (",
+    "). Щоб змінити — виберіть режим «Ручний».": "). Aby zmienić, wybierz „Ręczny”.",
+    "стандартно ": "domyślnie ",
+    "наприклад ": "na przykład ",
+    "або ": "lub ",
+    " с на кожну групу деталей + доуточнення ": " s na grupę elementów + dopracowanie ",
+    "Від ": "Od ",
+    " до ": " do ",
+    " секунд. Стандартно ": " sekund. Domyślnie ",
+    " с.": " s.",
+    " (немає у вхідному файлі)": " (brak w skoroszycie wejściowym)",
+    "«Деталі на склад» = Ні": "„Elementy magazynowe” = Nie",
+    "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = ": "Stała maszyny (tylko settings.json → machine): maksymalna liczba pasów folii (wkładek) = ",
+    "мінімум доведено: ": "minimum udowodnione: ",
+    "Не вдалося перевірити мережеву папку оновлень:\n\n": "Nie udało się sprawdzić udziału aktualizacji:\n\n",
+    "Не вдалося запустити установник:\n\n": "Nie udało się uruchomić instalatora:\n\n",
+    "Не знайдено компонент установлення:\n": "Nie znaleziono składnika instalatora:\n",
+    "чистих аркушів: ": "arkuszy netto: ",
+    "порушень: ": "naruszenia: ",
+    " чистих аркушів": " arkuszy netto"
+  },
+  "schema_abbreviations": {
+    "foil": "Fol.:",
+    "emboss": "Tł.:",
+    "deboss": "Wkl.:",
+    "aqueous_1": "LW 1:",
+    "aqueous_2": "LW 2:",
+    "uv": "UV:",
+    "back": "REWERS:",
+    "back_aqueous_1": "REWERS LW 1:",
+    "back_aqueous_2": "REWERS LW 2:",
+    "back_uv": "REWERS UV:",
+    "pantone": "PMS:"
+  },
+  "foil_material_labels": {
+    "hologram": "Hologram",
+    "rose_gold": "Różowe złoto",
+    "silver": "Srebrny",
+    "gold": "Złoty",
+    "copper": "Miedziany",
+    "bronze": "Brązowy (metaliczny)",
+    "white": "Biały",
+    "black": "Czarny",
+    "burgundy": "Bordowy",
+    "red": "Czerwony",
+    "raspberry": "Malinowy",
+    "pink": "Różowy",
+    "orange": "Pomarańczowy",
+    "yellow": "Żółty",
+    "amber": "Bursztynowy",
+    "green": "Zielony",
+    "turquoise": "Turkusowy",
+    "light_blue": "Jasnoniebieski",
+    "blue": "Niebieski",
+    "violet": "Fioletowy",
+    "gray": "Szary",
+    "brown": "Brązowy",
+    "beige": "Beżowy",
+    "pearl": "Perłowy",
+    "transparent": "Przezroczysty",
+    "unknown": "Nierozpoznany kolor"
+  },
+  "ui": {
+    "language": "Język",
+    "theme": "Motyw",
+    "scale": "Skala interfejsu"
+  },
+  "pdf_text_fragments": {
+    "без фарб": "bez farb",
+    "потоки = стовпці ↓": "podawanie wzdłuż kolumn ↓",
+    "потоки = ряди →": "podawanie wzdłuż wierszy →",
+    "чистих аркушів": "arkuszy netto",
+    "НЕПОВНИЙ": "NIEPEŁNY",
+    "порожніх позицій": "pustych pozycji",
+    "фарб": "farb",
+    "немає": "brak",
+    "Синя рамка": "Niebieska ramka",
+    "суцільна": "ciągła",
+    "пунктирна": "przerywana",
+    "подвійна": "podwójna",
+    "лише звороту": "tylko rewers",
+    "обох сторін": "obie strony",
+    "позиції незмінні протягом тиражу": "pozycje nie zmieniają się w trakcie całego nakładu",
+    "Ф: ": "Fol.: ",
+    "УФ: ": "UV: ",
+    "К: ": "Tł.: ",
+    "Деб: ": "Wkl.: ",
+    "ВД 1: ": "LW 1: ",
+    "ВД 2: ": "LW 2: ",
+    "Зв: ": "Rewers: ",
+    "Зв ВД 1: ": "REWERS LW 1: ",
+    "Зв ВД 2: ": "REWERS LW 2: ",
+    "Зв УФ: ": "REWERS UV: ",
+    "зворот:": "rewers:",
+    "лак ВД 1-го прогону:": "lakier wodny, 1. przejście:",
+    "лак ВД 2-го прогону:": "lakier wodny, 2. przejście:",
+    "УФ-лак:": "Lakier UV:",
+    "лице:": "awers:"
+  },
+  "excel_text_fragments": {
+    "порожні позиції": "pustych pozycji",
+    "не допомагає (доведено)": "nie pomaga (udowodniono)",
+    "прибирає 1 тип": "usuwa 1 rozkład",
+    "Пошук:": "Szukanie:",
+    "Вхідний файл не знайдено: ": "Nie znaleziono skoroszytu wejściowego: ",
+    "у допуску: ": "w tolerancji: ",
+    "у допуску, але понад ": "w tolerancji, ale ponad ",
+    "тип., чистих аркушів ": "rozkładów, arkuszy netto ",
+    "типів аркушів ": "typów rozkładu ",
+    "Фаза B": "Faza B",
+    "інформаційне повідомлення": "komunikat informacyjny",
+    "\"Так\"": "\"Tak\"",
+    "\"Ні\"": "\"Nie\"",
+    "\"Дозволено\"": "\"Dozwolone\"",
+    "\"Заборонено\"": "\"Zabronione\"",
+    "\"Тільки однорідний аркуш\"": "\"Tylko arkusz jednorodny\"",
+    "\"Один елемент + без конгреву\"": "\"Jeden element i bez tłoczenia\"",
+    "\"Будь-який мікс\"": "\"Dowolna mieszanka\"",
+    "\"Разом із деталями без Debossing\"": "\"Razem z elementami bez tłoczenia wklęsłego\"",
+    "\"У стовпці лише один елемент\"": "\"Tylko jeden element w pasie\"",
+    "\"Один елемент і деталі без фольги\"": "\"Jeden element i elementy bez folii\"",
+    "\"Різні елементи фольги, крім деталей без фольги\"": "\"Różne elementy folii bez zwykłych elementów\"",
+    "\"Різні елементи фольги + елементи без фольги\"": "\"Różne elementy folii i zwykłe elementy\"",
+    "\"Легкий\"": "\"Lekki\"",
+    "\"Середній\"": "\"Średni\"",
+    "\"Важкий\"": "\"Ciężki\"",
+    "\"Ручний\"": "\"Ręczny\"",
+    " дет.": " elementy",
+    "чистих аркушів ": "arkuszy netto ",
+    "порожніх позицій ": "pustych pozycji "
+  },
+  "ui_text_fragments": {
+    "Результат: ": "Wynik: ",
+    "Метод: ": "Metoda: ",
+    "вибрано: ": "wybrano: ",
+    "Вхідний файл не знайдено: ": "Nie znaleziono skoroszytu wejściowego: ",
+    "Звіт: ": "Raport: ",
+    "Самоперевірка: ПОМИЛКА (": "Autokontrola: BŁĄD (",
+    ") — див. лист «Самоперевірка»": ") — zobacz arkusz „Autokontrola”",
+    "Самоперевірка OK (": "Autokontrola OK (",
+    "Статус: ": "Status: ",
+    " · самоперевірка OK (": " · autokontrola OK (",
+    "Готово: ": "Gotowe: ",
+    " типів, чистих ": " rozkładów, netto ",
+    " аркушів, статус: ": " arkuszy, status: ",
+    ", самоперевірка: ": ", autokontrola: ",
+    "Шаблон вхідного файлу: помилка — ": "Szablon wejściowy nie przeszedł kontroli: ",
+    "Опис умов: ": "Opis warunków: ",
+    "Кеш розв’язків очищено (файлів: ": "Wyczyszczono pamięć podręczną rozwiązań (pliki: ",
+    " (не діє: ": " (nieaktywne: ",
+    "Перевірка вхідного файла: ": "Sprawdzenie skoroszytu wejściowego: ",
+    "Помилка: ": "błąd: ",
+    "Шаблон вхідного файлу: ": "Szablon wejściowy: "
+  },
+  "rule_descriptions": {
+    "rule.sheet_geometry": "Arkusz zawiera {L} pasów × {S} pozycji na pas = {POS}. Pas to linia wzdłuż kierunku podawania: {SPOS}. Bez folii siatka ma układ {PLAIN}; z folią — {FOILG} (pas biegnie w dół kolumny wzdłuż szerszego boku arkusza). Arkusz jest podawany szerszą krawędzią do przodu i nie jest obracany. Każda pozycja zachowuje ten sam element przez cały nakład. Schemat i PDF identyfikują każdą pozycję i pokazują folię, tłoczenie, lakier wodny/UV, farby CMYK/Pantone oraz procesy na rewersie. Obramowania komórek wskazują stronę z lakierem UV; wypełnienia pokazują faktyczny materiał folii (biały oznacza brak folii; fioletowy — nieznany).",
+    "rule.sides": "W kolumnach Colors, obu kolumnach lakieru wodnego i Lacquer_UF tekst przed „+” opisuje awers, a po nim — rewers. Dwie kolumny lakieru wodnego określają niezależnie 1. i 2. przejście. Folia nie jest dzielona według stron. Limity farb, zgodność CMYK/Pantone i reguły lakierów są sprawdzane osobno dla każdej strony; reguły rewersu dotyczą tylko elementów drukowanych na rewersie. Przygotowanie maszyny uwzględnia liczbę farb większej strony. Wyniki i schematy pokazują oba przejścia lakieru wodnego, lakier UV i farby według stron. Przełącznik określający, czy elementy z rewersem mogą być mieszane z elementami tylko z awersem, jest domyślnie włączony.",
+    "rule.colors": "Kolory z kolumny wejściowej są łączone w obrębie arkusza i sprawdzane osobno dla awersu i rewersu. Standardowy separator to średnik; przecinki są akceptowane z ostrzeżeniem. CMYK oznacza Cyan, Magenta, Yellow i Black. Każda strona może używać najwyżej skonfigurowanej liczby farb i nigdy więcej niż siedmiu. Element, który sam przekracza limit, nie może zostać umieszczony. Nazwy farb są normalizowane pod kątem wielkości liter, spacji i typowych podobnych znaków cyrylicy i łaciny. Ukośnik, znak „&”, „and” lub jego ukraiński odpowiednik między nazwami nie jest traktowany jako separator i powoduje ostrzeżenie.",
+    "rule.cmyk_pantone": "Gdy dozwolone, element używający tylko farb CMYK może dzielić arkusz z elementem używającym Pantone. Gdy zabronione, muszą być drukowane na osobnych arkuszach. Limit liczby farb obowiązuje zawsze.",
+    "rule.vd_lacquer": "Lakier wodny wpisuje się w osobnych kolumnach 1. i 2. przejścia; „+” w każdej kolumnie niezależnie oddziela awers i rewers. Na każdej stronie elementy muszą używać tego samego lakieru w 1. przejściu (albo wszystkie go pomijać). Różne nazwane lakiery w kolumnie 2. przejścia nigdy nie mogą dzielić arkusza. Domyślnie elementy wymagające 2. przejścia nie mogą być mieszane z elementami bez niego; włączenie przełącznika dopuszcza takie mieszanie obecności/braku, o ile nazwany lakier 2. przejścia jest poza tym ten sam. Nazwy są normalizowane pod kątem wielkości liter, zbędnych spacji i typowych podobnych znaków cyrylicy i łaciny.",
+    "rule.uf_lacquer": "Gdy dozwolone, elementy z lakierem UV mogą dzielić arkusz z elementami bez lakieru UV. Gdy zabronione, arkusz musi zawierać albo jeden wspólny rodzaj lakieru UV, albo wyłącznie elementy bez lakieru. Dwa różne rodzaje lakieru UV nigdy nie mogą dzielić arkusza.",
+    "rule.foil_none_mix": "Element jest foliowany, gdy wypełniona jest jego kolumna Kolor folii (lub dawna Foil). Gdy dozwolone, elementy z folią i bez folii mogą dzielić arkusz. Gdy zabronione, arkusz musi zawierać albo tylko elementy z folią, albo tylko bez folii.",
+    "rule.foil_material_mix": "Materiał folii jest odczytywany z kolumny Kolor folii i normalizowany według słownika materiałów folii; na przykład „Silver” i „srebrna folia” są rozpoznawane jako srebrna. Wartość jest rozpoznawana tylko wtedy, gdy cała komórka nazywa jeden materiał ze słownika; dodatkowe słowa tworzą osobny, nierozpoznany materiał i ostrzeżenie. Dawne wartości Foil są normalizowane według nazwy koloru, a nieznane nazwy pozostają odrębne. Słowa opisujące położenie nie wpływają na tożsamość materiału. W jednym pasie dozwolony jest jeden materiał folii. Różne pasy mogą używać różnych materiałów tylko wtedy, gdy ten przełącznik jest włączony; w przeciwnym razie cały arkusz jest ograniczony do jednego materiału. Częściowo puste pasy folii są obsługiwane tylko w odpowiednich trybach elementów folii.",
+    "rule.foil_cliche_mix": "Pas to kolumna biegnąca wzdłuż szerszego boku arkusza. Element folii to znormalizowany materiał plus wartość z kolumny Elementy foliowania; pusty wzór oznacza, że elementem jest sam materiał. W dawnym formacie Foil różne opisy położenia mogą definiować różne elementy. Pas nigdy nie może mieszać materiałów folii. Cztery tryby określają, czy pas może zawierać jeden czy kilka elementów folii i czy mogą z nim dzielić pas elementy bez folii. W trybach wymagających pełnego pasa folii brak klisz wymaga dokupienia klisz lub włączenia częściowego arkusza resztkowego; w przeciwnym razie element nie może zostać umieszczony. Dawne wartości przełączników są mapowane na odpowiednie bieżące tryby.",
+    "rule.emboss": "Wypełniona komórka Embossing wskazuje kliszę do tłoczenia. „Tylko arkusz jednorodny” wymaga, aby wszystkie elementy na arkuszu miały ten sam element tłoczenia albo żaden. „Jeden element i bez tłoczenia” dopuszcza jeden element razem z elementami bez tłoczenia. „Dowolna mieszanka” dopuszcza różne elementy i elementy bez tłoczenia. Starsze ustawienia EmbossNoneMix są przekształcane na równoważny bieżący tryb z komunikatem.",
+    "rule.deboss": "Kolumna Debossing wskazuje proces tłoczenia wklęsłego. W domyślnym trybie jednorodnym arkusz zawiera albo jedną wspólną wartość Debossing, albo wyłącznie elementy bez Debossing. Tryb mieszany dopuszcza jedną wartość Debossing razem z elementami bez niej. Różne wartości Debossing nigdy nie mogą dzielić arkusza.",
+    "rule.foil_positions": "Pozycje klisz do foliowania to maksymalna liczba pozycji tego elementu na jednym typie arkusza. Wartości takie jak „10+10” są sumowane; wartości ułamkowe są zaokrąglane w dół. Puste pole lub zero po zaokrągleniu oznacza brak ograniczeń, z komunikatem dla dodatniego ułamka zaokrąglonego do zera. Limit jest ignorowany dla elementów bez folii.",
+    "rule.foil_die_purchase": "Gdy zakup dodatkowych klisz do foliowania jest wyłączony (domyślnie), dane „Pozycje klisz do foliowania” ograniczają, ile pozycji elementu może wystąpić na jednym typie arkusza. Gdy jest włączony, to ograniczenie jest zniesione; podsumowanie elementów podaje maksymalną liczbę pozycji i liczbę klisz do dokupienia. Limit z danych wejściowych dotyczy tylko elementów z wartością Kolor folii (lub dawnej Foil).",
+    "rule.partial_sheet": "Domyślnie każda pozycja arkusza musi zawierać element. Jeśli limit klisz pozostawia pozycje niewypełnione, zgodne elementy mogą je wypełnić według reguł tolerancji i magazynu. Gdy dozwolone są częściowe arkusze resztkowe, dokładny model CP-SAT może zostawić puste pozycje na najwyżej jednym typie arkusza w grupie zgodności, i tylko gdy jest to potrzebne do zmniejszenia liczby typów lub uniknięcia naruszeń tolerancji; puste pozycje są minimalizowane. Heurystyka używa częściowych arkuszy tylko wtedy, gdy element inaczej nie może zostać umieszczony. Puste pozycje są oznaczane na schematach i liczone w raporcie typów arkuszy. Zapasowe solwery PuLP/HiGHS/CBC nie tworzą częściowych arkuszy.",
+    "rule.stock": "Gdy tryb magazynowy jest włączony, wybrane elementy mogą być drukowane powyżej zamówionej ilości bez górnego limitu tolerancji; nadwyżka trafia do magazynu i nie zużywa wspólnego limitu dla elementów drukowanych w tolerancji. Niedobór nadal zużywa ten limit. Elementy magazynowe mogą pomóc wypełnić arkusz, gdy inny element nie wypełni go sam. Wybrane nazwy, których brakuje w danych wejściowych, są ignorowane z komunikatem.",
+    "rule.foil_flows": "Liczba pasów folii nie może przekraczać {L} pasów rozkładu ani limitu stacji foliujących maszyny {MF}. Efektywny limit dla tego uruchomienia to {FF}. Użytkownik nie może zmienić tej stałej maszyny. Schematy, legendy i PDF obsługują dowolnie skonfigurowaną liczbę pasów.",
+    "rule.tolerance": "Tolerancje nadwyżki i niedoboru są zawsze procentami. Element może wykroczyć poza tolerancję tylko wtedy, gdy należy do najwyżej N elementów, które mogą z niej korzystać; wszystkie pozostałe muszą odpowiadać zamówionej ilości dokładnie. Solwer wybiera, które elementy korzystają z limitu. Tolerancja jest sprawdzana na arkuszach netto, żaden element nie może mieć nakładu zero, a naruszenia są raportowane wraz z przyczyną. Podsumowanie elementów oznacza dokładne ilości jako OK, a elementy korzystające z tolerancji — osobno.",
+    "rule.sheet_quantity": "Program wybiera nakład każdego typu arkusza automatycznie. Nakład typu nie może być niższy niż skonfigurowana minimalna liczba arkuszy netto.",
+    "rule.max_sheet_types_per_part": "Element może występować najwyżej na N różnych typach arkuszy. N = 1 utrzymuje cały nakład elementu na jednym rozkładzie; N = 0 oznacza brak ograniczeń, a domyślnie jest 2. Limit obowiązuje w całym planowaniu, rozwiązywaniu dokładnym, analizie kosztów, poradach i wariantach obliczeń. Podsumowanie elementów pokazuje faktyczną liczbę i nazwy typów; niezależna autokontrola weryfikuje limit. Niższy limit może zwiększyć liczbę typów, nadwyżkę lub naruszenia tolerancji.",
+    "rule.makeready": "Przygotowanie maszyny jest liczone jako procent arkuszy netto typu arkusza według templates/makeready_norms.xlsx. Odpowiedni przedział wybiera się według nakładu arkuszy; grupa maszyn to najmniejsza obsługiwana liczba farb nie mniejsza niż liczba farb arkusza, a używana jest najwyższa aktywna norma w tej grupie. Brak norm maszyny powoduje ostrzeżenie. Dokładny model CP-SAT minimalizuje arkusze netto razem z przygotowaniem maszyny, ale dostarczone Excel, schematy i PDF raportują tylko arkusze netto.",
+    "rule.optimization_order": "Ta sama kolejność priorytetów obowiązuje w modelu dokładnym, puli rozkładów, dopracowaniu i planie końcowym: nigdy nie naruszać twardych reguł zgodności ani reguł maszyny; najpierw minimalizować liczbę elementów poza tolerancją i wielkość każdego odchylenia; następnie liczbę elementów przekraczających wspólny limit N; potem liczbę typów arkuszy; przy włączonych częściowych arkuszach — puste pozycje; następnie liczbę elementów korzystających z tolerancji, łączną liczbę arkuszy netto plus przygotowanie maszyny i na końcu rozrzut nakładów. N jest wspólne dla całego zamówienia, więc solwer ocenia kombinacje między grupami zgodności, zamiast zużywać limit w kolejności przetwarzania. Najpierw działa heurystyka, potem zgodne elementy są rozwiązywane grupa po grupie. Solwery są próbowane po kolei: OR-Tools CP-SAT, PuLP/HiGHS, PuLP/CBC, a na końcu heurystyka. CP-SAT obsługuje dowolne nakłady arkuszy i może udowodnić globalne minimum; solwery zapasowe używają nakładów kandydujących. Jeśli limit czasu uniemożliwia udowodnienie minimum, solwer dokładny sprawdza również, czy o jeden typ mniej jest wykonalne. Wynik jest akceptowany tylko wtedy, gdy poprawia wynik heurystyki; następnie duplikaty rozkładów i nakłady są dopracowywane, a wynik jest niezależnie sprawdzany.",
+    "rule.solver_time_limits": "Limity czasu solwerów są ustawiane w aplikacji lub settings.json. Osobne limity dotyczą obliczeń głównych na grupę zgodności, doradcy na sugestię, wariantów obliczeń na grupę, dopracowania nakładów arkuszy oraz analizy kosztów typów na kandydacką liczbę typów. Wyższe limity mogą poprawić wynik, ale wydłużają obliczenia; ograniczone czasowo wyszukiwanie nakładów arkuszy może wykorzystać cały limit. Nieprawidłowe wartości lub spoza zakresu przerywają przetwarzanie z komunikatem o błędzie.",
+    "rule.type_reserve_advisor": "Raport Rezerwa typów pokazuje dla każdej grupy zgodności elementy, ilości, liczbę typów z heurystyki i końcową, gwarantowaną dolną granicę, udowodnione minimum, rezerwę i sugestie doradcy. Sugestie sprawdzają najmniejsze indywidualne ustępstwa w tolerancji lub zmiany przełączników, które mogłyby usunąć typ, a następnie są weryfikowane w Wariantach obliczeń. CP-SAT używa deterministycznego limitu czasu, gdy jest dostępny; wyniki rozróżniają: znaleziono, udowodniono niemożliwość i nie ustalono w limicie. Diagnostyka celu fazy B, dolnej granicy i różnicy jest raportowana, gdy jest dostępna.",
+    "rule.group_blocking": "Raport Blokowanie grup wyjaśnia, jaka reguła uniemożliwia każdej parze grup zgodności dzielenie arkusza — na przykład limity farb, CMYK/Pantone, lakier, folia lub tłoczenie — oraz czy przełącznik mógłby usunąć konflikt.",
+    "rule.type_cost": "Analiza kosztu typów sprawdza łączne liczby typów od gwarantowanej dolnej granicy do dwóch powyżej wyniku. Dla każdego kandydata podaje arkusze netto najlepszego planu, z przygotowaniem maszyny w funkcji celu, oraz nadwyżkę. Flaga Pareto wskazuje wiersze niezdominowane jednocześnie pod względem liczby typów, arkuszy i nadwyżki. Status odróżnia udowodnione minimum od najlepszego wyniku znalezionego w limicie czasu.",
+    "rule.layout_pool": "Wykonalne rozkłady znalezione przez heurystykę, solwer dokładny, pamięć podręczną lub generowanie są zbierane w puli. Osobny model CP-SAT wybiera kombinację rozkładów z puli i nakładów, stosując te same reguły tolerancji, wspólnego N, typów na element i przygotowania maszyny. Wynik z puli jest akceptowany tylko wtedy, gdy poprawia bieżący plan; jej rozmiar pokazuje raport Rezerwa typów.",
+    "rule.lower_bound_sheet_types": "Gwarantowana dolna granica dla grupy zgodności to maksimum z: jej największego podzbioru parami niezgodnych elementów, minimalnej liczby typów potrzebnej do zmieszczenia wszystkich elementów i minimalnej liczby typów wymaganej przez limity pasów folii. Raport Rezerwa typów wyjaśnia, które ograniczenie wyznacza granicę. Model dokładny próbuje następnie udowodnić, że mniej typów jest niemożliwe.",
+    "rule.reproducibility_cache": "Przy włączonym trybie powtarzalnym te same dane, ustawienia i wersje solwerów dają ten sam wynik na różnych komputerach; wolniejszy komputer może liczyć dłużej. Opcjonalny limit bezpieczeństwa czasu rzeczywistego może zatrzymać uruchomienie i jest odnotowany w arkuszu Czasy etapów. Pamięć podręczna rozwiązań może ponownie wykorzystać poprawne rozkłady z wcześniejszych uruchomień, więc przy porównywaniu wyników wyłącz ją na obu komputerach. Pliki wynikowe są publikowane dopiero po autokontroli; anulowanie uruchomienia usuwa tylko pliki tego uruchomienia.",
+    "rule.layout_refinement": "Po rozwiązaniu dokładnym i wyborze z puli lokalne dopracowanie ustala większość rozkładów i ponownie rozwiązuje elementy w wybranych grupach dwóch lub trzech rozkładów. Akceptuje zmianę tylko wtedy, gdy poprawia się cała funkcja celu, i powtarza to do osiągnięcia limitu dopracowania. Dopracowanie może poprawić plan, ale nie dowodzi minimalnej liczby typów. Postęp i zyski widać w raporcie Rezerwa typów.",
+    "rule.calculation_modes": "Tryby Lekki, Średni i Ciężki ustawiają limity czasu solwera, wątki CP-SAT, nakład dopracowania, alternatywy i testy par przełączników; tryb Ręczny pozostawia te ustawienia użytkownikowi. Wybrany tryb nie zależy od liczby rdzeni komputera. W trybie powtarzalnym ten sam tryb daje ten sam wynik, choć wolniejszy komputer może liczyć dłużej. Zalecenie trybu jest dostępne w ustawieniach Solwer i czas.",
+    "rule.conflicting_switches": "Aplikacja wyłącza lub ostrzega o ustawieniach kolidujących z innymi wyborami. Na przykład zakaz mieszania elementów z folią i bez folii powoduje, że tryby wymagające elementów bez folii w pasie folii są niedostępne. Limit elementów z tolerancją równy zero wyłącza pola tolerancji; zerowa tolerancja nadwyżki i niedoboru wyłącza limit N; brak żądanych alternatyw wyłącza ich dopuszczalny nakład arkuszy. Dawne kolidujące ustawienia są korygowane z komunikatem.",
+    "rule.alternative_layouts": "Dla największych kwalifikujących się grup solwer może znaleźć dodatkowe plany z taką samą liczbą typów, bez naruszeń i z łączną liczbą arkuszy (z przygotowaniem maszyny) mieszczącą się w skonfigurowanym procencie planu głównego. Każda alternatywa różni się co najmniej jedną parą elementów dzielących arkusz. Alternatywy przechodzą te same niezależne kontrole wykonalności co plan podstawowy.",
+    "rule.blockers": "Dla grup powyżej dolnej granicy doradca testuje każdy element, usuwając jego górny limit tolerancji oraz usuwając sam element, za pomocą krótkich rozwiązań dokładnych. Raportuje, czy to dowodzi możliwości zmniejszenia o jeden typ, dowodzi niemożliwości, czy żadne z tych nie może zostać ustalone w limicie czasu. CP-SAT może wskazać zbiór elementów odpowiedzialnych za niewykonalność i uniknąć zbędnych kontroli. Osobny raport wymienia zmiany reguł, które mogłyby usunąć typ; nieudowodnione wyniki nigdy nie są przedstawiane jako niemożliwe.",
+    "rule.part_tolerance": "Opcjonalne kolumny PartTolPlusPct i PartTolMinusPct ustawiają indywidualne tolerancje nadwyżki i niedoboru elementu w procentach (na przykład 15 oznacza 15%). Puste komórki używają tolerancji globalnej. Wspólny limit liczby elementów korzystających z tolerancji obejmuje również te elementy.",
+    "rule.stage_timing": "Każde uruchomienie rejestruje czas rzeczywisty i czas procesora dla: odczytu danych, heurystyki, rozwiązywania dokładnego, doradcy, analizy kosztu typów, alternatyw, analizy przeszkód, wariantów, Excela, PDF i autokontroli. Raport obejmuje wywołania solwerów, przekroczenia limitów czasu, udowodnione optima, czas deterministyczny i jego przybliżony koszt zależny od maszyny. Czasy nie wpływają na planowanie. Równoważne scenariusze powtarzalne są liczone raz i używane ponownie.",
+    "rule.selfcheck": "Po zaplanowaniu aplikacja niezależnie sprawdza skoroszyt, schematy i PDF. Kontrole obejmują tolerancje i wspólne N, nakłady i przygotowanie maszyny, farby i lakiery według stron, folię i tłoczenie, pojemności arkuszy, grupy, rezerwy, zduplikowane rozkłady, integralność pliku wejściowego, warianty i wyniki doradcy, limity typów na element oraz spójność raportów. Wyniki są na arkuszu Autokontrola; każda nieudana kontrola oznacza ogólny status jako błąd.",
+    "rule.variants": "Warianty obliczeń porównują plan główny z ustawieniami standardowymi, planem wyłącznie heurystycznym, zmianami pojedynczych parametrów, kombinacjami przełączników, ustawieniami tolerancji, minimalnymi nakładami arkuszy i wybranymi kombinacjami. Ustawienia, które nie mogą wpłynąć na zamówienie, są raportowane bez ponownego liczenia. Wyszukiwanie binarne może znaleźć najmniejsze N lub tolerancję usuwającą naruszenia lub jeden typ. Raport pokazuje zmiany, różnice arkuszy netto, czy minimum jest udowodnione, rekomendacje i jakość Pareto; wykres przedstawia typy względem arkuszy netto. Scenariusze mogą działać równolegle, a wybrany wariant można zastosować w aplikacji.",
+    "rule.input_values": "Nazwy elementów muszą być unikalne; duplikaty nazw to błąd danych wejściowych i należy je połączyć. Nakłady muszą być liczbami całkowitymi większymi lub równymi zero; wiersze z nakładem zero są pomijane. Puste komórki i myślnik oznaczają brak wartości. Ujemne nakłady, tolerancje i minimalne liczby arkuszy są niedozwolone. Spacje w liczbach takich jak „10 000” są ignorowane. Formuły nie są przeliczane, kody zachowują początkowe zera, a skoroszyt wejściowy nigdy nie jest modyfikowany; wyniki są zapisywane w nowym pliku.",
+    "rule.app_settings_only": "Wszystkie ustawienia planowania są konfigurowane w aplikacji i zapisywane w settings.json. Arkusz Parametry w skoroszycie wejściowym jest niepotrzebny i jest ignorowany z komunikatem. Nazwa arkusza wejściowego, wiersz nagłówków i nazwy kolumn są konfigurowane w settings.json. Jeśli skoroszyt nie ma arkusza Elementy i zawiera tylko jeden arkusz, używany jest ten arkusz. Aby uzyskać skoroszyt z obsługiwanymi wartościami i objaśnieniami, użyj polecenia szablonu wejściowego.",
+    "rule.emboss_positions": "Pozycje klisz do tłoczenia wypukłego to maksymalna liczba pozycji tego elementu na jednym typie arkusza (ile jest klisz do tłoczenia). Format jak dla pozycji klisz do foliowania: „10+10” = 20; ułamki zaokrągla się w dół; puste lub zero oznacza brak limitu. Dotyczy tylko elementów z wartością Embossing. Dla elementu z folią i tłoczeniem obowiązuje mniejszy z dwóch limitów.",
+    "rule.emboss_die_purchase": "Gdy zakup dodatkowych klisz do tłoczenia wypukłego jest wyłączony (domyślnie), dane Pozycje klisz do tłoczenia wypukłego ograniczają liczbę pozycji elementu na jednym typie arkusza. Po włączeniu limit znika; podsumowanie elementów pokazuje klisze do tłoczenia z wejścia i klisze do zakupu (= maks. pozycji na jednym rozkładzie − klisze do tłoczenia z wejścia). Zakup klisz do tłoczenia nie znosi limitu klisz do foliowania i odwrotnie."
+  },
+  "template_column_guide": {
+    "PartName": [
+      "tak",
+      "Tekst (komórki liczbowe są również odczytywane jako tekst). Musi być unikalny; wielkość liter ma znaczenie, a zbędne spacje są scalane.",
+      "Pusta nazwa w niepustym wierszu lub zduplikowana nazwa to BŁĄD; połącz wiersze tego samego elementu."
+    ],
+    "RequiredQty": [
+      "tak",
+      "Liczba całkowita >= 0: komórka liczbowa, tekst taki jak „10 000” lub „5000,0” z zerową częścią ułamkową. Zero pomija wiersz.",
+      "Puste pole, tekst nieliczbowy, ułamkowy nakład, wartość ujemna lub formuła bez zapisanej wartości to BŁĄD."
+    ],
+    "Colors": [
+      "tak (może być puste)",
+      "Oddzielaj farby średnikami; przecinki są akceptowane z ostrzeżeniem. CMYK oznacza Cyan, Magenta, Yellow i Black. Użyj „+”, aby oddzielić awers od rewersu. Każda strona jest ograniczona skonfigurowanym maksimum (nigdy powyżej 7).",
+      "Przekroczenie limitu farb to BŁĄD. Przecinki zamiast średników i zbędne znaki plus są akceptowane z ostrzeżeniem."
+    ],
+    "Lacquer_VD": [
+      "tak (może być puste)",
+      "Lakier wodny, 1. przejście. Użyj „+”, aby oddzielić awers od rewersu.",
+      "Wartość bez słowa kluczowego lakieru ({keywords}) powoduje ostrzeżenie, ponieważ może być notatką."
+    ],
+    "Lacquer_VD2": [
+      "tak (może być puste)",
+      "Lakier wodny, 2. przejście. Użyj „+”, aby oddzielić awers od rewersu. Oba przejścia są niezależne.",
+      "Wartość bez słowa kluczowego lakieru ({keywords}) powoduje ostrzeżenie, ponieważ może być notatką."
+    ],
+    "Lacquer_UF": [
+      "tak (może być puste)",
+      "Nazwa lakieru UV; użyj „+”, aby oddzielić awers od rewersu.",
+      "Ta sama kontrola słów kluczowych lakieru co dla lakieru wodnego; akceptowane słowa kluczowe to m.in. {keywords}."
+    ],
+    "Embossing": [
+      "tak (może być puste)",
+      "Nazwa klisze do tłoczenia. Puste oznacza brak tłoczenia.",
+      "—"
+    ],
+    "FoilColor": [
+      "nie (puste oznacza brak folii)",
+      "Wpisz tylko materiał folii, na przykład Silver lub Gold. Materiał jest normalizowany według słownika z sekcji 5.",
+      "Nieznane kolory lub dodatkowe słowa są akceptowane jako osobny materiał z ostrzeżeniem."
+    ],
+    "FoilElement": [
+      "nie",
+      "Wzór lub element klisze do foliowania, na przykład „__/__” lub „Leaf”. Klisza to materiał plus wzór; pusty wzór oznacza sam materiał.",
+      "Element bez koloru folii to BŁĄD. Notatki lub daty w elemencie powodują ostrzeżenie."
+    ],
+    "FoilLegacy": [
+      "nie",
+      "Dawny format sprzed wersji 3.7.0, z materiałem i elementem w jednej wartości (na przykład „Silver __/__”). Nadal akceptowany, ale nieużywany w tym szablonie.",
+      "Wypełnienie tej kolumny razem z nowymi kolumnami koloru lub elementu folii w jednym wierszu to BŁĄD."
+    ],
+    "Debossing": [
+      "nie",
+      "Proces lub nazwa klisze do tłoczenia wklęsłego. Puste oznacza brak.",
+      "—"
+    ],
+    "FoilMax": [
+      "nie",
+      "Maksymalna liczba pozycji tego elementu na jednym arkuszu. Liczba całkowita, ułamek zaokrąglany w dół lub suma, np. „10+10”. Puste lub zero oznacza brak ograniczeń; dotyczy tylko elementów z folią.",
+      "Nieprawidłowy tekst lub wartość ujemna to BŁĄD. Wartość podana dla elementu bez folii jest ignorowana z komunikatem informacyjnym."
+    ],
+    "Code": [
+      "nie",
+      "Tekst; początkowe zera są zachowywane (na przykład „00123456”). Komórka liczbowa jest odczytywana jako jej cyfry; uwagi o formatach liczb — w sekcji 8.",
+      "—"
+    ],
+    "NewItem": [
+      "nie",
+      "Tekst lub liczba. Wyświetlane obok elementu w wyniku.",
+      "—"
+    ],
+    "PartTolPlusPct": [
+      "nie",
+      "Tolerancja nadwyżki dla elementu, w procentach. Puste pole używa globalnej tolerancji aplikacji.",
+      "Wartości ujemne, tekst nieliczbowy lub wartości powyżej 999 999 999 to BŁĄD."
+    ],
+    "PartTolMinusPct": [
+      "nie",
+      "Tolerancja niedoboru dla elementu, w procentach. Puste pole używa globalnej tolerancji aplikacji.",
+      "Tak samo jak tolerancja nadwyżki."
+    ],
+    "EmbossMax": [
+      "nie",
+      "Maksymalna liczba pozycji tego elementu na arkuszu (ile jest klisz do tłoczenia wypukłego). Liczba całkowita, ułamek zaokrąglony w dół lub suma, np. \"10+10\". Puste lub zero oznacza brak limitu; dotyczy tylko elementów z tłoczeniem wypukłym.",
+      "Nieprawidłowy tekst lub wartość ujemna to BŁĄD. Wartość dla elementu bez tłoczenia jest pomijana z komunikatem informacyjnym."
+    ]
+  },
+  "template_values": {
+    "так": "tak",
+    "ні": "nie",
+    "Рекомендовано": "Zalecane",
+    "Приймається, інформаційне повідомлення": "Akceptowane; komunikat informacyjny",
+    "Приймається з попередженням": "Akceptowane z ostrzeżeniem",
+    "Рядок пропускається": "Wiersz pominięty",
+    "Конгрев CCR": "Tłoczenie CCR",
+    "Конгрев A": "Tłoczenie A",
+    "Конгрев B signature": "Tłoczenie B podpis",
+    "Конгрев": "Tłoczenie",
+    "Лак матовий": "Lakier matowy",
+    "ВД лак матовий": "Wodny matowy",
+    "ВД лак глянцевий": "Wodny błyszczący",
+    "УФ лак глянцевий": "UV błyszczący",
+    "Листок": "Liść",
+    "Квітка": "Kwiat",
+    "Логотип": "Logo",
+    "Низ Листок": "Dolny liść",
+    "Листок верх": "Górny liść"
+  },
+  "variant_text": {
+    "без порушень": "bez naruszeń",
+    "гірше за всіма показниками": "gorzej we wszystkich wskaźnikach",
+    "краще за всіма показниками": "lepiej we wszystkich wskaźnikach",
+    "найкращий (Парето)": "najlepszy (Pareto)",
+    "розкладка та сама": "ten sam rozkład",
+    "є порушення допуску — без поступок не застосовувати": "naruszenia tolerancji — nie stosować bez ustępstw",
+    "не є параметром програми": "to nie jest parametr aplikacji",
+    "немає значень для застосування": "brak wartości do zastosowania",
+    "індивідуальний допуск — задається колонками PartTolPlusPct / PartTolMinusPct у вхідному файлі": "tolerancję indywidualną ustawia się w kolumnach wejściowych PartTolPlusPct / PartTolMinusPct",
+    "основний результат": "plan główny",
+    "без змін": "bez zmian",
+    "допуск: ": "tolerancja: ",
+    "точно в кількість: ": "dokładna ilość: ",
+    "нові пари на аркуші: ": "nowe pary na arkuszu: ",
+    "розділено пар: ": "rozdzielone pary: ",
+    "гірший за №": "gorszy niż #",
+    "тип. за +": "rozkładów za +",
+    " чистих аркушів (": " arkuszy netto (",
+    " аркушів на тип)": " arkuszy na rozkład)",
+    "та сама кількість типів, −": "ta sama liczba rozkładów, −",
+    "та сама кількість типів, +": "ta sama liczba rozkładów, +",
+    " чистих аркушів — гірше": " arkuszy netto — gorzej",
+    "тип. за −": "rozkładów za −",
+    "−1 типу": "o jeden rozkład mniej",
+    "мінімальне N деталей з допуском без порушень": "najmniejsze N elementów z dozwoloną tolerancją bez naruszeń",
+    "найменше достатнє N деталей з допуском": "najmniejsze wystarczające N elementów z dozwoloną tolerancją",
+    "мінімальний допуск угору": "minimalna tolerancja nadwyżki",
+    "мінімальний допуск униз": "minimalna tolerancja niedoboru",
+    "Пошук:": "Szukanie:",
+    "Закуповувати додаткові кліше конгреву": "Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego"
+  },
+  "plural_forms": {
+    "position": {
+      "one": "{count} pozycja",
+      "few": "{count} pozycje",
+      "many": "{count} pozycji",
+      "other": "{count} pozycji"
+    },
+    "column": {
+      "one": "{count} kolumna",
+      "few": "{count} kolumny",
+      "many": "{count} kolumn",
+      "other": "{count} kolumny"
+    },
+    "row": {
+      "one": "{count} wiersz",
+      "few": "{count} wiersze",
+      "many": "{count} wierszy",
+      "other": "{count} wiersza"
+    },
+    "flow": {
+      "one": "{count} pas folii",
+      "few": "{count} pasy folii",
+      "many": "{count} pasów folii",
+      "other": "{count} pasa folii"
+    }
+  },
+  "rule_text": {
+    "header": "## {label}\nArkusz: {sheet}\nKolumny wejściowe: {columns}\n{description}",
+    "active_settings": "\nAktywne ustawienia: {settings}"
+  },
+  "common_patterns": [
+    [
+      "Евристичний пошук: варіант {0}/{1}",
+      "Wyszukiwanie heurystyczne: wariant {0}/{1}"
+    ],
+    [
+      "Точна модель: група {0}/{1} ({2} деталей)",
+      "Model dokładny: grupa {0}/{1} ({2} elementów)"
+    ],
+    [
+      "Готово: {0} типів, чистих {1} аркушів, статус: {2}, самоперевірка: {3}",
+      "Gotowe: {0} rozkładów, {1} arkuszy netto, status: {2}, autokontrola: {3}"
+    ],
+    [
+      "заливка: {0}",
+      "wypełnienie: {0}"
+    ],
+    [
+      "{0} | {1}",
+      "{0} | {1}"
+    ],
+    [
+      "{0}; {1}",
+      "{0}; {1}"
+    ],
+    [
+      "{0} · {1}",
+      "{0} · {1}"
+    ],
+    [
+      "{0} || {1}",
+      "{0} || {1}"
+    ],
+    [
+      "{0} / {1}",
+      "{0} / {1}"
+    ],
+    [
+      "{0} — протилежне",
+      "{0} — przeciwne"
+    ],
+    [
+      "{0} (= стандартний)",
+      "{0} (= domyślne)"
+    ],
+    [
+      "{0}: Так",
+      "{0}: Tak"
+    ],
+    [
+      "{0}: Ні",
+      "{0}: Nie"
+    ],
+    [
+      "ПОМИЛКА: {0}",
+      "BŁĄD: {0}"
+    ],
+    [
+      "ПОМИЛКА {0}",
+      "BŁĄD {0}"
+    ],
+    [
+      "Спільний N: група {0} — варіант «точно в кількість»",
+      "Wspólne N: grupa {0} — wariant „dokładna ilość”"
+    ],
+    [
+      "Альтернативні розкладки: група {0}",
+      "Alternatywne rozkłady: grupa {0}"
+    ],
+    [
+      "Що заважає: група {0}",
+      "Co utrudnia poprawę: grupa {0}"
+    ],
+    [
+      "Ціна типів: група {0}, {1}",
+      "Koszt rozkładu: grupa {0}, {1}"
+    ],
+    [
+      "{0} тип",
+      "{0} rozkład"
+    ],
+    [
+      "{0} типи",
+      "{0} rozkładów"
+    ],
+    [
+      "{0} типів",
+      "{0} rozkładów"
+    ],
+    [
+      "Доуточнення: крок {0} (типи {1})",
+      "Dopracowanie: krok {0} (rozkłady {1})"
+    ],
+    [
+      "Варіанти: {0}/{1} (процесів: {2})",
+      "Warianty: {0}/{1} (procesy: {2})"
+    ],
+    [
+      "Варіанти: {0}/{1}",
+      "Warianty: {0}/{1}"
+    ],
+    [
+      "Пари і пошук: {0}/{1} (процесів: {2})",
+      "Pary i szukanie: {0}/{1} (procesy: {2})"
+    ],
+    [
+      "Пари і пошук: {0}/{1}",
+      "Pary i szukanie: {0}/{1}"
+    ],
+    [
+      "{0} % · {1}",
+      "{0} % · {1}"
+    ],
+    [
+      "Результат: {0}",
+      "Wynik: {0}"
+    ],
+    [
+      "Метод: {0}",
+      "Metoda: {0}"
+    ],
+    [
+      "Порівняння: {0}",
+      "Porównanie: {0}"
+    ],
+    [
+      "Помилка: {0}",
+      "Błąd: {0}"
+    ],
+    [
+      "Звіт: {0}",
+      "Raport: {0}"
+    ],
+    [
+      "Скасовано користувачем. Видалено незавершені файли: {0}",
+      "Anulowano przez użytkownika. Usunięto niekompletne pliki: {0}"
+    ],
+    [
+      "Статус: {0} · самоперевірка OK ({1}/{2}) · типів: {3} (нижня межа {4}) · чистих аркушів: {5} · {6} с",
+      "Status: {0} · autokontrola OK ({1}/{2}) · rozkłady: {3} (dolna granica {4}) · arkusze netto: {5} · {6} s"
+    ],
+    [
+      "Самоперевірка: ПОМИЛКА ({0}) — див. лист «Самоперевірка»",
+      "Autokontrola: BŁĄD ({0}) — zobacz arkusz „Autokontrola”"
+    ],
+    [
+      "Результат не пройшов самоперевірку: {0}",
+      "Wynik nie przeszedł autokontroli: {0}"
+    ],
+    [
+      "Типів аркушів: {0} (нижня межа {1}; мінімум доведено: {2}) · чистих аркушів: {3} · порушень: {4}",
+      "Rozkłady: {0} (dolna granica {1}; minimum udowodnione: {2}) · arkusze netto: {3} · naruszenia: {4}"
+    ],
+    [
+      "  {0}. №{1} {2} — {3} типів, {4} чистих аркушів",
+      "  {0}. #{1} {2} — {3} rozkładów, {4} arkuszy netto"
+    ],
+    [
+      "Час: {0} · CP-SAT викликів: {1}, ліміт вичерпано: {2}",
+      "Czas: {0} · wywołania CP-SAT: {1}, osiągnięto limit czasu: {2}"
+    ],
+    [
+      "{0} — {1} с ({2} %)",
+      "{0} — {1} s ({2} %)"
+    ],
+    [
+      "Увага: {0} викликів розв’язувачів зупинив реальний час, а не детермінований ліміт — ця частина результату може відрізнятися на іншому ПК (лист «Час етапів»). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; запасні PuLP/HiGHS/CBC (лише без CP-SAT): збільште ліміт порадника.",
+      "Uwaga: {0} wywołań solwera zatrzymano po limicie czasu rzeczywistego, a nie deterministycznym — ta część wyniku może się różnić na innym komputerze (arkusz „Czasy etapów”). CP-SAT: settings.json → solver → det_wall_cap_sec = 0; zapasowy PuLP/HiGHS/CBC (tylko bez CP-SAT): zwiększ limit czasu doradcy."
+    ],
+    [
+      "Перевірка вхідного файла: {0}",
+      "Sprawdzenie skoroszytu wejściowego: {0}"
+    ],
+    [
+      "Застосовано варіант №{0} «{1}»: {2}",
+      "Zastosowano wariant #{0} „{1}”: {2}"
+    ],
+    [
+      "Файл: {0}. Виберіть рядок і натисніть «Застосувати вибраний».",
+      "Plik: {0}. Wybierz wiersz i kliknij „Zastosuj wybrany”."
+    ],
+    [
+      "Калькулятор розкладки • Print Plan Solver {0}",
+      "Kalkulator rozkładu • Print Plan Solver {0}"
+    ],
+    [
+      "Кеш розв’язків очищено (файлів: {0}).",
+      "Wyczyszczono pamięć podręczną rozwiązań (pliki: {0})."
+    ],
+    [
+      "вибрано: {0} (не діє: «Деталі на склад» = Ні)",
+      "wybrano: {0} (nieaktywne: „Elementy magazynowe” = Nie)"
+    ],
+    [
+      "вибрано: {0}",
+      "wybrano: {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: помилка — {0}",
+      "Szablon wejściowy: błąd — {0}"
+    ],
+    [
+      "Параметри мають помилку: {0}",
+      "Parametry zawierają błąd: {0}"
+    ],
+    [
+      "Файл не знайдено: {0}",
+      "Nie znaleziono pliku: {0}"
+    ],
+    [
+      "Файл налаштувань: {0}",
+      "Plik ustawień: {0}"
+    ],
+    [
+      "settings.json пошкоджено ({0}) — застосовано стандартні налаштування. Файл не змінено.",
+      "settings.json jest uszkodzony ({0}) — zastosowano ustawienia domyślne. Plik nie został zmieniony."
+    ],
+    [
+      "user_settings.json пошкоджено ({0}) — застосовано стандартні налаштування.",
+      "user_settings.json jest uszkodzony ({0}) — zastosowano ustawienia domyślne."
+    ],
+    [
+      "Мої налаштування (user_settings.json) мають помилку: {0} — застосовано стандартні.",
+      "Moje ustawienia (user_settings.json) zawierają błąd: {0} — zastosowano domyślne."
+    ],
+    [
+      "{0}–{1}, стандартно {2}",
+      "{0}–{1}, domyślnie {2}"
+    ],
+    [
+      "Від {0} до {1} секунд. Стандартно {2} с.",
+      "Od {0} do {1} sekund. Domyślnie {2} s."
+    ],
+    [
+      "Задає режим «{0}» ({1}). Щоб змінити — виберіть режим «Ручний».",
+      "Ustawione przez tryb „{0}” ({1}). Aby zmienić, wybierz tryb „Ręczny”."
+    ],
+    [
+      "Ядер процесора: {0} — рекомендовано: «{1}». {2}",
+      "Rdzenie procesora: {0} — zalecane: „{1}”. {2}"
+    ],
+    [
+      "до ~{0} {1} на кожну групу деталей + доуточнення {2}; варіанти — до ~{3} на групу у сценарії",
+      "do ok. {0} {1} na grupę elementów + dopracowanie {2}; warianty — do ok. {3} na grupę w każdym scenariuszu"
+    ],
+    [
+      "Стала машини (лише settings.json → machine): максимум потоків фольги (вставок) = {0}.",
+      "Stała maszyny (tylko settings.json → machine): maksymalna liczba pasów folii (wkładek) = {0}."
+    ],
+    [
+      "«{0}»: «{1}» неможливе за поточних параметрів — вибрано «{2}».",
+      "„{0}”: „{1}” jest niemożliwe przy bieżących ustawieniach — wybrano „{2}”."
+    ],
+    [
+      "Тьмяне «{0}»: {1}.",
+      "Przygaszone „{0}”: {1}."
+    ],
+    [
+      "Неактивне «{0}»: {1}.",
+      "Nieaktywne „{0}”: {1}."
+    ],
+    [
+      "Print Plan Solver {0}. Повний журнал змін — файл CHANGELOG.md.",
+      "Print Plan Solver {0}. Pełna historia zmian jest w pliku CHANGELOG.md."
+    ],
+    [
+      "версія {0}",
+      "wersja {0}"
+    ],
+    [
+      "Шаблон вхідного файлу: {0}",
+      "Szablon wejściowy: {0}"
+    ],
+    [
+      "Опис умов: {0}",
+      "Opis warunków: {0}"
+    ],
+    [
+      "Рядків-прикладів: {0}; повідомлень калькулятора на шаблоні: помилок {1}, попереджень {2} (так задумано — див. лист «Опис_рядків»).",
+      "Wiersze przykładowe: {0}; komunikaty kalkulatora dla szablonu: błędy {1}, ostrzeżenia {2} (zamierzone — zobacz arkusz „Opis przykładów”)."
+    ],
+    [
+      "Папка: {0}",
+      "Folder: {0}"
+    ],
+    [
+      "№{0}: {1}",
+      "#{0}: {1}"
+    ],
+    [
+      "{0} (немає у вхідному файлі)",
+      "{0} (brak w skoroszycie wejściowym)"
+    ],
+    [
+      "Не заповнено: {0}",
+      "Nie wypełniono: {0}"
+    ],
+    [
+      "Точна модель (OR-Tools CP-SAT) по групах (евристика: {0} → {1} типів)",
+      "Model dokładny (OR-Tools CP-SAT) według grup (heurystyka: {0} → {1} rozkładów)"
+    ],
+    [
+      "Точна модель ({0}) по групах (евристика: {1} → {2} типів)",
+      "Model dokładny ({0}) według grup (heurystyka: {1} → {2} rozkładów)"
+    ],
+    [
+      "{0} → евристика (лише резерв)",
+      "{0} → heurystyka (tylko rezerwa)"
+    ],
+    [
+      "PuLP/HiGHS: highspy не завантажився: {0}",
+      "PuLP/HiGHS: nie udało się załadować highspy: {0}"
+    ],
+    [
+      "Типів до/після: {0} → {1}; поза допуском: {2}; понад N з допуском: {3}; чистих аркушів: {4}",
+      "Rozkłady przed/po: {0} → {1}; poza tolerancją: {2}; ponad N z tolerancją: {3}; arkusze netto: {4}"
+    ],
+    [
+      "OK ({0}/{1})",
+      "OK ({0}/{1})"
+    ],
+    [
+      "ВД 1-го прогону: {0}; ВД 2-го прогону: {1}; УФ: {2}",
+      "LW 1: {0}; LW 2: {1}; UV: {2}"
+    ],
+    [
+      "лице — {0}",
+      "awers — {0}"
+    ],
+    [
+      "зворот — {0}",
+      "rewers — {0}"
+    ],
+    [
+      "{0} — {1}",
+      "{0} — {1}"
+    ],
+    [
+      "OR-Tools CP-SAT: деталей з допуском на {0} більше, ніж дозволено — збільшіть «{1}» або дозвольте мікси",
+      "OR-Tools CP-SAT: o {0} elementów z tolerancją więcej, niż dozwolono — zwiększ „{1}” lub dopuść mieszanki"
+    ],
+    [
+      "спільний N розподілено між групами (не вистачало на всі): група — {0}",
+      "wspólne N rozdzielono między grupy (nie wystarczyło dla wszystkich): grupa — {0}"
+    ],
+    [
+      "досягнуто нижньої межі ({0})",
+      "osiągnięto dolną granicę ({0})"
+    ],
+    [
+      "Щоб отримати {0} замість {1}: Варіант А — лише надлишок: {2}",
+      "Aby uzyskać {0} zamiast {1}: wariant A — tylko nadwyżka: {2}"
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}. Індивідуальний допуск — колонки PartTolPlusPct / PartTolMinusPct, або режим «мінімум типів».",
+      "Wariant B — tylko niedobór: {0}. Tolerancja indywidualna — kolumny PartTolPlusPct / PartTolMinusPct lub tryb „minimum rozkładów”."
+    ],
+    [
+      "Варіант Б — лише недодрук: {0}",
+      "Wariant B — tylko niedobór: {0}"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (доведено)",
+      "niemożliwe nawet z ustępstwami do {0} % nakładu (udowodniono)"
+    ],
+    [
+      "неможливо навіть з поступками до {0} % тиражу (не встановлено за ліміт часу)",
+      "niemożliwe nawet z ustępstwami do {0} % nakładu (nie ustalono w limicie czasu)"
+    ],
+    [
+      "«{0}» = Дозволено: +{1} пар у групі, +{2} пар з іншими групами (див. «Варіанти розрахунку» і «Блокування груп»)",
+      "„{0}” = Dozwolone: +{1} par w grupie, +{2} par z innymi grupami (zobacz „Warianty obliczeń” i „Blokowanie grup”)"
+    ],
+    [
+      "Менше ніж {0} неможливо: стільки деталей групи попарно несумісні (фарби, лаки, фольга, конгрев).",
+      "Mniej niż {0} jest niemożliwe: tyle elementów grupy jest parami niezgodnych (farby, lakiery, folia, tłoczenie)."
+    ],
+    [
+      "зворот: {0}",
+      "rewers: {0}"
+    ],
+    [
+      "разом {0} фарб > {1}",
+      "razem {0} farb > {1}"
+    ],
+    [
+      "{0}: {1}",
+      "{0}: {1}"
+    ],
+    [
+      "Знімається перемикачем: {0}",
+      "Usuwa to przełącznik: {0}"
+    ],
+    [
+      "гр.{0}: {1}",
+      "gr.{0}: {1}"
+    ],
+    [
+      "з тією самою кількістю типів, без порушень і з аркушами не більше ніж +{0} % — не знайдено за ліміт порадника; групи з порушеннями допуску або неповним аркушем не розглядаються",
+      "z taką samą liczbą rozkładów, bez naruszeń i z arkuszami najwyżej +{0} % — nie znaleziono w limicie czasu doradcy; grupy z naruszeniami tolerancji lub arkuszem częściowym nie są rozważane"
+    ],
+    [
+      "так: −{0} тип",
+      "tak: −{0} rozkład"
+    ],
+    [
+      "{0} тип., чистих аркушів {1}",
+      "{0} rozkładów, arkusze netto {1}"
+    ],
+    [
+      "У допуску, але понад {0} дет.: надруковано {1}, дозволено {2}",
+      "W tolerancji, ale ponad {0} elementów: wydrukowano {1}, dozwolono {2}"
+    ],
+    [
+      "У допуску, але понад {0} дет.",
+      "W tolerancji, ale ponad {0} elementów"
+    ],
+    [
+      "Тираж у межах допуску, але деталей з тиражем ≠ замовленому більше, ніж дозволено ({0}) — збільшіть N або дозвольте мікси",
+      "Nakład mieści się w tolerancji, ale więcej elementów, niż dozwolono, różni się od zamówionej ilości ({0}) — zwiększ N lub dopuść mieszanki"
+    ],
+    [
+      "Фольгу записано в старому форматі «Foil» (колір і елемент однією назвою; рядки: {0})",
+      "Folię wpisano w starym formacie „Foil” (kolor i element w jednej nazwie; wiersze: {0})"
+    ],
+    [
+      "Немає норм приладки для {0} фарб — взято групу {1} фарб",
+      "Brak norm przygotowania maszyny dla {0} farb — użyto grupy {1} farb"
+    ],
+    [
+      "{0}: надруковано {1}, дозволено {2}",
+      "{0}: wydrukowano {1}, dozwolono {2}"
+    ],
+    [
+      "Деталей: {0}, тираж: {1} шт, груп сумісних: {2}, типів аркушів не менше: {3}",
+      "Elementy: {0}, nakład: {1} szt., zgodne grupy: {2}, rozkładów co najmniej: {3}"
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Файл можна рахувати.",
+      "Błędy: {0}, ostrzeżenia: {1}. Skoroszyt można obliczyć."
+    ],
+    [
+      "Помилок: {0}, попереджень: {1}. Виправте помилки у вхідному файлі перед розрахунком.",
+      "Błędy: {0}, ostrzeżenia: {1}. Popraw błędy w skoroszycie wejściowym przed obliczeniem."
+    ],
+    [
+      "«Елементи тиснення фольгою» = «{0}»: є примітка / дата «{1}»",
+      "„Elementy foliowania na gorąco” = „{0}”: zawiera uwagę / datę „{1}”"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0} → 0 після округлення вниз — без обмеження",
+      "„Pozycje klisz do foliowania” = {0} → 0 po zaokrągleniu w dół — bez ograniczeń"
+    ],
+    [
+      "«К-сть елементів тиснення фольгою» = {0}, але фольга не вказана — число ігнорується і розміщення не обмежує",
+      "„Pozycje klisz do foliowania” = {0}, ale nie podano folii — liczba jest ignorowana i nie ogranicza rozmieszczenia"
+    ],
+    [
+      "«Колір фольги» = «{0}»: колір не розпізнано",
+      "„Kolor folii” = „{0}”: kolor nierozpoznany"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}» — прийнято як окремий матеріал (стрічку) «{3}»",
+      "„Kolor folii” = „{0}”: przypomina „{1}”, ale zawiera dodatkowe słowa „{2}” — przyjęto jako osobny materiał (rolkę) „{3}”"
+    ],
+    [
+      "«Колір фольги» = «{0}»: схоже на «{1}», але є зайві слова «{2}»",
+      "„Kolor folii” = „{0}”: przypomina „{1}”, ale zawiera dodatkowe słowa „{2}”"
+    ],
+    [
+      "Більше одного «+» у фарбах / лаках (рядки: {0})",
+      "Więcej niż jeden „+” w farbach / lakierach (wiersze: {0})"
+    ],
+    [
+      "Елементи тиснення фольгою: однакові назви з різним написанням об’єднано: {0}",
+      "Elementy foliowania na gorąco: jednakowe nazwy o różnej pisowni scalono: {0}"
+    ],
+    [
+      "Колір фольги (як у файлі): однакові назви з різним написанням об’єднано: {0}",
+      "Kolor folii (jak w pliku): jednakowe nazwy o różnej pisowni scalono: {0}"
+    ],
+    [
+      "Конгрев: однакові назви з різним написанням об’єднано: {0}",
+      "Tłoczenie: jednakowe nazwy o różnej pisowni scalono: {0}"
+    ],
+    [
+      "Однакові фарби з різним написанням об’єднано: {0}",
+      "Jednakowe farby o różnej pisowni scalono: {0}"
+    ],
+    [
+      "{0}: однакові назви з різним написанням об’єднано: {1}",
+      "{0}: jednakowe nazwy o różnej pisowni scalono: {1}"
+    ],
+    [
+      "Залиште в колонці лише колір; візерунок / кліше — у «Елементи тиснення фольгою». Інакше це окремий матеріал «{0}»",
+      "Zostaw w kolumnie tylko kolor; wzór / kliszę wpisz w „Elementy foliowania na gorąco”. W przeciwnym razie to osobny materiał „{0}”"
+    ],
+    [
+      "{0}: «{1}» не схоже на назву лаку",
+      "{0}: „{1}” nie wygląda na nazwę lakieru"
+    ],
+    [
+      "Фарби розділено комою — прочитано як окремі фарби (рядки: {0})",
+      "Farby oddzielone przecinkami — odczytano jako osobne farby (wiersze: {0})"
+    ],
+    [
+      "Фольга «{0}»: матеріал не розпізнано — прийнято як окремий матеріал «{1}»",
+      "Folia „{0}”: materiał nierozpoznany — przyjęto jako osobny materiał „{1}”"
+    ],
+    [
+      "Фольга «{0}»: у назві є примітка / дата «{1}»",
+      "Folia „{0}”: nazwa zawiera uwagę / datę „{1}”"
+    ],
+    [
+      "Вхідний файл не знайдено: {0}",
+      "Nie znaleziono skoroszytu wejściowego: {0}"
+    ],
+    [
+      "типів {0}, чистих аркушів {1}, надтираж {2} шт",
+      "rozkładów {0}, arkuszy netto {1}, nadwyżka {2} szt."
+    ],
+    [
+      "гірший за №{0}",
+      "gorszy niż #{0}"
+    ],
+    [
+      "допуск: {0}",
+      "tolerancja: {0}"
+    ],
+    [
+      "точно в кількість: {0}",
+      "dokładna ilość: {0}"
+    ],
+    [
+      "нові пари на аркуші: {0}",
+      "nowe pary na arkuszu: {0}"
+    ],
+    [
+      "розділено пар: {0}",
+      "rozdzielone pary: {0}"
+    ],
+    [
+      "−{0} тип. за +{1} чистих аркушів ({2} аркушів на тип)",
+      "−{0} rozkładów za +{1} arkuszy netto ({2} arkuszy na rozkład)"
+    ],
+    [
+      "+{0} тип. за −{1} чистих аркушів",
+      "+{0} rozkładów za −{1} arkuszy netto"
+    ],
+    [
+      "та сама кількість типів, −{0} чистих аркушів",
+      "ta sama liczba rozkładów, −{0} arkuszy netto"
+    ],
+    [
+      "та сама кількість типів, +{0} чистих аркушів — гірше",
+      "ta sama liczba rozkładów, +{0} arkuszy netto — gorzej"
+    ],
+    [
+      "★ найвигідніше скорочення типів: {0}",
+      "★ najkorzystniejsza redukcja rozkładów: {0}"
+    ],
+    [
+      "Конгрев на аркуші: {0}",
+      "Tłoczenie na arkuszu: {0}"
+    ],
+    [
+      "Елементи фольги в одному потоці: {0}",
+      "Elementy folii w jednym pasie: {0}"
+    ],
+    [
+      "Debossing на аркуші: {0}",
+      "Tłoczenie wklęsłe na arkuszu: {0}"
+    ],
+    [
+      "Допуск угору {0} %",
+      "Tolerancja nadwyżki {0} %"
+    ],
+    [
+      "Допуск униз {0} %",
+      "Tolerancja niedoboru {0} %"
+    ],
+    [
+      "Мінімум аркушів одного типу {0}",
+      "Minimum arkuszy na rozkład {0}"
+    ],
+    [
+      "Допуск для {0} деталей",
+      "Tolerancja dla {0} elementów"
+    ],
+    [
+      "Деталь не більше ніж на {0} типах аркушів",
+      "Element na najwyżej {0} rozkładach"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск угору {0} %",
+      "Mieszanie CMYK i Pantone dozwolone + tolerancja nadwyżki {0} %"
+    ],
+    [
+      "Мікс CMYK і Pantone дозволено + допуск для {0} деталей",
+      "Mieszanie CMYK i Pantone dozwolone + tolerancja dla {0} elementów"
+    ],
+    [
+      "Пара: {0} + {1}",
+      "Para: {0} + {1}"
+    ],
+    [
+      "Пошук: мінімальний допуск угору {0}",
+      "Szukanie: minimalna tolerancja nadwyżki {0}"
+    ],
+    [
+      "Пошук: мінімальний допуск униз {0}",
+      "Szukanie: minimalna tolerancja niedoboru {0}"
+    ],
+    [
+      "{0} = {1} (зараз {2})",
+      "{0} = {1} (obecnie {2})"
+    ],
+    [
+      "перевірено значень: {0}",
+      "sprawdzone wartości: {0}"
+    ],
+    [
+      "статус: не встановлено — у межах {0} за коротким лімітом часу не знайдено",
+      "status: nie ustalono — nie znaleziono w zakresie {0} w krótkim limicie czasu"
+    ],
+    [
+      "Порада групи {0}, варіант {1}: {2}",
+      "Porada dla grupy {0}, opcja {1}: {2}"
+    ],
+    [
+      "#{0} угору {1} %",
+      "#{0} nadwyżka {1} %"
+    ],
+    [
+      "#{0} униз {1} %",
+      "#{0} niedobór {1} %"
+    ],
+    [
+      "Не є параметрами програми: {0}",
+      "To nie są parametry programu: {0}"
+    ],
+    [
+      "неповних: {0}",
+      "częściowych: {0}"
+    ],
+    [
+      "мінімум {0}",
+      "minimum {0}"
+    ],
+    [
+      "вхід {0}, підсумок {1}",
+      "wejście {0}, podsumowanie {1}"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %, індивідуальні допуски)",
+      "Każdy element w tolerancji (+{0} % / −{1} %, tolerancje indywidualne)"
+    ],
+    [
+      "Кожна деталь у допуску (+{0} % / −{1} %)",
+      "Każdy element w tolerancji (+{0} % / −{1} %)"
+    ],
+    [
+      "Фарб на кожній стороні ≤ {0} і «К-сть фарб» = більша сторона",
+      "Farb na każdej stronie ≤ {0}, a „Liczba farb” = większa strona"
+    ],
+    [
+      "Схема: у потоці один матеріал фольги{0}; ліміт потоків з фольгою",
+      "Schemat: jeden materiał folii na pas{0}; limit pasów folii"
+    ],
+    [
+      "статус {0}",
+      "status {0}"
+    ],
+    [
+      "груп {0} / {1}",
+      "grup {0} / {1}"
+    ],
+    [
+      "{0} дублікатів",
+      "{0} duplikatów"
+    ],
+    [
+      "Деталей з тиражем ≠ замовленому ≤ N ({0}); «У допуску» на «Підсумку» = незалежному підрахунку",
+      "Elementy z nakładem ≠ zamówionemu ≤ N ({0}); „W tolerancji” w „Podsumowaniu elementów” = niezależne zliczenie"
+    ],
+    [
+      "з допуском: {0}, дозволено: {1}, «У допуску»: {2}",
+      "z tolerancją: {0}, dozwolono: {1}, „W tolerancji”: {2}"
+    ],
+    [
+      "сторінок {0}, типів {1}",
+      "stron {0}, rozkładów {1}"
+    ],
+    [
+      "перевірено порад: {0}",
+      "sprawdzone porady: {0}"
+    ],
+    [
+      "сітка {0} ст., легенда з {1}",
+      "siatka {0} kol., legenda od {1}"
+    ],
+    [
+      "«Правила»: геометрія аркуша = параметрам запуску ({0} × {1} = {2})",
+      "„Reguły”: geometria arkusza = parametry uruchomienia ({0} × {1} = {2})"
+    ],
+    [
+      "Кожна деталь не більше ніж на «Максимум типів аркушів для однієї деталі» ({0}) типах; колонки «Підсумку» = незалежному підрахунку",
+      "Każdy element na najwyżej „Maksymalnej liczbie typów rozkładu na element” ({0}) rozkładach; kolumny „Podsumowania elementów” = niezależne zliczenie"
+    ],
+    [
+      "найбільше: {0}",
+      "maksimum: {0}"
+    ],
+    [
+      "короткі елементи: {0}",
+      "za mało klisz: {0}"
+    ],
+    [
+      "Група {0} ({1} дет.)",
+      "Grupa {0} ({1} elementów)"
+    ],
+    [
+      "Група {0} ({1} дет.) — «точно в кількість» (спільний N)",
+      "Grupa {0} ({1} elementów) — „dokładna ilość” (wspólne N)"
+    ],
+    [
+      "типів: {0}",
+      "rozkładów: {0}"
+    ],
+    [
+      "прийнято кроків: {0}",
+      "przyjęte kroki: {0}"
+    ],
+    [
+      "група {0}: ядро неможливості, розрахунків {1}, у ядрі {2}",
+      "grupa {0}: jądro niewykonalności, obliczeń {1}, w jądrze {2}"
+    ],
+    [
+      "група {0}: {1}",
+      "grupa {0}: {1}"
+    ],
+    [
+      "процесів: {0}",
+      "procesów: {0}"
+    ],
+    [
+      "перераховано сценаріїв: {0}",
+      "przeliczone scenariusze: {0}"
+    ],
+    [
+      "однакових за параметрами (результат узято з першого): {0}",
+      "identyczne pod względem parametrów (wynik wzięto z pierwszego): {0}"
+    ],
+    [
+      "сума часу процесів-воркерів {0} с",
+      "łączny czas procesów roboczych {0} s"
+    ],
+    [
+      "{0}, {1}",
+      "{0}, {1}"
+    ],
+    [
+      "{0} = {1}",
+      "{0} = {1}"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0} → 0 після округлення вниз — без обмеження",
+      "„Pozycje klisz do tłoczenia wypukłego” = {0} → 0 po zaokrągleniu w dół — bez limitu"
+    ],
+    [
+      "«К-сть кліше конгреву» = {0}, але конгрев не вказано — число ігнорується і розміщення не обмежує",
+      "„Pozycje klisz do tłoczenia wypukłego” = {0}, ale nie podano tłoczenia — liczba jest pomijana i nie ogranicza rozmieszczenia"
+    ],
+    [
+      "Дій не потрібно; якщо деталь має конгрев — заповніть «{0}»",
+      "Nie trzeba nic robić; jeśli element ma tłoczenie wypukłe, wypełnij „{0}”"
+    ],
+    [
+      "«Закуповувати додаткові кліше конгреву» = {0}: ліміт «К-сть кліше конгреву» не діє",
+      "„Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego” = {0}: limit „Pozycje klisz do tłoczenia wypukłego” nie obowiązuje"
+    ],
+    [
+      "Деталь може займати не більше {0} позицій на аркуші («К-сть кліше конгреву»), а сумісних деталей, щоб заповнити решту {1} позицій, немає — увімкніть «Закуповувати додаткові кліше конгреву», змініть «Конгрев на аркуші» або збільште значення в колонці",
+      "Element może zająć najwyżej {0} pozycji na arkuszu („Pozycje klisz do tłoczenia wypukłego”), a brak zgodnych elementów do wypełnienia pozostałych {1} pozycji: włącz „Zezwalaj na zakup dodatkowych klisz do tłoczenia wypukłego”, zmień „Tłoczenie wypukłe na arkuszu” lub zwiększ wartość w kolumnie"
+    ]
+  ]
+}

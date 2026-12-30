@@ -1,0 +1,27 @@
+!name=Português (Portugal)
+!fallback=pt-BR
+005 Verificação
+110 Afinação
+125 Normas de afinação
+144 Parâmetros definidos apenas na aplicação
+152 sem hot stamping
+173 Procurar atualizações
+181 Livro de entrada
+182 Ficheiro de normas de afinação
+184 Procurar
+189 Verificar o livro de entrada
+192 Modelo do ficheiro de entrada…
+196 Abrir pasta de resultados
+197 Abrir registos
+198 Ficheiro de definições
+199 Registo
+202 Quantidade, tolerância, afinação
+207 Memorizar as minhas definições
+208 Repor as definições predefinidas
+209 Limpar a cache do solucionador
+230 Utilizar normas de afinação
+242 Cancelado pelo utilizador.
+241 Autoverificação do resultado
+111 Peças em stock
+233 Peças em stock: sem limite de tolerância para mais
+234 Peças em stock (lista)

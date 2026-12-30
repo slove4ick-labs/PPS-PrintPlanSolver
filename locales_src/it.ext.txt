@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Posizioni dei cliché per rilievo
+1440 Posizioni di un pezzo con rilievo sul foglio
+1441 Acquisto di cliché per rilievo
+1442 Consenti l’acquisto di cliché aggiuntivi per rilievo
+1443 Cliché per rilievo (ingresso)
+1444 Cliché per rilievo da acquistare
+1445 Cliché per rilievo da acquistare, totale
+1446 No (predefinito): la colonna «Posizioni dei cliché per rilievo» limita le posizioni di un pezzo sul foglio al numero di cliché per rilievo.\nSì rimuove il limite e consente di acquistare cliché; il numero da acquistare è nella colonna «Cliché per rilievo da acquistare» del foglio «Riepilogo dei pezzi».\nLa colonna vale solo per i pezzi con rilievo (Embossing).
+1447 Posizioni dei cliché per rilievo è il numero massimo di posizioni di questo pezzo su un tipo di foglio (quanti cliché per rilievo sono disponibili). Formato come per le posizioni dei cliché per lamina: «10+10» = 20; i decimali sono arrotondati per difetto; vuoto o zero significa nessun limite. Vale solo per i pezzi con un valore Embossing. Per un pezzo con lamina e rilievo vale il minore dei due limiti.
+1448 Se l’acquisto di cliché aggiuntivi per rilievo è disattivato (predefinito), il dato Posizioni dei cliché per rilievo limita le posizioni di un pezzo su un tipo di foglio. Se attivato, il limite viene rimosso; il riepilogo dei pezzi indica i cliché per rilievo in ingresso e quelli da acquistare (= posizioni massime su un’impaginazione − cliché per rilievo in ingresso). L’acquisto di cliché per rilievo non rimuove il limite dei cliché per lamina e viceversa.
+1449 Posizioni massime di questo pezzo su un foglio (quanti cliché per rilievo sono disponibili). Intero, decimale arrotondato per difetto o somma come "10+10". Vuoto o zero significa nessun limite; vale solo per i pezzi con rilievo.
+1450 Testo non valido o valore negativo è un ERRORE. Un valore per un pezzo senza rilievo viene ignorato con un messaggio informativo.
+1451 Rilievo con limite di cliché
+1452 Limite di cliché per rilievo senza rilievo
+1453 Colonna «Posizioni dei cliché per rilievo»: quante posizioni del pezzo possono stare su un foglio (quanti cliché per rilievo sono disponibili).
+1454 Il numero nella colonna «Posizioni dei cliché per rilievo» vale solo per i pezzi con rilievo; qui Embossing è vuoto, quindi il numero viene ignorato (messaggio informativo).
+1455 Posizioni max. (cliché per rilievo)
+1456 Posizioni dei cliché per rilievo: quante posizioni di un pezzo con rilievo sono possibili su un tipo di foglio.
+1457 Posizioni max. su un foglio (rilievo)
+1458 Quanti cliché per rilievo acquistare: vedere la colonna «Cliché per rilievo da acquistare» del foglio «Riepilogo dei pezzi»
+1459 «Posizioni dei cliché per rilievo»: le posizioni del pezzo su un’impaginazione non le superano
+1460 «Cliché per rilievo da acquistare» = posizioni massime su un’impaginazione − cliché per rilievo in ingresso; senza acquisto — 0
+1461 acquisto di cliché per rilievo: sì
+1462 acquisto di cliché per rilievo: no
+1463 nessuna colonna «Cliché per rilievo da acquistare»
+1464 «Posizioni dei cliché per rilievo» = {0} → 0 dopo l’arrotondamento per difetto — nessun limite
+1465 «Posizioni dei cliché per rilievo» = {0}, ma il rilievo non è indicato — il numero viene ignorato e non limita il posizionamento
+1466 Nessuna azione necessaria; se il pezzo ha il rilievo, compilare «{0}»
+1467 «Consenti l’acquisto di cliché aggiuntivi per rilievo» = {0}: il limite «Posizioni dei cliché per rilievo» non si applica
+1468 Il pezzo può occupare al massimo {0} posizioni sul foglio («Posizioni dei cliché per rilievo») e non ci sono pezzi compatibili per le restanti {1} posizioni: attivare «Consenti l’acquisto di cliché aggiuntivi per rilievo», cambiare «Rilievo su un foglio» o aumentare il valore nella colonna

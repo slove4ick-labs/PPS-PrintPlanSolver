@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Kohokuviointilaattojen paikat
+1440 Kohokuvioidun osan paikat arkilla
+1441 Kohokuviointilaattojen osto
+1442 Salli lisäkohokuviointilaattojen osto
+1443 Kohokuviointilaatat (lähtötieto)
+1444 Ostettavat kohokuviointilaatat
+1445 Ostettavat kohokuviointilaatat yhteensä
+1446 Ei (oletus): sarake ”Kohokuviointilaattojen paikat” rajoittaa osan paikat arkilla kohokuviointilaattojen määrään.\nKyllä poistaa rajoituksen ja sallii laattojen oston; ostettava määrä näkyy sarakkeessa ”Ostettavat kohokuviointilaatat” välilehdellä ”Osien yhteenveto”.\nSarake koskee vain kohokuvioituja osia (Embossing).
+1447 Kohokuviointilaattojen paikat on osan suurin paikkamäärä yhdellä arkkityypillä (niin monta kohokuviointilaattaa on). Muoto on sama kuin foliolaattojen paikoissa: ”10+10” = 20; desimaalit pyöristetään alaspäin; tyhjä tai nolla tarkoittaa rajoittamatonta. Koskee vain osia, joilla on Embossing-arvo. Jos osassa on sekä folio että kohokuviointi, pienempi rajoitus on voimassa.
+1448 Kun lisäkohokuviointilaattojen osto on pois päältä (oletus), lähtötieto Kohokuviointilaattojen paikat rajoittaa osan paikkoja yhdellä arkkityypillä. Kun se on päällä, rajoitus poistuu; osien yhteenveto näyttää lähtötietojen kohokuviointilaatat ja ostettavat laatat (= paikkojen enimmäismäärä yhdessä asettelussa − lähtötietojen kohokuviointilaatat). Kohokuviointilaattojen osto ei poista foliolaattojen rajoitusta eikä päinvastoin.
+1449 Osan suurin paikkamäärä yhdellä arkilla (niin monta kohokuviointilaattaa on). Kokonaisluku, alaspäin pyöristetty desimaali tai summa kuten "10+10". Tyhjä tai nolla tarkoittaa rajoittamatonta; koskee vain kohokuvioituja osia.
+1450 Virheellinen teksti tai negatiivinen arvo on VIRHE. Arvo osalla, jossa ei ole kohokuviointia, ohitetaan tiedotteella.
+1451 Kohokuviointi laattarajoituksella
+1452 Kohokuviointilaattojen rajoitus ilman kohokuviointia
+1453 Sarake ”Kohokuviointilaattojen paikat”: montako osan paikkaa yhdelle arkille mahtuu (niin monta kohokuviointilaattaa on).
+1454 Sarakkeen ”Kohokuviointilaattojen paikat” luku koskee vain kohokuvioituja osia; tässä Embossing on tyhjä, joten luku ohitetaan (tiedote).
+1455 Enimmäispaikat (kohokuviointilaatat)
+1456 Kohokuviointilaattojen paikat: montako kohokuvioidun osan paikkaa on mahdollista yhdellä arkkityypillä.
+1457 Enimmäispaikat arkilla (kohokuviointi)
+1458 Montako kohokuviointilaattaa ostetaan: katso sarake ”Ostettavat kohokuviointilaatat” välilehdellä ”Osien yhteenveto”
+1459 ”Kohokuviointilaattojen paikat”: osan paikat asettelussa eivät ylitä sitä
+1460 ”Ostettavat kohokuviointilaatat” = paikkojen enimmäismäärä yhdessä asettelussa − lähtötietojen kohokuviointilaatat; ilman ostoa — 0
+1461 kohokuviointilaattojen osto: kyllä
+1462 kohokuviointilaattojen osto: ei
+1463 sarakkeita ”Ostettavat kohokuviointilaatat” ei ole
+1464 ”Kohokuviointilaattojen paikat” = {0} → 0 alaspäin pyöristyksen jälkeen — ei rajoitusta
+1465 ”Kohokuviointilaattojen paikat” = {0}, mutta kohokuviointia ei ole annettu — luku ohitetaan eikä se rajoita sijoittelua
+1466 Toimia ei tarvita; jos osassa on kohokuviointi, täytä ”{0}”
+1467 ”Salli lisäkohokuviointilaattojen osto” = {0}: rajoitus ”Kohokuviointilaattojen paikat” ei ole voimassa
+1468 Osa voi viedä enintään {0} paikkaa arkilla (”Kohokuviointilaattojen paikat”), eikä jäljellä oleviin {1} paikkaan ole yhteensopivia osia: ota käyttöön ”Salli lisäkohokuviointilaattojen osto”, muuta asetusta ”Kohokuviointi yhdellä arkilla” tai suurenna sarakkeen arvoa

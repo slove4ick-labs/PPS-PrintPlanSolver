@@ -1,0 +1,31 @@
+# v3.10.0: ліміт кліше конгреву і закупівля кліше конгреву (рівень 6, id 1439–1468)
+1439 Vị trí khuôn dập nổi
+1440 Vị trí của chi tiết dập nổi trên tờ
+1441 Mua khuôn dập nổi
+1442 Cho phép mua thêm khuôn dập nổi
+1443 Khuôn dập nổi (đầu vào)
+1444 Khuôn dập nổi cần mua
+1445 Khuôn dập nổi cần mua, tổng
+1446 Không (mặc định): cột “Vị trí khuôn dập nổi” giới hạn số vị trí của chi tiết trên tờ bằng số khuôn dập nổi.\nCó: bỏ giới hạn này và cho phép mua thêm khuôn; số cần mua hiển thị ở cột “Khuôn dập nổi cần mua” trên trang “Tóm tắt chi tiết”.\nCột này chỉ áp dụng cho chi tiết có dập nổi (Embossing).
+1447 Vị trí khuôn dập nổi là số vị trí tối đa của chi tiết này trên một loại tờ (số khuôn dập nổi hiện có). Định dạng giống vị trí khuôn ép kim: “10+10” = 20; số thập phân được làm tròn xuống; trống hoặc 0 nghĩa là không giới hạn. Chỉ áp dụng cho chi tiết có giá trị Embossing. Với chi tiết vừa ép kim vừa dập nổi, áp dụng giới hạn nhỏ hơn.
+1448 Khi tắt mua thêm khuôn dập nổi (mặc định), dữ liệu Vị trí khuôn dập nổi giới hạn số vị trí của chi tiết trên một loại tờ. Khi bật, giới hạn được bỏ; bảng tóm tắt chi tiết hiển thị khuôn dập nổi đầu vào và khuôn cần mua (= số vị trí tối đa trên một cách sắp xếp − khuôn dập nổi đầu vào). Mua khuôn dập nổi không bỏ giới hạn khuôn ép kim và ngược lại.
+1449 Số vị trí tối đa của chi tiết này trên một tờ (số khuôn dập nổi hiện có). Số nguyên, số thập phân làm tròn xuống hoặc tổng như "10+10". Trống hoặc 0 nghĩa là không giới hạn; chỉ áp dụng cho chi tiết có dập nổi.
+1450 Văn bản không hợp lệ hoặc giá trị âm là LỖI. Giá trị của chi tiết không dập nổi bị bỏ qua kèm thông báo.
+1451 Dập nổi có giới hạn khuôn
+1452 Giới hạn khuôn dập nổi khi không có dập nổi
+1453 Cột “Vị trí khuôn dập nổi”: có thể đặt bao nhiêu vị trí của chi tiết trên một tờ (số khuôn dập nổi hiện có).
+1454 Số trong cột “Vị trí khuôn dập nổi” chỉ áp dụng cho chi tiết có dập nổi; ở đây Embossing trống nên số bị bỏ qua (thông báo).
+1455 Vị trí tối đa (khuôn dập nổi)
+1456 Vị trí khuôn dập nổi: chi tiết dập nổi có thể có bao nhiêu vị trí trên một loại tờ.
+1457 Vị trí tối đa trên tờ (dập nổi)
+1458 Cần mua bao nhiêu khuôn dập nổi: xem cột “Khuôn dập nổi cần mua” trên trang “Tóm tắt chi tiết”
+1459 “Vị trí khuôn dập nổi”: số vị trí của chi tiết trên một cách sắp xếp không vượt quá giá trị này
+1460 “Khuôn dập nổi cần mua” = số vị trí tối đa trên một cách sắp xếp − khuôn dập nổi đầu vào; không mua — 0
+1461 mua khuôn dập nổi: có
+1462 mua khuôn dập nổi: không
+1463 không có cột “Khuôn dập nổi cần mua”
+1464 “Vị trí khuôn dập nổi” = {0} → 0 sau khi làm tròn xuống — không giới hạn
+1465 “Vị trí khuôn dập nổi” = {0}, nhưng không có dập nổi — số bị bỏ qua và không giới hạn việc xếp
+1466 Không cần thao tác; nếu chi tiết có dập nổi, hãy điền “{0}”
+1467 “Cho phép mua thêm khuôn dập nổi” = {0}: không áp dụng giới hạn “Vị trí khuôn dập nổi”
+1468 Chi tiết chỉ chiếm tối đa {0} vị trí trên tờ (“Vị trí khuôn dập nổi”) và không có chi tiết tương thích để lấp {1} vị trí còn lại: bật “Cho phép mua thêm khuôn dập nổi”, đổi “Dập nổi trên một tờ” hoặc tăng giá trị trong cột

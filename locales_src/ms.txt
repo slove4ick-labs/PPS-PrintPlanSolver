@@ -1,0 +1,267 @@
+!name=Bahasa Melayu
+!fallback=en
+!lacquer_keywords=varnis,matt,berkilat,kilat,berasaskan air,uv,mutiara,glitter,tekstur,pasir,metalik,primer
+001 Jenis helaian
+002 Skema
+003 Matriks pengagihan
+004 Ringkasan komponen
+005 Semakan
+006 Semakan kendiri
+007 Varian pengiraan
+008 Masalah
+009 Komponen
+010 Peraturan
+011 Rizab jenis
+012 Penyekatan kumpulan
+013 Kos jenis
+014 Susun atur alternatif
+015 Halangan
+016 Masa setiap peringkat
+017 Carta varian
+018 Komponen
+019 Kuantiti diperlukan
+020 Warna bahagian hadapan
+021 Varnis berasaskan air, laluan ke-1
+022 Varnis berasaskan air, laluan ke-2
+023 Varnis UV bahagian hadapan
+024 Kerajang
+025 Timbul
+026 Timbul dalam
+027 Kedudukan klise kerajang
+028 Kod
+029 Nombor item baharu
+030 Warna kerajang
+031 Elemen cap kerajang
+032 Toleransi lebihan komponen, %
+033 Toleransi kekurangan komponen, %
+034 No.
+035 Ditempah, unit
+036 Dicetak, unit
+037 Status
+038 Komponen pada helaian (no. nama:kedudukan)
+039 Helaian bersih
+040 Ya
+041 Tidak
+042 Dibenarkan
+043 Dilarang
+044 Helaian homogen sahaja
+045 Satu elemen tanpa timbul
+046 Sebarang campuran
+047 Digabungkan dengan komponen tanpa timbul dalam
+048 Hanya satu elemen setiap lorong
+049 Satu elemen dan komponen tanpa kerajang
+050 Elemen kerajang berbeza tanpa komponen biasa
+051 Elemen kerajang berbeza dengan komponen biasa
+052 Ringan
+053 Sederhana
+054 Berat
+055 Manual
+056 Input dan norma
+057 Heuristik
+058 Model tepat mengikut kumpulan
+059 Penasihat pengurangan jenis
+060 Kos jenis susun atur
+061 Keputusan Excel
+062 Skema PDF
+063 Krj:
+064 Tmb:
+065 Tmd:
+066 VA 1:
+067 VA 2:
+068 UV:
+069 BELAKANG:
+070 BELAKANG VA 1:
+071 BELAKANG VA 2:
+072 BELAKANG UV:
+073 PMS:
+074 Hologram
+075 Emas jambu
+076 Perak
+077 Emas
+078 Tembaga
+079 Gangsa
+080 Putih
+081 Hitam
+082 Merah gelap
+083 Merah
+084 Raspberi
+085 Merah jambu
+086 Oren
+087 Kuning
+088 Ambar
+089 Hijau
+090 Pirus
+091 Biru muda
+092 Biru
+093 Ungu
+094 Kelabu
+095 Perang
+096 Krim
+097 Mutiara
+098 Lutsinar
+099 Warna tidak dikenali
+100 Helaian
+101 Jenis helaian
+102 Susun atur
+103 Kedudukan
+104 Bahan kerajang
+105 Klise kerajang
+106 Lorong kerajang
+107 Varnis berasaskan air
+108 Varnis UV
+109 Bahagian belakang
+110 Penyediaan mesin
+111 Komponen stok
+112 Pantone
+113 Geometri helaian
+114 Hadapan dan belakang
+115 Bilangan dan nama warna
+116 Campuran CMYK dan Pantone pada satu helaian
+117 Varnis UV bercampur dengan komponen tanpa UV
+118 Kerajang dan komponen tanpa kerajang pada satu helaian
+119 Bahan kerajang berbeza pada satu helaian
+120 Elemen kerajang dalam satu lorong
+121 Timbul pada helaian
+122 Timbul dalam pada helaian
+123 Helaian baki separa
+124 Toleransi kuantiti cetakan
+125 Norma penyediaan mesin
+126 Kedudukan kerajang bagi setiap komponen pada helaian
+127 Pembelian klise kerajang
+128 Lorong kerajang (had mesin)
+129 Bilangan helaian (automatik)
+130 Bilangan maksimum jenis susun atur bagi setiap komponen
+131 Tertib pengoptimuman dan penyelesai
+132 Had masa penyelesai
+133 Rizab jenis dan penasihat
+134 Kos susun atur
+135 Kumpulan susun atur
+136 Had bawah jenis susun atur
+137 Kebolehulangan dan cache
+138 Penambahbaikan dua atau tiga susun atur
+139 Mod pengiraan
+140 Suis yang bercanggah
+141 Apa yang menghalang penambahbaikan
+142 Toleransi khusus komponen
+143 Kuantiti, varnis dan nilai kosong
+144 Parameter yang ditetapkan dalam aplikasi sahaja
+145 Bahasa
+146 Tema
+147 Skala antara muka
+148 Skema helaian
+149 kedudukan kosong
+150 Krj: cap kerajang panas; Tmb: timbul; Tmd: timbul dalam; VA 1 / VA 2: varnis berasaskan air mengikut laluan; UV: varnis UV; BELAKANG: bahagian belakang; PMS: warna Pantone. Kedudukan tidak berubah sepanjang keseluruhan cetakan.
+151 warna tidak dikenali
+152 tanpa kerajang
+153 Belakang
+154 Hadapan
+155 tanpa dakwat
+156 suapan di sepanjang lajur ↓
+157 suapan di sepanjang baris →
+158 helaian bersih
+159 SEPARA
+160 kedudukan kosong
+161 dakwat
+162 Kedudukan
+163 Kerajang (warna)
+164 Timbul / Timbul dalam
+165 Varnis berasaskan air, laluan ke-1 (hadapan)
+166 Varnis berasaskan air, laluan ke-2 (hadapan)
+167 Varnis UV (hadapan)
+168 CMYK
+169 Belakang: dakwat; VA 1; VA 2; UV
+170 Helaian:
+171 Lajur input:
+172 Tetapan aktif:
+173 Semak kemas kini
+174 Sistem
+175 Gelap
+176 Pengiraan
+177 Parameter
+178 Perkara baharu
+179 Kalkulator perancangan cetakan
+180 Versi
+181 Buku kerja input
+182 Fail norma penyediaan mesin
+183 Folder keputusan
+184 Layari
+185 Bina pelan cetakan
+186 Batalkan pengiraan
+187 Menghentikan…
+188 Ringkasan pengiraan terakhir
+189 Semak buku kerja input
+190 Guna alternatif…
+191 Bandingkan keputusan…
+192 Templat fail input…
+193 Peraturan pemprosesan
+194 Buka keputusan
+195 Buka PDF skema
+196 Buka folder keputusan
+197 Buka log
+198 Fail tetapan
+199 Log
+200 Dakwat dan varnis
+201 Kerajang dan timbul
+202 Kuantiti, toleransi, penyediaan mesin
+203 Penyelesai dan masa
+204 Mod pengiraan
+205 Anggaran
+206 Batal
+207 Ingat tetapan saya
+208 Pulihkan tetapan lalai
+209 Kosongkan cache penyelesai
+210 Tutup
+211 Guna yang dipilih
+212 Senario
+213 Susun atur
+214 Pelanggaran
+215 Skor
+216 Tahap
+217 Baris
+218 Mesej
+219 Tindakan
+220 Lorong setiap helaian (sisi panjang)
+221 Komponen setiap lorong (sisi pendek)
+222 Minimum helaian bersih bagi setiap jenis susun atur
+223 Campurkan CMYK dan Pantone pada satu helaian
+224 Campurkan komponen dengan dan tanpa varnis UV
+225 Timbul dalam pada satu helaian
+226 Timbul pada satu helaian
+227 Toleransi lebihan, %
+228 Toleransi kekurangan, %
+229 Guna toleransi untuk paling banyak N komponen
+230 Gunakan norma penyediaan mesin
+231 Benarkan pembelian klise kerajang tambahan
+232 Helaian baki separa (kedudukan kosong)
+233 Komponen stok: tiada had toleransi lebihan
+234 Komponen stok (senarai)
+235 Cache penyelesai
+236 Boleh dicampur dengan komponen tanpa timbul dalam
+237 Satu elemen kerajang setiap lorong
+238 Satu elemen kerajang dan komponen tanpa kerajang
+239 Elemen kerajang berbeza dan komponen tanpa kerajang
+240 Membaca dan menyemak data
+241 Semakan kendiri keputusan
+242 Dibatalkan oleh pengguna.
+243 Pengiraan dibatalkan
+244 Menghentikan pengiraan…
+245 Terdapat pelanggaran
+246 RALAT
+247 Ralat
+248 Amaran
+249 Carian heuristik: varian {0}/{1}
+250 Model tepat: kumpulan {0}/{1} ({2} komponen)
+251 Selesai: {0} susun atur, {1} helaian bersih, status: {2}, semakan kendiri: {3}
+252 tiada
+253 Bingkai biru
+254 padu
+255 putus-putus
+256 berganda
+257 belakang sahaja
+258 kedua-dua belah
+259 kedudukan tidak berubah sepanjang keseluruhan cetakan
+260 isian: {0}
+@position other={count} kedudukan
+@column other={count} lajur
+@row other={count} baris
+@flow other={count} lorong kerajang

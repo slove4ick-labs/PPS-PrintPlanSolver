@@ -1,0 +1,267 @@
+!name=Norsk bokmål
+!fallback=en
+!lacquer_keywords=lakk,matt,blank,glans,vannbasert,uv,perlemor,glitter,struktur,tekstur,sand,metallic,primer
+001 Arktyper
+002 Skjemaer
+003 Fordelingsmatrise
+004 Oversikt over deler
+005 Kontroll
+006 Selvkontroll
+007 Beregningsvarianter
+008 Problemer
+009 Deler
+010 Regler
+011 Typereserve
+012 Gruppeblokkering
+013 Typekostnad
+014 Alternative oppsett
+015 Hindringer
+016 Tid per trinn
+017 Variantdiagram
+018 Del
+019 Påkrevd opplag
+020 Farger på forsiden
+021 Vannbasert lakk, 1. gjennomgang
+022 Vannbasert lakk, 2. gjennomgang
+023 UV-lakk på forsiden
+024 Folie
+025 Preging
+026 Fordypet preging
+027 Klisjéposisjoner for folie
+028 Kode
+029 Nytt varenummer
+030 Foliefarge
+031 Folieelementer
+032 Overskuddstoleranse for delen, %
+033 Underskuddstoleranse for delen, %
+034 Nr.
+035 Bestilt, stk.
+036 Trykt, stk.
+037 Status
+038 Deler på arket (nr. navn:posisjoner)
+039 Nettoark
+040 Ja
+041 Nei
+042 Tillatt
+043 Forbudt
+044 Bare homogent ark
+045 Ett element uten preging
+046 Vilkårlig blanding
+047 Sammen med deler uten fordypet preging
+048 Bare ett element per bane
+049 Ett element og deler uten folie
+050 Ulike folieelementer uten vanlige deler
+051 Ulike folieelementer og vanlige deler
+052 Lett
+053 Middels
+054 Tung
+055 Manuell
+056 Inndata og normer
+057 Heuristikk
+058 Eksakt modell per gruppe
+059 Rådgiver for typereduksjon
+060 Kostnad for oppsettstypen
+061 Excel-resultat
+062 PDF-skjemaer
+063 Fol.:
+064 Preg.:
+065 Ford.:
+066 VL 1:
+067 VL 2:
+068 UV:
+069 BAKSIDE:
+070 BAKSIDE VL 1:
+071 BAKSIDE VL 2:
+072 BAKSIDE UV:
+073 PMS:
+074 Hologram
+075 Rosegull
+076 Sølv
+077 Gull
+078 Kobber
+079 Bronse
+080 Hvit
+081 Svart
+082 Burgunder
+083 Rød
+084 Bringebær
+085 Rosa
+086 Oransje
+087 Gul
+088 Rav
+089 Grønn
+090 Turkis
+091 Lyseblå
+092 Blå
+093 Fiolett
+094 Grå
+095 Brun
+096 Beige
+097 Perlemor
+098 Gjennomsiktig
+099 Ukjent farge
+100 Ark
+101 Arktype
+102 Oppsett
+103 Posisjon
+104 Foliemateriale
+105 Foliekliché
+106 Foliebane
+107 Vannbasert lakk
+108 UV-lakk
+109 Baksiden
+110 Maskinoppsett
+111 Lagerdeler
+112 Pantone
+113 Arkgeometri
+114 Forside og bakside
+115 Antall og navn på farger
+116 Blanding av CMYK og Pantone på ett ark
+117 UV-lakk blandet med deler uten UV
+118 Folie og deler uten folie på ett ark
+119 Ulike foliematerialer på ett ark
+120 Folieelementer i én bane
+121 Preging på arket
+122 Fordypet preging på arket
+123 Delvis restark
+124 Opplagstoleranse
+125 Normer for maskinoppsett
+126 Folieposisjoner per del på et ark
+127 Kjøp av folieklisjeer
+128 Folianbaner (maskingrense)
+129 Antall ark (automatisk)
+130 Maksimalt antall oppsettstyper per del
+131 Optimaliseringsrekkefølge og løsere
+132 Løserens tidsgrenser
+133 Typereserve og rådgiver
+134 Oppsettskostnad
+135 Oppsettspulje
+136 Nedre grense for oppsettstyper
+137 Reproduserbarhet og hurtigbuffer
+138 Finjustering av to eller tre oppsett
+139 Beregningsmoduser
+140 Motstridende brytere
+141 Hva som hindrer forbedring
+142 Delspesifikk toleranse
+143 Opplag, lakker og tomme verdier
+144 Parametere som bare angis i appen
+145 Språk
+146 Tema
+147 Grensesnittskala
+148 Arkskjemaer
+149 tom posisjon
+150 Fol.: varmfoliepreging; Preg.: preging; Ford.: fordypet preging; VL 1 / VL 2: vannbaserte lakker per gjennomgang; UV: UV-lakk; BAKSIDE: bakside; PMS: Pantone-farger. Posisjonene endres ikke gjennom hele opplaget.
+151 ukjent farge
+152 uten folie
+153 Bakside
+154 Forside
+155 uten farger
+156 mating langs kolonner ↓
+157 mating langs rader →
+158 nettoark
+159 DELVIS
+160 tomme posisjoner
+161 farger
+162 Posisjoner
+163 Folie (farge)
+164 Preging / Fordypet preging
+165 Vannbasert lakk, 1. gjennomgang (forside)
+166 Vannbasert lakk, 2. gjennomgang (forside)
+167 UV-lakk (forside)
+168 CMYK
+169 Bakside: farger; VL 1; VL 2; UV
+170 Ark:
+171 Inndatakolonner:
+172 Aktive innstillinger:
+173 Se etter oppdateringer
+174 System
+175 Mørk
+176 Beregning
+177 Parametere
+178 Nytt
+179 Kalkulator for trykkplanlegging
+180 Versjon
+181 Inndataarbeidsbok
+182 Fil med normer for maskinoppsett
+183 Resultatmappe
+184 Bla gjennom
+185 Lag trykkplan
+186 Avbryt beregning
+187 Stopper…
+188 Sammendrag av siste beregning
+189 Kontroller inndataarbeidsboken
+190 Bruk alternativ…
+191 Sammenlign resultater…
+192 Mal for inndatafil…
+193 Behandlingsregler
+194 Åpne resultat
+195 Åpne PDF med skjemaer
+196 Åpne resultatmappen
+197 Åpne logger
+198 Innstillingsfil
+199 Logg
+200 Farger og lakker
+201 Folie og preging
+202 Opplag, toleranse, maskinoppsett
+203 Løser og tid
+204 Beregningsmodus
+205 Estimat
+206 Avbryt
+207 Husk innstillingene mine
+208 Gjenopprett standardinnstillinger
+209 Tøm løserens hurtigbuffer
+210 Lukk
+211 Bruk valgte
+212 Scenario
+213 Oppsett
+214 Brudd
+215 Poengsum
+216 Nivå
+217 Rad
+218 Melding
+219 Handling
+220 Baner per ark (lang side)
+221 Deler per bane (kort side)
+222 Minimum nettoark per oppsettstype
+223 Bland CMYK og Pantone på ett ark
+224 Bland deler med og uten UV-lakk
+225 Fordypet preging på ett ark
+226 Preging på ett ark
+227 Overskuddstoleranse, %
+228 Underskuddstoleranse, %
+229 Bruk toleransen for høyst N deler
+230 Bruk normer for maskinoppsett
+231 Tillat kjøp av ekstra folieklisjeer
+232 Delvis restark (tomme posisjoner)
+233 Lagerdeler: ingen grense for overskuddstoleranse
+234 Lagerdeler (liste)
+235 Løserens hurtigbuffer
+236 Kan blandes med deler uten fordypet preging
+237 Ett folieelement per bane
+238 Ett folieelement og deler uten folie
+239 Ulike folieelementer og deler uten folie
+240 Leser og kontrollerer data
+241 Selvkontroll av resultatet
+242 Avbrutt av brukeren.
+243 Beregningen ble avbrutt
+244 Stopper beregningen…
+245 Det finnes brudd
+246 FEIL
+247 Feil
+248 Advarsel
+249 Heuristisk søk: variant {0}/{1}
+250 Eksakt modell: gruppe {0}/{1} ({2} deler)
+251 Ferdig: {0} oppsett, {1} nettoark, status: {2}, selvkontroll: {3}
+252 ingen
+253 Blå ramme
+254 heltrukket
+255 stiplet
+256 dobbel
+257 bare bakside
+258 begge sider
+259 posisjonene endres ikke gjennom hele opplaget
+260 fyll: {0}
+@position one={count} posisjon | other={count} posisjoner
+@column one={count} kolonne | other={count} kolonner
+@row one={count} rad | other={count} rader
+@flow one={count} foliebane | other={count} foliebaner

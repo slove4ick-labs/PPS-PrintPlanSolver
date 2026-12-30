@@ -1,0 +1,67 @@
+264 May available na update
+265 Mga awtomatikong update
+266 Ginagamit mo na ang pinakabagong bersyon.
+267 Available ang mga awtomatikong update sa portable na EXE build.
+268 May bagong bersyon na available.
+269 Kasalukuyang bersyon:
+270 Mga pagbabago:
+271 I-zoom out (Ctrl + −)
+272 I-zoom in (Ctrl + +)
+273 Mga default na limitasyon
+274 I-refresh ang listahan mula sa input na workbook
+275 Mga pagbabagong ilalapat
+287 Hindi pinapayagan ang magkakaibang kulay ng foil sa iisang lane.
+291 0 = walang limitasyon
+292 “Mga variant ng kalkulasyon”:
+293 Mga variant: paghahanap ng pinakamababang N / toleransiya
+294 s
+295 halimbawa, 15 o 0.5
+296 Hindi available: nakatakda sa 0 ang “Mga alternatibong layout”
+300 Pumili ng hilera.
+301 Pumili ng eksaktong dalawang file (Ctrl+click).
+302 Suriin ang input na data. Tingnan ang mga log at ulat para sa mga detalye.\n\n
+303 Hindi pa nagagawa ang PDF. Magpatakbo muna ng kalkulasyon.
+304 Hindi mai-save ang user_settings.json
+306 Pumili ng file
+307 Workbook ng resulta
+308 Pumili ng DALAWANG workbook ng resulta
+309 Template ng input na file
+310 PDF ng mga iskema
+311 Itinigil ang pagproseso
+312 Aking mga setting
+314 Pagsusuri sa input na workbook
+316 Naibalik ang mga default na setting.
+317 Hinihinto ang kalkulasyon…
+318 Resulta:
+319 Paraan:
+320 Paghahambing:
+321 Pumili ng folder ng mga resulta.
+324 Ihambing ang mga resulta
+325 Mga panuntunan para sa huling pagpapatakbo
+326 Isinasagawa ang kalkulasyon
+329 settings.json: ang header_row ay dapat na buong numero na mas malaki o katumbas ng 1
+330 Kulang ang mga kinakailangang halaga:
+331 Maglagay ng numero
+334 (hindi aktibo: “Mga bahaging nasa stock” = Hindi)
+346 Oras:
+815 halimbawa, 3
+816 Ilapat ang variant
+817 ilagay ang segundo bilang mga numero
+818 Error sa awtomatikong update
+819 inaasahan ang isang JSON object
+820 Hindi masimulan ang installer:\n\n
+821 Hindi mahanda ang update:\n\n
+822 Hindi mahanda ang installer:\n\n
+823 Hindi nahanap ang bahagi ng pag-install:\n
+824 Hindi pumasa ang resulta sa sariling pagsusuri:
+825 Hindi maalis ang pansamantalang updater
+826 Hindi maisulat ang log ng update
+827 Hindi masuri ang network na folder ng update:\n\n
+828 \nHuwag ipadala sa print — tingnan ang sheet na “Sariling pagsusuri”.
+829 \nMao-overwrite ng mga default ang iyong mga naka-save na setting.
+830 Mga pares ng switch na pinakamalaki ang naging epekto sa resulta; 0 = huwag kalkulahin.
+831 0 = awtomatiko: hanggang 4 na proseso, isa bawat 2 CPU core; 1 = sunud-sunod.
+832 Mga CP-SAT worker. Sa deterministic na mode, ang bilang na ito (hindi ang mga core ng PC) ang tumutukoy sa resulta.
+833 (para sa ibang user: ilagay sa tabi ng programa — nangingibabaw ito sa settings.json)
+834 Ilang iba pang layout na pareho ang bilang ng mga uri ng layout ang ipapakita (sheet na “Mga alternatibong layout”); 0 = huwag maghanap.
+835 Para sa paghahambing sa ibang PC: “Cache ng solver” = Oo — nakadepende ang simula ng kalkulasyon sa mga naunang pagpapatakbo sa PC na ito. Para sa magkaparehong resulta sa dalawang PC, itakda ang “Cache ng solver” = Hindi (tab na “Solver at oras”) at muling kalkulahin.
