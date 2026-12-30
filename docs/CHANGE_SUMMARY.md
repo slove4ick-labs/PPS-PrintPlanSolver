@@ -1,5 +1,7 @@
 # Print Plan Solver Desktop 3.10.3
 
+Workflow релізу використовує публічний файл приміток у `docs/RELEASE_NOTES_3.10.3.md`; внутрішня база знань у snapshot не потрібна.
+
 Додано Apache-2.0 ліцензію проєкту та повні тексти ліцензій OR-Tools CP-SAT, PuLP, HiGHS і CBC разом із додатковими notices HiGHS. У `NOTICE` є атрибуція й посилання на вихідний код кожного компонента. `LICENSE`, `NOTICE` і `third_party_licenses/` включено до portable-збірки та allowlist-пакета автооновлення. Джерело оновлень налаштовано на `slove4ick-labs/PPS-PrintPlanSolver`. Підготовлено чистий публічний snapshot без попередньої Git-історії. Розрахунок і еталони не змінювалися.
 
 # Print Plan Solver Desktop 3.10.2

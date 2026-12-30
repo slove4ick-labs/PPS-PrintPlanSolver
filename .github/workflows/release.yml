@@ -63,7 +63,7 @@ jobs:
         run: |
           $zip = "${{ steps.pack.outputs.zip }}"
           $version = "${{ steps.ver.outputs.version }}"
-          $notes = "kb/RELEASE_NOTES_$version.md"
+          $notes = "docs/RELEASE_NOTES_$version.md"
           if (-not (Test-Path $notes)) { throw "Release notes not found: $notes" }
           gh release create "$env:GITHUB_REF_NAME" $zip "$zip.sha256" `
             "release-assets/update-manifest.json" `

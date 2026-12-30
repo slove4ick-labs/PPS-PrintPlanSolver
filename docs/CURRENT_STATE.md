@@ -1,6 +1,7 @@
 # CURRENT_STATE — Print Plan Solver
 
 * VERSION: **3.10.3**. Тег `v3.10.3` і реліз ще не створені.
+* Публічні примітки до випуску: `docs/RELEASE_NOTES_3.10.3.md`; release workflow читає примітки з `docs/`.
 * Публічний snapshot репозиторію `slove4ick-labs/PPS-PrintPlanSolver` підготовлено з перевіреного main без попередньої Git-історії.
 * `settings.json` задає `updates.github_repository` як `slove4ick-labs/PPS-PrintPlanSolver`.
 * Snapshot містить `LICENSE`, `NOTICE` і `third_party_licenses/`; локальні звіти, внутрішня база знань і користувацькі файли до нього не включені.
