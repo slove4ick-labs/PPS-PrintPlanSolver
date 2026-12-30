@@ -5,7 +5,8 @@ from pathlib import Path
 
 APP_ID = 'PrintPlanSolver'
 ROOT = Path(__file__).resolve().parents[1]
-RUNTIME = ['PySide6', 'openpyxl', 'ortools', 'pulp', 'highspy', 'reportlab', 'babel', 'arabic_reshaper', 'bidi', 'uharfbuzz', 'fontTools']
+RUNTIME = ['PySide6', 'openpyxl', 'ortools', 'pulp', 'highspy', 'reportlab', 'babel', 'arabic_reshaper', 'bidi',
+           'uharfbuzz', 'fontTools', 'cryptography']
 FONTS = ['DejaVuSans.ttf', 'DejaVuSans-Bold.ttf', 'NotoSerifDevanagari-Regular.otf', 'NotoSerifBengali-Regular.otf',
          'NotoSerifTelugu-Regular.otf', 'NotoSerifTamil-Regular.otf', 'NotoSerifThai-Regular.otf']   # v3.9.6: шрифти поруч із програмою
 

@@ -13,6 +13,9 @@ if errorlevel 1 (
   echo [ERROR] GitHub update assets were not prepared. Check settings.json and dist\PrintPlanSolver.
   exit /b 1
 )
-echo GitHub update assets prepared in release-assets. Publish them through the Release workflow.
+echo Unsigned GitHub update assets prepared in release-assets.
+echo After the Release workflow creates a draft, download its update ZIP and manifest.
+echo Sign the manifest offline with tools\sign_update.py, upload update-manifest.json.sig,
+echo then verify all three update assets with tools\verify_update.py before publishing.
 pause
 exit /b 0

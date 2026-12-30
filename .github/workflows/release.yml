@@ -1,6 +1,6 @@
 name: Release
-# Тег vX.Y.Z -> збірка portable onedir на Windows -> ЧЕРНЕТКА релізу з ZIP і SHA256.
-# Публікує чернетку лише людина (кнопка Publish у GitHub).
+# Тег vX.Y.Z -> portable onedir на Windows -> чернетка з ZIP, SHA256 і unsigned update assets.
+# Update manifest підписується офлайн; чернетку публікують лише після завантаження .sig.
 on:
   push:
     tags: ["v*"]
@@ -69,6 +69,7 @@ jobs:
             "release-assets/update-manifest.json" `
             "release-assets/PrintPlanSolver-$version-update.zip" `
             --draft --title "Print Plan Solver $version" --notes-file $notes
+          Write-Host "Draft is unsigned: sign update-manifest.json offline, upload update-manifest.json.sig, and verify before Publish."
       - name: Upload artifact (manual run)
         if: github.ref_type != 'tag'
         uses: actions/upload-artifact@v4

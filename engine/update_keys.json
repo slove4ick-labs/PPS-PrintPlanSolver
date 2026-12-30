@@ -1,0 +1,10 @@
+{
+  "_comment": "Trusted Ed25519 public keys for update manifests. Keep private PEM files outside the repository.",
+  "keys": [
+    {
+      "id": "e9e1d33d2cee1726",
+      "public_key": "5rvFDIqZY5+4CJBNv2wumIUtuYrsmdDJiJsaEwVPWTs=",
+      "comment": "Print Plan Solver publisher"
+    }
+  ]
+}

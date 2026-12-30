@@ -1,5 +1,6 @@
 """Prepare GitHub update assets or publish a build to a configured legacy share."""
 import argparse
+import getpass
 import hashlib
 import json
 import os
@@ -8,6 +9,8 @@ import sys
 import tempfile
 import zipfile
 
+from cryptography.hazmat.primitives import serialization
+
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -15,7 +18,9 @@ sys.path.insert(0, ROOT)
 from engine.history import release_summary  # noqa: E402
 from engine.i18n_keys import available_locales  # noqa: E402
 from engine.processor import VERSION  # noqa: E402
+from engine import updates as UPDATES  # noqa: E402
 from engine.updates import GITHUB_UPDATE_MANIFEST, version_key  # noqa: E402
+from tools.sign_update import load_private_key, sign_bytes  # noqa: E402
 
 
 DEFAULT_PACKAGE_DIR = os.path.join(ROOT, "dist", "PrintPlanSolver")
@@ -63,7 +68,7 @@ def _share_root_from_settings():
     return os.path.dirname(manifest_path)
 
 
-def publish(package_dir=DEFAULT_PACKAGE_DIR, share_root=DEFAULT_SHARE_ROOT, version=VERSION):
+def _prepare_update_assets(package_dir, share_root, version):
     version_key(version)
     if not share_root:
         share_root = _share_root_from_settings()
@@ -133,20 +138,57 @@ def publish(package_dir=DEFAULT_PACKAGE_DIR, share_root=DEFAULT_SHARE_ROOT, vers
         "package": f"releases/{version}/PrintPlanSolver.zip",
         "sha256": checksum,
     }
-    os.makedirs(share_root, exist_ok=True)
-    fd, temporary_manifest = tempfile.mkstemp(prefix="latest-", suffix=".tmp", dir=share_root)
+    manifest_bytes = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    return os.path.join(release_dir, "PrintPlanSolver.zip"), latest_path, manifest_bytes
+
+
+def _atomic_write(path, data):
+    directory = os.path.dirname(path)
+    fd, temporary = tempfile.mkstemp(prefix=f".{os.path.basename(path)}-", suffix=".tmp", dir=directory)
     try:
-        with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as stream:
-            json.dump(manifest, stream, ensure_ascii=False, indent=2)
-            stream.write("\n")
+        with os.fdopen(fd, "wb") as stream:
+            stream.write(data)
             stream.flush()
             os.fsync(stream.fileno())
-        os.replace(temporary_manifest, latest_path)
-    except Exception:
-        if os.path.exists(temporary_manifest):
-            os.remove(temporary_manifest)
-        raise
-    return os.path.join(release_dir, "PrintPlanSolver.zip")
+        os.replace(temporary, path)
+    finally:
+        if os.path.exists(temporary):
+            os.remove(temporary)
+
+
+def _load_trusted_signing_key(key_path, passphrase):
+    key = load_private_key(key_path, passphrase)
+    public_key = key.public_key().public_bytes(
+        serialization.Encoding.Raw,
+        serialization.PublicFormat.Raw,
+    )
+    key_name = UPDATES.key_id(public_key)
+    trusted_keys = UPDATES.load_trusted_keys()
+    if trusted_keys.get(key_name) != public_key:
+        raise ValueError(f"Public key {key_name} is not in engine/update_keys.json")
+    return key, trusted_keys
+
+
+def publish(package_dir=DEFAULT_PACKAGE_DIR, share_root=DEFAULT_SHARE_ROOT, version=VERSION,
+            key_path="", passphrase=None):
+    """Build and publish a local update folder; the manifest must be signed by a trusted offline key."""
+    if not key_path:
+        raise ValueError("A trusted Ed25519 signing key is required for folder updates")
+    if not share_root:
+        share_root = _share_root_from_settings()
+    if not share_root:
+        raise ValueError("Не задано updates.manifest_path у settings.json")
+    share_root = os.path.abspath(share_root)
+    os.makedirs(share_root, exist_ok=True)
+    key, trusted_keys = _load_trusted_signing_key(key_path, passphrase)
+    package_path, manifest_path, manifest_bytes = _prepare_update_assets(package_dir, share_root, version)
+
+    signature_bytes = sign_bytes(manifest_bytes, key)
+    UPDATES.verify_signature(manifest_bytes, signature_bytes, trusted_keys)
+
+    _atomic_write(f"{manifest_path}.sig", signature_bytes)
+    _atomic_write(manifest_path, manifest_bytes)
+    return package_path
 
 
 def build_github_release_assets(package_dir=DEFAULT_PACKAGE_DIR, output_dir="", version=VERSION):
@@ -154,10 +196,8 @@ def build_github_release_assets(package_dir=DEFAULT_PACKAGE_DIR, output_dir="", 
         raise ValueError("Потрібно задати папку для GitHub-артефактів")
     os.makedirs(output_dir, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="pps-github-release-") as temporary_share:
-        package_path = publish(package_dir, temporary_share, version)
-        manifest_path = os.path.join(temporary_share, "latest.json")
-        with open(manifest_path, "r", encoding="utf-8-sig") as stream:
-            manifest = json.load(stream)
+        package_path, _, manifest_bytes = _prepare_update_assets(package_dir, temporary_share, version)
+        manifest = json.loads(manifest_bytes.decode("utf-8-sig"))
 
         package_name = f"PrintPlanSolver-{version}-update.zip"
         output_package = os.path.join(output_dir, package_name)
@@ -175,21 +215,34 @@ def main(argv=None):
     parser.add_argument("--package-dir", default=DEFAULT_PACKAGE_DIR, help="Папка dist\\PrintPlanSolver")
     parser.add_argument("--share-root", default=DEFAULT_SHARE_ROOT, help="Корінь спільної папки")
     parser.add_argument("--github-release-assets-dir", help="Папка вихідних GitHub-артефактів оновлення")
+    parser.add_argument("--key", help="Encrypted Ed25519 private PEM outside the repository (folder mode)")
+    parser.add_argument("--passphrase-env", help="Read the key passphrase from this environment variable")
     args = parser.parse_args(argv)
     if args.github_release_assets_dir:
         try:
             manifest, package = build_github_release_assets(
                 args.package_dir, args.github_release_assets_dir
             )
-        except (OSError, ValueError) as exc:
+        except (OSError, ValueError, UPDATES.UpdateError) as exc:
             print(f"[ПОМИЛКА] {exc}", file=sys.stderr)
             return 1
         print(f"Підготовлено GitHub-маніфест: {manifest}")
         print(f"Підготовлено пакет оновлення: {package}")
+        print("Маніфест не підписаний. Після створення чернетки підпишіть його офлайн і додайте .sig до релізу.")
         return 0
+    if not args.key:
+        parser.error("--key is required for signed folder updates")
     try:
-        package = publish(args.package_dir, args.share_root)
-    except (OSError, ValueError) as exc:
+        if args.passphrase_env:
+            passphrase = os.environ.get(args.passphrase_env)
+            if not passphrase:
+                raise ValueError(f"Environment variable {args.passphrase_env} is empty")
+        else:
+            passphrase = getpass.getpass("Private-key passphrase: ")
+            if not passphrase:
+                raise ValueError("A non-empty private-key passphrase is required")
+        package = publish(args.package_dir, args.share_root, key_path=args.key, passphrase=passphrase)
+    except (OSError, ValueError, TypeError, UPDATES.UpdateError) as exc:
         print(f"[ПОМИЛКА] {exc}", file=sys.stderr)
         return 1
     resolved_share_root = args.share_root or _share_root_from_settings()

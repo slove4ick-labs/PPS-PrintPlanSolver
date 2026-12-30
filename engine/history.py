@@ -1,6 +1,10 @@
 """Localized release summaries used by update manifests."""
 
 RELEASE_SUMMARIES = {
+    "3.10.4": {
+        "uk": "Додано обов’язковий підпис Ed25519 для маніфестів автооновлень",
+        "en": "Added mandatory Ed25519 signatures for automatic-update manifests",
+    },
     "3.10.3": {
         "uk": "Додано Apache-2.0 ліцензію проєкту та повідомлення про ліцензії розв’язувачів",
         "en": "Added the Apache-2.0 project license and solver license notices",

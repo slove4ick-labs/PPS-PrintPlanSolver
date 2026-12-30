@@ -14,6 +14,9 @@ output/*
 logs/*
 !logs/.keep
 user_settings.json
+*.pem
+*.key
+update_keys.local.json
 cache/
 # Release artifacts
 *.zip
